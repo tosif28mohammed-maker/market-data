@@ -235,3 +235,10 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - Test r089 MOM-12-1 (28N-P12 research papers का सबसे मज़बूत): top-500 liquid, हर महीने top 30, cost सहित CAGR 41.4% बनाम 500-EW 23.8%, 67% महीने आगे, तीनों दौर आगे; maxDD -77% (EW<200DMA filter से -45%, CAGR 36%). MOM+52wH 35.4, 52wH अकेला 27.2, low-vol 22.7 (बेकार), random 18.8. पर panel में 0 delisted stock = पूरा survivorship bias → अभी analysis में; data_gaps G-SURV.
 - Test r089 ET-02 (5 दिन लगातार up >5%): 5d excess -0.08 (median -1.08) → बेकार.
 - Notebook r089 + r01 i141, i142.
+
+## 2026-11-28 21:11 (daily report run)
+- Robot: collector 17:49 UTC — 74 sources, failed 2 (SEBI, Moneycontrol), नए 79 (49 रखे); YouTube transcripts 0 (RequestBlocked 3).
+- पढ़ा (Claude): queue के 54 नए (PIB/IFFI/NDTV gossip बेकार; SEBI pre-IPO platform, RBI CRR आसान, Groww AI, US week ahead, gold level views). 9 YouTube transcript के इंतज़ार में.
+- Test r093 CR-01 (Brent उछाल/52wH/$90 → Nifty): असर उसी दिन, आगे स्थिर edge नहीं (2008-12 दौर हावी) → बेकार. 52wH सिर्फ़ watch flag.
+- r091 (time-exit + कमज़ोर बाज़ार) देखा: इतिहास में फ़र्क नहीं, सिर्फ़ पिछले 4 महीने फ़ायदा → अभी analysis में.
+- Notebook r093 + r01 i148.
