@@ -242,3 +242,10 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - Test r093 CR-01 (Brent उछाल/52wH/$90 → Nifty): असर उसी दिन, आगे स्थिर edge नहीं (2008-12 दौर हावी) → बेकार. 52wH सिर्फ़ watch flag.
 - r091 (time-exit + कमज़ोर बाज़ार) देखा: इतिहास में फ़र्क नहीं, सिर्फ़ पिछले 4 महीने फ़ायदा → अभी analysis में.
 - Notebook r093 + r01 i148.
+
+## 2026-11-29 02:11 (silent run)
+- Robot: collector आख़िरी 28 Nov 17:49 UTC (74 sources, failed 2: SEBI, Moneycontrol). Gemini reader 19:25 UTC: videos 0 (429 quota), transcripts 2, books_left 0 (सारी किताबें पढ़ी जा चुकीं; arXiv 5 भी).
+- पढ़ा (Claude): queue में सिर्फ़ 7 नए — सब YouTube (Dhan indicators/swing screener, PR Sundar options, Angel/Groww shorts) transcript के इंतज़ार में 'new' रखे. नया पढ़ने लायक कम → todo के pending tests उठाए.
+- Test r095 IM-01 (P15-4 intraday momentum, सुबह दिशा → आख़िरी आधा घंटा): 3 साल hourly n723 edge नहीं, placebo से नीचे → बेकार.
+- Test r095 ARX-01b (up-day के बाद futures hold + 200DMA): Nifty +0.095 vs -0.003 तीनों दौर, पर सारा फ़ायदा overnight gap में; हाल के 6 महीने उल्टा → अभी analysis में (असली futures भाव चाहिए, data_gaps G-FUT).
+- Notebook r095 + r01 i88 note, i149.
