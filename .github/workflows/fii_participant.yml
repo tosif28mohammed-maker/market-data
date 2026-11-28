@@ -1,0 +1,24 @@
+name: fii-participant-oi
+on:
+  schedule: [ { cron: '45 13 * * 1-5' } ]   # 19:15 IST
+  workflow_dispatch:
+    inputs:
+      start: { description: 'start YYYY-MM-DD (blank = last 10 days)', default: '' }
+      end: { description: 'end YYYY-MM-DD (blank = today)', default: '' }
+permissions: { contents: write }
+concurrency: { group: fii-participant, cancel-in-progress: false }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: pip install pandas requests
+      - run: python scripts/fii_participant_oi.py ${{ inputs.start }} ${{ inputs.end }}
+      - if: always()
+        run: |
+          git config user.name "market-data-bot"; git config user.email "actions@users.noreply.github.com"
+          git add data/fii/participant_index_fut.csv; git commit -qm "FII participant OI (derived)" || exit 0
+          for i in 1 2 3 4 5; do git pull -q --rebase -X theirs && git push -q && exit 0; sleep 9; done

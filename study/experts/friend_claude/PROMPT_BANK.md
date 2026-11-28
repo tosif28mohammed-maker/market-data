@@ -8,7 +8,7 @@ Har run (research / source-study): jo kaam Claude usage bachaane ke liye bahar h
 
 - DIYE 28 Nov 12:50 (jawab baaki): naya set prompts_2026-11-28_P11-P18.md (Fed/jobs, afwah scorecard, Trump, war-oil, TA saboot, option buyers, bade niveshak, data sources) + video_transcripts_prompt.txt. DHYAN: 26 Nov wale P11-P15 (Gretex...) alag hain — jawab aaye to file naam me tareekh se pehchano.
 
-- DONE 28 Nov 13:20 (jawab aaye, files 2026-11-28_*): 26N-P11 GCSL, 26N-P13 FII, 26N-P14 themes, 26N-P15 results, 28N-P16 option buyers. BAAKI: 28N-P15/17/18 (26N sab DONE 28 Nov 16:45, v2 bhi). (28N-P11 Fed, 28N-P13 Trump, 28N-P12 afwah, 28N-P14 tel DONE 28 Nov)
+- DONE 28 Nov 13:20 (jawab aaye, files 2026-11-28_*): 26N-P11 GCSL, 26N-P13 FII, 26N-P14 themes, 26N-P15 results, 28N-P16 option buyers. BAAKI: koi prompt nahi — 26N aur 28N sab DONE 28 Nov 17:15. Sirf video ke 9 naye batch baaki. (28N-P11 Fed, 28N-P13 Trump, 28N-P12 afwah, 28N-P14 tel DONE 28 Nov)
 - Video: 7 purane batch (bina prompt) ke sirf saar -> video_summaries/*_old.md. Naye batch (prompt andar) se rules+CSV abhi baaki (sab 9).
 
 ## PENDING prompt saar (poora banane ke liye)
