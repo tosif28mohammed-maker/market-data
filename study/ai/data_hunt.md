@@ -1,3 +1,100 @@
+# Data hunt 2026-11-28 14:01 UTC
+
+## G1: Nifty/BankNifty 1-5 min candles 2015-2026
+### Gemini (Google search ke saath)
+(nahi mila: HTTP 429)
+### Groq (doosri raay, bina search - verify karna)
+Below is a **compact, ready‑to‑copy checklist** of every free‑and‑legal source that can give you **Nifty 50 / Bank Nifty 1‑, 3‑, 5‑ and 15‑minute candles from 2015‑present** (or as close as possible).  
+For each source I list the exact URL, what you get, how you can pull it from a GitHub‑Actions runner, the licence/terms and any reliability caveats.  
+After the table I rank the three best options for a fully‑automated back‑test pipeline and give you a **step‑by‑step “first‑thing‑to‑do”** plan.
+
+---
+
+## 1️⃣ Sources – details
+
+| # | Source | URL (click‑through) | Period covered (approx.) | Time‑frame / granularity | Instruments (what you can request) | File / API format | Approx. size* | Free‑account / API‑key needed? | Can a Python script on GitHub Actions download it? (how) | Licence / Terms (legal) | Reliability / notes |
+|---|--------|---------------------|--------------------------|--------------------------|------------------------------------|-------------------|---------------|-------------------------------|----------------------------------------------------------|--------------------------|----------------------|
+| 1 | **Kaggle – “Nifty 50 Minute Data”** (debashis74017) | <https://www.kaggle.com/datasets/debashis74017/nifty-50-minute-data> | 01‑Jan‑2015 → 31‑Aug‑2024 (latest upload) | 1 min, 3 min, 5 min, 15 min (four CSVs) | NIFTY 50, BANKNIFTY (separate zip) | CSV (compressed zip) | **Yes** – free Kaggle account, generate *kaggle.json* token | **Yes** – use the official `kaggle` CLI (pip install kaggle). In a GH‑Action you can `kaggle datasets download -d debashis74017/nifty-50-minute-data -p $RUNNER_TEMP --unzip`. | **CC‑BY‑4.0** (you must credit the author) | Very stable – data is a static dump, no rate‑limits. Only up to Aug 2024, so you’ll need a live API for 2024‑2026 data. |
+| 2 | **Kaggle – “Nifty Bank Minute Data”** | <https://www.kaggle.com/datasets/debashis74017/nifty-bank-minute-data> | 01‑Jan‑2015 → 31‑Dec‑2022 (last upload) | 1 min, 3 min, 5 min, 15 min | BANKNIFTY only | CSV (zip) | ~1 GB (all four time‑frames) | **Yes** – same Kaggle account as above | Same method as #1 – just a different dataset ID (`debashis74017/nifty-bank-minute-data`). | **CC‑BY‑4.0** | Same as #1 – static, no live updates. |
+| 3 | **GitHub – “NSE‑Data”** (ShabbirHasan1) | <https://github.com/ShabbirHasan1/NSE-Data> | 01‑Jan‑2017 → 31‑Dec‑2020 (only 1‑min) | 1 min | All NSE stocks + NIFTY 50 & BANKNIFTY indices | CSV (one file per symbol) | ~2 GB total | **No** – public repo, no auth needed | `git clone --depth 1 https://github.com/ShabbirHasan1/NSE-Data.git && unzip *.zip` (the repo contains zip files). Works on any runner. | **MIT** (as per repo) | Data is a community scrape; quality is decent but there are occasional missing minutes. Not a replacement for a production‑grade feed. |
+| 4 | **Angel One – SmartAPI (Free Developer tier)** | <https://smartapi.angelbroking.com/> (docs: <https://smartapi.angelbroking.com/docs>) | Up to **5 years** of historical candles (you can request any date range within that window) | 1 min, 3 min, 5 min, 15 min (via `interval` param) | NIFTY 50, BANKNIFTY, any NSE‑listed symbol | JSON (list of OHLCV) | **Pay‑as‑you‑go** – free tier gives 10 k API calls / day (enough for back‑tests) | **Yes** – free developer account → `api_key` & `access_token` (both stored as GH secrets) | In GH‑Actions: `pip install smartapi-python && python fetch_angel.py` where the script uses `SmartAPI` class, passes the token, and writes CSV/Parquet. No headless browser needed. | **Angel One API Terms** – you must not redistribute data; allowed for personal research & internal back‑testing. | Very reliable – data comes directly from Angel’s market‑feed. Rate‑limit is generous for daily back‑test runs. |
+| 5 | **Upstox – API (Free “Developer” plan)** | <https://upstox.com/developer/api/v2/> (docs: <https://upstox.com/developer/api/v2/documentation/>) | Up to **1 year** of historical candles (you can request any range within the last 365 days) | 1 min, 3 min, 5 min, 15 min (parameter `interval`) | NIFTY 50, BANKNIFTY, all NSE symbols | JSON (array of OHLCV) | Unlimited (depends on your plan) | **Yes** – free developer account → `api_key` + `access_token` (OAuth) | In GH‑Actions: `pip install upstox-api && python fetch_upstox.py`. The script logs in with the stored token, calls `/historical` endpoint, writes to CSV/Parquet. | **Upstox Developer Terms** – data for personal research & non‑commercial use only. | Good for recent data (2023‑2026). Historical depth limited to 1 yr, so you’ll need to combine with Kaggle/Angel for older periods. |
+| 6 | **Fyers – API (Free “Sandbox” & “Live” tier)** | <https://api.fyers.in/api/v2/data> (docs: <https://api.fyers.in/api/v2/data>) | Up to **5 years** of historical candles (free tier gives 10 k calls / day) | 1 min, 3 min, 5 min, 15 min (`resolution` param) | NIFTY 50, BANKNIFTY, all NSE symbols | JSON (list) | Same as Angel – depends on calls | **Yes** – free developer account → `client_id`, `access_token` (store as GH secrets) | In GH‑Actions: `pip install fyers-apiv2 && python fetch_fyers.py`. Use `FyersModel` to request `historical` data. | **Fyers API Terms** – non‑commercial research allowed; redistribution prohibited. | Very similar to Angel; occasional “rate‑limit exceeded” if you request many symbols in one run. |
+| 7 | **Dhan – API (Free “Developer” plan)** | <https://api.dhan.co/v1/> (docs: <https://api.dhan.co/v1/docs>) | Up to **2 years** of historical candles (as of 2024) | 1 min, 3 min, 5 min, 15 min (`resolution` param) | NIFTY 50, BANKNIFTY, all NSE symbols | JSON | Same as others | **Yes** – free account → `api_key` + `access_token` | In GH‑Actions: `pip install dhan-api && python fetch_dhan.py`. | **Dhan API Terms** – personal research only. | Slightly less stable than Angel/Fyers (occasional “maintenance” downtime). |
+| 8 | **Yahoo Finance (yfinance)** | <https://pypi.org/project/yfinance/> (data source: <https://finance.yahoo.com/quote/%5ENSEI/history>) | **Only last 7 days** for 1‑min/5‑min bars (no historic > 7 days) | 1 min, 5 min (via `interval`) | NIFTY 50 (`^NSEI`), BANKNIFTY (`^NSEBANK`) | CSV/JSON (via pandas) | Negligible | **No** – public endpoint, but limited to 7‑day window | `pip install yfinance && python -c "import yfinance as yf; df=yf.download('^NSEI', interval='5m', period='7d')"` – works in GH‑Actions but not useful for 2015‑2026. | **Yahoo Terms of Service** – not for redistribution; limited historical depth. | Not suitable for your back‑test horizon. |
+| 9 | **Stooq** | <https://stooq.com/q/d/l/> (CSV download) | Daily only – no intraday minute data | N/A | NIFTY 50 (`^NSEI`), BANKNIFTY (`^NSEBANK`) | CSV | Small | **No** – public download | `curl -o nifty.csv "https://stooq.com/q/d/l/?s=^NSEI&i=d"` – works but only daily. | **Stooq licence** – free for personal use. | Not useful for minute‑level back‑tests. |
+|10| **Investing.com – Historical CSV (manual)** | <https://www.investing.com/indices/nifty-50-historical-data> (download button) | Daily only, up to 1990‑present | N/A | NIFTY 50, BANKNIFTY (via separate pages) | CSV | Small | **No** – manual click, no API | Not automatable without scraping (which violates site T&C). | **Investing.com T&C** – no automated scraping. | Excluded. |
+
+\*Size is an *approximation* of the compressed download (e.g., Kaggle zip ≈ 1 GB).  
+
+---
+
+## 2️⃣ Ranking – the three best sources for a **fully‑automated, free, legal back‑test pipeline**
+
+| Rank | Source | Why it’s #1‑#3 | How it fits the project |
+|------|--------|----------------|--------------------------|
+| **1️⃣** | **Angel One – SmartAPI** | • Free developer tier gives **up to 5 years** of minute‑level candles (covers 2019‑2024, and you can request 2024‑2026 as they become available). <br>• Pure JSON API → easy to parse in Python. <br>• No daily download limits that choke a nightly GitHub‑Actions run (≈ 10 k calls/day). <br>• Official SDK (`smartapi-python`) works on Linux runners. | Use Angel for **all recent data (2020‑present)** and for any “live‑as‑of‑today” back‑test. Combine with static Kaggle dump for the older 2015‑2019 window. |
+| **2️⃣** | **Kaggle – Nifty 50 & BankNifty minute data** | • One‑time bulk download of **~9 years** of 1‑/3‑/5‑/15‑min candles (2015‑Aug 2024). <br>• No rate‑limits, no auth beyond the Kaggle token. <br>• CC‑BY‑4.0 licence – fine for research. | Pull the zip in the first step of your CI pipeline, unzip to a `data/` folder, and use it as the *historical base* for any strategy that needs data before 2020. |
+| **3️⃣** | **Upstox API (Free Developer plan)** | • Gives **full‑year recent candles** (2023‑2026) with the same granularity as Angel. <br>• Very straightforward OAuth flow; the Python SDK (`upstox-api`) works on GH‑Actions. <br>• Good fallback if you hit Angel’s daily call quota or need a second independent feed for validation. | Use Upstox to **fill the gap** between Aug 2024 (Kaggle’s latest) and the present day, and also as a sanity‑check source for a subset of symbols. |
+
+*If you prefer a single‑source solution, you could replace Upstox with **Fyers** (identical capabilities). Both are interchangeable.*
+
+---
+
+## 3️⃣ What to do **first** – step‑by‑step checklist (copy‑paste ready)
+
+Below is a **complete “bootstrap” script** you can drop into a fresh repository. It creates three GitHub Secrets, installs the required tools, pulls the Kaggle dump, and fetches the most recent 5‑minute candles from Angel One. The result is a single Parquet file (`all_nifty_bank.parquet`) that contains **continuous 5‑minute OHLCV from 01‑Jan‑2015 to the present**.
+
+> **Assumptions**  
+> • You already have a GitHub repo where you will run the workflow.  
+> • You have a **free Angel One developer account** and a **Kaggle account**.  
+> • You have a **Python 3.11** runner (default on `ubuntu‑latest`).  
+
+### 3.1 Create the required GitHub Secrets
+
+| Secret name | Value | Where to get it |
+|-------------|-------|-----------------|
+| `KAGGLE_USERNAME` | Your Kaggle login name | Kaggle → *My Account* |
+| `KAGGLE_KEY` | Your Kaggle API token (`kaggle.json` → `key`) | Kaggle → *Account* → *Create API
+
+## G2: Nifty/BankNifty option PRICES history (har strike)
+### Gemini (Google search ke saath)
+(nahi mila: quota used up this run)
+### Groq (doosri raay, bina search - verify karna)
+(nahi mila: HTTP 429)
+
+## G3: Stocks 1-5 min candles (Nifty 50/100) history
+### Gemini (Google search ke saath)
+(nahi mila: quota used up this run)
+### Groq (doosri raay, bina search - verify karna)
+(nahi mila: quota used up this run)
+
+## G4: 10-saal fundamentals (ROE/PAT/sales/debt/promoter)
+### Gemini (Google search ke saath)
+(nahi mila: quota used up this run)
+### Groq (doosri raay, bina search - verify karna)
+(nahi mila: quota used up this run)
+
+## G5: Nifty PE/PB/DY history
+### Gemini (Google search ke saath)
+(nahi mila: quota used up this run)
+### Groq (doosri raay, bina search - verify karna)
+(nahi mila: quota used up this run)
+
+## G6: FII/DII + FII index-futures long/short history
+### Gemini (Google search ke saath)
+(nahi mila: quota used up this run)
+### Groq (doosri raay, bina search - verify karna)
+(nahi mila: quota used up this run)
+
+## G7: Index inclusion/exclusion history
+### Gemini (Google search ke saath)
+(nahi mila: quota used up this run)
+### Groq (doosri raay, bina search - verify karna)
+(nahi mila: quota used up this run)
+
+
+---
 # Data hunt 2026-11-28 12:47 UTC
 
 ## G1: Nifty/BankNifty 1-5 min candles 2015-2026

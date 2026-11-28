@@ -1,0 +1,15 @@
+# Should You Buy Leveraged Stock ETFs for the Long Run? (The Compound)
+स्रोत: transcript: The Compound · https://www.youtube.com/watch?v=11Zqjd1miuE · Gemini ने पढ़ा 2026-11-28 13:21 UTC
+
+## Point-by-point
+- Daily Reset Leveraged ETFs (2x, 3x, Single-Stock Leveraged jaise TQQQ, SPUU, NVDL) intraday aur short-term traders ke liye design kiye gaye hain. Unka average holding period 6 se 7 din hota hai.
+- Volatility Drag (Beta Slippage): Leveraged ETFs rozana market close par pro-cyclical rebalance karte hain (badi badhat par unhe aur khareedna padta hai, badi giravat par bechna padta hai). Agar underlying asset sideways aur volatile rahe, to underlying stock upar hote hue bhi leveraged ETF flat ya negative ho sakta hai (jaise 2024 me Nvidia +56% tha, par 2x ETF NVDL lagbhag flat raha).
+- Long-term leveraged exposure ke liye daily reset ETFs ke bajay 2-3 saal ke long-term call options (LEAPS) ya direct margin borrowing ka istemal karna mathematically behtar hota hai, kyunki wahan daily rebalancing drag nahi hota.
+- Stocks vs Bonds 10-Year Historical Statistics: 100 saal ke data me 83% samay stocks ne Treasury bonds ko outperform kiya hai, aur 85% rolling 10-year periods me stock market ne 5% annualized se adhik return diya hai.
+- Stocks aur Bonds ka correlation: Lagbhag 60% varshon me stocks aur bonds dono ek sath positive return dete hain.
+- High-Yield Covered Call / Option-Income ETFs (jaise YieldMax, NVDY jo 10-19%+ yield claim karte hain): Yeh pure dividend nahi balki call option premium aur return of capital hota hai. Isme upside cap ho jata hai aur downside poori milti hai, jisse bear market ya correction me average 35% tak ka NAV drawdown hota hai.
+
+## Niyam
+- [new/yes] Daily-rebalanced leveraged ETFs (2x ya 3x, jaise TQQQ, NVDL) ko buy-and-hold ya lambi avadhi (>7 din) ke liye hold mat karo; volatile/sideways bazaar me volatility drag aur daily pro-cyclical rebalance ki wajah se capital erode hota hai. | entry: Daily reset leveraged ETFs ko sirf intraday ya maximum 6-7 din ke tactical swing/momentum trade ke liye use karein | exit: 6-7 trading days ke andar ya trend reversal aate hi exit karein; multi-month/multi-year hold na karein | stop: Intraday/swing setup ke anusaar strict stop-loss
+- [new/yes] High-yield single-stock covered call option ETFs (>15% distribution yield) ko long-term wealth compounding ke liye avoid karein, kyunki upside capping aur 100% downside participation ke chalte severe NAV decay hota hai. | entry: High-yield covered call ETFs (jaise YieldMax series) me long-term retirement capital allocate na karein | exit: Agar hold kiya hai to sideways-to-bearish phase aane se pehle exit karein | stop: NAV drawdown > 15-20%
+- [new/yes] Long-term 10-year rolling horizon par asset allocation model me Equities ko Bonds ke upar overweight rakhein, kyunki 100-saal ke data me 83% rolling periods me Equities ne Bonds ko outperform kiya hai. | entry: 10-saal ya usse lambe investment horizon ke liye portfolio ka core allocation equities me rakhein | exit: Portfolio annual rebalancing ke dauran target weight par trim karein | stop: Nahi diya
