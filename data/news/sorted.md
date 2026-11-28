@@ -1,20 +1,21 @@
 # छँटी हुई खबरें — 2026-11-28 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
 
-कुल headlines 1136, छँटी 60, काम की (ताकत ≥3, fact, एक कहानी एक बार) 16, अफ़वाह/राय/clickbait 7
+कुल headlines 1136, छँटी 42, काम की (ताकत ≥3, fact, एक कहानी एक बार) 17, अफ़वाह/राय/clickbait 7
 
-- [3/positive] : Sensex Soars Close to 400 Pts, Nifty Nears 26,600: 3 Reasons Why the Stock Market Is Up Today - Kotak Neo
-- [3/negative] : Black Friday Turns Red: Nifty Slips After a 15% Rally in Four Weeks. Is the Market Just Catching Its Breath? - NiftyTrader
-- [3/negative] : Sensex falls 1120 pts intraday post 2-day rise: Consolidation here to stay? - Business Standard
-- [3/positive] : Green start for Dalal Street? GIFT NIFTY futures hint positive open on Nov 27; key things that could move markets today - Upstox
-- [3/positive] ICICIBANK,LAURUSLAB: MCX, ICICI Bank, Laurus Labs: 8 stocks that hit record highs on November 26; here’s what charts show - Upstox
-- [3/positive] WIPRO,HZL: NIFTY trades above 25,850, SENSEX jumps over 370 pts; Wipro, HZL, Siemens Energy among buzzing stocks - Upstox
-- [3/negative] rates: India swaps, treasury bills signal possibility of outsized RBI rate hike next week - Reuters
-- [3/negative] rates: Nomura raises December RBI rate hike call to 50 bps, BoB sticks to 25 bps - Business Standard
-- [3/negative] rates: Nomura Breaks Ranks With Street, Projects 50 bps RBI Rate Hike In December - Outlook Business
-- [3/negative] rates: RBI restores 90% daily CRR requirement for banks as liquidity tightens - Business Standard
-- [3/negative] rates: Indian Bond Markets Signal Risk of a 50-Basis-Point RBI Rate Hike - Tekedia
-- [3/negative] rates: Nomura Now Sees India’s RBI Hiking by 50 Basis Points in December - Bloomberg.com
-- [3/negative] rates: Nomura Sees Bigger India Rate Hike in December After Food Prices Surge - Briefs Finance
-- [3/negative] rates: RBI may surprise markets with 50-bps rate hike in December as inflation risks mount: Nomura - The Economic Times
-- [3/negative] rates: RBI Rate Hike In December? Deutsche Bank Sees 50 Bps Move, Repo At 6.25% - NDTV Profit
-- [3/negative] rates: RBI Eyes December Rate Hike, Strong Growth & Sticky Inflation Put 50 Bps Move On Radar - Free Press Journal
+- [4/negative] overall: Stock market today: Sensex tumbles nearly 1000 points, Nifty50 below 25,650 after 2-day rally - key reaso - The Times of India
+- [4/negative] overall: Sensex down 990 points, Nifty near 25600 - ChiniMandi
+- [4/negative] overall: Sensex falls 1120 pts intraday post 2-day rise: Consolidation here to stay? - Business Standard
+- [4/positive] ICICIBANK,LARUSLABS: MCX, ICICI Bank, Laurus Labs: 8 stocks that hit record highs on November 26; here’s what charts show - Upstox
+- [4/positive] WIPRO,HZL: NIFTY trades above 25,850, SENSEX jumps over 370 pts; Wipro, HZL, Siemens Energy among buzzing stocks - Upstox
+- [4/negative] Monetary Policy: RBI MPC December 2026: 25 bps repo rate hike emerges as base case, what it means for borrowers - SME Futures
+- [4/negative] Monetary Policy: India swaps, treasury bills signal possibility of outsized RBI rate hike next week - Reuters
+- [3/negative] IT: Closing Bell, 27 November 2026: Sensex, Nifty Fall as IT Stocks Face Selling Pressure - Kotak Neo
+- [3/negative] overall: Stock markets snap 2-day rally; Sensex, Nifty end in red amid profit booking - DD India
+- [3/negative] energy: Sensex, Nifty open lower as Brent crude surges above $96; Geopolitical tensions weigh on market sentiment - ChiniMandi
+- [3/negative] institutional: Domestic institutional investors sell ₹55,570 crore in rally - Multibagg AI
+- [3/positive] overall: Indian Markets Gain As Global Investors Renew Interest, Nifty Nears 26,000 - BW Businessworld
+- [3/mixed] overall: FIIs and DIIs raised stakes in 5 stocks; both hold ~24% each in one - FlipItMoney
+- [3/negative] IT,FMCG: Sensex slips 300 pts, Nifty snaps 2-day rally as IT, FMCG stocks fall; mid and smallcaps buck trend - The Economic Times
+- [3/positive] Equities: NIFTY50 at 29,000 by end-2027? JPMorgan outlines growth drivers that could lift Indian equities - Upstox
+- [3/positive] Precious Metals: Trade Setup for Today: Precious Metals Surge and FII Buying Drive Positive Sentiment Ahead of Bell as of November 27, 2026 - scanx.trade
+- [3/positive] Commodity,Rupee: Pre-Market Update: GIFT Nifty Signals Positive Start; Crude Oil, Rupee in Focus - Dalal Street Investment Journal

@@ -1,0 +1,20 @@
+# The Biggest Myths in Personal Finance - Ben Felix
+स्रोत: transcript: Ben Felix · https://www.youtube.com/watch?v=3u-mP3C26mg · Gemini ने पढ़ा 2026-11-28 14:33 UTC
+
+## Point-by-point
+- Ben Felix ne personal finance ke 10 aam myths ko academic research (jaise JPM 2013 paper 'Diversification Across Time' aur Anarkulova et al. 2025 paper) ke aadhar par debunk kiya hai.
+- Young age me extreme saving karne ke bajaye 'Consumption Smoothing' (Lifecycle Model) ko apnaya jana chahiye, kyunki early career me income kam aur dollar ki marginal utility sabse zyada hoti hai.
+- Leveraged Lifecycle Strategy: Young investors ke paas human capital jyada aur financial capital kam hoti hai, isliye early lifecycle me 2:1 leveraged equity allocation rakhna aur retirement ke paas 1:1 (unleveraged) karna 21% kam standard deviation ke saath same wealth accumulate karta hai.
+- Macro GDP Growth aur Stock Market Returns me koi positive correlation nahi hota. High growth countries aur exciting high-tech/AI sectors aksar excessive valuations ki wajah se kam stock returns dete hain compared to boring value sectors.
+- Dividends total returns ko explain nahi karte (Dividend Irrelevance). High Dividend Yield stocks ke muqable Share Buyback tilt wale stocks/ETFs (jinme high profitability aur low valuation ho) behtar performance dete hain.
+- Active Mutual Funds ke top quartile managers me 5-year rolling horizon par persistence rate 0% hota hai; 20-year horizon par broad index funds top quartile active managers ko beat kar dete hain.
+- Anarkulova et al. (2025) paper ke 1 million simulated lifecycles ke mutabiq, 100% Equity Portfolio (33% Domestic + 67% International Equity) 60/40 Stock-Bond, Target Date Funds, ya Cash allocations ke muqable higher wealth, higher income replacement aur 4% withdrawal rule par lowest ruin rate deta hai.
+- Gold medium-term (5-30 years) me inflation se kahi zyada volatile hai, isliye ise human lifespan me reliable inflation hedge nahi mana ja sakta.
+- CAPE (Shiller PE) > 40 hone par market timing (sell/exit signal) flop hoti hai kyunki historical valuation benchmarks over time expand hote hain, jisse bull runs miss ho jate hain.
+
+## Niyam
+- [new/yes] Young investors ke liye early career me 2.0x equity leverage se portfolio start karke retirement ke paas leverage ko 1.0x par unwind karna (Diversification Across Time Leveraged Lifecycle Model). | entry: Early career stage jab financial assets human capital ke muqable bohot kam hon, 2.0x leveraged equity ETFs / futures se long exposure lein. | exit: Age aur wealth badhne ke saath leverage ko gradually reduce karke retirement tak 1.0x (unleveraged) par le aayein. | stop: None (Rebalanced quarterly/annually)
+- [twist/yes] 100% All-Equity Portfolio Allocation Model: Long-term wealth accumulation aur 4% retirement drawdown ke liye 100% Equity allocation (33% Domestic Equity + 67% International Equity) rakhein aur Bonds/Cash ko 0% rakhein. | entry: Systematic monthly / annual accumulation throughout working lifecycle. | exit: Retirement me 4% annual withdrawal rate based on portfolio value. | stop: None
+- [new/yes] High Dividend Yield stocks ke bajaye High Net Share Buyback Yield + High Profitability + Value Factor Tilt wale stocks/ETFs me long exposure lein. | entry: Filter stocks having high Net Share Buyback Yield, ROE/Operating Margin > market median, and P/E or P/B below market median. | exit: Rebalance out when share buyback program ends or valuation multiples cross top quartile. | stop: Annual factor portfolio rebalancing
+- [new/yes] Broad Market CAPE (Shiller PE) > 40 hone par binary market exit ya timing strategy execute mat karein. | entry: N/A (Maintain systematic long equity allocation) | exit: Do NOT exit index holdings purely based on CAPE > 40 signal. | stop: N/A
+- [twist/yes] Medium-term (5-30 year) portfolio allocation me Gold ko explicit inflation hedge ke roop me overweight/allocate mat karein. | entry: Avoid allocating to Gold purely on inflation-hedging rationale. | exit: N/A | stop: N/A
