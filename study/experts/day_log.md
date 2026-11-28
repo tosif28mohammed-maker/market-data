@@ -228,3 +228,10 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - Test r088 Gemini swing screen (EMA20>50+Supertrend+ADX+RSI55-70+12d>5%+vol): N47k target 30.9%, net -0.04 बनाम random uptrend +0.73 → बेकार.
 - Test r088 multi-tier trailing SL: fixed 5/10 से ख़राब → बेकार.
 - AI-CCEDA6 → blocked (index history नहीं), data_gaps में नया gap. Notebook r088 + r01 i138-i140.
+
+## 2026-11-28 18:11 (silent run)
+- Robot: collector 13:46 UTC — 74 sources, failed 2 (SEBI, BusinessLine), नए 98 (55 रखे); YouTube transcripts 0 (RequestBlocked 7) — cloud IP ब्लॉक, laptop/PC robot ही रास्ता.
+- पढ़ा (Claude): queue के 108 नए news (Nifty 4-हफ़्ते streak टूटी — crude/rupee, HSBC Nov rebound, Suzlon/KEC order, SEBI chief F&O "deepen" + pre-IPO exchange, RBI gold loan scrutiny, CRR norms आसान, BPCL refinery, Dalal St week ahead 26000-26300). 9 YouTube (Dhan, PR Sundar, Angel) transcript के इंतज़ार में 'new'.
+- Test r089 MOM-12-1 (28N-P12 research papers का सबसे मज़बूत): top-500 liquid, हर महीने top 30, cost सहित CAGR 41.4% बनाम 500-EW 23.8%, 67% महीने आगे, तीनों दौर आगे; maxDD -77% (EW<200DMA filter से -45%, CAGR 36%). MOM+52wH 35.4, 52wH अकेला 27.2, low-vol 22.7 (बेकार), random 18.8. पर panel में 0 delisted stock = पूरा survivorship bias → अभी analysis में; data_gaps G-SURV.
+- Test r089 ET-02 (5 दिन लगातार up >5%): 5d excess -0.08 (median -1.08) → बेकार.
+- Notebook r089 + r01 i141, i142.
