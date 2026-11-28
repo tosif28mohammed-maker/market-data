@@ -1,44 +1,20 @@
 # छँटी हुई खबरें — 2026-11-28 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
 
-कुल headlines 1136, छँटी 941, काम की (ताकत ≥3, fact, एक कहानी एक बार) 308, अफ़वाह/राय/clickbait 172
+कुल headlines 1136, छँटी 60, काम की (ताकत ≥3, fact, एक कहानी एक बार) 16, अफ़वाह/राय/clickbait 7
 
-- [5/negative] overall: Stock market today: Sensex tumbles nearly 1000 points, Nifty50 below 25,650 after 2-day rally - key reaso - The Times of India
-- [5/negative] overall: Sensex down 990 points, Nifty near 25600 - ChiniMandi
-- [5/negative] overall: Sensex falls 1120 pts intraday post 2-day rise: Consolidation here to stay? - Business Standard
-- [5/positive] Industrial Automation: Adisoft Technologies Hits 5% Upper Circuit After Bagging ₹12.56 Cr Domestic Industrial Automation Order - Trade Brains
-- [5/positive] Energy: Oil Prices Jump 6% as Iran Sets UAE Oil Port Ablaze, Strikes Vessels in Strait of Hormuz - EnergyNow.com
-- [5/negative] Tariff: US proposes up to 25% tariffs on Indian goods under Section 301: Check out the sectors and stocks impacted - CNBC TV18
-- [4/negative] institutional: Domestic institutional investors sell ₹55,570 crore in rally - Multibagg AI
-- [4/negative] rates: India swaps, treasury bills signal possibility of outsized RBI rate hike next week - Reuters
-- [4/negative] banking: RBI restores 90% daily CRR requirement for banks as liquidity tightens - Business Standard
-- [4/negative] banking: RBI restores minimum daily CRR maintenance requirement to 90% - The Financial Express
-- [4/positive] KMCH: KMC Speciality Hospitals Shares Q2 FY27 Presentation, PAT Up 50% - Multibagg AI
-- [4/negative] SIMBHALS: Simbhaoli Sugars SIMBHALS Q2 FY27 Results Under CIRP - Kalkine India
-- [4/positive] Forex: Banks Seek RBI FX Swaps After Record Inflows Into Indian Stocks - Bloomberg
-- [4/positive] COALINDIA: Centre Hits 44% Of FY27 PSU Dividend Target, Coal India Leads The Charge With ₹7,912 Crore Payout - Free Press Journal
-- [4/negative] TCS,INFY: शेयर बाजार में अचानक आई बड़ी गिरावट, सेंसेक्स-निफ्टी धड़ाम; TCS-Infosys समेत कई IT स्टॉक्स टूटे - India TV Hindi
-- [4/positive] BEL,SOLAR,HAL: Why Defence Stocks are Up Today: ₹3.7 Lakh Crore Project Pipeline Puts BEL, Solar Industries and HAL in Focus - Kotak Neo
-- [4/positive] BEML,SOLAR: Defence Stocks Rally: BEML Surges 17%, Data Patterns, Solar Industries Jump; What’s Driving the Gains? - NiftyTrader
-- [4/positive] Defence: Omnitech Engineering hits upper circuit on BrahMos Aerospace order; NIFTY India Defence index jumps 4% - Upstox
-- [4/positive] BEML,BDL,HAL: Defence shares skyrocket up to 17%; BEML, BDL, HAL lead gains - TradingView
-- [4/positive] BEML: BEML shares surge 17% to hit 52-week high amid rally in defence stocks; here’s what investors should know - Upstox
-- [4/positive] Defence: Defence stocks: ₹3.7 lk cr order pipeline, 20% capex boost–3 stocks Motilal Oswal prefers - The Financial Express
-- [4/positive] Defence: Defence Stocks Jump by Up to 17% in Today's Trading Session; Check the Reason Why - Trade Brains
-- [4/positive] HAL,MAZAGON,BEL,BEML,GRSE,UNIMECH,MIDHANI: HAL, Mazagon, BEL, BEML, GRSE, Unimech, Midhani: Defence stocks rise upto 15% today; check top picks - Business Today
-- [4/positive] HDFCBANK,SBIN,ICICIBANK: Banking stocks hit the accelerator! Nifty Bank index up 18% in 1 month; HDFC Bank, SBI, ICICI Bank- 9 best stocks to buy - Livemint
-- [4/negative] Metals/Commodities: Copper heads for worst monthly drop since 2015: Prices slide 16% to 11-month low - The Financial Express
-- [4/negative] pharma,auto,metals: Trump Tariffs on India: List of Products From Pharma, Auto and Metal Sectors That Could Be Exempt From Proposed 25% Duty - Kotak Neo
-- [4/positive] WAAREENRG: Top Gainers Today 27-Nov-2026: Waaree Renewable Soars 20% - Multibagg AI
-- [4/positive] WAAREENRG: Waaree Renewable Technologies shares surge up to 14% after winning 120 MWp EPC order - The Economic Times
-- [4/negative] ENERZAL: Enerzal Case: Delhi High Court Says 8-Month Interim Protection Does Not Cover Seized Stock - Live Law
-- [4/negative] BRITANNIA: Britannia, Nestle, ITC: FMCG stocks decline as SC orders separate warning labels for high sugar, salt, fat - Upstox
-- [4/negative] YESBANK: Yes Bank AT1 bond verdict: 60 lakh retail shareholders face ₹8,415-crore bill - The Hindu
-- [4/negative] Financial Services: Le Lavoir shares hit 5% lower circuit as SEBI issues interim order - Moneycontrol.com
-- [4/negative] Financial Services: Sebi bars Le Lavoir chairman, 13 others over suspected stock manipulation, fund diversion - India Today
-- [4/negative] COFFEEDAY: SEBI Appoints Forensic Auditor to Probe ₹3,535 Crore Coffee Day Fund Diversion - The420
-- [4/positive] BEML: BEML Shares Jump 17% to 52-Week High as FY27 Revenue Growth Guidance Raised Above 35% - Kotak Neo
-- [4/positive] PRECISION: Precision Engineering Stock Hits 5% Upper Circuit After Receiving Development Order from BrahMos Aerospace - Trade Brains
-- [4/positive] HUL,Astral,Grindwell: PL Capital High Conviction Stocks: HUL, Astral, Grindwell - Univest
-- [4/positive] Glenmark: Glenmark Pharma hits new high, up 5th straight day; gains 35% from Oct low - Business Standard
-- [4/positive] HEG: HEG Ltd shares list at 25% premium after graphite business demerger - Business Standard
-- [4/positive] HUL,Astral,Grindwell: Check Nifty target, Top Stocks to Buy: PL Capital adds HUL, Astral, Grindwell to high-conviction list | Full List - Livemint
+- [3/positive] : Sensex Soars Close to 400 Pts, Nifty Nears 26,600: 3 Reasons Why the Stock Market Is Up Today - Kotak Neo
+- [3/negative] : Black Friday Turns Red: Nifty Slips After a 15% Rally in Four Weeks. Is the Market Just Catching Its Breath? - NiftyTrader
+- [3/negative] : Sensex falls 1120 pts intraday post 2-day rise: Consolidation here to stay? - Business Standard
+- [3/positive] : Green start for Dalal Street? GIFT NIFTY futures hint positive open on Nov 27; key things that could move markets today - Upstox
+- [3/positive] ICICIBANK,LAURUSLAB: MCX, ICICI Bank, Laurus Labs: 8 stocks that hit record highs on November 26; here’s what charts show - Upstox
+- [3/positive] WIPRO,HZL: NIFTY trades above 25,850, SENSEX jumps over 370 pts; Wipro, HZL, Siemens Energy among buzzing stocks - Upstox
+- [3/negative] rates: India swaps, treasury bills signal possibility of outsized RBI rate hike next week - Reuters
+- [3/negative] rates: Nomura raises December RBI rate hike call to 50 bps, BoB sticks to 25 bps - Business Standard
+- [3/negative] rates: Nomura Breaks Ranks With Street, Projects 50 bps RBI Rate Hike In December - Outlook Business
+- [3/negative] rates: RBI restores 90% daily CRR requirement for banks as liquidity tightens - Business Standard
+- [3/negative] rates: Indian Bond Markets Signal Risk of a 50-Basis-Point RBI Rate Hike - Tekedia
+- [3/negative] rates: Nomura Now Sees India’s RBI Hiking by 50 Basis Points in December - Bloomberg.com
+- [3/negative] rates: Nomura Sees Bigger India Rate Hike in December After Food Prices Surge - Briefs Finance
+- [3/negative] rates: RBI may surprise markets with 50-bps rate hike in December as inflation risks mount: Nomura - The Economic Times
+- [3/negative] rates: RBI Rate Hike In December? Deutsche Bank Sees 50 Bps Move, Repo At 6.25% - NDTV Profit
+- [3/negative] rates: RBI Eyes December Rate Hike, Strong Growth & Sticky Inflation Put 50 Bps Move On Radar - Free Press Journal
