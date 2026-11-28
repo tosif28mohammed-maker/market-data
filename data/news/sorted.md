@@ -1,44 +1,44 @@
 # छँटी हुई खबरें — 2026-11-28 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
 
-कुल headlines 1136, छँटी 120, काम की (ताकत ≥3, fact, एक कहानी एक बार) 52, अफ़वाह/राय/clickbait 28
+कुल headlines 1136, छँटी 785, काम की (ताकत ≥3, fact, एक कहानी एक बार) 278, अफ़वाह/राय/clickbait 147
 
-- [5/negative] Overall: Stock market today: Sensex tumbles nearly 1000 points, Nifty50 below 25,650 after 2-day rally - key reaso - The Times of India
-- [5/negative] Overall: Sensex down 990 points, Nifty near 25600 - ChiniMandi
-- [5/negative] Overall: Sensex falls 1120 pts intraday post 2-day rise: Consolidation here to stay? - Business Standard
+- [5/negative] : Sensex falls 1120 pts intraday post 2-day rise: Consolidation here to stay? - Business Standard
+- [5/positive] Defence: Defence stocks: ₹3.7 lk cr order pipeline, 20% capex boost–3 stocks Motilal Oswal prefers - The Financial Express
+- [5/positive] BEML: BEML shares jump 17% to hit 52-week high amid rally in defence stocks - The Economic Times
+- [5/negative] Finance: Hawkish Fed poised to raise rates despite stock market turmoil - Financial Times
+- [5/negative] Finance: Fed likely to raise rates by 25 bps in December amid inflation concerns - KuCoin
+- [5/negative] Oil & Gas: Indian equities extend losses as Brent crude hits six-month high - DD News
+- [5/negative] Oil & Gas: Sensex, Nifty fall as Brent crude crosses USD 96 - Awaz The Voice
+- [5/positive] Oil & Gas: Oil Prices Settle More Than 1% Higher, Log Strongest Month Since March - EnergyNow.com
+- [5/positive] Oil & Gas: Brent Crude Oil Price Jumps After Attack on Iran’s South Pars Field - EnergyNow.com
+- [5/negative] Tariffs: Trump's new tariffs aim to prise global trade from China's grip - Reuters
+- [5/negative] Tariffs: US Tariffs on India are Driven by Concerns About Make In India, Chinese Imports - TheWire.in
+- [5/negative] Tariffs: U.S. Set to Raise Tariffs on China, EU and Others - WSJ
+- [5/negative] Tariffs: US announces new tariffs on host of countries including China - BBC
+- [5/negative] Trade: US proposes up to 25% tariffs on Indian goods under Section 301: Check out the sectors and stocks impacted - CNBC TV18
+- [5/negative] HDFCBANK.NS: SC orders HDFC, ICICI Bank, others to sanction prosecution in subvention fraud within a week - Rediff.com
+- [5/negative] HDFCBANK.NS: Builder-bank nexus: SC gives HDFC, ICICI Bank and other lenders one week to approve prosecution of officials - CNBC TV18 - LinkedIn
+- [4/negative] : Stock market today: Sensex tumbles nearly 1000 points, Nifty50 below 25,650 after 2-day rally - key reaso - The Times of India
+- [4/negative] : Sensex down 990 points, Nifty near 25600 - ChiniMandi
 - [4/negative] Institutional: Domestic institutional investors sell ₹55,570 crore in rally - Multibagg AI
-- [4/negative] rates: India swaps, treasury bills signal possibility of outsized RBI rate hike next week - Reuters
-- [4/negative] rates: Nomura raises December RBI rate hike call to 50 bps, BoB sticks to 25 bps - Business Standard
-- [4/negative] rates: Indian Bond Markets Signal Risk of a 50-Basis-Point RBI Rate Hike - Tekedia
-- [4/negative] Bonds/Commodity: Indian bonds tumble as Brent tops $95 per barrel, RBI flags food inflation risks - BusinessLine
+- [4/positive] ICICIBANK,LAURUSLAB: MCX, ICICI Bank, Laurus Labs: 8 stocks that hit record highs on November 26; here’s what charts show - Upstox
 - [4/mixed] AVROIND: Avro India H1 FY27 Revenue Rises 28.9% as PAT Falls 9.2% - Multibagg AI
-- [4/positive] IIFCL,UCOBANK: IIFCL, UCO Bank eye debut dollar debt before RBI window shuts, say bankers - Business Standard
-- [4/mixed] AVROIND: Avro India AVROIND Q2 H1 FY27 Results Investor Presentation - Kalkine India
-- [4/mixed] IHCL: IHCL Reports Q2 FY2027 Financial Results - https://safariindia.com/
-- [4/positive] ASAHIIND: Asahi India Glass Share Price: Rs 1,161 as Q2 Profit Jumps - Univest
-- [3/negative] IT: Sensex, Nifty Trade Lower as IT Drags; Metals Outperform - HDFC Sky
-- [3/negative] IT: Closing Bell, 27 November 2026: Sensex, Nifty Fall as IT Stocks Face Selling Pressure - Kotak Neo
-- [3/negative] Overall: Stock markets snap 2-day rally; Sensex, Nifty end in red amid profit booking - DD India
-- [3/positive] Overall: Indian Markets Gain As Global Investors Renew Interest, Nifty Nears 26,000 - BW Businessworld
-- [3/mixed] Overall: FIIs and DIIs raised stakes in 5 stocks; both hold ~24% each in one - FlipItMoney
-- [3/negative] IT: Sensex slips 300 pts, Nifty snaps 2-day rally as IT, FMCG stocks fall; mid and smallcaps buck trend - The Economic Times
-- [3/positive] multiple: MCX, ICICI Bank, Laurus Labs: 8 stocks that hit record highs on November 26; here’s what charts show - Upstox
-- [3/positive] multiple: NIFTY trades above 25,850, SENSEX jumps over 370 pts; Wipro, HZL, Siemens Energy among buzzing stocks - Upstox
-- [3/negative] inflation: Food inflation pressures persist in November ahead of RBI monetary policy meeting, Bulletin shows - bfsi.economictimes.indiatimes.com
-- [3/negative] rates: RBI restores 90% daily CRR requirement for banks as liquidity tightens - Business Standard
-- [3/negative] rates: RBI restores minimum daily CRR maintenance requirement to 90% - The Financial Express
-- [3/positive] Macro: India’s economy likely to grow 7.3% in Q2 FY27: Finance Ministry - DD News
-- [3/mixed] GDP/Inflation: India's resilient GDP growth story rubs up against sticky inflation - Nikkei Asia
-- [3/positive] GDP: ADB raises India’s GDP growth forecast to 7pc on stronger-than-expected Q1 growth - DD News
-- [3/mixed] GDP/Policy: GDP growth likely to ease to 7.6% in Q2; most economists expect policy rate at 6% by March 2027 - Moneycontrol.com
-- [3/negative] Currency: Indian Rupee: RBI tightening bias into inflation risks – DBS - FXStreet
-- [3/negative] Inflation: Inflation more generalised, more categories seeing price hikes: RBI paper - Business Standard
-- [3/negative] Rates: 50 bps rate hike still possible in Dec amid stronger growth, higher inflation: Report - Telangana Today
-- [3/negative] Inflation: Retail Inflation Hits 6.09%, Food Prices Squeeze Budgets - India Business Trade
-- [3/negative] GDP: India's GDP growth likely slowed to 7.6% in Q2FY27, India Ratings projects - The Economic Times
-- [3/positive] Debt: India’s debt-to-GDP ratio set to fall to 75.1% by 2031, defying global trend: EY - Firstpost
-- [3/negative] Regulation: SEBI MTF Funding Requires 50% Cash Collateral From July 2026 - Multibagg AI
-- [3/negative] MITSHI: Mitshi India cancels Q2FY27 results board meeting citing delay - scanx.trade
-- [3/positive] ABDL: Allied Blenders and Distillers Q2 FY27 Results Revenue Rises 15.8% to ₹1,152 Crore as Quarterly Sales Cross 10 Million Cases - Aabkari Times
-- [3/positive] Index: Live: US market recovers | Asian Markets in green | Gift Nifty indicates positive start | Opening Bell - Moneycontrol.com
-- [3/positive] KMC: KMC Speciality Hospitals Shares Q2 FY27 Presentation, PAT Up 50% - Multibagg AI
-- [3/negative] Currency: Indian rupee falls 55 paise against US dollar - News On AIR
+- [4/positive] KMC: KMC Speciality Hospitals Shares Q2 FY27 Presentation, PAT Up 50% - Multibagg AI
+- [4/negative] SIMBHALS: Simbhaoli Sugars SIMBHALS Q2 FY27 Results Under CIRP - Kalkine India
+- [4/positive] FX: Indian central bank lets rupee rise to break one-way bets on depreciation - Reuters
+- [4/positive] FX: Banks Seek RBI FX Swaps After Record Inflows Into Indian Stocks - Bloomberg
+- [4/positive] COALINDIA: Centre Hits 44% Of FY27 PSU Dividend Target, Coal India Leads The Charge With ₹7,912 Crore Payout - Free Press Journal
+- [4/positive] trade: India-US trade deal is nearing completion, minister says - Reuters
+- [4/positive] trade: India-US trade pact nears finish as pathway takes shape: Piyush Goyal - Business Standard
+- [4/negative] TCS,INFY: शेयर बाजार में अचानक आई बड़ी गिरावट, सेंसेक्स-निफ्टी धड़ाम; TCS-Infosys समेत कई IT स्टॉक्स टूटे - India TV Hindi
+- [4/positive] metals: AI data-center boom drives 44.8 percent surge in critical minerals prices since 2022 - BMI - TNGlobal
+- [4/negative] Commodities: Turkish central bank suspends its purchases of domestically produced gold, bankers say - Mining.com
+- [4/negative] Commodities: Gold Falls Below $3,500 Mark as Russia Offloads 72 Tons Over Ten Straight Months, Becoming Biggest Selling Pressure - BigGo Finance
+- [4/positive] Index: JPMorgan Sees Nifty at 29,000 by December 2027, Cites Foreign Buying and Earnings Recovery - Kotak Neo
+- [4/positive] BEL, SOLAR, HAL: Why Defence Stocks are Up Today: ₹3.7 Lakh Crore Project Pipeline Puts BEL, Solar Industries and HAL in Focus - Kotak Neo
+- [4/positive] Defence: Omnitech Engineering hits upper circuit on BrahMos Aerospace order; NIFTY India Defence index jumps 4% - Upstox
+- [4/positive] BEML, BDL, HAL: Defence shares skyrocket up to 17%; BEML, BDL, HAL lead gains - TradingView
+- [4/positive] BEML,BEL,HAL,CSY,BDL: BEML, BEL, HAL, Cochin Shipyard, Bharat Dynamics shares: Defence stocks rise up to 14%; here's why | Top 5 stocks to buy - Livemint
+- [4/positive] Defence: Multibagger defence stock jumps 5% after securing development order from BrahMos Aerospace. Do you own it? - The Economic Times
+- [4/positive] Defence: Defence Stocks Jump by Up to 17% in Today's Trading Session; Check the Reason Why - Trade Brains
+- [4/positive] Market: Indian Stocks Rally as Sensex Jumps 773 Points, Nifty Closes Above 25,250 - INDIA New England News
