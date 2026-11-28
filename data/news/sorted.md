@@ -1,21 +1,44 @@
 # छँटी हुई खबरें — 2026-11-28 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
 
-कुल headlines 1136, छँटी 42, काम की (ताकत ≥3, fact, एक कहानी एक बार) 17, अफ़वाह/राय/clickbait 7
+कुल headlines 1136, छँटी 120, काम की (ताकत ≥3, fact, एक कहानी एक बार) 52, अफ़वाह/राय/clickbait 28
 
-- [4/negative] overall: Stock market today: Sensex tumbles nearly 1000 points, Nifty50 below 25,650 after 2-day rally - key reaso - The Times of India
-- [4/negative] overall: Sensex down 990 points, Nifty near 25600 - ChiniMandi
-- [4/negative] overall: Sensex falls 1120 pts intraday post 2-day rise: Consolidation here to stay? - Business Standard
-- [4/positive] ICICIBANK,LARUSLABS: MCX, ICICI Bank, Laurus Labs: 8 stocks that hit record highs on November 26; here’s what charts show - Upstox
-- [4/positive] WIPRO,HZL: NIFTY trades above 25,850, SENSEX jumps over 370 pts; Wipro, HZL, Siemens Energy among buzzing stocks - Upstox
-- [4/negative] Monetary Policy: RBI MPC December 2026: 25 bps repo rate hike emerges as base case, what it means for borrowers - SME Futures
-- [4/negative] Monetary Policy: India swaps, treasury bills signal possibility of outsized RBI rate hike next week - Reuters
+- [5/negative] Overall: Stock market today: Sensex tumbles nearly 1000 points, Nifty50 below 25,650 after 2-day rally - key reaso - The Times of India
+- [5/negative] Overall: Sensex down 990 points, Nifty near 25600 - ChiniMandi
+- [5/negative] Overall: Sensex falls 1120 pts intraday post 2-day rise: Consolidation here to stay? - Business Standard
+- [4/negative] Institutional: Domestic institutional investors sell ₹55,570 crore in rally - Multibagg AI
+- [4/negative] rates: India swaps, treasury bills signal possibility of outsized RBI rate hike next week - Reuters
+- [4/negative] rates: Nomura raises December RBI rate hike call to 50 bps, BoB sticks to 25 bps - Business Standard
+- [4/negative] rates: Indian Bond Markets Signal Risk of a 50-Basis-Point RBI Rate Hike - Tekedia
+- [4/negative] Bonds/Commodity: Indian bonds tumble as Brent tops $95 per barrel, RBI flags food inflation risks - BusinessLine
+- [4/mixed] AVROIND: Avro India H1 FY27 Revenue Rises 28.9% as PAT Falls 9.2% - Multibagg AI
+- [4/positive] IIFCL,UCOBANK: IIFCL, UCO Bank eye debut dollar debt before RBI window shuts, say bankers - Business Standard
+- [4/mixed] AVROIND: Avro India AVROIND Q2 H1 FY27 Results Investor Presentation - Kalkine India
+- [4/mixed] IHCL: IHCL Reports Q2 FY2027 Financial Results - https://safariindia.com/
+- [4/positive] ASAHIIND: Asahi India Glass Share Price: Rs 1,161 as Q2 Profit Jumps - Univest
+- [3/negative] IT: Sensex, Nifty Trade Lower as IT Drags; Metals Outperform - HDFC Sky
 - [3/negative] IT: Closing Bell, 27 November 2026: Sensex, Nifty Fall as IT Stocks Face Selling Pressure - Kotak Neo
-- [3/negative] overall: Stock markets snap 2-day rally; Sensex, Nifty end in red amid profit booking - DD India
-- [3/negative] energy: Sensex, Nifty open lower as Brent crude surges above $96; Geopolitical tensions weigh on market sentiment - ChiniMandi
-- [3/negative] institutional: Domestic institutional investors sell ₹55,570 crore in rally - Multibagg AI
-- [3/positive] overall: Indian Markets Gain As Global Investors Renew Interest, Nifty Nears 26,000 - BW Businessworld
-- [3/mixed] overall: FIIs and DIIs raised stakes in 5 stocks; both hold ~24% each in one - FlipItMoney
-- [3/negative] IT,FMCG: Sensex slips 300 pts, Nifty snaps 2-day rally as IT, FMCG stocks fall; mid and smallcaps buck trend - The Economic Times
-- [3/positive] Equities: NIFTY50 at 29,000 by end-2027? JPMorgan outlines growth drivers that could lift Indian equities - Upstox
-- [3/positive] Precious Metals: Trade Setup for Today: Precious Metals Surge and FII Buying Drive Positive Sentiment Ahead of Bell as of November 27, 2026 - scanx.trade
-- [3/positive] Commodity,Rupee: Pre-Market Update: GIFT Nifty Signals Positive Start; Crude Oil, Rupee in Focus - Dalal Street Investment Journal
+- [3/negative] Overall: Stock markets snap 2-day rally; Sensex, Nifty end in red amid profit booking - DD India
+- [3/positive] Overall: Indian Markets Gain As Global Investors Renew Interest, Nifty Nears 26,000 - BW Businessworld
+- [3/mixed] Overall: FIIs and DIIs raised stakes in 5 stocks; both hold ~24% each in one - FlipItMoney
+- [3/negative] IT: Sensex slips 300 pts, Nifty snaps 2-day rally as IT, FMCG stocks fall; mid and smallcaps buck trend - The Economic Times
+- [3/positive] multiple: MCX, ICICI Bank, Laurus Labs: 8 stocks that hit record highs on November 26; here’s what charts show - Upstox
+- [3/positive] multiple: NIFTY trades above 25,850, SENSEX jumps over 370 pts; Wipro, HZL, Siemens Energy among buzzing stocks - Upstox
+- [3/negative] inflation: Food inflation pressures persist in November ahead of RBI monetary policy meeting, Bulletin shows - bfsi.economictimes.indiatimes.com
+- [3/negative] rates: RBI restores 90% daily CRR requirement for banks as liquidity tightens - Business Standard
+- [3/negative] rates: RBI restores minimum daily CRR maintenance requirement to 90% - The Financial Express
+- [3/positive] Macro: India’s economy likely to grow 7.3% in Q2 FY27: Finance Ministry - DD News
+- [3/mixed] GDP/Inflation: India's resilient GDP growth story rubs up against sticky inflation - Nikkei Asia
+- [3/positive] GDP: ADB raises India’s GDP growth forecast to 7pc on stronger-than-expected Q1 growth - DD News
+- [3/mixed] GDP/Policy: GDP growth likely to ease to 7.6% in Q2; most economists expect policy rate at 6% by March 2027 - Moneycontrol.com
+- [3/negative] Currency: Indian Rupee: RBI tightening bias into inflation risks – DBS - FXStreet
+- [3/negative] Inflation: Inflation more generalised, more categories seeing price hikes: RBI paper - Business Standard
+- [3/negative] Rates: 50 bps rate hike still possible in Dec amid stronger growth, higher inflation: Report - Telangana Today
+- [3/negative] Inflation: Retail Inflation Hits 6.09%, Food Prices Squeeze Budgets - India Business Trade
+- [3/negative] GDP: India's GDP growth likely slowed to 7.6% in Q2FY27, India Ratings projects - The Economic Times
+- [3/positive] Debt: India’s debt-to-GDP ratio set to fall to 75.1% by 2031, defying global trend: EY - Firstpost
+- [3/negative] Regulation: SEBI MTF Funding Requires 50% Cash Collateral From July 2026 - Multibagg AI
+- [3/negative] MITSHI: Mitshi India cancels Q2FY27 results board meeting citing delay - scanx.trade
+- [3/positive] ABDL: Allied Blenders and Distillers Q2 FY27 Results Revenue Rises 15.8% to ₹1,152 Crore as Quarterly Sales Cross 10 Million Cases - Aabkari Times
+- [3/positive] Index: Live: US market recovers | Asian Markets in green | Gift Nifty indicates positive start | Opening Bell - Moneycontrol.com
+- [3/positive] KMC: KMC Speciality Hospitals Shares Q2 FY27 Presentation, PAT Up 50% - Multibagg AI
+- [3/negative] Currency: Indian rupee falls 55 paise against US dollar - News On AIR

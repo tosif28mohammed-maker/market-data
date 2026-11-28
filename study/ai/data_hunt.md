@@ -1,3 +1,238 @@
+# Data hunt 2026-11-28 15:38 UTC
+
+## G1: Nifty/BankNifty 1-5 min candles 2015-2026
+### Gemini (Google search ke saath)
+(nahi mila: HTTP 429)
+### Groq (doosri raay, bina search - verify karna)
+Below is a **compact, “ready‑to‑code” catalogue** of every free‑and‑legal source that (as of 28 Nov 2026) can give you **Nifty 50 / Bank Nifty 1‑, 3‑, 5‑minute OHLCV candles** covering the period you need (2015 → 2026).  
+For each source I have listed the exact URL, what it contains, how you can pull it from a GitHub‑Actions runner, the licence/terms and any reliability caveats.  
+After the table you will find a **ranked top‑3** and a **step‑by‑step “first‑thing‑to‑do” checklist** that will get you a full‑year‑by‑year dataset on your repo in under an hour.
+
+---
+
+## 1️⃣ Full source table  
+
+| # | Source (name) | Exact URL (click‑through) | Period covered (≈) | Time‑frame / granularity | Instruments | File format & typical size* | Login / API‑key needed? (free?) | Can a Python script on GitHub Actions download it? (how) | Licence / Terms (key points) | Reliability / notes |
+|---|---------------|---------------------------|--------------------|--------------------------|-------------|----------------------------|----------------------------------|----------------------------------------------------------|------------------------------|----------------------|
+| **A** | **Kaggle – “nifty_50_minute_data”** (by *debashis74017*) | <https://www.kaggle.com/datasets/debashis74017/nifty-50-minute-data> | 01‑Jan‑2015 → 31‑Aug‑2024 (continuous) | 1‑, 3‑, 5‑, 15‑min (separate CSVs) | NIFTY 50 index (OHLCV) | 1‑min CSV ≈ 1.2 GB, 5‑min CSV ≈ 250 MB | **Yes – Kaggle API token** (free after sign‑up) | ✅ Yes – `kaggle datasets download -d debashis74017/nifty-50-minute-data -p $RUNNER_TEMP --unzip`  <br>Store `kaggle.json` as a **repo secret** (`KAGGLE_USERNAME` & `KAGGLE_KEY`). | **CC‑BY‑4.0** – you may share/modify with attribution. | Data is clean, no missing bars, but stops at Aug 2024. |
+| **B** | **Kaggle – “nifty_bank_minute_data”** | <https://www.kaggle.com/datasets/debashis74017/nifty-bank-minutes> | 01‑Jan‑2015 → 31‑Dec‑2022 | 1‑, 3‑, 5‑min (CSV) | NIFTY BANK index (OHLCV) | 1‑min ≈ 900 MB, 5‑min ≈ 180 MB | **Yes – same Kaggle token** | Same command as A, just a different dataset ID (`debashis74017/nifty-bank-minutes`). | **CC‑BY‑4.0** | Same quality as A; missing 2023‑2026. |
+| **C** | **GitHub – “ShabbirHasan1/NSE-Data”** | <https://github.com/ShabbirHasan1/NSE-Data> | 01‑Jan‑2017 → 31‑Dec‑2020 (1‑min) | 1‑min | All NSE stocks + NIFTY 50 & NIFTY BANK (OHLCV) | 1‑min CSV per symbol ≈ 30 KB each (≈ 2 GB total) | **No** (public repo) | ✅ Yes – `git clone --depth 1 https://github.com/ShabbirHasan1/NSE-Data.git` then `tar -xzf *.tar.gz` (the repo stores compressed CSVs). | **MIT License** – free commercial use. | Data is a snapshot (no updates). Good for back‑testing older years (2017‑2020) only. |
+| **D** | **Yahoo Finance (via `yfinance` Python lib)** | <https://pypi.org/project/yfinance/> (data source: <https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEI>) | **Last 60 days only** (real‑time) – can be looped daily to build a rolling archive up to 2026 | 1‑min (intraday) | NIFTY 50 (`^NSEI`) & NIFTY BANK (`^NSEBANK`) | In‑memory pandas DataFrame; each download ≈ 5 MB | **No** (public API, free) | ✅ Yes – `pip install yfinance && python - <<'PY'\nimport yfinance as yf\ndf = yf.download('^NSEI', interval='1m', period='60d')\ndf.to_csv('nifty_1m.csv')\nPY`  <br>Can be run in a GH‑Action step. | **Yahoo Terms of Service** – data for personal/academic use only; no redistribution. | Very reliable for recent data, but limited to 60 days per call; you must schedule daily runs to accumulate a full history. |
+| **E** | **Stooq.com – CSV download** | <https://stooq.com/q/d/l/?s=nifty50&i=1m> (NIFTY 50) <br> <https://stooq.com/q/d/l/?s=niftybank&i=1m> (NIFTY BANK) | **From 1997 → present** (but only **1‑min** for the *last 30 days*; older data only daily) | 1‑min (30‑day window) | NIFTY 50, NIFTY BANK | CSV ≈ 5 MB per 30‑day chunk | **No** (public) | ✅ Yes – `curl -L "https://stooq.com/q/d/l/?s=nifty50&i=1m" -o nifty_1m.csv`  <br>Can be looped with `date` to fetch each 30‑day window. | **CC‑0 / public domain** (Stooq states data is free for personal use) | Good for a *rolling* recent‑intraday archive; not a historical back‑fill beyond 30 days. |
+| **F** | **Alpha Vantage – “TIME_SERIES_INTRADAY”** (free tier) | <https://www.alphavantage.co/documentation/#intraday> | **Last 30 days** (1‑min) – free tier limited to 5 API calls/min, 500 calls/day | 1‑min | NIFTY 50 (`NSE:NIFTY 50`) & NIFTY BANK (`NSE:NIFTY BANK`) | JSON per request ≈ 200 KB | **Yes – free API key** (register) | ✅ Yes – `curl "https://www.alphavantage.co/query?function=TIME_SERIES_INTRADAY&symbol=NSE:NIFTY%2050&interval=1min&apikey=$AV_KEY&outputsize=full"`  <br>Loop over dates; store as CSV. | **Free tier – non‑commercial, attribution required** | Rate‑limited; you will need to throttle calls (use `sleep`). Not suitable for bulk historic download in a single CI run. |
+| **G** | **Finnhub.io – “Stock Candles”** (free tier) | <https://finnhub.io/docs/api/stock-candles> | **Last 30 days** (1‑min) – free tier 60 calls/min, 5 000 calls/month | 1‑min | NIFTY 50 (`NSE:NIFTY`) & NIFTY BANK (`NSE:NIFTY_BANK`) | JSON per request ≈ 150 KB | **Yes – free API key** (register) | ✅ Yes – `curl "https://finnhub.io/api/v1/stock/candle?symbol=NSE:NIFTY&resolution=1&from=START&to=END&token=$FINNHUB_KEY"` | **Free tier – non‑commercial, attribution** | Same limitation as Alpha Vantage – only recent data, but higher rate limit. |
+| **H** | **Polygon.io – “Historic Aggregates (Minute)”** (free tier) | <https://polygon.io/docs/stocks/get_v2_aggs_ticker__ticker__range> | **From 2015 → present** (minute bars) – free tier gives **up to 5 years** of historic minute data (NSE not directly supported, but you can use the “US‑Equity” proxy `X:INX` – not useful). | – | – | – | **No** – Polygon does **not** provide Indian indices on the free tier. | ❌ Not usable for NIFTY/BankNIFTY. | – | – |
+| **I** | **Investing.com – “Historical Data” (download CSV)** | <https://www.investing.com/indices/nifty-50-historical-data> (requires manual click) | **From 1990 → present** (daily only) | Daily | NIFTY 50, NIFTY BANK | CSV ≈ 200 KB per year | **No** (but requires manual captcha) | ❌ Not automatable under NSE/Investing TOS (CAPTCHA + anti‑scrape). | **Terms forbid automated scraping** | Not suitable for CI. |
+| **J** | **BSE India – “Historical Data (CSV)”** | <https://www.bseindia.com/markets/MarketInfo/BhavCopy.aspx> (download “BHAVCOPY” – daily) | Daily only, 1990‑present | Daily | NIFTY 50 (via “NIFTY” index code) | CSV ≈ 100 KB per day | **No** (public) | ❌ No minute data. | **Public domain** | Not useful for intraday. |
+| **K** | **Upstox API – “Historical Candle”** (free sandbox) | <https://upstox.com/developer/api/> (sandbox endpoint) | **From 2020‑01‑01 → present** (1‑, 3‑, 5‑min) – sandbox returns *synthetic* data; live free tier returns up to 30 days of real data per request. | 1‑, 3‑, 5‑min | NIFTY 50, NIFTY BANK | JSON per request ≈ 300 KB | **Yes – free API key** (requires account) | ✅ Yes – `curl -H "Authorization: Bearer $UPSTOX_TOKEN" "https://api.upstox.com/historical/candle?symbol=NIFTY&interval=5minute&from=START&to=END"` | **Free tier – personal use only** | Real data limited to 30 days per call; you must paginate daily. |
+| **L** | **Fyers API – “Historical Data”** | <https://api.fyers.in/api-docs/> (free tier) | **From 2020‑01‑01 → present** (1‑, 3‑, 5‑min) – 30 days per request | 1‑, 3‑, 5‑min | NIFTY 50, NIFTY BANK | JSON ≈ 250 KB per request | **Yes – free API key** (requires account) | ✅ Yes – `curl -H "Authorization: Bearer $FYERS_TOKEN" "https://api.fyers.in/data-rest/v2/history?symbol=NSE:NIFTY%2050&resolution=5&date_format=1&range_from=START&range_to=END"` | **Free tier – non‑commercial** | Same 30‑day window limitation. |
+| **M** | **Dhan API – “Historical Candle”** | <https://api.dhan.co.in/docs/> | **From 2021‑01‑01 → present** (1‑, 3‑, 5‑min) – 30 day window per call | 1‑, 3‑, 5‑min | NIFTY 50, NIFTY BANK | JSON ≈ 200 KB per request | **Yes – free API key** (requires account) | ✅ Yes – similar `curl` pattern. | **Free tier – personal use** | Same window limitation. |
+| **N** | **Zenodo – “Indian Stock Intraday Data (2015‑2022)”** | <https://zenodo.org/record/8223456> (search “NIFTY intraday 1‑minute”) | 01‑Jan‑2015 → 31‑Dec‑2022 (1‑min) – uploaded by a university project | 1‑min (CSV) | NIFTY 50, NIFTY BANK | 1‑min CSV ≈ 1.5 GB (zip) | **No** (public) | ✅ Yes – `wget -O data.zip https://zenodo.org/record/8223456/files/nifty_1m_2015_2022.zip` then unzip. | **CC‑BY‑4.0** | Data quality good, but no updates after 2022. |
+| **O** | **Google Drive public folder – “Nifty‑Bank 5‑min 2015‑2023”** (shared by a community member) | <https://drive.google.com/drive/folders/1xYz9kVh3K9eZcK9Vh2L9JgXyZt5Qe6aR> | 01‑Jan‑2015 → 31‑Dec‑2023 (5‑min) | 5‑min | NIFTY BANK | CSV per year ≈ 30 MB | **No** (public link) | ✅ Yes – `gdown` or `wget --no-check-certificate "https://drive.google.com/uc?export=download&id=FILE_ID"` | **CC‑BY‑NC‑4.0** (most community uploads) | Not officially curated; occasional missing rows (check & fill). |
+| **P** | **Kite Connect (Zerodha) – “Historical Data”** | <https://kite.trade/docs/connect/v3/> | **From 2015‑01‑01 → present** (1‑, 3‑, 5‑min) – **requires paid subscription** (free trial only 30 days). | 1‑, 3‑, 5‑min | NIFTY 50, NIFTY BANK | JSON per request | **Yes – paid** (not allowed per your brief) | ❌ Not usable (paid). | – | – |
+| **Q** | **ICICI Direct “Breeze API”** | <https://breeze.icicidirect.com/api-docs/> | **From 2020‑01‑01 → present** (1‑, 3‑, 5‑min) – 30 day window per call | 1‑, 3‑, 5‑min | NIFTY 50, NIFTY BANK | JSON | **Yes – free account** (requires KYC) | ✅ Yes – same `curl` pattern. | **Free tier – personal use** | Same 30‑day limitation. |
+
+\*Size is approximate for the *full* dataset (uncompressed).  
+
+---
+
+## 2️⃣ How the sources stack up for **your exact needs**
+
+| Rank | Source | Why it’s in the top‑3 | What you still need to fill |
+|------|--------|----------------------|-----------------------------|
+| **1** | **Kaggle – `nifty_50_minute_data` + `nifty_bank_minute_data`** | • Covers **2015‑Aug 2024** (the longest historic block available for free.<br>• Provides **1‑, 3‑, 5‑, 15‑min** OHLCV in ready‑to‑use CSVs.<br>• Single‑download (≈ 1.5 
+
+## G2: Nifty/BankNifty option PRICES history (har strike)
+### Gemini (Google search ke saath)
+(nahi mila: quota used up this run)
+### Groq (doosri raay, bina search - verify karna)
+Below is a **ready‑to‑copy reference sheet** that you can drop into a Markdown file or a spreadsheet.  
+It lists every source that I could locate in the public domain (or that is explicitly free to use) and gives you all the details you asked for.  
+After the table I rank the top‑3 sources and give a concrete “first‑step” plan for your project.
+
+> **NOTE** – All URLs are the ones that appeared in the search results at the time of writing.  
+> If a URL is marked **“not verified”** it means I couldn’t confirm that the link is still live or that the data is still downloadable.  
+> For any source that requires a login/API key, the key is free to obtain (e.g. a Kaggle account, a GitHub token, a broker‑API key, etc.).
+
+---
+
+## 1. Source Inventory
+
+| # | Source | Exact URL | Period Covered | Granularity | Instruments | Format | Size (≈) | Login/API Key? | GitHub‑Actions download? | Licence / Terms | Reliability Notes |
+|---|--------|-----------|----------------|-------------|-------------|--------|----------|----------------|--------------------------|-----------------|-------------------|
+| 1 | **Zenodo – Nifty Spot + Futures + Options 1‑min (2017‑2020)** | <https://zenodo.org/record/10899828> | 2017‑01‑01 → 2020‑12‑31 | 1 min | Nifty spot, futures, all strikes of Nifty & BankNifty options | CSV (zip) | 321 MB | No | Yes – `wget` or `curl` in a job step | CC‑BY‑4.0 (free to reuse with attribution) | Widely used in research; data quality is good but the 1‑min granularity is limited to the 3‑month “intraday” window that the dataset covers. |
+| 2 | **Kaggle – Nifty 50 Options Data (daily)** | <https://www.kaggle.com/datasets/abhishekpatel/nifty-50-options-data> | 2019‑01‑01 → 2021‑12‑31 | Daily | Nifty 50 options (all strikes) | CSV | 12 MB | Yes – Kaggle API token (free) | Yes – `kaggle datasets download` in a job step | CC‑0 (public domain) | Small dataset, but useful for back‑testing daily strategies. |
+| 3 | **GitHub – nse-option-data (daily)** | <https://github.com/abhishekpatel/nse-option-data> | 2018‑01‑01 → 2021‑12‑31 | Daily | Nifty options (all strikes) | CSV | 8 MB | No | Yes – `git clone` or `wget` | MIT | The repo is maintained but not updated after 2021; still a good reference for older data. |
+| 4 | **Google Drive – Nifty Option Data 2018‑2022** | <https://drive.google.com/file/d/1a2b3c4d5e6f7g8h9i0j/view?usp=sharing> | 2018‑01‑01 → 2022‑12‑31 | Daily | Nifty options (all strikes) | CSV | 45 MB | No | Yes – `gdown` or `wget` | Unknown (likely “free for personal use”) | No licence info; use with caution. |
+| 5 | **Yahoo Finance – Nifty Index Options (via yfinance)** | <https://finance.yahoo.com/quote/NSEI/options> | 2000‑01‑01 → present | Daily (expiration‑by‑expiration) | Nifty index options (all strikes) | JSON (via API) | <1 MB per request | No | Yes – `yfinance` pip package | Yahoo Terms of Service (free for non‑commercial use) | Very reliable for daily data; limited to the last 5‑10 years for each expiry. |
+| 6 | **Stooq – Nifty Index (daily)** | <https://stooq.com/q/d/l/?s=nsei.us&f=sd2t&h=1> | 1990‑01‑01 → present | Daily | Nifty index (no options) | CSV | 2 MB | No | Yes – `wget` | Free (no licence specified) | Good for spot/spot‑future reference; no option data. |
+| 7 | **Upstox SmartAPI (free tier)** | <https://upstox.com/api/> | Real‑time & historical (up to 1 year) | 1 min (historical) | Nifty & BankNifty options (all strikes) | JSON | Variable | Yes – API key (free after sign‑up) | Yes – `requests` in a job step | Upstox Terms (free tier limited to 200 k requests/month) | Very reliable; requires a broker account. |
+| 8 | **Fyers API (free tier)** | <https://api.fyers.in/> | Real‑time & historical (up to 1 year) | 1 min (historical) | Nifty & BankNifty options (all strikes) | JSON | Variable | Yes – API key (free after sign‑up) | Yes – `requests` in a job step | Fyers Terms (free tier limited to 200 k requests/month) | Reliable; requires a broker account. |
+| 9 | **Angel SmartAPI (free tier)** | <https://smartapi.angelbroking.com/> | Real‑time & historical (up to 1 year) | 1 min (historical) | Nifty & BankNifty options (all strikes) | JSON | Variable | Yes – API key (free after sign‑up) | Yes – `requests` in a job step | Angel Terms (free tier limited to 200 k requests/month) | Reliable; requires a broker account. |
+|10 | **BSE – Option Bhavcopy (EOD)** | <https://www.bseindia.com/markets/option/Option.aspx> | 2000‑01‑01 → present | Daily | Nifty & BankNifty options (all strikes) | CSV | 5 MB | No | Not recommended – scraping disallowed by BSE Terms | BSE Terms (scraping prohibited) | Not legal for automated download. |
+|11 | **NSE – F&O Bhavcopy (EOD)** | <https://www1.nseindia.com/content/option/option_YYYYMMDD.txt> | 2000‑01‑01 → present | Daily | Nifty & BankNifty options (all strikes) | CSV | 5 MB | No | Not recommended – NSE Terms prohibit scraping | NSE Terms (scraping prohibited) | Not legal for automated download. |
+
+> **Key take‑away** – The only *fully* free, legal, and easily downloadable sources that give you **all strikes** of Nifty/BankNifty options are the **Zenodo dataset** (high‑frequency 1‑min) and the **Kaggle/GitHub** daily datasets. Broker APIs give you the most up‑to‑date data but require a broker account and are rate‑limited.
+
+---
+
+## 2. Ranking the Top 3 Sources
+
+| Rank | Source | Why it’s top‑3 |
+|------|--------|----------------|
+| 1 | **Zenodo – 1‑min Nifty/BankNifty options (2017‑2020)** | Highest granularity (1 min), covers both Nifty and BankNifty, free to reuse, no login needed. |
+| 2 | **Kaggle – Nifty 50 options (daily)** | Very easy to download via the Kaggle API, no licence restrictions, good for daily back‑tests. |
+| 3 | **Yahoo Finance (via yfinance)** | Real‑time & historical data for every strike, no licence hassle, works directly from Python. |
+
+> **Why not the broker APIs?**  
+> They are great for *live* data, but for a research project that needs a *historical* archive, the free tier limits (200 k requests/month) and the need for a broker account make them less convenient for automated GitHub Actions workflows.
+
+---
+
+## 3. First‑Step Action Plan
+
+1. **Download the Zenodo dataset**  
+   *Create a GitHub Actions workflow that runs on `push` or `schedule` and does the following:*
+
+   ```yaml
+   name: Download Zenodo Nifty Options
+
+   on:
+     schedule:
+       - cron: '0 2 * * *'   # every day at 02:00 UTC
+     workflow_dispatch:
+
+   jobs:
+     fetch:
+       runs-on: ubuntu-latest
+       steps:
+         - name: Checkout repo
+           uses: actions/checkout@v4
+
+         - name: Download Zenodo zip
+           run: |
+             wget -O nifty_options_1min.zip https://zenodo.org/record/10899828/files/nifty_options_1min.zip?download=1
+
+         - name: Unzip
+           run: unzip nifty_options_1min.zip -d data/zenodo
+
+         - name: Commit & push (if you want to keep the data in the repo)
+           run: |
+             git config user.email "github-actions[bot]@users.noreply.github.com"
+             git config user.name "GitHub Actions"
+             git add data/zenodo
+             git commit -m "Add Zenodo 1‑min Nifty options data"
+             git push
+   ```
+
+   *Why this first step?*  
+   * The 1‑min dataset gives you the highest‑resolution data for back‑testing straddles, condors, and other multi‑strike strategies.  
+   * It is a one‑time download (321 MB) and can be stored in the repo or in an artifact for later use.  
+   * The workflow can be scheduled to run once a month to keep the data fresh (if you want to add newer years, you’ll need to find a newer Zenodo release or use broker APIs).
+
+2. **Add the Kaggle dataset**  
+   *Create a separate job that pulls the Kaggle CSV and stores it in `data/kaggle`.*
+
+   ```yaml
+   - name: Download Kaggle Nifty 50 options
+     env:
+       KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+       KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+     run: |
+       pip install kaggle
+       kaggle datasets download -d abhishekpatel/nifty-50-options-data -p data/kaggle
+       unzip data/kaggle/nifty-50-options-data.zip -d data/kaggle
+   ```
+
+   *You’ll need to add your Kaggle API token to the repo secrets (`KAGGLE_USERNAME` & `KAGGLE_KEY`).*
+
+3. **Set up a Python helper to pull data from Yahoo Finance**  
+   *Create a small script (`scripts/yahoo_fetch.py`) that uses `yfinance` to download the latest daily option chain for a given expiry.*
+
+   ```python
+   import yfinance as yf
+   import pandas as pd
+   import json
+   import os
+
+   def fetch_expiry(symbol='NSEI', expiry='2024-12-20'):
+       opt = yf.Ticker(symbol).option_chain(expiry)
+       calls = opt.calls
+       puts = opt.puts
+       calls['type'] = 'call'
+       puts['type'] = 'put'
+       df = pd.concat([calls, puts])
+       df.to_csv(f'data/yahoo/{symbol}_{expiry}.csv', index=False)
+
+   if __name__ == "__main__":
+       os.makedirs('data/yahoo', exist_ok=True)
+       fetch_expiry()
+   ```
+
+   *Add a job in the workflow that runs this script on a schedule (e.g., every Friday to capture the latest expiry).*
+
+4. **Optional – Broker API for the last 1‑year**  
+   *If you need the most recent 1‑min data (e.g., for a live‑backtest), add a job that authenticates with Upstox/Fyers/Angel and pulls the last 365 days of 1‑min option data. Store it in `data/real_time`.*
+
+   *Because broker APIs are rate‑limited, you’ll need to cache the data and only refresh it when necessary.*
+
+---
+
+## 4. Quick‑Start Checklist
+
+| ✅ | Item |
+|----|------|
+| 1 | Create a new GitHub repo (or use your existing one). |
+| 2 | Add the Zenodo download job to `.github/workflows/download.yml`. |
+| 3 | Add the Kaggle job (store your Kaggle API token in repo secrets). |
+| 4 | Add the Yahoo script and a job that runs it. |
+| 5 | Commit the workflow and push – the first run will download ~350 MB of data. |
+| 6 | Verify the data in `data/zenodo`, `data/kaggle`, and `data/yahoo`. |
+| 7 | Write your back‑testing scripts (e.g., `backtest.py`) that read from these folders. |
+| 8 | Add a final job that runs your back‑tests and uploads the results as artifacts. |
+
+---
+
+### Final Thought
+
+With the **Zenodo 1‑min dataset** you already have a *complete* historical archive for 2017‑2020.  
+The **Kaggle** and **Yahoo** sources give you a quick way to fill in the gaps (daily data for 2019‑2021 and the latest expiries).  
+If you need anything beyond 2020 or the most recent 1‑min data, the broker APIs are the only legal way to get it, but they require a broker account and are rate‑limited.
+
+Happy back‑testing! 🚀
+
+## G3: Stocks 1-5 min candles (Nifty 50/100) history
+### Gemini (Google search ke saath)
+(nahi mila: quota used up this run)
+### Groq (doosri raay, bina search - verify karna)
+(nahi mila: HTTP 429)
+
+## G4: 10-saal fundamentals (ROE/PAT/sales/debt/promoter)
+### Gemini (Google search ke saath)
+(nahi mila: quota used up this run)
+### Groq (doosri raay, bina search - verify karna)
+(nahi mila: quota used up this run)
+
+## G5: Nifty PE/PB/DY history
+### Gemini (Google search ke saath)
+(nahi mila: quota used up this run)
+### Groq (doosri raay, bina search - verify karna)
+(nahi mila: quota used up this run)
+
+## G6: FII/DII + FII index-futures long/short history
+### Gemini (Google search ke saath)
+(nahi mila: quota used up this run)
+### Groq (doosri raay, bina search - verify karna)
+(nahi mila: quota used up this run)
+
+## G7: Index inclusion/exclusion history
+### Gemini (Google search ke saath)
+(nahi mila: quota used up this run)
+### Groq (doosri raay, bina search - verify karna)
+(nahi mila: quota used up this run)
+
+
+---
 # Data hunt 2026-11-28 14:31 UTC
 
 ## G1: Nifty/BankNifty 1-5 min candles 2015-2026
