@@ -265,3 +265,10 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - Test r097 (liquid, 2003-26, scenario 10/7/60d): placebo hit 44.9% +0.59; MB-01 46.9% +0.88 (दौर उल्टे, 120d ख़राब) → बेकार; MB-03 OBV-down बराबर → बेकार; MB-04 = पुराना momentum (5x दावा बढ़ा-चढ़ाकर, गिरने का risk ज़्यादा) → बेकार; MB-02 लंबा base + ≥3x volume 48.6% +1.08 (2/3 दौर) → अभी analysis में (forward watch).
 - पिछले 6 महीने सब breakout कमज़ोर (placebo hit 36%).
 - Notebook r097 + r01 i152-i155.
+
+## 2026-11-29 21:11 (report run)
+- Robot: collector 16:10 UTC — 74 sources, failed 0, नए 129 (93 रखे); YouTube transcripts 0 (RequestBlocked 11).
+- पढ़ा (Claude): queue के 82 नए news/PIB (PIB सब बेकार). काम लायक: FPI रिकॉर्ड ₹1.54L cr Nov, SBI Research: RBI 50bps hike (4 Dec), options में सावधानी, Jefferies/JM Fin दिसंबर picks, Nifty Q3 earnings 15-17%. YouTube 22 transcript के इंतज़ार में 'new'.
+- Claims: FPI-01, RH-02 (RH-01 जैसा), JEF-28 (forward watch), OPT-03 (PCR/IV इतिहास नहीं).
+- Test r102 FPI-01: FPI पलटाव/रिकॉर्ड महीना → Nifty 1/3/6m: placebo जैसा (f3 +2.89 vs +2.93, rank 46) → बेकार. भारी outflow महीने के बाद थोड़ा बेहतर (n16).
+- Notebook r102 + r01 i159.

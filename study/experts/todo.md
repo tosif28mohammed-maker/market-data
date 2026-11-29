@@ -1,5 +1,5 @@
 # Source study — todo (कुछ भी भूलना नहीं)
-Updated: 2026-11-29 18:40
+Updated: 2026-11-29 21:20
 
 ## Robot (GitHub) — दिया हुआ
 - [x] 22 Nov 22:15 Tosif: **पहले किताबें, YouTube बाद में.** gemini_reader अब: Tosif links → books (हर run 8 हिस्से तक) → YouTube queue सिर्फ़ सारी किताबें ख़त्म होने के बाद. World scan reader के बाद.
@@ -240,3 +240,7 @@ Updated: 2026-11-29 18:40
 - [ ] Knowledge Bank view: rules_ai -> study/knowledge/bank_<group>.md (one file per group, duplicates merged) - after enough rows
 - [ ] Watch whether YouTube blocks the office IP (errors_log / no new transcripts) -> reduce MAX_PER_RUN
 - [ ] PC transcripts: 29 Nov — no device_bash + work folder connected nahi (connectedFolders khaali). Tosif: scheduled task mein yt_transcripts folder dobara connect karein, ya hath se `py pc_transcripts.py 30` chala ke laptop robot se push karein.
+
+- [ ] (29 Nov 21:11) JEF-28 forward watch: Jefferies 7 + JM Fin Dec picks vs Nifty, 30 Nov से 1/3 महीने
+- [ ] OPT-03: daily PCR / India VIX-term / put demand इतिहास का source (data_gaps में डालना)
+- [ ] RBI 4 Dec policy (50bps hike की चर्चा): BankNifty policy-day reaction देखना (RH-01/RH-02)
