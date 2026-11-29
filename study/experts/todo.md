@@ -1,5 +1,5 @@
 # Source study — todo (कुछ भी भूलना नहीं)
-Updated: 2026-11-29 02:30
+Updated: 2026-11-29 18:40
 
 ## Robot (GitHub) — दिया हुआ
 - [x] 22 Nov 22:15 Tosif: **पहले किताबें, YouTube बाद में.** gemini_reader अब: Tosif links → books (हर run 8 हिस्से तक) → YouTube queue सिर्फ़ सारी किताबें ख़त्म होने के बाद. World scan reader के बाद.
@@ -25,7 +25,9 @@ Updated: 2026-11-29 02:30
 - [x] 24 Nov 18:11: queue 108 पढ़े; Dhan पूरे transcripts (theta trap, MTF scan) → r062 दोनों बेकार; test_queue 40 waiting निपटाए
 - [x] 24 Nov 21:11: PC के 16 transcripts में से बाकी 8 पढ़े (कुछ नया testable नहीं)
 - [ ] Tosif link jYqDEE5QL-w: Gemini HTTP 404 — अगले run में browser/PC transcript से पढ़ना
-- [ ] बाकी PC transcripts (~150) आने पर पढ़ना (Tosif PC script धीमा चलाए — IpBlocked)
+- [x] 29 Nov 18:11: laptop robot के 50 transcripts (multibagger/fundamental) पढ़े → r097 (MB-01..04), MB-F blocked
+- [ ] MB-02 (लंबा base + ≥3x volume breakout) forward watch; margin-expansion screen (41H-qqoMpHQ) के लिए quarterly margins इतिहास चाहिए
+- [ ] बाकी PC transcripts (~100) आने पर पढ़ना (Tosif PC script धीमा चलाए — IpBlocked)
 - [ ] Gemini: books_left 3 (WCS 28-30) — quota 429, अपने आप अगले robot run
 - [x] WCS 29 पढ़ा + WCS 30 highlights (24 Nov 06:11; MO-28, MO-29 बेकार — r061). WCS 30 theme (India multi-trillion) macro, testable नहीं
 - [x] ARX-01 आगे (r095, 29 Nov): spot पर edge तीनों दौर, पर gap में; analysis. [ ] असली Nifty futures continuous daily भाव (data_gaps G-FUT) से दोबारा

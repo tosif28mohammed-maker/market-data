@@ -257,3 +257,11 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - Test r096 TSMOM-01 (P15-2 Nifty time-series momentum 12/6/3m): buy-hold से कम (12m CAGR 4.8 बनाम 8.9, Sharpe कम), सिर्फ़ drawdown कम → बेकार.
 - Notebook r096 + r01 i150, i151.
 - PC transcripts 29 Nov 10:24 Kuwait: ok 0 new — no device_bash, aur PC (hq-fin-dt02) par yt_transcripts folder is session se connected nahi (connectedFolders khaali); files dekh nahi sake.
+
+## 2026-11-29 18:11 (silent run)
+- Robot: laptop robot ने आज 13:51-14:57 Kuwait 50 नए YouTube transcripts डाले (multibagger / stock selection / fundamental analysis / swing selection — SOIC, Kushal Lodha, Upsurge, Rahul Jain, Pranjal Kamra, Groww Moneytalks, Shankar Nath आदि). Cloud collector 01:53 UTC ठीक (failed 0).
+- पढ़ा (Claude, script से number/setup वाले हिस्से निकाल कर): 50 transcripts. ज़्यादातर fundamentals screens (ROCE>15-20%, sales/profit growth>15%, PE<30, D/E<1, promoter>50%, margin expansion) — पहले वाले MO-08/09/12/19, RR-01 जैसे; 10-साल fundamentals data नहीं → MB-F blocked. बाकी generic (discipline, 1:2 RR).
+- नए price-testable: MB-01 लंबे base का 52wH breakout, MB-02 breakout + बड़ा volume, MB-03 near 52wH + OBV, MB-04 "दोगुना हुए शेयर 5x".
+- Test r097 (liquid, 2003-26, scenario 10/7/60d): placebo hit 44.9% +0.59; MB-01 46.9% +0.88 (दौर उल्टे, 120d ख़राब) → बेकार; MB-03 OBV-down बराबर → बेकार; MB-04 = पुराना momentum (5x दावा बढ़ा-चढ़ाकर, गिरने का risk ज़्यादा) → बेकार; MB-02 लंबा base + ≥3x volume 48.6% +1.08 (2/3 दौर) → अभी analysis में (forward watch).
+- पिछले 6 महीने सब breakout कमज़ोर (placebo hit 36%).
+- Notebook r097 + r01 i152-i155.
