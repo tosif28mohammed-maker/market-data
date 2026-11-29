@@ -29,7 +29,7 @@ MAX_TRANSCRIPTS = int(os.environ.get('MAX_TRANSCRIPTS', '8'))
 TR_DONE = os.path.join(G, 'transcripts_done.txt')
 CHUNK = 150_000
 RCOLS = ['rule_id', 'date', 'source', 'link', 'title', 'rule', 'type', 'market', 'timeframe', 'entry', 'exit', 'stop',
-         'conditions', 'testable', 'data_needed', 'new_or_known', 'duplicate_of', 'gemini_confidence']
+         'conditions', 'testable', 'data_needed', 'new_or_known', 'duplicate_of', 'gemini_confidence', 'kind', 'group', 'verified']
 now = dt.datetime.utcnow()
 
 def read_csv(p): return list(csv.DictReader(open(p, encoding='utf-8'))) if os.path.exists(p) else []
@@ -44,6 +44,10 @@ Sirf wahi niyam/tarike nikalo jo ek computer program purane data par TEST kar sa
 setup ki pehchaan, samay (kaun sa din/ghanta/mahina), entry, exit, stop-loss, target, kaun se share/index/expiry, filters (volume, delivery, DMA, VIX, FII), position size.
 BILKUL MAT LIKHO: bolne wale ki life story, kitna kamaya/karz ('X se Y crore'), unka background, course/telegram/app ka prachar,
 aur aam salah jo sab dete hain (discipline, emotions, 1:2 risk-reward, diversify, long term).
+LOGICAL baatein bhi nikalo (Tosif 28 Nov): agar koi khaas soch/siddhant hai jo number se test na ho par investment chunne me kaam aaye
+(jaise 'aise business chuno jo saalon tak nahi badalte - food/FMCG; tez badalti technology wale auto me lambi kamai kam'), to use kind='logical' rakho, testable='no'.
+Har niyam ka group bhi do: long_term | buy_sell | multibagger | fno | intraday | futures | gold | macro | other.
+Bade naam (Buffett, Jhunjhunwala...) ka quote ho to verified='source me saaf' ya 'sirf kaha-suna' likho.
 Har niyam ko point-by-point, numbers ke saath likho (jaise '20 EMA ke upar 3 din close', 'subah 9:15-9:30 ke high ke upar entry').
 Agar bolne wala koi number nahi deta to woh bhi likho ('number nahi diya') - andaza mat lagao.
 Neeche jo niyam pehle se jaanche ja chuke hain, unhe dobara mat likho; agar unka koi NAYA twist hai to new_or_known='twist' aur duplicate_of me purana naam.
@@ -56,7 +60,8 @@ Sirf JSON do, is roop me:
   "rules": [{{"rule": "ek line me poora niyam", "type": "swing|intraday|options|positional|investing|macro|other",
              "market": "Nifty/BankNifty/stocks/sector/...", "timeframe": "...", "entry": "...", "exit": "...", "stop": "...",
              "conditions": "filters/shartein", "testable": "yes|partly|no", "data_needed": "daily OHLC / 5-min / options chain / fundamentals / news ...",
-             "new_or_known": "new|twist|known", "duplicate_of": "", "confidence": "high|medium|low (video me kitna saaf bataya)"}}]}}
+             "new_or_known": "new|twist|known", "duplicate_of": "", "confidence": "high|medium|low (video me kitna saaf bataya)",
+             "kind": "numerical|logical", "group": "long_term|buy_sell|multibagger|fno|intraday|futures|gold|macro|other", "verified": "..."}}]}}
 """
 
 def save_rules(src, link, title, js, done_ids):
@@ -71,7 +76,7 @@ def save_rules(src, link, title, js, done_ids):
                    type=r.get('type', ''), market=r.get('market', ''), timeframe=r.get('timeframe', ''), entry=r.get('entry', ''),
                    exit=r.get('exit', ''), stop=r.get('stop', ''), conditions=r.get('conditions', ''), testable=r.get('testable', ''),
                    data_needed=r.get('data_needed', ''), new_or_known=r.get('new_or_known', ''), duplicate_of=r.get('duplicate_of', ''),
-                   gemini_confidence=r.get('confidence', ''))
+                   gemini_confidence=r.get('confidence', ''), kind=r.get('kind', ''), group=r.get('group', ''), verified=r.get('verified', ''))
         rows.append(row); added.append(row)
         if row['testable'] in ('yes', 'partly') and row['new_or_known'] in ('new', 'twist'):
             tq.append(dict(rule_id=rid, added=row['date'], rule=txt, data_needed=row['data_needed'], status='waiting', result='', link=link))
@@ -133,8 +138,16 @@ def main():
         url = head.get('video', f'https://www.youtube.com/watch?v={vid}'); title = head.get('title', '')
         src = 'transcript: ' + (head.get('channel') or 'Tosif laptop')
         print(f'transcript {vid}: {title[:70]}', flush=True)
+        if len(body) < 1500:                       # 29 Nov: bahut chhoti script (shorts/khaali) - AI quota bachao
+            trd.add(vid); open(TR_DONE, 'a').write(vid + '\n'); stat['transcripts_short'] = stat.get('transcripts_short', 0) + 1; continue
+        if stat['stopped']: break
         txt, info = gemini(PROMPT.format(kind='YouTube video ki POORI shabd-ba-shabd transcript (auto-caption, numbers galat ho sakte hain - shak ho to "(transcript galat ho sakti hai)" likho)', known=known)
                            + '\n\n---- TRANSCRIPT ----\n' + body[:CHUNK], json_out=True)
+        if not txt and info == 'quota used up this run' and os.environ.get('GROQ_API_KEY'):
+            # 29 Nov: Gemini khatam -> Groq (free TPM chhota, isliye script ka pehla ~18k akshar)
+            txt, info2 = ai_client.groq(PROMPT.format(kind='YouTube video transcript ka pehla hissa', known=known[-6000:])
+                                        + '\n\n---- TRANSCRIPT ----\n' + body[:18000], json_out=True)
+            if txt: src += ' [groq]'; info = ''
         js = parse_json(txt) if txt else None
         if isinstance(js, list): js = {'rules': [r for r in js if isinstance(r, dict)]}
         if not js:

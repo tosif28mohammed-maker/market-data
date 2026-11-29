@@ -29,6 +29,7 @@ jobs:
       EVENT: ${{ github.event_name }}
       MAX_VIDEOS: '25'
       MAX_BOOK_CHUNKS: '8'
+      MAX_TRANSCRIPTS: '30'
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 2 }

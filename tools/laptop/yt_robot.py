@@ -32,6 +32,8 @@ GAP = (25, 40)            # har video ke beech second (YouTube block na kare)
 LOOP = "--loop" in sys.argv or os.path.exists(os.path.join(HERE, "loop.txt"))   # office PC: 24 ghante chalta rahe
 if LOOP: GAP = (60, 90)   # Tosif 27 Nov: office PC par 1 video/minute bhi chalega - dheere, par block na ho
 MAX_PER_RUN = 150         # ek baar mein zyada se zyada
+if LOOP: MAX_PER_RUN = 50 # 29 Nov plan C: har chakkar 50 (~1 ghanta), phir 4 ghante aaram -> ~200-250/din, block ka khatra kam
+REST_H = 4
 CHANNEL_LAST = 200        # har channel ki aakhri kitni videos
 
 def read_lines(p):
@@ -43,6 +45,13 @@ def vid_of(u):
     return m.group(1) if m else None
 
 def channel_videos(url):
+    if url.startswith("ytsearch"):        # 29 Nov: 'ytsearch50:nifty option strategy hindi' - search se videos
+        try:
+            r = subprocess.run([sys.executable, "-m", "yt_dlp", "--flat-playlist", "--print", "id", url],
+                               capture_output=True, text=True, timeout=300)
+            return [x.strip() for x in r.stdout.split() if len(x.strip()) == 11]
+        except Exception as e:
+            print("  search fail:", e); return []
     try:
         r = subprocess.run([sys.executable, "-m", "yt_dlp", "--flat-playlist", "--print", "id",
                             "--playlist-end", str(CHANNEL_LAST), url.rstrip("/") + ("" if "/videos" in url or "playlist" in url else "/videos")],
@@ -105,12 +114,16 @@ def main():
         with urllib.request.urlopen(f"https://raw.githubusercontent.com/{REPO}/main/study/experts/laptop_links_pending.txt", timeout=20, context=CTX) as r:
             links += [l.strip() for l in r.read().decode("utf-8", "ignore").splitlines() if "youtu" in l and not l.startswith("#")]
     except Exception: print("pending list nahi mili (koi baat nahi)")
+    try:   # 29 Nov: channels + search list (Claude GitHub par badhata rahega)
+        with urllib.request.urlopen(f"https://raw.githubusercontent.com/{REPO}/main/study/experts/yt_sources.txt", timeout=20, context=CTX) as r:
+            links += [l.strip() for l in r.read().decode("utf-8", "ignore").splitlines() if l.strip() and not l.startswith("#")]
+    except Exception: print("yt_sources list nahi mili (koi baat nahi)")
     done = set(read_lines(DONE)) | set(read_lines(FAIL)) | repo_done()
     ids = []
     for u in links:
         v = vid_of(u)
         if v: ids.append(v)
-        elif "youtube.com/" in u:
+        elif "youtube.com/" in u or u.startswith("ytsearch"):
             print("Channel:", u); ids += channel_videos(u)
     ids = [v for v in dict.fromkeys(ids) if v not in done][:MAX_PER_RUN]
     token = open(TOKEN_FILE).read().strip() if os.path.exists(TOKEN_FILE) else ""
@@ -162,4 +175,4 @@ if __name__ == "__main__":
         while True:          # har chakkar: GitHub se nayi list, kaam, phir aaram. Block par 3 ghante ruko.
             try: main()
             except Exception as e: print("galti:", str(e)[:150])
-            print(time.strftime("%H:%M"), "- agla chakkar 3 ghante baad (window band mat kijiye)"); time.sleep(3 * 3600)
+            print(time.strftime("%H:%M"), "- agla chakkar", REST_H, "ghante baad (window band mat kijiye)"); time.sleep(REST_H * 3600)

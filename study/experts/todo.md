@@ -229,3 +229,11 @@ Updated: 2026-11-29 02:30
 - [ ] r096 refiner: crack spread (Singapore GRM) data source -> data_gaps; non-overlap दोहराना
 - [x] collector: Moneycontrol/SEBI 29 Nov 01:53 run में ठीक (failed 0) — फिर fail हो तो देखना
 - [ ] Dhan "Super Swing Momentum" (W9JrR1nMIV8) + 8 YouTube: transcript PC robot से
+
+## 29 Nov — Plan C (Tosif): YouTube dheere aur seemit + text sources zyada; Knowledge Bank
+- [x] yt_robot: ytsearch support + study/experts/yt_sources.txt (24 searches: long-term/multibagger/F&O/gold/CNBC-type); office loop: 50 per round, 4 hours rest (~200-250/day)
+- [x] gemini_reader: MAX_TRANSCRIPTS 8->30; scripts under 1500 chars skipped; when Gemini quota runs out, Groq fallback; new rules_ai columns kind (numerical/logical), group (long_term/buy_sell/multibagger/fno/intraday/futures/gold/macro), verified
+- [ ] Office PC: Tosif to download the zip + run the bat (token paste). Then check transcripts growing on GitHub
+- [ ] Text sources (C's second half): RSS/article reader -> the same rules_ai (ET Markets, Mint, BS, Reuters, Moneycontrol news RSS) - next
+- [ ] Knowledge Bank view: rules_ai -> study/knowledge/bank_<group>.md (one file per group, duplicates merged) - after enough rows
+- [ ] Watch whether YouTube blocks the office IP (errors_log / no new transcripts) -> reduce MAX_PER_RUN
