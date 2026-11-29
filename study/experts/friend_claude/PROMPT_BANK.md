@@ -3,6 +3,7 @@ Niyam (Tosif): prompt sirf tab dena jab Tosif maange ("prompt do"). Har prompt a
 Har run (research / source-study): jo kaam Claude usage bachaane ke liye bahar ho sakta hai (web research, kitab/PDF padhna, YouTube video jinka transcript nahi mila, company deep-dive) uska poora prompt yahan PENDING me jodo — saaf ROLE, GOAL, data, "think from all sides", OUTPUT FORMAT (CSV + tables), line limit, labels CONFIRMED/REPORTED/UNSURE, "no buy/sell advice". Ek prompt = ek topic (quality ke liye). YouTube: neeche 'YouTube pending' list update karte raho.
 
 ## STATUS
+- 29 Nov: VIDEO PACKET AB ROBOT banata hai (scripts/friend_packet.py, workflow friend_packet.yml; roz 8 PM Kuwait + nayi transcript + Gemini run ke baad). Files: friend_claude/auto/Packet_*.txt, list LATEST.md, kaun video kis packet me: packed.csv. Jawab aaye -> auto/<packet>_answer.md save + auto/answers.csv me packet naam (LATEST se hat jaata hai). Claude haath se batch NA banaye.
 - DONE 26 Nov: P1 tariff, P2 breakout, P3 afwah, P4 WCS30 kitab, P5 fundamental data, P6 social sources, P7 gold NRI, P9 holdings, P10 forecasting (files is folder me)
 - PENDING (Tosif ko diye, jawab baaki): P8 events calendar Dec-Feb, P11 GCSL Gretex, P12 India research papers anomalies, P13 FII flow drivers, P14 2027 themes value chain, P15 Q3 results playbook — poora text ab file prompts_2026-11-26_P8_P11-P15.md (naam 26N-P8, 26N-P11..P15); 28 Nov 13:05 Tosif ko dobara file di.
 

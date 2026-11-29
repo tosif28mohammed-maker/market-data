@@ -1,0 +1,34 @@
+name: friend_packet
+# Dost ke Claude ke video packet robot khud banata hai (Tosif 29 Nov 2026) - sirf Python, koi AI quota nahi.
+# Nayi transcripts aayein / Gemini reader chale / roz raat -> study/experts/friend_claude/auto/Packet_*.txt + LATEST.md
+on:
+  push:
+    paths: ['study/experts/transcripts/**']
+  workflow_run:
+    workflows: [ai_manager]
+    types: [completed]
+  schedule:
+    - cron: '0 17 * * *'    # 8 PM Kuwait
+  workflow_dispatch:
+    inputs:
+      force: { description: 'abhi packet banao chahe maal kam ho (yes/no)', default: 'no' }
+permissions:
+  contents: write
+concurrency: { group: friend_packet, cancel-in-progress: false }
+jobs:
+  pack:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - name: packet banao
+        run: |
+          if [ "${{ github.event.inputs.force }}" = yes ]; then python scripts/friend_packet.py --force; else python scripts/friend_packet.py; fi
+      - name: save
+        run: |
+          git config user.name "market-data-bot"; git config user.email "actions@users.noreply.github.com"
+          git add study/experts/friend_claude/auto
+          git commit -m "friend packet $(date -u +%Y-%m-%d_%H%M)" || exit 0
+          for i in 1 2 3 4; do git pull --rebase -X theirs && git push && break; sleep 7; done
