@@ -1,44 +1,44 @@
-# छँटी हुई खबरें — 2026-11-28 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
+# छँटी हुई खबरें — 2026-11-29 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
 
-कुल headlines 1136, छँटी 785, काम की (ताकत ≥3, fact, एक कहानी एक बार) 278, अफ़वाह/राय/clickbait 147
+कुल headlines 1082, छँटी 240, काम की (ताकत ≥3, fact, एक कहानी एक बार) 97, अफ़वाह/राय/clickbait 52
 
-- [5/negative] : Sensex falls 1120 pts intraday post 2-day rise: Consolidation here to stay? - Business Standard
-- [5/positive] Defence: Defence stocks: ₹3.7 lk cr order pipeline, 20% capex boost–3 stocks Motilal Oswal prefers - The Financial Express
-- [5/positive] BEML: BEML shares jump 17% to hit 52-week high amid rally in defence stocks - The Economic Times
-- [5/negative] Finance: Hawkish Fed poised to raise rates despite stock market turmoil - Financial Times
-- [5/negative] Finance: Fed likely to raise rates by 25 bps in December amid inflation concerns - KuCoin
-- [5/negative] Oil & Gas: Indian equities extend losses as Brent crude hits six-month high - DD News
-- [5/negative] Oil & Gas: Sensex, Nifty fall as Brent crude crosses USD 96 - Awaz The Voice
-- [5/positive] Oil & Gas: Oil Prices Settle More Than 1% Higher, Log Strongest Month Since March - EnergyNow.com
-- [5/positive] Oil & Gas: Brent Crude Oil Price Jumps After Attack on Iran’s South Pars Field - EnergyNow.com
-- [5/negative] Tariffs: Trump's new tariffs aim to prise global trade from China's grip - Reuters
-- [5/negative] Tariffs: US Tariffs on India are Driven by Concerns About Make In India, Chinese Imports - TheWire.in
-- [5/negative] Tariffs: U.S. Set to Raise Tariffs on China, EU and Others - WSJ
-- [5/negative] Tariffs: US announces new tariffs on host of countries including China - BBC
-- [5/negative] Trade: US proposes up to 25% tariffs on Indian goods under Section 301: Check out the sectors and stocks impacted - CNBC TV18
-- [5/negative] HDFCBANK.NS: SC orders HDFC, ICICI Bank, others to sanction prosecution in subvention fraud within a week - Rediff.com
-- [5/negative] HDFCBANK.NS: Builder-bank nexus: SC gives HDFC, ICICI Bank and other lenders one week to approve prosecution of officials - CNBC TV18 - LinkedIn
-- [4/negative] : Stock market today: Sensex tumbles nearly 1000 points, Nifty50 below 25,650 after 2-day rally - key reaso - The Times of India
-- [4/negative] : Sensex down 990 points, Nifty near 25600 - ChiniMandi
-- [4/negative] Institutional: Domestic institutional investors sell ₹55,570 crore in rally - Multibagg AI
-- [4/positive] ICICIBANK,LAURUSLAB: MCX, ICICI Bank, Laurus Labs: 8 stocks that hit record highs on November 26; here’s what charts show - Upstox
-- [4/mixed] AVROIND: Avro India H1 FY27 Revenue Rises 28.9% as PAT Falls 9.2% - Multibagg AI
-- [4/positive] KMC: KMC Speciality Hospitals Shares Q2 FY27 Presentation, PAT Up 50% - Multibagg AI
-- [4/negative] SIMBHALS: Simbhaoli Sugars SIMBHALS Q2 FY27 Results Under CIRP - Kalkine India
-- [4/positive] FX: Indian central bank lets rupee rise to break one-way bets on depreciation - Reuters
-- [4/positive] FX: Banks Seek RBI FX Swaps After Record Inflows Into Indian Stocks - Bloomberg
-- [4/positive] COALINDIA: Centre Hits 44% Of FY27 PSU Dividend Target, Coal India Leads The Charge With ₹7,912 Crore Payout - Free Press Journal
-- [4/positive] trade: India-US trade deal is nearing completion, minister says - Reuters
-- [4/positive] trade: India-US trade pact nears finish as pathway takes shape: Piyush Goyal - Business Standard
-- [4/negative] TCS,INFY: शेयर बाजार में अचानक आई बड़ी गिरावट, सेंसेक्स-निफ्टी धड़ाम; TCS-Infosys समेत कई IT स्टॉक्स टूटे - India TV Hindi
-- [4/positive] metals: AI data-center boom drives 44.8 percent surge in critical minerals prices since 2022 - BMI - TNGlobal
-- [4/negative] Commodities: Turkish central bank suspends its purchases of domestically produced gold, bankers say - Mining.com
-- [4/negative] Commodities: Gold Falls Below $3,500 Mark as Russia Offloads 72 Tons Over Ten Straight Months, Becoming Biggest Selling Pressure - BigGo Finance
+- [5/positive] Trade: India-US trade deal is nearing completion, minister says - Reuters
+- [5/positive] Trade: India-US Trade Deal ‘Close to Culmination’, Says Goyal as Washington Proposes 25% Tariff - Open Magazine
+- [5/positive] Trade: Trade deal close, final path taking shape: Piyush Goyal after new US tariffs proposal - Scroll.in
+- [5/negative] Equities: Stock Market: शेयर बाजार आज धड़ाम! सेंसेक्स 300 अंक टूटा, निफ्टी 25,850 के नीचे - Navbharat Live
+- [5/negative] Equities: Share Market Closing Bell: शेयर बाजार में गिरावट, 611 अंक टूटकर बंद हुआ सेंसेक्स, निफ्टी में भी 277 अंकों की गिरावट, रुपया भी कमजोर | Share Market Closing Bell:
+- [4/negative] overall: Stock market today: Sensex tumbles nearly 1000 points, Nifty50 below 25,650 after 2-day rally - key reaso - The Times of India
+- [4/negative] overall: Sensex down 990 points, Nifty near 25600 - ChiniMandi
+- [4/mixed] AVRO: Avro India H1 FY27 Revenue Rises 28.9% as PAT Falls 9.2% - Multibagg AI
+- [4/positive] KEC: KEC International Secures ₹1,407 Crore Orders in Transmission, Rail and Cables on 28 November 2026 - Kotak Neo
+- [4/positive] market: NSE Shares Rally 35% in a Month; RBI Clears Corporate Bond Index Futures - NiftyTrader
+- [4/positive] HCLTECH,INFY,TCS,TECHM: HCL Technologies Share Price Jumps 6.4 Percent; Infosys, TCS and Tech Mahindra Shares in Demand - TopNews
+- [4/positive] currency: Indian central bank lets rupee rise to break one-way bets on depreciation - Reuters
+- [4/positive] currency: India’s Central Bank Lets Rupee Strengthen as Foreign Inflows Offer Chance to Rebuild Reserves - Tekedia
+- [4/positive] policy: 10 Landmark decisions by FM Nirmala Sitharaman that transformed the Indian Economy - bfsi.economictimes.indiatimes.com
+- [4/negative] Trade: U.S. tariff lever to push trade talks - The New Indian Express
+- [4/negative] Trade: India, China & Trump’s Tariff Math: Abhijit Iyer-Mitra Breaks It Down; 'Forget India-US Trade Deal' - The Times of India
+- [4/mixed] Trade: US Trade Representative Jamieson Greer says India tariff to be capped at 17% with trade deal, 25% without one - PropNewsTime
+- [4/negative] Trade: US tariff proposal raises pressure on India to close trade deal - PRESS Insider
+- [4/negative] Trade: India urges US to resolve tariff dispute in trade talks - The Daily Star
+- [4/positive] Trade: Trump tariffs: ‘Make in India’ gets endorsement from unlikely quarter - US - The Times of India
+- [4/none] International Trade: India-US trade deal needs enforceable tariff terms | Policy Circle - Policy Circle
+- [4/mixed] Equities: Stock Market Today: कैसा है आज शेयर मार्केट का रुख, Sensex-Nifty लाल निशान पर, इन शेयरों में तेजी - Jagran Josh
+- [4/negative] Equities: शेयर मार्केट की तेज़ी पर लगा ब्रेक, सेंसेक्स 235 अंक टूटकर 84093 पर खुला - Inshorts
+- [4/negative] Equities: 2 दिनों की तेज़ी के बाद औंधेमुंह गिरा बाज़ार, 989 अंक टूटा सेंसेक्स, निफ्टी 25650 के फिसला नीचे - Inshorts
+- [4/negative] Equities: Stock Market Outlook: दो दिन की तेजी आज थमेगी? सेंसेक्स-निफ्टी के लिए मिल रहे निगेटिव संकेत, जानें ग्लोबल मार्केट का हाल - Livemint
+- [4/negative] Equities: Market Closed Today: शेयर बाजार में 4 सत्रों की तेजी थमी, मुनाफावसूली से सेंसेक्स टूटा - Navodaya Times
+- [4/negative] Equities: शेयर बाजार आज गिरावट के साथ बंद, 989 अंक टूटा सेंसेक्स और निफ्टी इतना लुढ़का - NewsBytes
+- [4/positive] Copper: Copper Heads for First Weekly Gain Since Early October After 6.5% Surge - Crude Oil Prices Today | OilPrice.com
+- [4/positive] Copper: Copper Price Forecast: AI Stock Recovery Fuels Rebound Toward $6 - FXEmpire
+- [4/negative] Copper: Weak Chinese industrial demand halts copper rally, Daniel Lacalle notes - Traders Union
+- [4/positive] Copper: Copper price jumps most since January as short sellers retreat - Mining.com
+- [4/positive] Precious Metals: Trade Setup for Today: Precious Metals Surge and FII Buying Drive Positive Sentiment Ahead of Bell as of November 27, 2026 - scanx.trade
+- [4/mixed] RVIN: Reliable Ventures India Ltd Discloses Promoter 19.58% Share Deal - Multibagg AI
 - [4/positive] Index: JPMorgan Sees Nifty at 29,000 by December 2027, Cites Foreign Buying and Earnings Recovery - Kotak Neo
-- [4/positive] BEL, SOLAR, HAL: Why Defence Stocks are Up Today: ₹3.7 Lakh Crore Project Pipeline Puts BEL, Solar Industries and HAL in Focus - Kotak Neo
-- [4/positive] Defence: Omnitech Engineering hits upper circuit on BrahMos Aerospace order; NIFTY India Defence index jumps 4% - Upstox
-- [4/positive] BEML, BDL, HAL: Defence shares skyrocket up to 17%; BEML, BDL, HAL lead gains - TradingView
-- [4/positive] BEML,BEL,HAL,CSY,BDL: BEML, BEL, HAL, Cochin Shipyard, Bharat Dynamics shares: Defence stocks rise up to 14%; here's why | Top 5 stocks to buy - Livemint
-- [4/positive] Defence: Multibagger defence stock jumps 5% after securing development order from BrahMos Aerospace. Do you own it? - The Economic Times
+- [4/positive] BEL,SAIL,HAL: Why Defence Stocks are Up Today: ₹3.7 Lakh Crore Project Pipeline Puts BEL, Solar Industries and HAL in Focus - Kotak Neo
+- [4/positive] OMN: Omnitech Engineering hits upper circuit on BrahMos Aerospace order; NIFTY India Defence index jumps 4% - Upstox
+- [4/positive] BEML,BDL,HAL: Defence shares skyrocket up to 17%; BEML, BDL, HAL lead gains - TradingView
+- [4/positive] VELCO,HINDZINC: Vedanta Aluminium, Hindustan Zinc shares rally: All Vedanta Group stocks surge as silver, copper prices rebound - Upstox
 - [4/positive] Defence: Defence Stocks Jump by Up to 17% in Today's Trading Session; Check the Reason Why - Trade Brains
-- [4/positive] Market: Indian Stocks Rally as Sensex Jumps 773 Points, Nifty Closes Above 25,250 - INDIA New England News
+- [4/positive] HAL,MZON,BEL,BEML,GRSE,UNIM,MIDH: HAL, Mazagon, BEL, BEML, GRSE, Unimech, Midhani: Defence stocks rise upto 15% today; check top picks - Business Today
