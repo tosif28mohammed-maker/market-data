@@ -272,3 +272,10 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - Claims: FPI-01, RH-02 (RH-01 जैसा), JEF-28 (forward watch), OPT-03 (PCR/IV इतिहास नहीं).
 - Test r102 FPI-01: FPI पलटाव/रिकॉर्ड महीना → Nifty 1/3/6m: placebo जैसा (f3 +2.89 vs +2.93, rank 46) → बेकार. भारी outflow महीने के बाद थोड़ा बेहतर (n16).
 - Notebook r102 + r01 i159.
+
+## 2026-11-30 02:11 (silent run)
+- Robot: collector 20:54 UTC — 74 sources, failed 1 (Moneycontrol market reports), नए 29 (20 रखे); transcripts 0 (RequestBlocked 4).
+- पढ़ा (Claude): queue के 42 नए (YouTube desc/Gemini notes + news). ज़्यादातर बेकार (NDTV live politics, PR Sundar ads, IPO/MF). News: Q2 GDP आज (अनुमान 7.6-7.7%), SEBI commodity margin नियम 1 Dec से, Tata Sons board 30 Nov.
+- Claims: UC-01 (Dhan Fat Tail: upper circuit के बाद), DHAN-UT (UT Bot = Supertrend जैसा, पहले टेस्ट → बेकार).
+- Test r104 UC-01 (2003-26, liquid, proxy band): 10%/20% circuit के अगले दिन gap-up 84/91% बार, पर open→close औसत -0.6; अगले open पर ख़रीद 5d -1.6/-2.5 net (hit 37/34%). सब दौर एक जैसे → काम का (UC के अगले दिन open पर मत ख़रीदो; पकड़े हों तो gap में बेचना बेहतर). 5% band में drift जारी (अलग).
+- Notebook r104 + r01 i160.
