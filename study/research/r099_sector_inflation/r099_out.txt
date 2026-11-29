@@ -1,0 +1,35 @@
+months 274 HOT share 0.47 | now S = -4.89 on 2026-11-26 | HOT+ months 22 COLD+ 18
+
+spread INF-DEF next month: HOT-COLD [np.float64(0.86), np.float64(1.84), np.float64(0.66)] p 0.06
+Nifty next month: HOT 0.88 COLD 0.9 eras diff [np.float64(-0.08), np.float64(0.5), np.float64(-0.75)] p 0.97
+
+industry next-month excess, HOT minus COLD (by era) | p (circular) | own-3m-mom control diff
+Textiles                       n_stocks   5 diff -1.76 p0.00 eras ['-2.59', '-0.96', '-1.41'] SAME-SIGN | mom3 diff +1.72 | regime inside mom-up/down -2.02/-1.14
+Construction Materials         n_stocks  11 diff -1.32 p0.06 eras ['-2.04', '-0.94', '-0.39'] SAME-SIGN | mom3 diff +0.31 | regime inside mom-up/down -0.54/-1.88
+Telecommunication              n_stocks  10 diff -0.91 p0.24 eras ['-0.62', '-1.05', '-1.28'] SAME-SIGN | mom3 diff -0.81 | regime inside mom-up/down +0.42/-1.79
+Information Technology         n_stocks  24 diff -0.75 p0.33 eras ['-0.82', '-1.10', '+0.09']  | mom3 diff +0.86 | regime inside mom-up/down +1.80/-2.73
+Healthcare                     n_stocks  44 diff -0.74 p0.30 eras ['-0.27', '-2.18', '+0.62']  | mom3 diff +1.24 | regime inside mom-up/down -0.56/+0.15
+Fast Moving Consumer Goods     n_stocks  28 diff -0.72 p0.25 eras ['-0.40', '-1.26', '-0.26'] SAME-SIGN | mom3 diff +1.55 | regime inside mom-up/down +1.14/-0.80
+Realty                         n_stocks  11 diff -0.72 p0.36 eras ['-1.91', '+1.35', '-1.81']  | mom3 diff +0.65 | regime inside mom-up/down +0.30/-1.84
+Consumer Services              n_stocks  22 diff -0.52 p0.26 eras ['-0.62', '+0.28', '-1.27']  | mom3 diff -0.43 | regime inside mom-up/down +0.39/-1.29
+Media Entertainment & Publicat n_stocks   4 diff -0.35 p0.62 eras ['-0.95', '-0.53', '+0.92']  | mom3 diff -0.55 | regime inside mom-up/down -0.35/-0.36
+Chemicals                      n_stocks  26 diff -0.08 p0.85 eras ['-0.42', '+1.03', '-0.83']  | mom3 diff +1.04 | regime inside mom-up/down +0.19/-0.41
+Power                          n_stocks  17 diff -0.06 p0.91 eras ['-0.34', '-0.17', '+0.18']  | mom3 diff +1.49 | regime inside mom-up/down +0.98/-0.55
+Automobile and Auto Components n_stocks  40 diff -0.01 p0.98 eras ['+0.05', '+0.36', '-0.53']  | mom3 diff +0.41 | regime inside mom-up/down -0.06/+0.02
+Oil Gas & Consumable Fuels     n_stocks  17 diff +0.15 p0.79 eras ['-0.75', '+0.23', '+1.39']  | mom3 diff +0.88 | regime inside mom-up/down +0.72/-0.18
+Consumer Durables              n_stocks  16 diff +0.16 p0.75 eras ['+0.64', '-0.06', '+0.13']  | mom3 diff +0.18 | regime inside mom-up/down +0.32/+0.01
+Services                       n_stocks  13 diff +0.40 p0.37 eras ['+0.28', '+0.33', '+0.53'] SAME-SIGN | mom3 diff +0.37 | regime inside mom-up/down +0.60/+0.24
+Financial Services             n_stocks  96 diff +0.42 p0.26 eras ['+0.83', '+0.34', '-0.05']  | mom3 diff +0.45 | regime inside mom-up/down +1.04/-0.25
+Capital Goods                  n_stocks  68 diff +0.66 p0.13 eras ['+0.68', '+0.38', '+0.61'] SAME-SIGN | mom3 diff +0.94 | regime inside mom-up/down +0.58/+0.09
+Construction                   n_stocks  13 diff +0.73 p0.36 eras ['+0.79', '+1.22', '+0.01'] SAME-SIGN | mom3 diff +2.30 | regime inside mom-up/down +1.49/-1.18
+Metals & Mining                n_stocks  18 diff +1.37 p0.12 eras ['+0.85', '+1.84', '+1.27'] SAME-SIGN | mom3 diff +1.55 | regime inside mom-up/down +1.02/+1.05
+
+ HOT+ (S>=10) n 22
+ top {'Metals & Mining': np.float64(2.42), 'Textiles': np.float64(1.48), 'Automobile and Auto Components': np.float64(1.46), 'Capital Goods': np.float64(0.92)}  bottom {'Telecommunication': np.float64(-1.9), 'Media Entertainment & Publication': np.float64(-1.55), 'Consumer Services': np.float64(-1.48), 'Power': np.float64(-1.28)}
+ Nifty next month 2.08 all 0.89
+
+ COLD+ (S<=-10) n 18
+ top {'Telecommunication': np.float64(4.31), 'Fast Moving Consumer Goods': np.float64(1.77), 'Healthcare': np.float64(1.66), 'Textiles': np.float64(1.37)}  bottom {'Realty': np.float64(-2.64), 'Media Entertainment & Publication': np.float64(-1.75), 'Construction': np.float64(-1.54), 'Financial Services': np.float64(-1.11)}
+ Nifty next month 0.32 all 0.89
+
+last 8 month-end S: {Timestamp('2026-03-31 00:00:00'): -1.1, Timestamp('2026-04-30 00:00:00'): -9.2, Timestamp('2026-05-31 00:00:00'): -5.9, Timestamp('2026-06-30 00:00:00'): -1.2, Timestamp('2026-07-31 00:00:00'): -1.0, Timestamp('2026-08-31 00:00:00'): 3.1, Timestamp('2026-09-30 00:00:00'): 3.4, Timestamp('2026-10-31 00:00:00'): -1.0, Timestamp('2026-11-30 00:00:00'): -4.9}
