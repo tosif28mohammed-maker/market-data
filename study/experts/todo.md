@@ -237,3 +237,4 @@ Updated: 2026-11-29 02:30
 - [ ] Text sources (C's second half): RSS/article reader -> the same rules_ai (ET Markets, Mint, BS, Reuters, Moneycontrol news RSS) - next
 - [ ] Knowledge Bank view: rules_ai -> study/knowledge/bank_<group>.md (one file per group, duplicates merged) - after enough rows
 - [ ] Watch whether YouTube blocks the office IP (errors_log / no new transcripts) -> reduce MAX_PER_RUN
+- [ ] PC transcripts: 29 Nov — no device_bash + work folder connected nahi (connectedFolders khaali). Tosif: scheduled task mein yt_transcripts folder dobara connect karein, ya hath se `py pc_transcripts.py 30` chala ke laptop robot se push karein.

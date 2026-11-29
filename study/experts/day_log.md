@@ -256,3 +256,4 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - Test r096 CR-02 (todo: Brent झटके पर sector split): अगले दिन का reaction सही दिशा (OMC −0.56, ONGC/OIL +0.54) पर उसके बाद 5/20 दिन कोई स्थिर edge नहीं → बेकार. Refiner (RELIANCE/MRPL/CHENNPETRO) बड़े crude move के बाद 20 दिन +1.4-1.6 → अभी analysis में.
 - Test r096 TSMOM-01 (P15-2 Nifty time-series momentum 12/6/3m): buy-hold से कम (12m CAGR 4.8 बनाम 8.9, Sharpe कम), सिर्फ़ drawdown कम → बेकार.
 - Notebook r096 + r01 i150, i151.
+- PC transcripts 29 Nov 10:24 Kuwait: ok 0 new — no device_bash, aur PC (hq-fin-dt02) par yt_transcripts folder is session se connected nahi (connectedFolders khaali); files dekh nahi sake.
