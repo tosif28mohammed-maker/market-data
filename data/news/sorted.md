@@ -1,44 +1,44 @@
 # छँटी हुई खबरें — 2026-11-29 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
 
-कुल headlines 1082, छँटी 240, काम की (ताकत ≥3, fact, एक कहानी एक बार) 97, अफ़वाह/राय/clickbait 52
+कुल headlines 1082, छँटी 1028, काम की (ताकत ≥3, fact, एक कहानी एक बार) 284, अफ़वाह/राय/clickbait 255
 
-- [5/positive] Trade: India-US trade deal is nearing completion, minister says - Reuters
-- [5/positive] Trade: India-US Trade Deal ‘Close to Culmination’, Says Goyal as Washington Proposes 25% Tariff - Open Magazine
-- [5/positive] Trade: Trade deal close, final path taking shape: Piyush Goyal after new US tariffs proposal - Scroll.in
-- [5/negative] Equities: Stock Market: शेयर बाजार आज धड़ाम! सेंसेक्स 300 अंक टूटा, निफ्टी 25,850 के नीचे - Navbharat Live
-- [5/negative] Equities: Share Market Closing Bell: शेयर बाजार में गिरावट, 611 अंक टूटकर बंद हुआ सेंसेक्स, निफ्टी में भी 277 अंकों की गिरावट, रुपया भी कमजोर | Share Market Closing Bell:
-- [4/negative] overall: Stock market today: Sensex tumbles nearly 1000 points, Nifty50 below 25,650 after 2-day rally - key reaso - The Times of India
-- [4/negative] overall: Sensex down 990 points, Nifty near 25600 - ChiniMandi
-- [4/mixed] AVRO: Avro India H1 FY27 Revenue Rises 28.9% as PAT Falls 9.2% - Multibagg AI
-- [4/positive] KEC: KEC International Secures ₹1,407 Crore Orders in Transmission, Rail and Cables on 28 November 2026 - Kotak Neo
+- [5/negative] Overall: Stock market today: Sensex tumbles nearly 1000 points, Nifty50 below 25,650 after 2-day rally - key reaso - The Times of India
+- [5/negative] Overall: Sensex down 990 points, Nifty near 25600 - ChiniMandi
+- [5/positive] Defence: Omnitech Engineering hits upper circuit on BrahMos Aerospace order; NIFTY India Defence index jumps 4% - Upstox
+- [5/positive] Indices: Sensex Jumps 1,225 Points as Strong Corporate Earnings Fuel Rally in Indian Stocks - INDIA New England News
+- [5/positive] infrastructure: PM Modi welcomes AirTrunk’s Rs 3 lakh crore investment plan in India’s digital infrastructure - DD News
+- [5/negative] policy: US Tariffs on India are Driven by Concerns About Make In India, Chinese Imports - TheWire.in
+- [5/positive] LT: L&T Secures Order Worth Up to INR 2,500 Cr for Battery Storage Project in Gujarat - Entrepreneur India
+- [5/positive] LT,WELSPUN: Order rush: L&T to Welspun Corp, 6 infra & energy firms bag ₹5,880-crore deals - The Financial Express
+- [4/positive] Overall: Indian Markets Gain As Global Investors Renew Interest, Nifty Nears 26,000 - BW Businessworld
+- [4/negative] Indices: Sensex Today, 27 November 2026: Nifty Slips Below 25,850, Sensex Falls 360 Points as Crude Oil Nears $96 - theopenpress.in
 - [4/positive] market: NSE Shares Rally 35% in a Month; RBI Clears Corporate Bond Index Futures - NiftyTrader
 - [4/positive] HCLTECH,INFY,TCS,TECHM: HCL Technologies Share Price Jumps 6.4 Percent; Infosys, TCS and Tech Mahindra Shares in Demand - TopNews
-- [4/positive] currency: Indian central bank lets rupee rise to break one-way bets on depreciation - Reuters
-- [4/positive] currency: India’s Central Bank Lets Rupee Strengthen as Foreign Inflows Offer Chance to Rebuild Reserves - Tekedia
-- [4/positive] policy: 10 Landmark decisions by FM Nirmala Sitharaman that transformed the Indian Economy - bfsi.economictimes.indiatimes.com
-- [4/negative] Trade: U.S. tariff lever to push trade talks - The New Indian Express
-- [4/negative] Trade: India, China & Trump’s Tariff Math: Abhijit Iyer-Mitra Breaks It Down; 'Forget India-US Trade Deal' - The Times of India
-- [4/mixed] Trade: US Trade Representative Jamieson Greer says India tariff to be capped at 17% with trade deal, 25% without one - PropNewsTime
-- [4/negative] Trade: US tariff proposal raises pressure on India to close trade deal - PRESS Insider
-- [4/negative] Trade: India urges US to resolve tariff dispute in trade talks - The Daily Star
-- [4/positive] Trade: Trump tariffs: ‘Make in India’ gets endorsement from unlikely quarter - US - The Times of India
-- [4/none] International Trade: India-US trade deal needs enforceable tariff terms | Policy Circle - Policy Circle
-- [4/mixed] Equities: Stock Market Today: कैसा है आज शेयर मार्केट का रुख, Sensex-Nifty लाल निशान पर, इन शेयरों में तेजी - Jagran Josh
-- [4/negative] Equities: शेयर मार्केट की तेज़ी पर लगा ब्रेक, सेंसेक्स 235 अंक टूटकर 84093 पर खुला - Inshorts
-- [4/negative] Equities: 2 दिनों की तेज़ी के बाद औंधेमुंह गिरा बाज़ार, 989 अंक टूटा सेंसेक्स, निफ्टी 25650 के फिसला नीचे - Inshorts
-- [4/negative] Equities: Stock Market Outlook: दो दिन की तेजी आज थमेगी? सेंसेक्स-निफ्टी के लिए मिल रहे निगेटिव संकेत, जानें ग्लोबल मार्केट का हाल - Livemint
-- [4/negative] Equities: Market Closed Today: शेयर बाजार में 4 सत्रों की तेजी थमी, मुनाफावसूली से सेंसेक्स टूटा - Navodaya Times
-- [4/negative] Equities: शेयर बाजार आज गिरावट के साथ बंद, 989 अंक टूटा सेंसेक्स और निफ्टी इतना लुढ़का - NewsBytes
-- [4/positive] Copper: Copper Heads for First Weekly Gain Since Early October After 6.5% Surge - Crude Oil Prices Today | OilPrice.com
-- [4/positive] Copper: Copper Price Forecast: AI Stock Recovery Fuels Rebound Toward $6 - FXEmpire
-- [4/negative] Copper: Weak Chinese industrial demand halts copper rally, Daniel Lacalle notes - Traders Union
-- [4/positive] Copper: Copper price jumps most since January as short sellers retreat - Mining.com
-- [4/positive] Precious Metals: Trade Setup for Today: Precious Metals Surge and FII Buying Drive Positive Sentiment Ahead of Bell as of November 27, 2026 - scanx.trade
-- [4/mixed] RVIN: Reliable Ventures India Ltd Discloses Promoter 19.58% Share Deal - Multibagg AI
-- [4/positive] Index: JPMorgan Sees Nifty at 29,000 by December 2027, Cites Foreign Buying and Earnings Recovery - Kotak Neo
-- [4/positive] BEL,SAIL,HAL: Why Defence Stocks are Up Today: ₹3.7 Lakh Crore Project Pipeline Puts BEL, Solar Industries and HAL in Focus - Kotak Neo
-- [4/positive] OMN: Omnitech Engineering hits upper circuit on BrahMos Aerospace order; NIFTY India Defence index jumps 4% - Upstox
-- [4/positive] BEML,BDL,HAL: Defence shares skyrocket up to 17%; BEML, BDL, HAL lead gains - TradingView
-- [4/positive] VELCO,HINDZINC: Vedanta Aluminium, Hindustan Zinc shares rally: All Vedanta Group stocks surge as silver, copper prices rebound - Upstox
-- [4/positive] Defence: Defence Stocks Jump by Up to 17% in Today's Trading Session; Check the Reason Why - Trade Brains
-- [4/positive] HAL,MZON,BEL,BEML,GRSE,UNIM,MIDH: HAL, Mazagon, BEL, BEML, GRSE, Unimech, Midhani: Defence stocks rise upto 15% today; check top picks - Business Today
+- [4/positive] forex: Indian central bank lets rupee rise to break one-way bets on depreciation - Reuters
+- [4/positive] forex: India’s Central Bank Lets Rupee Strengthen as Foreign Inflows Offer Chance to Rebuild Reserves - Tekedia
+- [4/positive] Trade: India-US trade deal is nearing completion, minister says - Reuters
+- [4/positive] Trade: India-US Trade Deal ‘Close to Culmination’, Says Goyal as Washington Proposes 25% Tariff - Open Magazine
+- [4/negative] TCS, INFY: शेयर बाजार में अचानक आई बड़ी गिरावट, सेंसेक्स-निफ्टी धड़ाम; TCS-Infosys समेत कई IT स्टॉक्स टूटे - India TV Hindi
+- [4/negative] index: Share Market: शेयर बाजार में कोहराम! हफ्ते के आखिरी दिन 989 अंक टूटा सेंसेक्स, निफ्टी 25,650 के नीचे फिसला - Navbharat Live
+- [4/negative] HDFCBANK, BEL: Stock Market Today 27 November: सेंसेक्स 300 अंक से ज्यादा टूटा, निफ्टी 25850 के नीचे; 1% तक गिरे HDFC-BEL - ETV Bharat
+- [4/negative] index: Stock Market Crash: निफ्टी 25,700 के नीचे और सेंसेक्स 600 अंक टूटा, जानें शेयर बाजार में गिरावट के 3 बड़े कारण - Livemint
+- [4/positive] Metals: AI data-center boom drives 44.8 percent surge in critical minerals prices since 2022 - BMI - TNGlobal
+- [4/positive] Copper: Copper Rallies Most Since January as Traders Rush to Cover Short Positions - NAI500
+- [4/positive] VEDL: Vedanta Aluminium and Vedanta Share Prices Gain as Metal Prices Recover - Equitypandit
+- [4/positive] Gold: Gold climbs above $3,650, silver surges as Wall Street rebounds sharply - Kitco PM Report - Kitco
+- [4/positive] Copper: Copper surges most in 10 months as risk appetite returns - The Edge Malaysia
+- [4/positive] Logistics: CCI approves Samara funds' stake acquisition in Calyx, merger with Associated Road Carriers - ETLegalWorld
+- [4/positive] BEL, SOLAR, HAL: Why Defence Stocks are Up Today: ₹3.7 Lakh Crore Project Pipeline Puts BEL, Solar Industries and HAL in Focus - Kotak Neo
+- [4/positive] BEML, BDL, HAL: Defence shares skyrocket up to 17%; BEML, BDL, HAL lead gains - TradingView
+- [4/positive] VEDL, HZNC: Vedanta Aluminium, Hindustan Zinc shares rally: All Vedanta Group stocks surge as silver, copper prices rebound - Upstox
+- [4/positive] Defence: Multibagger defence stock jumps 5% after securing development order from BrahMos Aerospace. Do you own it? - The Economic Times
+- [4/positive] BEML: BEML shares jump 17% to hit 52-week high amid rally in defence stocks - The Economic Times
+- [4/positive] Indices: Indian Stocks Rally as Sensex Jumps 773 Points, Nifty Closes Above 25,250 - INDIA New England News
+- [4/positive] SBIN,PNB,BANKBARODA: SBI, PNB, Bank of Baroda: PSBs in focus as lenders report record asset quality; advances grow 15% in 5 years - Upstox
+- [4/negative] derivatives: F&O Buildup Report Nov 27: 101 Short Signals as Nifty Falls 277 Points - NiftyTrader
+- [4/mixed] defence: Dalal Street weekly wrap: Sensex sheds 580 points; defence stocks outperform amid banking, IT sell-off - The Week
+- [4/negative] NATCO: NATCO Pharma Receives Seven Observations Following USFDA Inspection at Hyderabad Facility - Machine Maker
+- [4/positive] auto: India’s auto industry records strongest-ever July sales, PV segment grows 34.3% - DD News
+- [4/positive] TATAMOTORS: Tata Punch EV hits record 5,000 monthly sales as EV market grows - illustrated Daily News
+- [4/negative] market: Stock market crash explained: Why Sensex tanked 989 points despite positive market breadth - IndiaIPO
+- [4/positive] technology: DLI-backed C2i Semiconductors raises $15 million from Peak XV, marking largest funding round for Indian chip startup - DD News

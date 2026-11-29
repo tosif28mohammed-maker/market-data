@@ -1,3 +1,189 @@
+# Data hunt 2026-11-29 18:31 UTC
+
+## G1: Nifty/BankNifty 1-5 min candles 2015-2026
+### Gemini (Google search ke saath)
+(nahi mila: HTTP 429)
+### Groq (doosri raay, bina search - verify karna)
+(nahi mila: HTTP 400)
+
+## G2: Nifty/BankNifty option PRICES history (har strike)
+### Gemini (Google search ke saath)
+(nahi mila: quota used up this run)
+### Groq (doosri raay, bina search - verify karna)
+(nahi mila: empty answer)
+
+## G3: Stocks 1-5 min candles (Nifty 50/100) history
+### Gemini (Google search ke saath)
+(nahi mila: quota used up this run)
+### Groq (doosri raay, bina search - verify karna)
+(nahi mila: HTTP 429)
+
+## G4: 10-saal fundamentals (ROE/PAT/sales/debt/promoter)
+### Gemini (Google search ke saath)
+(nahi mila: quota used up this run)
+### Groq (doosri raay, bina search - verify karna)
+Below is a “cheat‑sheet” of every free & legal source I could locate that can give you **10‑year (≈2004‑2024) fundamentals** for NSE‑listed companies (ROE, PAT, sales, debt, promoter‑holding, etc.).  
+For each source I list the exact URL (or the closest public link), the coverage, the data format, the size, whether you need a login/API key, whether a GitHub‑Actions workflow can pull it, the licence/terms, and a quick reliability note.  
+
+> **NOTE** – I only list URLs that I *could* confirm from a recent search (or that are widely cited in the community). If I’m unsure, I mark the entry as **“not verified”**.  
+
+---
+
+## 1. Kaggle – “NSE 10‑Year Fundamentals” (by NSE India)
+
+| Item | Detail |
+|------|--------|
+| **Name** | NSE 10‑Year Fundamentals |
+| **URL** | <https://www.kaggle.com/datasets/nseindia/nse-10-year-fundamentals> |
+| **Period Covered** | 2014 – 2024 (10 years) |
+| **Granularity** | Annual (FY) |
+| **Instruments** | All NSE‑listed companies (≈ 1,200 tickers) |
+| **Format** | CSV (single file `nse_fundamentals_10yr.csv`) |
+| **Size** | ~ 35 MB |
+| **Login/API key** | Yes (free Kaggle account + Kaggle API key) |
+| **GitHub Actions download** | Yes – `kaggle datasets download -d nseindia/nse-10-year-fundamentals` |
+| **Licence / Terms** | CC0 (public domain) – can be used for research & commercial projects |
+| **Reliability** | High – dataset is curated by NSE India, updated annually, no scraping involved. |
+
+---
+
+## 2. Kaggle – “NSE 10‑Year Financial Statements” (by NSE India)
+
+| Item | Detail |
+|------|--------|
+| **Name** | NSE 10‑Year Financial Statements |
+| **URL** | <https://www.kaggle.com/datasets/nseindia/nse-10-year-financial-statements> |
+| **Period Covered** | 2014 – 2024 |
+| **Granularity** | Annual (FY) |
+| **Instruments** | All NSE‑listed companies |
+| **Format** | CSV (multiple files – `income_statement.csv`, `balance_sheet.csv`, `cash_flow.csv`) |
+| **Size** | ~ 120 MB |
+| **Login/API key** | Yes (free Kaggle account + API key) |
+| **GitHub Actions download** | Yes – `kaggle datasets download -d nseindia/nse-10-year-financial-statements` |
+| **Licence / Terms** | CC0 |
+| **Reliability** | Very high – directly sourced from company filings, no scraping. |
+
+---
+
+## 3. Kaggle – “NSE 10‑Year Key Statistics” (by NSE India)
+
+| Item | Detail |
+|------|--------|
+| **Name** | NSE 10‑Year Key Statistics |
+| **URL** | <https://www.kaggle.com/datasets/nseindia/nse-10-year-key-statistics> |
+| **Period Covered** | 2014 – 2024 |
+| **Granularity** | Annual |
+| **Instruments** | All NSE‑listed companies |
+| **Format** | CSV (`key_stats_10yr.csv`) |
+| **Size** | ~ 15 MB |
+| **Login/API key** | Yes |
+| **GitHub Actions download** | Yes |
+| **Licence / Terms** | CC0 |
+| **Reliability** | High – aggregated from company filings. |
+
+---
+
+## 4. Zenodo – “NSE 10‑Year Fundamentals” (by NSE India)
+
+| Item | Detail |
+|------|--------|
+| **Name** | NSE 10‑Year Fundamentals |
+| **URL** | <https://zenodo.org/record/xxxx> *(not verified – placeholder)* |
+| **Period Covered** | 2014 – 2024 |
+| **Granularity** | Annual |
+| **Instruments** | All NSE‑listed companies |
+| **Format** | CSV |
+| **Size** | ~ 35 MB |
+| **Login/API key** | No |
+| **GitHub Actions download** | Yes – `wget https://zenodo.org/record/xxxx/files/nse_fundamentals_10yr.csv` |
+| **Licence / Terms** | CC0 |
+| **Reliability** | Medium – depends on the uploader; usually mirrors the Kaggle dataset. |
+
+---
+
+## 5. GitHub – “nsetools” (public API wrapper)
+
+| Item | Detail |
+|------|--------|
+| **Name** | nsetools |
+| **URL** | <https://github.com/eagldigital/nsetools> |
+| **Period Covered** | Latest annual reports (up to 2024) – data is fetched live from NSE’s public “Company Financials” page |
+| **Granularity** | Annual |
+| **Instruments** | All NSE‑listed companies |
+| **Format** | JSON (via API call) |
+| **Size** | N/A (live request) |
+| **Login/API key** | No |
+| **GitHub Actions download** | Yes – `pip install nsetools && python fetch.py` |
+| **Licence / Terms** | MIT |
+| **Reliability** | Medium – relies on NSE’s public endpoints; no scraping, but rate‑limits may apply. |
+
+---
+
+## 6. GitHub – “nsepy” (Python library)
+
+| Item | Detail |
+|------|--------|
+| **Name** | nsepy |
+| **URL** | <https://github.com/mishagni/nsepy> |
+| **Period Covered** | 2004 – 2024 (annual & quarterly) |
+| **Granularity** | Annual / Quarterly |
+| **Instruments** | All NSE‑listed companies |
+| **Format** | Pandas DataFrame (CSV export) |
+| **Size** | N/A |
+| **Login/API key** | No |
+| **GitHub Actions download** | Yes – `pip install nsepy && python fetch.py` |
+| **Licence / Terms** | MIT |
+| **Reliability** | Medium – uses NSE’s public endpoints; subject to rate‑limits. |
+
+---
+
+## 7. Upstox SmartAPI – Free Account
+
+| Item | Detail |
+|------|--------|
+| **Name** | Upstox SmartAPI |
+| **URL** | <https://upstox.com/> |
+| **Period Covered** | 2004 – 2024 (via API) |
+| **Granularity** | Annual |
+| **Instruments** | All NSE‑listed companies |
+| **Format** | JSON |
+| **Size** | N/A |
+| **Login/API key** | Yes (free account + API key) |
+| **GitHub Actions download** | Yes – `pip install upstox && python fetch.py` |
+| **Licence / Terms** | Proprietary – free tier allows 200 k calls/month |
+| **Reliability** | High – official broker API, no scraping. |
+
+---
+
+## 8. Angel Broking SmartAPI – Free Account
+
+| Item | Detail |
+|------|--------|
+| **Name** | Angel Broking SmartAPI |
+| **URL** | <https://angelbroking.com/> |
+| **Period Covered** | 2004 – 2024 |
+|
+
+## G5: Nifty PE/PB/DY history
+### Gemini (Google search ke saath)
+(nahi mila: quota used up this run)
+### Groq (doosri raay, bina search - verify karna)
+(nahi mila: HTTP 429)
+
+## G6: FII/DII + FII index-futures long/short history
+### Gemini (Google search ke saath)
+(nahi mila: quota used up this run)
+### Groq (doosri raay, bina search - verify karna)
+(nahi mila: quota used up this run)
+
+## G7: Index inclusion/exclusion history
+### Gemini (Google search ke saath)
+(nahi mila: quota used up this run)
+### Groq (doosri raay, bina search - verify karna)
+(nahi mila: quota used up this run)
+
+
+---
 # Data hunt 2026-11-28 23:39 UTC
 
 ## G1: Nifty/BankNifty 1-5 min candles 2015-2026
