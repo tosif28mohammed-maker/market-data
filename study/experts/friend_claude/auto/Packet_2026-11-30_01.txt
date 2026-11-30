@@ -1,0 +1,657 @@
+===== INSTRUCTIONS (follow exactly) — Packet_2026-11-30_01, 29 videos =====
+ROLE: You are a meticulous trading-research analyst for an Indian retail trader. Quality over speed. Read EVERYTHING in this file.
+
+CHAT RULE: Do NOT write the answer in the chat. Create ONE downloadable file named Packet_2026-11-30_01_answer.md containing the whole output below. In the chat write only one line: "File ready". (Write more in chat only if something is truly blocking.)
+
+INPUT: Below are 29 stock-market YouTube videos (mostly Indian: Nifty, BankNifty, stocks, options, futures, gold, mutual funds; some global). Each comes in one of two types:
+- GEMINI NOTES: another AI already summarised the video. Check it critically: rewrite the rules into exact testable form, fix vague ones, mark anything that looks wrong or illogical.
+- FILTERED TRANSCRIPT: a robot kept only the transcript lines with numbers/methods ("..." = lines removed). Auto-captions can be wrong: if a number looks wrong, write it as heard + "(transcript may be wrong)".
+
+DO NOT INCLUDE: speaker's life story, money made/lost, portfolio, followers; course/app/Telegram/broker promotion; generic advice everyone repeats (discipline, emotions, 1:2 risk-reward, diversify, long term, don't over-trade) unless it has an unusual specific number or condition.
+
+DO INCLUDE (every number given): setups and how to identify them; timing (time of day, weekday, expiry, month, season, events); entry, stop-loss, target/exit, trailing, position size, option strike/expiry; filters (MAs, indicators, volume, OI, VIX, gap); instruments; speaker's claimed statistics (as CLAIM to test); stock-selection criteria (ROE, debt, growth, promoter, valuation) and themes; logical/qualitative investing principles; forecasts with time frame. If a number is not given write "number not given" — never guess.
+
+OUTPUT (inside the file):
+For each video:
+### Video N: <title> | <channel> | <video_id>
+Useful: YES / PARTLY / NO (if NO: one line why, next video)
+A. Key points (numbered, short, complete)
+B. Rules — Rule / Type (intraday, swing, positional, options, futures, investing, macro, other) / Market / Timeframe / Entry / Stop / Exit / Conditions / Data needed / Testable (yes, partly, no) / Claim / Clarity (high, medium, low)
+C. Forecasts to track (with date)
+D. Your comment (max 3 lines): what is new or unusual, and any weakness in the logic.
+
+At the end:
+1. Top 10 most promising rules across all videos, one line why each.
+2. One CSV block (```csv ... ```), one row per rule, columns exactly:
+packet,video_id,title,rule,type,market,timeframe,entry,stop,exit,conditions,data_needed,testable,claim,clarity
+(packet = Packet_2026-11-30_01; quote any text containing commas.)
+3. Last line: "ALL VIDEOS DONE: 29"
+
+Check yourself before finishing: every video covered? any rule with numbers left out? Do not ask what to do — start now.
+===== END INSTRUCTIONS — VIDEOS START BELOW =====
+
+
+===== VIDEO 1 of 29 =====
+video: https://www.youtube.com/watch?v=-7ty8RhYIWc
+title: The “Breakfast” Trading Strategy | Ft. Amarlal Bhatia
+channel: Upsurge Club
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Amarlal Bhatia ne 9:20 AM 'Breakfast Trading Strategy' samjhaayi hai jo 5-minute timeframe par sector heatmap momentum par aadharit intraday setup hai.
+- Stock Selection Procedure (9:15 AM - 9:20 AM): NSE ya broker heat map par top gainer aur top loser sector identify karein. Phir us top sector ke andar sabse zyaada bhagne wale (top gainer) ya sabse zyaada girne wale (top loser) stock ko chunein.
+- Entry Timing: 9:15 AM se 9:20 AM tak market aur sectors me stability aane ka wait karein. 9:20 AM par candle complete hone ke baad 9:21 AM (doosri 5-min candle ke start) par bina kisi indicator (RSI, Moving Average) ke direct market order par entry lein.
+- Overextension Risk Filter (5% Rule): Agar koi stock pehle 5 minute (9:15-9:20 AM) me hi 5% se zyaada upar chala jaye, to usme entry na lein kyunki profit booking / supply overhang ka risk hota hai. Aise mamle me sector ke 2nd ya 3rd top gainer stock ko chuney.
+- Nifty Sentiment & Target Rules (Equity): Agar Nifty index positive hai aur top gainer stock me long hai, to target 1% aur stop loss 1% rakhein. Agar Nifty index negative hai par top gainer me long liya hai, to profit target ghata kar 0.5% (half percent) kar dein. Top loser stock me short karte waqt Nifty negative hone par 1% target aur 1% SL rakhein.
+- Psychological Price Level Buffer Rule: Target ya SL ko 4600, 4700 jaise round psychological levels par exact mat rakhein; round number se Rs 1 - Rs 2 pehle buffer dekar exit order lagayein taaki support/resistance bounce se pehle order execute ho sake.
+- Stock Options ATM Strategy: Pure analysis aur entry/exit timing stock ke equity cash chart par karein. Equity chart par entry trigger hone par current monthly expiry ka At-The-Money (ATM) Call (long ke liye) ya ATM Put (short ke liye) buy karein. Equity chart par target hit hote hi option position square off kar dein.
+- Position Sizing & Execution Window: Intraday cash orders me up to 5x margin ka upyog kiya jata hai. Execution window 9:21 AM se shuru ho kar 9:30 AM - 9:45 AM tak complete ho jati hai.
+## Niyam
+- [new/yes] 9:15-9:20 AM sector heatmap se top gainer sector ke top gainer stock me 9:21 AM par 5-min chart par buy entry lein; Nifty positive ho to target 1% / SL 1%, Nifty negative ho to target 0.5% / SL 0.5% rakhein. | entry: 9:21 AM (2nd 5-minute candle ke open par) top gainer sector ke top gainer stock me market buy order. | exit: Nifty positive hone par +1% stock price target; Nifty negative hone par +0.5% stock price target; ya 9:30-9:45 AM ke beech time exit. | stop: 1% stock price (Nifty positive me) ya 0.5% stock price (Nifty negative me).
+- [new/yes] Nifty negative hone par 9:15-9:20 AM heatmap se top loser sector ke top loser stock me 9:21 AM par 5-min chart par short (sell) entry lein, target 1% aur stop-loss 1% rakhein. | entry: 9:21 AM (2nd 5-min candle start) par top loser sector ke top loser stock me short entry. | exit: -1% stock price target (psychological round number se Rs 1-2 pehle exit buffer rakhein). | stop: +1% stock price above entry.
+- [new/yes] Intraday stock option trade ke liye pure directional research aur timing equity cash chart ke 9:20 AM setup par karein, aur equity signal aate hi current expiry ka ATM Call/Put buy karke equity target par exit karein. | entry: Equity cash chart par 9:21 AM buy/short setup active hone par current monthly expiry ka ATM Call (long) ya ATM Put (short) buy karein. | exit: Equity chart par 1% ya 0.5% stock target hit hone par option position तुरंत market exit karein. | stop: Equity chart par stop-loss level hit hone par option exit.
+- [new/yes] Intraday target order lagate waqt agar target price kisi round psychological integer (jaise 4500, 4600, 4700) ke paas aa raha ho to target limit order round level se Rs 1 se Rs 2 pehle lagayein. | entry: Setup ke anusar entry lein. | exit: Round psychological price level se Rs 1-2 pehle limit order execution target. | stop: Setup ke niyam anusar stop-loss.
+
+===== VIDEO 2 of 29 =====
+video: https://www.youtube.com/watch?v=-EcsEA0GevM
+title: 
+channel: 
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Fundamental Analysis Base: Key focus areas are Financials (Revenue, Net Profit, Operating Costs), Financial Ratios (Debt to Equity, ROE, ROCE, EPS, P/E, P/B), and Shareholding Pattern (Promoter holding, Mutual Fund holding, FII holding).
+- Operational Efficiency Check: Compare Revenue growth with Net Profit growth over 4-5 years. If Net Profit doubles while Revenue grows at a slower rate (e.g., Cipla 2017 to 2021), it indicates management operational efficiency and cost control.
+- Market Share Loss Red Flag: If a company's profit rises due to cost-cutting but revenue remains flat or fails to grow compared to sector peers (e.g., Asian Paints vs Berger Paints), it signals a loss of market share.
+- Debt to Equity Ratio: D/E < 1.0 is required; lower is better (e.g., Cipla D/E reduced from 0.29 in 2017 to 0.08 in 2021). Constant reduction in total liabilities year-on-year is a key green flag.
+- ROE Threshold: Return on Equity (ROE) must be significantly higher than bank FD rates (~6%). Avoid businesses with ROE near or below risk-free rates (e.g., 4%). Compare ROE only within the same sector/industry.
+- Earnings Per Share (EPS): Track 4-5 year EPS trend. Continuous increase in EPS (e.g., doubling over 4-5 years) indicates a fundamentally strong business.
+- P/E & P/B Valuation Comparison: Evaluate P/E and P/B relative to Sector P/E and Sector P/B rather than absolute share price. High P/E stocks (e.g., IEX at P/E ~90) are expensive compared to moderate P/E stocks (e.g., Cipla at P/E ~33).
+- Institutional & Promoter Holding Filter: Promoter holding should be stable or increasing. Continuous decline in promoter stake signals internal issues. Stable or increasing FII and Mutual Fund holding validates institutional interest.
+- Techno-Funda Strategy: Combine fundamental analysis for stock selection with technical analysis for entry timing. Use 200-day Moving Average (200 DMA) on daily charts to identify low-risk entry points in screened stocks.
+- Universe Cap: Limit fundamental stock selection to Nifty 50, Nifty 100, or maximum Midcap 50 universe to avoid micro-cap frauds and illiquidity.
+## Niyam
+- [new/yes] Techno-Funda 200 DMA Entry Setup: Fundamentally screened quality stocks (Nifty 50, Nifty 100, or Midcap 50) me daily chart par 200 DMA ke paas aane par buy/long position lein. | entry: Jab fundamentally sound stock daily chart par 200 DMA support zone ke paas retrace kare | exit: number nahi diya (target/exit base logic technical structure par chhod diya gaya) | stop: number nahi diya
+- [new/partly] Net Profit vs Revenue Growth Operational Efficiency Screen: Un stocks ko screen karein jinka Net Profit 4-5 saal me double (>=100% growth) hua ho jabki Revenue growth rate usse kam ho (cost-reduction driven efficiency). | entry: Screening match hone par technical setup par buy karein | exit: number nahi diya | stop: number nahi diya
+- [twist/yes] ROE vs Bank FD Rate Minimum Threshold Filter: Un companies me long-term equity investment na karein jinka ROE bank FD interest rate (~6%) se kam ho (jaise ROE < 4-6%). | entry: ROE > Sector average aur ROE > Bank FD rate (> 10-15%) hone par screening pass | exit: ROE bank FD rate se neeche girne par exit | stop: number nahi diya
+- [twist/yes] Promoter Holding Declining Red-Flag Avoidance Filter: Jab promoter holding lagataar saal-dar-saal ya quarter-on-quarter ghate to stock ko avoid karein ya exit karein. | entry: Avoid entry if promoter stake is reducing continuously | exit: Promoter stake continuous drop hone par exit | stop: number nahi diya
+- [twist/yes] Institutional Accumulation Screening Filter (FII & Mutual Fund): Select stocks where combined FII and Mutual Fund (DII) shareholding is stable or increasing quarter-on-quarter. | entry: Screen pass hone par technical setup par buy | exit: Institutional holding sharp drop hone par exit review | stop: number nahi diya
+- [new/yes] 4-Year EPS Doubling Growth Screen: Select fundamentally strong stocks where Earnings Per Share (EPS) has doubled over a 4 to 5-year period. | entry: EPS doubling condition met + valuation reasonable relative to sector P/E | exit: number nahi diya | stop: number nahi diya
+- [new/no] Market Share Loss Stagnant Revenue Warning Rule: Agar kisi company ka Net Profit badh raha ho lekin Revenue lagataar flat/stagnant rahe jabki peer companies ka revenue badh raha ho, to market share loss ke dar se stock se bachein. | entry: Do not enter stagnant revenue stocks | exit: Exit stock if revenue stays flat while sector peers grow market share | stop: number nahi diya
+
+===== VIDEO 3 of 29 =====
+video: https://www.youtube.com/watch?v=-QUfvtpgn18
+title: Fundamental Analysis Kaise Kare | Fundamental Analysis Of Stocks | Share Market Baiscs For Beginners
+channel: Akash Prasad 03
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Market Cap calculation formula: Total Number of Shares multiplied by Current Share Price.
+- Market Cap classifications: Large Cap (> Rs 20,000 Crore), Mid Cap (Rs 5,000 - 20,000 Crore), Small Cap (Rs 1,000 - 5,000 Crore), Micro Cap / Penny Stocks (< Rs 500 Crore).
+- Risk vs Reward dynamics: Large Cap offers low risk and low return; Mid Cap offers medium risk and medium return; Small Cap offers high risk and high return potential; Micro Cap (< 500 Cr) carries extreme risk of capital loss but high upside if lucky.
+- PE Ratio (Price to Earnings) calculation: Current Share Price / Earnings Per Share (EPS). PE ratio must be evaluated relative to Industry PE average.
+- PEG Ratio (Price to Earnings Growth) evaluation: PEG <= 1.0 indicates an undervalued stock; PEG of 2.0 or 3.0 indicates overvaluation.
+- Book Value formula: Total Assets minus Total Liabilities. Shows net equity value per share upon liquidation.
+- PB Ratio (Price to Book Value) formula: Current Share Price / Book Value Per Share. Lower PB (closer to 1.0) is preferable.
+- ROE (Return on Equity) and ROCE (Return on Capital Employed) benchmark: Values above 15% to 20% are considered healthy.
+- EPS (Earnings Per Share) formula: Net Profit / Total Number of Shares.
+- Operating Profit Margin (OPM): Higher OPM indicates higher retained earnings per unit sold after operating costs.
+- Debt to Equity Ratio benchmark: D/E <= 1.0 is safe/acceptable; D/E > 1.0 (2, 3, 4+) indicates high financial risk.
+- Shareholding Pattern filter: High combined allocation by Promoters, FIIs, and DIIs is a strong positive signal.
+- Pledge warning: High promoter share pledging is a major negative flag.
+- Red flag exit trigger: Continuously increasing liabilities accompanied by declining net profit is a clear signal to avoid/exit.
+## Niyam
+- [new/yes] Screen and categorize stocks based on Market Cap: Large Cap (> Rs 20,000 Cr) for low risk/low return, Mid Cap (Rs 5,000-20,000 Cr) for moderate risk/growth, Small Cap (Rs 1,000-5,000 Cr) for high risk/high growth, and avoid Micro Cap (< Rs 500 Cr) due to high insolvency risk. | entry: Buy Small/Mid Cap stocks for high growth or Large Cap stocks for capital preservation based on risk profile. | exit: number nahi diya | stop: number nahi diya
+- [known/yes] Buy or accumulate stocks where PEG Ratio is <= 1.0 (indicating undervaluation relative to future earnings growth); avoid or stay cautious on stocks with PEG ratio >= 2.0 or 3.0 (overvalued). | entry: PEG Ratio <= 1.0 | exit: PEG Ratio >= 2.0 - 3.0 | stop: number nahi diya
+- [known/yes] Compare company PE ratio with Industry Average PE; avoid buying a stock if company PE is significantly higher than Industry PE (e.g., Stock PE 20 vs Industry PE 10) unless justified by superior future growth. | entry: Company PE <= Industry Average PE | exit: Company PE significantly > Industry Average PE | stop: number nahi diya
+- [known/yes] Select stocks with low PB Ratio (Price to Book Value), ideally close to 1.0; higher PB ratio indicates overvaluation relative to hard net assets. | entry: PB Ratio close to 1.0 | exit: number nahi diya | stop: number nahi diya
+- [known/yes] Select stocks where both Return on Equity (ROE) and Return on Capital Employed (ROCE) are > 15% to 20%. | entry: ROE > 15-20% AND ROCE > 15-20% | exit: ROE or ROCE drops below 15% | stop: number nahi diya
+- [known/yes] Select stocks where Debt-to-Equity Ratio is <= 1.0; avoid or tag high-risk for stocks with Debt-to-Equity > 1.0 (e.g., 2.0, 3.0, 4.0). | entry: Debt to Equity Ratio <= 1.0 | exit: Debt to Equity Ratio > 1.0 | stop: number nahi diya
+- [new/yes] Screen and invest in stocks where institutional and promoter ownership (Promoters + FIIs + DIIs) holds a high combined majority stake in the shareholding pattern. | entry: High combined stake in Promoters + FII + DII | exit: Institutional/Promoter holding significantly decreases | stop: number nahi diya
+- [known/yes] Avoid buying stocks where promoters have pledged a significant portion of their shareholding as collateral for debt. | entry: Promoter Pledged Shares = 0% or very low | exit: Promoter pledging increases significantly | stop: number nahi diya
+- [new/yes] Exit or avoid stocks immediately if company total liabilities are continuously increasing year-over-year while net profit is continuously declining. | entry: Do not enter | exit: Liabilities trend upward while Net Profit trend downward | stop: number nahi diya
+
+===== VIDEO 4 of 29 =====
+video: https://www.youtube.com/watch?v=-TNZcXjzPyg
+title: Rakesh Jhunjhunwala On Trader Vs Investor
+channel: NDTV Profit
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Rakesh Jhunjhunwala ke mutabiq trading aur investing do bilkul alag cheezein hain; dono me soch aur samay ka tareeka alag hota hai.
+- Trading ke liye 3 mukhya baatein: (1) Bazaar ki broad direction/trend ko pehchano (har 5% move ko predict karne ki koshish mat karo), (2) Kitna risk lena hai yeh pehle se pata ho, (3) Galat hone par loss book karke aage badho ('Battle haroge tabhi war jeetoge').
+- Investing me conviction ke saath invest karo aur patience rakho, lekin jab yeh saaf ho jaye ki investment thesis galat ho chuka hai, to apni galti sweekar karke exit karo.
+- Bazaar hamesha sahi hota hai ('Markets are always right'). Agar koi yeh soche ki bazaar galat hai aur woh sahi hai, to woh tabahi ki taraf ja raha hai.
+- Naye investors ke liye zaroori qualification: Bazaar se lagav/passion, financial statements ki samajh, aur intelligence se zyaada wisdom (aam samajh).
+- Kabhi bhi borrowed money ya parivaar ke paise (mother, father-in-law, spouse) se trading mat karo.
+- Equity portfolio return expectation: Safe investments 6-7% deti hain (12 saal me paisa double), jabki equity me realistic target 18% se 21% CAGR hona chahiye (jahan paisa 3.5 se 4 saal me double hota hai). Portfolio par 18-21% CAGR milna hi super success hai.
+## Niyam
+- [new/yes] Equity Portfolio Target CAGR Benchmark: Long-term equity portfolio ke liye realistic target 18% se 21% annual compounding (CAGR) rakhein, jisme capital har 3.5 se 4 saal me double hota hai. | entry: Portfolio asset allocation karte samay equity investment chunna | exit: number nahi diya | stop: number nahi diya
+- [new/partly] Trading Trend-Following & Affordable Loss Rule: Short-term trading me sirf broad market trend ke saath trade karein, specific percentage target ka guess mat lagayein, aur utna hi loss lein jitna dubara trade karne ke liye afford kar sakein. | entry: Broad market trend ki disha me entry lein | exit: Jab trend badal jaye ya invalidation ho jaye | stop: Affordable pre-defined risk limit par hard stop loss
+- [new/yes] Borrowed / Family Debt Capital Restriction Rule: Trading aur speculative positions me kabhi bhi parivaar ke sadasyon (maa, sasural, spouse) ya borrowed debt funds ka upyog na karein. | entry: N/A | exit: N/A | stop: N/A
+- [new/no] Market Supremacy & Error Acceptance Rule: Market price movement ko hamesha apne conviction se upar rakhein; agar market aapki investment thesis ke khilaf jaye to galti maan kar exit karein. | entry: Fundamental conviction par entry lein | exit: Jab thesis galat sabit ho jaye ya market structure oppose kare | stop: Thesis invalidation level
+
+===== VIDEO 5 of 29 =====
+video: https://www.youtube.com/watch?v=-VFjQijIMww
+title: Share Market का तूफ़ान | Rakesh Jhunjhunwala | Tycoons Of India | Dr Vivek Bindra
+channel: Dr. Vivek Bindra: Motivational Speaker
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Rakesh Jhunjhunwala ne 1985 mein Rs 55,000 se shuru karke 37 saalon mein 62% CAGR ke saath Rs 45,000 crore ki wealth create ki.
+- Commandment 1 (Market Outperformance): Unhe aisi companies pasand thi jinki growth rate market (Nifty/Sensex ~12% CAGR) ki tulna me double (>24% CAGR) ho aur 11 saal ke market cycles ko jhela ho (e.g., Jubilant Pharma, Blue Star 27% CAGR, TVS Motor 25% CAGR, Pidilite 22% CAGR).
+- Commandment 2 (Strong Leadership over Strong Company): Sirf company nahi, balki leadership (MD/CEO) par bada bet lagayein. Lupin me unhone Founder ke sath MD Dr. Kamal K Sharma ki capability par bet lagaya jisse company Rs 500 Cr se Rs 44,000 Cr market cap tak pahunchi.
+- Commandment 3 (Market Monopoly Screen): Aisi companies chuno jinka market share 50% ya usse zyaada ho (e.g. UB 55% beer share, Asian Paints 59%, IndiGo 62%). Monooply businesses me higher margin aur competitive moat hoti hai.
+- Commandment 4 (Right Price / Value Investing): Shandaar company ko sahi daam par kharido. Popularity ke peeche mat bhaago, fundamental dekho. Low P/E (e.g., P/E ~1 to 10) par tab kharido jab temporary labor strike ya loss chal raha ho par top-line revenue badh raha ho (e.g. Titan 2003 me Rs 3 ke price aur P/E 1 par kharida, jisse 1000x returns mile).
+- Commandment 5 (Captive Customer Base): Un businesses me invest karo jahan customer majbooran/regulation ke tahet aaye (e.g., Crisil - SEBI mandate for bond rating, 68% market share, high-margin asset-light research/rating business).
+- Commandment 6 (Promoter Integrity & Character Check): Investment se pehle promoter ke character aur integrity ko scrutinize karo. Financial ratios achhe hone par bhi agar promoter me dishonesty ya fraud ho (e.g., DHFL shell companies scam, Satyam, Nirav Modi), to bhari nuksan ho sakta hai.
+- Commandment 7 (Free Cash Flow Focus): Un companies ko priority do jinke pass solid Free Cash Flow (FCF) aur cash reserves hon (e.g., Orient Cement, Nazara Tech, IOC, ITC). FCF hone par company downturns me safe rehti hai.
+- Commandment 8 (Data Before Decision - Trimmurti Screen): Unhi stocks ko chuno jo 3 criteria fulfill karein: (1) Promoter Holding >= 51%, (2) Consistent YoY Revenue Growth, (3) ROCE (Return on Capital Employed) > 20%.
+- Commandment 9 (Institutional Allocation Wave): Retail shareholding < 10% honi chahiye aur HNI/Ultra-HNI/FII/DII/Anchor investors ki holding dominant (>80-90%) honi chahiye taaki stock price stable rahe aur upward pressure bana rahe.
+- Commandment 10 (High Order Book Value): Aisi companies chuno jinka order book value unke revenue/size ke tulna me bahut bada ho (e.g. BEL Rs 75,000 Cr, Ircon Rs 27,000 Cr, Tata Motors Rs 50,000 Cr), jo multi-year earnings visibility deta hai.
+## Niyam
+- [new/yes] Market Outperformance Growth Screen: Select stocks whose multi-year EPS/price growth CAGR is at least 2x the broad market index CAGR (Nifty/Sensex ~12% -> Stock CAGR >= 24%) across 11+ years of market cycles. | entry: Buy stocks demonstrating speed of growth greater than 2x market CAGR after surviving 11-year market cycles | exit: number nahi diya | stop: number nahi diya
+- [new/yes] Market Monopoly & Pricing Moat Screen: Invest in sector-leading businesses that command ~50% or higher market share in their core product category. | entry: Accumulate stocks with market share >= 50% in their industry (e.g. Asian Paints ~59%, IndiGo ~62%, UB ~55%) | exit: number nahi diya | stop: number nahi diya
+- [new/yes] Operational Disruption Under-Valuation Reversal Screen: Buy growing businesses trading at single-digit or extreme low P/E (e.g. P/E ~ 1 to 10) caused by temporary labor/factory strikes or operational losses while top-line revenue continues to grow. | entry: Buy when P/E drops to ultra-low levels (P/E <= 10 or ~1) during temporary operational disruptions/strikes, provided YoY revenue growth remains positive | exit: When P/E re-rates back to normal industry average or stock achieves multi-fold target | stop: number nahi diya
+- [new/yes] Rakesh Jhunjhunwala 3-Factor Fundamental Screen (Trimmurti Rule): Buy stocks with Promoter Holding >= 51%, Consistent YoY Revenue Growth, and ROCE > 20%. | entry: Screen and buy stocks meeting all 3 criteria: Promoter holding >= 51%, positive revenue growth every year, ROCE > 20% | exit: number nahi diya | stop: number nahi diya
+- [new/yes] Low Retail / High Institutional Ownership Strategy: Go long on stocks where retail shareholder allocation is < 10% and combined institutional/HNI/promoter holding dominates (> 80-90%). | entry: Buy stocks where retail holding is < 10% and FII + DII + HNI + Promoter holding is > 80-90% | exit: number nahi diya | stop: number nahi diya
+- [new/yes] High Order Book Value Visibility Screen: Select capital goods, PSU, defense, or auto companies where order book value is significantly large relative to market cap or annual revenue, providing multi-year earnings visibility. | entry: Buy companies possessing high order book value (e.g. BEL order book Rs 75,000 Cr, Ircon Rs 27,000 Cr) with clear execution capacity | exit: number nahi diya | stop: number nahi diya
+- [new/no] Strong Managerial Leadership Quality Filter: Evaluate company MD/CEO leadership and operational execution capabilities over passive business metrics before making large allocations. | entry: Increase allocation when top-tier professional leadership (e.g. proven MD/CEO) is inducted to turnaround or scale a business | exit: Exit if leadership displays poor governance or integrity issues | stop: number nahi diya
+- [new/yes] Promoter Integrity & Fraud Avoidance Screen: Avoid or exit companies displaying accounting irregularities, fake borrower creation, shell company networks, or promoter fraud regardless of cheap valuation. | entry: Do not enter / exit immediately if red flags appear | exit: Exit immediately upon discovery of promoter governance fraud or fake accounting | stop: number nahi diya
+
+===== VIDEO 6 of 29 =====
+video: https://www.youtube.com/watch?v=-vq4NOCrskE
+title: Warren Buffett: All Great Stocks Have These Traits
+channel: The Long-Term Investor
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Buffett explains economic moats: Operating system software (like Microsoft) can build a moat quickly due to industry explosion, whereas consumer brand moats (See's Candy, Coca-Cola) take decades of habit building across generations.
+- Caution on Fast-Built Moats: If a company builds a competitive advantage very quickly in a fast-changing industry, it is at high risk of losing that moat just as quickly when industry dynamics shift.
+- Sticky Consumer Habit Moats: Products rooted in unyielding daily habits (e.g., Snickers candy bars, Wrigley's spearmint gum) are almost impossible for competitors to displace over 10-30 years because satisfied consumers do not like to experiment once comfortable.
+- Core Definition of Investing: A stock must be treated strictly as fractional ownership of an underlying business, never as a chart pattern or short-term speculative vehicle driven by dividend/split rumors.
+- Circle of Competence & Temperament over IQ: High IQ has little correlation with investment success. Successful investing requires defining your circle of competence accurately, insulating yourself from crowd opinion/analyst reports, and controlling greed.
+- Munger's Inversion Framework: Great investors continuously ask 'why things happen' and study how smart people fail financially so they can systematically invert and avoid those fatal traps.
+## Niyam
+- [new/no] Fast-changing industries me rapidly build hue moats volatile hote hain; un businesses ko long-term hold karne se bachein jahan tech ya industry flux tezi se moat displace kar sakta hai. | entry: Long-term compounding ke liye un businesses me allocation karein jinka moat consumer habits par aadharit ho, na ki tezi se badalte high-tech flux par. | exit: Exit karein agar industry flux ke karan competitor tezi se market share erode karne lage (number nahi diya). | stop: Fundamental moat break hone par exit (number nahi diya).
+- [new/no] Un market leader businesses ko portfolio me prefer karein jin ke products decades-long stable consumer habits (jaise confectionery, beverages, gum) par aadharit ho aur jinhe displace karna agle 10-20 saal tak kathin ho. | entry: Buy market leaders having decades-long dominance in simple consumer-habit products. | exit: Exit karein jab consumer habits permanently alter hone lagein (number nahi diya). | stop: Long-term thesis failure.
+- [new/no] Investment success pane ke liye portfolio decisions me Inversion Framework lagayein: un karano ko list karke eliminate karein jinse high-IQ investors fail hote hain (greed, leverage, crowd follow karna, circle of competence se bahar jana). | entry: Sirf unhi businesses me entry lein jo investor ki strictly defined circle of competence ke andar aate hon. | exit: Jab investment thesis greed ya popular crowd opinion par depend hone lage to exit karein. | stop: Circle of competence breach hone par exit.
+
+===== VIDEO 7 of 29 =====
+video: https://www.youtube.com/watch?v=01cBibuJijo
+title: How to Find a Multibagger Stock?
+channel: Invest Mindset
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Large cap stocks jab market recovery ke baad overvalued ho jaate hain, tab underrated multibagger stoks dhoondhne ke liye Small-cap aur Mid-cap universe me screen karna chahiye jise institutional analyst track nahi karte.
+- 8 saal se continuous sales growth dene wali companies (jaise 40% YoY sales growth) jo 2008 market crash ke dauran bhi sales sustain kar payi aur low P/E (jaise P/E = 8) par mil rahi hon, wo strong multibagger candidates hoti hain.
+- Agar net profit flat/slow dikhe par Operating Profit consistent ho aur company apna profit Fixed Assets (Plant & Machinery) me reinvest kar rahi ho, to yeh capacity expansion future revenue multiplier banati hai.
+- Raw material commodity price volatility se bachne ke liye companies Futures Contracts (fixed contracts) me enter karke margin protection karti hain.
+- Low-cost raw material hubs (jaise Vietnam coffee beans ke liye) me manufacturing plants lagane se economies of scale ka moat milta hai jo competitors ko undercut karta hai.
+- Peter Lynch ke mutabiq jab koi stock multifold bhaagne ke baad mainstream media me 'Hot Stocks to Buy Now' ban kar aane lage, tab exit kar lena chahiye kyunki valuation peak par hoti hai.
+## Niyam
+- [new/yes] Small-cap/Mid-cap universe me consistent 8-year sales growth (>15-40% CAGR) wali companies ko tab buy karein jab unka P/E ratio single-digit (< 10x, e.g. P/E = 8) ho aur business market crash me bhi sales sustain karta ho. | entry: Buy jab stock low P/E (< 10x) par ho aur past 5-8 saal se sales growth consistent ho (hata tak ki market crash me bhi). | exit: Hold long-term; exit jab P/E rerating peak par ho (e.g. 8x se 26x) ya fundamental growth ruki ho. | stop: number nahi diya
+- [new/yes] Un stocks me position accumulate karein jinka Operating Profit continuously grow ho raha ho aur Net Profit ko heavy Fixed Assets (Plant & Machinery capacity expansion) me reinvest kiya ja raha ho. | entry: Buy jab Operating Profit stable/growing ho aur Capex/Fixed Assets year-on-year badh rahe hon. | exit: number nahi diya | stop: number nahi diya
+- [new/no] Un manufacturing/processing businesses ko prefer karein jo raw material price fluctuations se bachne ke liye suppliers ke saath long-term fixed Futures Contracts me enter karte hain. | entry: Invest in businesses that explicitly use fixed procurement futures contracts for raw materials. | exit: number nahi diya | stop: number nahi diya
+- [new/no] Un companies me long-term allocation karein jo cheap raw material sourcing zones me plants setup karke Economies of Scale ka structural moat build karti hain. | entry: Buy companies with strategic geographical sourcing advantage and low cost of production. | exit: number nahi diya | stop: number nahi diya
+- [new/partly] Peter Lynch Quote Exit Trigger: Jab koi multi-fold return dene wala stock mainstream media headlines me 'Hot Stocks to Buy Now' ban kar aane lage, tab stock ko sell/exit kar dein. | entry: NA (Exit rule) | exit: Sell / complete profit booking jab mainstream news media aur headlines me stock highlights aane lagein aur P/E re-rate ho chuka ho (e.g. 8x se 26x). | stop: NA
+
+===== VIDEO 8 of 29 =====
+video: https://www.youtube.com/watch?v=0afw5cyv3Dc
+title: Warren Buffett’s Essential Advice for Stock Investors (3 Key Principles)
+channel: Michael Jay - Value Investing
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Warren Buffett 1995 Berkshire Hathaway AGM me clarify karte hain ki badhiya businesses ka evaluation karte waqt 'Book Value' ya 'Price to Book' ka koi khaas mahatva nahi rehta; unke hisaab se best businesses wo hain jo 'Capital Employed' par lagataar high return (ROCE/ROIC) kamate hain aur unhe chalane ke liye relative kam capital ki zaroorat padti hai.
+- Benjamin Graham ka Net-Net Formula: Net-Net Value = Total Current Assets (Cash + agle 1 saal me aane wala cash/receivables + inventory ki discounted liquidation value) - Total Liabilities. Agar share price is Net-Net value se discount par milta hai, to use deep-value cigar-butt opportunity maana jata hai (ye strategy chhote capital par bahut effective hai).
+- Benjamin Graham ke Intelligent Investor ke Chapter 8 (Mr. Market) ka niyam: Agle 5 saalon me share prices me 50% tak ki tezi (bottom se) aur 33% tak ki giravat (peak se) bilkul normal aur expected hoti hai. True investor ko market prices se dar kar bechna nahi chahiye; quotations sirf investor ke fayde ke liye hain na ki use govern karne ke liye.
+- Margin of Safety (Chapter 20 siddhant): Fundamental analysis ke zariye company ki intrinsic value range nikalo. Jab market price intrinsic value se kaafi neeche mile tabhi buy karo. Upside me jab stock overvalued ho jaye to profit book kar sakte hain ya compound hone ke liye hold kar sakte hain.
+- Stocks ko share certificates ki jagah ek fractional business ki tarah dekho. Price volatility se darne ki jagah business risk ko 3 sawalon se jacho: (1) Capital structure creditors ke samne kitna risky hai (debt level), (2) Management shareholders ke sath aligned hai ya nahi, (3) Durable economic moat (lasting competitive advantage) hai ya nahi.
+## Niyam
+- [new/yes] Benjamin Graham Net-Net (Net Current Asset Value) Deep-Value Liquidation Screen: Kharido un companies ko jinki Market Capitalization unke Net Current Asset Value [Total Current Assets (Cash + 1-Year Expected Cash Flow/Receivables + Discounted Liquidation Inventory) - Total Liabilities] se kam (discount par) ho. | entry: Jab Market Cap < Net-Net Value (Current Assets - Total Liabilities) ho | exit: Jab stock price fair intrinsic value / Net-Net value ke barabar ya upar aa jaye (cigar butt profit puff capture) | stop: Fundamental degradation ya liquidation thesis invalid hone par
+- [new/yes] High ROCE Low Capital-Employed Compounder Filter: Long-term compounding ke liye Book Value / P/B multiples ko ignore karein aur un businesses ko select karein jo high Return on Capital Employed (ROCE) deliver karte hain jabki business ko operate karne me bohot kam incremental capital employed lagta hai. | entry: Consistently high Return on Capital Employed (ROCE) aur low tangible capital employed wali quality businesses ko reasonable fair price par accumulate karein | exit: Business ka competitive moat khatam hone par ya ROCE me structural collapse hone par | stop: number nahi diya
+- [new/yes] Graham 5-Year Drawdown Tolerance & Non-Forced Selling Rule: Ek investor ko 5 saal ke rolling horizon me bottom se +50% tezi aur peak se -33% normal drawdown ke liye taiyar rehna chahiye; jab tak price aapke book ke anukool na ho tab tak market quotation ke dabav me panic selling na karein. | entry: Short-term market pessimism ke dauran jab stock price intrinsic value se neeche gir jaye | exit: Sirf tab bechein jab market quotation highly favorable ho ya stock intrinsic value se kaafi upar chala jaye | stop: Bina fundamental thesis bigde kewal market-wide 33% drawdown par panic selling bilkul na karein
+- [new/no] Business Risk Triad Moat Checklist: Kisi bhi stock me lambi avadhi ke liye paisa lagane se pehle 3 business risk factors check karein: (1) Debt capitalization structure jo creditors ke risk ko badhata ho use avoid karein, (2) Management shareholder ke sath aligned ho, (3) Lasting economic moat (pricing power/competitive edge) maujood ho. | entry: Teeno checklist criteria pass hone par aur price intrinsic value se neeche hone par buy | exit: Economic moat khatam hone par ya aggressive unsustainable debt lene par | stop: number nahi diya
+
+===== VIDEO 9 of 29 =====
+video: https://www.youtube.com/watch?v=0r7sQLfOt_U
+title: How to Find Small Cap Multibagger Stocks in 2026
+channel: Trade X Dhiman
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- TickerTape free screener setup for identifying potential small-cap multibagger stocks in Indian markets.
+- Screening filters used: Market Cap < Rs 5,000 Crore, P/E ratio < 50, ROCE > 15%, 5-Year Revenue Growth > 25%, 5-Year EBITDA Growth > 20%, and 1-Year Stock Price Return > 30%.
+- Small-cap companies with Market Cap < Rs 5,000 Crore offer significantly higher potential for 10x to 100x returns compared to large caps, though they carry higher volatility.
+- P/E ratio limit set to < 50 to avoid highly overvalued companies (P/E > 100-150) where risk of loss is high.
+- Multibagger gains require a holding timeframe of 5 to 10 years rather than short-term trading.
+- After quantitative screening narrows down the stock universe (from ~6,000 stocks to ~63 stocks), conduct individual fundamental analysis, technical analysis, and business model evaluation before investing.
+## Niyam
+- [new/yes] TickerTape 6-Filter Small-Cap Multibagger Screen: Screen and select small-cap stocks with Market Cap < Rs 5,000 Cr, P/E < 50, ROCE > 15%, 5-Yr Revenue Growth > 25%, 5-Yr EBITDA Growth > 20%, and 1-Yr Price Return > 30%. | entry: Screen universe using TickerTape filters (Market Cap < 5000 Cr, P/E < 50, ROCE > 15%, 5Y Rev Growth > 25%, 5Y EBITDA Growth > 20%, 1Y Return > 30%), perform fundamental, technical, and business analysis on shortlisted stocks, then enter long position. | exit: number nahi diya (5 se 10 saal tak hold karne ki salah) | stop: number nahi diya
+- [new/yes] Small-Cap Growth Headroom Focus Rule: Prefer investing in small-cap companies with Market Cap < Rs 5,000 Crore over large/mid-caps to capture high compounding potential for multibagger returns. | entry: Select quality businesses with Market Cap under Rs 5,000 Crore. | exit: number nahi diya | stop: number nahi diya
+
+===== VIDEO 10 of 29 =====
+video: https://www.youtube.com/watch?v=0vcpmbL_BLs
+title: Will Solar Industry be the next Sunrise Sector? 🌞🔋
+channel: SOIC
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Solar sector value chain consists of 5 stages: Poly-silicon -> Ingots -> Wafers -> Solar Cells -> Solar Modules. Module assembly is a basic converter business, while Solar Cell manufacturing is highly technology/capital-intensive (requires ~Rs 900 Cr/GW capex vs ~Rs 275 Cr/GW for modules).
+- Under government Domestic Content Requirement (DCR) policies for schemes like PM-Kusum and PM Surya Ghar, domestic solar cell makers sell cells at ~16 cents/watt vs Chinese imports at ~4 cents/watt, creating temporary 40-50% EBITDA margins for cell makers vs 11-13% for module-only makers.
+- Indian domestic solar protection is supported by policy barriers: Basic Custom Duty (BCD) of 25% on cells, 40% on modules, 10% on solar glass (from Sept), ALMM (Approved List of Models & Manufacturers) restricting Chinese imports in government/utility orders, and DCR mandates scaling from 40% to 55%.
+- US anti-dumping duties (55%) on Chinese solar cells/modules and Xinjiang forced labor import bans drive 50-60 GW annual export opportunity for top Indian players (e.g., Waaree Energies, Premier Energies).
+- Energy-intensive manufacturing companies (e.g., metals like GPIL, pharma like Neuland/Laurus) adopting captive solar power plants see 7-8% QoQ EBITDA margin expansion by reducing power costs and selling excess power on the Indian Energy Exchange (IEX).
+- Technology obsolescence is a major risk in solar cells: rapid transition occurs from Mono-PERC to TOPCon, HJT, IBC, and Tandem. Companies failing to upgrade technology risk severe margin collapse or insolvency.
+- Over-supply risk window: India's solar module installed capacity is projected to reach 100-120 GW by 2028 against domestic demand of ~58-60 GW. Profitability over a 12-18 month window is strong, but over-supply could hit in 2-3 years if export demand softens.
+## Niyam
+- [new/partly] Solar Value Chain Integration Screen: In the solar sector, prefer companies that backward-integrate into Solar Cell (and Ingot/Wafer) manufacturing over pure module assemblers, as cell capacity commands higher EBITDA margins (40-50% vs 11-13%) and creates long-term moat. | entry: Accumulate solar manufacturing stocks that have operational or active capex for Solar Cell manufacturing (>2 GW capacity). | exit: Exit if the company remains purely a module converter during period of domestic supply glut. | stop: number nahi diya
+- [new/no] Policy-Protection Solar Sector Risk & Catalyst Rule: Invest in Indian solar panel/cell manufacturers only while key protectionist policies (BCD 25% cells / 40% modules, ALMM, DCR 40-55%) remain active; exit immediately if import duties or DCR restrictions are diluted. | entry: Enter domestic solar sector leaders (Waaree, Premier Energies, Web-Sol) when DCR mandates require 40%-55% domestic content and ALMM restricts imports. | exit: Exit immediately if government reduces BCD tariffs, revokes ALMM, or dilutes DCR rules. | stop: number nahi diya
+- [new/yes] Captive Solar Power Margin Expansion Catalyst Screen: Screen for power-intensive manufacturing/metal/pharma companies commissioning captive solar power plants to capture a projected 7% to 8% QoQ EBITDA margin expansion from reduced power bills and IEX surplus power sales. | entry: Buy quality power-intensive manufacturing stocks (e.g., GPIL) upon announcement and commissioning of captive solar power projects. | exit: Exit if expected QoQ margin expansion fails to materialize within 2-4 quarters post-commissioning. | stop: number nahi diya
+- [new/no] Solar Cell Technology Obsolescence Filter: Avoid or exit solar cell manufacturing stocks that lag in upgrading cell technology (e.g., remaining on legacy Mono-PERC instead of transitioning to TOPCon / HJT / IBC / Tandem), as cell efficiency gaps lead to severe margin collapse. | entry: Avoid legacy cell makers; invest only in cell producers actively allocating capex to TOPCon or HJT technologies. | exit: Exit if company fails to transition to next-generation cell technology while peers upgrade. | stop: number nahi diya
+
+===== VIDEO 11 of 29 =====
+video: https://www.youtube.com/watch?v=10SwCXmeTyE
+title: Swing Trading ADVANCE EMA Indicator Strategy For Regular Income | Share Market strategies
+channel: Neeraj joshi
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Swing trading ke liye optimal timeframe 4-Hour (4H) ya 1-Day (1D) hai; 4H se chote timeframe par fake signals milte hain aur weekly/monthly par target aane me bahut samay lagta hai.
+- Normal candlestick ke bajaye Heikin Ashi candles ka upayog karein taaki market noise khatam ho aur trend ki spashtata mile.
+- Entry confirmation ke liye 50-period Exponential Moving Average (50 EMA), RSI (>50 for Buy, <50 for Short) aur Volume Moving Average filter ka upayog kiya jata hai.
+- Long (Buy) Entry Setup: Heikin Ashi green candle 50 EMA ko upar break kare, Volume bar Volume Moving Average line ke upar ho, aur RSI > 50 ho. Breakout candle ke high/close ke upar price nikalne par agli candle me entry lein.
+- Stop-Loss (Long): 50 EMA breakout candle ke low ke thoda neeche ya nazdeeki swing low ke neeche SL lagayein.
+- Target / Exit (Long): Entry ke baad 50 EMA ko hata kar 20 EMA plot karein. Jab koi candle 20 EMA ke neeche close de de ya RSI 50 ke neeche chala jaye, tab full exit karein.
+- Short (Sell) Entry Setup: Heikin Ashi red candle 50 EMA ko neeche break kare, Volume > Volume MA ho aur RSI < 50 ho. Breakdown candle ke low ke neeche price nikalne par short position lein.
+- Stop-Loss (Short): Breakdown candle ke high ke thoda upar ya nazdeeki swing high ke upar SL rakhein.
+- Target / Exit (Short): Jab koi candle 20 EMA ke upar close de de, tab short position exit karein.
+- Avoid Entry on Small Breakout Candles: Agar 50 EMA breakout candle bahut choti ho aur volume ka support na ho, to immediate entry na lein kyunki trend reversal ka risk hota hai; volume expansion ka intezaar karein.
+## Niyam
+- [new/yes] 4-Hour / Daily Heikin Ashi chart par 50 EMA breakout + Volume MA expansion + RSI > 50 hone par long (buy) position lein aur 20 EMA breakdown par exit karein | entry: Jab Heikin Ashi green candle 50 EMA ko upar cross karke close de, Volume Volume MA line ke upar ho aur RSI > 50 ho, tab breakout candle ke high ke upar agli candle me buy karein | exit: Jab koi candle 20 EMA ke neeche close ho jaye ya RSI < 50 chala jaye | stop: 50 EMA breakout candle ke low ke neeche ya paas ke swing low ke neeche
+- [new/yes] 4-Hour / Daily Heikin Ashi chart par 50 EMA breakdown + Volume MA expansion + RSI < 50 hone par short position lein aur 20 EMA breakout par exit karein | entry: Jab Heikin Ashi red candle 50 EMA ko neeche cross karke close de, Volume Volume MA line ke upar ho aur RSI < 50 ho, tab breakdown candle ke low ke neeche short karein | exit: Jab koi candle 20 EMA ke upar close de de | stop: 50 EMA breakdown candle ke high ke upar ya paas ke swing high ke upar
+- [new/yes] 50 EMA breakout candle agar bahut choti ho aur volume low ho to breakout valid hone par bhi immediate entry lene se bachein jab tak volume expansion na dikhe | entry: Low volume / tiny Heikin Ashi candle breakout par entry avoid karein; high confirmation/volume aane ke baad hi entry lein | exit: Standard strategy trailing exit | stop: Breakout candle low / swing low
+
+===== VIDEO 12 of 29 =====
+video: https://www.youtube.com/watch?v=14Juip7OXFM
+title: How to find a PSX Multibagger in 15 minutes
+channel: Youngs Capital
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Pakistan Stock Exchange (PSX) aur general stock markets mein 15 minute mein multibagger stocks screen karne ke 14 mukhya fundamental aur logical niyam bataye gaye hain.
+- Trend wali sectors chuno: Macro-economy aur govt policies ke favor wale sectors (jaise expansion me cement, auto, fertilizer) me invest karo. Out-of-favor ya dying sectors (jaise IPPs jinko govt contracts cancel kar rahi hai, Modarabas, Insurance) se bacho.
+- Top-Line Growth: P&L statement me pichhle 2 se 3 saal ke annual results me revenue/sales ki continuous upward trajectory honi chahiye.
+- Profit Margins: Warren Buffett ke mutabiq Gross Margin > 40% wali companies best hoti hain. Pakistan market me Gross Margin aur Net Margin (jaise Mari Petroleum Net Margin 38%) sector peers se kafi behtar hona chahiye.
+- Management Track Record: Dynamic management wali companies chuno (jaise Lucky, FGI, Attock, Lexson group); manipulated numbers, audit backlog aur weak management (jaise Dewan group) se door raho.
+- Free Float Sizing Filter: Ideal non-holding companies ka Free Float 20% se 50% (max 60%) ke beech hona chahiye. Agar public float > 90% hai aur promoters ke paas < 5-10% (jaise Al-Shaheer, Tally, Pervez Ahmed), to promoter interest kam hota hai. Holding companies (Hubco, Engro) isme exception hain.
+- Low Debt / Solvency: Company par Debt kam hona chahiye. Khaas karke Long-Term Debt bilkul kam ya zero hona chahiye (Short-term debt working capital/inventory ke liye chalta hai).
+- EPS Growth & Turnaround: Earnings Per Share (EPS) positive aur continuously badhta hua ho, ya fir negative se positive hone wali turnaround story ho.
+- Brand Loyalty & Levy Absorption: Innovating brands jo customer loyalty build karte hain aur statutory costs/levies ko khud absorb karte hain (jaise Haval ne 1% environmental levy customer par nahi daala), unki market longevity zyada hoti hai.
+- Export / Port Advantage: Global expansion potential ya geographic advantage wale businesses (jaise South Pakistan base cement companies jo sea-port se direct export kar sakti hain) ke paas extra runway hota hai.
+- Competitive Advantage / Monopoly Moat: High market share (>80% jaise Honda Atlas in bikes) ya zero/low competition monoply/duopoly suppliers (jaise PABC cans maker, ya fertilizer oligopoly) me multi-year pricing power hoti hai.
+- High P/E Growth Stocks ke liye PEG Ratio < 1.0: Fast-growing prospective multibagger stocks ki P/E ratio sector average se kafi zyada (jaise Ghandhara P/E 73 vs sector 10-12) ho sakti hai. Aisi jagah P/E reject mat karo, PEG ratio = P/E / EPS Growth Rate calculate karo. Agar PEG < 1.0 hai to stock undervalued hai.
+- Free Cash Flow (FCF) Positive Turning Catalyst: Jaise hi company ka Free Cash Flow positive hota hai, debt reduction aur low finance cost ke kaaran stock price double/multibagger banne lagta hai (jaise DOL, Thatta Cement).
+- TAM (Total Addressable Market) Runway: Un sectors ko chuno jaha domestic per capita consumption global average se bahut kam ho (jaise Pakistan auto ownership 126 per 1k vs global 350; chicken consumption 6kg vs global 18kg).
+- Asset-Light Opex vs Asset-Heavy CapEx: Asset-light/Opex businesses (jaise car assembly lines, pharma processing) me Return on Equity (ROE > 100%) ko dekho. Asset-heavy CapEx businesses (jaise Textile mills) me Book Value aur asset backing ko dekho.
+## Niyam
+- [new/yes] Pichhle 2 se 3 saal ke annual financial statements mein top-line revenue/sales mein lagataar upward growth trajectory honi chahiye. | entry: Sales/Revenue 2-3 saal se lagataar badhne par screen karke long position lein | exit: Sales growth flat ya negative hone par exit karein | stop: number nahi diya
+- [new/yes] Warren Buffett Gross Margin Screen: Gross Profit Margin > 40% ya sector peers ke average se significantly zyada hone par hi multibagger candidate select karein. | entry: Gross Profit Margin > 40% (ya sector lead margin) hone par buy screening me shamil karein | exit: Gross margin sector average se neeche girne par exit karein | stop: number nahi diya
+- [new/yes] Ideal Free Float Filter (20% - 50%): Non-holding company mein Free Float 20% se 50% (maximum 60%) ke beech hona chahiye; Public float > 90% (promoter share < 10%) wali companies ko strictly avoid karein. | entry: Screen for non-holding operating companies with Free Float between 20% and 50% | exit: Free float > 60% hone par ya promoter stake zero ke paas jaane par exit | stop: number nahi diya
+- [twist/yes] Long-Term Debt Avoidance Rule: Company ke capital structure mein Long-Term Debt minimal ya zero hona chahiye; Short-Term Debt working capital ke liye acceptable hai. | entry: Long-Term Debt to Equity minimal hone par position lein (exact ratio number nahi diya) | exit: Long-term debt heavy badhne par exit | stop: number nahi diya
+- [twist/yes] High P/E Growth Stock PEG Ratio Filter (< 1.0): High-growth multibagger stocks ki P/E ratio sector average se kafi high hone par P/E ignore karke PEG (P/E / EPS Growth Rate) calculate karein; PEG < 1.0 hone par buy karein. | entry: Stock P/E > Sector Average hone par agar PEG Ratio = (P/E) / (EPS Growth %) < 1.0 ho to buy karein | exit: PEG Ratio > 1.0 hone par overvalued maan kar exit/trim karein | stop: number nahi diya
+- [new/yes] Free Cash Flow (FCF) Turning Positive Catalyst: Fundamental screen par jin companies ka Free Cash Flow negative se positive shift ho raha ho unhe immediate buy/accumulate karein. | entry: Free Cash Flow statement me FCF negative se positive (+ve) turn hone par long position lein | exit: FCF persistent negative zone me dobara jane par exit | stop: number nahi diya
+- [new/yes] Asset-Light Opex vs Asset-Heavy CapEx Valuation Rule: Asset-light/operating heavy businesses (Assembly, Pharma, FMCG) me ROE (> 100% or very high) ko prioritise karein; Capital-heavy CapEx manufacturing (Textile) me Book Value / Asset backing ko check karein. | entry: Asset-light high ROE businesses ya high Book Value CapEx businesses me entry lein | exit: ROE collapse hone ya asset quality deteriorate hone par exit | stop: number nahi diya
+- [new/no] In-Trend Sector Macro Selection Filter: Macro economy and government policies ke saath chalne wale in-trend/cyclical sectors (Cement, Auto, Fertilizer in expansion) me hi stock selection karein; fading policy/IPPs/Modarabas ko avoid karein. | entry: Favorable government policy aur economic expansion phase wale in-trend sector ke leaders ko select karein | exit: Govt contract cancellation ya unfavorable policy changes aane par sector exit | stop: number nahi diya
+- [new/partly] High Market Share / Oligopoly Moat Selection: Un companies ko multibagger ke roop me chuniyen jinka market share > 80% ho (jaise Honda Atlas in bikes) ya specific niche supplier monopoly/duopoly (jaise PABC cans) ho. | entry: Market share > 80% ya single/duopoly supplier status wali moat companies ko long-term buy karein | exit: Naye strong competitor entry se market share break hone par exit | stop: number nahi diya
+- [new/partly] TAM (Total Addressable Market) Low Penetration Runway Filter: Un sectors ki companies me invest karein jahan domestic per capita consumption global average ke 50% se bhi kam ho (jaise Auto ownership 126 vs global 350 per 1k; Chicken 6kg vs global 18kg). | entry: Domestic penetration < 50% of global average wale sectors ke category leaders me buy position lein | exit: Domestic consumption saturation level par pahunchne par exit | stop: number nahi diya
+
+===== VIDEO 13 of 29 =====
+video: https://www.youtube.com/watch?v=1YfnWvrPDxg
+title: Expert Swing Trading Strategies in Hindi with 90% accuracy 🔥
+channel: CryptoVel
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Video mein 21 EMA (Exponential Moving Average) indicator par aadharit trend reversal entry aur position sizing/capital management ke rules bataye gaye hain.
+- 21 EMA chunte samay logic diya gaya ki stock market aur crypto futures mein mahine ke 4 weekends nikalne par 20-22 trading days hote hain, isliye 21 period ka EMA ek standard monthly moving average ka kaam karta hai.
+- Money management: Total capital ko kam se kam 30 trades mein divide karein ya per trade max risk 2% se 3.33% tak rakhein taaki 30 consecutive losses hone par hi account wipe out ho.
+- Position size aur leverage: Risk Amount / (Entry Price - Stop Loss Price) ke formula se required dollar/rupee position calculate karein. Leverage (1x-3x) tabhi lein jab required position size account balance se zyada ho.
+- 21 EMA Bullish / Bearish Reversal Setup: EMA ke breakout ke baad pullback candle (red for long, green for short) ka wait karein. Agle 2-3 candles ke andar us pullback candle ka High/Low break hone par hi entry lein.
+- Target aur Trailing SL: 1:1 risk-reward aane par 30-50% partial profit book karein (T1). Baaki position 1:2 (T2) ya structural lower-high / higher-low swing points break hone tak trail karein.
+## Niyam
+- [new/yes] 30-Trade Capital Division & Dynamic Leverage Position Sizing Rule: Account capital ko minimum 30 trades me divide karke per trade max risk 2.0% se 3.33% rakhein. Required Position Size = (Account Capital * Risk %) / |Entry Price - SL Price|. Leverage tabhi lein jab Position Size > Account Balance ho. | entry: Har trade me max risk = Total Capital / 30 (jaise Rs 10,000 capital par max risk Rs 333 per trade). Calculation ke mutabiq exact quantity buy/sell karein. | exit: Minimum 1:2 se 1:3 risk-reward ratio aane par ya structural trailing SL hit hone par exit karein. | stop: Pre-defined max risk value (e.g., $20 on $1000 account balance or Rs 333 on Rs 10,000 account).
+- [new/yes] 21 EMA Pullback Reversal Long Setup: Jab price 21 EMA ke upar candle close kare aur uske baad ek red pullback candle bane (jo 21 EMA ke neeche close na ho), tab agle 2-3 candles ke andar us red candle ka High breakout hote hi Long entry lein. | entry: 21 EMA ke upar bane red pullback candle ka High agle 2 se 3 candles me break hone par Buy/Long entry lein. | exit: 1:1 RR par 30-50% profit book karein, baaki 1:2 (T2) ya higher-low swing level trail karke exit karein. | stop: Pullback candle ke Low ke neeche ya 21 EMA ke thoda neeche ya recent swing low ke neeche.
+- [new/yes] 21 EMA Pullback Reversal Short Setup: Jab price 21 EMA ke neeche candle close kare aur uske baad ek green pullback candle 21 EMA ke neeche hi bane, tab agle 2-3 candles ke andar us green candle ka Low breakdown hote hi Short entry lein. | entry: 21 EMA ke neeche bane green pullback candle ka Low agle 2 se 3 candles me breakdown hone par Sell/Short entry lein. | exit: 1:1 RR par 30-50% profit book karein, baaki 1:2 (T2) ya structural lower-high swing level breaking tak hold karein. | stop: Green pullback candle ke High ke upar ya 21 EMA ke thoda upar ya recent swing high ke upar.
+- [twist/yes] Structural Market Structure Trailing Exit Rule: Profitable position me 1:1 R:R hit hone ke baad trailing SL ko har naye local lower-high (short position) ya higher-low (long position) par shift karein aur jab tak local swing point break hokar candle close na ho tab tak full position hold karein. | entry: Existing profitable trade jahan 1:1 R:R (T1) achieve ho chuka ho. | exit: Jab price recent lower-high swing point ke upar (short trade me) ya recent higher-low swing point ke neeche (long trade me) candle close de tab full position exit karein. | stop: Dynamic trailing stop loss placed at the latest validated local swing high/low.
+
+===== VIDEO 14 of 29 =====
+video: https://www.youtube.com/watch?v=1l3OEha70og
+title: One Up on Wall Street | Chapter 1 | The Making of a Stockpicker
+channel: Everything Books
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Peter Lynch ke shuruati anubhav aur Flying Tiger stock: College ke dauran $7 per share par Flying Tiger stock kharida jab unhone air freight ke baare me padha; wartime demand ke karan stock me zabadast tezi aayi aur yeh unka pehla 5-bagger bana.
+- Local Common Sense / Retail Scuttlebutt Advantage: Individual investors ko Wall Street analysts se pehle ground reality dikhti hai (konsa store crowded hai, konse products baar-baar kharide ja rahe hain, jaise Dunkin' Donuts, L'eggs Hosiery, The Limited).
+- Fragile Chain-of-Events Business Risk: Un business models se bachein jo kisi unpredictable ya fragile chain of events par nirbhar karte hain (jaise Maine Sugar me farmers dwara nayi crop adopt karne me deri hone se business fail ho gaya).
+- Qualitative Logic vs Academic Quant Models: Stock picking sirf mathematical science ya complex quant formulas / Efficient Market Hypothesis par nirbhar nahi hai; logic aur business execution ki samajh zyaada mahatvapurna hai.
+- Behavioral Trap - Complex Tech vs Simple Familiar Growth: Un-samajh trendy high-tech stocks ke peeche bhaagne ke bajaye un sadharan aur familiar businesses me invest karein jo quietly expand kar rahe hain aur jinke products log rozmarra ki zindagi me pasand karte hain.
+## Niyam
+- [known/no] Everyday Ground-Reality Scuttlebutt Filter: Invest in simple B2C companies by observing real-world consumer behavior, crowded stores, and repeat product demand before institutional analysts cover them. | entry: Jab retail stores/supermarkets me kisi product/brand ki heavy consumer demand aur repeat buying dikhe | exit: number nahi diya | stop: number nahi diya
+- [new/no] Fragile Multi-Step Chain-of-Events Avoidance Screen: Reject investments in companies whose turnaround or growth model depends on a fragile, unproven chain of external adoption events or slow third-party behavior changes. | entry: NA (Avoidance filter) | exit: Exit immediately if business execution relies on an unpredictable chain of third-party adoption steps | stop: number nahi diya
+- [new/no] Simple Understandable Business vs Complex High-Tech Filter: Avoid investing in complex, trendy high-tech stocks that you do not understand; prioritize simple, familiar B2C businesses quietly expanding their footprint. | entry: Kharido sadharan, familiar businesses jab woh quietly earnings aur store footprint expand kar rahe hon | exit: number nahi diya | stop: number nahi diya
+
+===== VIDEO 15 of 29 =====
+video: https://www.youtube.com/watch?v=1wDAhDZUP3k
+title: Top 5 Strategies on When to Buy Sell Stocks | CA Rachana Ranade
+channel: CA Rachana Phadke Ranade
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Morning Star pattern mein 3 candles hoti hain: pehli big red, doosri doji, teesri big green. Entry tab li jati hai jab 3rd candle 1st red candle ko engulf kare ya uske upar close ho. Stop-loss doji (2nd candle) ke lowest wick point par rakha jata hai.
+- Evening Star pattern mein 3 candles hoti hain: pehli big green, doosri doji, teesri big red. Entry tab li jati hai jab 3rd candle 1st green candle ko engulf kare ya uske neeche close ho. Stop-loss doji (2nd candle) ke highest wick point par rakha jata hai.
+- Head and Shoulders pattern mein Left aur Right shoulder ki height lagbhag barabar hoti hai aur Head higher high banata hai. Neckline breakdown par Futures mein short entry li jati hai. Target Head se Neckline ki vertical distance ko breakdown point se neeche nikal kar rakha jata hai. Stop-loss Right Shoulder ka peak hota hai.
+- Inverted Head and Shoulders pattern mein Neckline breakout par Long entry li jati hai. Target Neckline se Head low tak ka vertical distance hota hai jo breakout point ke upar add kiya jata hai. Stop-loss Right Shoulder ka low point hota hai.
+- Pivot Points Standard ko TradingView par 'Fibonacci' type select karke use kiya jata hai. Pivot (P) level respect karke jab price R1 ko strong volume ke saath break karta hai to entry banti hai. R2 par partial profit aur high volume ke saath R3 tak target set kiya jata hai.
+- RSI indicator mein custom parameters 60-40 set kiye jaate hain. Jab RSI 60 ko neeche se upar cross karta hai to strong momentum ka signals milta hai aur buy entry banti hai. Jab RSI 80 par pahunchta hai to stock overbought/tired ho jata hai aur exit signal milta hai.
+- Triple Confluence Strategy mein teenon factors ek saath check kiye jaate hain: (1) RSI > 60 breakout, (2) Volume pichle 5 trading sessions se sabse jyada (highest volume), aur (3) Price Pivot (P) ke upar breakout dekar R1 break kare. Exit RSI 80 touch hone par kiya jata hai.
+## Niyam
+- [new/yes] Morning Star Bullish Reversal Setup with Specific SL Rule | entry: Prior downfall ke baad 3-candle pattern (1st big red, 2nd doji, 3rd big green) bane; Jab 3rd green candle 1st red candle ko engulf kare YA 3rd candle completely 1st red candle ke upar close ho tab Buy karein. | exit: Bullish trend reversal ride karein ya next resistance level par exit karein. | stop: 2nd candle (doji candle) ka lowest wick point.
+- [new/yes] Evening Star Bearish Reversal Short Setup with Specific SL Rule | entry: Prior uptrend ke baad 3-candle pattern (1st big green, 2nd doji, 3rd big red) bane; Jab 3rd red candle 1st green candle ko engulf kare YA 3rd candle 1st green candle ke neeche close ho tab Futures mein Short entry lein. | exit: Bearish trend target / reversal signal aane par exit. | stop: 2nd candle (doji candle) ka highest wick point.
+- [new/yes] Classic Head and Shoulders Bearish Breakdown Setup | entry: Left Shoulder, Head (higher high), aur Right Shoulder banne ke baad trough points ko jodhne wali Neckline jab downward side break ho tab Short position lein (Futures me). | exit: Target = Head peak se Neckline tak ka vertical distance, jo Neckline breakdown point se neeche subtract karke nikalta hai. | stop: Right Shoulder ka peak/highest price point.
+- [new/yes] Inverted Head and Shoulders Bullish Breakout Setup | entry: Downtrend ke baad Inverted Head & Shoulders pattern banne par, jab price Neckline ke upar breakout de tab Long (Buy) position lein. | exit: Target = Neckline se Head bottom tak ka vertical distance, jo Neckline breakout point ke upar add karke nikalta hai. | stop: Right Shoulder ka lowest price point.
+- [new/yes] Fibonacci Pivot Point R1/R2 Breakout Strategy | entry: TradingView par Pivot Points Standard ko 'Fibonacci' type par set karein; Jab price Pivot (P) level ko respect kare aur strong volume ke saath Resistance 1 (R1) ko break kare tab Buy karein. | exit: R2 par partial profit booking karein; Agar R2 par volume high rahe to R3 resistance tak hold karein. | stop: Pivot Point (P) line ke neeche closing par (exact buffer number nahi diya).
+- [new/yes] RSI 60-80 Momentum Swing Strategy | entry: RSI indicator ko 60-40 levels par set karein; Jab RSI line 60 level ko neeche se upar cross kare tab Long position lein. | exit: Jab RSI 80 level par pahuche ya 80 ke paas tiredness/reversal dikhaye tab full position exit karein. | stop: RSI 60 level ke neeche dobara drop hone par ya recent swing low par (exact stop loss price number nahi diya).
+- [new/yes] Confluence Breakout Setup: Pivot Point + RSI 60 + 5-Day Volume High | entry: Ek saath 3 shartein poori hone par Long Buy karein: (1) RSI 60 ke upar cross kare, (2) Current candle ka Volume last 5 trading sessions ke highest volume se jyada ho, (3) Price Pivot (P) ke upar breakout dekar R1 break kare. | exit: Jab RSI 80 ko touch kare tab position completely exit karein; R2/R3 levels par target monitoring karein. | stop: Pivot (P) level ke neeche close hone par (exact number nahi diya).
+
+===== VIDEO 16 of 29 =====
+video: https://www.youtube.com/watch?v=2AG5N6NhSEw
+title: This Swing Trading Strategy was Backtested on 2000 Stocks — Here’s What Happened
+channel: Investing with Harsh & Apoorva
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Impulse Pullback Swing Trading Strategy: 5.5 saal ke daily chart data par Market Cap > Rs 500 crore ke 1,958 stocks par backtest ki gayi strategy.
+- Impulse Move Filter: 1 se 4 daily candles ke andar pehli candle ke Low se aakhri candle ke Close tak 10% ya usse zyaada ki tezi (move >= 10%) honi chahiye.
+- Clean Candle Filter: Impulse move ki sabhi 1-4 candles 'clean/green' honi chahiye (sellers ka pressure nahi hona chahiye). Video me iske liye unka proprietary 'Novawith Indicator 3' use kiya gaya hai.
+- Limit Entry Rule: Impulse move ke top par buy mat karo. Pehli candle ke Low se 3% upar Buy Limit Order lagakar rakho aur price pullback ka wait karo.
+- Stop-Loss Rule: Pehli candle ke Low se 0.5% neeche Stop Loss rakho (Entry price se kul risk taqreeban 3.5% ka rehta hai).
+- Target Rule: Impulse move ki aakhri candle ka High price hi Target hoga (Risk-to-Reward ratio lagbhag 1:3 rehta hai).
+- Timeout Rule: Agar 30-45 din ke andar limit order fill nahi hota ya fill hone se pehle hi price stop-loss level tod deta hai, to order cancel kar do.
+- Position Sizing & Capital Allocation: Portfolio ko max 30 slots/positions me baanto (har trade me max 1/30th ya 3.33% capital deployment). Agar 30 slots full hain to naye signals skip karo.
+- Market Regime Filter: Yeh momentum system sirf confirmed Bull Market / strong upward market momentum aur acchi market breadth me sabse behtar kaam karta hai; sideways ya bearish market me ise use mat karo.
+- Backtest Performance Stats: Win rate 32.7% (low accuracy), Avg Winner +10.8%, Avg Loser -3.81% (gap downs included), 5.5 saal me CAGR 57.3% vs Nifty Smallcap 100 CAGR 18.9%, Max Drawdown -24.7% vs Smallcap Index -33.4%.
+## Niyam
+- [new/yes] Impulse Pullback Swing Strategy: Market Cap > 500 Cr stocks me jab 1-4 daily candles me 10%+ ki tezi bane aur sabhi candles clean (green) hon, tab pehli candle ke low se 3% upar Buy Limit lagayein, SL pehli candle ke low se 0.5% neeche aur Target impulse candle ka High rakhein. | entry: Pehli impulse candle ke Low price se 3% upar Limit Buy Order lagayein aur price ke pullback hone ka wait karein. | exit: Impulse move ki aakhri candle ka High price touch hote hi full target book karein. | stop: Pehli impulse candle ke Low price se 0.5% neeche (Entry se approx 3.5% risk).
+- [new/yes] Impulse Pullback Position Sizing Rule: Trading capital ko max 30 equal slots (har position me max 3.33% capital) me split karein; agar sabhi 30 slots full hon to naye buy signals skip karein. | entry: Jab slots khali hon aur valid setup bane tab 1/30th portfolio value deploy karein. | exit: Target ya Stop loss hit hone par slot khali karein. | stop: N/A
+- [new/partly] Bull Market Momentum Regime Filter: Impulse pullback swing system ko sirf tabhi active rakhein jab broad market (Nifty / Smallcap index) confirmed uptrend/bull phase aur strong market breadth me ho; sideways ya bear market me is system ko paused rakhein. | entry: Broad market index uptrend / bull phase me hone par hi impulse pullback trades execute karein. | exit: Market regime sideways ya bearish hone par naye momentum trades lene se bachein. | stop: N/A
+
+===== VIDEO 17 of 29 =====
+video: https://www.youtube.com/watch?v=2G78zkuQSc0
+title: The Heikin Ashi Trading Strategy (Simple & Effective)
+channel: TradingLab
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Heikin Ashi (HA) candles real price ka average calculate karke noise ko kam karti hain. HA Uptrend ki pehchaan: Sabhi candles green, badi body, aur lower wick bilkul nahi. HA Downtrend ki pehchaan: Sabhi candles red, badi body, aur upper wick bilkul nahi.
+- Trend reversal indicator: HA chart par Doji candle (chhoti body aur dono taraf wicks) trend ke kamzor hone aur reversal ka ishara deti hai.
+- Stochastic Indicator (RSI jaisa): Oversold zone (neeche ki line ke neeche cross) hone par bullish reversal aur Overbought zone (upar ki line ke upar cross) hone par bearish reversal track karta hai.
+- Reversal Trade Rule (Long): Weak downtrend me Stochastic oversold zone me cross ho + HA Doji candle dikhe + Uske baad 2 continuous Green HA candles bane jinki sirf UPPER wick ho (lower wick bilkul na ho) -> 2nd green candle ke close par Long entry.
+- Reversal Trade Rule (Short): Weak uptrend me Stochastic overbought zone me cross ho + HA Doji candle dikhe + Uske baad 2 continuous Red HA candles bane jinki sirf LOWER wick ho (upper wick bilkul na ho) -> 2nd red candle ke close par Short entry.
+- Yeh strategy 1-minute timeframe (intraday/scalping) par achhi tarah kaam karti hai.
+## Niyam
+- [new/yes] Heikin Ashi + Stochastic Bullish Reversal Strategy: Jab Stochastic oversold zone (<20) me ho aur weak downtrend me HA Doji candle bane, tab 2 लगातार green HA candles (sirf upper wick, zero lower wick) banne par Long entry lein. | entry: Weak downtrend me Stochastic oversold cross ke baad HA Doji bane, phir लगातार 2 green HA candles (badi body, zero lower wick) close hote hi 2nd candle ke close par Long entry lein. | exit: number nahi diya | stop: number nahi diya
+- [new/yes] Heikin Ashi + Stochastic Bearish Reversal Strategy: Jab Stochastic overbought zone (>80) me ho aur weak uptrend me HA Doji candle bane, tab 2 लगातार red HA candles (sirf lower wick, zero upper wick) banne par Short entry lein. | entry: Weak uptrend me Stochastic overbought cross ke baad HA Doji bane, phir लगातार 2 red HA candles (badi body, zero upper wick) close hote hi 2nd candle ke close par Short entry lein. | exit: number nahi diya | stop: number nahi diya
+
+===== VIDEO 18 of 29 =====
+video: https://www.youtube.com/watch?v=2LCUse19lbk
+title: Ace investor Rakesh Jhunjhunwala Decodes Market Excitement | Exclusive | India Today Conclave
+channel: India Today
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Rakesh Jhunjhunwala emphasizes that trading or investing with borrowed money (leverage) exponentially increases risk; investors should only use surplus capital so that losses do not cause emotional or financial distress.
+- Stock market valuations will ultimately be dictated by actual earnings and cash flows rather than hype; expensive new-age IPOs lacking earnings ('kagaz ke phool') will face sharp valuation corrections.
+- Structural Macro Thesis: India's household savings are rapidly financializing (moving from physical assets like real estate and gold into equity markets), which supports a multi-decade structural bull market.
+- Promoter integrity, dedication, and management execution are the most essential non-negotiable criteria when picking fast-growing compounder companies.
+## Niyam
+- [new/no] Bina leverage/karz ke sirf swayam ke kamaye hue surplus funds se hi market me invest ya trade karein taaki loss hone par emotional ya financial damage na ho (number nahi diya) | entry: Jab surplus personal capital uplabdh ho | exit: number nahi diya | stop: number nahi diya
+- [new/partly] Bina actual earnings/profit wale narrative-driven aur hyper-valued stocks/IPOs ('kagaz ke phool') ko buy karne se bachein kyunki lambi avadhi me share price hamesha actual business earnings par hi base hota hai | entry: Avoid high PE/unprofitable hype stocks; buy only when earnings justify valuation | exit: Valuation disconnect peak par aane par exit karein | stop: number nahi diya
+- [new/no] Indian equity market me long-term structural bull run macro position lein jab household savings physical assets se financial assets (equities) ki taraf shift ho rahi hon | entry: Macro financialization trend confirmation par equity allocation badhayein | exit: number nahi diya | stop: number nahi diya
+- [new/no] Fast-growing companies me position lene se pehle promoter integrity, dedication aur management track record ko sabse pehla filter banayein | entry: High promoter integrity + fast business growth zone me | exit: Management governance issue / integrity breach par exit | stop: number nahi diya
+
+===== VIDEO 19 of 29 =====
+video: https://www.youtube.com/watch?v=2jqAaEqhvuM
+title: Berkshire Hathaway 2022 Annual Shareholder Meeting | Edited to 1 Hour | Clear, Precise, Succinct
+channel: Billionaire Philosophy
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Warren Buffett aur Charlie Munger ne 2022 Annual Shareholder Meeting me asset allocation, inflation protection, cash management, aur business selection ke mukhya siddhant bataye.
+- Cash Reserve Strategy: Financial crisis (2008-09 jaise) me survive karne aur oppurtunity ka fayda uthane ke liye cash ko strictly short-term Treasury Bills (US T-Bills) me rakhna chahiye, na ki commercial paper ya money market funds me.
+- Share Buyback Value Addition: Jab ek achhi earnings wali company apne shares ko right price par repurchase karti hai, to bina koi naya paisa lagaye aapka business ownership percentage saalon me (jaise American Express me 150M shares se 20% ownership) badh jata hai.
+- Productive vs Non-Productive Assets: Investment hamesha productive assets (kheti, rental apartments, earnings dene wale businesses) me karna chahiye jo physical goods ya cash flow generate karte hain. Bitcoin/Crypto jaise non-productive assets me zero intrinsic value hoti hai kyunki woh Greater Fool Theory par chalte hain.
+- Business Selection Filter: Un businesses me invest karo jo itne saral aur strong moat wale hon ki unhe koi aam ya kamzor management bhi bina nuksan ke chala sake ('Guy with Alzheimer's can run it').
+- Inflation Protection: 7%+ inflation ke daur me best hedge kisi asset class ya stock me nahi balki apni personal competence/skill me invest karna hai, kyunki skill ko na to inflate kiya ja sakta hai aur na hi us par tax lagta hai.
+## Niyam
+- [new/partly] Financial panic se bachne aur liquidity crises me opportunities capture karne ke liye emergency cash reserve ko kisi commercial paper ya money market funds ki bajaye strictly Short-Term Government Treasury Bills me hold karein. | entry: Extreme market crash ya liquidity crunch me Treasury Bills se cash nikal kar undervalued equities buy karein. | exit: number nahi diya | stop: number nahi diya
+- [new/yes] High-profit generating companies me tabhi position lo/hold karo jab company fair valuation par systematically apne outstanding shares repurchase (buyback) kar rahi ho, jisse long-term equity ownership percentage bina naya capital lagaye badhta rahe. | entry: High Net Income wali companies jo continuous share buyback kar rahi hon aur valuation fair/cheap ho. | exit: Jab company grossly inflated P/E multiples par buybacks kare ya earnings power khatam ho jaye. | stop: number nahi diya
+- [new/yes] Capital allocation strictly un productive assets (farms, rental real estate, operating businesses) me karein jo tangible income/yield generate karte hain; zero intrinsic cash flow wale non-productive assets (jaise Bitcoin/crypto) se door rahein. | entry: Asset class chunne me sirf unhe chuno jinka positive internal cash yield ya profit share ho. | exit: Non-productive assets me zero capital allocate karein. | stop: number nahi diya
+- [new/no] Un businesses me long-term compounding position lo jinka business model aur competitive advantage (moat) itna saral aur durable ho ki mediocre ya poor management aane par bhi business earnings affect na hon. | entry: Simple operating model, low technology risk, strong pricing power wali companies me long position. | exit: Jab business ko survive karne ke liye exceptional executive genius par nirbhar rehna pade. | stop: number nahi diya
+- [new/partly] Jab macro economy me CPI inflation rate > 7% ke upar chala jaye, tab financial assets ya speculative vehicles me risk lene ke bajaye specialized personal skills/capabilities me reinvestment ko priority dein. | entry: CPI Inflation > 7% confirm hone par. | exit: number nahi diya | stop: number nahi diya
+
+===== VIDEO 20 of 29 =====
+video: https://www.youtube.com/watch?v=3J_MIARu9BE
+title: Only Setup You Need for Swing Trading in 2026 | Ft. Priyank Sharma
+channel: Upsurge Club
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Priyank Sharma ne 1-hour timeframe par Triple EMA (30, 50, 100) aur Break of Structure (BOS) ko combine karke ek Swing Trading strategy batayi hai.
+- Indicator Setup: Chart par 3 Exponential Moving Averages lagayein - 30 EMA (Fast/Yellow), 50 EMA (Medium/Blue), aur 100 EMA (Slow/Brown).
+- Entry Alignment Filter: Teenon EMAs pehle aapas mein squeeze/cross ho. Entry ke waqt tezi ke liye 30 EMA > 50 EMA > 100 EMA (proper bullish stacking) aur mandi ke liye 30 EMA < 50 EMA < 100 EMA (proper bearish stacking) hona zaruri hai.
+- Long (Buy) Entry: Jab 30 EMA sabse upar nikal jaye, tab price ke EMA retest karke banaye gaye pehle swing high ke breakout par 2 candle close hone par long entry lein.
+- Short (Sell) Entry: Jab 30 EMA sabse neeche chala jaye, tab price ke EMA retest karke banaye gaye pehle swing low ke breakdown ke neeche 2 candle close hone par short entry lein.
+- Invalidation Condition: Breakout hone se pehle agar 30 EMA wapas doosre EMAs ko reverse cross kar de to trade setup cancel ho jata hai.
+- Stop-Loss: Entry se pehle retest ke dauran bana swing low (long entry ke liye) ya swing high (short entry ke liye).
+- Target & Trailing: Pehla target 1.5 R (Risk-Reward). Position trail karne ke liye 50 EMA ke opposite breakout par soft exit karein, ya 100 EMA ke upar/neeche hard trailing stop-loss lagayein.
+## Niyam
+- [new/yes] 1-Hour Triple EMA (30-50-100) with Break of Structure (BOS) Swing Strategy: Buy when 30 EMA > 50 EMA > 100 EMA and price breaks the retest swing high with 2 candle closes. Short when 30 EMA < 50 EMA < 100 EMA and price breaks retest swing low with 2 candle closes. | entry: Long: 30 EMA > 50 EMA > 100 EMA alignment ke baad price ke EMA retest swing high ke upar 2 candle close hone par. Short: 30 EMA < 50 EMA < 100 EMA alignment ke baad retest swing low ke neeche 2 candle close hone par. | exit: First target at 1.5 R risk-reward. Trailing exit: Price 50 EMA ko opposite side breakout kar de to full exit (soft exit), ya 100 EMA par hard trailing stop-loss maintain karein. | stop: Long SL: Retest ke dauran bana swing low. Short SL: Retest ke dauran bana swing high.
+
+===== VIDEO 21 of 29 =====
+video: https://www.youtube.com/watch?v=3R0CARx0jGA
+title: How To Trade 52 Week High Stocks | 52 Week High Trading Strategy | Dhan
+channel: Dhan ⚡
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- 52-Week High / All-Time High (ATH) ke paas hone wale momentum stocks ko trade karne ke liye specific 2-hour chart swing strategy batayi gayi hai.
+- Defensive sectors (jaise FMCG/IT) ko avoid karein; sirf cyclicals aur growth sectors (Industrials, Chemicals, Metals, Financials) ke stocks slect karein.
+- Indicators: 2-hour chart par 30 MA aur 100 MA (1:3 ya 1:4 gap ratio) ka bullish crossover aur Supertrend (10, 5) filter use hota hai.
+- Aggressive Traders: Bullish MA crossover aur price Supertrend ke upar hote hi 52-week high ke paas buy karein.
+- Conservative Traders: 30-minute chart par minor pullback/correction ki wait karein aur fir upward reversal par entry lein.
+- Target & Exit: Gain 3% se 3.5% hone par 70% position exit karein. Baaki 30% position ko Supertrend (10, 5) ke neeche price close hone tak trail karein.
+- Breakout Selection: Un stocks ko prefer karein jo kam se kam 9-10 hafton (weeks) ki consolidation ke baad naya 52-week high tod rahe hon, bajaaye unke jo lagatar daily high bana rahe hon.
+- Re-entry Rule: Agar pehla trade ~2.5-3% loss par exit ho jaye aur stock dobara ATH tod kar fresh buy signal de, toh 2nd attempt me win probability pehle se zyada hoti hai.
+- ADX Filter: Trade accuracy aur win-rate badhane ke liye optional condition ki tarah 2-hour chart par ADX > 30 filter use kar sakte hain.
+## Niyam
+- [new/yes] 52-Week High Non-Defensive Swing Strategy: Buy non-defensive sector stocks (Industrials, Chemicals, Metals, Financials) within 0-10% of 52-week high when 2-hour chart 30 MA > 100 MA and price > Supertrend (10, 5). | entry: Aggressive: Buy immediately when 2-hour 30 MA is above 100 MA and price is above Supertrend (10, 5) near 52-week high. Conservative: Wait for pullback on 30-min chart and buy on upward turn. | exit: Book 70% profit at +3% to +3.5% target. Trail remaining 30% position until 2-hour price closes below Supertrend (10, 5) or 30/100 MA bearish crossover occurs. | stop: 2-hour close below Supertrend (10, 5) (approx 2.5% to 3% risk).
+- [new/yes] Multi-Week Consolidation Breakout Filter: Prefer 52-week high trades in stocks breaking out after at least 9-10 weeks of consolidation rather than stocks making continuous daily new highs. | entry: Filter 52-week high scanner candidates; take trade only if previous 52-week high occurred at least 9-10 weeks ago. | exit: As per base 52-week high trailing rules. | stop: As per base strategy SL.
+- [new/yes] Second-Attempt ATH Breakout Re-Entry Rule: If a 52-week high trade stops out with a minor loss (~2.5-3%) and the stock re-breaches ATH with fresh 2-hour 30/100 MA and Supertrend (10, 5) alignment, re-enter as the 2nd attempt carries a higher success rate. | entry: Re-enter long position on 2nd ATH breach after 1st attempt stop-out when 2-hour 30 MA > 100 MA and price > Supertrend (10, 5). | exit: Book 70% at +3-3.5% gain, trail 30% with Supertrend (10, 5). | stop: Close below 2-hour Supertrend (10, 5).
+- [new/yes] ADX > 30 Trend Strength Filter for 52-Week High Swing Trades: Filter and enter 52-week high swing setups only when 2-hour ADX is above 30 to increase trade win-rate. | entry: Buy 52-week high breakout setup (30/100 MA cross + Supertrend 10,5) only when 2-hour ADX > 30. | exit: Same as base setup. | stop: Same as base setup.
+
+===== VIDEO 22 of 29 =====
+video: https://www.youtube.com/watch?v=3ReWTQwp6gI
+title: Swing Trading Strategy + Scanner + Backtested Data | Free.. Free.. Free..🤩
+channel: Pro Trader Aakash
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Strategy is designed for swing trading on F&O universe (~200 stocks) to ensure high liquidity for easy entry and exit.
+- Filtration is done on a Weekly timeframe every Friday after market close (takes ~5-30 minutes).
+- Filter Condition 1: Current week low is the lowest in the last 10 weeks, OR the combined lowest low of the last 2 weeks is the lowest in 10 weeks.
+- Filter Condition 2: Weekly candlestick structure must be bullish (close price must be very near the high of the single week or combined 2 weeks).
+- Entry Rule: Buy on Daily chart when price breaks above the signal week's High within a 2-week window. If entry is not triggered in 2 weeks, cancel signal.
+- Vanilla Strategy Setup (Fixed SL/Target): Initial SL at fixed 5% below entry, Target fixed at 15% (1:3 RR). Backtest showed 2700% return, 30% win rate, avg hold 16.8 days.
+- Optimized Strategy Setup (Dynamic SL & Open Target): Initial SL = Entry - (2 * Daily ATR(14) of Friday). Trailing SL = Previous 2 Weeks Low (trail upwards only). No fixed upper target (let profits run).
+- Optimized Strategy Backtest Results (2015-2025): 5500% return in cash equity, 45% win rate, 1:3.2 risk-reward, avg hold 19 days.
+## Niyam
+- [new/yes] F&O Weekly 10-Week Low Reversal Swing Setup with 2x Daily ATR SL and 2-Week Low Trailing Stop-Loss | entry: Buy on Daily chart when price crosses above the High of the Weekly signal candle within 2 weeks of signal generation. | exit: Exit when price touches or breaks below Trailing SL (Previous 2 Weeks Low). No fixed target limit; ride the trend until trailing SL is hit. | stop: Initial SL = Entry Price - (2 * Daily ATR(14) measured on the Friday signal day). Trail SL to Previous 2 Weeks Low every week (move SL only upwards).
+- [new/yes] Baseline F&O Weekly 10-Week Low Reversal Setup with Fixed 5% Stop-Loss and 15% Target | entry: Buy on Daily chart when price breaks above the High of the weekly signal candle within 2 weeks. | exit: Exit at Target = Entry Price + 15% (1.15 * Entry Price). | stop: Fixed Stop-Loss at 5% below entry price (0.95 * Entry Price).
+- [new/yes] Swing Trading Universe Selection: Limit swing trade filtration strictly to F&O-listed stocks for liquidity and low execution slippage | entry: Filter candidate stocks only from the ~200 active F&O list. | exit: N/A | stop: N/A
+
+===== VIDEO 23 of 29 =====
+video: https://www.youtube.com/watch?v=3kuOQxFArvs
+title: Warren Buffett: Why Investing Should Not Be Mathematical
+channel: The Long-Term Investor
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Warren Buffett aur Charlie Munger batate hain ki achhi investing ke liye 3 decimal places tak ki complex mathematical calculations ya excessively deep due diligence ki zaroorat nahi hoti.
+- Financially Fat Setup / Margin of Safety: Agar kisi company ki intrinsic value $100 Billion hai aur woh $35 Billion market cap par mil rahi hai, to precision calculation ki zaroorat nahi hai (ki 97B hai ya 103B). Market Price jab Intrinsic Value ke 40% ya usse kam par ho, to woh ek clear buy hai.
+- Agar market price intrinsic value ke bohot paas ho (jaise $100B value par $90B price), tabhi finer analysis ka matlab hai, varna heavy margin of safety wali deep value assets ko turant kharidna chahiye.
+- Micro Due Diligence Warning: Buffett aur Munger ke anusar, agar kisi deal ka profit ya success specific chote leases, labor contracts, ya micro environmental details par depend karta hai, to aisi deal ko reject kar dena chahiye. Overriding big-picture margin of safety hona sabse zaroori hai.
+- Branded Market Leaders with Pricing Power: Aisi consumer products companies me invest karna chahiye jo apne segment me 'runaway leaders' hon aur jinka brand promise itna strong ho ki customer 1-2 paise saste substitute ke liye brand shift na kare (jaise Coca-Cola, See's Candies, Wrigley).
+- Branded leaders ko agar reasonable ya discounted price par kharida jaye to steady compounding returns milte hain.
+## Niyam
+- [new/partly] Financially Fat Margin of Safety Rule: Buy stocks only when there is a massive margin of safety where Market Cap is <= 40% of Estimated Intrinsic Value (e.g. $35B price vs $100B intrinsic value), avoiding over-precise 3-decimal mathematical models. | entry: Kharido jab Market Price intrinsic value se > 50-60% discount par ho. | exit: Becho ya re-evaluate karo jab Market Price intrinsic value ke 90%+ tak pahunch jaye. | stop: Business fundamental deterioration ya intrinsic value erosion.
+- [new/partly] Runaway Consumer Brand Moat & Price Inelasticity Rule: Invest in runaway category-leader consumer brand stocks with strong customer loyalty and pricing power where buyers won't switch to substitutes for minor price differences, provided valuation is not excessive. | entry: Category me runaway market leader consumer brand ko fair/discounted valuation par accumulate karein. | exit: Jab market leadership loss ho ya valuation unsustainable froth level par pahunch jaye. | stop: Brand equity erosion ya market share drop.
+- [new/no] Overriding Consideration vs Micro Due Diligence Selection Rule: Reject investment deals whose value or thesis depends on fine-grained micro details (specific lease agreements, labor contracts); select only opportunities backed by obvious macro margin of safety. | entry: Obvious big-picture value disconnect aur competitive moat milne par bina lagatar delay ke position lein. | exit: N/A | stop: N/A
+
+===== VIDEO 24 of 29 =====
+video: https://www.youtube.com/watch?v=417fzjuOI8A
+title: Rakesh Jhunjhunwala Story: How He Became So Rich & Successful In Stock Market? | Raj Shamani Clips
+channel: Raj Shamani Clips
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Trading aur Investing ke beech ek pakki deewar (wall) banao: Trading ka maksad sirf capital/paisa banana hota hai, jabki Investing ka maksad wealth create karna aur compound karna hota hai. Dono ko kabhi mix mat karo.
+- Trading hamesha Price Difference aur Volume Sentiment par karo, apni rai (opinion) par nahi: Agar market aapke point of view ke khilaaf ja raha hai to zidd mat karo. 'First loss is your best loss' — stop-loss trigger hote hi bahar niklo.
+- Intraday (day trading) aur ultra short-term (1-2 din) trading se bacho: Trend trading aur positional view par focus karo jo country's growth aur corporate earnings ke alignment par adharit ho.
+- Nifty par macro view banane ke liye constituent 30-50 companies ki balance sheet, cash flow, aur EPS study karo. Sub-sectors ke weights ko dhyan me rakho (jaise Financials ~35%, Consumer ~18%). Market 1-year forward P/E (jaise 18x forward P/E) par trade karta hai.
+- Decadal Compounders (15-20% CAGR se 10-40 saal tak badhne wali companies) life me sirf 1-2 baar milti hain. Jab aisi company mil jaye to use chote-mote profit ke liye mat becho.
+## Niyam
+- [new/no] Trading (capital generation) aur Investing (wealth compounding) ke portfolios aur mindsets ko bilkul alag rakho; kabhi bhi failed trade ko investment me convert mat karo. | entry: Trading aur Investing ke liye alag capital aur alag strategy allocate karein | exit: number nahi diya | stop: number nahi diya
+- [new/partly] Trade sirf Price Action aur Volume-based Market Sentiment par lo, apni rai (opinion) par nahi; jab price view ko galat sabit kare to turant pehla loss lekar exit karo ('First loss is your best loss'). | entry: Volume confirmation aur price action ke saath trend ke direction mein entry lo | exit: Price action view invalid hone par ya target par exit karein | stop: Initial price invalidation level par hard stop-loss
+- [new/partly] Jab koi decadal compounder business mil jaye jo 15-20%+ earnings CAGR 10+ saalon tak maintain kar sake, to use short-term gains ke liye mat becho. | entry: High ROE aur structural growth runway wale compounder stocks mein entry lo | exit: Jab tak business fundamental compounder rahe, position mat becho | stop: Fundamental structural thesis break hone par exit
+- [new/yes] Nifty Index par trend/positional view Nifty 1-year forward P/E (baseline ~18x) aur key sector weights (Financials ~35%, Consumer ~18%) ki earnings growth study karke banao. | entry: Nifty 1-year forward P/E valuation aur top sector EPS growth align hone par position lo | exit: Forward P/E valuation multi-year extreme zone par pahunchne par ya EPS downgrade hone par exit | stop: Macro view invalidation par stop loss
+
+===== VIDEO 25 of 29 =====
+video: https://www.youtube.com/watch?v=4jXGqWkt-wM
+title: Nepal Share Market - Fundamentally Share सजिलै कसरि छान्ने ? | How to Select stock for Long term |
+channel: Ideapreneur Nepal
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Video mein Nepal Share Market (NEPSE) ke stocks ko long-term investment ke liye fundamental data aur tools (jaise SSPro / SystemX Light) ke jariye filter karne ka tarika bataya gaya hai.
+- Har sector (Commercial Banks, Development Banks, Hydro, Microfinance, FMCG) mein pichhle 3 saal ke average dividend + bonus payout ke aadhar par top 2 stocks select karne ki strategy di gayi hai.
+- Nepalese banking system mein margin lending (shares ke badle loan) ki calculation 120-day average price ke 70% par hoti hai, jiska upyog leverage market fall/risk assess karne ke liye kiya jata hai.
+## Niyam
+- [new/yes] Long-term investment portfolio ke liye har sector (Banking, Hydro, Finance, Microfinance) mein pichhle 3 saal ke average total dividend payout (Bonus Share % + Cash Dividend %) ki ranking nikalein aur sirf top 2-3 leader stocks ko hi buy karein. | entry: Har sector mein pichhle 3 saal ke average dividend return ke aadhar par top 2 ranked stocks mein long position banayein | exit: Jab stock ka 3-saal ka average dividend payout sector ke top 3 se bahar ho jaye | stop: number nahi diya
+- [new/yes] Margin Lending Risk Limit Model (NEPSE Regulatory Rule): Share ke badle margin loan valuation cap stock ke 120-day average price ke 70% par fix karein; jab market 120-day average se neeche girta hai to margin call unwind risk badh jata hai. | entry: 120-day average price par valuation support check karke leveraged position size karein | exit: number nahi diya | stop: number nahi diya
+
+===== VIDEO 26 of 29 =====
+video: https://www.youtube.com/watch?v=4jtnT8j5cWM
+title: Peter Lynch Proved You Don't Need Wall Street to Get Rich
+channel: Insightout
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Peter Lynch ke 'Buy What You Know' siddhant par aadharit: Apne aam jeevan me jin products, apps ya services ka istemaal badhte hue dekhte ho, un companies ko Wall Street dwara notice karne se pehle identify karein.
+- Fast Growers Filter: Aisi chhoti aur fast-growing companies ko chuno jo agle kuch saalon tak apni earnings ko double ya triple karne ki kshamta rakhti hain.
+- PEG Ratio Validation Math Test: Kisi bhi popular product wali company me invest karne se pehle uska PEG Ratio (Price-to-Earnings divided by Expected Growth Rate) check karein.
+- Agar PEG Ratio < 1.0 hai, toh stock apni growth rate ke muqable sasta/undervalued mana jata hai aur 10-bagger hone ki sambhavna rakhta hai.
+## Niyam
+- [twist/yes] Peter Lynch Fast-Grower PEG Ratio < 1.0 Multibagger Screen: Screen and buy smaller fast-growing companies where PEG Ratio (P/E divided by expected earnings growth rate) is strictly less than 1.0. | entry: Buy when PEG ratio < 1.0 and business story/customer momentum is strong | exit: number nahi diya | stop: number nahi diya
+- [known/no] Everyday Product Observation & Buy What You Know Selection Rule: Identify investment ideas by observing products, apps, software tools, or retail brands in daily life that are showing visible, rapidly growing customer adoption. | entry: Identify breakout consumer adoption in daily life, then verify valuation via PEG < 1.0 before entry | exit: number nahi diya | stop: number nahi diya
+
+===== VIDEO 27 of 29 =====
+video: https://www.youtube.com/watch?v=4soyCVZkL3o
+title: 
+channel: 
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Peter Lynch (Fidelity Magellan Fund manager, 1977-1989) achieved a 24-fold growth ($10,000 grew to $240,000) by focusing on simple, understandable consumer businesses and fundamental research.
+- Stop listening to Wall Street professionals and newsletter tips; amateur investors have a natural edge by observing products/services in daily life (malls, workplace, local stores) years before Wall Street analysts notice them.
+- 6 main categories of stocks defined: Slow Growers (2-4% growth), Stalwarts (10-12% growth), Fast Growers (20-25% growth), Cyclicals (fluctuate with economy), Turnarounds (battered/near-bankrupt recovering firms), and Asset Plays (hidden assets like real estate, land, or cash).
+- Avoid high-flying 'hot stocks in hot industries', 'next IBM/Disney/McDonald's' clones, companies reliant on a single customer (25-50% sales), and 'diworsified' companies making costly unrelated acquisitions.
+- Key metrics to check: Price-to-Earnings Ratio relative to growth rate (PEG), Net Cash per share (Cash minus Long-Term Debt), Debt-to-Equity ratio, inventory growth vs sales growth, and insider buying/share buybacks.
+## Niyam
+- [new/yes] Peter Lynch PEG Valuation Rule: Stock P/E Ratio ko uski Earnings Growth Rate se compare karein; PEG = 1.0 par fair valuation, PEG <= 0.5 par strong Buy zone, aur PEG >= 2.0 par Sell/Avoid zone hota hai. | entry: Kharido jab P/E ratio earnings growth rate ka aadha ya kam ho (PEG <= 0.5) | exit: Becho jab P/E ratio earnings growth rate ka 2 guna ya zyada ho jaye (PEG >= 2.0) | stop: number nahi diya
+- [new/yes] Net Cash Balance Sheet Safety Filter (Ford Rule): Total Cash + Marketable Securities me se Long-Term Debt ghata kar Net Cash nikalein; jab Cash > Long-Term Debt ho to company zero-bankruptcy risk par hoti hai. | entry: Kharido jab Net Cash Position positive ho aur cash per share stock price ka significant % ho | exit: Becho jab long-term debt cash balance ko surpass kar jaye aur balance sheet deteriorate ho | stop: number nahi diya
+- [new/yes] Fast Grower Saturation & Institutional Crowding Exit Trigger: Fast Grower (20-25% growth) stock se exit karein jab Wall Street institutional saturation aur valuation stretch ke signs dikhein. | entry: number nahi diya | exit: Exit karein jab: (1) 40+ analysts buy coverage de rahe hon, (2) Institutional ownership > 60% ho jaye, (3) P/E > 30 ho jabki expected growth sirf 15-20% ho, ya (4) Sales quarterly 3% se gir jayein | stop: number nahi diya
+- [new/yes] Single Customer Concentration Avoidance Screen: Un suppliers ya manufacturing companies me long position avoid/exit karein jo apni kul revenue ka 25% se 50% hissa kisi ek single customer ko bechte hon. | entry: Avoid long position | exit: Exit position agar single customer concentration 25% se 50% tak pahunch jaye | stop: number nahi diya
+- [new/yes] Slow Grower Profit Target & Market Share Decay Exit Rule: Slow Grower (2-4% growth) stocks me 30% se 50% price appreciation par profit book karein, ya 2 saal continuous market share loss par exit karein. | entry: High dividend yield par entry | exit: 30% se 50% stock price badhne par, YA 2 consecutive years tak market share lose hone par exit karein | stop: number nahi diya
+- [new/yes] Cyclical Stock Inventory Red-Flag & Expansion Exit Rule: Cyclical stocks (Autos, Metals, Chemicals) me exit signal tab milta hai jab inventories sales se tez badhne lagein ya capital spending double ho jaye. | entry: Recession ke ant me jab cycle turn ho tab entry | exit: Becho jab: (1) Inventory sales growth se tez badhe, (2) Company naye plant par capital expenditure budget 2x (double) kar de | stop: number nahi diya
+- [new/yes] Turnaround Stock Inventory-to-Sales Divergence Exit Rule: Turnaround stocks se exit karein jab unki inventory quarterly sales growth rate se 2 guna (2x) raftaar se badhne lage. | entry: number nahi diya | exit: Exit position jab Inventory Growth Rate >= 2 * Sales Growth Rate ho jaye, ya Debt sudden sharp badh jaye | stop: number nahi diya
+- [new/yes] Year-End Tax Selling Accumulation Window: Quality undervalue stocks ko khareedne ke liye October se December mahine ka samay chuney, jab tax-loss selling se prices artificially depress hote hain. | entry: October se December ke dauran tax-loss panic selling par fundamental strength wale quality stocks buy karein | exit: number nahi diya | stop: number nahi diya
+- [new/yes] Small Portfolio Concentration & Return Requirement Rule: Outperformance ke liye individual portfolio me 3 se 10 carefully chosen stocks rakhein aur net 12-15% CAGR target karein. | entry: Edge wale 3 se 10 stocks me capital allocate karein | exit: Fundamentals kharab hone par rotate karein | stop: number nahi diya
+
+===== VIDEO 28 of 29 =====
+video: https://www.youtube.com/watch?v=5g3nGHlhpv0
+title: Intraday Strategy with Backtest || 1:3 Risk To Reward || TradBuilder
+channel: TradBuilder
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Strategy is intraday, short‑only on Nifty index using 15‑minute candles
+- Identify two consecutive candles of opposite colours and mark their high and low as a range
+- Enter short when the next candle closes below the low of that range
+- Stop‑loss is placed at the high of the range
+- Target is set at 1:3 risk‑reward (three times the distance between entry and stop)
+- If neither SL nor target is hit, close the position at market close (≈3:15 PM) or after a maximum of two candles
+- Only short setups are taken; long setups are ignored even if they meet the colour‑combo condition
+- Back‑tested on 54 days (399 trades) with average +6.18 points per trade and total +463 points
+- Logical observation: genuine market momentum shows up within 1‑2 candles, hence the two‑candle max‑wait rule
+## Niyam
+- [new/yes] Two consecutive 15‑min candles must have opposite colours (red then green or green then red); mark the high and low of these two candles as the trade range | entry:  | exit:  | stop: 
+- [new/yes] If the immediate next 15‑min candle closes below the low of the marked range, enter a short position at that candle’s close (rounded) | entry: short at close of candle that breaks below range low | exit:  | stop: 
+- [new/yes] Place stop‑loss at the high of the previously marked range (the high of the two‑colour candles) | entry:  | exit:  | stop: range high
+- [new/yes] Set profit target at three times the risk (1:3 RRR); target = entry – 3 × (entry‑SL) points | entry:  | exit: target price calculated as above | stop: 
+- [new/yes] Hold the trade for a maximum of two subsequent 15‑min candles; if neither SL nor target is hit, close at end of day (≈3:15 PM) | entry:  | exit: close at end of day or after two candles if no SL/target | stop: 
+- [new/yes] Only short trades are taken; ignore any long setups even if they meet the colour‑combo condition | entry:  | exit:  | stop: 
+- [new/yes] Apply the above rules exclusively on a 15‑minute chart of the Nifty index (or Nifty futures) | entry:  | exit:  | stop: 
+- [new/yes] If neither stop‑loss nor target is hit by market close (around 3:15 PM), exit the position at the closing price | entry:  | exit: close at market close if no SL/target | stop: 
+- [known/no] Back‑test results: 54 days, 399 trades, average +6.18 Nifty points per trade, total +463 points | entry:  | exit:  | stop: 
+- [new/no] Logical observation: genuine market momentum, when present, will manifest within one to two candles; therefore limit waiting period to two candles after entry | entry:  | exit:  | stop: 
+
+===== VIDEO 29 of 29 =====
+video: https://www.youtube.com/watch?v=5gCh_fAOWYM
+title: छुपे हुए Multibagger कैसे पहचानें?अगला Multibagger कौन?
+channel: Short Book Summary
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Video focuses on criteria to identify potential multibagger stocks rather than generic advice.
+- Four lifecycle stages (Ignored, Growth, Popularity, Overvaluation) are described and linked to entry/exit timing.
+- Specific financial thresholds (ROE, ROCE, Debt/Equity, Sales growth, PEG) are given as testable filters.
+- Valuation checks (PE vs industry, P/B near book, PEG<1.5) are highlighted.
+- Promoter holding >=50% and clean governance (no frequent auditor changes) are emphasized.
+- Sector/industry growth potential (renewables, EV, pharma, etc.) and scalable business models are listed as qualitative filters.
+- Practical action steps: avoid penny stocks <₹10, start with ₹1,000‑₹5,000 per idea, keep watchlist ~10 stocks, review every 6 months, limit portfolio to 8‑12 stocks.
+## Niyam
+- [new/yes] ROE greater than 15% | entry:  | exit:  | stop: 
+- [new/yes] ROCE greater than 15% | entry:  | exit:  | stop: 
+- [new/yes] Debt to Equity less than 0.5 | entry:  | exit:  | stop: 
+- [new/partly] Profit must increase every fiscal year (no year with lower profit) | entry:  | exit:  | stop: 
+- [new/yes] Sales growth >15% CAGR over the last 5 years | entry:  | exit:  | stop: 
+- [new/yes] Promoter holding >=50% of total shares | entry:  | exit:  | stop: 
+- [new/yes] PE ratio lower than industry average | entry:  | exit:  | stop: 
+- [new/yes] PEG ratio less than 1.5 | entry:  | exit:  | stop: 
+- [new/partly] P/B ratio close to 1 (not significantly above) | entry:  | exit:  | stop: 
+- [new/no] Select companies in high‑growth sectors (e.g., renewable energy, EV, pharma, defense, tech) | entry:  | exit:  | stop: 
+- [new/no] Business model must be scalable from small to large operations | entry:  | exit:  | stop: 
+- [new/no] Avoid companies with frequent auditor changes or governance red flags | entry:  | exit:  | stop: 
+- [new/yes] Do not buy penny stocks priced below ₹10 | entry:  | exit:  | stop: 
+- [new/no] Enter during Stage 1 (Ignored) or Stage 2 (Growth) before market recognition | entry: when price is in ignored or early growth phase | exit:  | stop: 
+- [new/no] Exit during Stage 3 (Popularity) or Stage 4 (Overvaluation) | entry:  | exit: when stock shows high media/FOI interest and valuation stretches | stop: 
+- [new/yes] Initial investment per idea between ₹1,000 and ₹5,000 | entry:  | exit:  | stop: 
+- [new/yes] Maintain a watchlist of ~10 stocks that meet growth+value criteria (small‑mid cap, scalable, under‑rated sectors) | entry:  | exit:  | stop: 
+- [new/yes] Review each stock every 6 months for changes in business model, growth, promoter activity | entry:  | exit:  | stop: 
+- [new/yes] Limit total portfolio to 8‑12 stocks to avoid over‑diversification | entry:  | exit:  | stop: 
+- [new/yes] Use at least 3 years of historical data before taking a position | entry:  | exit:  | stop: 
+
+===== END OF Packet_2026-11-30_01 - ALL 29 VIDEOS ABOVE =====
