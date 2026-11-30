@@ -1,0 +1,60 @@
+days 76 2026-08-07 2026-11-27 trades 3340 nifty gap missing 0
+
+===== ALL {'n': 3340.0, 'mean': 0.25, 'win%': 44.01, 'avgW': 2.41, 'avgL': -1.44, 'SL%': 42.49}
+F157 gap>=4 & Ngap<=+0.1 | skipped: {'n': 311.0, 'mean': 0.66, 'win%': 41.8, 'avgW': 3.77, 'avgL': -1.58, 'SL%': 37.94} | kept: {'n': 3029.0, 'mean': 0.21, 'win%': 44.24, 'avgW': 2.28, 'avgL': -1.43, 'SL%': 42.95} | diff,p (np.float64(0.445), np.float64(0.002))
+    Aug-Sep skip mean 0.726 n 209 kept mean 0.293
+    Oct-Nov skip mean 0.518 n 102 kept mean 0.173
+F157c gap>=4 & Ngap<=-0.3 | skipped: {'n': 78.0, 'mean': 0.74, 'win%': 44.87, 'avgW': 3.87, 'avgL': -1.8, 'SL%': 39.74} | kept: {'n': 3262.0, 'mean': 0.24, 'win%': 43.99, 'avgW': 2.38, 'avgL': -1.43, 'SL%': 42.55} | diff,p (np.float64(0.499), np.float64(0.082))
+    Aug-Sep skip mean 0.71 n 38 kept mean 0.355
+    Oct-Nov skip mean 0.772 n 40 kept mean 0.178
+F157b gap>=4 & Nifty 1st candle red | skipped: {'n': 288.0, 'mean': 0.59, 'win%': 43.4, 'avgW': 3.37, 'avgL': -1.55, 'SL%': 37.5} | kept: {'n': 3052.0, 'mean': 0.22, 'win%': 44.07, 'avgW': 2.32, 'avgL': -1.43, 'SL%': 42.96} | diff,p (np.float64(0.365), np.float64(0.017))
+    Aug-Sep skip mean 1.25 n 75 kept mean 0.309
+    Oct-Nov skip mean 0.356 n 213 kept mean 0.171
+
+===== TOP5 (paper) {'n': 380.0, 'mean': 0.55, 'win%': 44.47, 'avgW': 3.46, 'avgL': -1.79, 'SL%': 38.68}
+F157 gap>=4 & Ngap<=+0.1 | skipped: {'n': 195.0, 'mean': 0.76, 'win%': 42.56, 'avgW': 4.09, 'avgL': -1.71, 'SL%': 37.44} | kept: {'n': 185.0, 'mean': 0.32, 'win%': 46.49, 'avgW': 2.86, 'avgL': -1.88, 'SL%': 40.0} | diff,p (np.float64(0.434), np.float64(0.214))
+    Aug-Sep skip mean 0.954 n 122 kept mean -0.097
+    Oct-Nov skip mean 0.43 n 73 kept mean 0.568
+F157c gap>=4 & Ngap<=-0.3 | skipped: {'n': 48.0, 'mean': 0.7, 'win%': 45.83, 'avgW': 3.9, 'avgL': -2.01, 'SL%': 39.58} | kept: {'n': 332.0, 'mean': 0.52, 'win%': 44.28, 'avgW': 3.4, 'avgL': -1.76, 'SL%': 38.55} | diff,p (np.float64(0.174), np.float64(0.741))
+    Aug-Sep skip mean 1.165 n 22 kept mean 0.501
+    Oct-Nov skip mean 0.303 n 26 kept mean 0.548
+F157b gap>=4 & Nifty 1st candle red | skipped: {'n': 115.0, 'mean': 0.57, 'win%': 44.35, 'avgW': 3.53, 'avgL': -1.8, 'SL%': 35.65} | kept: {'n': 265.0, 'mean': 0.54, 'win%': 44.53, 'avgW': 3.43, 'avgL': -1.78, 'SL%': 40.0} | diff,p (np.float64(0.028), np.float64(0.938))
+    Aug-Sep skip mean 0.995 n 40 kept mean 0.466
+    Oct-Nov skip mean 0.337 n 75 kept mean 0.631
+
+GRID mean (n) ALL
+            size           mean            
+gb           2-4  4-8  8+   2-4   4-8    8+
+nb                                         
+N<=-0.3      180   68  10 -0.05  0.86 -0.03
+N flat       842  193  40  0.15  0.45  1.50
+N +0.1..0.5  954  178  18  0.18  0.13  1.26
+N>0.5        734  109  14  0.31  0.76  0.14
+
+GRID TOP5
+            size           mean            
+gb           2-4  4-8  8+   2-4   4-8    8+
+nb                                         
+N<=-0.3       17   38  10 -0.11  0.89 -0.03
+N flat        23  108  39  0.12  0.53  1.46
+N +0.1..0.5    9   78  18  0.15  0.15  1.26
+N>0.5          3   23  14  2.31  0.62  0.14
+
+skip-group by whole-day Nifty (hindsight)
+            size  mean
+ndb                   
+Nday<=-0.5    83  1.04
+flat         178  0.66
+Nday>=0.5     50  0.01
+
+27 Nov top5
+            sym   gap  ngap  nred1   pnl    why
+3312  BODALCHEM  3.29 -0.17  False -3.52     SL
+3323  MAWANASUG  3.20 -0.17  False -1.24     SL
+3326       OMNI  4.99 -0.17  False -0.12  close
+3330  RATNAVEER  4.44 -0.17  False  7.57  close
+3336    SUPRIYA  5.11 -0.17  False -4.16     SL
+what-if F157 gap>=4 & Ngap<=+0.1 trades 380 mean 0.317 sum% 120.6 worst day -10.84
+what-if F157c gap>=4 & Ngap<=-0.3 trades 380 mean 0.488 sum% 185.3 worst day -10.06
+what-if F157b gap>=4 & Nifty 1st candle red trades 380 mean 0.531 sum% 201.7 worst day -11.24
+paper now trades 380 mean 0.546 sum% 207.6 worst day -11.24

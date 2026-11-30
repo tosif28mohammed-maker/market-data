@@ -1,0 +1,96 @@
+events 34
+/home/claude/market-data/study/research/r108_opec_day/r108.py:35: UserWarning: obj.round has no effect with datetime, timedelta, or period dtypes. Use obj.dt.round(...) instead.
+  print('events',T.date.nunique()); print(T.drop_duplicates('date')[['date','type','brent']].round(2).to_string(index=False))
+      date type  brent
+2016-09-28  cut   1.13
+2016-11-30  cut  -0.02
+2016-12-10  cut   2.50
+2017-05-25 hold   1.34
+2017-11-30 hold  -0.13
+2018-06-22 hike  -1.09
+2018-12-07  cut  -2.76
+2019-07-02 hold   2.28
+2019-12-06  cut  -0.22
+2020-03-06 hike -24.10
+2020-04-12  cut   0.83
+2020-06-06 hold  -3.55
+2020-12-03 hike   1.11
+2021-01-05  cut   1.31
+2021-03-04 hold   3.93
+2021-04-01 hike  -4.18
+2021-07-18 hike  -6.75
+2022-10-05  cut   1.12
+2023-04-02  cut   6.47
+2023-06-04  cut   0.76
+2023-11-30  cut  -4.77
+2024-06-02 hike  -3.99
+2024-09-05 hold  -2.24
+2024-12-05 hold  -1.35
+2025-03-03 hike  -0.81
+2025-04-03 hike  -6.50
+2025-05-03 hike  -1.73
+2025-05-31 hike   1.14
+2025-07-05 hike   1.89
+2025-08-03 hike  -1.31
+2025-09-07 hike   0.79
+2025-10-05 hike   1.46
+2025-11-02 hold  -0.28
+2025-11-30 hold  -0.05
+
+== by type  mean excess % (n events)
+        d0                           d15                        
+grp    OMC RELIANCE upstream users   OMC RELIANCE upstream users
+type                                                            
+cut  -0.37    -0.16      0.8 -0.26  1.97     0.62     0.12 -0.18
+hike  1.59    -0.54     -1.0  0.13 -1.23    -0.09    -0.83  0.12
+hold  1.15     0.03      0.8 -0.09 -0.72     0.00    -2.04 -0.21
+type
+cut     11
+hike    14
+hold     9
+
+== by bre  mean excess % (n events)
+            d0                           d15                        
+grp        OMC RELIANCE upstream users   OMC RELIANCE upstream users
+bre                                                                 
+Brent<-1  1.87    -0.78    -0.91  0.18 -1.47    -0.44    -2.10 -0.07
+flat      0.58     0.06     0.51 -0.25  1.85     1.16    -1.13  0.42
+Brent>+1 -0.07     0.05     0.77 -0.16  0.04     0.08     0.74 -0.41
+bre
+Brent<-1    13
+flat         9
+Brent>+1    12
+
+== chance check (placebo random days, 2000 sets)
+cut       upstream  d0   n_ev 11 real +0.80  placebo sd 0.52  p 0.125
+cut       upstream  d15  n_ev 11 real +0.12  placebo sd 1.28  p 0.953
+cut       OMC       d0   n_ev 11 real -0.37  placebo sd 0.51  p 0.340
+cut       OMC       d15  n_ev 11 real +1.97  placebo sd 1.07  p 0.080
+hike      upstream  d0   n_ev 14 real -1.00  placebo sd 0.50  p 0.030
+hike      upstream  d15  n_ev 14 real -0.83  placebo sd 1.16  p 0.350
+hike      OMC       d0   n_ev 14 real +1.59  placebo sd 0.44  p 0.000
+hike      OMC       d15  n_ev 14 real -1.23  placebo sd 0.96  p 0.168
+Brent>+1  upstream  d0   n_ev 12 real +0.77  placebo sd 0.50  p 0.120
+Brent>+1  upstream  d15  n_ev 12 real +0.74  placebo sd 1.21  p 0.613
+Brent>+1  OMC       d0   n_ev 12 real -0.07  placebo sd 0.49  p 0.900
+Brent>+1  OMC       d15  n_ev 12 real +0.04  placebo sd 1.03  p 0.963
+Brent<-1  upstream  d0   n_ev 13 real -0.91  placebo sd 0.50  p 0.043
+Brent<-1  upstream  d15  n_ev 13 real -2.10  placebo sd 1.04  p 0.028
+Brent<-1  OMC       d0   n_ev 13 real +1.87  placebo sd 0.46  p 0.000
+Brent<-1  OMC       d15  n_ev 13 real -1.47  placebo sd 1.02  p 0.120
+
+== era x Brent reaction, upstream & OMC d0/d15
+                             d0   d15
+era     bre      grp                 
+2016-20 Brent<-1 OMC       3.70 -1.43
+                 upstream -1.28 -0.88
+        flat     OMC      -0.15  1.19
+                 upstream  0.44 -1.76
+        Brent>+1 OMC      -0.13  0.98
+                 upstream  0.95  0.36
+2021-26 Brent<-1 OMC       1.05 -1.49
+                 upstream -0.74 -2.65
+        flat     OMC       1.16  2.38
+                 upstream  0.56 -0.63
+        Brent>+1 OMC      -0.02 -0.63
+                 upstream  0.65  1.01

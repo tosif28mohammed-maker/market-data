@@ -11,3 +11,8 @@
 ## आज (21 Nov)
 - Brent ~$89.9 (20 Nov), हफ़्ते भर से नीचे; Saudi पर हमले/Hormuz tanker रुकावट की ख़बर (एक source: Kotak Neo) — 20 Nov को BPCL +2.5%, INDIGO +2.6%, Asian Paints +1.1% excess (crude गिरा, बाज़ार +1.1%).
 Sources: r042; https://www.kotakneo.com/news/market-news/closing-bell-20-november-2026-sensex-nifty-rally-on-banking-it-stocks-and-fii-buying/
+## 30 Nov 2026 — OPEC+ फ़ैसला दिन (r108)
+- 34 OPEC+ फ़ैसले (2016-26): output बढ़ा / Brent गिरा → पहले NSE दिन OMC (BPCL/HINDPETRO/IOC) +1.6..1.9% excess, upstream (ONGC/OIL) −0.9..−1.0% (placebo p<0.05, दोनों दौर में एक दिशा). Cut → upstream +0.8 (p 0.13).
+- पर असर पहले दिन के gap में ख़त्म; d1-5 में भरोसे लायक drift नहीं (median ~0; Jun/Sep 2024 की दो घटनाएँ औसत खींचती). Paints/aviation/tyres पर फ़ैसला-दिन असर ~0.
+- आज: OPEC+ ने quota रोका, 2027 फ़ैसला टाला (Iran war); Brent सोमवार ऊपर, पर महीना 5 में पहली बार नीचे (iranintl 30 Nov).
+- अगला: d0 का कितना हिस्सा open के बाद (i166).
