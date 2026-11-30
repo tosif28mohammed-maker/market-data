@@ -1,5 +1,5 @@
 # Source study — todo (कुछ भी भूलना नहीं)
-Updated: 2026-11-30 02:20
+Updated: 2026-11-30 06:25
 
 ## Robot (GitHub) — दिया हुआ
 - [x] 22 Nov 22:15 Tosif: **पहले किताबें, YouTube बाद में.** gemini_reader अब: Tosif links → books (हर run 8 हिस्से तक) → YouTube queue सिर्फ़ सारी किताबें ख़त्म होने के बाद. World scan reader के बाद.
@@ -247,3 +247,7 @@ Updated: 2026-11-30 02:20
 
 - [ ] UC-01 (r104 काम का): paper holdings में UC कितनी बार; d06 guardrail से 'UC अगले दिन open पर आंशिक exit' प्रस्ताव पर विचार (21:11 report में बताना); असली NSE price band इतिहास मिले तो दोबारा
 - [ ] Moneycontrol market reports feed failed (30 Nov 02:11) — अगर लगातार fail तो नया URL
+
+## 30 Nov 06:11 नए
+- [ ] LY-02 forward watch (26 Nov list: ACC ASHOKA IRCON NCC RAYMOND TRIDENT) 6/12m; Nifty Metal/Auto sector-index slump + 200DMA regime से दोबारा (r105 next_step)
+- [ ] G-INSIDER (data_gaps): NSE PIT insider trades + institutional holding history → robot script; फिर LY-03 test

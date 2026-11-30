@@ -279,3 +279,12 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - Claims: UC-01 (Dhan Fat Tail: upper circuit के बाद), DHAN-UT (UT Bot = Supertrend जैसा, पहले टेस्ट → बेकार).
 - Test r104 UC-01 (2003-26, liquid, proxy band): 10%/20% circuit के अगले दिन gap-up 84/91% बार, पर open→close औसत -0.6; अगले open पर ख़रीद 5d -1.6/-2.5 net (hit 37/34%). सब दौर एक जैसे → काम का (UC के अगले दिन open पर मत ख़रीदो; पकड़े हों तो gap में बेचना बेहतर). 5% band में drift जारी (अलग).
 - Notebook r104 + r01 i160.
+
+## 2026-11-30 06:11 (silent run)
+- Robot: collector 23:05 UTC — 74 sources, failed 1 (Moneycontrol market reports), नए 8 (5 रखे); cloud transcripts 0 (VideoUnplayable 3). Laptop robot ने रात 00:09-03:10 Kuwait 41 नए transcripts डाले (Buffett meetings/lectures, Peter Lynch One Up On Wall Street summaries/audiobook, Jhunjhunwala interviews, कुछ multibagger shorts, NDTV politics desc).
+- पढ़ा (Claude, script से number/rule वाले हिस्से): 41 transcripts + queue के बाकी 5 (NDTV politics/SBI repeat). Buffett/Jhunjhunwala वाले लगभग सब generic/macro (बेकार); Lynch summaries से 2 price-testable.
+- Claims: LY-01 (stalwart 30-50% पर बेचो), LY-02 (cyclical गहरी मंदी में ख़रीदो), LY-03 (insider buying/buyback/कम institutional — data नहीं, data_gaps G-INSIDER), RJ-01 (30%/5 महीने के बाद bull जारी — NM-01/TSMOM से covered).
+- Test r105 LY-01: 12m +30..50% वाले stalwart अगले 12m बाकी stalwarts से बेहतर (-8.1 बनाम -12.0 excess, तीनों दौर) → बेचना ग़लत → बेकार.
+- Test r105 LY-02: cyclical ≤50% of 3y high x12 +4.5 बनाम placebo -1.4 (दौर +5.4/+4.6/+1.2); +50DMA turn +8.5 hit72%; पर beat-share 40% बनाम 38%, median ख़राब, survivorship → अभी analysis में. Watch: ACC ASHOKA IRCON NCC RAYMOND TRIDENT.
+- Source rating: Lynch summaries (Do_iLN2jUu0, aZz3X8FUAHA) ठीक-ठाक (2 testable, दोनों मामूली/fail); Buffett/Munger लंबे वीडियो + Jhunjhunwala interviews नई testable जानकारी नहीं.
+- Notebook r105 + r01 i161, i162.
