@@ -289,3 +289,13 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - Source rating: Lynch summaries (Do_iLN2jUu0, aZz3X8FUAHA) ठीक-ठाक (2 testable, दोनों मामूली/fail); Buffett/Munger लंबे वीडियो + Jhunjhunwala interviews नई testable जानकारी नहीं.
 - Notebook r105 + r01 i161, i162.
 - PC transcripts 30 Nov 10:24 Kuwait: 0 new — no device_bash, work folder not connected (connectedFolders empty on hq-fin-dt02)
+
+## 2026-11-30 18:11 (silent run)
+- Robot: collector 08:56 UTC — 74 sources, failed 0, नए 297 (239 रखे); cloud transcripts 0 (RequestBlocked 9). Laptop robot ने 06:20 के बाद 143 transcripts डाले (Lynch/Buffett/Jhunjhunwala दोहराव + ~20 swing/intraday strategy वीडियो).
+- पढ़ा (Claude): queue के 239 नए (ज़्यादातर रोज़ की news/IPO/PIB/politics — बेकार; NM-01/FMCG-01/BNK-01 जैसे पहले से टेस्ट) + strategy transcripts के rule हिस्से (script से): Impulse Pullback, Kaushik SST, Breakfast 9:20, SMA200, ETF RSI50, Supertrend 36y, 20/50 EMA, CPR, ORB.
+- Claims: IP-01, MK-01, GSR-01, YT-30N (बाकी पहले जैसे/बेकार).
+- Test r106 IP-01 (2003-26, liquid, 36k trades): मूल नियम hit 29% → बेकार; 'clean candle' filter control जैसा. Variant आधा target + stop first-low-3%: hit 56.8%, avg +1.59 net/~3 दिन, तीनों दौर +, placebo ~46%/-0.2 → अभी analysis में (मज़बूत), पर survivorship + last2m -0.37.
+- r106 MK-01 (Nifty100 proxy): '100% accuracy' = stop नहीं; random दिन भी 98.6%; market से -9.7 → बेकार.
+- r106_gsr GSR-01: 80 पार करना अकेला बेकार (n19 ≈ आम); ≥90 analysis. आज GSR 84.3.
+- Source rating: Harsh & Apoorva (4, पूरे नियम), Quant Yogi (3). Jhunjhunwala/Buffett/Lynch दोहराव — कुछ नया नहीं.
+- Notebook r106 + r01 i163-i165.

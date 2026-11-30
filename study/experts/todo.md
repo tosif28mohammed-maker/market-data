@@ -1,5 +1,5 @@
 # Source study — todo (कुछ भी भूलना नहीं)
-Updated: 2026-11-30 06:25
+Updated: 2026-11-30 18:30
 
 ## Robot (GitHub) — दिया हुआ
 - [x] 22 Nov 22:15 Tosif: **पहले किताबें, YouTube बाद में.** gemini_reader अब: Tosif links → books (हर run 8 हिस्से तक) → YouTube queue सिर्फ़ सारी किताबें ख़त्म होने के बाद. World scan reader के बाद.
@@ -252,3 +252,8 @@ Updated: 2026-11-30 06:25
 - [ ] LY-02 forward watch (26 Nov list: ACC ASHOKA IRCON NCC RAYMOND TRIDENT) 6/12m; Nifty Metal/Auto sector-index slump + 200DMA regime से दोबारा (r105 next_step)
 - [ ] G-INSIDER (data_gaps): NSE PIT insider trades + institutional holding history → robot script; फिर LY-03 test
 - [ ] PC transcripts: PC मिला पर yt_transcripts folder connected नहीं + device_bash नहीं (30 Nov) — Tosif: task में folder फिर से जोड़ें या script हाथ से चलाएं
+
+## 30 Nov 18:11 नए
+- [ ] IP-01 (r106 analysis): robot script — हर हफ़्ते नए impulse-pullback setups (आधा target, stop first-low-3%) paper watch list; m5 intraday से fill जाँच; liquidity A/B और Nifty 200DMA regime split
+- [ ] GSR-01: GSR ≥90 हो तो silver vs gold 3/6m forward देखना (आज 84.3)
+- [ ] Laptop robot बहुत दोहराव डाल रहा (Lynch/Buffett/Jhunjhunwala) — yt_sources.txt में दोहराव वाली searches कम, strategy-backtest searches (Quant Yogi, Harsh&Apoorva) बढ़ाना
