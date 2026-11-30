@@ -1,0 +1,35 @@
+stocks listed 2010+: 865  events 6045
+anchor30                   n 865 pre10 -0.90 | post5 +0.58 (neg  55%) post10 +1.29 post20 +2.09 med20 -0.34 | volx med 0.77
+anchor90                   n 865 pre10 -0.84 | post5 +0.36 (neg  55%) post10 +0.54 post20 +0.88 med20 -1.06 | volx med 1.15
+pre_ipo180                 n 865 pre10 -0.26 | post5 +0.34 (neg  56%) post10 +0.40 post20 +0.55 med20 -1.90 | volx med 1.14
+1y365                      n 855 pre10 -0.63 | post5 +0.25 (neg  55%) post10 +0.25 post20 +0.09 med20 -1.59 | volx med 1.23
+plc45                      n 865 pre10 +1.20 | post5 +0.57 (neg  53%) post10 +0.65 post20 +1.04 med20 -0.59 | volx med 0.91
+plc135                     n 865 pre10 +0.22 | post5 -0.05 (neg  55%) post10 -0.21 post20 -0.23 med20 -1.92 | volx med 1.12
+plc270                     n 865 pre10 +0.49 | post5 +0.11 (neg  56%) post10 -0.03 post20 -0.09 med20 -1.84 | volx med 1.15
+-- eras (post10 excess)
+anchor30     2010:+0.89(n210) 2017:+2.09(n184) 2021:+0.47(n230) 2024:+1.81(n241)
+anchor90     2010:+0.67(n204) 2017:+1.93(n176) 2021:-0.01(n232) 2024:-0.04(n253)
+pre_ipo180   2010:-0.11(n185) 2017:+0.47(n184) 2021:+1.77(n212) 2024:-0.33(n284)
+plc45        2010:+0.29(n209) 2017:+1.01(n183) 2021:+0.72(n230) 2024:+0.62(n243)
+plc135       2010:-1.12(n197) 2017:+0.26(n177) 2021:+0.20(n220) 2024:-0.17(n271)
+-- by IPO run-up before event (anchor90 / pre_ipo180): winners vs losers since listing
+anchor30 runup>+50%        n  25 pre10 +17.56 | post5 -0.04 (neg  72%) post10 +1.59 post20 +9.20 med20 -0.27 | volx med 0.93
+anchor30 0..50             n 360 pre10 +2.47 | post5 +1.25 (neg  50%) post10 +2.27 post20 +3.39 med20 +0.69 | volx med 0.79
+anchor30 below listing     n 480 pre10 -4.39 | post5 +0.11 (neg  57%) post10 +0.53 post20 +0.75 med20 -1.07 | volx med 0.76
+anchor90 runup>+50%        n  70 pre10 +6.02 | post5 -0.67 (neg  69%) post10 +0.36 post20 +1.45 med20 -1.31 | volx med 0.91
+anchor90 0..50             n 378 pre10 +0.33 | post5 +1.23 (neg  50%) post10 +1.53 post20 +2.79 med20 +0.74 | volx med 1.11
+anchor90 below listing     n 417 pre10 -3.04 | post5 -0.25 (neg  57%) post10 -0.33 post20 -0.95 med20 -2.18 | volx med 1.24
+pre_ipo180 runup>+50%      n 133 pre10 +3.24 | post5 +0.77 (neg  60%) post10 +1.27 post20 +2.49 med20 -0.54 | volx med 1.09
+pre_ipo180 0..50           n 290 pre10 +0.60 | post5 +0.58 (neg  52%) post10 +0.52 post20 +0.07 med20 -2.08 | volx med 1.01
+pre_ipo180 below listing   n 441 pre10 -1.88 | post5 +0.05 (neg  58%) post10 +0.06 post20 +0.29 med20 -2.14 | volx med 1.26
+-- short-side trade view: sell/avoid = buy at event close, hold 10d net of cost (raw, not excess)
+anchor90: hit(excess>0) 46.8%  mean excess +0.54
+pre_ipo180: hit(excess>0) 44.0%  mean excess +0.40
+plc135: hit(excess>0) 41.7%  mean excess -0.21
+-- pre10 significance (excess, mean/median/neg%/t) + last 6m
+anchor30    mean -0.90 med -2.77 neg  63% t -2.3 | last6m n0 pre10  +nan post10  +nan
+anchor90    mean -0.84 med -1.96 neg  61% t -2.6 | last6m n0 pre10  +nan post10  +nan
+pre_ipo180  mean -0.26 med -1.02 neg  57% t -0.9 | last6m n0 pre10  +nan post10  +nan
+plc45       mean +1.20 med -0.68 neg  53% t +3.0 | last6m n0 pre10  +nan post10  +nan
+plc135      mean +0.22 med -0.99 neg  54% t +0.7 | last6m n0 pre10  +nan post10  +nan
+plc270      mean +0.49 med -0.63 neg  54% t +1.6 | last6m n45 pre10 +0.26 post10 -0.73

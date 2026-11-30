@@ -306,3 +306,11 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - Test r109 ENV-01 (2003-26, top100 liquid, 4643 signals): band target hit 64.8%, avg +15.6 net पर 274 दिन, हारे −33%, market से पीछे; +20% target पर random large-cap दिन जितना ही (79.5% vs 77.3%) → बेकार.
 - Source rating: Hemant Jain envelope (2, पूरा नियम पर बेकार), FIRE in India ETF-28 (3, test बाकी), Dhan 52wH (1, पुराना). Multibagger/penny/Jhunjhunwala clips 0.
 - Notebook r109 + r01 i168, i169. (Research stream ने आज r107 GAPFADE filter FAIL, r108 OPEC दिन UNCLEAR भी किए.)
+
+## 2026-12-01 02:11 (silent run)
+- Robot: collector 20:10 UTC — 76 sources, failed 3 (Moneycontrol market reports + 2 नए YouTube: Harsh & Apoorva, Quant Yogi — URL watch-link था). ठीक किया: दोनों अब youtube_channel id (UCNKyZaaHYoAZVUuDlLOTc8w, UCDeQXYq0RViBQEnNSZOxEWQ; feed 15 entries चलता है). Cloud transcripts 0 (RequestBlocked 6).
+- पढ़ा (Claude): queue के 182 नए (62 Google News 'Nifty best November' दोहराव, ET/Mint/BS/CNBC/NDTV, RBI/SEBI/PIB/NSE/BSE). ज़्यादातर बेकार/पहले से टेस्ट (NM-01, FPI-01). नया testable: LOCK-01 (IPO lock-in unlock).
+- Test r111 ETF-28 (Nifty/BankNifty 2007-26): hit 91-100% सिर्फ़ घाटे में न बेचने से; CAGR 4.3/8.3 बनाम buy&hold 9.5/12.2, DD −47/−52%; plain 2-close hit 33-38% → बेकार.
+- Test r112 LOCK-01 (865 IPO 2010+): unlock के बाद गिरावट नहीं (post10 +0.4..+1.3); unlock से पहले 10 दिन excess −0.8/−0.9 (median −2..−2.8, t −2.3/−2.6) बनाम placebo + → अभी analysis में (listing-drift confound, survivorship, listing date proxy).
+- Source rating: Google News Nifty → 1 (दोहराव). FIRE in India ETF-28 → 2 (पूरा नियम, बेकार).
+- Notebook r111, r112 + r01 i169 (बेकार), i170 (LOCK-01).

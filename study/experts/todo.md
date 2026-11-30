@@ -259,6 +259,11 @@ Updated: 2026-11-30 21:20
 - [ ] Laptop robot बहुत दोहराव डाल रहा (Lynch/Buffett/Jhunjhunwala) — yt_sources.txt में दोहराव वाली searches कम, strategy-backtest searches (Quant Yogi, Harsh&Apoorva) बढ़ाना
 
 ## 30 Nov 21:11 नए
-- [ ] ETF-28 (i169): Nifty/BankNifty/sector index daily पर 28 SMA 2-close entry/exit + 3.14% min-profit + averaging; 20/50/100 SMA और no-average control
+- [x] ETF-28 (i169) r111 बेकार: Nifty/BankNifty/sector index daily पर 28 SMA 2-close entry/exit + 3.14% min-profit + averaging; 20/50/100 SMA और no-average control
 - [x] ENV-01 r109 बेकार
 - [ ] (30 Nov, r110) metals_factory me '4 lagataar girte mahine' + 'mahine streak' conditions jodna (robot); 31 Dec par r110 dobara (Gold/Silver streak)
+
+## 1 Dec 02:11 नए
+- [x] Harsh & Apoorva / Quant Yogi sources.csv में channel id ठीक (watch-link से feed fail होता था) — 18:11 तक collector में दिखें, देखना
+- [ ] LOCK-01 (r112 analysis): असली allotment/lock-in तारीख़ (chittorgarh/NSE) robot से; listing-drift हटाकर anchor90 pre10 दोबारा; Dec 2026 unlock list (ET 26 कंपनियाँ) forward watch
+- [ ] Google News Nifty feed बहुत दोहराव (62/182) — collector में title-dedupe (पहले 40 chars) जोड़ना (robot script)
