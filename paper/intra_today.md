@@ -1,6 +1,7 @@
-# Intraday paper — 2026-11-27 (update 15:25 IST)
+# Intraday paper — 2026-11-30 (update 10:45 IST)
 
 Paper hai, asli paisa/order nahi. Option bhaav Black-Scholes + India VIX se andaza (robot ke paas live option bhaav nahi).
-S&P raat -0.25%, Nifty 20 din +13.8%, gap watch 48 shares
+S&P raat +1.60%, Nifty 20 din +12.8%, gap watch 78 shares
 
-- **GAPBOUNCE** MOREPENLAB BUY 1209 @82.70 09:30 | stop 82.53 | band 09:35 (TARGET) | P&L Rs +300 — gap -5.0%, pehle 15 min hara, Nifty gap -0.17%
+- **GAPBOUNCE** VERANDA BUY 1869 @22.99 09:30 | stop 22.46 | band 10:05 (STOP) | P&L Rs -1,043 — gap -3.8%, pehle 15 min hara, Nifty gap +0.62%
+- **USNIGHT** NIFTY 25800PE 01Dec SELL 65 @25806.40 09:20 | stop 25961.24 | KHULA | P&L Rs -804 — S&P raat +1.6% -> India subah kamzor (f54)
