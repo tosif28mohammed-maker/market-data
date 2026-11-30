@@ -1,44 +1,44 @@
-# छँटी हुई खबरें — 2026-11-29 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
+# छँटी हुई खबरें — 2026-11-30 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
 
-कुल headlines 1082, छँटी 555, काम की (ताकत ≥3, fact, एक कहानी एक बार) 221, अफ़वाह/राय/clickbait 123
+कुल headlines 996, छँटी 607, काम की (ताकत ≥3, fact, एक कहानी एक बार) 220, अफ़वाह/राय/clickbait 166
 
-- [5/negative] : Stock market today: Sensex tumbles nearly 1000 points, Nifty50 below 25,650 after 2-day rally - key reaso - The Times of India
-- [5/negative] : Sensex down 990 points, Nifty near 25600 - ChiniMandi
-- [5/positive] Mining: AI data-center boom drives 44.8 percent surge in critical minerals prices since 2022 - BMI - TNGlobal
-- [4/positive] market: NSE Shares Rally 35% in a Month; RBI Clears Corporate Bond Index Futures - NiftyTrader
-- [4/positive] HCLTECH,INFY,TCS,TECHM: HCL Technologies Share Price Jumps 6.4 Percent; Infosys, TCS and Tech Mahindra Shares in Demand - TopNews
-- [4/positive] currency: Indian central bank lets rupee rise to break one-way bets on depreciation - Reuters
-- [4/positive] currency: India’s Central Bank Lets Rupee Strengthen as Foreign Inflows Offer Chance to Rebuild Reserves - Tekedia
-- [4/positive] trade: India-US trade deal is nearing completion, minister says - Reuters
-- [4/positive] trade: India-US Trade Deal ‘Close to Culmination’, Says Goyal as Washington Proposes 25% Tariff - Open Magazine
-- [4/positive] trade: Trade deal close, final path taking shape: Piyush Goyal after new US tariffs proposal - Scroll.in
-- [4/negative] TCS,INFY: शेयर बाजार में अचानक आई बड़ी गिरावट, सेंसेक्स-निफ्टी धड़ाम; TCS-Infosys समेत कई IT स्टॉक्स टूटे - India TV Hindi
-- [4/negative] index: Share Market: शेयर बाजार में कोहराम! हफ्ते के आखिरी दिन 989 अंक टूटा सेंसेक्स, निफ्टी 25,650 के नीचे फिसला - Navbharat Live
-- [4/negative] HDFCBANK,BEL: Stock Market Today 27 November: सेंसेक्स 300 अंक से ज्यादा टूटा, निफ्टी 25850 के नीचे; 1% तक गिरे HDFC-BEL - ETV Bharat
-- [4/negative] index: Stock Market Crash: निफ्टी 25,700 के नीचे और सेंसेक्स 600 अंक टूटा, जानें शेयर बाजार में गिरावट के 3 बड़े कारण - Livemint
-- [4/positive] Mining: Copper Rallies Most Since January as Traders Rush to Cover Short Positions - NAI500
-- [4/positive] Mining: Copper Rebounds on AI Relief as Rate Hikes Threaten Developers - Crux Investor
-- [4/positive] Mining: Vedanta Aluminium and Vedanta Share Prices Gain as Metal Prices Recover - Equitypandit
-- [4/positive] Precious Metals: Gold climbs above $3,650, silver surges as Wall Street rebounds sharply - Kitco PM Report - Kitco
-- [4/positive] Mining: Copper surges most in 10 months as risk appetite returns - The Edge Malaysia
-- [4/positive] Precious Metals: Gold Prices Rebound as Dollar Momentum Cools: What the Latest Commodity Rally Means - kalkine.ca
-- [4/positive] Precious Metals: Why Is Silver Price Surging Today? Silver Futures Jump 10% as Gold Reclaims $3,600 - Coinpaper
-- [4/positive] Precious Metals: Gold jumps above Rs 1.25 lakh, silver rises 5.7% to Rs 1.54 lakh: Should investors buy now or wait? - Moneycontrol.com
-- [4/positive] Precious Metals: Gold price rebounds above $3,660 as tech stocks recover despite Fed rate hike fears - Equiti Global
-- [4/positive] Precious Metals: Gold Climbs Back Above ₹1.25 Lakh on MCX as 2027 Fed Rate-Cut Bets Take Shape - BigGo Finance
-- [4/positive] Precious Metals: Gold Jumps to $3,600 and Silver to $43 as Tech Selloff Eases - BeInCrypto
-- [4/positive] Defence: Omnitech Engineering hits upper circuit on BrahMos Aerospace order; NIFTY India Defence index jumps 4% - Upstox
-- [4/positive] Engineering: Precision Engineering Stock Hits 5% Upper Circuit After Receiving Development Order from BrahMos Aerospace - Trade Brains
-- [4/positive] Index: Indian Stocks Rally as Sensex Jumps 773 Points, Nifty Closes Above 25,250 - INDIA New England News
-- [4/positive] Index: Sensex Jumps 1,225 Points as Strong Corporate Earnings Fuel Rally in Indian Stocks - INDIA New England News
-- [4/positive] SBIN,PNB,BARODA: SBI, PNB, Bank of Baroda: PSBs in focus as lenders report record asset quality; advances grow 15% in 5 years - Upstox
-- [4/positive] HDFC,SBI,ICICIBANK: Banking stocks hit the accelerator! Nifty Bank index up 18% in 1 month; HDFC Bank, SBI, ICICI Bank- 9 best stocks to buy - Livemint
-- [4/negative] TATASTEEL: Tata Steel Share Price Falls 4.76%, Target Rs 212.78 - Univest
-- [4/positive] LUPIN: Lupin Announces U.S. FDA Approval and Launch of Sitagliptin Tablets, USP in the United States - Lupin
-- [4/positive] BALAJI: Balaji Amines gets FDA approval to manufacture Propylene Glycol for pharma industry - CNBC TV18
-- [4/positive] LUPIN: Lupin launches Sitagliptin tablets in US after FDA approval - scanx.trade
-- [4/negative] Market: Stock market crash explained: Why Sensex tanked 989 points despite positive market breadth - IndiaIPO
-- [4/positive] Semiconductors: Semiconductor and AI Revolution - pib.gov.in
-- [4/negative] Semiconductors: South Korea’s semiconductor boom is not a guarantee of long-term prosperity - Tomorrow's Affairs
-- [4/positive] Infrastructure: PM Modi welcomes AirTrunk’s Rs 3 lakh crore investment plan in India’s digital infrastructure - DD News
-- [4/negative] Semiconductors: US Restrictions on Chips Impact Chinese Data Centre Financing - India News Network
+- [5/positive] overall: Share Market News: Sensex Soars 1,000 Points: 5 Reasons Behind Stock Market Rally Today - NDTV
+- [5/positive] overall: Sensex gains 1,200 pts, Nifty above 25,900: Positive global cues among key factors behind market rally - Moneycontrol.com
+- [5/positive] overall: NIFTY50 jumps 12% in November, best monthly gain in six years; what makes this rally special? - Upstox
+- [5/negative] overall: Sensex Crashes 989 Points, Nifty Falls Below 25,650: Why In… - theopenpress.in
+- [5/positive] KOTAKBANK, BHARTIARTL: स्टॉक मार्केट ने हरे निशान पर की शुरुआत, Sensex 700 अंक उछला, Nifty 25700 के पार; Kotak Bank-Airtel चमके - ETV Bharat
+- [5/positive] Banking: Share Market Rally: बैंकिंग शेयरों के दम पर Sensex में 900 अंकों का उछाल, 3 वजहों से बरसे ₹3 लाख करोड़ - Moneycontrol Hindi
+- [5/positive] Overall Market: Stock Market Today: सेंसेक्स ने लगाई 1200 अंक की छलांग, निफ्टी 25900 के पार, ₹5 लाख करोड़ का फायदा - Hindustan
+- [5/negative] Precious Metals: Gold and Silver Prices Decline Sharply Amidst Global Economic Factors - Ratopati
+- [5/negative] Oil & Gas: Crude oil prices today: Brent above $91, WTI at $84; both set to fall 20% in November on Middle East exports - Moneycontrol.com
+- [5/negative] Oil & Gas: Oil Price Today (November 30): Brent crude below $95, heads for first monthly loss since June. Can the dec - The Economic Times
+- [5/negative] Oil & Gas: Crude Oil Prices Set to Fall About 20% in November as Continued Exports from Middle East Producers Weigh on Market - BigGo Finance
+- [5/negative] Oil & Gas: Brent slips below $95; Oil set for first monthly loss since June as West Asian supply recovers - CNBC TV18
+- [5/positive] Oil & Gas: Brent Crude Oil Price Jumps After Attack on Iran’s South Pars Field - EnergyNow.com
+- [5/negative] Oil & Gas: Brent crude oil falls 20% to US$95.44 - grafa.com
+- [5/positive] Oil & Gas: Oil Prices Climb Overnight: OPEC Delays 2027 Output Goals Amid Iran War Uncertainty - TradingView
+- [5/negative] Oil & Gas: Crude Oil Heads for 20% Monthly Decline as Global Supply Concerns Ease - Investors King
+- [5/negative] Trade: U.S.-China Consensus Takes Effect: CCPIT Says Tariff Impact on Trade Frictions Falls to Lowest Since January 2025 - BigGo Finance
+- [5/negative] Trade: China and other US trading partners hit back at Trump's new tariff plans - The Business Standard
+- [5/negative] Trade: Trump set to add new sweeping tariffs, undeterred by midterms defeat: report - DD News
+- [5/negative] Trade: China Emerges as the Main Target of New US Tariff Plans - kalkine.com
+- [5/negative] Trade: Could potential US tariffs put the US-China trade truce at risk? - The Star
+- [5/negative] Energy: Oil Prices Jump 6% as Iran Sets UAE Oil Port Ablaze, Strikes Vessels in Strait of Hormuz - EnergyNow.com
+- [4/positive] overall: Sensex Surges 863 Points; Nifty Near 25,860 on Strong Asia - HDFC Sky
+- [4/positive] banking: Stock Markets Today: Sensex, Nifty Rally on Record FII Inflows; Bank Shares Lead Gains - Rediff.com
+- [4/positive] realty: Today's Market: Sensex Today Rallies 700 Points | Nifty Above 25,800 | Realty Stocks Shine - Indian Stock Market News - Equitymaster
+- [4/positive] overall: India VIX Falls Over 4% Today as Sensex Gains 759 Points Ahead of GDP Data - HDFC Sky
+- [4/positive] banking: Sensex zooms 900pts intraday as bank stocks, record FII inflows drive gains - Business Standard
+- [4/positive] GODFRYPH: Godfrey Phillips India shares jump 9%; here is why the stock is buzzing on Monday - Upstox
+- [4/positive] energy: Siemens Energy India shares jump 8% on strong order pipeline, capacity expansion outlook; here’s what analysts said - Upstox
+- [4/positive] overall: Indian Stock Markets Begin Week on a High as Sensex Surges 750 Points, Nifty Rallies - Business News This Week
+- [4/negative] Economy: 8th Pay Commission Could Add at Least Rs 3 Lakh Crore to Spending. Why Deutsche Bank Fears FY28 - NiftyTrader
+- [4/positive] TIMEX: Timex Group Q2 net profit up 56% YoY to ₹471 crore; targets 20% EBITDA - scanx.trade
+- [4/positive] SHKELKAR: S H Kelkar Q2FY27 Results: Net profit rises 58% YoY, H1 revenue up 14.5% - scanx.trade
+- [4/positive] BANKBARODA: Bank of Baroda upsizes FY27 credit growth guidance to 13-15% after Q2 results - scanx.trade
+- [4/positive] Indices: Indices rebound as record November FPI inflows lift investor sentiment; rupee gains 19 paise - Fortune India
+- [4/mixed] trade: India-US trade deal: Washington team in Delhi for talks amid proposed 25% tariffs on Indian goods - The Times of India
+- [4/negative] trade: US trade negotiators in Delhi as 25% tariff threat puts deal in focus - Moneycontrol.com
+- [4/positive] Overall Market: शेयर बाजार में आज तेजी की बयार, सेंसेक्स 84,200 तो निफ्टी 25,850 के पार! - TV9 Hindi
+- [4/positive] Macro: GDP डेटा आने से पहले झूमा शेयर बाजार, सेंसेक्स 850 अंक उछला, रुपया भी मजबूत - Navbharat Times
+- [4/positive] Metals: Copper Surges Most in Seven Months as Risk Appetite Returns - Livemint
