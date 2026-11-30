@@ -299,3 +299,10 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - r106_gsr GSR-01: 80 पार करना अकेला बेकार (n19 ≈ आम); ≥90 analysis. आज GSR 84.3.
 - Source rating: Harsh & Apoorva (4, पूरे नियम), Quant Yogi (3). Jhunjhunwala/Buffett/Lynch दोहराव — कुछ नया नहीं.
 - Notebook r106 + r01 i163-i165.
+
+## 2026-11-30 21:11 (report run)
+- Robot: laptop robot ने 18:11 के बाद 28 नए transcripts डाले (swing/multibagger/Jhunjhunwala clips). Queue में 'new' 0. Cloud transcripts अब भी RequestBlocked.
+- पढ़ा (Claude, script से rule हिस्से): 28 transcripts. नया testable सिर्फ़ 2: ENV-01 (Envelope 200SMA±14%), ETF-28 (28 SMA momentum). बाकी पहले से टेस्ट (52wH+EMA, ORB, EMA cross) या generic multibagger.
+- Test r109 ENV-01 (2003-26, top100 liquid, 4643 signals): band target hit 64.8%, avg +15.6 net पर 274 दिन, हारे −33%, market से पीछे; +20% target पर random large-cap दिन जितना ही (79.5% vs 77.3%) → बेकार.
+- Source rating: Hemant Jain envelope (2, पूरा नियम पर बेकार), FIRE in India ETF-28 (3, test बाकी), Dhan 52wH (1, पुराना). Multibagger/penny/Jhunjhunwala clips 0.
+- Notebook r109 + r01 i168, i169. (Research stream ने आज r107 GAPFADE filter FAIL, r108 OPEC दिन UNCLEAR भी किए.)

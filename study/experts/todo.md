@@ -1,5 +1,5 @@
 # Source study — todo (कुछ भी भूलना नहीं)
-Updated: 2026-11-30 18:30
+Updated: 2026-11-30 21:20
 
 ## Robot (GitHub) — दिया हुआ
 - [x] 22 Nov 22:15 Tosif: **पहले किताबें, YouTube बाद में.** gemini_reader अब: Tosif links → books (हर run 8 हिस्से तक) → YouTube queue सिर्फ़ सारी किताबें ख़त्म होने के बाद. World scan reader के बाद.
@@ -257,3 +257,7 @@ Updated: 2026-11-30 18:30
 - [ ] IP-01 (r106 analysis): robot script — हर हफ़्ते नए impulse-pullback setups (आधा target, stop first-low-3%) paper watch list; m5 intraday से fill जाँच; liquidity A/B और Nifty 200DMA regime split
 - [ ] GSR-01: GSR ≥90 हो तो silver vs gold 3/6m forward देखना (आज 84.3)
 - [ ] Laptop robot बहुत दोहराव डाल रहा (Lynch/Buffett/Jhunjhunwala) — yt_sources.txt में दोहराव वाली searches कम, strategy-backtest searches (Quant Yogi, Harsh&Apoorva) बढ़ाना
+
+## 30 Nov 21:11 नए
+- [ ] ETF-28 (i169): Nifty/BankNifty/sector index daily पर 28 SMA 2-close entry/exit + 3.14% min-profit + averaging; 20/50/100 SMA और no-average control
+- [x] ENV-01 r109 बेकार
