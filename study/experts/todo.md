@@ -261,3 +261,4 @@ Updated: 2026-11-30 21:20
 ## 30 Nov 21:11 नए
 - [ ] ETF-28 (i169): Nifty/BankNifty/sector index daily पर 28 SMA 2-close entry/exit + 3.14% min-profit + averaging; 20/50/100 SMA और no-average control
 - [x] ENV-01 r109 बेकार
+- [ ] (30 Nov, r110) metals_factory me '4 lagataar girte mahine' + 'mahine streak' conditions jodna (robot); 31 Dec par r110 dobara (Gold/Silver streak)
