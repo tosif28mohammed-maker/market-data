@@ -1,44 +1,44 @@
 # छँटी हुई खबरें — 2026-11-29 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
 
-कुल headlines 1082, छँटी 210, काम की (ताकत ≥3, fact, एक कहानी एक बार) 100, अफ़वाह/राय/clickbait 47
+कुल headlines 1082, छँटी 555, काम की (ताकत ≥3, fact, एक कहानी एक बार) 221, अफ़वाह/राय/clickbait 123
 
 - [5/negative] : Stock market today: Sensex tumbles nearly 1000 points, Nifty50 below 25,650 after 2-day rally - key reaso - The Times of India
 - [5/negative] : Sensex down 990 points, Nifty near 25600 - ChiniMandi
-- [5/positive] Currency: Indian central bank lets rupee rise to break one-way bets on depreciation - Reuters
-- [5/positive] Metals: AI data-center boom drives 44.8 percent surge in critical minerals prices since 2022 - BMI - TNGlobal
-- [4/positive] KEC: KEC International Secures ₹1,407 Crore Orders in Transmission, Rail and Cables on 28 November 2026 - Kotak Neo
+- [5/positive] Mining: AI data-center boom drives 44.8 percent surge in critical minerals prices since 2022 - BMI - TNGlobal
 - [4/positive] market: NSE Shares Rally 35% in a Month; RBI Clears Corporate Bond Index Futures - NiftyTrader
-- [4/positive] ZYL,SUNPHARMA,ALKEM: Zydus Life, Sun Pharma, Alkem: Pharma stocks in focus today, NIFTY Pharma up 13% in one month; latest updates to know - Dailyhunt
 - [4/positive] HCLTECH,INFY,TCS,TECHM: HCL Technologies Share Price Jumps 6.4 Percent; Infosys, TCS and Tech Mahindra Shares in Demand - TopNews
-- [4/negative] TCS,INFY,WIPRO: Why IT stocks are down today? TCS, Infosys, Wipro lead losses as Sensex, Nifty fall | Time to buy for returns ahead? - Livemint
-- [4/negative] Currency: Indian rupee falls 55 paise against US dollar - News On AIR
-- [4/negative] Currency: Rupee Falls to 92.99 Against US Dollar on Higher Oil Prices, Strong Dollar Demand - APAC Media
-- [4/positive] Currency: Indian Rupee corrects as oil prices rise, strong FIIs inflow to limit downside - FXStreet
-- [4/negative] Currency: INR vs USD Rate, November 27, 2026: Rupee Nosedives 60 Paise To Settle at 92.98 Against US Dollar - HDFC Sky
-- [4/negative] Currency: US Dollar vs Indian Rupee edges higher as foreign investment inflows and RBI support buoy rupee - Traders Union
-- [4/positive] Currency: India’s Central Bank Lets Rupee Strengthen as Foreign Inflows Offer Chance to Rebuild Reserves - Tekedia
-- [4/negative] Trade: U.S. tariff lever to push trade talks - The New Indian Express
-- [4/positive] Trade: India-US trade deal is nearing completion, minister says - Reuters
-- [4/negative] Trade: India, China & Trump’s Tariff Math: Abhijit Iyer-Mitra Breaks It Down; 'Forget India-US Trade Deal' - The Times of India
-- [4/negative] Trade: Explained | Will new U.S. tariffs speed up India-U.S. trade deal talks? - The Hindu
-- [4/positive] Trade: US Trade Representative Jamieson Greer says India tariff to be capped at 17% with trade deal, 25% without one - PropNewsTime
-- [4/negative] Trade: US tariff proposal raises pressure on India to close trade deal - PRESS Insider
-- [4/positive] Trade: India-US Trade Deal ‘Close to Culmination’, Says Goyal as Washington Proposes 25% Tariff - Open Magazine
-- [4/positive] Trade: Trade deal close, final path taking shape: Piyush Goyal after new US tariffs proposal - Scroll.in
-- [4/negative] Trade: India urges US to resolve tariff dispute in trade talks - The Daily Star
-- [4/none] Trade: India-US trade deal needs enforceable tariff terms | Policy Circle - Policy Circle
-- [4/negative] Index: Stock Market Today 27 November: सेंसेक्स 300 अंक से ज्यादा टूटा, निफ्टी 25850 के नीचे; 1% तक गिरे HDFC-BEL - ETV Bharat
-- [4/positive] Copper: Copper Heads for First Weekly Gain Since Early October After 6.5% Surge - Crude Oil Prices Today | OilPrice.com
-- [4/positive] Copper: Copper price jumps most since January as short sellers retreat - Mining.com
-- [4/positive] Metals: Copper Rebounds on AI Relief as Rate Hikes Threaten Developers - Crux Investor
-- [4/positive] Metals: Gold climbs above $3,650, silver surges as Wall Street rebounds sharply - Kitco PM Report - Kitco
-- [4/positive] Metals: Copper surges most in 10 months as risk appetite returns - The Edge Malaysia
-- [4/positive] Metals: Why Is Silver Price Surging Today? Silver Futures Jump 10% as Gold Reclaims $3,600 - Coinpaper
-- [4/positive] Metals: Gold price rebounds above $3,660 as tech stocks recover despite Fed rate hike fears - Equiti Global
-- [4/positive] Metals: Gold Climbs Back Above ₹1.25 Lakh on MCX as 2027 Fed Rate-Cut Bets Take Shape - BigGo Finance
-- [4/positive] Metals: Gold Jumps to $3,600 and Silver to $43 as Tech Selloff Eases - BeInCrypto
-- [3/negative] energy: Sensex Slips 0.69%, Nifty Slips 0.75% Over the Week as Crude Oil Surge and Rupee Weakness End Four-Week Rally - HDFC Sky
-- [3/positive] banking: Sensex, Nifty Close Higher as Banking and Pharmaceutical Stocks Lead Gains - INDIA New England News
-- [3/negative] IT: Closing Bell, 27 November 2026: Sensex, Nifty Fall as IT Stocks Face Selling Pressure - Kotak Neo
-- [3/negative] energy: Sensex, Nifty open lower as Brent crude surges above $96; Geopolitical tensions weigh on market sentiment - ChiniMandi
-- [3/negative] : Stock markets snap 2-day rally; Sensex, Nifty end in red amid profit booking - DD India
+- [4/positive] currency: Indian central bank lets rupee rise to break one-way bets on depreciation - Reuters
+- [4/positive] currency: India’s Central Bank Lets Rupee Strengthen as Foreign Inflows Offer Chance to Rebuild Reserves - Tekedia
+- [4/positive] trade: India-US trade deal is nearing completion, minister says - Reuters
+- [4/positive] trade: India-US Trade Deal ‘Close to Culmination’, Says Goyal as Washington Proposes 25% Tariff - Open Magazine
+- [4/positive] trade: Trade deal close, final path taking shape: Piyush Goyal after new US tariffs proposal - Scroll.in
+- [4/negative] TCS,INFY: शेयर बाजार में अचानक आई बड़ी गिरावट, सेंसेक्स-निफ्टी धड़ाम; TCS-Infosys समेत कई IT स्टॉक्स टूटे - India TV Hindi
+- [4/negative] index: Share Market: शेयर बाजार में कोहराम! हफ्ते के आखिरी दिन 989 अंक टूटा सेंसेक्स, निफ्टी 25,650 के नीचे फिसला - Navbharat Live
+- [4/negative] HDFCBANK,BEL: Stock Market Today 27 November: सेंसेक्स 300 अंक से ज्यादा टूटा, निफ्टी 25850 के नीचे; 1% तक गिरे HDFC-BEL - ETV Bharat
+- [4/negative] index: Stock Market Crash: निफ्टी 25,700 के नीचे और सेंसेक्स 600 अंक टूटा, जानें शेयर बाजार में गिरावट के 3 बड़े कारण - Livemint
+- [4/positive] Mining: Copper Rallies Most Since January as Traders Rush to Cover Short Positions - NAI500
+- [4/positive] Mining: Copper Rebounds on AI Relief as Rate Hikes Threaten Developers - Crux Investor
+- [4/positive] Mining: Vedanta Aluminium and Vedanta Share Prices Gain as Metal Prices Recover - Equitypandit
+- [4/positive] Precious Metals: Gold climbs above $3,650, silver surges as Wall Street rebounds sharply - Kitco PM Report - Kitco
+- [4/positive] Mining: Copper surges most in 10 months as risk appetite returns - The Edge Malaysia
+- [4/positive] Precious Metals: Gold Prices Rebound as Dollar Momentum Cools: What the Latest Commodity Rally Means - kalkine.ca
+- [4/positive] Precious Metals: Why Is Silver Price Surging Today? Silver Futures Jump 10% as Gold Reclaims $3,600 - Coinpaper
+- [4/positive] Precious Metals: Gold jumps above Rs 1.25 lakh, silver rises 5.7% to Rs 1.54 lakh: Should investors buy now or wait? - Moneycontrol.com
+- [4/positive] Precious Metals: Gold price rebounds above $3,660 as tech stocks recover despite Fed rate hike fears - Equiti Global
+- [4/positive] Precious Metals: Gold Climbs Back Above ₹1.25 Lakh on MCX as 2027 Fed Rate-Cut Bets Take Shape - BigGo Finance
+- [4/positive] Precious Metals: Gold Jumps to $3,600 and Silver to $43 as Tech Selloff Eases - BeInCrypto
+- [4/positive] Defence: Omnitech Engineering hits upper circuit on BrahMos Aerospace order; NIFTY India Defence index jumps 4% - Upstox
+- [4/positive] Engineering: Precision Engineering Stock Hits 5% Upper Circuit After Receiving Development Order from BrahMos Aerospace - Trade Brains
+- [4/positive] Index: Indian Stocks Rally as Sensex Jumps 773 Points, Nifty Closes Above 25,250 - INDIA New England News
+- [4/positive] Index: Sensex Jumps 1,225 Points as Strong Corporate Earnings Fuel Rally in Indian Stocks - INDIA New England News
+- [4/positive] SBIN,PNB,BARODA: SBI, PNB, Bank of Baroda: PSBs in focus as lenders report record asset quality; advances grow 15% in 5 years - Upstox
+- [4/positive] HDFC,SBI,ICICIBANK: Banking stocks hit the accelerator! Nifty Bank index up 18% in 1 month; HDFC Bank, SBI, ICICI Bank- 9 best stocks to buy - Livemint
+- [4/negative] TATASTEEL: Tata Steel Share Price Falls 4.76%, Target Rs 212.78 - Univest
+- [4/positive] LUPIN: Lupin Announces U.S. FDA Approval and Launch of Sitagliptin Tablets, USP in the United States - Lupin
+- [4/positive] BALAJI: Balaji Amines gets FDA approval to manufacture Propylene Glycol for pharma industry - CNBC TV18
+- [4/positive] LUPIN: Lupin launches Sitagliptin tablets in US after FDA approval - scanx.trade
+- [4/negative] Market: Stock market crash explained: Why Sensex tanked 989 points despite positive market breadth - IndiaIPO
+- [4/positive] Semiconductors: Semiconductor and AI Revolution - pib.gov.in
+- [4/negative] Semiconductors: South Korea’s semiconductor boom is not a guarantee of long-term prosperity - Tomorrow's Affairs
+- [4/positive] Infrastructure: PM Modi welcomes AirTrunk’s Rs 3 lakh crore investment plan in India’s digital infrastructure - DD News
+- [4/negative] Semiconductors: US Restrictions on Chips Impact Chinese Data Centre Financing - India News Network
