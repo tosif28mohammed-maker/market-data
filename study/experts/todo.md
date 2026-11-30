@@ -251,3 +251,4 @@ Updated: 2026-11-30 06:25
 ## 30 Nov 06:11 नए
 - [ ] LY-02 forward watch (26 Nov list: ACC ASHOKA IRCON NCC RAYMOND TRIDENT) 6/12m; Nifty Metal/Auto sector-index slump + 200DMA regime से दोबारा (r105 next_step)
 - [ ] G-INSIDER (data_gaps): NSE PIT insider trades + institutional holding history → robot script; फिर LY-03 test
+- [ ] PC transcripts: PC मिला पर yt_transcripts folder connected नहीं + device_bash नहीं (30 Nov) — Tosif: task में folder फिर से जोड़ें या script हाथ से चलाएं

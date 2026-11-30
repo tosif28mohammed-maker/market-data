@@ -288,3 +288,4 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - Test r105 LY-02: cyclical ≤50% of 3y high x12 +4.5 बनाम placebo -1.4 (दौर +5.4/+4.6/+1.2); +50DMA turn +8.5 hit72%; पर beat-share 40% बनाम 38%, median ख़राब, survivorship → अभी analysis में. Watch: ACC ASHOKA IRCON NCC RAYMOND TRIDENT.
 - Source rating: Lynch summaries (Do_iLN2jUu0, aZz3X8FUAHA) ठीक-ठाक (2 testable, दोनों मामूली/fail); Buffett/Munger लंबे वीडियो + Jhunjhunwala interviews नई testable जानकारी नहीं.
 - Notebook r105 + r01 i161, i162.
+- PC transcripts 30 Nov 10:24 Kuwait: 0 new — no device_bash, work folder not connected (connectedFolders empty on hq-fin-dt02)
