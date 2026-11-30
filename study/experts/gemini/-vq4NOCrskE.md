@@ -1,0 +1,15 @@
+# Warren Buffett: All Great Stocks Have These Traits
+स्रोत: transcript: The Long-Term Investor · https://www.youtube.com/watch?v=-vq4NOCrskE · Gemini ने पढ़ा 2026-11-30 00:36 UTC
+
+## Point-by-point
+- Buffett explains economic moats: Operating system software (like Microsoft) can build a moat quickly due to industry explosion, whereas consumer brand moats (See's Candy, Coca-Cola) take decades of habit building across generations.
+- Caution on Fast-Built Moats: If a company builds a competitive advantage very quickly in a fast-changing industry, it is at high risk of losing that moat just as quickly when industry dynamics shift.
+- Sticky Consumer Habit Moats: Products rooted in unyielding daily habits (e.g., Snickers candy bars, Wrigley's spearmint gum) are almost impossible for competitors to displace over 10-30 years because satisfied consumers do not like to experiment once comfortable.
+- Core Definition of Investing: A stock must be treated strictly as fractional ownership of an underlying business, never as a chart pattern or short-term speculative vehicle driven by dividend/split rumors.
+- Circle of Competence & Temperament over IQ: High IQ has little correlation with investment success. Successful investing requires defining your circle of competence accurately, insulating yourself from crowd opinion/analyst reports, and controlling greed.
+- Munger's Inversion Framework: Great investors continuously ask 'why things happen' and study how smart people fail financially so they can systematically invert and avoid those fatal traps.
+
+## Niyam
+- [new/no] Fast-changing industries me rapidly build hue moats volatile hote hain; un businesses ko long-term hold karne se bachein jahan tech ya industry flux tezi se moat displace kar sakta hai. | entry: Long-term compounding ke liye un businesses me allocation karein jinka moat consumer habits par aadharit ho, na ki tezi se badalte high-tech flux par. | exit: Exit karein agar industry flux ke karan competitor tezi se market share erode karne lage (number nahi diya). | stop: Fundamental moat break hone par exit (number nahi diya).
+- [new/no] Un market leader businesses ko portfolio me prefer karein jin ke products decades-long stable consumer habits (jaise confectionery, beverages, gum) par aadharit ho aur jinhe displace karna agle 10-20 saal tak kathin ho. | entry: Buy market leaders having decades-long dominance in simple consumer-habit products. | exit: Exit karein jab consumer habits permanently alter hone lagein (number nahi diya). | stop: Long-term thesis failure.
+- [new/no] Investment success pane ke liye portfolio decisions me Inversion Framework lagayein: un karano ko list karke eliminate karein jinse high-IQ investors fail hote hain (greed, leverage, crowd follow karna, circle of competence se bahar jana). | entry: Sirf unhi businesses me entry lein jo investor ki strictly defined circle of competence ke andar aate hon. | exit: Jab investment thesis greed ya popular crowd opinion par depend hone lage to exit karein. | stop: Circle of competence breach hone par exit.

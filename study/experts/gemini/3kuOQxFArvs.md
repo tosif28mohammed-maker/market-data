@@ -1,0 +1,15 @@
+# Warren Buffett: Why Investing Should Not Be Mathematical
+स्रोत: transcript: The Long-Term Investor · https://www.youtube.com/watch?v=3kuOQxFArvs · Gemini ने पढ़ा 2026-11-30 00:36 UTC
+
+## Point-by-point
+- Warren Buffett aur Charlie Munger batate hain ki achhi investing ke liye 3 decimal places tak ki complex mathematical calculations ya excessively deep due diligence ki zaroorat nahi hoti.
+- Financially Fat Setup / Margin of Safety: Agar kisi company ki intrinsic value $100 Billion hai aur woh $35 Billion market cap par mil rahi hai, to precision calculation ki zaroorat nahi hai (ki 97B hai ya 103B). Market Price jab Intrinsic Value ke 40% ya usse kam par ho, to woh ek clear buy hai.
+- Agar market price intrinsic value ke bohot paas ho (jaise $100B value par $90B price), tabhi finer analysis ka matlab hai, varna heavy margin of safety wali deep value assets ko turant kharidna chahiye.
+- Micro Due Diligence Warning: Buffett aur Munger ke anusar, agar kisi deal ka profit ya success specific chote leases, labor contracts, ya micro environmental details par depend karta hai, to aisi deal ko reject kar dena chahiye. Overriding big-picture margin of safety hona sabse zaroori hai.
+- Branded Market Leaders with Pricing Power: Aisi consumer products companies me invest karna chahiye jo apne segment me 'runaway leaders' hon aur jinka brand promise itna strong ho ki customer 1-2 paise saste substitute ke liye brand shift na kare (jaise Coca-Cola, See's Candies, Wrigley).
+- Branded leaders ko agar reasonable ya discounted price par kharida jaye to steady compounding returns milte hain.
+
+## Niyam
+- [new/partly] Financially Fat Margin of Safety Rule: Buy stocks only when there is a massive margin of safety where Market Cap is <= 40% of Estimated Intrinsic Value (e.g. $35B price vs $100B intrinsic value), avoiding over-precise 3-decimal mathematical models. | entry: Kharido jab Market Price intrinsic value se > 50-60% discount par ho. | exit: Becho ya re-evaluate karo jab Market Price intrinsic value ke 90%+ tak pahunch jaye. | stop: Business fundamental deterioration ya intrinsic value erosion.
+- [new/partly] Runaway Consumer Brand Moat & Price Inelasticity Rule: Invest in runaway category-leader consumer brand stocks with strong customer loyalty and pricing power where buyers won't switch to substitutes for minor price differences, provided valuation is not excessive. | entry: Category me runaway market leader consumer brand ko fair/discounted valuation par accumulate karein. | exit: Jab market leadership loss ho ya valuation unsustainable froth level par pahunch jaye. | stop: Brand equity erosion ya market share drop.
+- [new/no] Overriding Consideration vs Micro Due Diligence Selection Rule: Reject investment deals whose value or thesis depends on fine-grained micro details (specific lease agreements, labor contracts); select only opportunities backed by obvious macro margin of safety. | entry: Obvious big-picture value disconnect aur competitive moat milne par bina lagatar delay ke position lein. | exit: N/A | stop: N/A
