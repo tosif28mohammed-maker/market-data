@@ -1,0 +1,16 @@
+# India's Breakout Decade – Extracted Testable Trading Rules
+स्रोत: transcript: ET Now [groq] · https://www.youtube.com/watch?v=7sZwr9waTGY · Gemini ने पढ़ा 2026-12-01 11:20 UTC
+
+## Point-by-point
+- Rakesh Jhunjhunwala and Madhusudan Kela stress that the next 5‑7 years will be a strong commodity cycle, especially steel, and that public‑sector banks (PSBs) and upcoming disinvestment candidates are the top equity themes.
+- They mention a concrete historical example: buying Tata Communications during a panic‑driven market bottom when a 90 lakh‑share deal at ₹235 surged to ₹800‑₹900 within a month, highlighting a pattern of high‑volume panic bottoms followed by rapid rebounds.
+- They provide quantitative expectations: equity portfolio returns of 15‑24 % per annum (average 18‑21 %) and a 5‑7‑year horizon for sector bets.
+- They note that the number of PSBs fell from 27 in 2015 to 12 now, with a target of 8, and that the sector has generated ~₹10 lakh cr operating profit but also large provisions, implying valuation upside.
+- They repeatedly state that there are no fixed formulas; decisions are based on macro‑fundamentals, sentiment cues (e.g., cocktail‑party chatter), and the alignment of four growth drivers (exports, consumption, govt spending, savings).
+
+## Niyam
+- [new/yes] Buy public‑sector banks (PSBs) and stocks that are announced for government disinvestment; hold for 3‑4 years after the disinvestment to capture the post‑sale upside. | entry: When a government announcement of disinvestment or a clear undervaluation signal for a PSB appears. | exit: After 3‑4 years or when the stock reaches a valuation peak (e.g., P/E back to sector average). | stop: If the bank's cost‑to‑income ratio deteriorates beyond a predefined threshold (e.g., > 45 %).
+- [new/yes] Allocate a significant portion of the portfolio to commodity‑related stocks (especially steel) for the next 5‑7 years, as the commodity bull run is expected to last that period. | entry: When commodity price indices (e.g., steel price index) are in an up‑trend and the stock is trading above its 200‑day moving average. | exit: When commodity price momentum stalls or reverses (e.g., 2‑month negative ROC) or target valuation reached. | stop: Trailing stop of 15 % below recent swing high.
+- [twist/yes] Enter long positions on stocks that exhibit a sharp volume spike and price bounce immediately after an extreme market‑fear episode (e.g., VIX or market breadth at historic lows). | entry: When daily volume > 3× 20‑day average AND price closes above the high of the previous 2‑day low after a market‑wide sell‑off. | exit: Target 20‑30 % upside or when volume normalizes. | stop: 5 % below entry price.
+- [known/partly] Expect long‑term equity portfolio returns of 15‑24 % per annum (average 18‑21 %) and use this as a benchmark for evaluating any sector or stock thesis. | entry: N/A (benchmark only) | exit: N/A | stop: N/A
+- [logical/partly] Prioritise sectors where four macro‑drivers (exports, consumption, government spending, and savings) are all trending upward; avoid sectors where any driver is stagnant. | entry: When all four indicators show positive QoQ growth. | exit: When any indicator turns negative for two consecutive quarters. | stop: N/A
