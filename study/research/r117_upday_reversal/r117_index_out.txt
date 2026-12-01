@@ -1,0 +1,84 @@
+
+===== SENSEX events 309 (1998-05-04..2026-11-25)
+base all days {5: np.float64(0.26), 20: np.float64(1.04), 60: np.float64(3.13)}
+DOWN  n 71 | f5 +0.67 up%61 p_hi 0.14 | f20 +2.59 up%66 p_hi 0.02 | f60 +4.75 up%58 p_hi 0.12
+FLAT  n110 | f5 -0.28 up%48 p_hi 0.96 | f20 +0.81 up%54 p_hi 0.65 | f60 +3.28 up%60 p_hi 0.44
+UP    n128 | f5 +0.69 up%66 p_hi 0.06 | f20 +1.01 up%65 p_hi 0.52 | f60 +3.27 up%62 p_hi 0.44
+                f5         f20         f60      
+              mean count  mean count  mean count
+era     sc                                      
+2000-12 DOWN  1.06    54  2.97    54  4.66    54
+        FLAT -0.51    61  0.66    61  3.85    61
+        UP    0.69    88  0.52    88  2.85    88
+2013-26 DOWN -0.57    17  1.38    17  5.04    17
+        FLAT  0.02    48  1.01    48  2.55    47
+        UP    0.71    40  2.13    39  4.22    39
+DOWN split above200:
+            f5         f20         f60      
+          mean count  mean count  mean count
+above200                                    
+False     1.85    26  5.04    26  5.13    26
+True     -0.01    45  1.17    45  4.53    45
+DOWN split bounce (prior20<=-5):
+          f5         f20         f60      
+        mean count  mean count  mean count
+bounce                                    
+False   0.39    51  2.07    51  3.89    51
+True    1.36    20  3.92    20  6.93    20
+last DOWN events:
+/home/claude/market-data/study/research/r117_upday_reversal/r117_index.py:45: UserWarning: obj.round has no effect with datetime, timedelta, or period dtypes. Use obj.dt.round(...) instead.
+  print('last DOWN events:'); print(E[E.sc=='DOWN'].tail(8)[['d0','d0r','d1r','above200','p20','f5','f20','f60']].round(2).to_string())
+            d0   d0r   d1r  above200    p20    f5   f20    f60
+278 2022-04-21  1.53 -1.23      True  -0.13 -0.24 -5.09  -4.68
+280 2022-06-21  1.81 -1.35     False  -2.81  2.32  6.90  14.12
+282 2022-08-30  2.70 -1.29      True   3.42  1.57 -4.01   6.66
+283 2022-09-30  1.80 -1.11      True  -2.34  0.63  7.25   7.65
+285 2023-02-03  1.52 -0.55      True   0.81 -0.12 -0.47   2.07
+289 2024-01-29  1.76 -1.11      True  -0.13  1.47  2.75   4.70
+297 2025-01-02  1.83 -0.90      True  -1.25 -2.33 -2.17  -3.29
+301 2025-05-12  3.74 -1.55      True  11.05  0.05  1.53  -0.54
+
+===== NIFTY events 168 (2008-07-17..2026-11-25)
+base all days {5: np.float64(0.22), 20: np.float64(0.85), 60: np.float64(2.42)}
+DOWN  n 34 | f5 +0.89 up%59 p_hi 0.08 | f20 +3.00 up%62 p_hi 0.02 | f60 +6.06 up%74 p_hi 0.02
+FLAT  n 67 | f5 -0.44 up%45 p_hi 0.96 | f20 +0.53 up%53 p_hi 0.68 | f60 +1.03 up%55 p_hi 0.87
+UP    n 67 | f5 +0.67 up%72 p_hi 0.10 | f20 +1.09 up%65 p_hi 0.37 | f60 +3.62 up%70 p_hi 0.17
+                f5         f20         f60      
+              mean count  mean count  mean count
+era     sc                                      
+2000-12 DOWN  0.27    15  2.30    15  5.61    15
+        FLAT -0.10    18  1.62    18 -1.45    18
+        UP    1.09    28  0.02    28  2.94    28
+2013-26 DOWN  1.38    19  3.55    19  6.41    19
+        FLAT -0.56    48  0.12    48  1.97    47
+        UP    0.37    39  1.87    38  4.12    38
+DOWN split above200:
+            f5         f20          f60      
+          mean count  mean count   mean count
+above200                                     
+False     2.01    13  4.48    13  11.75    13
+True      0.20    21  2.09    21   2.54    21
+DOWN split bounce (prior20<=-5):
+          f5          f20          f60      
+        mean count   mean count   mean count
+bounce                                      
+False   0.41    27   1.12    27   1.90    27
+True    2.75     7  10.28     7  22.08     7
+DOWN split vix>=18:
+         f5         f20         f60      
+       mean count  mean count  mean count
+vixhi                                    
+False  0.01     8  0.89     8 -1.26     8
+True   1.16    26  3.65    26  8.31    26
+last DOWN events:
+/home/claude/market-data/study/research/r117_upday_reversal/r117_index.py:45: UserWarning: obj.round has no effect with datetime, timedelta, or period dtypes. Use obj.dt.round(...) instead.
+  print('last DOWN events:'); print(E[E.sc=='DOWN'].tail(8)[['d0','d0r','d1r','above200','p20','f5','f20','f60']].round(2).to_string())
+            d0   d0r   d1r  above200    p20    f5   f20    f60
+140 2022-06-21  1.88 -1.44     False  -3.02  2.50  7.19  14.33
+142 2022-08-30  2.58 -1.22      True   3.50  1.46 -4.13   6.13
+143 2022-09-30  1.64 -1.21      True  -2.54  0.57  7.08   7.72
+148 2024-01-29  1.80 -0.99      True  -0.19  1.89  3.14   5.03
+156 2025-01-02  1.88 -0.76      True  -1.14 -2.39 -2.07  -3.50
+158 2025-04-08  1.69 -0.61     False  -0.07  7.71  9.73  13.94
+159 2025-05-12  3.82 -1.39      True  10.60  0.43  2.14   0.29
+164 2026-08-03  1.60 -0.64     False   1.41 -0.58 -2.27  -6.34

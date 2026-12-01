@@ -1,0 +1,80 @@
+NOW COPPER 2026-11-30 -13.6
+NOW ALUMINIUM 2026-11-30 -15.4
+NOW BRENT 2026-11-30 -24.8
+NOW WTI 2026-11-30 -20.4
+NOW SILVER 2026-11-30 -11.7
+NOW PLATINUM 2026-11-30 -10.6
+crash months 197
+{'ALUMINIUM': 7, 'BRENT': 25, 'COPPER': 14, 'GOLD': 6, 'NATGAS': 68, 'PLATINUM': 15, 'SILVER': 24, 'WTI': 38}
+h1: crash next -0.88 (med +0.87, up% 53) vs base +0.79; p_hi 0.977
+h3: crash next +1.55 (med +2.72, up% 55) vs base +2.33; p_hi 0.708
+-- com
+             f1          f3      
+           mean count  mean count
+com                              
+ALUMINIUM  0.11     7 -2.51     7
+BRENT     -4.84    25 -1.46    25
+COPPER    -1.66    14  2.71    14
+GOLD       6.63     6  5.26     6
+NATGAS     0.63    68  2.78    68
+PLATINUM   0.85    15  0.61    14
+SILVER     0.89    24  6.07    23
+WTI       -3.85    38 -1.34    38
+-- era
+           f1          f3      
+         mean count  mean count
+era                            
+2000-12 -1.41    93  0.45    93
+2013-26 -0.40   104  2.55   102
+-- deep
+            f1          f3      
+          mean count  mean count
+deep                            
+-10..-15 -0.75   102  1.01   102
+<=-15    -1.02    95  2.13    93
+-- dollar
+            f1          f3      
+          mean count  mean count
+dollar                          
+DXY down  0.57    59  6.03    59
+DXY up   -1.50   138 -0.40   136
+  print(E[E.com.isin(['COPPER','BRENT','WTI'])].sort_values('month').tail(12).round(1).to_string())
+       com      month   ret    f1    f3  dxy      era      deep    dollar
+12  COPPER 2022-06-30 -13.5  -3.5  -7.3  2.9  2013-26  -10..-15    DXY up
+42   BRENT 2022-08-31 -12.3  -8.8 -11.5  2.6  2013-26  -10..-15    DXY up
+78     WTI 2022-09-30 -11.2   8.9   1.0  3.1  2013-26  -10..-15    DXY up
+79     WTI 2023-05-31 -11.3   3.7  22.8  2.6  2013-26  -10..-15    DXY up
+80     WTI 2023-10-31 -10.8  -6.2  -6.4  0.5  2013-26  -10..-15    DXY up
+81     WTI 2025-04-30 -18.6   4.4  19.0 -4.5  2013-26     <=-15  DXY down
+43   BRENT 2025-04-30 -15.5   1.2  14.9 -4.5  2013-26     <=-15  DXY down
+13  COPPER 2025-07-31 -13.9   4.3  17.0  3.3  2013-26  -10..-15    DXY up
+82     WTI 2026-05-31 -16.9 -20.4  -1.8  0.8  2013-26     <=-15    DXY up
+44   BRENT 2026-05-31 -19.3 -20.8  -1.7  0.8  2013-26     <=-15    DXY up
+45   BRENT 2026-06-30 -20.8  23.6  42.0  2.3  2013-26     <=-15    DXY up
+83     WTI 2026-06-30 -20.4  21.8  30.1  2.3  2013-26     <=-15    DXY up
+--- India producers: next-month excess vs Nifty after crash month (and crash month itself)
+COPPER    HINDCOPPER n 7 same-month ex -5.93  next-month ex +0.82 (up% 57)  base +0.32
+COPPER    HINDALCO   n11 same-month ex -9.19  next-month ex +1.81 (up% 45)  base +0.75
+COPPER    VEDL       n11 same-month ex -8.40  next-month ex +3.78 (up% 64)  base +1.03
+ALUMINIUM NATIONALUM n 7 same-month ex -7.41  next-month ex -1.66 (up% 43)  base +0.87
+ALUMINIUM HINDALCO   n 7 same-month ex -10.56  next-month ex +4.16 (up% 71)  base +0.75
+BRENT     ONGC       n25 same-month ex -2.08  next-month ex -0.64 (up% 48)  base +0.04
+BRENT     OIL        n20 same-month ex -2.01  next-month ex -0.89 (up% 50)  base +0.42
+SILVER    HINDZINC   n20 same-month ex -3.96  next-month ex +0.90 (up% 55)  base +0.96
+            f1                  f3             
+          mean median count   mean median count
+d    era                                       
+down new  3.13   4.43    13   8.91  11.34    13
+     old  0.33  -0.20    12  10.99   9.66    12
+up   new -1.86   1.49    61   1.37   0.89    59
+     old -3.42  -0.58    43  -5.02  -0.49    43
+        f1    f3
+d               
+down  0.64  0.80
+up    0.51  0.49
+metals only
+        f1                            f3                        
+      mean median count <lambda_0>  mean median count <lambda_0>
+d                                                               
+down  0.88   2.24    11       0.64  5.56   5.64    11       0.73
+up    0.76   2.58    55       0.62  2.62   4.95    53       0.58
