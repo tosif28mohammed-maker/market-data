@@ -338,3 +338,11 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - पढ़ा (Claude): queue के 204 नए (news/RBI/SEBI/PIB/block deals/auto sales/IPO) → ज़्यादातर बेकार/दोहराव. नया testable: RUP-01 (रुपये का मज़बूत महीना). Dhan '9:30 reversal trap' + 'top gainers→15 min ORB' पुराने ORB tests जैसे (test_queue में). Block deal (SoftBank/Paytm/Lenskart) drift — block deal इतिहास का non-NSE source चाहिए (data gap).
 - Test r120 RUP-01 (2007-26, 231 महीने): USDINR ≤−1.5% महीने (n29) के बाद Nifty 3m +4.45 बनाम सब +2.44, 6m +8.24 बनाम +5.10; तीनों दौर में +; BankNifty 6m +11.5 बनाम +7.0. placebo p 0.13, n छोटा, FPI confound → अभी analysis में. Forward: Nov 2026 मज़बूती, Nifty 25,607 (27 Nov) से Feb/May 2027.
 - Notebook r120 + r01 i183.
+
+## 2026-12-02 02:11 (silent run)
+- Robot: collector status अब भी 16:36 UTC (1 Dec) — नया run नहीं; queue में 'new' 0; नए transcripts नहीं. इसलिए test_queue (328 waiting) से data-वाले नियम उठाए.
+- Test r122 (2003-26, u1000+u2000, liquidity D हटाकर, cost 0.25%, placebo के साथ):
+  - AI-D5BC93 golden cross (50/200 EMA): 60d excess +0.02 बनाम पहले से uptrend वाले +0.89, 120d +1.04 बनाम +1.92; +10%/−7% target hit 45.5% = random 45.6% → बेकार.
+  - AI-B7BE50 50EMA pullback bounce: 60d +0.52 बनाम extended uptrend placebo +1.90; target hit 48.0% बनाम uptrend random 47.1% → बेकार (trend ही काम करता है, bounce entry कुछ नहीं जोड़ती). AI-0DD284 (सिर्फ़ 50EMA के ऊपर ख़रीदो) = filter, edge नहीं.
+  - AI-57E509 डर (VIX 1y 90th pct या breadth<15%) के बाद volume-spike +3% शेयर: 20/60/120d excess −0.48/−0.53/−0.48 बनाम बिना-डर वाले spike +0.04/+0.41/+1.30 → बेकार.
+- Source rating: 7ASY4PtZUTQ/7sZwr9waTGY वाले चैनल → 1 (आम indicator नियम, बेकार).

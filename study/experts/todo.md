@@ -1,5 +1,5 @@
 # Source study — todo (कुछ भी भूलना नहीं)
-Updated: 2026-12-01 21:30
+Updated: 2026-12-02 02:20
 
 ## Robot (GitHub) — दिया हुआ
 - [x] 22 Nov 22:15 Tosif: **पहले किताबें, YouTube बाद में.** gemini_reader अब: Tosif links → books (हर run 8 हिस्से तक) → YouTube queue सिर्फ़ सारी किताबें ख़त्म होने के बाद. World scan reader के बाद.
@@ -281,9 +281,12 @@ Updated: 2026-12-01 21:30
 
 - [x] 1 Dec 18:11: r113 bug (raw close vs adj H/L) fix + rerun -> AK-10W अब analysis में. Baaki ni_common scripts audit: OK
 - [ ] AK-10W (r113 fixed) aage: B variant ko 200DMA market regime + liquidity tier se split; last 6m forward watch
-- [ ] 147 laptop transcripts (1 Dec) — Gemini test_queue (90 naye) se aage test: AI-A153EB (pre-breakout 52wH 0.95-1.05 + PAT QoQ — PAT data nahi), AI-57E509 (fear episode ke baad volume spike bounce), AI-71C658 (23EMA + flat Supertrend base), AI-0DD284/B7BE50 (50EMA pullback), AI-D5BC93 (50/200 golden cross)
+- [ ] 147 laptop transcripts (1 Dec) — [x r122 बेकार: AI-57E509, AI-0DD284/B7BE50, AI-D5BC93] बाकी: AI-A153EB (pre-breakout 52wH 0.95-1.05 + PAT QoQ — PAT data nahi), AI-57E509 (fear episode ke baad volume spike bounce), AI-71C658 (23EMA + flat Supertrend base), AI-0DD284/B7BE50 (50EMA pullback), AI-D5BC93 (50/200 golden cross)
 - [ ] Quant Yogi 3 videos (RRG sector, Nifty Shop backtest, CA Rachana swing backtest) -> laptop_links_pending (cloud transcript RequestBlocked)
 - [ ] BB-01 buyback (Indigo Paints 4 Dec board meet) — buyback announcement dates source (BSE corporate actions) robot ke liye data_gaps
 
 - [ ] RUP-01 forward (r120): Nov 2026 रुपया ~3% मज़बूत → Nifty 25,607 (27 Nov) से 28 Feb / 29 May 2027; FPI daily इतिहास आने पर flow-control के साथ दोबारा
 - [ ] Block deal (promoter/PE exit) के बाद 1/20 दिन drift — BSE block/bulk deal archive (non-NSE) robot fetcher → data_gaps
+
+- [ ] (2 Dec 02:11) collector 1 Dec 16:36 UTC के बाद नहीं चला — 06:11 run में जाँचना; न चला हो तो workflow_dispatch से चलाना
+- [ ] test_queue अगले: AI-71C658 (23EMA + flat Supertrend base, mid/small), Heikin Ashi 50EMA, 21EMA pullback, HA+Stochastic
