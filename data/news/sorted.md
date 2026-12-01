@@ -1,44 +1,44 @@
-# छँटी हुई खबरें — 2026-11-30 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
+# छँटी हुई खबरें — 2026-12-01 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
 
-कुल headlines 996, छँटी 988, काम की (ताकत ≥3, fact, एक कहानी एक बार) 254, अफ़वाह/राय/clickbait 261
+कुल headlines 1154, छँटी 1043, काम की (ताकत ≥3, fact, एक कहानी एक बार) 346, अफ़वाह/राय/clickbait 201
 
-- [5/positive] Overall: Sensex gains 1,200 pts, Nifty above 25,900: Positive global cues among key factors behind market rally - Moneycontrol.com
-- [5/negative] Energy: Oil Prices Jump 6% as Iran Sets UAE Oil Port Ablaze, Strikes Vessels in Strait of Hormuz - EnergyNow.com
-- [5/positive] NTPC: NTPC plans 4.8 GW of fresh thermal capacity; to float tenders by H1 FY28 - BusinessLine
-- [4/positive] Overall: Sensex Surges 863 Points; Nifty Near 25,860 on Strong Asia - HDFC Sky
-- [4/positive] Banking: Stock Markets Today: Sensex, Nifty Rally on Record FII Inflows; Bank Shares Lead Gains - Rediff.com
-- [4/positive] Real Estate: Today's Market: Sensex Today Rallies 700 Points | Nifty Above 25,800 | Realty Stocks Shine - Indian Stock Market News - Equitymaster
-- [4/positive] Overall: India VIX Falls Over 4% Today as Sensex Gains 759 Points Ahead of GDP Data - HDFC Sky
-- [4/positive] Banking: Sensex zooms 900pts intraday as bank stocks, record FII inflows drive gains - Business Standard
-- [4/mixed] INFY,INDIGO: NIFTY50 surges 200 pts, tops 25,800, SENSEX up 700 pts; banks, Infosys top gainers, IndiGo slips over 2% - Upstox
-- [4/positive] Overall: Indian Stock Markets Begin Week on a High as Sensex Surges 750 Points, Nifty Rallies - Business News This Week
-- [4/negative] bonds: RBI Policy Meeting: 50 bps December rate hike could trigger bond volatility, shift foreign flows, SBI Rese - The Economic Times
-- [4/negative] bonds: RBI Rate Hike: SBI Research sees repo rate reaching 6%, warns of impact on bond yields - Zee Business
-- [4/mixed] policy: 8th Pay Commission Could Add at Least Rs 3 Lakh Crore to Spending. Why Deutsche Bank Fears FY28 - NiftyTrader
-- [4/positive] TIMEX: Timex Group Q2 net profit up 56% YoY to ₹471 crore; targets 20% EBITDA - scanx.trade
-- [4/positive] chemicals: S H Kelkar Q2FY27 Results: Net profit rises 58% YoY, H1 revenue up 14.5% - scanx.trade
-- [4/positive] BANKBARODA: Bank of Baroda upsizes FY27 credit growth guidance to 13-15% after Q2 results - scanx.trade
-- [4/positive] INDIGO: तेज बढ़त के साथ खुला शेयर बाजार, सेंसेक्स 640 और निफ्टी में 178 अंकों की तेजी- इंडिगो, टीसीएस की खराब शुरुआ - India TV Hindi
-- [4/positive] Banking: Share Market Rally: बैंकिंग शेयरों के दम पर Sensex में 900 अंकों का उछाल, 3 वजहों से बरसे ₹3 लाख करोड़ - Moneycontrol Hindi
-- [4/positive] : Stock Market Today: सेंसेक्स ने लगाई 1200 अंक की छलांग, निफ्टी 25900 के पार, ₹5 लाख करोड़ का फायदा - Hindustan
-- [4/positive] ITC: ITC Hotels shares jump 9% as shares change hands in ₹2,367-cr block deal - Business Standard
-- [4/positive] TCS,INFY,HCLTECH,WIPRO,COFORGE,CYIENT: IT Sector Outlook: HSBC Raises Target Prices For TCS, Infosys, HCL Tech, Wipro, Coforge, Others; Upgrades Cyient To Buy - NDTV Profit
-- [4/positive] HAL,BDL,PARAS,ASTRAMICRO: Defence Stocks Rally: HAL, BDL, Paras Defence, Astra Microwave Shares Surge Up to 7%; What Is Driving the Gains? - India Infoline
-- [4/positive] BEML: BEML Share Surges to a Fresh 52-Week High of ₹2,444 After Securing ₹320 Crore Order From Coal India - Kotak Neo
+- [5/positive] ICICIBANK: Market wrap, Nov 30: NIFTY50 crosses 26,100, SENSEX jumps 1,681 pts; ICICI Bank top gainer - Upstox
+- [5/positive] HAL: HAL, Paras Defence, Dynamatic: Defence stocks rally more than 7% on Nov 30; NIFTY India Defence up 9% this month - Upstox
+- [5/positive] economy: India’s GDP expands 7.9% in Q2, defies global headwinds | India News - Hindustan Times
+- [5/negative] Metals: Copper Posts Biggest Monthly Drop Since 2011 as Stronger Dollar Adds Pressure - TradingView
+- [5/negative] Metals: Copper Heads for Worst Monthly Performance Since 2011 - Bloomberg.com
+- [5/negative] Metals: November Commodities Slump: Global Oil Prices Halt Five-Week Rally, LME Copper Posts Worst Month in Nearly 15 Years - BigGo Finance
+- [5/positive] Index: Sensex Surges 1,682 Points, Nifty Reclaims 26,000 as Bulls Stage Strong Recovery - The Indian Awaaz
+- [5/negative] Trade & Tariffs: US Proposes Section 301 "Excess Capacity" Tariffs of Up to 35% on 14 Economies, Including India and China - ChemAnalyst
+- [5/positive] ITC: ITC Hotels shares jump 7.2% on block deal; BAT to sellout 6.3% stake - ET Now
+- [5/positive] JINDALDRL: Jindal Drilling shares surge 17% after ONGC awards 2 rig contracts; experts see further upside | Key levels to watch - Livemint
+- [5/positive] ITC: ITC Hotels Shares Rally Over 9%, Nears 52-Week High After BAT's Complete Stake Exit; Check All Details - Goodreturns
+- [5/positive] LT: L&T bags ₹10,000-15,000 cr orders from GRSE for two Navy next-gen corvettes - Business Standard
+- [5/positive] LT: Larsen & Toubro Limited (NSE:LT) Secures Mega Orders for Two Naval Corvettes - Kalkine India
+- [4/negative] auto,banking: Stock Market Today: Sensex falls 538 points, Nifty slips below 25,900 amid selling in auto and banking stocks - Howl.Link
+- [4/negative] auto: Sensex Today Tanks 538 Points | Nifty Below 26,000 | Nifty Auto Index Down 1.96% - Equitymaster
+- [4/negative] : Sensex settles 550 pts lower, Nifty ends below 25,900: Profit booking among key factors behind market... - Moneycontrol.com
+- [4/positive] Energy: Siemens Energy India shares jump 8% on strong order pipeline, capacity expansion outlook; here’s what analysts said - Upstox
+- [4/positive] macro: India's GDP growth beats forecasts as consumers keep spending - Reuters
+- [4/positive] HINDALCO: Hindalco outlines $11 billion expansion plan - Aluminium International Today
+- [4/positive] macro: India GDP Growth Hits 7.9% in July-September Quarter as Investment and Industrial Activity Remain Strong - Kotak Neo
+- [4/positive] ABBOTIND: Abbott India Limited revenue growth rebounds to 11% in Q2 FY27 - Multibagg AI
+- [4/positive] economy: India's Q2 GDP Growth Beats Estimates At 7.9% Despite Weak Monsoon. Factories Fire Up As Farms Slump - NDTV Profit
+- [4/negative] Tariff: US Tariff Threat Tests India’s $1 Tn Export Ambition, Seven Sectors Face Scrutiny - BW Businessworld
+- [4/negative] Auto,Realty: शेयर बाजार में फिर आई बिकवाली, सेंसेक्स 538 अंक टूटा; ऑटो और रियल्टी शेयरों में बड़ी गिरावट - India TV Hindi
+- [4/negative] INFY,SBIN,TCS,HCLTECH: लाल निशान में खुला शेयर बाजार- इन्फोसिस, एसबीआई, टीसीएस, एचसीएल टेक, टेक महिंद्रा के शेयरों में बड़ी गिरावट - India TV Hindi
+- [4/positive] FII,Rupee: शेयर बाजार ने लगाई दहाड़! 1681 अंक उछला सेंसेक्स, निफ्टी निकला 26150 के पार; FII की खरीदारी और मजबूत रुपये से मिला सहारा - indian stock market closed 30th novem
+- [4/positive] Realty,Banking: बाजार में चारों तरफ हरियाली! सेंसेक्स और निफ्टी 2% से ज्यादा उछले, रियल्टी और बैंकिंग शेयरों ने मचाया धमाल - Upstox
+- [4/negative] Banking: बाजार की शुरुआत गिरावट के साथ, Sensex 300 से ज्यादा अंक टूटा, Nifty 25900 के आसपास; दबाव में Bank Nifty - ETV Bharat
+- [4/mixed] Copper: Copper Price Rebound May Be Only a Technical Recovery, Weighed Down by Three Pressures; 2027 Surplus Seen at Up to 368,000 Tons - BigGo Finance
+- [4/positive] Metals: Copper Holds Above $12,000 a Tonne as Supply Tightness and China Demand Drive the LME Story - kalkine.ca
+- [4/positive] Metals: Copper rallies as Beijing moves to restore investor confidence - Proactive Investors Australia
+- [4/negative] IT Services: AI-led Pricing Pressure To Drag Indian IT Revenue 3-4% In FY27: Report - BW Businessworld
+- [4/positive] HAL: HAL Stock Price Hits Fresh 52-Week High of ₹5,430.50 Amid Defence Order Prospects and Manufacturing Expansion - Kotak Neo
 - [4/positive] HAL,DYNAMATECH: Defence index surges 5% in two days; HAL, Dynamatic Tech hit 52-week highs - Business Standard
-- [4/positive] Power/Energy: Power lines that carry data? Meet 2 stocks upgrading India’s grid. One won a Rs 960 cr order - The Financial Express
-- [4/positive] DBL: Dilip Buildcon bags Rs 579 cr NBCC order for Srinagar township project - The Financial Express
-- [4/positive] Market Index: Sensex jumps 885 points, Nifty crosses 25,800 as foreign inflows, banking stocks drive rally - Fortune India
-- [4/positive] RBL: Rubicon Research Limited Completes 85% Stake Acquisition in Arinna Lifesciences Limited - scanx.trade
-- [4/positive] Pharma: Alnylam Pharmaceuticals (ALNY) Wins FDA Approval For Livsayis, Is A 43% Undervaluation Justified? - Simply Wall St
-- [4/positive] CIPLA: Cipla records highest revenue of ₹28,000 crore in FY26 - scanx.trade
-- [4/positive] BALAJI: Balaji Amines gets FDA Maharashtra license for pharma-grade propylene glycol - scanx.trade
-- [4/positive] BALAJI: Balaji Amines shares surge over 6% after receiving FDA licence to manufacture pharmaceutical-grade Propylene Glycol - Business Upturn
-- [4/negative] CIE: CIE Automotive India Ltd Downgraded to Sell Amid Technical Weakness and Flat Financials - MarketsMojo
-- [4/positive] Renewable Energy: Cleantech Solar Signs MoU for INR 8140-Crore Investment to Develop 1.1 GW Renewable Energy Projects in Tamil Nadu - SolarQuarter
-- [4/mixed] ADANIGREEN: Adani Green seeks ₹40,000 crore borrowing cap and RPT approvals - scanx.trade
-- [4/positive] Corporate: Tata Sons Board Meeting Today: ₹25,000 Crore Buyback Proposal and 180-Day IPO Roadmap Among Key Agenda Items - Kotak Neo
-- [4/mixed] BALCO: Supreme Court Upholds Disinvestment of BALCO Shares — Validity of Government's Decision Affirmed. The court affirmed that the decision to disinvest BALCO was a 
-- [4/positive] regulation: SEBI Plans Separate Exchange for Pre-IPO Shares, as Indian Companies Raise ₹1.45 Lakh Crore Through 235 IPOs - Kotak Neo
-- [4/negative] SANGHVIMOV: Sanghvi Movers MD gets SEBI warning for SDD non-compliance - scanx.trade
-- [4/positive] technology: SpaceX and Tesla near all-stock merger deal, WSJ reports - Yahoo Finance
+- [4/positive] HAL,BDL,PARAS,ASTRA: Defence Stocks Rally: HAL, BDL, Paras Defence, Astra Microwave Shares Surge Up to 7%; What Is Driving the Gains? - India Infoline
+- [4/positive] BEML: BEML Share Surges to a Fresh 52-Week High of ₹2,444 After Securing ₹320 Crore Order From Coal India - Kotak Neo
+- [4/positive] BEML: BEML Secures ₹320 Crore Coal India Order for Mining Dumpers; Shares Rise 2.94% - HDFC Sky
+- [4/positive] MTAR,BEML: MTAR, BEML among 5 defence stocks that surged up to 25% in a week - FlipItMoney
+- [4/positive] Index: Sensex jumps 885 points, Nifty crosses 25,800 as foreign inflows, banking stocks drive rally - Fortune India
+- [4/positive] Index: Indian Stocks Rally as Sensex Jumps 773 Points, Nifty Closes Above 25,250 - INDIA New England News
