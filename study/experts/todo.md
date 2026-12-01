@@ -189,7 +189,7 @@ Updated: 2026-12-01 06:20
 - [x] yt_robot.py: ab GitHub ki laptop_links_pending.txt bhi padhta hai + GitHub par bani transcripts (repo_done) skip karta hai (office PC par dobara kaam nahi)
 - [x] OFFICE_PC_24_GHANTE.bat: python/py dono, truststore install, token paste prompt, Startup shortcut (restart par khud chale); ek zip tools/laptop/office_pc_robot.zip
 - [ ] Tosif office PC par chalaye -> transcripts aana dekhna (pending 64 baaki 28 Nov)
-- [ ] 28 Nov 13:05: 65 transcripts 9 batch files (Batch_01..09, ~250KB) Tosif ko diye -> dost-Claude video prompt se; jawab aaye to friend_claude/2026-11-xx_video_batchN.md, Gemini notes se tulna
+- [x] (1 Dec: 9 batch jawab aaye -> friend_claude/2026-12-01_video_batch1-9.md, 284 niyam study/experts/rules_friend_batches.csv) 28 Nov 13:05: 65 transcripts 9 batch files (Batch_01..09, ~250KB) Tosif ko diye -> dost-Claude video prompt se; jawab aaye to friend_claude/2026-11-xx_video_batchN.md, Gemini notes se tulna
 - [x] 28 Nov 13:20 DHAN-06b 'bracket width' (R1/S1+PDH/PDL; Dhan "Boring but works" ep2): narrow width -> trend day? study/bracket_width_test.py, NIFTY+BANKNIFTY 2007-26 by era: narrow bucket trend-day% 28-45 vs base ~38; ulta/chance, era-wise palat-ta -> BEKAAR. Wide width -> din ki range badi (sirf volatility ka tikna, pehle se pata). DHAN-06 entry niyam (engulfing pullback) 5-min data par abhi baaki.
 - [x] 5paisa 17 Nov tips (AXIS/HDFC/TATACONSUM/KOTAK) -> paper/tips.csv T015-T018 (tips_tracker score karega). 27 Nov tak: AXIS target hit, 3 khule munafe mein, SL koi nahi (4 tip = chhota sample)
 - [ ] IPO-01 (Compound): bade IPO pehle saal kabhi na kabhi 30-50% girte -> India: u1000/all_ranked pehli tareekh = listing proxy, issue price chahiye (chittorgarh/BSE) -> data_gaps
@@ -273,3 +273,8 @@ Updated: 2026-12-01 06:20
 - [ ] collector status 20:10 UTC के बाद नहीं बदला — 18:11 run में जाँचना (Harsh & Apoorva / Quant Yogi id fix चला या नहीं)
 
 - [ ] PC transcripts 01 Dec 2026 10:24: PC mila par folder connected nahi + no device_bash — Tosif se task settings mein yt_transcripts folder dobara jodne ko kahein
+
+- [ ] 1 Dec: rules_friend_batches.csv (284 niyam, 164 "yes" testable) -> test_queue mein jodna, Gemini notes se tulna, sabse achhe (top-10 har batch) pehle test
+- [ ] 1 Dec: 29N-P1 events (data/events_friend: rbi_policy, fomc, budget, nifty_valuation) -> events.py mein jodna; Nifty P/E 311 mahine gap = robot fetcher (niftyindices)
+- [ ] 1 Dec: 29N-P2 pledge -> AJANTPHARM promoter pledge 20.65% + promoter bikri (holding hai) -> shock_watch/andaza mein flag; WELCORP promoter 2.27% block bikri Aug-26
+- [ ] 1 Dec: 29N-P3 Kuwait gold kharcha (round trip bar 4-24%, GLDM ~0.03%) -> gold study + "aaj kya hai" gold hissa
