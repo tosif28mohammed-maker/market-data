@@ -1,44 +1,44 @@
 # छँटी हुई खबरें — 2026-11-30 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
 
-कुल headlines 996, छँटी 607, काम की (ताकत ≥3, fact, एक कहानी एक बार) 220, अफ़वाह/राय/clickbait 166
+कुल headlines 996, छँटी 988, काम की (ताकत ≥3, fact, एक कहानी एक बार) 254, अफ़वाह/राय/clickbait 261
 
-- [5/positive] overall: Share Market News: Sensex Soars 1,000 Points: 5 Reasons Behind Stock Market Rally Today - NDTV
-- [5/positive] overall: Sensex gains 1,200 pts, Nifty above 25,900: Positive global cues among key factors behind market rally - Moneycontrol.com
-- [5/positive] overall: NIFTY50 jumps 12% in November, best monthly gain in six years; what makes this rally special? - Upstox
-- [5/negative] overall: Sensex Crashes 989 Points, Nifty Falls Below 25,650: Why In… - theopenpress.in
-- [5/positive] KOTAKBANK, BHARTIARTL: स्टॉक मार्केट ने हरे निशान पर की शुरुआत, Sensex 700 अंक उछला, Nifty 25700 के पार; Kotak Bank-Airtel चमके - ETV Bharat
-- [5/positive] Banking: Share Market Rally: बैंकिंग शेयरों के दम पर Sensex में 900 अंकों का उछाल, 3 वजहों से बरसे ₹3 लाख करोड़ - Moneycontrol Hindi
-- [5/positive] Overall Market: Stock Market Today: सेंसेक्स ने लगाई 1200 अंक की छलांग, निफ्टी 25900 के पार, ₹5 लाख करोड़ का फायदा - Hindustan
-- [5/negative] Precious Metals: Gold and Silver Prices Decline Sharply Amidst Global Economic Factors - Ratopati
-- [5/negative] Oil & Gas: Crude oil prices today: Brent above $91, WTI at $84; both set to fall 20% in November on Middle East exports - Moneycontrol.com
-- [5/negative] Oil & Gas: Oil Price Today (November 30): Brent crude below $95, heads for first monthly loss since June. Can the dec - The Economic Times
-- [5/negative] Oil & Gas: Crude Oil Prices Set to Fall About 20% in November as Continued Exports from Middle East Producers Weigh on Market - BigGo Finance
-- [5/negative] Oil & Gas: Brent slips below $95; Oil set for first monthly loss since June as West Asian supply recovers - CNBC TV18
-- [5/positive] Oil & Gas: Brent Crude Oil Price Jumps After Attack on Iran’s South Pars Field - EnergyNow.com
-- [5/negative] Oil & Gas: Brent crude oil falls 20% to US$95.44 - grafa.com
-- [5/positive] Oil & Gas: Oil Prices Climb Overnight: OPEC Delays 2027 Output Goals Amid Iran War Uncertainty - TradingView
-- [5/negative] Oil & Gas: Crude Oil Heads for 20% Monthly Decline as Global Supply Concerns Ease - Investors King
-- [5/negative] Trade: U.S.-China Consensus Takes Effect: CCPIT Says Tariff Impact on Trade Frictions Falls to Lowest Since January 2025 - BigGo Finance
-- [5/negative] Trade: China and other US trading partners hit back at Trump's new tariff plans - The Business Standard
-- [5/negative] Trade: Trump set to add new sweeping tariffs, undeterred by midterms defeat: report - DD News
-- [5/negative] Trade: China Emerges as the Main Target of New US Tariff Plans - kalkine.com
-- [5/negative] Trade: Could potential US tariffs put the US-China trade truce at risk? - The Star
+- [5/positive] Overall: Sensex gains 1,200 pts, Nifty above 25,900: Positive global cues among key factors behind market rally - Moneycontrol.com
 - [5/negative] Energy: Oil Prices Jump 6% as Iran Sets UAE Oil Port Ablaze, Strikes Vessels in Strait of Hormuz - EnergyNow.com
-- [4/positive] overall: Sensex Surges 863 Points; Nifty Near 25,860 on Strong Asia - HDFC Sky
-- [4/positive] banking: Stock Markets Today: Sensex, Nifty Rally on Record FII Inflows; Bank Shares Lead Gains - Rediff.com
-- [4/positive] realty: Today's Market: Sensex Today Rallies 700 Points | Nifty Above 25,800 | Realty Stocks Shine - Indian Stock Market News - Equitymaster
-- [4/positive] overall: India VIX Falls Over 4% Today as Sensex Gains 759 Points Ahead of GDP Data - HDFC Sky
-- [4/positive] banking: Sensex zooms 900pts intraday as bank stocks, record FII inflows drive gains - Business Standard
-- [4/positive] GODFRYPH: Godfrey Phillips India shares jump 9%; here is why the stock is buzzing on Monday - Upstox
-- [4/positive] energy: Siemens Energy India shares jump 8% on strong order pipeline, capacity expansion outlook; here’s what analysts said - Upstox
-- [4/positive] overall: Indian Stock Markets Begin Week on a High as Sensex Surges 750 Points, Nifty Rallies - Business News This Week
-- [4/negative] Economy: 8th Pay Commission Could Add at Least Rs 3 Lakh Crore to Spending. Why Deutsche Bank Fears FY28 - NiftyTrader
+- [5/positive] NTPC: NTPC plans 4.8 GW of fresh thermal capacity; to float tenders by H1 FY28 - BusinessLine
+- [4/positive] Overall: Sensex Surges 863 Points; Nifty Near 25,860 on Strong Asia - HDFC Sky
+- [4/positive] Banking: Stock Markets Today: Sensex, Nifty Rally on Record FII Inflows; Bank Shares Lead Gains - Rediff.com
+- [4/positive] Real Estate: Today's Market: Sensex Today Rallies 700 Points | Nifty Above 25,800 | Realty Stocks Shine - Indian Stock Market News - Equitymaster
+- [4/positive] Overall: India VIX Falls Over 4% Today as Sensex Gains 759 Points Ahead of GDP Data - HDFC Sky
+- [4/positive] Banking: Sensex zooms 900pts intraday as bank stocks, record FII inflows drive gains - Business Standard
+- [4/mixed] INFY,INDIGO: NIFTY50 surges 200 pts, tops 25,800, SENSEX up 700 pts; banks, Infosys top gainers, IndiGo slips over 2% - Upstox
+- [4/positive] Overall: Indian Stock Markets Begin Week on a High as Sensex Surges 750 Points, Nifty Rallies - Business News This Week
+- [4/negative] bonds: RBI Policy Meeting: 50 bps December rate hike could trigger bond volatility, shift foreign flows, SBI Rese - The Economic Times
+- [4/negative] bonds: RBI Rate Hike: SBI Research sees repo rate reaching 6%, warns of impact on bond yields - Zee Business
+- [4/mixed] policy: 8th Pay Commission Could Add at Least Rs 3 Lakh Crore to Spending. Why Deutsche Bank Fears FY28 - NiftyTrader
 - [4/positive] TIMEX: Timex Group Q2 net profit up 56% YoY to ₹471 crore; targets 20% EBITDA - scanx.trade
-- [4/positive] SHKELKAR: S H Kelkar Q2FY27 Results: Net profit rises 58% YoY, H1 revenue up 14.5% - scanx.trade
+- [4/positive] chemicals: S H Kelkar Q2FY27 Results: Net profit rises 58% YoY, H1 revenue up 14.5% - scanx.trade
 - [4/positive] BANKBARODA: Bank of Baroda upsizes FY27 credit growth guidance to 13-15% after Q2 results - scanx.trade
-- [4/positive] Indices: Indices rebound as record November FPI inflows lift investor sentiment; rupee gains 19 paise - Fortune India
-- [4/mixed] trade: India-US trade deal: Washington team in Delhi for talks amid proposed 25% tariffs on Indian goods - The Times of India
-- [4/negative] trade: US trade negotiators in Delhi as 25% tariff threat puts deal in focus - Moneycontrol.com
-- [4/positive] Overall Market: शेयर बाजार में आज तेजी की बयार, सेंसेक्स 84,200 तो निफ्टी 25,850 के पार! - TV9 Hindi
-- [4/positive] Macro: GDP डेटा आने से पहले झूमा शेयर बाजार, सेंसेक्स 850 अंक उछला, रुपया भी मजबूत - Navbharat Times
-- [4/positive] Metals: Copper Surges Most in Seven Months as Risk Appetite Returns - Livemint
+- [4/positive] INDIGO: तेज बढ़त के साथ खुला शेयर बाजार, सेंसेक्स 640 और निफ्टी में 178 अंकों की तेजी- इंडिगो, टीसीएस की खराब शुरुआ - India TV Hindi
+- [4/positive] Banking: Share Market Rally: बैंकिंग शेयरों के दम पर Sensex में 900 अंकों का उछाल, 3 वजहों से बरसे ₹3 लाख करोड़ - Moneycontrol Hindi
+- [4/positive] : Stock Market Today: सेंसेक्स ने लगाई 1200 अंक की छलांग, निफ्टी 25900 के पार, ₹5 लाख करोड़ का फायदा - Hindustan
+- [4/positive] ITC: ITC Hotels shares jump 9% as shares change hands in ₹2,367-cr block deal - Business Standard
+- [4/positive] TCS,INFY,HCLTECH,WIPRO,COFORGE,CYIENT: IT Sector Outlook: HSBC Raises Target Prices For TCS, Infosys, HCL Tech, Wipro, Coforge, Others; Upgrades Cyient To Buy - NDTV Profit
+- [4/positive] HAL,BDL,PARAS,ASTRAMICRO: Defence Stocks Rally: HAL, BDL, Paras Defence, Astra Microwave Shares Surge Up to 7%; What Is Driving the Gains? - India Infoline
+- [4/positive] BEML: BEML Share Surges to a Fresh 52-Week High of ₹2,444 After Securing ₹320 Crore Order From Coal India - Kotak Neo
+- [4/positive] HAL,DYNAMATECH: Defence index surges 5% in two days; HAL, Dynamatic Tech hit 52-week highs - Business Standard
+- [4/positive] Power/Energy: Power lines that carry data? Meet 2 stocks upgrading India’s grid. One won a Rs 960 cr order - The Financial Express
+- [4/positive] DBL: Dilip Buildcon bags Rs 579 cr NBCC order for Srinagar township project - The Financial Express
+- [4/positive] Market Index: Sensex jumps 885 points, Nifty crosses 25,800 as foreign inflows, banking stocks drive rally - Fortune India
+- [4/positive] RBL: Rubicon Research Limited Completes 85% Stake Acquisition in Arinna Lifesciences Limited - scanx.trade
+- [4/positive] Pharma: Alnylam Pharmaceuticals (ALNY) Wins FDA Approval For Livsayis, Is A 43% Undervaluation Justified? - Simply Wall St
+- [4/positive] CIPLA: Cipla records highest revenue of ₹28,000 crore in FY26 - scanx.trade
+- [4/positive] BALAJI: Balaji Amines gets FDA Maharashtra license for pharma-grade propylene glycol - scanx.trade
+- [4/positive] BALAJI: Balaji Amines shares surge over 6% after receiving FDA licence to manufacture pharmaceutical-grade Propylene Glycol - Business Upturn
+- [4/negative] CIE: CIE Automotive India Ltd Downgraded to Sell Amid Technical Weakness and Flat Financials - MarketsMojo
+- [4/positive] Renewable Energy: Cleantech Solar Signs MoU for INR 8140-Crore Investment to Develop 1.1 GW Renewable Energy Projects in Tamil Nadu - SolarQuarter
+- [4/mixed] ADANIGREEN: Adani Green seeks ₹40,000 crore borrowing cap and RPT approvals - scanx.trade
+- [4/positive] Corporate: Tata Sons Board Meeting Today: ₹25,000 Crore Buyback Proposal and 180-Day IPO Roadmap Among Key Agenda Items - Kotak Neo
+- [4/mixed] BALCO: Supreme Court Upholds Disinvestment of BALCO Shares — Validity of Government's Decision Affirmed. The court affirmed that the decision to disinvest BALCO was a 
+- [4/positive] regulation: SEBI Plans Separate Exchange for Pre-IPO Shares, as Indian Companies Raise ₹1.45 Lakh Crore Through 235 IPOs - Kotak Neo
+- [4/negative] SANGHVIMOV: Sanghvi Movers MD gets SEBI warning for SDD non-compliance - scanx.trade
+- [4/positive] technology: SpaceX and Tesla near all-stock merger deal, WSJ reports - Yahoo Finance

@@ -1,0 +1,13 @@
+# Unusual Volume Breakout Screener & High Volume Candle Trading Strategy
+स्रोत: transcript: Silent Trader · https://www.youtube.com/watch?v=3OPfKRN6lVI · Gemini ने पढ़ा 2026-12-01 04:05 UTC
+
+## Point-by-point
+- Unusual Volume Screener Setup (Chartink Filters): Daily Volume must be greater than 2 times the 20-period Volume SMA, and Daily Volume must be higher than each of the previous 5 days individually (1-day ago, 2-day ago, 3-day ago, 4-day ago, 5-day ago volume).
+- Price & Liquidity Filters: Daily Close > 1-day ago High, Daily Low > 1-day ago High (ensuring strong momentum/gap-up), Daily Close > Rs 50, and Daily Volume > 1,000,000 (10 Lakhs).
+- High Volume Bullish Breakout Execution: After screening candidate stocks, mark the high and low range of the breakout candle. Take long position when a 15-minute candle closes above the high of the breakout candle (or after inside bar consolidation breakout). Set stop-loss at the low of the breakout/consolidation zone.
+- High Volume Bearish Selling Candle Setup: If a stock appears with a huge volume spike but forms a heavy red selling candle, mark the high/low zone. If price breaks below the low, take a short position. If price opens near/above the zone and breaks above the high, enter long to capture a sharp short-covering recovery rally.
+
+## Niyam
+- [new/yes] Unusual Volume Breakout Chartink Screener Filter: Select stocks where Daily Volume > 2 * 20 Volume SMA, Daily Volume > each of previous 5 days volume, Daily Close > Yesterday High, Daily Low > Yesterday High, Daily Close > Rs 50, and Daily Volume > 10 Lakhs (1,000,000). | entry: Run screener on daily timeframe to select candidate stocks for breakout trades. | exit: number nahi diya | stop: number nahi diya
+- [new/yes] High Volume Bullish Breakout Candle 15-Min Confirmation Entry: Screener se mile breakout stock me 15-minute candle jab high-volume candle ke high ke upar close kare (ya inside bar consolidation ke baad high break kare), tab long position lein. | entry: 15-minute candle close above high of the breakout candle (or inside bar high breakout). | exit: Follow-up rally after breakout; exact target number nahi diya. | stop: Stop-loss placed at the low of the consolidation or breakout candle zone.
+- [new/yes] High Volume Bearish Candle Reversal & Short-Covering Setup: Screener me agar heavy volume red selling candle bane to uska high aur low zone mark karein; low ke neeche nikalne par short trade lein, aur high ke upar gap-up/breakout hone par fast short-covering long position lein. | entry: Short entry when price breaks below high-volume red candle low; Long entry when price breaks/closes above its high. | exit: number nahi diya | stop: Opposite boundary of the high-volume candle zone (number nahi diya).
