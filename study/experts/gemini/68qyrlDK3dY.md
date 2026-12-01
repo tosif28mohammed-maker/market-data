@@ -1,0 +1,20 @@
+# Stock Market for Beginners: 7 Mandatory Checks Before Buying Any Stock
+स्रोत: transcript: STOCK MARKET CLASSES · https://www.youtube.com/watch?v=68qyrlDK3dY · Gemini ने पढ़ा 2026-12-01 08:38 UTC
+
+## Point-by-point
+- Long-term Chart Pattern: Google par stock price ka 'Max' chart open karke check karein. Chart left-to-right upar ki taraf (uptrend) jata hua hona chahiye. Downward trajectory wale long-term charts ko avoid karein (jaise Aditya Birla Capital ka example).
+- Promoter Holding Filter (>50%): Company mein promoter holding tarjeehans 50% ya usse adhik honi chahiye taaki promoter aur retail investor ke interests aligned rahein.
+- Promoter Pledging Upper Cap (<=25%): Promoter dwara girvi rakhe gaye shares (pledged shares) max 25% tak hi manageable hain; 25% se adhik pledged shares hone par stock risky ban jata hai (ideally 0% hona chahiye).
+- Debt Reduction & Debt-Free Status: Pichhle 4-5 saalon ki balance sheet mein total debt ghat-ta hua hona chahiye ya company completely debt-free ho chuki honi chahiye.
+- Institutional Shareholding Tracking: Mutual Funds, FIIs, DIIs aur Insurance companies ka quarterly/annual shareholding pattern monitor karein ki smart money entry le rahi hai ya exit.
+- Company History & Background Verification: Investment se pehle Wikipedia aur official website se company ki sthapna history, major business segments, partners aur disputes ki jaanch karein.
+- Management Team Verification: Stock khareedne se pehle CEO, MD, Chairman aur Executive Directors ke naam, background aur unki leadership track record verify karein.
+
+## Niyam
+- [new/yes] Long-Term Uptrend Chart Filter: Google/Charting platform par stock ka 'Max' (long-term) chart dekhein aur sirf wahi stocks chunen jinka trend left-to-right upar ki taraf ho; downside trajectory wale stocks ko screen out karein. | entry: Jab long-term chart structure continuous left-to-right upward trajectory mein ho | exit: number nahi diya | stop: number nahi diya
+- [known/yes] Promoter Holding Screen: Select stocks where promoter holding is >= 50% of total share capital. | entry: Screening filter par jab promoter holding >= 50% ho | exit: number nahi diya | stop: number nahi diya
+- [twist/yes] Promoter Pledged Shares Limit (<=25% Threshold): Promoters dwara girvi rakhe gaye shares (pledged shares) total promoter holding ka maximum 25% tak hi acceptable/manageable hain; agar pledged percentage > 25% ho to stock me investment avoid karein. | entry: Jab promoter pledging <= 25% ho (best near 0%) | exit: Agar promoter pledging threshold 25% ko cross kar jaye | stop: number nahi diya
+- [new/yes] Consistent Debt Reduction / Debt-Free Screening Rule: Company ki pichhle 4-5 saal ki balance sheet screen karein aur sirf un companies ko chunen jinka Total Debt saal-dar-saal ghat raha ho ya company debt-free (Total Debt = 0) ho chuki ho. | entry: Jab company pichhle 4-5 saal se lagataar debt kam kar rahi ho ya total debt = 0 ho | exit: number nahi diya | stop: number nahi diya
+- [known/yes] Institutional Ownership Trend Monitoring Filter: Moneycontrol/NSE data se Mutual Funds, FIIs, DIIs aur Insurance companies ki quarterly/annual holding changes check karein ki institutional money trend positive hai ya negative. | entry: Jab institutional holding stable ho ya quarter-on-quarter badh rahi ho | exit: number nahi diya | stop: number nahi diya
+- [new/no] Company Business Background & Dispute Verification Check: Nivesh karne se pehle Wikipedia aur official website se company ki sthapna history, legal disputes, aur business partnerships qualitative search se verify karein. | entry: Jab company ke historical operations aur legal background me koi major red flag na ho | exit: number nahi diya | stop: number nahi diya
+- [known/no] Management & Board Integrity Assessment: Stock khareedne se pehle CEO, MD, Chairman aur Key Executive Officers ke naam, track record aur governance background verify karein. | entry: Jab management leadership background clear aur reputable ho | exit: number nahi diya | stop: number nahi diya
