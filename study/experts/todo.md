@@ -1,5 +1,5 @@
 # Source study — todo (कुछ भी भूलना नहीं)
-Updated: 2026-12-01 06:20
+Updated: 2026-12-01 18:30
 
 ## Robot (GitHub) — दिया हुआ
 - [x] 22 Nov 22:15 Tosif: **पहले किताबें, YouTube बाद में.** gemini_reader अब: Tosif links → books (हर run 8 हिस्से तक) → YouTube queue सिर्फ़ सारी किताबें ख़त्म होने के बाद. World scan reader के बाद.
@@ -274,7 +274,13 @@ Updated: 2026-12-01 06:20
 
 - [ ] PC transcripts 01 Dec 2026 10:24: PC mila par folder connected nahi + no device_bash — Tosif se task settings mein yt_transcripts folder dobara jodne ko kahein
 
-- [ ] 1 Dec: rules_friend_batches.csv (284 niyam, 164 "yes" testable) -> test_queue mein jodna, Gemini notes se tulna, sabse achhe (top-10 har batch) pehle test
+- [~] 1 Dec: rules_friend_batches.csv (284 niyam) — 18:11 dedup: zyaadatar videos pehle se claims/test_queue mein. Test kiye: #179 CH-03b, #104-106 RSI60/40, #111 per-stock selection (r115), sab बेकार. Baaki high-clarity daily: #240 tight-consolidation breakout RSI~70 (GAIL template), #250 trailing 5%/BE exit module, #255 turnover>=50cr filter (DHAN tests ke saath), #82 mcap rank class; options/MF/tax niyam data na hone se blocked
 - [ ] 1 Dec: 29N-P1 events (data/events_friend: rbi_policy, fomc, budget, nifty_valuation) -> events.py mein jodna; Nifty P/E 311 mahine gap = robot fetcher (niftyindices)
 - [ ] 1 Dec: 29N-P2 pledge -> AJANTPHARM promoter pledge 20.65% + promoter bikri (holding hai) -> shock_watch/andaza mein flag; WELCORP promoter 2.27% block bikri Aug-26
 - [ ] 1 Dec: 29N-P3 Kuwait gold kharcha (round trip bar 4-24%, GLDM ~0.03%) -> gold study + "aaj kya hai" gold hissa
+
+- [x] 1 Dec 18:11: r113 bug (raw close vs adj H/L) fix + rerun -> AK-10W अब analysis में. Baaki ni_common scripts audit: OK
+- [ ] AK-10W (r113 fixed) aage: B variant ko 200DMA market regime + liquidity tier se split; last 6m forward watch
+- [ ] 147 laptop transcripts (1 Dec) — Gemini test_queue (90 naye) se aage test: AI-A153EB (pre-breakout 52wH 0.95-1.05 + PAT QoQ — PAT data nahi), AI-57E509 (fear episode ke baad volume spike bounce), AI-71C658 (23EMA + flat Supertrend base), AI-0DD284/B7BE50 (50EMA pullback), AI-D5BC93 (50/200 golden cross)
+- [ ] Quant Yogi 3 videos (RRG sector, Nifty Shop backtest, CA Rachana swing backtest) -> laptop_links_pending (cloud transcript RequestBlocked)
+- [ ] BB-01 buyback (Indigo Paints 4 Dec board meet) — buyback announcement dates source (BSE corporate actions) robot ke liye data_gaps

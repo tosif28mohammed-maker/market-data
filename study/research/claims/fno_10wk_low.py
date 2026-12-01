@@ -14,6 +14,7 @@ from ni_common import load, COST, ERAS
 P = load()
 O, H, L, C, A, V = (P[k] for k in ['o', 'h', 'l', 'c', 'a', 'v'])
 TV = (C * V).rolling(60, min_periods=40).median()
+C = A  # fix 1 Dec 18:11: use adjusted close (O/H/L adj-scaled); raw close broke split stocks
 dates = C.index
 wk = pd.Series(dates, index=dates).dt.to_period('W-FRI')
 last_day = pd.Series(dates, index=dates).groupby(wk.values).max().values  # last trading day each week

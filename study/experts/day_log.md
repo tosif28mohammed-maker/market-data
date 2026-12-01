@@ -323,3 +323,12 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - Notebook r113, r114 + r01 i171, i172.
 
 - PC transcripts 01 Dec 2026 10:24: ok 0 new — no device_bash, work folder not connected (connectedFolders empty on hq-fin-dt02); Tosif: re-connect yt_transcripts folder to the task
+
+## 2026-12-01 18:11 (silent run)
+- Robot: collector 07:41 UTC — 78 sources, failed 0, नए 180 (139 रखे); cloud transcripts 0 (RequestBlocked 9). Laptop robot ने 06:11 के बाद 147 नए transcripts डाले (ज़्यादातर option selling/buying, Buffett/Lynch दोहराव). Gemini ने इनसे test_queue में आज 90 नियम डाले (330 waiting). Friend-Claude के 9 video batch (284 नियम) आए — rules_friend_batches.csv.
+- पढ़ा (Claude): queue के 235 नए (news/IPO/rupee/gold/Delimitation — ज़्यादातर बेकार; Quant Yogi के 3 backtest वीडियो → laptop_links_pending). Friend batches की dedup: 56 videos में से ज़्यादातर पहले से claims/test_queue में; नए testable उठाए.
+- **गलती पकड़ी (r113, आज 06:11):** fno_10wk_low.py में raw close को adj-scaled high/low के साथ मिलाया था (पुराने सालों में adj/close 0.75 → नकली signals 23k). ठीक करके दोबारा चलाया: AK-10W B (2×ATR + 2-हफ़्ते low trail) अब random से बेहतर 2013 के बाद (2021-26 +0.82 vs +0.24, Nov23+ +0.03 vs −0.70), A target hit 28%. Verdict बेकार → **अभी analysis में** (win 34%, bar से नीचे). बाकी ni_common scripts जाँचे (r085, marubozu, nr7, mb_breakout, pead, r089, r101...) — सब adj close सही इस्तेमाल करते हैं; सिर्फ़ r113 में bug था.
+- Test r115 CH-03b (MTF pullback reclaim, 39k signals): 2R hit 37% (2021-26 34.5%), random uptrend से edge सिर्फ़ 2003-12 → बेकार. TC-RSI (RSI 60/40): per-day random से बुरा → बेकार. TC-SEL (हर शेयर का पिछला 1000-candle backtest PF≥2/win≥57% देखकर चुनना): 2021-26 में चुने हुए न-चुने से बुरे → बेकार (overfit).
+- Test r116 PW-TRAP (AI-5683C0/AEAD66, पिछले हफ़्ते low/high trap, daily proxy): T1 hit 45% पर cost के बाद avg −0.07 (long) / −0.40 (short) → बेकार.
+- Source rating: Trading Chanakya → 2 (4 setups बेकार).
+- Notebook r115, r116 + r01.
