@@ -271,3 +271,5 @@ Updated: 2026-12-01 06:20
 - [x] 1 Dec 06:11: test_queue से r113 (10-हफ़्ते low reversal) + r114 (Nifty 15-min colour short) — दोनों बेकार
 - [ ] test_queue में अभी ~240 waiting: अगले runs में data-वाले (daily/intraday) पहले — Heikin Ashi 50EMA, 21EMA pullback, HA+Stochastic, 52wH non-defensive (2h chart → daily proxy); fundamentals वाले blocked रखें
 - [ ] collector status 20:10 UTC के बाद नहीं बदला — 18:11 run में जाँचना (Harsh & Apoorva / Quant Yogi id fix चला या नहीं)
+
+- [ ] PC transcripts 01 Dec 2026 10:24: PC mila par folder connected nahi + no device_bash — Tosif se task settings mein yt_transcripts folder dobara jodne ko kahein

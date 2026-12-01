@@ -321,3 +321,5 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - Test r114 TB-15S (TradBuilder, Nifty/BankNifty 15-min उल्टे-रंग range short, 1:3; Aug-Nov 2026): gross +1..5 pts, cost 0.03% के बाद net −0.007..−0.034%, 3R target 0-6.5% → बेकार (सिर्फ़ 4 महीने data).
 - test_queue: 11 rows done (AI-F99935, 9313DC, 3727BF, EF2D14..DB62BF). Source rating: Aakash 2, TradBuilder 1.
 - Notebook r113, r114 + r01 i171, i172.
+
+- PC transcripts 01 Dec 2026 10:24: ok 0 new — no device_bash, work folder not connected (connectedFolders empty on hq-fin-dt02); Tosif: re-connect yt_transcripts folder to the task
