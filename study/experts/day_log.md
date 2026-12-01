@@ -314,3 +314,10 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - Test r112 LOCK-01 (865 IPO 2010+): unlock के बाद गिरावट नहीं (post10 +0.4..+1.3); unlock से पहले 10 दिन excess −0.8/−0.9 (median −2..−2.8, t −2.3/−2.6) बनाम placebo + → अभी analysis में (listing-drift confound, survivorship, listing date proxy).
 - Source rating: Google News Nifty → 1 (दोहराव). FIRE in India ETF-28 → 2 (पूरा नियम, बेकार).
 - Notebook r111, r112 + r01 i169 (बेकार), i170 (LOCK-01).
+
+## 2026-12-01 06:11 (silent run)
+- Robot: collector status अब भी 20:10 UTC वाला (नया run नहीं आया); queue में 'new' 0, नए transcripts नहीं. इसलिए test_queue (251 waiting) से data-वाले नियम उठाए.
+- Test r113 AK-10W (Pro Trader Aakash, F&O 10-हफ़्ते low reversal; 2003-26, top200 turnover proxy, 23k signals): A (5% SL/15% TP) target hit 27%, avg +0.59 बनाम random +0.93 → बेकार. B (2×ATR + 2-हफ़्ते low trail) +1.45 बनाम +0.90, पर 2021-26 +0.88 बनाम +1.23, Nov23-now +0.06 बनाम +0.37 → edge पुराना, अब नहीं → बेकार.
+- Test r114 TB-15S (TradBuilder, Nifty/BankNifty 15-min उल्टे-रंग range short, 1:3; Aug-Nov 2026): gross +1..5 pts, cost 0.03% के बाद net −0.007..−0.034%, 3R target 0-6.5% → बेकार (सिर्फ़ 4 महीने data).
+- test_queue: 11 rows done (AI-F99935, 9313DC, 3727BF, EF2D14..DB62BF). Source rating: Aakash 2, TradBuilder 1.
+- Notebook r113, r114 + r01 i171, i172.

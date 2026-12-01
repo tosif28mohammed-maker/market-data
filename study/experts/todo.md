@@ -1,5 +1,5 @@
 # Source study — todo (कुछ भी भूलना नहीं)
-Updated: 2026-11-30 21:20
+Updated: 2026-12-01 06:20
 
 ## Robot (GitHub) — दिया हुआ
 - [x] 22 Nov 22:15 Tosif: **पहले किताबें, YouTube बाद में.** gemini_reader अब: Tosif links → books (हर run 8 हिस्से तक) → YouTube queue सिर्फ़ सारी किताबें ख़त्म होने के बाद. World scan reader के बाद.
@@ -267,3 +267,7 @@ Updated: 2026-11-30 21:20
 - [x] Harsh & Apoorva / Quant Yogi sources.csv में channel id ठीक (watch-link से feed fail होता था) — 18:11 तक collector में दिखें, देखना
 - [ ] LOCK-01 (r112 analysis): असली allotment/lock-in तारीख़ (chittorgarh/NSE) robot से; listing-drift हटाकर anchor90 pre10 दोबारा; Dec 2026 unlock list (ET 26 कंपनियाँ) forward watch
 - [ ] Google News Nifty feed बहुत दोहराव (62/182) — collector में title-dedupe (पहले 40 chars) जोड़ना (robot script)
+
+- [x] 1 Dec 06:11: test_queue से r113 (10-हफ़्ते low reversal) + r114 (Nifty 15-min colour short) — दोनों बेकार
+- [ ] test_queue में अभी ~240 waiting: अगले runs में data-वाले (daily/intraday) पहले — Heikin Ashi 50EMA, 21EMA pullback, HA+Stochastic, 52wH non-defensive (2h chart → daily proxy); fundamentals वाले blocked रखें
+- [ ] collector status 20:10 UTC के बाद नहीं बदला — 18:11 run में जाँचना (Harsh & Apoorva / Quant Yogi id fix चला या नहीं)
