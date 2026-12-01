@@ -332,3 +332,9 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - Test r116 PW-TRAP (AI-5683C0/AEAD66, पिछले हफ़्ते low/high trap, daily proxy): T1 hit 45% पर cost के बाद avg −0.07 (long) / −0.40 (short) → बेकार.
 - Source rating: Trading Chanakya → 2 (4 setups बेकार).
 - Notebook r115, r116 + r01.
+
+## 2026-12-01 21:11 (report run)
+- Robot: collector 16:36 UTC — 78 sources, failed 0, नए 327 (204 रखे); cloud transcripts 0 (RequestBlocked 13).
+- पढ़ा (Claude): queue के 204 नए (news/RBI/SEBI/PIB/block deals/auto sales/IPO) → ज़्यादातर बेकार/दोहराव. नया testable: RUP-01 (रुपये का मज़बूत महीना). Dhan '9:30 reversal trap' + 'top gainers→15 min ORB' पुराने ORB tests जैसे (test_queue में). Block deal (SoftBank/Paytm/Lenskart) drift — block deal इतिहास का non-NSE source चाहिए (data gap).
+- Test r120 RUP-01 (2007-26, 231 महीने): USDINR ≤−1.5% महीने (n29) के बाद Nifty 3m +4.45 बनाम सब +2.44, 6m +8.24 बनाम +5.10; तीनों दौर में +; BankNifty 6m +11.5 बनाम +7.0. placebo p 0.13, n छोटा, FPI confound → अभी analysis में. Forward: Nov 2026 मज़बूती, Nifty 25,607 (27 Nov) से Feb/May 2027.
+- Notebook r120 + r01 i183.
