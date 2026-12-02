@@ -226,7 +226,7 @@ Updated: 2026-12-02 23:00
 
 ## 28 Nov 18:11 run
 - [x] P12 agla test: 12-1 momentum top-500 + 52wH + low-vol + crash filter -> r089 (analysis mein; survivorship bias)
-- [ ] G-SURV: robot se NSE cm bhavcopy archive (nsearchives, 2003+) -> sab symbols (delisted sahit) daily panel -> r089 MOM dobara (top10/30/50, quarterly, Nifty200 Momentum30 index se tulna). Bada kaam: 3 hisse (a) fetcher script+workflow (b) panel build (c) re-test
+- [~] G-SURV: F&O हिस्सा हुआ (r150, nse_hist fo/ futures भाव 2010-26: MOM12-1 +4.6pp/साल survivorship-free). [ ] non-F&O mid/small के लिए delisted सहित भाव source अभी नहीं (NSE scraping नियम)
 - [ ] SEBI RSS + BusinessLine RSS lagataar fail (cloud IP?) — alternate URL / Google News site: query se badalna
 
 - [x] r093 आगे: Brent sector split -> r096 बेकार; refiner हिस्सा analysis में
