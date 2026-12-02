@@ -1,44 +1,44 @@
 # छँटी हुई खबरें — 2026-12-01 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
 
-कुल headlines 1154, छँटी 1107, काम की (ताकत ≥3, fact, एक कहानी एक बार) 377, अफ़वाह/राय/clickbait 176
+कुल headlines 1154, छँटी 941, काम की (ताकत ≥3, fact, एक कहानी एक बार) 361, अफ़वाह/राय/clickbait 146
 
 - [5/negative] overall: Sensex falls 789 points, Nifty slips below 25,900 as investors book profits - Free Press Kashmir
 - [5/positive] ICICIBANK: Market wrap, Nov 30: NIFTY50 crosses 26,100, SENSEX jumps 1,681 pts; ICICI Bank top gainer - Upstox
-- [5/positive] HAL: HAL, Paras Defence, Dynamatic: Defence stocks rally more than 7% on Nov 30; NIFTY India Defence up 9% this month - Upstox
 - [5/positive] economy: India’s GDP expands 7.9% in Q2, defies global headwinds | India News - Hindustan Times
-- [5/positive] economy: India's Q2 GDP Growth Beats Estimates At 7.9% Despite Weak Monsoon. Factories Fire Up As Farms Slump - NDTV Profit
-- [5/positive] Market: Sensex Surges 1,682 Points, Nifty Reclaims 26,000 as Bulls Stage Strong Recovery - The Indian Awaaz
-- [5/negative] Silver: Silver falls 16 per cent as Fed rate fears weigh - The New Indian Express
-- [5/negative] Oil: U.S. crude oil posts biggest monthly loss since March 2020 - CNBC
-- [5/negative] Oil: Crude Oil Prices Face 20% Monthly Loss as Supply Concerns Grow - FXEmpire
-- [5/positive] LT: Larsen & Toubro Wins ₹10,000-15,000 Crore Corvette Orders - Multibagg AI
-- [5/positive] LT: L&T bags ₹10,000-15,000 cr orders from GRSE for two Navy next-gen corvettes - Business Standard
-- [5/positive] LT: Larsen & Toubro Limited (NSE:LT) Secures Mega Orders for Two Naval Corvettes - Kalkine India
-- [5/positive] LT: L&T Secures Contract Worth 100B to 150B Rupees - Sahi
-- [5/negative] TATASTEEL: Tata Steel scraps ₹28,000-cr APL Apollo asset sale after stakeholder pushback - BusinessLine
-- [5/negative] TATASTEEL: Tata Steel scraps ₹28,000-crore business transfer, scales back APL Apollo deal - The Hindu
-- [5/negative] TATASTEEL: Tata Steel drops Rs 28,000 crore APL Apollo deal, cuts planned share purchase - India Today
-- [4/negative] banking,IT,commodities: Market Wrap, 1 December 2026: Benchmarks Tumble as Banking and IT Stocks Fall With Crude Oil Prices Surging - Kotak Neo
+- [5/negative] Copper: Copper Posts Biggest Monthly Drop Since 2011 as Stronger Dollar Adds Pressure - TradingView
+- [5/negative] Copper: Copper Heads for Worst Monthly Performance Since 2011 - Bloomberg.com
+- [5/negative] Copper: November Commodities Slump: Global Oil Prices Halt Five-Week Rally, LME Copper Posts Worst Month in Nearly 15 Years - BigGo Finance
+- [5/positive] LT: L&T secures orders from GRSE to build two next-generation corvettes for Indian Navy - Fortune India
+- [5/positive] Index: Sensex Surges 1,682 Points, Nifty Reclaims 26,000 as Bulls Stage Strong Recovery - The Indian Awaaz
+- [5/positive] Technology/Infrastructure: PM Modi welcomes AirTrunk’s Rs 3 lakh crore investment plan in India’s digital infrastructure - DD News
+- [5/positive] Finance: Stock markets trade marginally higher after US Fed rate hike; NSE IPO in focus - DD News
+- [5/negative] Finance: Fed Rate Hike Expected December 9 As Inflation Stays High - Forbes
 - [4/negative] auto: Sensex Today Tanks 538 Points | Nifty Below 26,000 | Nifty Auto Index Down 1.96% - Equitymaster
 - [4/negative] overall: Sensex settles 550 pts lower, Nifty ends below 25,900: Profit booking among key factors behind market... - Moneycontrol.com
-- [4/positive] energy: Siemens Energy India shares jump 8% on strong order pipeline, capacity expansion outlook; here’s what analysts said - Upstox
-- [4/negative] rates: Top Economists See Bigger India Rate Hike on Growth, Inflation - Bloomberg.com
-- [4/positive] economy: India's GDP growth beats forecasts as consumers keep spending - Reuters
-- [4/mixed] economy: India’s economy expands 7.9%, making room for a central bank rate hike - CNBC
-- [4/positive] manufacturing: India GDP Growth at 7.9% in Q2 FY27: Manufacturing and Investment Drive Economic Expansion - India Infoline
+- [4/positive] HAL: HAL, Paras Defence, Dynamatic: Defence stocks rally more than 7% on Nov 30; NIFTY India Defence up 9% this month - Upstox
+- [4/positive] Macro: India's GDP growth beats forecasts as consumers keep spending - Reuters
+- [4/mixed] Macro: India’s economy expands 7.9%, making room for a central bank rate hike - CNBC
+- [4/mixed] Macro: Crisil lifts India's FY27 GDP growth forecast to 7.3%; warns of inflation, weather headwinds - The Economic Times
+- [4/mixed] Macro: India’s GDP grows 7.9 percent in Q2 as inflation risks build - Forbes India
+- [4/positive] Macro: India GDP Growth at 7.9% in Q2 FY27: Manufacturing and Investment Drive Economic Expansion - India Infoline
+- [4/mixed] Macro: India growth seen near 8% again, but inflation may force RBI to raise rates - India Today
+- [4/mixed] Macro: India Economy Powers Ahead as RBI Prepares to Raise Rates - Bloomberg.com
+- [4/mixed] Macro: India's strong GDP growth shifts focus to RBI's December rate decision - Business Standard
+- [4/positive] Macro: 'Momentous 7.9% GDP growth': PM Modi hails India's Q2 results, calls it 'global bright spot' - The Times of India
 - [4/positive] HINDALCO: Hindalco outlines $11 billion expansion plan - Aluminium International Today
-- [4/positive] economy: India GDP Growth Hits 7.9% in July-September Quarter as Investment and Industrial Activity Remain Strong - Kotak Neo
+- [4/positive] Macro: India GDP Growth Hits 7.9% in July-September Quarter as Investment and Industrial Activity Remain Strong - Kotak Neo
 - [4/positive] ABBOTINDIA: Abbott India Limited revenue growth rebounds to 11% in Q2 FY27 - Multibagg AI
-- [4/mixed] economy: India's 7.9% Q2 GDP Surprise Sparks Brokerage Upgrade Rush, But Is A 50 Bps RBI Rate Hike The Catch? - NDTV Profit
-- [4/positive] AMBUJACEM,ULTRACEMCO,JKCEMENT: Ambuja Cements, UltraTech Cement, JK Cement Among Nirmal Bang's Top Cement Picks After Q2 Results; Check Target Prices - NDTV Profit
-- [4/positive] Tax: GST Council removes arrest powers of tax officers, eases compliance rules for businesses - DD News
-- [4/positive] Finance: World Bank to approve $1.85-billion loans for Philippines - Metro News Central
-- [4/positive] Finance: MP Supplementary Budget 2026-27 May Exceed Rs 10,000 Crore - Dainik Jagran MP CG
-- [4/positive] Trade: India-US trade deal likely soon, significant growth potential for Indian exporters in US market: Trident Group Founder and Rajya Sabha MP Rajinder Gupta - The T
-- [4/positive] Trade: India-U.S. trade deal at an advanced stage: MEA - The Hindu
-- [4/positive] Trade: Some form of US-India trade deal announcement likely at December 14-15 G20 meet: US trade adviser - Moneycontrol.com
-- [4/negative] Trade: US trade negotiators return to India as new tariff threat looms - PRESS Insider
-- [4/positive] Trade: India-US Trade Deal Nears Finalisation Ahead Of PM Modi's US Visit, Says MEA - Swarajya
-- [4/negative] Trade: Textile, leather, marine exports at risk from higher US tariffs without trade deal: US-India forum advisor - ChiniMandi
-- [4/positive] Trade: India-US trade deal 'very close' as Brendan Lynch pushes for G20 summit announcement - India Weekly
-- [4/negative] exports: US Tariff Threat Tests India’s $1 Tn Export Ambition, Seven Sectors Face Scrutiny - BW Businessworld
+- [4/positive] economy: India's Q2 GDP Growth Beats Estimates At 7.9% Despite Weak Monsoon. Factories Fire Up As Farms Slump - NDTV Profit
+- [4/positive] TRIDENT: India-US trade deal likely soon, significant growth potential for Indian exporters in US market: Trident Group Founder and Rajya Sabha MP Rajinder Gupta - The T
+- [4/negative] : US Tariff Threat Tests India’s $1 Tn Export Ambition, Seven Sectors Face Scrutiny - BW Businessworld
+- [4/negative] INFY,SBIN,TCS,HCLTECH,TECHM: लाल निशान में खुला शेयर बाजार- इन्फोसिस, एसबीआई, टीसीएस, एचसीएल टेक, टेक महिंद्रा के शेयरों में बड़ी गिरावट - India TV Hindi
+- [4/positive] Copper: Copper Holds Above $12,000 a Tonne as Supply Tightness and China Demand Drive the LME Story - kalkine.ca
+- [4/positive] Copper: Copper rallies as Beijing moves to restore investor confidence - Proactive Investors Australia
+- [4/negative] Gold: Gold price forecast 2026-2027: Fed rate hikes threaten recovery - Beinsure
+- [4/positive] Gold: Gold prices to recover 30% YoY to around ₹425,891 per 28 grams by Q4 2027, says JPMorgan strategist — Here's why - Livemint
+- [4/positive] Gold: International Gold Prices Rebound Over $270 in Several Sessions; Experts Say Technical Recovery, Not Trend Reversal - BigGo Finance
+- [4/positive] Gold: Why Gold Prices Skyrocketed: Uncovering the Key Reasons Behind the Recent Surge - eu.36kr.com
+- [4/negative] Commodities: Gold price forecast: Why this strategist sold gold above $5,000 and expects prices to fall to $3,150 after a rebound - Livemint
+- [4/positive] HAL: HAL Stock Price Hits Fresh 52-Week High of ₹5,430.50 Amid Defence Order Prospects and Manufacturing Expansion - Kotak Neo
+- [4/positive] LT: Larsen & Toubro Bags Mega Indian Navy Corvette Deal: Can Defence Orders Boost Long-Term Margins? - Dalal Street Investment Journal
+- [4/positive] Defence: 2 defence stocks post 45%+ Q2 growth; one bags Rs 1,543 cr torpedo order - FlipItMoney

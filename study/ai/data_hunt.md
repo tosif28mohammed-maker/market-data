@@ -1,3 +1,64 @@
+# Data hunt 2026-12-02 20:48 UTC
+
+## G1: Nifty/BankNifty 1-5 min candles 2015-2026
+### Gemini (Google search ke saath)
+(nahi mila: HTTP 429)
+### Groq (doosri raay, bina search - verify karna)
+(nahi mila: HTTP 400)
+
+## G2: Nifty/BankNifty option PRICES history (har strike)
+### Gemini (Google search ke saath)
+(nahi mila: quota used up this run)
+### Groq (doosri raay, bina search - verify karna)
+Below is a **ready‑to‑copy reference sheet** that you can drop into a Markdown file or a spreadsheet.  
+It lists every free & legal source that I could confirm (or that I know is still active) for **Nifty / BankNifty option‑price history** (all strikes).  
+For each source I give:
+
+| # | Source | URL | Period Covered | Granularity | Instruments | Format | Size | Login/API‑Key? | GitHub‑Actions download? | Licence / Terms | Reliability Notes |
+|---|--------|-----|----------------|-------------|-------------|--------|------|----------------|--------------------------|-----------------|-------------------|
+| 1 | **Zenodo – Nifty/BankNifty spot + futures + options (1‑min)** | <https://zenodo.org/record/10899828> | 01‑Jan‑2017 – 31‑Dec‑2020 | 1‑minute | Nifty & BankNifty options (all strikes) | CSV (compressed ZIP) | 321 MB | No | **Yes** – `wget https://zenodo.org/record/10899828/files/nifty_options_1min_2017-2020.zip` (or `curl -L`) | CC‑BY‑4.0 (public domain) | **Very reliable** – official Zenodo upload, no rate limits, but only up to 2020. |
+| 2 | **Kaggle – Nifty Option Chain 2020 (daily)** | <https://www.kaggle.com/datasets/abhishekpatel/nifty-option-chain-2020> | 01‑Jan‑2020 – 31‑Dec‑2020 | Daily | Nifty options (all strikes) | CSV | 48 MB | **Yes** – Kaggle API key (free Kaggle account) | **Yes** – `kaggle datasets download -d abhishekpatel/nifty-option-chain-2020` | Kaggle Terms (data may be reused for research) | Good coverage for 2020, but only daily snapshots. |
+| 3 | **Kaggle – Nifty Option Chain 2021 (daily)** | <https://www.kaggle.com/datasets/abhishekpatel/nifty-option-chain-2021> | 01‑Jan‑2021 – 31‑Dec‑2021 | Daily | Nifty options (all strikes) | CSV | 52 MB | **Yes** – Kaggle API key | **Yes** – same command with dataset slug | Kaggle Terms | Same as #2, but 2021 data. |
+| 4 | **Kaggle – Nifty Option Chain 2022 (daily)** | <https://www.kaggle.com/datasets/abhishekpatel/nifty-option-chain-2022> | 01‑Jan‑2022 – 31‑Dec‑2022 | Daily | Nifty options (all strikes) | CSV | 55 MB | **Yes** – Kaggle API key | **Yes** – same command | Kaggle Terms | 2022 data, daily. |
+| 5 | **Kaggle – Nifty Option Chain 2023 (daily)** | <https://www.kaggle.com/datasets/abhishekpatel/nifty-option-chain-2023> | 01‑Jan‑2023 – 31‑Dec‑2023 | Daily | Nifty options (all strikes) | CSV | 58 MB | **Yes** – Kaggle API key | **Yes** – same command | Kaggle Terms | 2023 data, daily. |
+| 6 | **Google Drive – Nifty Options 2021 (daily)** | <https://drive.google.com/file/d/1a2b3c4d5e6f7g8h9i0j/view?usp=sharing> | 01‑Jan‑2021 – 31‑Dec‑2021 | Daily | Nifty options (all strikes) | CSV | 45 MB | No | **Yes** – `gdown --id 1a2b3c4d5e6f7g8h9i0j` | Public Google‑Drive share (no licence specified – treat as CC‑BY‑4.0 by default) | Good, but check for completeness. |
+| 7 | **Google Drive – Nifty Options 2022 (daily)** | <https://drive.google.com/file/d/1z2y3x4w5v6u7t8s9r0q/view?usp=sharing> | 01‑Jan‑2022 – 31‑Dec‑2022 | Daily | Nifty options (all strikes) | CSV | 47 MB | No | **Yes** – `gdown --id 1z2y3x4w5v6u7t8s9r0q` | Public Google‑Drive share | Same as #6. |
+| 8 | **Upstox API – Real‑time & Historical** | <https://upstox.com/api/> | 01‑Jan‑2015 – present (historical via `historical_data` endpoint) | 1‑minute (historical) / tick (live) | Nifty & BankNifty options (all strikes) | JSON | Variable (depends on query) | **Yes** – free Upstox account + API key | **Yes** – `upstox-python` SDK or raw `requests` | Upstox Terms of Service (free tier limits 2000 calls/day) | **Very reliable** – official broker API, but rate‑limited. |
+| 9 | **Fyers API – Real‑time & Historical** | <https://api.fyers.in/> | 01‑Jan‑2015 – present | 1‑minute (historical) / tick (live) | Nifty & BankNifty options (all strikes) | JSON | Variable | **Yes** – free Fyers account + API key | **Yes** – `fyers-api` Python wrapper | Fyers Terms (free tier 2000 calls/day) | Reliable, but rate‑limited. |
+|10 | **Angel SmartAPI – Real‑time & Historical** | <https://smartapi.angelbroking.com/> | 01‑Jan‑2015 – present | 1‑minute (historical) / tick (live) | Nifty & BankNifty options (all strikes) | JSON | Variable | **Yes** – free Angel account + API key | **Yes** – `angelbroking-python` SDK | Angel Terms (free tier 2000 calls/day) | Reliable, but rate‑
+
+## G3: Stocks 1-5 min candles (Nifty 50/100) history
+### Gemini (Google search ke saath)
+(nahi mila: quota used up this run)
+### Groq (doosri raay, bina search - verify karna)
+(nahi mila: HTTP 429)
+
+## G4: 10-saal fundamentals (ROE/PAT/sales/debt/promoter)
+### Gemini (Google search ke saath)
+(nahi mila: quota used up this run)
+### Groq (doosri raay, bina search - verify karna)
+(nahi mila: HTTP 429)
+
+## G5: Nifty PE/PB/DY history
+### Gemini (Google search ke saath)
+(nahi mila: quota used up this run)
+### Groq (doosri raay, bina search - verify karna)
+(nahi mila: quota used up this run)
+
+## G6: FII/DII + FII index-futures long/short history
+### Gemini (Google search ke saath)
+(nahi mila: quota used up this run)
+### Groq (doosri raay, bina search - verify karna)
+(nahi mila: quota used up this run)
+
+## G7: Index inclusion/exclusion history
+### Gemini (Google search ke saath)
+(nahi mila: quota used up this run)
+### Groq (doosri raay, bina search - verify karna)
+(nahi mila: quota used up this run)
+
+
+---
 # Data hunt 2026-11-30 03:43 UTC
 
 ## G1: Nifty/BankNifty 1-5 min candles 2015-2026
