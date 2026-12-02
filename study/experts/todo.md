@@ -85,7 +85,7 @@ Updated: 2026-12-02 23:00
 - [ ] DHAN-10 BankNifty 1-min 200EMA pullback — intraday_hist पर test
 - [ ] AS-03 equity-curve on/off filter — हमारे paper/backtest equity पर test
 - [x] BF-01b ATH से X% नीचे buckets (r053, analysis में)
-- [ ] BF-01b आगे: episode-स्तर गिनती (हर गिरावट एक बार)
+- [x] BF-01b आगे: episode-स्तर (r135) → बेकार
 - [ ] MO-01/MO-02 (सस्ता P/E, P/B, payback → wealth creator?) सभी शेयरों पर survivorship-free जाँच: 1) data/fund में P/E P/B इतिहास कितना है देखो 2) robot script 3) नतीजा
 - [ ] DHAN-06 (R1/S1 + PDH/PDL zones, Nifty 5-min) intraday_hist पर test
 - [ ] AS-01 India sector-implied inflation compass test
