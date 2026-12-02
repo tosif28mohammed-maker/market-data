@@ -221,7 +221,7 @@ Updated: 2026-12-02 23:00
 ## 28 Nov 17:15 — 28N-P15/P17/P18 aaye (sab dost-Claude prompt DONE)
 - [x] P18 data sources: NSE static archive (nsearchives) bina cookie chalta; /api/ cloud IP block. -> NAYA robot scripts/fii_participant_oi.py + workflow fii_participant.yml (roz 19:15 IST + backfill): FII/DII/Pro/Client index futures long/short + index options -> data/fii/participant_index_fut.csv (sirf derived numbers; raw NSE file public repo mein NAHI — NSE copyright).
 - [ ] P18 aage: bulk.csv/block.csv roz (derived log), fo_secban roz, F&O bhavcopy se Nifty PCR/max pain roz, niftyindices press release se index changes itihaas, anchor lock-in tareekh khud nikaalna (allotment+30/+90)
-- [ ] P15 TA saboot -> naye test (raat, robot): (1) 52wH ratio rank top30 hold 6m (2) [x r096 बेकार] Nifty vol-scaled TSMOM 12m (3) overnight-momentum rank (4) [x r095 बेकार] Nifty intraday momentum (5) VWAP trend futures (cost se marega, phir bhi) (7) block-sale reversion (block.csv itihaas chahiye) (10) index effective-day fade (12) PEAD-SUE (fundamentals). Bonus: FII long%<20% + Nifty 8% neeche 50d high -> buy 10 din (participant OI aate hi).
+- [ ] P15 TA saboot -> naye test (raat, robot): (1) [x r129 बेकार] 52wH ratio rank top30 hold 6m (2) [x r096 बेकार] Nifty vol-scaled TSMOM 12m (3) [x r129 analysis] overnight-momentum rank (4) [x r095 बेकार] Nifty intraday momentum (5) VWAP trend futures (cost se marega, phir bhi) (7) block-sale reversion (block.csv itihaas chahiye) (10) index effective-day fade (12) PEAD-SUE (fundamentals). Bonus: FII long%<20% + Nifty 8% neeche 50d high -> buy 10 din (participant OI aate hi).
 - [x] P17 45 niveshak niyam (Buffett/Marks/Lynch/Fisher/Mauboussin/Munger/Smith/Mukherjea/QGLP/PPFAS) + 10 behaviour line + reading list -> friend_claude/2026-11-28_28N-P17_*. Index-level wale turant test ho sakte (Nifty -30% peak se kharid; -40% par reserve; P/E bottom 10% — Nifty P/E itihaas chahiye); stock-level fundamentals (4 saal) se baaki.
 
 ## 28 Nov 18:11 run
@@ -299,4 +299,5 @@ Updated: 2026-12-02 23:00
 
 ## 2 Dec रात (Wednesday deep study)
 - [x] r130 RBI/Budget/FOMC दिन volatility (straddle proxy) — RBI/FOMC बेकार, Budget analysis
-- [ ] r129 overnight-momentum + 52wH 6m hold (चल रहा)
+- [x] r129 P15 #1 52wH 6m (बेकार) + #3 overnight-momentum (tug of war सच; GAPFADE filter analysis)
+- [ ] r129 आगे: paper INTRA_GAPFADE journal सौदों पर OVN63 rank जोड़कर forward (30 सौदे); m5 पर 9:20 entry + stop रूप
