@@ -1,6 +1,6 @@
-# Intraday paper — 2026-12-02 (update 09:36 IST)
+# Intraday paper — 2026-12-02 (update 10:05 IST)
 
 Paper hai, asli paisa/order nahi. Option bhaav Black-Scholes + India VIX se andaza (robot ke paas live option bhaav nahi).
 S&P raat +0.65%, Nifty 20 din +12.8%, gap watch 27 shares
 
-- **GAPBOUNCE** ATALREAL BUY 2802 @13.74 09:30 | stop 13.38 | KHULA | P&L Rs +74 — gap -4.1%, pehle 15 min hara, Nifty gap -0.36%
+- **GAPBOUNCE** ATALREAL BUY 2802 @13.74 09:30 | stop 13.38 | KHULA | P&L Rs -431 — gap -4.1%, pehle 15 min hara, Nifty gap -0.36%
