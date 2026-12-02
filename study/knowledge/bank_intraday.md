@@ -14,10 +14,6 @@
   स्रोत: https://www.youtube.com/watch?v=HezqfNxLc4Y
 - **AI-84D087** [जाँच बाकी] 1-min, 5-min ya Daily chart par UT Bot indicator (Key Value 1, ATR 10) ke Buy label / Blue bar color par Long aur Sell label / Pink bar color par Short position lein.  
   स्रोत: https://www.youtube.com/watch?v=HezqfNxLc4Y
-- **AI-697A9F** [जाँच बाकी] 9:15-9:20 AM sector heatmap se top gainer sector ke top gainer stock me 9:21 AM par 5-min chart par buy entry lein; Nifty positive ho to target 1% / SL 1%, Nifty negative ho to target 0.5% / SL 0.5% rakhein.  
-  स्रोत: https://www.youtube.com/watch?v=-7ty8RhYIWc
-- **AI-1F4804** [जाँच बाकी] Nifty negative hone par 9:15-9:20 AM heatmap se top loser sector ke top loser stock me 9:21 AM par 5-min chart par short (sell) entry lein, target 1% aur stop-loss 1% rakhein.  
-  स्रोत: https://www.youtube.com/watch?v=-7ty8RhYIWc
 - **AI-17C5D2** [queue में नहीं] Logical observation: genuine market momentum, when present, will manifest within one to two candles; therefore limit waiting period to two candles after entry  
   स्रोत: https://www.youtube.com/watch?v=5g3nGHlhpv0
 - **AI-E01C89** [जाँच बाकी] Nifty 100/Midcap (>Rs 5000 Cr M-Cap) stocks me 5% intraday rally ke baad 5-min chart par Low se High Fibonacci draw karke red exhaustion candle ke baad pehli green candle par buy entry lein, SL 2-3 Rs ya Fib level ke nee  
@@ -41,6 +37,12 @@
 - **AI-6C7775** [जाँचा / बेकार] 15-minute timeframe par jab 9 EMA, 21 EMA ko neeche se upar cross kare to Long/Buy position lein, aur jab 9 EMA, 21 EMA ko upar se neeche cross kare to Short/Sell position lein; gap filter apply karein.  
   नतीजा: r133: 15-min/h1 9/21 cross net ≈0 (−0.05..0) → बेकार  
   स्रोत: https://www.youtube.com/watch?v=4UJ0GktXJjU
+- **AI-697A9F** [जाँचा / बेकार] 9:15-9:20 AM sector heatmap se top gainer sector ke top gainer stock me 9:21 AM par 5-min chart par buy entry lein; Nifty positive ho to target 1% / SL 1%, Nifty negative ho to target 0.5% / SL 0.5% rakhein.  
+  नतीजा: r161: 59 दिन m5, long −0.22 / short +0.08 vs placebo −0.13 → बेकार (sample छोटा)  
+  स्रोत: https://www.youtube.com/watch?v=-7ty8RhYIWc
+- **AI-1F4804** [जाँचा / बेकार] Nifty negative hone par 9:15-9:20 AM heatmap se top loser sector ke top loser stock me 9:21 AM par 5-min chart par short (sell) entry lein, target 1% aur stop-loss 1% rakhein.  
+  नतीजा: r161: 59 दिन m5, long −0.22 / short +0.08 vs placebo −0.13 → बेकार (sample छोटा)  
+  स्रोत: https://www.youtube.com/watch?v=-7ty8RhYIWc
 - **AI-EF2D14** [जाँचा / बेकार] Two consecutive 15‑min candles must have opposite colours (red then green or green then red); mark the high and low of these two candles as the trade range  
   नतीजा: r114 बेकार: Nifty 15-min short gross +4..5 pts, net -0.007..-0.034%, 3R hit 0-6.5% (Aug-Nov 2026)  
   स्रोत: https://www.youtube.com/watch?v=5g3nGHlhpv0
