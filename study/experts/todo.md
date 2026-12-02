@@ -89,7 +89,7 @@ Updated: 2026-12-02 23:00
 - [ ] MO-01/MO-02 (सस्ता P/E, P/B, payback → wealth creator?) सभी शेयरों पर survivorship-free जाँच: 1) data/fund में P/E P/B इतिहास कितना है देखो 2) robot script 3) नतीजा
 - [ ] DHAN-06 (R1/S1 + PDH/PDL zones, Nifty 5-min) intraday_hist पर test
 - [ ] AS-01 India sector-implied inflation compass test
-- [ ] DHAN-12 Harmonic (Gartley/Bat) — zigzag swing + Fibonacci ratios, daily u500 पर robot script (भारी: 2 हिस्से — 1) pattern detector 2) test)
+- [x] DHAN-12 Harmonic (Gartley/Bat) — r134 (2 Dec रात) बेकार
 - [ ] GOLD-01 forward: 20 Nov 2026 gold USD 3539 (-33.5%), silver 41.1 (-64%) — 60/120/250 दिन बाद देखना
 - [ ] ET-01 + breadth/200DMA regime filter (i28 के साथ)
 - PC transcripts 2026-11-22 11:40 Kuwait: PC मिला पर yt_transcripts फ़ोल्डर इस run से जुड़ा नहीं था (connectedFolders खाली) और device_bash tool उपलब्ध नहीं — script नहीं चली; ok 0, fail 0. Tosif: scheduled task की settings में फ़ोल्डर दोबारा जोड़ें / desktop app अपडेट करें।
