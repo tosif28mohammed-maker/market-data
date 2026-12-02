@@ -1,0 +1,44 @@
+
+== regime ewdn: monthly next-month EW % (cons-all, vol-all, porter-all; beat%)
+bull 2003-12 n82 all +3.03 | cons -0.16 (46%) | vol +0.31 (52%) | porter +0.30 (54%)
+bull 2013-20 n63 all +2.06 | cons +0.16 (59%) | vol -0.16 (43%) | porter -0.29 (44%)
+bull 2021-26 n59 all +1.50 | cons -0.12 (42%) | vol +0.27 (59%) | porter -0.50 (42%)
+BEAR 2003-12 n32 all +1.53 | cons +0.10 (62%) | vol -0.25 (25%) | porter +0.20 (53%)
+BEAR 2013-20 n33 all +0.71 | cons +0.39 (61%) | vol -0.44 (36%) | porter +0.61 (58%)
+BEAR 2021-26 n11 all +3.60 | cons -0.26 (36%) | vol +0.54 (73%) | porter +0.07 (45%)
+BEAR ALL n76: cons +0.17 t1.06 | porter +0.36 t0.91 | vol -0.22
+bull ALL n204: cons -0.05 t-0.61 | porter -0.11 t-0.57 | vol +0.15
+
+== regime nfdn: monthly next-month EW % (cons-all, vol-all, porter-all; beat%)
+bull 2003-12 n33 all +3.25 | cons +0.11 (58%) | vol -0.00 (36%) | porter +0.44 (67%)
+bull 2013-20 n71 all +1.26 | cons +0.26 (61%) | vol -0.20 (44%) | porter -0.10 (48%)
+bull 2021-26 n51 all +2.27 | cons -0.25 (39%) | vol +0.46 (65%) | porter -0.71 (41%)
+BEAR 2003-12 n21 all -1.01 | cons +0.50 (76%) | vol -0.47 (19%) | porter +1.18 (67%)
+BEAR 2013-20 n25 all +2.53 | cons +0.18 (56%) | vol -0.43 (32%) | porter +0.36 (52%)
+BEAR 2021-26 n19 all +0.65 | cons +0.15 (47%) | vol -0.08 (53%) | porter +0.41 (47%)
+BEAR ALL n65: cons +0.27 t1.89 | porter +0.64 t1.83 | vol -0.34
+bull ALL n155: cons +0.06 t0.59 | porter -0.19 t-0.78 | vol +0.06
+switch bear-> cons (CAGR, maxDD, all CAGR, all DD, switches) (np.float64(23.0), np.float64(-65.1), np.float64(22.7), np.float64(-68.8), 32)
+    2003 2012 switch 29.4 all 28.1
+    2013 2020 switch 19.3 all 17.2
+    2021 2026 switch 21.5 all 22.0
+switch bear-> porter (CAGR, maxDD, all CAGR, all DD, switches) (np.float64(24.2), np.float64(-58.5), np.float64(22.7), np.float64(-68.8), 32)
+    2003 2012 switch 30.7 all 28.1
+    2013 2020 switch 20.8 all 17.2
+    2021 2026 switch 22.3 all 22.0
+
+last 12 months:
+              all   cons    vol  porter  ewdn nfdn
+d                                                 
+2025-11-28  -0.37  -0.60   0.74    0.95     0    0
+2025-12-31  -5.47  -4.50  -6.74   -6.42     0    0
+2026-01-30   1.75   0.44   5.24    4.22     1    0
+2026-02-27 -11.16 -11.03 -12.18  -12.32     1    1
+2026-03-30  17.72  16.14  19.32   13.68     1    1
+2026-04-30   1.31   1.65   0.56    0.01     0    1
+2026-05-29   3.14   2.96   2.49    2.07     0    1
+2026-06-30   1.79   3.34   0.89    3.73     0    1
+2026-07-31   1.79   1.10   2.48   -0.25     0    1
+2026-08-31  -3.99  -4.07  -3.06   -4.14     0    1
+2026-09-30  -5.53  -4.04  -6.71   -4.22     0    1
+2026-10-30   6.48   6.69   6.74   10.28     1    1

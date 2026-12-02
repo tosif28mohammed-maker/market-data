@@ -72,7 +72,7 @@ Updated: 2026-12-02 23:00
 - [x] AI-248E4C switch (r066 बेकार); बाकी: band हुए private banks (LVB) का असर (data नहीं)
 - [ ] AI-062853 आगे: Hurst-high momentum पर stop/target (mfe_mae) + 200DMA regime, weekly/monthly hold
 - [x] MO-21 Porter test (r057: edge नहीं, analysis) + AI-184C53 बेकार
-- [ ] MO-21 + MO-25 आगे: Porter-hi और Consistent-sector group का गिरावट वाले महीनों (Nifty 200DMA के नीचे) में बचाव — defensive filter test (r060 के बाद)
+- [x] MO-21 + MO-25 bear filter (r136): छोटा बचाव (Porter +0.64pp/माह, t1.8) → analysis
 - [x] robot fix (24 Nov): source_collector.yml अब ROBOT claim scripts से पहले universe500 data clone करता है (U500 env). अगले report में .out.txt देखना
 - [x] ET-02 stop/target + 200DMA (r063: close entry काम करता, next open पर नहीं)
 - [ ] ET-02c: 3:20 PM entry (intraday m5_all) पर Marubozu-जैसा candle — क्या gap edge पकड़ में आता है? + r063 mkt>200 filter bug (EW index) ठीक करना
