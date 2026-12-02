@@ -300,4 +300,5 @@ Updated: 2026-12-02 23:00
 ## 2 Dec रात (Wednesday deep study)
 - [x] r130 RBI/Budget/FOMC दिन volatility (straddle proxy) — RBI/FOMC बेकार, Budget analysis
 - [x] r129 P15 #1 52wH 6m (बेकार) + #3 overnight-momentum (tug of war सच; GAPFADE filter analysis)
-- [ ] r129 आगे: paper INTRA_GAPFADE journal सौदों पर OVN63 rank जोड़कर forward (30 सौदे); m5 पर 9:20 entry + stop रूप
+- [x] r129d: paper INTRA_GAPFADE 346 सौदे OVN tercile से — low +0.50 / mid +0.58 / high +0.65, live में उल्टा → paper नहीं बदला
+- [ ] r129 आगे (कम priority): m5 पर 9:20 entry + stop रूप; Dec-Feb live सौदों पर OVN rank फिर देखना
