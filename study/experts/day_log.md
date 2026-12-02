@@ -375,3 +375,4 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - r139 (afwah I01-I32, 17 शेयर-cases): इनकार के बाद 5 दिन median −3..−4% (Nifty से), अफ़वाह सच निकली हो या झूठ; n छोटा → कोई नियम नहीं, सिर्फ़ checklist data.
 - Test r138 (Hurst filter + momentum portfolio): MOM12-1 top-30 CAGR 41.4% → Hurst>0.55 के साथ 28.5%; MOM6 36.4 → 30.8 → **बेकार**.
 - Test r140 (ET-01 weekly top-10 gainers + regime/breadth): अच्छे regime में 60d mean + पर median हर दौर −5..−7 (Nov23+ −5.2) → **बेकार**.
+- Test r141 (YouTube 1wDAhDZUP3k के 7 नियम): Morning Star 2R hit 27.5% (+0.66 बनाम random +2.35); Inverse H&S +3.14 बनाम same-geometry random +4.59; Fibonacci pivot R1 breakout intraday −0.65; RSI 60→80 win 28.5%; Confluence (RSI60+5d vol+R1) win 32%, last6m −1.07 → सब **बेकार**. 5paisa 19 Nov के 5 tips (CIPLA/GAIL/HDFCBANK/SUNPHARMA/SBIN) paper/tips.csv T019-T023 में (score only). test_queue 297 waiting.
