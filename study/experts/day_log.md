@@ -360,3 +360,6 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - Test r127 (i117 का विस्तार): Nifty ≥8% महीना crash के बाद (n9) 3m +9.8 (p0.02); ATH के पास n3 कमज़ोर; EW universe ≥10% महीना n46 3m +15.8 बनाम +8.4, तीनों दौर → अभी analysis में. Nov 2026 Nifty (ATH से −12%) बीच का.
 - Test r128 Camarilla (293 शेयर, h1, 3 साल, 189k trades): fade नुकसान, breakout cost बाद ~0 → बेकार. Dhan note अपडेट (7 fail).
 - Notebook r127, r128 + r01 (i117 update, i190).
+
+## 2026-12-02 22:30 (Wednesday deep study, silent)
+- Test r130 (todo 'not found' — dost-Claude event calendar): RBI policy दिन Nifty |चाल| 0.80% बनाम आम दिन 0.86 (n114, 2008-26), VIX-implied straddle proxy −0.11%/दिन (hit 34%); FOMC अगला India दिन proxy −0.08 (n149); BankNifty भी वैसा → RBI/FOMC दिन straddle **बेकार** (आम दिनों जितने शांत). Budget full दिन Nifty 1.40% / BankNifty 2.26% (आम से ~1.6-2x), proxy + पर n18 और असली event IV नहीं → **अभी analysis में**. RBI cut दिन open→close −0.66 (n22) सिर्फ़ note. 4 Dec RBI: hike दिन औसत Nifty −0.22, BankNifty −0.28 (n25).

@@ -1,5 +1,5 @@
 # Source study — todo (कुछ भी भूलना नहीं)
-Updated: 2026-12-02 21:30
+Updated: 2026-12-02 23:00
 
 ## Robot (GitHub) — दिया हुआ
 - [x] 22 Nov 22:15 Tosif: **पहले किताबें, YouTube बाद में.** gemini_reader अब: Tosif links → books (हर run 8 हिस्से तक) → YouTube queue सिर्फ़ सारी किताबें ख़त्म होने के बाद. World scan reader के बाद.
@@ -214,7 +214,7 @@ Updated: 2026-12-02 21:30
 
 ## 28 Nov 16:45 — 26 Nov set dobara (v2) + P8 + P12 aaye
 - [x] 26N-P8 event calendar (39 event, 1 Dec-28 Feb) -> study/ai/event_calendar_2026-12_2027-02.csv (andaza diary isi se). Top jokhim hafte: 1-4 Dec (RBI 4 Dec: +25bp 65%/+50bp 25%; Nomura 50bp), 7-11 Dec (Fed 10 Dec 00:30 IST + US CPI 10 Dec shaam), 11-15 Jan (results shuru), 25-29 Jan (USTR sunwai, Jan expiry shayad Mon 25 Jan, FOMC 28 Jan), 1-5 Feb (Budget + RBI 5 Feb). Anchor lock-in: 91 company ~$14bn 29 Dec tak.
-- [ ] 'not found' khud nikaalna (raat): RBI policy din Nifty/BankNifty move (MPC dates list chahiye), Budget din (1 Feb + Jul-2024 jaise), FOMC agle din Nifty (sab FOMC dates 2008+), result din |move| PE bucket se (results dates 2017+ chahiye)
+- [x] 'not found' (2 Dec raat, r130): RBI/Budget/FOMC-agla din |move| events_friend tareekhon se — RBI/FOMC aam din jaise (bekaar), Budget bada (analysis). [ ] result din |move| PE bucket se (results dates 2017+ chahiye); [ ] Budget/RBI asli ATM straddle bhaav (Zenodo/bhavcopy) se dobara
 - [x] 26N-P12 research papers (32): sabse mazboot = 12-1 momentum, 52w high nazdeeki, low-vol (top-500), momentum x low-vol, quality (fundamentals chahiye). Dead: size, value (high B/M), weekday/month, circuit magnet, bonus/split, long-run IPO. Hamara f-nateeja '52w trend 60%+ -> +3-5%' isse mel khaata. Agla test (raat): 12-1 momentum liquid top-500 monthly + 52w-high proximity, eras + costs, Nifty<200DMA crash filter.
 - [x] GCSL v2: standalone (merchant banking) Q2 PAT -79.5%; inventory Rs153 cr = equity ka ~70% (SME shares ho sakte); Mansukh Securities roz dono taraf bulk deal; pledge 0. ASM: v1 ne 'ASM par' kaha, v2 'not found' -> NSE surveillance page par khud dekhna. Hamara data: 20d median turnover Rs21 cr/din (liquidity A) — nikalna aasaan.
 
@@ -296,3 +296,7 @@ Updated: 2026-12-02 21:30
 ## 2 Dec 06:11
 - [ ] r123 AI-5BFF5D आगे: survivorship-free (delisted शेयर, niftyindices/AMFI universe आने पर) + संकरा stop (base low / 2×ATR) — फिर paper watch: हर महीने 5y+ base ATH breakout list (data/ath_base_watch.md robot script)
 - [ ] collector cron में GitHub देरी (00:40 UTC वाला 6+ घंटे नहीं चला) — हर run status देखो, ज़रूरत हो तो dispatch
+
+## 2 Dec रात (Wednesday deep study)
+- [x] r130 RBI/Budget/FOMC दिन volatility (straddle proxy) — RBI/FOMC बेकार, Budget analysis
+- [ ] r129 overnight-momentum + 52wH 6m hold (चल रहा)
