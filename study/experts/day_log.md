@@ -391,3 +391,4 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - Test r153 (असली NSE index): Smallcap250 12m में Nifty से ≥17pp आगे → अगले 12m small−Nifty −2.7 (31% +) बनाम 0-10pp पर +14.3 → AI-14BEFA **अभी analysis में** (r088 proxy का उल्टा; पर 2-3 दौर). Midcap/Smallcap/Next50 PE percentile timing → **बेकार**. आज small rel12 +9.3 (signal नहीं).
 - AI-CCEDA6 (Consumer Durables index structural outperformance): असली index (2020-26) साल-वार ±20pp, 2y rolling सिर्फ़ 60% आगे → **बेकार**.
 - Test r154 (gold/silver macro, AI-11A5A5/6CF6E6/FD3E10, 2000-26): copper कमज़ोर पर silver उल्टा आगे; dollar कमज़ोर पर gold आम जितना; gold की 20-30% गिरावट के बाद 12m peak-पास से कम → तीनों **बेकार**.
+- Test r155 (AI-BC359C BankNifty short-covering rally): अगले 20 दिन +0.82 बनाम long build-up rally +1.97 और आम +1.13; 2021-26 में उल्टा +1.7 → **बेकार**.
