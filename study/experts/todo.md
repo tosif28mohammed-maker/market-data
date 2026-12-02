@@ -70,7 +70,7 @@ Updated: 2026-12-02 23:00
 - [x] NW-02 आगे (26 Nov, r071): control gap-down बिना US crash बेहतर (+0.57 vs +0.41) → NW-02 बेकार
 - [ ] AI-C62277b forward: हर महीने 4-sector switch का चुनाव (25 Nov: private) देखना
 - [x] AI-248E4C switch (r066 बेकार); बाकी: band हुए private banks (LVB) का असर (data नहीं)
-- [ ] AI-062853 आगे: Hurst-high momentum पर stop/target (mfe_mae) + 200DMA regime, weekly/monthly hold
+- [x] AI-062853 आगे (r138): Hurst filter momentum portfolio को कमज़ोर करता → बेकार
 - [x] MO-21 Porter test (r057: edge नहीं, analysis) + AI-184C53 बेकार
 - [x] MO-21 + MO-25 bear filter (r136): छोटा बचाव (Porter +0.64pp/माह, t1.8) → analysis
 - [x] robot fix (24 Nov): source_collector.yml अब ROBOT claim scripts से पहले universe500 data clone करता है (U500 env). अगले report में .out.txt देखना
@@ -91,7 +91,7 @@ Updated: 2026-12-02 23:00
 - [ ] AS-01 India sector-implied inflation compass test
 - [x] DHAN-12 Harmonic (Gartley/Bat) — r134 (2 Dec रात) बेकार
 - [ ] GOLD-01 forward: 20 Nov 2026 gold USD 3539 (-33.5%), silver 41.1 (-64%) — 60/120/250 दिन बाद देखना
-- [ ] ET-01 + breadth/200DMA regime filter (i28 के साथ)
+- [x] ET-01 + breadth/200DMA regime (r140) → बेकार (median −5)
 - PC transcripts 2026-11-22 11:40 Kuwait: PC मिला पर yt_transcripts फ़ोल्डर इस run से जुड़ा नहीं था (connectedFolders खाली) और device_bash tool उपलब्ध नहीं — script नहीं चली; ok 0, fail 0. Tosif: scheduled task की settings में फ़ोल्डर दोबारा जोड़ें / desktop app अपडेट करें।
 
 - [ ] IDX-01 forward: Shriram Finance (Sensex में) और Trent (बाहर) — 22 Nov से 21 Dec और उसके 20 दिन बाद

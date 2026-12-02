@@ -373,3 +373,5 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - Test r136 (MO-21 + MO-25 bear filter): Nifty<200DMA वाले 65 महीनों में Consistent sectors +0.27pp/माह (t1.9), Porter-hi +0.64 (t1.8), तीनों दौर +; bear में Porter पर switch: CAGR 24.2 बनाम 22.7, maxDD −58.5 बनाम −68.8 → **अभी analysis में** (छोटा, in-sample सूची).
 - Test r137 (r123 AI-5BFF5D आगे, संकरा stop): 5y+ base monthly ATH breakout −10%/+20% hit 50.3% (दौर 65/51/48), avg +4.84 (W +19.7 / L −10.2) बनाम fresh-ATH 43.7% +3.05; 2×ATR/2R 48% +4.27; Nov23+ 44% +2.95 (Nifty>200DMA में 45.6%); पर Jun 2025 से n11 hit 27% (बाज़ार के साथ) → **अभी analysis में (मज़बूत)**; अगला: paper watch list robot.
 - r139 (afwah I01-I32, 17 शेयर-cases): इनकार के बाद 5 दिन median −3..−4% (Nifty से), अफ़वाह सच निकली हो या झूठ; n छोटा → कोई नियम नहीं, सिर्फ़ checklist data.
+- Test r138 (Hurst filter + momentum portfolio): MOM12-1 top-30 CAGR 41.4% → Hurst>0.55 के साथ 28.5%; MOM6 36.4 → 30.8 → **बेकार**.
+- Test r140 (ET-01 weekly top-10 gainers + regime/breadth): अच्छे regime में 60d mean + पर median हर दौर −5..−7 (Nov23+ −5.2) → **बेकार**.
