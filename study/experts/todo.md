@@ -77,7 +77,8 @@ Updated: 2026-12-02 23:00
 - [x] ET-02 stop/target + 200DMA (r063: close entry काम करता, next open पर नहीं)
 - [ ] ET-02c: 3:20 PM entry (intraday m5_all) पर Marubozu-जैसा candle — क्या gap edge पकड़ में आता है? + r063 mkt>200 filter bug (EW index) ठीक करना
 - [ ] MO-23 promoter pledge data source (NSE pledge disclosures) → robot script
-- [ ] ARX-02 असली Nifty Midcap/Smallcap index data (NSE TRI) से दोबारा + cash पर 6% ब्याज जोड़कर
+- [x] ARX-02 असली Midcap150/Smallcap250 index (data/indices/index_valuation.csv 2016-26) + cash 6% (r152): DD आधा, CAGR 2-5pp कम → analysis
+- [ ] factor indices (Nifty500 Momentum 50, Low Vol, Quality, EW) का 2016-23 gap भरना (niftyindices static historical files, robot) → real momentum premium जाँच
 - [ ] MO-18 forward: FY2026 cohort (30 Jun 2026 → 30 Jun 2027) PE बकेट जाँचना
 - [ ] DHAN-15 RSI divergence 2-min scalping — intraday_hist (Nifty/Sensex 1-min) पर divergence detector + test
 - [ ] MC-01 forward: VIX≥20 के बाद ≥10% 1-दिन गिरावट आए तो 5/20 दिन देखना
