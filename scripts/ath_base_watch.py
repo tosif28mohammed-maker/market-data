@@ -20,13 +20,13 @@ for s in a.columns:
     pmax = H.shift(1).cummax().values; cv = C.values
     for k in range(len(hv) - 3, len(hv)):  # last 3 months (incl. current partial)
         if k < 1 or np.isnan(cv[k]) or np.isnan(pmax[k]) or setat[k] < 0: continue
-        if cv[k] > pmax[k] and (np.isnan(cv[k-1]) or cv[k-1] <= pmax[k-1]) and k - setat[k] > 60:
+        if cv[k] > pmax[k] and (np.isnan(cv[k-1]) or cv[k-1] <= pmax[k-1]) and k - setat[k] >= 36:
             rows.append(dict(symbol=s, month=str(H.index[k].date())[:7], base_months=int(k - setat[k]), close=round(float(cv[k]), 2),
                              old_ath=round(float(pmax[k]), 2), sl=round(float(cv[k]) * 0.9, 2), target=round(float(cv[k]) * 1.2, 2)))
 nf = pd.read_csv(os.path.join(REPO, 'data/NIFTY.csv'), parse_dates=['date']).set_index('date').close
 reg = 'ऊपर' if nf.iloc[-1] > nf.iloc[-200:].mean() else 'नीचे'
 L = [f'# ATH base watch (r137) — {last_day.date()} तक का data', '',
-     f'नियम (paper, research-only): 5+ साल के base के बाद पहला monthly close पुराने ATH के ऊपर → month-end close पर ख़रीद, SL −10%, target +20%; सिर्फ़ Nifty 200DMA के ऊपर. आज Nifty 200DMA के **{reg}**. इतिहास (r137): hit ~50%, पर Jun 2025 से 11 में 3. चालू महीने वाली row अधूरी (month-end close से पक्का होगा).', '',
+     f'नियम (paper, research-only): 3+ साल (36m; 60m+ सबसे मज़बूत) के base के बाद पहला monthly close पुराने ATH के ऊपर → month-end close पर ख़रीद, SL −10%, target +20%; सिर्फ़ Nifty 200DMA के ऊपर. आज Nifty 200DMA के **{reg}**. इतिहास (r137): hit ~50%, पर Jun 2025 से 11 में 3. चालू महीने वाली row अधूरी (month-end close से पक्का होगा).', '',
      '| symbol | month | base (months) | close | old ATH | SL | target |', '|---|---|---|---|---|---|---|']
 for r in sorted(rows, key=lambda x: x['month'], reverse=True):
     L.append(f"| {r['symbol']} | {r['month']} | {r['base_months']} | {r['close']} | {r['old_ath']} | {r['sl']} | {r['target']} |")
