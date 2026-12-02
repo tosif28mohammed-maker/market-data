@@ -1,0 +1,31 @@
+     id         sym  denial_day     outcome     d0     x5    x20                       company     note
+0   I01        ZEEL  2024-01-09        TRUE  -8.00  -3.43 -25.38                    Zee / Sony      NaN
+1   I03      JIOFIN  2024-02-05       FALSE  14.28  -5.39   8.68  Jio Financial / Paytm wallet      NaN
+2   I03       PAYTM  2024-02-05       FALSE  -9.62  -3.00  -7.54  Jio Financial / Paytm wallet      NaN
+3   I04       PAYTM  2024-05-29       FALSE   5.80  -5.08   6.58                 Adani / Paytm      NaN
+4   I05    ADANIENT  2021-06-14      PARTLY  -6.33   2.98  -4.56                   Adani Group      NaN
+5   I05  ADANIPORTS  2021-06-14      PARTLY  -8.57  -4.45  -5.15                   Adani Group      NaN
+6   I06  TATAMOTORS         NaN         NaN    NaN    NaN    NaN                           NaN  no data
+7   I07  TATAMOTORS         NaN         NaN    NaN    NaN    NaN                           NaN  no data
+8   I08  TATAMOTORS         NaN         NaN    NaN    NaN    NaN                           NaN  no data
+9   I09        IDEA  2020-05-29       FALSE  11.98  54.44  50.40        Vodafone Idea / Google      NaN
+10  I10     YESBANK  2020-03-05        TRUE  25.44 -18.91 -11.31                Yes Bank / SBI      NaN
+11  I11  JETAIRWAYS         NaN         NaN    NaN    NaN    NaN                           NaN  no data
+12  I24  TATACONSUM  2022-11-24       FALSE   1.75   0.80   2.67       Tata Consumer / Bisleri      NaN
+13  I25       PAYTM  2024-02-05  UNRESOLVED  -9.62  -3.00  -7.54               Paytm (ED/FEMA)      NaN
+14  I26      ZOMATO         NaN         NaN    NaN    NaN    NaN                           NaN  no data
+15  I26     ETERNAL  2023-12-21       FALSE   1.59  -5.11   4.32           Zomato / Shiprocket      NaN
+16  I28  BHARTIARTL  2021-08-31        TRUE   5.84  -0.36   3.11        Bharti Airtel / Google      NaN
+17  I29        VEDL  2023-03-23  UNRESOLVED  -4.50  -0.48   5.37                       Vedanta      NaN
+18  I30        INFY  2017-06-09       FALSE  -1.04  -0.05  -0.17              Infosys founders      NaN
+19  I31      RADICO  2017-02-21       FALSE   2.08  -5.26 -11.20      Radico Khaitan / Bacardi      NaN
+20  I32        LICI  2025-10-27  UNRESOLVED   0.24   3.26   0.31                   LIC / Adani      NaN
+21  I32    ADANIENT  2025-10-27  UNRESOLVED  -1.12  -0.25  -6.10                   LIC / Adani      NaN
+22  I02  NIFTY_SKIP         NaN         NaN    NaN    NaN    NaN                           NaN  no data
+              d0                 x5                x20              
+           count  mean median count  mean median count   mean median
+outcome                                                             
+FALSE          8  3.35   1.92     8  3.92  -4.04     8   6.72   3.50
+PARTLY         2 -7.45  -7.45     2 -0.74  -0.74     2  -4.86  -4.86
+TRUE           3  7.76   5.84     3 -7.57  -3.43     3 -11.19 -11.31
+UNRESOLVED     4 -3.75  -2.81     4 -0.12  -0.36     4  -1.99  -2.90
