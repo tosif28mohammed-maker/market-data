@@ -126,7 +126,7 @@ if stops:
     ms = np.median(stops)
     control('ST23_T10', ms, 10 / ms, e23, 120, mask_extra=mid); control('ST23_T20', ms, 20 / ms, e23, 120, mask_extra=mid)
 R = pd.DataFrame(rows, columns=['strat', 'entry', 'sym', 'ret', 'days', 'tp'])
-R.to_csv(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'r132_trades.csv'), index=False)
+R.to_csv(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'r132_trades.csv.gz'), index=False)
 last = R.entry.max()
 per = [('2003-12', '2003', '2012-12-31'), ('2013-20', '2013', '2020-12-31'), ('2021-26', '2021', '2100'), ('Nov23+', '2023-11-01', '2100'),
        ('last6m', str((last - pd.Timedelta(days=183)).date()), '2100'), ('ALL', '2000', '2100')]
