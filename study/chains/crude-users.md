@@ -16,3 +16,9 @@ Sources: r042; https://www.kotakneo.com/news/market-news/closing-bell-20-novembe
 - पर असर पहले दिन के gap में ख़त्म; d1-5 में भरोसे लायक drift नहीं (median ~0; Jun/Sep 2024 की दो घटनाएँ औसत खींचती). Paints/aviation/tyres पर फ़ैसला-दिन असर ~0.
 - आज: OPEC+ ने quota रोका, 2027 फ़ैसला टाला (Iran war); Brent सोमवार ऊपर, पर महीना 5 में पहली बार नीचे (iranintl 30 Nov).
 - अगला: d0 का कितना हिस्सा open के बाद (i166).
+## 2 Dec 2026 — Hormuz tanker हमले (REPORTED: Business Today, DSIJ), Brent ~$95.6
+- नई कड़ी जाँची (r126): crude/tanker झटका → shipping (GESHIP, SCI) फ़ायदा? 2007-26 के 64 Brent 5d ≥+8% signal: GESHIP 20d excess +0.81 बनाम आम +0.64 (p 0.43), SCI +0.45 बनाम +0.51 → कोई धार नहीं. नामित Gulf/Red Sea हमले (2019 x3, Jan 2024, Jun 2025) पर भी बिखरा.
+- OMC 2016-26 में Brent उछाल के 20 दिन बाद ≈0 excess (2007-15 में +4-6 = सरकारी भरपाई दौर) — पुरानी r042 बात पक्की.
+- UNVERIFIED कड़ी: tanker freight rate (Baltic dirty tanker index) → GESHIP कमाई; freight data नहीं (data_gaps).
+- 5d Brent अभी +7.0% (30 Nov) — r042 paints/forward का ≥+8% signal नहीं बना.
+Sources: https://www.businesstoday.in/markets/stocks/story/sensex-nifty-5-reasons-why-stock-market-is-falling-today-570690-2026-12-02 ; https://insights.dsij.in/dsijarticledetail/sensex-crashes-1166-points-nifty-50-falls-323-points-as-oil-prices-surge-60734

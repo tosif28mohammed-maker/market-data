@@ -1,0 +1,71 @@
+days 722 2023-11-20 2026-11-02 trades 37003
+
+######## proxy p1 ########
+ALL by bucket
+  2-3 {'n': 20352, 'mean': np.float64(0.543), 'win': 52.3, 'avgW': np.float64(2.69), 'avgL': np.float64(-1.8)} {'H1 Nov23-May25': np.float64(0.675), 'H2 May25-Nov26': np.float64(0.38)}
+  3-3.5 {'n': 4817, 'mean': np.float64(0.672), 'win': 52.2, 'avgW': np.float64(2.94), 'avgL': np.float64(-1.8)} {'H1 Nov23-May25': np.float64(0.868), 'H2 May25-Nov26': np.float64(0.424)}
+  3.5-5 {'n': 8100, 'mean': np.float64(0.737), 'win': 44.8, 'avgW': np.float64(3.3), 'avgL': np.float64(-1.35)} {'H1 Nov23-May25': np.float64(0.978), 'H2 May25-Nov26': np.float64(0.371)}
+  5-8 {'n': 2837, 'mean': np.float64(0.622), 'win': 43.3, 'avgW': np.float64(3.9), 'avgL': np.float64(-1.88)} {'H1 Nov23-May25': np.float64(0.93), 'H2 May25-Nov26': np.float64(0.314)}
+  8+ {'n': 897, 'mean': np.float64(1.243), 'win': 40.7, 'avgW': np.float64(5.64), 'avgL': np.float64(-1.78)} {'H1 Nov23-May25': np.float64(1.507), 'H2 May25-Nov26': np.float64(1.017)}
+ perm small(<3.5) vs >=3.5 ALL: (np.float64(-0.18), np.float64(0.0))
+ TOP5 min2: {'n': 3599, 'mean': np.float64(0.849), 'win': 38.9, 'avgW': np.float64(4.49), 'avgL': np.float64(-1.47)} | H1 0.866 H2 0.832 | days 722 sum%/day 4.23 total% 3055.3 worst -10.4
+ TOP5 min3: {'n': 3484, 'mean': np.float64(0.841), 'win': 38.2, 'avgW': np.float64(4.57), 'avgL': np.float64(-1.46)} | H1 0.88 H2 0.801 | days 720 sum%/day 4.07 total% 2929.4 worst -10.4
+ TOP5 min3.5: {'n': 3301, 'mean': np.float64(0.826), 'win': 37.1, 'avgW': np.float64(4.67), 'avgL': np.float64(-1.45)} | H1 0.855 H2 0.794 | days 717 sum%/day 3.8 total% 2726.3 worst -10.4
+ TOP5 min4: {'n': 3060, 'mean': np.float64(0.802), 'win': 36.2, 'avgW': np.float64(4.71), 'avgL': np.float64(-1.42)} | H1 0.822 H2 0.778 | days 710 sum%/day 3.46 total% 2453.3 worst -10.4
+ TOP5(min2) trades with gap<3.5: {'n': 298, 'mean': np.float64(1.104), 'win': 59.1, 'avgW': np.float64(3.21), 'avgL': np.float64(-1.93)} {'H1 Nov23-May25': np.float64(1.11), 'H2 May25-Nov26': np.float64(1.102)}
+ perm inside TOP5 small vs rest: (np.float64(0.278), np.float64(0.208))
+ scen Nifty gap 
+         count          mean       
+small   False  True   False  True 
+ngap                              
+N<=-0.3   818   1352  0.593  0.798
+N flat   4746  10656  0.954  0.938
+N>+0.3   6270  13161  0.612  0.245
+ scen Nifty>200DMA 
+       count          mean       
+small False  True   False  True 
+a200                            
+False  5465  11395  0.359  0.302
+True   6369  13774  1.081  0.788
+ scen stock r20 
+       count          mean       
+small False  True   False  True 
+r20                             
+r20<0  5868  12592  0.678  0.541
+0-20   3870   8898  0.766  0.570
+>20    1665   2701  0.903  0.664
+
+######## proxy p2 ########
+ALL by bucket
+  2-3 {'n': 20352, 'mean': np.float64(-0.057), 'win': 44.6, 'avgW': np.float64(1.59), 'avgL': np.float64(-1.38)} {'H1 Nov23-May25': np.float64(-0.016), 'H2 May25-Nov26': np.float64(-0.108)}
+  3-3.5 {'n': 4817, 'mean': np.float64(-0.058), 'win': 43.1, 'avgW': np.float64(1.73), 'avgL': np.float64(-1.41)} {'H1 Nov23-May25': np.float64(-0.0), 'H2 May25-Nov26': np.float64(-0.13)}
+  3.5-5 {'n': 8100, 'mean': np.float64(-0.043), 'win': 37.4, 'avgW': np.float64(1.92), 'avgL': np.float64(-1.22)} {'H1 Nov23-May25': np.float64(0.005), 'H2 May25-Nov26': np.float64(-0.114)}
+  5-8 {'n': 2837, 'mean': np.float64(0.09), 'win': 44.2, 'avgW': np.float64(2.21), 'avgL': np.float64(-1.6)} {'H1 Nov23-May25': np.float64(0.188), 'H2 May25-Nov26': np.float64(-0.009)}
+  8+ {'n': 897, 'mean': np.float64(0.245), 'win': 44.0, 'avgW': np.float64(2.67), 'avgL': np.float64(-1.66)} {'H1 Nov23-May25': np.float64(0.634), 'H2 May25-Nov26': np.float64(-0.087)}
+ perm small(<3.5) vs >=3.5 ALL: (np.float64(-0.068), np.float64(0.0022))
+ TOP5 min2: {'n': 3599, 'mean': np.float64(0.347), 'win': 44.1, 'avgW': np.float64(2.49), 'avgL': np.float64(-1.34)} | H1 0.291 H2 0.403 | days 722 sum%/day 1.73 total% 1248.1 worst -18.07
+ TOP5 min3: {'n': 3484, 'mean': np.float64(0.348), 'win': 43.8, 'avgW': np.float64(2.52), 'avgL': np.float64(-1.35)} | H1 0.292 H2 0.406 | days 720 sum%/day 1.68 total% 1211.9 worst -18.07
+ TOP5 min3.5: {'n': 3301, 'mean': np.float64(0.358), 'win': 43.6, 'avgW': np.float64(2.56), 'avgL': np.float64(-1.35)} | H1 0.294 H2 0.427 | days 717 sum%/day 1.65 total% 1180.7 worst -18.07
+ TOP5 min4: {'n': 3060, 'mean': np.float64(0.327), 'win': 42.9, 'avgW': np.float64(2.53), 'avgL': np.float64(-1.33)} | H1 0.276 H2 0.388 | days 710 sum%/day 1.41 total% 1002.1 worst -18.02
+ TOP5(min2) trades with gap<3.5: {'n': 298, 'mean': np.float64(0.226), 'win': 50.3, 'avgW': np.float64(1.76), 'avgL': np.float64(-1.33)} {'H1 Nov23-May25': np.float64(0.22), 'H2 May25-Nov26': np.float64(0.228)}
+ perm inside TOP5 small vs rest: (np.float64(-0.132), np.float64(0.4166))
+ scen Nifty gap 
+         count          mean       
+small   False  True   False  True 
+ngap                              
+N<=-0.3   818   1352  0.284  0.113
+N flat   4746  10656  0.271  0.165
+N>+0.3   6270  13161 -0.221 -0.254
+ scen Nifty>200DMA 
+       count          mean       
+small False  True   False  True 
+a200                            
+False  5465  11395 -0.280 -0.246
+True   6369  13774  0.261  0.099
+ scen stock r20 
+       count          mean       
+small False  True   False  True 
+r20                             
+r20<0  5868  12592 -0.141 -0.171
+0-20   3870   8898  0.145  0.034
+>20    1665   2701  0.199  0.136

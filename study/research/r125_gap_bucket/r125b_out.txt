@@ -1,0 +1,30 @@
+== p1
+      count        mean       
+half     H1   H2     H1     H2
+a200                          
+False    82  166  1.324  0.670
+True    279  195  0.723  0.968
+ day-level perm below200 vs above: (np.float64(0.063), np.float64(0.6666))
+        count        mean       
+half       H1   H2     H1     H2
+nb                              
+N<=-0.3    50   63  0.551  0.811
+flat      214  232  0.926  0.820
+N>+0.3     97   66  0.870  0.887
+ perm N>+0.3 vs rest: (np.float64(0.041), np.float64(0.8))
+== p2
+      count        mean       
+half     H1   H2     H1     H2
+a200                          
+False    82  166  0.259  0.327
+True    279  195  0.299  0.461
+ day-level perm below200 vs above: (np.float64(-0.061), np.float64(0.5664))
+        count        mean       
+half       H1   H2     H1     H2
+nb                              
+N<=-0.3    50   63 -0.049  0.658
+flat      214  232  0.334  0.340
+N>+0.3     97   66  0.366  0.359
+ perm N>+0.3 vs rest: (np.float64(0.024), np.float64(0.8498))
+5m exact top5 Aug-Nov26 by a200: {'count': {False: 310, True: 70}, 'mean': {False: 0.6, True: 0.307}}
+Nifty below 200DMA days in 2023-11..2026-11: 251
