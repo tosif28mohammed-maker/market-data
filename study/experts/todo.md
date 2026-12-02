@@ -282,7 +282,7 @@ Updated: 2026-12-02 23:00
 - [ ] 1 Dec: 29N-P3 Kuwait gold kharcha (round trip bar 4-24%, GLDM ~0.03%) -> gold study + "aaj kya hai" gold hissa
 
 - [x] 1 Dec 18:11: r113 bug (raw close vs adj H/L) fix + rerun -> AK-10W अब analysis में. Baaki ni_common scripts audit: OK
-- [ ] AK-10W (r113 fixed) aage: B variant ko 200DMA market regime + liquidity tier se split; last 6m forward watch
+- [x] AK-10W (r113 fixed) aage: r131 regime/tier split — bear regime बेहतर पर सिर्फ़ V-bottom सालों से → analysis ही
 - [ ] 147 laptop transcripts (1 Dec) — [x r122 बेकार: AI-57E509, AI-0DD284/B7BE50, AI-D5BC93] बाकी: AI-A153EB (pre-breakout 52wH 0.95-1.05 + PAT QoQ — PAT data nahi), AI-57E509 (fear episode ke baad volume spike bounce), AI-71C658 (23EMA + flat Supertrend base), AI-0DD284/B7BE50 (50EMA pullback), AI-D5BC93 (50/200 golden cross)
 - [ ] Quant Yogi 3 videos (RRG sector, Nifty Shop backtest, CA Rachana swing backtest) -> laptop_links_pending (cloud transcript RequestBlocked)
 - [ ] BB-01 buyback (Indigo Paints 4 Dec board meet) — buyback announcement dates source (BSE corporate actions) robot ke liye data_gaps
