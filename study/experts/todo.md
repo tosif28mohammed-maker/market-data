@@ -84,7 +84,7 @@ Updated: 2026-12-02 23:35
 - [ ] MC-01 forward: VIX≥20 के बाद ≥10% 1-दिन गिरावट आए तो 5/20 दिन देखना
 - [ ] MO-10 forward: large vs mid/small (1 Dec 2025 से) हर महीने
 - [ ] DHAN-10 BankNifty 1-min 200EMA pullback — intraday_hist पर test
-- [ ] AS-03 equity-curve on/off filter — हमारे paper/backtest equity पर test
+- [x] AS-03 equity-curve on/off filter (r162, 2 Dec रात) → बेकार (SMA6 DD घटाता पर SMA10/12 उल्टा; parameter-नाज़ुक)
 - [x] BF-01b ATH से X% नीचे buckets (r053, analysis में)
 - [x] BF-01b आगे: episode-स्तर (r135) → बेकार
 - [ ] MO-01/MO-02 (सस्ता P/E, P/B, payback → wealth creator?) सभी शेयरों पर survivorship-free जाँच: 1) data/fund में P/E P/B इतिहास कितना है देखो 2) robot script 3) नतीजा

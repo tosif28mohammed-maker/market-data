@@ -401,3 +401,6 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - Test r159 (i116 पतली तेज़ी, survivorship-free F&O): Nifty 52wH के पास पर ≥50% F&O शेयर 15%+ नीचे → Nifty f60 −2.0 (36% ऊपर) बनाम अच्छी breadth +2.75 → **अभी analysis में** (सही दिशा, ~14 दौर). आज share 53.8%, Nifty high-पास नहीं.
 - Test r160 (research-paper factors, survivorship-free F&O quintiles 2011-26): सिर्फ़ 12-1 momentum हर दौर में + (+0.6%/माह spread, t 1.4); low-vol और MAX 2021-26 में उल्टे, 52wH घटकर ~0, 1m reversal कुछ नहीं → momentum **analysis (मज़बूत)**, बाकी **बेकार**.
 - Test r161 (9:20 sector heatmap top gainer/loser, m5 59 दिन): long −0.22, short +0.08 → **बेकार** (sample छोटा).
+
+## 2 Dec रात — Wednesday deep study (दूसरा run, 23:45 Kuwait से)
+- Test r162 (AS-03 equity-curve on/off, survivorship-free F&O 2011-26): momentum top20 13.5%/DD −32.9 → अपनी curve<SMA6 पर cash 11.8/−23.8 (DD हर दौर कम), पर SMA10 9.1/−47.0 और SMA12 8.1/−42.5 उल्टे; EW और random पर भी CAGR घटा → **बेकार** (parameter पर टिका).
