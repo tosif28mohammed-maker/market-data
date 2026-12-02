@@ -44,7 +44,7 @@ Updated: 2026-12-02 23:00
 - [x] 27 Nov 18:11: queue 347 पढ़े; r082 BNK-01 (analysis), BRD-02 + AI-FD88E6 बेकार
 - [ ] BNK-01 forward: 20 Nov 2026 BankNifty 64,635 → 63/126/250 दिन (पहला: फ़रवरी 2027 अंत)
 - [x] 28 Nov 02:11: AI-A63247 gold/DXY बेकार; AI-B14C35 time-exit analysis (r087); queue 74 पढ़े
-- [x] r087 robot नतीजा: Yahoo fail → r088 में AI-14BEFA universe proxy से (बेकार); AI-CCEDA6 blocked (data_gaps नया gap: NSE ind_close_all archive robot)
+- [x] r087 robot नतीजा: Yahoo fail → r088 में AI-14BEFA universe proxy से (बेकार) → r153 असली Smallcap250 index (2016-26) पर दिशा सही (analysis); AI-CCEDA6 blocked (data_gaps नया gap: NSE ind_close_all archive robot)
 - [x] AI-B14C35 आगे: r091 (50DMA weak split) — इतिहास में फ़र्क नहीं → analysis
 - [ ] r127 forward: Nifty 30 Nov 2026 26,150 (Nov +13.4%) → Feb/May/Nov 2027 (crash-बाद नहीं, ATH-पास नहीं — बीच का case)
 - [ ] Camarilla/VWAP 5-min रूप: m5 data 6+ महीने हो जाए तब (अभी Aug-Nov 2026)
