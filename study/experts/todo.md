@@ -295,7 +295,8 @@ Updated: 2026-12-02 23:00
 
 ## 2 Dec 06:11
 - [x] r123 संकरा stop (r137): −10/+20 hit 50%, fresh-ATH से हर दौर बेहतर → analysis (मज़बूत)
-- [ ] r137 आगे: robot script हर महीने 5y+ base monthly ATH close list + Nifty>200DMA (data/ath_base_watch.md), paper −10/+20; survivorship-free universe आने पर दोबारा
+- [x] r137 watch script बना: scripts/ath_base_watch.py → data/ath_base_watch.md (2 Dec: सिर्फ़ BODALCHEM Sep-26, stop हो चुका)
+- [ ] ath_base_watch.py को महीने की शुरुआत में चलाना (workflow cron जोड़ना — workflow edit Tosif की अनुमति वाला मसला) ; survivorship-free universe आने पर r137 दोबारा
 - [ ] collector cron में GitHub देरी (00:40 UTC वाला 6+ घंटे नहीं चला) — हर run status देखो, ज़रूरत हो तो dispatch
 
 ## 2 Dec रात (Wednesday deep study)
