@@ -1,5 +1,5 @@
 {
- "last": "2026-11-27",
+ "last": "2026-12-01",
  "open": [
   {
    "id": "T00570",
@@ -13,22 +13,7 @@
    "note": "dist -6.9% (limit -5.5%)",
    "entry_date": "2026-11-17",
    "entry_price": 262.4,
-   "days": 8
-  },
-  {
-   "id": "T00577",
-   "strategy": "EQ_FOCUS",
-   "symbol": "NHPC",
-   "side": "Buy",
-   "qty": 1351,
-   "signal_date": "2026-11-17",
-   "sl": 68.09,
-   "target": 76.51,
-   "note": "WMA 20: दूरी -3.0% (सीमा -2.8%); 2021-26 जीत 74%; RSI 46; MACD नीचे; BB %B 0.42; 50 SMA नीचे, 200 SMA नीचे; 52w high से -14%; support 68.8 / resistance 83.5, volume 0.6x",
-   "entry_date": "2026-11-18",
-   "entry_price": 74.0,
-   "days": 7,
-   "mark": 2229.0
+   "days": 10
   },
   {
    "id": "T00599",
@@ -38,12 +23,12 @@
    "qty": 531,
    "signal_date": "2026-11-19",
    "sl": 171.68,
-   "target": 199.35,
+   "target": 198.82,
    "note": "SMA 56: दूरी -6.4% (सीमा -6.1%); 2021-26 जीत 71%; RSI 40; MACD नीचे (मुड़ रहा); BB %B 0.15; 50 SMA नीचे, 200 SMA नीचे; 52w high से -27%; support 185.3 / resistance 208.9, volume 1.1x",
    "entry_date": "2026-11-20",
    "entry_price": 188.05,
-   "days": 5,
-   "mark": 159.0
+   "days": 6,
+   "mark": -1025.0
   },
   {
    "id": "T00617",
@@ -57,7 +42,7 @@
    "note": "dist -8.7% (limit -4.2%)",
    "entry_date": "2026-11-25",
    "entry_price": 163.17,
-   "days": 3
+   "days": 5
   },
   {
    "id": "T00618",
@@ -71,7 +56,7 @@
    "note": "dist -3.9% (limit -3.4%)",
    "entry_date": "2026-11-25",
    "entry_price": 384.25,
-   "days": 3
+   "days": 5
   },
   {
    "id": "T00634",
@@ -81,17 +66,136 @@
    "qty": 1060,
    "signal_date": "2026-11-26",
    "sl": 84.36,
-   "target": 100.17,
+   "target": 99.75,
    "note": "HMA 19: दूरी -6.4% (सीमा -4.0%); 2021-26 जीत 77%; RSI 60; MACD ऊपर; BB %B 0.67; 50 SMA ऊपर, 200 SMA ऊपर; 52w high से -6%; support 78.1 / resistance 100.7, volume 0.8x",
    "entry_date": "2026-11-27",
    "entry_price": 94.3,
-   "days": 1,
-   "mark": 1516.0
+   "days": 3,
+   "mark": 5745.0
+  },
+  {
+   "id": "T00650",
+   "strategy": "FUT_EXP",
+   "symbol": "NIFTY",
+   "side": "Long",
+   "qty": 65,
+   "entry_date": "2026-12-01",
+   "entry_price": 25893.25,
+   "sl": null,
+   "target": null,
+   "days": 0,
+   "note": "expiry-day close"
+  },
+  {
+   "id": "T00651",
+   "strategy": "OPT_BUY_EXP",
+   "symbol": "NIFTY 25900 CE",
+   "side": "Buy",
+   "qty": 65,
+   "entry_date": "2026-12-01",
+   "entry_price": 236.4,
+   "entry_val": 236.39697893676384,
+   "legs": [
+    [
+     "C",
+     25900,
+     1,
+     "2026-12-08"
+    ]
+   ],
+   "expiry": "2026-12-08",
+   "days": 0,
+   "sl": null,
+   "target": null,
+   "note": "VIX 15.8"
+  },
+  {
+   "id": "T00652",
+   "strategy": "OPT_SELL",
+   "symbol": "NIFTY 25300PE/26500CE",
+   "side": "Sell",
+   "qty": 65,
+   "entry_date": "2026-12-01",
+   "entry_price": 81.6,
+   "entry_val": -81.59981092097905,
+   "legs": [
+    [
+     "C",
+     26500,
+     -1,
+     "2026-12-08"
+    ],
+    [
+     "P",
+     25300,
+     -1,
+     "2026-12-08"
+    ]
+   ],
+   "expiry": "2026-12-08",
+   "days": 0,
+   "sl": null,
+   "target": null,
+   "note": "credit 81.6 pts, VIX 15.8"
+  },
+  {
+   "id": "T00653",
+   "strategy": "HEDGE_IC",
+   "symbol": "NIFTY 25300PE/26500CE +wings",
+   "side": "Sell",
+   "qty": 65,
+   "entry_date": "2026-12-01",
+   "entry_price": 52.92,
+   "entry_val": -52.92089746432134,
+   "legs": [
+    [
+     "C",
+     26500,
+     -1,
+     "2026-12-08"
+    ],
+    [
+     "P",
+     25300,
+     -1,
+     "2026-12-08"
+    ],
+    [
+     "C",
+     26800,
+     1,
+     "2026-12-08"
+    ],
+    [
+     "P",
+     25000,
+     1,
+     "2026-12-08"
+    ]
+   ],
+   "expiry": "2026-12-08",
+   "days": 0,
+   "sl": null,
+   "target": null,
+   "note": "credit 52.9 pts, VIX 15.8"
   }
  ],
- "pending": [],
- "seq": 645,
- "gap_last": "2026-11-27",
- "usfade_last_BANKNIFTY": "2026-11-27",
- "usfade_last_NIFTY": "2026-11-27"
+ "pending": [
+  {
+   "id": "T00654",
+   "strategy": "EQ_DIP",
+   "symbol": "BAJAJ-AUTO",
+   "side": "Buy",
+   "qty": 0,
+   "signal_date": "2026-12-01",
+   "sl": 9830.29,
+   "target": 10631.72,
+   "note": "dist -3.7% (limit -3.5%)"
+  }
+ ],
+ "seq": 720,
+ "gap_last": "2026-12-01",
+ "usfade_last_BANKNIFTY": "2026-12-01",
+ "usfade_last_NIFTY": "2026-12-01",
+ "usfadeopt_last": "2026-12-01"
 }
