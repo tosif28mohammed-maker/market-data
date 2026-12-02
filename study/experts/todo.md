@@ -294,7 +294,8 @@ Updated: 2026-12-02 23:00
 - [x] test_queue: AI-71C658, HA 50EMA, 21EMA pullback, HA+Stochastic (r132) + 15-min EMA cross AI-6C7775/360CFA/B9DF33 (r133) — सब बेकार. test_queue 313 waiting
 
 ## 2 Dec 06:11
-- [ ] r123 AI-5BFF5D आगे: survivorship-free (delisted शेयर, niftyindices/AMFI universe आने पर) + संकरा stop (base low / 2×ATR) — फिर paper watch: हर महीने 5y+ base ATH breakout list (data/ath_base_watch.md robot script)
+- [x] r123 संकरा stop (r137): −10/+20 hit 50%, fresh-ATH से हर दौर बेहतर → analysis (मज़बूत)
+- [ ] r137 आगे: robot script हर महीने 5y+ base monthly ATH close list + Nifty>200DMA (data/ath_base_watch.md), paper −10/+20; survivorship-free universe आने पर दोबारा
 - [ ] collector cron में GitHub देरी (00:40 UTC वाला 6+ घंटे नहीं चला) — हर run status देखो, ज़रूरत हो तो dispatch
 
 ## 2 Dec रात (Wednesday deep study)
