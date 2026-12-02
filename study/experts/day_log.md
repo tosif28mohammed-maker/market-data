@@ -353,3 +353,10 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - Test r124 AI-170144/AI-7C69F9 (855 IPO 2010+): 68% IPO पहले साल 30% गिरते, पर 30% गिरावट पर ख़रीद 250d excess −8.9 (बड़े IPO −19.2) बनाम day-1 +11.7 (बड़े +0.4) → बेकार; 20 दिन रुकना भी बेकार.
 - Source rating: Groww YouTube → 3 (एक setup analysis में).
 - Notebook r123, r124 + r01 i185, i186.
+
+## 2026-12-02 21:11 (report run, 1x/day नया schedule)
+- Robot: collector 14:26 UTC — 78 sources, failed 0, नए 195 (90 रखे); cloud transcripts 0 (RequestBlocked 13, पुरानी समस्या — laptop robot से आते हैं). Gemini AI manager 17:59 पर चला (test_queue 324 waiting). robot_claims.csv अलग से नहीं — वही काम Gemini → test_queue.csv/rules_ai.csv कर रहा है.
+- पढ़ा (Claude, सिर्फ़ titles/summary): queue के 397 नए (ज़्यादातर news/IPO/RBI auctions/PIB) → read. नए claims: NFTY-STRONG (best month), DHAN-CAM (Camarilla), QP-USELEC, NSE-ENCUMB (data नहीं).
+- Test r127 (i117 का विस्तार): Nifty ≥8% महीना crash के बाद (n9) 3m +9.8 (p0.02); ATH के पास n3 कमज़ोर; EW universe ≥10% महीना n46 3m +15.8 बनाम +8.4, तीनों दौर → अभी analysis में. Nov 2026 Nifty (ATH से −12%) बीच का.
+- Test r128 Camarilla (293 शेयर, h1, 3 साल, 189k trades): fade नुकसान, breakout cost बाद ~0 → बेकार. Dhan note अपडेट (7 fail).
+- Notebook r127, r128 + r01 (i117 update, i190).

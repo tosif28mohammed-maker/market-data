@@ -1,5 +1,5 @@
 # Source study — todo (कुछ भी भूलना नहीं)
-Updated: 2026-12-02 06:30
+Updated: 2026-12-02 21:30
 
 ## Robot (GitHub) — दिया हुआ
 - [x] 22 Nov 22:15 Tosif: **पहले किताबें, YouTube बाद में.** gemini_reader अब: Tosif links → books (हर run 8 हिस्से तक) → YouTube queue सिर्फ़ सारी किताबें ख़त्म होने के बाद. World scan reader के बाद.
@@ -46,6 +46,8 @@ Updated: 2026-12-02 06:30
 - [x] 28 Nov 02:11: AI-A63247 gold/DXY बेकार; AI-B14C35 time-exit analysis (r087); queue 74 पढ़े
 - [x] r087 robot नतीजा: Yahoo fail → r088 में AI-14BEFA universe proxy से (बेकार); AI-CCEDA6 blocked (data_gaps नया gap: NSE ind_close_all archive robot)
 - [x] AI-B14C35 आगे: r091 (50DMA weak split) — इतिहास में फ़र्क नहीं → analysis
+- [ ] r127 forward: Nifty 30 Nov 2026 26,150 (Nov +13.4%) → Feb/May/Nov 2027 (crash-बाद नहीं, ATH-पास नहीं — बीच का case)
+- [ ] Camarilla/VWAP 5-min रूप: m5 data 6+ महीने हो जाए तब (अभी Aug-Nov 2026)
 - [ ] JPM-27 forward: 27 Nov 2026 Nifty 25,607 → Dec 2027 (bull 31000 / bear 22000)
 - [ ] collector: SEBI feed fail (27 Nov 17:57) — अगले run में देखो
 - [ ] test_queue pending 4 mcap-tier: AI-0B9866/AI-EF9B89/AI-867542/AI-6EF0EE mcap-tier (पुराना mcap proxy = price×आज के shares)
