@@ -5,7 +5,7 @@
 | group | नियम | जाँचे | बेकार | analysis/काम का | बाकी |
 |---|---|---|---|---|---|
 | [long_term](bank_long_term.md) | 206 | 15 | 7 | 2 | 191 |
-| [buy_sell](bank_buy_sell.md) | 135 | 59 | 39 | 5 | 76 |
+| [buy_sell](bank_buy_sell.md) | 135 | 64 | 43 | 5 | 71 |
 | [multibagger](bank_multibagger.md) | 59 | 1 | 1 | 0 | 58 |
 | [macro](bank_macro.md) | 57 | 12 | 8 | 4 | 45 |
 | [intraday](bank_intraday.md) | 29 | 11 | 11 | 0 | 18 |

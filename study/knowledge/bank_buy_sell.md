@@ -188,26 +188,19 @@
   स्रोत: https://www.youtube.com/watch?v=5-GdbmkR7Ik
 - **AI-3485CF** [जाँच बाकी] Post-Earnings Pre-Breakout Swing Setup: 2-mahine low volume consolidation + higher lows ke baad entry >180, SL 160, Target 220  
   स्रोत: https://www.youtube.com/watch?v=5-GdbmkR7Ik
-- **AI-A153EB** [जाँच बाकी] Chartink 6-Filter Pre-Breakout Swing Screener: Screen stocks where Daily High is between 0.95x and 1.05x of 252-day High, Daily Volume > 100,000, Market Cap > Rs 500 Cr, Daily Change > 0%, and Latest Quarter Net Profit >  
-  स्रोत: https://www.youtube.com/watch?v=5d8J2KmKCKg
 - **AI-74E75E** [जाँच बाकी] High PE (>50-100x) stocks tabhi investable hote hain jab agle 2-4 saalon me earnings doubling (>35-40% PAT CAGR) visible ho, varna growth slowdown par stock sharply de-rate hota hai.  
   स्रोत: https://www.youtube.com/watch?v=5lQlA5unNew
 - **AI-72F812** [जाँच बाकी] Free Cash Flow (FCF) Conversion Filter: FCF/PAT > 100% wali asset-light companies me long position accumulate karein aur persistent negative OCF/FCF + badhte debt wale stocks ko avoid karein.  
   स्रोत: https://www.youtube.com/watch?v=5lQlA5unNew
-- **AI-8FBD8C** [जाँच बाकी] Market Crash Index Accumulation Strategy: Market panic/crash ke dauran cheap individual stocks buy karne ki jagah broad market index ETFs me bulk/dip buying karein.  
+- **AI-8FBD8C** [जाँचा] Market Crash Index Accumulation Strategy: Market panic/crash ke dauran cheap individual stocks buy karne ki jagah broad market index ETFs me bulk/dip buying karein.  
+  नतीजा: r135/r151: index on drawdown ≈ normal, crashed stocks worse (surv-free −2.6) → index > stocks सही पर timing edge नहीं  
   स्रोत: https://www.youtube.com/watch?v=66CibydGEJA
 - **AI-0CE504** [जाँच बाकी] Investing.com 3-Timeframe (Daily + Weekly + Monthly) Screener Alignment Swing Strategy: Swing trade me enter karne se pehle screening par Daily, Weekly, aur Monthly teeno timeframes ki rating check karein; jab teeno par   
   स्रोत: https://www.youtube.com/watch?v=6VClO4SWOyE
-- **AI-53D37E** [जाँच बाकी] Super Trend green (bullish) hone par jab daily candle Pivot Point ke R1 level ke upar close kare to Nifty stocks me long position lein  
-  स्रोत: https://www.youtube.com/watch?v=7Onpd8iMXpQ
-- **AI-16C2CD** [जाँच बाकी] Super Trend green status me jab price central Pivot Point (P) ke upar close kare tab alternative swing long entry lein  
-  स्रोत: https://www.youtube.com/watch?v=7Onpd8iMXpQ
 - **AI-E6B4F9** [जाँच बाकी] No-Price-Target Compounding Hold Rule: Stock buy karte waqt koi fixed target price (jaise +40% ya +100%) na rakhein; jab tak business ki earning capacity aur moat strong hai, position ko indefinitely hold karein.  
   स्रोत: https://www.youtube.com/watch?v=7Z6x-Ov1smU
 - **AI-A1A462** [queue में नहीं] Weak Business Preferred/Fixed-Yield Avoidance Rule: Mediocre ya uncompetitive underlying business ki preferred stock, convertibles ya debt securities ko sirf high coupon yield ya attractive financial terms ke lalach me n  
   स्रोत: https://www.youtube.com/watch?v=7Z6x-Ov1smU
-- **AI-A8AB10** [जाँच बाकी] Relative Strength (Bharat Trader) Zero-Line Daily Crossover Entry & Exit Strategy: On Daily chart of fundamentally filtered stock, apply 'Relative Strength of Stock by Bharat Trader' indicator. Buy when RS line crosses a  
-  स्रोत: https://www.youtube.com/watch?v=7qDoi1U1XZw
 - **AI-0FF41D** [जाँच बाकी] Cyclical Stock Valuation Inversion Rule: For cyclical stocks (Autos, Metals, Commodities), do not buy at low P/E ratios as low P/E signals peak earnings cycle (exit trigger); accumulate/buy at high or negative P/E ratios  
   स्रोत: https://www.youtube.com/watch?v=7qDoi1U1XZw
 - **AI-9AEE41** [जाँच बाकी] Avoid stocks trading above 70x earnings (P/E > 70)  
@@ -327,6 +320,9 @@
 - **AI-2A04B0** [जाँचा / बेकार] Unusual Volume Breakout Chartink Screener Filter: Select stocks where Daily Volume > 2 * 20 Volume SMA, Daily Volume > each of previous 5 days volume, Daily Close > Yesterday High, Daily Low > Yesterday High, Daily Close  
   नतीजा: r142: volume-gap breakout ≈/worse than random; gap-up low-volume better → बेकार  
   स्रोत: https://www.youtube.com/watch?v=3OPfKRN6lVI
+- **AI-A153EB** [जाँचा / बेकार] Chartink 6-Filter Pre-Breakout Swing Screener: Screen stocks where Daily High is between 0.95x and 1.05x of 252-day High, Daily Volume > 100,000, Market Cap > Rs 500 Cr, Daily Change > 0%, and Latest Quarter Net Profit >  
+  नतीजा: r156: pre-breakout (बिना PAT) +0.1..0.4 vs control, hit 40% → बेकार  
+  स्रोत: https://www.youtube.com/watch?v=5d8J2KmKCKg
 - **AI-36083C** [जाँचा / बेकार] StockEdge 5x Delivery Volume ATH Breakout Swing Strategy: Market Cap > 100 Cr, Daily Change > 0%, Delivery Qty >= 10,000, aur Delivery Times >= 5x wale stocks me ATH/base breakout candle par long entry lein; target 30% g  
   नतीजा: r148: 5x delivery ATH ≤ low-delivery ATH control, hit30 13-26% → बेकार  
   स्रोत: https://www.youtube.com/watch?v=64dXs6f8Sq4
@@ -339,3 +335,12 @@
 - **AI-B7BE50** [जाँचा / बेकार] Uptrend mein chal rahe stock mein jab price correction karke 50 Daily EMA ke paas support lene aaye aur wahan se bounce kare, tab re-entry ya accumulation buy karein.  
   नतीजा: r122 बेकार  
   स्रोत: https://www.youtube.com/watch?v=7ASY4PtZUTQ
+- **AI-53D37E** [जाँचा / बेकार] Super Trend green (bullish) hone par jab daily candle Pivot Point ke R1 level ke upar close kare to Nifty stocks me long position lein  
+  नतीजा: r156: ST+R1 = random uptrend → बेकार  
+  स्रोत: https://www.youtube.com/watch?v=7Onpd8iMXpQ
+- **AI-16C2CD** [जाँचा / बेकार] Super Trend green status me jab price central Pivot Point (P) ke upar close kare tab alternative swing long entry lein  
+  नतीजा: r156: ST+P = random → बेकार  
+  स्रोत: https://www.youtube.com/watch?v=7Onpd8iMXpQ
+- **AI-A8AB10** [जाँचा / बेकार] Relative Strength (Bharat Trader) Zero-Line Daily Crossover Entry & Exit Strategy: On Daily chart of fundamentally filtered stock, apply 'Relative Strength of Stock by Bharat Trader' indicator. Buy when RS line crosses a  
+  नतीजा: r156: RS zero cross worse than random same-exit → बेकार  
+  स्रोत: https://www.youtube.com/watch?v=7qDoi1U1XZw
