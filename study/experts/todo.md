@@ -30,7 +30,7 @@ Updated: 2026-12-02 23:00
 - [ ] बाकी PC transcripts (~100) आने पर पढ़ना (Tosif PC script धीमा चलाए — IpBlocked)
 - [ ] Gemini: books_left 3 (WCS 28-30) — quota 429, अपने आप अगले robot run
 - [x] WCS 29 पढ़ा + WCS 30 highlights (24 Nov 06:11; MO-28, MO-29 बेकार — r061). WCS 30 theme (India multi-trillion) macro, testable नहीं
-- [x] ARX-01 आगे (r095, 29 Nov): spot पर edge तीनों दौर, पर gap में; analysis. [ ] असली Nifty futures continuous daily भाव (data_gaps G-FUT) से दोबारा
+- [x] ARX-01 आगे (r095, 29 Nov): spot पर edge तीनों दौर, पर gap में; analysis. [x] असली futures (nse_hist fo/ 2010-26) से r146: हर दौर सही, छोटा, last12m उल्टा → analysis
 - [ ] test_queue pending: AI-419DA0/AI-036DAC (fundamentals history चाहिए — robot से yfinance quarterly/annual इतिहास?), AI-320182 (historical mcap)
 
 - [ ] Blog pages (allocatesmartly, alphaarchitect) web-fetch permission timeout — अगली बार दोबारा कोशिश (AS-03 नियम पढ़ना)
@@ -244,7 +244,7 @@ Updated: 2026-12-02 23:00
 - [ ] PC transcripts: 29 Nov — no device_bash + work folder connected nahi (connectedFolders khaali). Tosif: scheduled task mein yt_transcripts folder dobara connect karein, ya hath se `py pc_transcripts.py 30` chala ke laptop robot se push karein.
 
 - [ ] (29 Nov 21:11) JEF-28 forward watch: Jefferies 7 + JM Fin Dec picks vs Nifty, 30 Nov से 1/3 महीने
-- [ ] OPT-03: daily PCR / India VIX-term / put demand इतिहास का source (data_gaps में डालना)
+- [x] OPT-03: daily PCR इतिहास मिला — nse_hist branch fo/ (ce_oi/pe_oi 2010-26); r146 PCR extremes बेकार. [ ] VIX-term / put demand अभी नहीं
 - [ ] RBI 4 Dec policy (50bps hike की चर्चा): BankNifty policy-day reaction देखना (RH-01/RH-02)
 
 - [ ] UC-01 (r104 काम का): paper holdings में UC कितनी बार; d06 guardrail से 'UC अगले दिन open पर आंशिक exit' प्रस्ताव पर विचार (21:11 report में बताना); असली NSE price band इतिहास मिले तो दोबारा
