@@ -291,7 +291,7 @@ Updated: 2026-12-02 23:00
 - [ ] Block deal (promoter/PE exit) के बाद 1/20 दिन drift — BSE block/bulk deal archive (non-NSE) robot fetcher → data_gaps
 
 - [ ] (2 Dec 02:11) collector 1 Dec 16:36 UTC के बाद नहीं चला — 06:11 run में जाँचना; न चला हो तो workflow_dispatch से चलाना
-- [ ] test_queue अगले: AI-71C658 (23EMA + flat Supertrend base, mid/small), Heikin Ashi 50EMA, 21EMA pullback, HA+Stochastic
+- [x] test_queue: AI-71C658, HA 50EMA, 21EMA pullback, HA+Stochastic (r132) + 15-min EMA cross AI-6C7775/360CFA/B9DF33 (r133) — सब बेकार. test_queue 313 waiting
 
 ## 2 Dec 06:11
 - [ ] r123 AI-5BFF5D आगे: survivorship-free (delisted शेयर, niftyindices/AMFI universe आने पर) + संकरा stop (base low / 2×ATR) — फिर paper watch: हर महीने 5y+ base ATH breakout list (data/ath_base_watch.md robot script)

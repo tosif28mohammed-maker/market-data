@@ -33,8 +33,8 @@ TR = np.maximum(H - L, np.maximum((H - C.shift()).abs(), (L - C.shift()).abs()))
 hl2 = (H + L) / 2; ub = (hl2 + 3 * ATR10).values; lb = (hl2 - 3 * ATR10).values; cv = C.values
 ub = np.array(ub, dtype=float); lb = np.array(lb, dtype=float); cv = np.array(cv, dtype=float); fub, flb = ub.copy(), lb.copy(); dirn = np.ones_like(cv)
 for i in range(1, N):
-    fub[i] = np.where((ub[i] < fub[i-1]) | (cv[i-1] > fub[i-1]), ub[i], fub[i-1])
-    flb[i] = np.where((lb[i] > flb[i-1]) | (cv[i-1] < flb[i-1]), lb[i], flb[i-1])
+    fub[i] = np.where(np.isnan(fub[i-1]) | (ub[i] < fub[i-1]) | (cv[i-1] > fub[i-1]), ub[i], fub[i-1])
+    flb[i] = np.where(np.isnan(flb[i-1]) | (lb[i] > flb[i-1]) | (cv[i-1] < flb[i-1]), lb[i], flb[i-1])
     dirn[i] = np.where(cv[i] > fub[i-1], 1, np.where(cv[i] < flb[i-1], -1, dirn[i-1]))
 DIR = pd.DataFrame(dirn, index=dates, columns=C.columns).where(C.notna())
 On, Hn, Ln, Cn = O.values, H.values, L.values, C.values
