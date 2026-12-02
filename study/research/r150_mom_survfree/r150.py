@@ -7,7 +7,7 @@ F = pd.concat([pd.read_csv(f) for f in sorted(glob.glob('/home/claude/nh/fo/*.cs
 F = F[~F.symbol.isin(['NIFTY', 'BANKNIFTY', 'FINNIFTY', 'MIDCPNIFTY', 'NIFTYNXT50', 'NIFTYIT', 'NIFTYINFRA', 'NIFTYPSE', 'NIFTYMID50', 'NIFTYCPSE', 'CNXIT', 'CNXINFRA', 'CNXPSE', 'BANKEX', 'SENSEX'])]
 PX = F.pivot_table(index='date', columns='symbol', values='fut_close', aggfunc='last').sort_index()
 r = PX.pct_change(fill_method=None)
-r = r.where(r.abs() <= 0.25, 0.0)
+r = r.where((r.abs() <= 0.25) | r.isna(), 0.0)  # keep NaN for absent symbols (fix 2 Dec 23:40)
 idx = (1 + r.fillna(0)).cumprod().where(PX.notna())
 present = PX.notna()
 surv = set(os.path.basename(f)[:-7] for d in ('u1000', 'u2000') for f in glob.glob(f'/home/claude/u500/{d}/daily/*.csv.gz'))

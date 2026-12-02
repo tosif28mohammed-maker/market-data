@@ -307,3 +307,4 @@ Updated: 2026-12-02 23:35
 - [ ] r129 आगे (कम priority): m5 पर 9:20 entry + stop रूप; Dec-Feb live सौदों पर OVN rank फिर देखना
 - [ ] r144 forward: 31 Mar 2027 को top-500 में 12m losers decile सूची → April 2027 excess (FY tax-loss वापसी)
 - [ ] (r151 सबक) पुराने 'गिरे हुए ख़रीदो' analysis नतीजों (i162 बेकार किया; r070 hi-yield bear, r072, i108 dividend) पर survivorship haircut ~4pp/साल लगाकर दोबारा देखना
+- [ ] i28 forward: 6 Nov 2026 F&O breadth thrust (T95) → Nifty 20d / 60d (r158)

@@ -5,7 +5,7 @@ import glob, os, numpy as np, pandas as pd
 F = pd.concat([pd.read_csv(f) for f in sorted(glob.glob('/home/claude/nh/fo/*.csv.gz'))]); F['date'] = pd.to_datetime(F.date)
 PX = F.pivot_table(index='date', columns='symbol', values='fut_close', aggfunc='last').sort_index()
 PX = PX.drop(columns=[c for c in PX.columns if 'NIFTY' in c or c in ('BANKEX', 'SENSEX')], errors='ignore')
-r = PX.pct_change(fill_method=None); r = r.where(r.abs() <= 0.25, 0.0)
+r = PX.pct_change(fill_method=None); r = r.where((r.abs() <= 0.25) | r.isna(), 0.0)  # keep NaN for absent symbols (fix 2 Dec 23:40)
 idx = (1 + r.fillna(0)).cumprod().where(PX.notna())
 hi3 = idx.rolling(756, min_periods=500).max()
 surv = set(os.path.basename(f)[:-7] for d in ('u1000', 'u2000') for f in glob.glob(f'/home/claude/u500/{d}/daily/*.csv.gz'))
