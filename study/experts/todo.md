@@ -310,3 +310,4 @@ Updated: 2026-12-02 23:35
 - [ ] i28 forward: 6 Nov 2026 F&O breadth thrust (T95) → Nifty 20d / 60d (r158)
 - [ ] scripts/fo_breadth.py (r158/r159) को nse_hist fo अपडेट वाले robot workflow के बाद रोज़ चलाना → data/fo_breadth.md (daily_strategy में चेतावनी flag)
 - [ ] nse_hist branch fo/ का आख़िरी दिन 2026-11-06 (deliv भी जाँचना) — fetch_nse_hist robot रुका? (NSE नियम: पुरानी script चलती रहे जब तक replacement नहीं) — workflow देखना; fo_breadth.md इसी से पुराना
+- [x] (2 Dec रात run 2) r162 AS-03 बेकार; r163 test_queue 5 daily नियम (AI-214DA4/A5D87E/2692AA/A2A411/BA4D88) बेकार
