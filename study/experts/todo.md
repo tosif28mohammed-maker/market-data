@@ -304,3 +304,4 @@ Updated: 2026-12-02 23:00
 - [x] r129 P15 #1 52wH 6m (बेकार) + #3 overnight-momentum (tug of war सच; GAPFADE filter analysis)
 - [x] r129d: paper INTRA_GAPFADE 346 सौदे OVN tercile से — low +0.50 / mid +0.58 / high +0.65, live में उल्टा → paper नहीं बदला
 - [ ] r129 आगे (कम priority): m5 पर 9:20 entry + stop रूप; Dec-Feb live सौदों पर OVN rank फिर देखना
+- [ ] r144 forward: 31 Mar 2027 को top-500 में 12m losers decile सूची → April 2027 excess (FY tax-loss वापसी)
