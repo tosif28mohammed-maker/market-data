@@ -16,7 +16,7 @@ thin = b.sum(axis=1) / b.notna().sum(axis=1).replace(0, np.nan) * 100
 nf = pd.read_csv(f'{R}/data/NIFTY.csv', parse_dates=['date']).set_index('date').close
 near = nf.iloc[-1] >= 0.97 * nf.iloc[-250:].max()
 d = PX.index[-1]
-L = [f'# F&O breadth watch — data {d.date()} (Nifty {nf.index[-1].date()})', '',
+L = [f'# F&O breadth watch — data {d.date()} (Nifty {nf.index[-1].date()})', '', (f'**ध्यान: F&O data पुराना ({(nf.index[-1]-d).days} दिन) — share उस दिन के, Nifty-पास आज का.**' if (nf.index[-1]-d).days > 3 else ''), '',
      f'- Thrust share (10 दिन में +7% वाले F&O शेयर): **{thrust.iloc[-1]:.1f}%** (T95 ≈44%, T90 ≈33%) — पिछले 10 दिन max {thrust.iloc[-10:].max():.1f}%. इतिहास (r158): T95 पार होने के बाद Nifty 20d +2.05 बनाम आम +0.84.',
      f'- Thin-breadth share (250d high से 15%+ नीचे): **{thin.dropna().iloc[-1]:.1f}%**; Nifty 52wH के 3% भीतर: **{"हाँ" if near else "नहीं"}**. इतिहास (r159): high-पास + ≥50% → Nifty 60d −2.0 (36% ऊपर) बनाम अच्छी breadth +2.75.',
      f'- चेतावनी flag: {"पतली तेज़ी — सावधान" if (near and thin.dropna().iloc[-1] >= 50) else "नहीं"}', '', 'research-only, सलाह नहीं.']

@@ -309,3 +309,4 @@ Updated: 2026-12-02 23:35
 - [ ] (r151 सबक) पुराने 'गिरे हुए ख़रीदो' analysis नतीजों (i162 बेकार किया; r070 hi-yield bear, r072, i108 dividend) पर survivorship haircut ~4pp/साल लगाकर दोबारा देखना
 - [ ] i28 forward: 6 Nov 2026 F&O breadth thrust (T95) → Nifty 20d / 60d (r158)
 - [ ] scripts/fo_breadth.py (r158/r159) को nse_hist fo अपडेट वाले robot workflow के बाद रोज़ चलाना → data/fo_breadth.md (daily_strategy में चेतावनी flag)
+- [ ] nse_hist branch fo/ का आख़िरी दिन 2026-11-06 (deliv भी जाँचना) — fetch_nse_hist robot रुका? (NSE नियम: पुरानी script चलती रहे जब तक replacement नहीं) — workflow देखना; fo_breadth.md इसी से पुराना
