@@ -240,7 +240,7 @@ Updated: 2026-12-02 23:35
 - [x] gemini_reader: MAX_TRANSCRIPTS 8->30; scripts under 1500 chars skipped; when Gemini quota runs out, Groq fallback; new rules_ai columns kind (numerical/logical), group (long_term/buy_sell/multibagger/fno/intraday/futures/gold/macro), verified
 - [ ] Office PC: Tosif to download the zip + run the bat (token paste). Then check transcripts growing on GitHub
 - [ ] Text sources (C's second half): RSS/article reader -> the same rules_ai (ET Markets, Mint, BS, Reuters, Moneycontrol news RSS) - next
-- [ ] Knowledge Bank view: rules_ai -> study/knowledge/bank_<group>.md (one file per group, duplicates merged) - after enough rows
+- [x] Knowledge Bank view (2 Dec रात): scripts/knowledge_bank.py → study/knowledge/README.md + bank_<group>.md (621 नियम, test status/नतीजा सहित). [ ] ai_manager robot में हर हफ़्ते चलाना
 - [ ] Watch whether YouTube blocks the office IP (errors_log / no new transcripts) -> reduce MAX_PER_RUN
 - [ ] PC transcripts: 29 Nov — no device_bash + work folder connected nahi (connectedFolders khaali). Tosif: scheduled task mein yt_transcripts folder dobara connect karein, ya hath se `py pc_transcripts.py 30` chala ke laptop robot se push karein.
 
