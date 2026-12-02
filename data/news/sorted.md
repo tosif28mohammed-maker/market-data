@@ -1,44 +1,44 @@
-# छँटी हुई खबरें — 2026-12-01 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
+# छँटी हुई खबरें — 2026-12-03 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
 
-कुल headlines 1154, छँटी 941, काम की (ताकत ≥3, fact, एक कहानी एक बार) 361, अफ़वाह/राय/clickbait 146
+कुल headlines 1185, छँटी 672, काम की (ताकत ≥3, fact, एक कहानी एक बार) 270, अफ़वाह/राय/clickbait 115
 
-- [5/negative] overall: Sensex falls 789 points, Nifty slips below 25,900 as investors book profits - Free Press Kashmir
-- [5/positive] ICICIBANK: Market wrap, Nov 30: NIFTY50 crosses 26,100, SENSEX jumps 1,681 pts; ICICI Bank top gainer - Upstox
-- [5/positive] economy: India’s GDP expands 7.9% in Q2, defies global headwinds | India News - Hindustan Times
-- [5/negative] Copper: Copper Posts Biggest Monthly Drop Since 2011 as Stronger Dollar Adds Pressure - TradingView
-- [5/negative] Copper: Copper Heads for Worst Monthly Performance Since 2011 - Bloomberg.com
-- [5/negative] Copper: November Commodities Slump: Global Oil Prices Halt Five-Week Rally, LME Copper Posts Worst Month in Nearly 15 Years - BigGo Finance
-- [5/positive] LT: L&T secures orders from GRSE to build two next-generation corvettes for Indian Navy - Fortune India
-- [5/positive] Index: Sensex Surges 1,682 Points, Nifty Reclaims 26,000 as Bulls Stage Strong Recovery - The Indian Awaaz
-- [5/positive] Technology/Infrastructure: PM Modi welcomes AirTrunk’s Rs 3 lakh crore investment plan in India’s digital infrastructure - DD News
-- [5/positive] Finance: Stock markets trade marginally higher after US Fed rate hike; NSE IPO in focus - DD News
-- [5/negative] Finance: Fed Rate Hike Expected December 9 As Inflation Stays High - Forbes
-- [4/negative] auto: Sensex Today Tanks 538 Points | Nifty Below 26,000 | Nifty Auto Index Down 1.96% - Equitymaster
-- [4/negative] overall: Sensex settles 550 pts lower, Nifty ends below 25,900: Profit booking among key factors behind market... - Moneycontrol.com
-- [4/positive] HAL: HAL, Paras Defence, Dynamatic: Defence stocks rally more than 7% on Nov 30; NIFTY India Defence up 9% this month - Upstox
-- [4/positive] Macro: India's GDP growth beats forecasts as consumers keep spending - Reuters
-- [4/mixed] Macro: India’s economy expands 7.9%, making room for a central bank rate hike - CNBC
-- [4/mixed] Macro: Crisil lifts India's FY27 GDP growth forecast to 7.3%; warns of inflation, weather headwinds - The Economic Times
-- [4/mixed] Macro: India’s GDP grows 7.9 percent in Q2 as inflation risks build - Forbes India
-- [4/positive] Macro: India GDP Growth at 7.9% in Q2 FY27: Manufacturing and Investment Drive Economic Expansion - India Infoline
-- [4/mixed] Macro: India growth seen near 8% again, but inflation may force RBI to raise rates - India Today
-- [4/mixed] Macro: India Economy Powers Ahead as RBI Prepares to Raise Rates - Bloomberg.com
-- [4/mixed] Macro: India's strong GDP growth shifts focus to RBI's December rate decision - Business Standard
-- [4/positive] Macro: 'Momentous 7.9% GDP growth': PM Modi hails India's Q2 results, calls it 'global bright spot' - The Times of India
-- [4/positive] HINDALCO: Hindalco outlines $11 billion expansion plan - Aluminium International Today
-- [4/positive] Macro: India GDP Growth Hits 7.9% in July-September Quarter as Investment and Industrial Activity Remain Strong - Kotak Neo
-- [4/positive] ABBOTINDIA: Abbott India Limited revenue growth rebounds to 11% in Q2 FY27 - Multibagg AI
-- [4/positive] economy: India's Q2 GDP Growth Beats Estimates At 7.9% Despite Weak Monsoon. Factories Fire Up As Farms Slump - NDTV Profit
-- [4/positive] TRIDENT: India-US trade deal likely soon, significant growth potential for Indian exporters in US market: Trident Group Founder and Rajya Sabha MP Rajinder Gupta - The T
-- [4/negative] : US Tariff Threat Tests India’s $1 Tn Export Ambition, Seven Sectors Face Scrutiny - BW Businessworld
-- [4/negative] INFY,SBIN,TCS,HCLTECH,TECHM: लाल निशान में खुला शेयर बाजार- इन्फोसिस, एसबीआई, टीसीएस, एचसीएल टेक, टेक महिंद्रा के शेयरों में बड़ी गिरावट - India TV Hindi
-- [4/positive] Copper: Copper Holds Above $12,000 a Tonne as Supply Tightness and China Demand Drive the LME Story - kalkine.ca
-- [4/positive] Copper: Copper rallies as Beijing moves to restore investor confidence - Proactive Investors Australia
-- [4/negative] Gold: Gold price forecast 2026-2027: Fed rate hikes threaten recovery - Beinsure
-- [4/positive] Gold: Gold prices to recover 30% YoY to around ₹425,891 per 28 grams by Q4 2027, says JPMorgan strategist — Here's why - Livemint
-- [4/positive] Gold: International Gold Prices Rebound Over $270 in Several Sessions; Experts Say Technical Recovery, Not Trend Reversal - BigGo Finance
-- [4/positive] Gold: Why Gold Prices Skyrocketed: Uncovering the Key Reasons Behind the Recent Surge - eu.36kr.com
-- [4/negative] Commodities: Gold price forecast: Why this strategist sold gold above $5,000 and expects prices to fall to $3,150 after a rebound - Livemint
-- [4/positive] HAL: HAL Stock Price Hits Fresh 52-Week High of ₹5,430.50 Amid Defence Order Prospects and Manufacturing Expansion - Kotak Neo
-- [4/positive] LT: Larsen & Toubro Bags Mega Indian Navy Corvette Deal: Can Defence Orders Boost Long-Term Margins? - Dalal Street Investment Journal
-- [4/positive] Defence: 2 defence stocks post 45%+ Q2 growth; one bags Rs 1,543 cr torpedo order - FlipItMoney
+- [5/negative] ALKEM: Alkem flags ₹15.8 crore fraud by former CISO over rigging procurement process - ETPharma
+- [5/negative] Finance: Fed to raise interest rates this month and again early next year - Reuters
+- [5/negative] Finance: Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos
+- [5/negative] Finance: Citi Expects Back-To-Back Fed Rate Hikes, Warns Higher Borrowing Costs Could Slow AI Spending - TradingView
+- [5/negative] Finance: Two central bank rate hikes expected - Taipei Times
+- [5/positive] BEML: BEML Bags Rs. 3.2 bn Order from Coal India for 190 t Electric Dump Trucks - Construction World
+- [5/positive] COALINDIA: Coal India Reports 120% Premium in November Coal E-Auctions; Shares Rise 1.54% - HDFC Sky
+- [5/positive] LT: Larsen & Toubro Wins ₹10,000-15,000 Crore Corvette Orders - Multibagg AI
+- [5/positive] LT: Larsen & Toubro Limited (NSE:LT) Secures Mega Orders for Two Naval Corvettes - Kalkine India
+- [4/negative] overall: Stock Markets Today: Sensex Down Over 1,000 points; Nifty Too Plunged - Rediff.com
+- [4/negative] overall: Sensex plunges 1,200 points intraday, Nifty below 25,550: 5 reasons - Business Standard
+- [4/positive] TIPCO: Tipco Engineering H1 FY27: PAT Up 92%, Two Family Firms Folded In, and a ‘6x Current Earnings’ That Waits on FY27 - Howl.Link
+- [4/positive] INDHOTEL: Indian Hotels raises FY27 revenue growth guidance after strong Q2 results - Business Standard
+- [4/positive] IHCL: IHCL Reports Q2 FY2027 Financial Results - https://safariindia.com/
+- [4/positive] Currency: Indian Rupee rally against US Dollar sets a fresh eight-month high - www.tmgm.com
+- [4/positive] Currency: Rupee Hits Strongest Since March As Record Inflows And Corporate Dollar Sales Help - Investing.com India
+- [4/positive] Currency: Rupee Starts December With Gains After Best Month in Eight Years INR/USD - Bloomberg.com
+- [4/positive] Currency: Indian Rupee: RBI tightening offers support against US Dollar - Commerzbank - FXStreet
+- [4/positive] Steel: Union Budget 2027: Steelmakers seek levy relief, freight reforms to bridge 8-12% cost gap - Moneycontrol.com
+- [4/positive] Tax,Manufacturing: Budget 2027: FICCI seeks LTCG tax relief, ₹100 lakh crore manufacturing credit push - CNBC TV18
+- [4/positive] FDI: Cabinet approves changes in FDI rules for investments from countries sharing land border with India - DD News
+- [4/negative] Crypto,Regulation: India to track crypto transactions more closely: New reporting rules put offshore exchanges in focus - WION
+- [4/negative] shares: Stock Market Crash:शेयर बाजार खुलते ही धड़ाम, सेंसेक्स 900 अंक टूटा; निवेशकों के ₹4 लाख करोड़ स्वाहा - swadesh news
+- [4/negative] shares: ₹6 लाख करोड़ स्वाहा, Sensex के सिर्फ 4 शेयर ग्रीन, Nifty टूटकर 25670 पर बंद - Moneycontrol Hindi
+- [4/negative] shares: बाजार की शुरुआत गिरावट के साथ, Sensex 300 से ज्यादा अंक टूटा, Nifty 25900 के आसपास; दबाव में Bank Nifty - ETV Bharat
+- [4/negative] shares: Share Market Opening Bell: बड़ी गिरावट के साथ खुला शेयर बाजार, सेंसेक्स 728 अंक टूटा, निफ्टी 25710 के नीचे - दैनिक भास्कर हिन्दी
+- [4/negative] copper: Copper Posts Biggest Monthly Drop Since 2011 as Stronger Dollar Adds Pressure - TradingView
+- [4/positive] Tata group: Tata group stocks rally as Tata Sons board gives nod to listing plan - Business Standard
+- [4/negative] commodities: November Commodities Slump: Global Oil Prices Halt Five-Week Rally, LME Copper Posts Worst Month in Nearly 15 Years - BigGo Finance
+- [4/negative] LT: L&T wins mega orders worth up to ₹15,000 crore from GRSE; shares trade lower - Upstox
+- [4/positive] MTAR: MTAR Tech Shares Hit 20% Upper Circuit on SpaceX-Bloom Deal - Univest
+- [4/positive] LT: L&T bags Rs 10,000-15,000 crore order from GRSE for two next-generation corvettes for Navy - The Financial Express
+- [4/positive] LT: L&T wins mega GRSE orders for two Navy corvettes; Bernstein sees 13% upside - Business Today
+- [4/positive] NELCAST: NELCAST. Share Price Today Up 9% - Equitymaster
+- [4/positive] Automobile: JSW MG Motor India Records Highest-Ever Monthly Sales of 8,708 Units in November 2026; Up 51% YoY - Autopunditz
+- [4/positive] TVSMOTOR,BJAJ: Electric Two-Wheeler Sales November 2026 – Sales Surge 79% YoY; TVS Leads, Bajaj Closes the Gap - Autopunditz
+- [4/negative] Renewable Energy: Indian Green Energy Stocks Trade Lower as Sensex Drops 1%, Sectoral Selling Pressure Intensifies (02 December 2026) - SolarQuarter
+- [4/mixed] Power: India’s Coal Power Jumps 11.2% Despite 39% Solar Surge: Power Stocks in Focus - NiftyTrader
+- [4/positive] Renewable Energy: Gujarat Alkalies Signs Agreement for 65 MW Wind and 73.92 MWp Solar Hybrid Renewable Energy Project in Gujarat - Spherical Insights
+- [4/positive] Renewable Energy: A.P. Moller Capital Launches 5 GW India Renewable Platform, Closes First 300 MW Solar Project - Saur Energy
