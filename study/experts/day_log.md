@@ -346,3 +346,10 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
   - AI-B7BE50 50EMA pullback bounce: 60d +0.52 बनाम extended uptrend placebo +1.90; target hit 48.0% बनाम uptrend random 47.1% → बेकार (trend ही काम करता है, bounce entry कुछ नहीं जोड़ती). AI-0DD284 (सिर्फ़ 50EMA के ऊपर ख़रीदो) = filter, edge नहीं.
   - AI-57E509 डर (VIX 1y 90th pct या breadth<15%) के बाद volume-spike +3% शेयर: 20/60/120d excess −0.48/−0.53/−0.48 बनाम बिना-डर वाले spike +0.04/+0.41/+1.30 → बेकार.
 - Source rating: 7ASY4PtZUTQ/7sZwr9waTGY वाले चैनल → 1 (आम indicator नियम, बेकार).
+
+## 2026-12-02 06:11 (silent run)
+- Robot: collector का 00:40 UTC cron नहीं चला (GitHub देरी, आख़िरी 16:36 UTC 1 Dec) → workflow_dispatch से चलाया. queue 'new' 0, नए transcripts नहीं → test_queue से price-data वाले नियम.
+- Test r123 AI-5BFF5D (Groww KE1YPxoCiwg; 5y+ base के बाद पहला monthly ATH close, 2003-26): n320, 250d excess +16.6 बनाम fresh-ATH +0.5; 2R (stop = breakout माह low, median risk 25%) hit 54%, avg +20.8; हर दौर + (Nov23+ +4.3). पर पिछले 24 माह signals (n15) x60 −4.6, stop चौड़ा, survivorship → **अभी analysis में**. AI-13F158 (weekly नाकाम-कोशिश के बाद ATH) +3.5 बनाम no-fail +10.5 → बेकार.
+- Test r124 AI-170144/AI-7C69F9 (855 IPO 2010+): 68% IPO पहले साल 30% गिरते, पर 30% गिरावट पर ख़रीद 250d excess −8.9 (बड़े IPO −19.2) बनाम day-1 +11.7 (बड़े +0.4) → बेकार; 20 दिन रुकना भी बेकार.
+- Source rating: Groww YouTube → 3 (एक setup analysis में).
+- Notebook r123, r124 + r01 i185, i186.

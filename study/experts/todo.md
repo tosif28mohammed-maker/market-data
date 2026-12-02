@@ -1,5 +1,5 @@
 # Source study — todo (कुछ भी भूलना नहीं)
-Updated: 2026-12-02 02:20
+Updated: 2026-12-02 06:30
 
 ## Robot (GitHub) — दिया हुआ
 - [x] 22 Nov 22:15 Tosif: **पहले किताबें, YouTube बाद में.** gemini_reader अब: Tosif links → books (हर run 8 हिस्से तक) → YouTube queue सिर्फ़ सारी किताबें ख़त्म होने के बाद. World scan reader के बाद.
@@ -290,3 +290,7 @@ Updated: 2026-12-02 02:20
 
 - [ ] (2 Dec 02:11) collector 1 Dec 16:36 UTC के बाद नहीं चला — 06:11 run में जाँचना; न चला हो तो workflow_dispatch से चलाना
 - [ ] test_queue अगले: AI-71C658 (23EMA + flat Supertrend base, mid/small), Heikin Ashi 50EMA, 21EMA pullback, HA+Stochastic
+
+## 2 Dec 06:11
+- [ ] r123 AI-5BFF5D आगे: survivorship-free (delisted शेयर, niftyindices/AMFI universe आने पर) + संकरा stop (base low / 2×ATR) — फिर paper watch: हर महीने 5y+ base ATH breakout list (data/ath_base_watch.md robot script)
+- [ ] collector cron में GitHub देरी (00:40 UTC वाला 6+ घंटे नहीं चला) — हर run status देखो, ज़रूरत हो तो dispatch
