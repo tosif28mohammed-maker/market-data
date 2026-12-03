@@ -332,3 +332,6 @@ Updated: 2026-12-02 23:35
 - [ ] data/deals/tickertape_deals_2023_2026.csv (3,757 rows; 331 duplicate — dedupe pehle) + insider 8 holdings. Test: bade promoter/director sell ke baad 20/60 din return vs normal (event study).
 - [ ] P25 andaza seekh: KARUR peak 17-Nov se theek pehle 11-17 Nov me director B Ramesh Babu 30k + promoter group (Jeevarekha 30k, Usha, Mani, Nageswari) cluster selling = early signal tha. Niyam test: '5 din me 3+ insider sell' -> agle 20 din.
 - [ ] AJANTPHARM: promoter Ravi Agrawal Trust 9-Jun-2026 34.5 lakh share (~Rs1,024 cr) beche + ab pledge top-up. GCSL: promoter group Talent Investment Jan-2026 ~5.6 lakh beche.
+- [ ] (3 Dec, r165) forward 2026-12-02-it-decouple: ~31 Dec को IT EW vs Nifty (2 Dec close से 20 दिन) भरना
+- [ ] (3 Dec) i208 gold-loan NBFC: तिमाही credit cost/auction data (Muthoot/Manappuram results) — robot fetcher?
+- [ ] (3 Dec) chain naval-shipbuilding: NGC weapons/sensor fit (BEL हिस्सा), warship steel, propulsion supplier पक्का करना
