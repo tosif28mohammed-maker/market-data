@@ -312,3 +312,9 @@ Updated: 2026-12-02 23:35
 - [ ] nse_hist branch fo/ का आख़िरी दिन 2026-11-06 (deliv भी जाँचना) — fetch_nse_hist robot रुका? (NSE नियम: पुरानी script चलती रहे जब तक replacement नहीं) — workflow देखना; fo_breadth.md इसी से पुराना
 - [x] (2 Dec रात run 2) r162 AS-03 बेकार; r163 test_queue 5 daily नियम (AI-214DA4/A5D87E/2692AA/A2A411/BA4D88) बेकार
 - 2026-12-03: 8 packet (29 Nov 01-07, 30 Nov 01) ke DO alag jawab aaye (_answer.md + _answer_v2.md) — dost-Claude ke do independent run; niyam nikalte waqt dono milao (dono me ho = zyada bharosa).
+
+## 3 Dec 2026 (dost P19/P20 se)
+- [ ] P19: WCS lists (WCS 20-30) se test — list me aane ke baad agle 5 saal ka return vs Nifty (survivor bias ulta: Vakrangee, Brightcom, Indiabulls Ventures shamil). P/E khud banao: EPS (Appendix A) / 31-Mar close.
+- [ ] P19 baaki: 37 Nifty50 + Next50 ka ROE/PE data (Tickertape 10 saal) — robot/dost se aage.
+- [ ] P20 GCSL: standalone fee income Q2FY27 -64%, SEBI ki 4 karrwai (aakhri 27-Oct-2026 Rs8 lakh), FY26 OCI 68cr vs PAT 13cr; SEBI 14-Oct-2026 SME consultation (market making/underwriting hatana). Watch: BSE SME IPO index <95,000, mahine me <10 IPO 2 mahine, naya SEBI order. GTT 790 rakho; Tosif ko bataya.
+- [ ] rules_all.csv (sab packet ke niyam) se top testable niyam robot backtest queue me: 9:30 Rs180 ITM, 9:30 gap OTM sell, RSI 52/32 quarterly, ORB+discount open, EBITDA+70% 13-qtr high, BankNifty Rs100 BTST.
