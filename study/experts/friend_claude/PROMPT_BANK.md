@@ -20,6 +20,8 @@ Har run (research / source-study): jo kaam Claude usage bachaane ke liye bahar h
 - P14 2027 THEMES: 8-10 themes (defence, T&D, renewables/storage, data centre, railways, capital markets, EMS, CDMO, hospitals, housing, shipbuilding...), value chain layers, 2-4 NSE companies per layer (theme revenue %, order book/revenue, PE vs 5y, liquidity, flags), priced-in vs under-noticed, monthly lead signals, failed-theme lessons.
 - P15 RESULTS SEASON Q3 FY27: India PEAD evidence, pre-result run-up, beat/miss, guidance, result-day gap continuation/fade, timing; result dates (heavyweights + holdings AJANTPHARM, GCSL, KARURVYSYA, MAHABANK, NAVINFLUOR, SANSERA, SHYAMMETL, WELCORP; HERO, MCX); 6-10 codeable rules; holders ke risk niyam (high PE >60x).
 
+- DIYE 3 Dec 16:30: 03Dec_P19 (WCS30 PE/ROE itihaas), 03Dec_P20 (SME IPO cycle/GCSL) + packets 12-03_03..09 (zip Dost_baaki_sab_3Dec.zip). Pledge (29N-P2) aur Kuwait gold (29N-P3) pehle hi DONE.
+
 ## AGLE IDEAS (abhi Tosif ko nahi diye; jab maange tab poora prompt banao)
 - WCS30 baaki tests ke liye itihaas ka PE/ROE data agar robot na la sake: dost-Claude se top-500 ke saalana PE/ROE table (sirf jahan source saaf).
 - Promoter pledge/selling ka itihaas me asar (AJANTPHARM, WELCORP jaisi holdings ke liye): India studies + case list.

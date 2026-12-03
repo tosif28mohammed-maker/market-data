@@ -1,0 +1,18 @@
+===== Prompt 03Dec_P19 — Indian top-500 yearly PE / ROE history =====
+CHAT RULE: Do NOT write the answer in the chat. Create ONE downloadable file named 03Dec_P19_answer.md (plus 03Dec_P19_data.csv). In chat write only: "File ready".
+Turn web search ON.
+
+ROLE: careful financial-data researcher for an Indian retail investor. Quality over speed. Never invent a number.
+GOAL: We are testing "Wealth Creation Study" style rules (Motilal Oswal WCS: high ROE + reasonable PE -> future wealth creators). Our robot has prices but NOT history of yearly PE and ROE. Build as much of this history as you can from clean public sources.
+
+TASK
+1. For the largest Indian listed companies (aim: Nifty 50 + Nifty Next 50 first, then as many of Nifty 500 as possible), for each financial year FY2010 to FY2026: year-end (31 Mar) P/E, ROE %, ROCE %, debt/equity, sales growth %, PAT growth %, market cap (Rs cr).
+2. Use only sources where the number is shown clearly (company annual reports, screener.in/tickertape/moneycontrol public pages, NSE/BSE, Motilal WCS reports, AMFI). Write the source for each row.
+3. If a value is not found write blank — NEVER estimate.
+4. Separately list: every Motilal Oswal Wealth Creation Study (WCS 12 to 30) top-10 "fastest / biggest / most consistent" lists with year, company, period CAGR (these let us check whether the list predicted the next 5 years).
+5. Think from all sides: survivorship bias (include companies that later fell out of Nifty 500 / delisted where possible), standalone vs consolidated (say which).
+
+OUTPUT (inside the files)
+- 03Dec_P19_data.csv columns exactly: symbol,company,fy,pe,roe,roce,de,sales_g,pat_g,mcap_cr,basis(standalone/consolidated),source
+- In the .md: 03Dec_P19_wcs_lists table (wcs_no,year,list_type,rank,company,period,cagr,source); a short note of gaps and doubtful figures labelled CONFIRMED / REPORTED / UNSURE.
+- No buy/sell advice. Do not ask what to do — start now.
