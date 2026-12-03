@@ -4,21 +4,20 @@
 - 🟢 **महीने के पहले 3 कारोबारी दिन** — Up झुकाव (f20/f37)
 - 🟢 हेमंत ऋतु (15 Nov-14 Jan) — मज़बूत मौसम (सब शेयर +0.2%/दिन, हर दौर, f79)
 - अगली monthly expiry: Tue 29 Dec → अगला दिन Wed 30 Dec (Up दिन). छुट्टियाँ: 25 Dec
-- Nifty 25,624: 200 DMA 24,006 से +6.7% (ऊपर — पूरा size); 10 दिन +0.9%; 52w high से -2.7%; 10-महीने SMA ऊपर (ETF रखो)
-- VIX 16.0 → Nifty अगले 20 दिन ±5% में रहने का मौका ~80% (f29); असल हलचल VIX से कम ~79% बार (f30)
+- Nifty 25,648: 200 DMA 24,005 से +6.8% (ऊपर — पूरा size); 10 दिन +1.7%; 52w high से -2.6%; 10-महीने SMA ऊपर (ETF रखो)
+- VIX 15.3 → Nifty अगले 20 दिन ±5% में रहने का मौका ~88% (f29); असल हलचल VIX से कम ~79% बार (f30)
 - 🟢 Sensex 18-महीने ROC -0% (−10..+10 = लंबी खरीद का अच्छा zone: इतिहास में अगले 12 महीने औसत +20%, 89% बार ऊपर, f84) → core/ETF किश्तें जारी
-- Breadth (गहरे dip वाले शेयर) 2.4%; पिछले 5: 6%, 5%, 3%, 3%, 2%
+- Breadth (गहरे dip वाले शेयर) 3.3%; पिछले 5: 3%, 3%, 2%, 2%, 3%
 
 ## Khareed ke kaaran
-### CHENNPETRO — score 5, signal: uptrend में 2-3 दिन गिरावट, RSI2 2 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); daily 20 DMA से -10%
+### TMB — score 6, signal: uptrend में 2-3 दिन गिरावट, RSI2 2 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); steady riser (f48); 52w +63% (f43/f58)
 - **Plan**: dip: आधा entry पर, आधा 3% नीचे; बेच MA पर; 20 दिन
-- 200 DMA 1,210.1 se +5.2% (200 DMA khud chadh rahi)
-- 20 DMA se -9.9% (tez giravat — dip zone, f41)
-- 52w high se -24.1%, 1 saal +39%
-- 3 mahine ki taakat (RS): 100 mein 55 (100 = sabse mazboot)
-- aaj volume 20 din ke ausat ka 0.4x
-- kaam: Oil & Gas Refining & Marketing
-- bikri 1 saal +7%, munafa 1 saal +1349%, ROE 32%, karz/equity 0.18, PE 4, quality 8/9
+- 200 DMA 774.1 se +6.8% (200 DMA khud chadh rahi)
+- 20 DMA se -3.3%
+- 52w high se -13.4%, 1 saal +63%
+- 3 mahine ki taakat (RS): 100 mein 51 (100 = sabse mazboot)
+- kaam: Banks - Regional
+- bikri 1 saal +8%, munafa 1 saal +13%, pichhli timahi munafa +48%, ROE 14%, karz/equity 0.07, PE 9, quality 7/9
 - aaj ki khabron mein naam nahi (koi bada jhatka nahi dikha)
 
 ### SSWL — score 4, signal: 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); daily 20 DMA से -15%; 52w +130% (f43/f58); ⚠️ 5 दिन में volume 2x के साथ -5%+ गिरा = खबर वाली गिरावट, खबर जाँचो (f41)
@@ -42,30 +41,30 @@
 - ⚠️ karz zyada
 - aaj ki khabron mein naam nahi (koi bada jhatka nahi dikha)
 
-### LAURUSLABS — score 3, signal: सबसे मज़बूत RS + 52w high पास (f62); steady riser (f48); 52w +156% (f43/f58)
-- **Plan**: तेज़ी: 3:00-3:25 PM LTP के पास LIMIT; कोई fixed target नहीं, 20 दिन review (अच्छे 60 दिन)
-- 200 DMA 1,594.8 se +60.8% (200 DMA khud chadh rahi)
-- 20 DMA se +6.7%
-- 52w high se -0.4%, 1 saal +156%
-- 3 mahine ki taakat (RS): 100 mein 97 (100 = sabse mazboot)
-- aaj volume 20 din ke ausat ka 0.4x
-- kaam: Drug Manufacturers - Specialty & Generic
-- bikri 1 saal +22%, munafa 1 saal +148%, pichhli timahi munafa +171%, ROE 18%, karz/equity 0.48, PE 101, quality 9/9
-- ⚠️ bahut mehnga (PE 80+)
+### CEMPRO — score 4, signal: uptrend में 2-3 दिन गिरावट, RSI2 6 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); 52w +64% (f43/f58); ⚠️ industry (Engineering & Construction) sabse kamzor 20% mein — aisi industry ke shares baazaar se ~0.8%/mahina peeche (f73)
+- **Plan**: dip: आधा entry पर, आधा 3% नीचे; बेच MA पर; 20 दिन
+- 200 DMA 1,068.6 se +24.5% (200 DMA khud chadh rahi)
+- 20 DMA se -1.1%
+- 52w high se -19.3%, 1 saal +64%
+- 3 mahine ki taakat (RS): 100 mein 77 (100 = sabse mazboot)
+- aaj volume 20 din ke ausat ka 0.3x
+- kaam: Engineering & Construction
+- bikri 1 saal +9%, munafa 1 saal +60%, pichhli timahi munafa -5%, ROE 28%, karz/equity 0.42, PE 39, quality 9/9
 - aaj ki khabron mein naam nahi (koi bada jhatka nahi dikha)
 
-### TMB — score 3, signal: uptrend में 2-3 दिन गिरावट, RSI2 2 (f52); steady riser (f48); 52w +63% (f43/f58)
+### CHENNPETRO — score 4, signal: uptrend में 2-3 दिन गिरावट, RSI2 2 (f52); 4H अपने MA से बहुत नीचे (f56); daily 20 DMA से -10%
 - **Plan**: dip: आधा entry पर, आधा 3% नीचे; बेच MA पर; 20 दिन
-- 200 DMA 774.1 se +6.8% (200 DMA khud chadh rahi)
-- 20 DMA se -3.3%
-- 52w high se -13.4%, 1 saal +63%
-- 3 mahine ki taakat (RS): 100 mein 51 (100 = sabse mazboot)
-- kaam: Banks - Regional
-- bikri 1 saal +8%, munafa 1 saal +13%, pichhli timahi munafa +48%, ROE 14%, karz/equity 0.07, PE 9, quality 7/9
+- 200 DMA 1,210.1 se +5.2% (200 DMA khud chadh rahi)
+- 20 DMA se -9.9% (tez giravat — dip zone, f41)
+- 52w high se -24.1%, 1 saal +39%
+- 3 mahine ki taakat (RS): 100 mein 55 (100 = sabse mazboot)
+- aaj volume 20 din ke ausat ka 0.4x
+- kaam: Oil & Gas Refining & Marketing
+- bikri 1 saal +7%, munafa 1 saal +1349%, ROE 32%, karz/equity 0.18, PE 4, quality 8/9
 - aaj ki khabron mein naam nahi (koi bada jhatka nahi dikha)
 
 ## Holdings — rakhna ya bechna kyun
-### NAVINFLUOR 1 @8730.62 → 10582.00 (+21.2%) | stop 8414 | target nahi (tezi trade)
+### NAVINFLUOR 1 @8730.62 → 10582.00 (+21.2%) | stop 9500 | target nahi (tezi trade)
 - 200 DMA 7,621.5 se +38.8% (200 DMA khud chadh rahi)
 - 20 DMA se +7.7%
 - 52w high se -1.0%, 1 saal +85%
@@ -75,7 +74,7 @@
 - bikri 1 saal +40%, munafa 1 saal +130%, pichhli timahi munafa +130%, ROE 20%, karz/equity 0.32, PE 59, quality 9/9
 - aaj ki khabron mein naam nahi (koi bada jhatka nahi dikha)
 
-### SHYAMMETL 8 @1252.96 → 1363.50 (+8.8%) | stop 1161 | target nahi (tezi trade)
+### SHYAMMETL 8 @1252.96 → 1363.50 (+8.8%) | stop 1165 | target nahi (tezi trade)
 - 200 DMA 997.0 se +36.8% (200 DMA khud chadh rahi)
 - 20 DMA se +4.5%
 - 52w high se -4.4%, 1 saal +66%
@@ -85,7 +84,7 @@
 - bikri 1 saal +23%, munafa 1 saal +18%, pichhli timahi munafa +88%, ROE 10%, karz/equity 0.09, PE 27, quality 8/9
 - aaj ki khabron mein naam nahi (koi bada jhatka nahi dikha)
 
-### SANSERA 2 @4277.04 → 4975.10 (+16.3%) | stop 4156 | target nahi (tezi trade)
+### SANSERA 2 @4277.04 → 4975.10 (+16.3%) | stop 4400 | target nahi (tezi trade)
 - 200 DMA 3,279.3 se +51.7% (200 DMA khud chadh rahi)
 - 20 DMA se +6.9%
 - 52w high se -0.6%, 1 saal +185%
@@ -94,7 +93,7 @@
 - bikri 1 saal +17%, munafa 1 saal +51%, pichhli timahi munafa +51%, ROE 11%, karz/equity 0.19, PE 77, quality 8/9
 - aaj ki khabron mein naam nahi (koi bada jhatka nahi dikha)
 
-### WELCORP 13 @2182.62 → 2359.50 (+8.1%) | stop 1991 | target 2434.0
+### WELCORP 13 @2182.62 → 2359.50 (+8.1%) | stop 2090 | target 2434.0
 - 200 DMA 1,683.6 se +40.1% (200 DMA khud chadh rahi)
 - 20 DMA se +4.7%
 - 52w high se -18.6%, 1 saal +171%
@@ -103,7 +102,7 @@
 - bikri 1 saal +22%, munafa 1 saal -15%, pichhli timahi munafa +42%, ROE 19%, karz/equity 0.26, PE 26, quality 8/9
 - aaj ki khabron mein naam nahi (koi bada jhatka nahi dikha)
 
-### AJANTPHARM 10 @3321.67 → 3319.10 (-0.1%) | stop 3200 | target 3590.0
+### AJANTPHARM 10 @3321.67 → 3319.10 (-0.1%) | stop 3240 | target 3590.0
 - 200 DMA 3,225.5 se +2.9% (200 DMA khud chadh rahi)
 - 20 DMA se -0.2%
 - 52w high se -12.6%, 1 saal +31%
@@ -113,7 +112,7 @@
 - bikri 1 saal +18%, munafa 1 saal +15%, pichhli timahi munafa +52%, ROE 25%, karz/equity 0.06, PE 33, quality 9/9
 - aaj ki khabron mein naam nahi (koi bada jhatka nahi dikha)
 
-### KARURVYSYA 40 @379.89 → 354.90 (-6.6%) | stop 350 | target 420.0
+### KARURVYSYA 40 @379.89 → 354.90 (-6.6%) | stop 336 | target 420.0
 - 200 DMA 319.0 se +11.3% (200 DMA khud chadh rahi)
 - 20 DMA se -4.4%
 - 52w high se -10.8%, 1 saal +41%
@@ -122,7 +121,7 @@
 - bikri 1 saal +15%, munafa 1 saal +29%, pichhli timahi munafa +51%, ROE 19%, karz/equity 0.19, PE 12, quality 8/9
 - aaj ki khabron mein naam nahi (koi bada jhatka nahi dikha)
 
-### GCSL 40 @828.57 → 861.00 (+3.9%) | stop 757 | target nahi (tezi trade)
+### GCSL 40 @828.57 → 861.00 (+3.9%) | stop 790 | target nahi (tezi trade)
 - 200 DMA 510.4 se +68.7% (200 DMA khud chadh rahi)
 - 20 DMA se +4.6%
 - 52w high se -0.9%, 1 saal +136%
@@ -132,7 +131,7 @@
 - ⚠️ pichhli timahi munafa gira
 - aaj ki khabron mein naam nahi (koi bada jhatka nahi dikha)
 
-### MAHABANK 70 @95.23 → 99.26 (+4.2%) | stop 82 | target 110.0
+### MAHABANK 70 @95.23 → 99.26 (+4.2%) | stop 89 | target 113.0
 - 200 DMA 79.8 se +24.4% (200 DMA khud chadh rahi)
 - 20 DMA se +6.8%
 - 52w high se -2.1%, 1 saal +67%

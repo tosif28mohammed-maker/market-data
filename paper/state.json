@@ -1,5 +1,5 @@
 {
- "last": "2026-12-01",
+ "last": "2026-12-03",
  "open": [
   {
    "id": "T00570",
@@ -13,7 +13,7 @@
    "note": "dist -6.9% (limit -5.5%)",
    "entry_date": "2026-11-17",
    "entry_price": 262.4,
-   "days": 10
+   "days": 12
   },
   {
    "id": "T00599",
@@ -23,12 +23,12 @@
    "qty": 531,
    "signal_date": "2026-11-19",
    "sl": 171.68,
-   "target": 198.82,
+   "target": 197.34,
    "note": "SMA 56: दूरी -6.4% (सीमा -6.1%); 2021-26 जीत 71%; RSI 40; MACD नीचे (मुड़ रहा); BB %B 0.15; 50 SMA नीचे, 200 SMA नीचे; 52w high से -27%; support 185.3 / resistance 208.9, volume 1.1x",
    "entry_date": "2026-11-20",
    "entry_price": 188.05,
-   "days": 6,
-   "mark": -1025.0
+   "days": 8,
+   "mark": -1657.0
   },
   {
    "id": "T00617",
@@ -42,7 +42,7 @@
    "note": "dist -8.7% (limit -4.2%)",
    "entry_date": "2026-11-25",
    "entry_price": 163.17,
-   "days": 5
+   "days": 7
   },
   {
    "id": "T00618",
@@ -56,7 +56,7 @@
    "note": "dist -3.9% (limit -3.4%)",
    "entry_date": "2026-11-25",
    "entry_price": 384.25,
-   "days": 5
+   "days": 7
   },
   {
    "id": "T00634",
@@ -66,48 +66,12 @@
    "qty": 1060,
    "signal_date": "2026-11-26",
    "sl": 84.36,
-   "target": 99.75,
+   "target": 99.7,
    "note": "HMA 19: दूरी -6.4% (सीमा -4.0%); 2021-26 जीत 77%; RSI 60; MACD ऊपर; BB %B 0.67; 50 SMA ऊपर, 200 SMA ऊपर; 52w high से -6%; support 78.1 / resistance 100.7, volume 0.8x",
    "entry_date": "2026-11-27",
    "entry_price": 94.3,
-   "days": 3,
-   "mark": 5745.0
-  },
-  {
-   "id": "T00650",
-   "strategy": "FUT_EXP",
-   "symbol": "NIFTY",
-   "side": "Long",
-   "qty": 65,
-   "entry_date": "2026-12-01",
-   "entry_price": 25893.25,
-   "sl": null,
-   "target": null,
-   "days": 0,
-   "note": "expiry-day close"
-  },
-  {
-   "id": "T00651",
-   "strategy": "OPT_BUY_EXP",
-   "symbol": "NIFTY 25900 CE",
-   "side": "Buy",
-   "qty": 65,
-   "entry_date": "2026-12-01",
-   "entry_price": 236.4,
-   "entry_val": 236.39697893676384,
-   "legs": [
-    [
-     "C",
-     25900,
-     1,
-     "2026-12-08"
-    ]
-   ],
-   "expiry": "2026-12-08",
-   "days": 0,
-   "sl": null,
-   "target": null,
-   "note": "VIX 15.8"
+   "days": 5,
+   "mark": 3572.0
   },
   {
    "id": "T00652",
@@ -133,10 +97,11 @@
     ]
    ],
    "expiry": "2026-12-08",
-   "days": 0,
+   "days": 2,
    "sl": null,
    "target": null,
-   "note": "credit 81.6 pts, VIX 15.8"
+   "note": "credit 81.6 pts, VIX 15.8",
+   "mark": 1925.0
   },
   {
    "id": "T00653",
@@ -174,28 +139,46 @@
     ]
    ],
    "expiry": "2026-12-08",
-   "days": 0,
+   "days": 2,
    "sl": null,
    "target": null,
-   "note": "credit 52.9 pts, VIX 15.8"
-  }
- ],
- "pending": [
+   "note": "credit 52.9 pts, VIX 15.8",
+   "mark": 1127.0
+  },
   {
    "id": "T00654",
    "strategy": "EQ_DIP",
    "symbol": "BAJAJ-AUTO",
    "side": "Buy",
-   "qty": 0,
+   "qty": 9,
    "signal_date": "2026-12-01",
    "sl": 9830.29,
    "target": 10631.72,
-   "note": "dist -3.7% (limit -3.5%)"
+   "note": "dist -3.7% (limit -3.5%)",
+   "entry_date": "2026-12-02",
+   "entry_price": 10213.0,
+   "days": 2
+  },
+  {
+   "id": "T00727",
+   "strategy": "EQ_FOCUS",
+   "symbol": "HUBTOWN",
+   "side": "Buy",
+   "qty": 416,
+   "signal_date": "2026-12-02",
+   "sl": 195.44,
+   "target": 244.27,
+   "note": "HMA 2: दूरी -2.8% (सीमा -1.6%); 2021-26 जीत 47%; RSI 77 (overbought); MACD ऊपर; BB %B 1.12; 50 SMA ऊपर, 200 SMA ऊपर; 52w high से -26%; support 165.4 / resistance 242.4, volume 3.2x",
+   "entry_date": "2026-12-03",
+   "entry_price": 240.0,
+   "days": 1,
+   "mark": 1223.0
   }
  ],
- "seq": 725,
- "gap_last": "2026-12-02",
- "usfade_last_BANKNIFTY": "2026-12-01",
- "usfade_last_NIFTY": "2026-12-01",
- "usfadeopt_last": "2026-12-01"
+ "pending": [],
+ "seq": 732,
+ "gap_last": "2026-12-03",
+ "usfade_last_BANKNIFTY": "2026-12-03",
+ "usfade_last_NIFTY": "2026-12-03",
+ "usfadeopt_last": "2026-12-03"
 }
