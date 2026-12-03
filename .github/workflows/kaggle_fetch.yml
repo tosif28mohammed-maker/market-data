@@ -1,0 +1,35 @@
+name: kaggle_fetch
+on:
+  push:
+    paths: ['scripts/kaggle_fetch.py', '.github/workflows/kaggle_fetch.yml']
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: pip install -q "kaggle>=1.8"
+      - name: kaggle auth (token ya kaggle.json dono chalein)
+        env: { K: '${{ secrets.KAGGLE_KEY }}' }
+        run: |
+          python - <<'PY'
+          import os, json
+          k = os.environ['K'].strip(); env = open(os.environ['GITHUB_ENV'], 'a')
+          if k.startswith('{'):
+              j = json.loads(k); env.write(f"KAGGLE_USERNAME={j['username']}\nKAGGLE_KEY={j['key']}\n")
+          else:
+              env.write(f"KAGGLE_API_TOKEN={k}\n")
+          print('auth set (', 'json' if k.startswith('{') else 'token', ')')
+          PY
+      - run: python scripts/kaggle_fetch.py
+      - run: |
+          git config user.name "market-data-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add study/ai/kaggle_report.md data/intraday_long
+          git commit -m "Kaggle intraday data + report" || echo "no change"
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs && git push && break; sleep $((i*15)); done
