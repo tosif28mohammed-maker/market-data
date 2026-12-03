@@ -1,6 +1,6 @@
-# Intraday paper — 2026-12-03 (update 09:16 IST)
+# Intraday paper — 2026-12-03 (update 09:45 IST)
 
 Paper hai, asli paisa/order nahi. Option bhaav Black-Scholes + India VIX se andaza (robot ke paas live option bhaav nahi).
-S&P raat -0.04%, Nifty 20 din +9.3%, gap watch 0 shares
+S&P raat -0.04%, Nifty 20 din +9.3%, gap watch 39 shares
 
-Abhi tak koi setup nahi bana.
+- **GAPBOUNCE** UTLSOLAR BUY 292 @286.55 09:30 | stop 283.13 | KHULA | P&L Rs -11 — gap -3.9%, pehle 15 min hara, Nifty gap +0.43%
