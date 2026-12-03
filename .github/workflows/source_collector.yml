@@ -22,7 +22,7 @@ jobs:
       - name: book finder (Gutenberg public-domain classics, arXiv papers, official free reports)
         timeout-minutes: 15
         continue-on-error: true
-        env: { GEMINI_API_KEY: '${{ secrets.GEMINI_API_KEY }}' }
+        env: { GEMINI_API_KEY: '${{ secrets.GEMINI_API_KEY }}', MISTRAL_API_KEY: '${{ secrets.MISTRAL_API_KEY }}' }
         run: python scripts/book_finder.py || echo "book finder failed - next run"
       - name: claim test scripts (study/research/claims/*.py, if any)
         env: { U500: '/home/runner/u500', NI_CACHE: '/home/runner/ni_panel.pkl' }

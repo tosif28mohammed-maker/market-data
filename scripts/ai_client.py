@@ -1,4 +1,4 @@
-"""Shared free-AI client for the robot (Tosif, 22 Nov 2026). Claude = manager; Gemini = reading/facts; Groq = fast sorting.
+"""Shared free-AI client for the robot (Tosif, 22 Nov 2026). Claude = manager; Gemini = reading/facts; Groq = fast sorting; Mistral = backup when either fails (3 Dec).
 - Model fallback lists, retry with backoff, stops a provider for the run after repeated 429 (free quota used up).
 - Keys only from env (GitHub Secrets); never written to any file. Usage counts -> study/ai/usage.csv."""
 import json, os, time, datetime, urllib.request, urllib.error, csv, re
@@ -7,6 +7,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 USAGE = os.path.join(ROOT, 'study', 'ai', 'usage.csv')
 GEMINI_MODELS = ['gemini-3.6-flash', 'gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.5-flash', 'gemini-flash-latest', 'gemini-2.5-flash']
 GROQ_MODELS = ['openai/gpt-oss-120b', 'llama-3.3-70b-versatile', 'openai/gpt-oss-20b']
+MISTRAL_MODELS = ['mistral-large-latest', 'mistral-medium-latest', 'mistral-small-latest']   # free 'Experiment' plan (3 Dec 2026) = backup
 _dead = set()   # providers out of quota in this run
 
 def _post(url, body, headers, timeout):
@@ -60,7 +61,11 @@ def gemini(prompt, video_url=None, json_out=False, models=None, timeout=300, sea
     def fn(m):
         r = _post(f'https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent?key={key}', body, {}, timeout)
         return ''.join(p.get('text', '') for p in r['candidates'][0]['content'].get('parts', []))
-    return _call('gemini', models or GEMINI_MODELS, fn)
+    t, m = _call('gemini', models or GEMINI_MODELS, fn)
+    if t is None and not video_url and os.environ.get('MISTRAL_API_KEY'):   # Gemini quota khatam -> Mistral backup
+        print('  gemini fail -> mistral backup', flush=True)
+        return mistral(prompt, json_out=json_out)
+    return t, m
 
 def groq(prompt, json_out=False, models=None, timeout=120, max_tokens=4000):
     key = os.environ.get('GROQ_API_KEY', '')
@@ -70,7 +75,22 @@ def groq(prompt, json_out=False, models=None, timeout=120, max_tokens=4000):
         r = _post('https://api.groq.com/openai/v1/chat/completions', body,
                   {'Authorization': f'Bearer {key}', 'User-Agent': 'market-data-bot'}, timeout)
         return r['choices'][0]['message']['content']
-    return _call('groq', models or GROQ_MODELS, fn)
+    t, m = _call('groq', models or GROQ_MODELS, fn)
+    if t is None and os.environ.get('MISTRAL_API_KEY'):
+        print('  groq fail -> mistral backup', flush=True)
+        return mistral(prompt, json_out=json_out, max_tokens=max_tokens)
+    return t, m
+
+def mistral(prompt, json_out=False, models=None, timeout=180, max_tokens=4000):
+    """Free backup (Mistral La Plateforme, Experiment plan). Text only - no video."""
+    key = os.environ.get('MISTRAL_API_KEY', '')
+    if not key: return None, 'no MISTRAL_API_KEY'
+    def fn(m):
+        body = {'model': m, 'messages': [{'role': 'user', 'content': prompt}], 'temperature': 0.1, 'max_tokens': max_tokens}
+        if json_out: body['response_format'] = {'type': 'json_object'}
+        r = _post('https://api.mistral.ai/v1/chat/completions', body, {'Authorization': f'Bearer {key}'}, timeout)
+        return r['choices'][0]['message']['content']
+    return _call('mistral', models or MISTRAL_MODELS, fn)
 
 def parse_json(txt):
     """Tolerant JSON parse (strips ``` fences)."""

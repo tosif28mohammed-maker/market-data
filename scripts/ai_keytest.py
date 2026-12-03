@@ -1,4 +1,4 @@
-"""Quick check that the free AI keys (Gemini, Groq) work. Writes only OK/FAIL, never the keys."""
+"""Quick check that the free AI keys (Gemini, Groq, Mistral) work. Writes only OK/FAIL, never the keys."""
 import json, os, urllib.request, datetime
 
 def post(url, body, headers):
@@ -50,6 +50,20 @@ for model in ["openai/gpt-oss-120b", "llama-3.3-70b-versatile"]:
         break
     except Exception as e:
         out.append(f"GROQ {model} failed: {str(e)[:200]}")
+
+# Mistral (free Experiment plan, backup)
+mk = os.environ.get("MISTRAL_API_KEY", "")
+if not mk:
+    out.append("MISTRAL: key nahi mili")
+for model in (["mistral-small-latest", "mistral-large-latest"] if mk else []):
+    try:
+        r = post("https://api.mistral.ai/v1/chat/completions",
+                 {"model": model, "messages": [{"role": "user", "content": Q}]},
+                 {"Authorization": f"Bearer {mk}"})
+        out.append(f"MISTRAL OK via {model}: {r['choices'][0]['message']['content'].strip()[:200]}")
+        break
+    except Exception as e:
+        out.append(f"MISTRAL {model} failed: {str(e)[:200]}")
 
 os.makedirs("study/ai", exist_ok=True)
 open("study/ai/keytest.txt", "w").write("\n".join(out) + "\n")
