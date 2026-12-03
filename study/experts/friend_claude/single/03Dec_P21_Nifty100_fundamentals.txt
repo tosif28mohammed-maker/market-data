@@ -1,0 +1,9 @@
+===== Prompt 03Dec_P21 — Nifty 100 yearly fundamentals (continuation of P19) =====
+CHAT RULE: Do NOT write the answer in the chat. Create the downloadable file(s) named below. In chat write only: "File ready". Turn web search ON. Use any connected data tool (e.g. Tickertape) if available. Never invent numbers; blank if not found; label facts CONFIRMED / REPORTED / UNSURE. No buy/sell advice. Do not ask what to do — start now.
+ROLE: careful financial-data researcher.
+TASK: P19 covered only RELIANCE, TCS, HDFCBANK, ICICIBANK, INFY, BHARTIARTL, ITC, SBIN, LT, HINDUNILVR, MARUTI, ASIANPAINT, BAJFINANCE. Do the SAME for every other current Nifty 50 and Nifty Next 50 company (about 87 names), FY2017-FY2026, consolidated basis, same method:
+- eps (adjusted to current share count), pat_cr, revenue_cr, equity_cr, total_debt_cr, ebit_cr, shares_cr
+- derived: roe = PAT / avg equity; roce = EBIT / avg(equity+debt+minority) (blank for banks/NBFC/insurers); de = debt/equity (blank for banks); sales_g, pat_g
+Also add companies that WERE in Nifty 50 in 2017-2023 but left (e.g. HDFC Ltd, Vedanta, Zee, Yes Bank, Indiabulls Housing, GAIL, IOC, BPCL, UPL, Hindalco if missing) where data exists — mark in_index_now = no.
+OUTPUT FILES: 03Dec_P21_data.csv columns: symbol,company,fy,eps,pat_cr,revenue_cr,equity_cr,debt_cr,ebit_cr,shares_cr,roe,roce,de,sales_g,pat_g,in_index_now,basis,source ; 03Dec_P21_answer.md = which names done / not done, one-off distortions (mergers, demergers, exceptional items) per company.
+If too big for one chat: do as many as possible alphabetically and write in the .md exactly where you stopped.
