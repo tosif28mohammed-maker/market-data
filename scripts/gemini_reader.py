@@ -26,6 +26,7 @@ RULES, TQ, LINKS = os.path.join(E, 'rules_ai.csv'), os.path.join(E, 'test_queue.
 MAX_VIDEOS = int(os.environ.get('MAX_VIDEOS', '12'))
 MAX_BOOK_CHUNKS = int(os.environ.get('MAX_BOOK_CHUNKS', '1'))
 MAX_TRANSCRIPTS = int(os.environ.get('MAX_TRANSCRIPTS', '8'))
+GROQ_TR_MAX = int(os.environ.get('GROQ_TR_MAX', '15'))   # 3 Dec: Gemini quota khatam hone par Groq se itne transcripts
 TR_DONE = os.path.join(G, 'transcripts_done.txt')
 CHUNK = 150_000
 RCOLS = ['rule_id', 'date', 'source', 'link', 'title', 'rule', 'type', 'market', 'timeframe', 'entry', 'exit', 'stop',
@@ -132,7 +133,10 @@ def main():
            and os.path.basename(f)[:-4] not in trd]
     stat['transcripts_ok'] = 0
     for f in trs:
-        if stat['transcripts_ok'] >= MAX_TRANSCRIPTS or stat['stopped'] or time.time() - T0 > BUDGET: break
+        gq = bool(stat['stopped'])                 # 3 Dec: Gemini khatam -> Groq-only mode (1000+ transcripts ruke the)
+        if time.time() - T0 > BUDGET: break
+        if not gq and stat['transcripts_ok'] >= MAX_TRANSCRIPTS: break
+        if gq and (not os.environ.get('GROQ_API_KEY') or stat.get('transcripts_groq', 0) >= GROQ_TR_MAX or stat.get('groq_fail', 0) >= 3): break
         vid = os.path.basename(f)[:-4]; body = open(f, encoding='utf-8', errors='ignore').read()
         head = dict(l.split(': ', 1) for l in body.splitlines()[:3] if ': ' in l)
         url = head.get('video', f'https://www.youtube.com/watch?v={vid}'); title = head.get('title', '')
@@ -140,7 +144,19 @@ def main():
         print(f'transcript {vid}: {title[:70]}', flush=True)
         if len(body) < 1500:                       # 29 Nov: bahut chhoti script (shorts/khaali) - AI quota bachao
             trd.add(vid); open(TR_DONE, 'a').write(vid + '\n'); stat['transcripts_short'] = stat.get('transcripts_short', 0) + 1; continue
-        if stat['stopped']: break
+        if gq:
+            txt, info = ai_client.groq(PROMPT.format(kind='YouTube video transcript ka pehla hissa (auto-caption)', known=known[-3000:])
+                                       + '\n\n---- TRANSCRIPT ----\n' + body[:10000], json_out=True, max_tokens=2500)
+            js = parse_json(txt) if txt else None
+            if isinstance(js, list): js = {'rules': [r for r in js if isinstance(r, dict)]}
+            if not js:
+                stat['groq_fail'] = stat.get('groq_fail', 0) + 1; stat['videos_fail'].append(f'transcript {vid} [groq]: {info if not txt else "bad json"}')
+                time.sleep(65); continue
+            note_id = vid + '_tr' if os.path.exists(os.path.join(G, vid + '.md')) else vid
+            write_note(note_id, src + ' [groq]', url, title, js); stat['rules_added'] += len(save_rules(src + ' [groq]', url, js.get('title') or title, js, done))
+            stat['transcripts_groq'] = stat.get('transcripts_groq', 0) + 1; trd.add(vid); open(TR_DONE, 'a').write(vid + '\n'); done.add(vid)
+            time.sleep(65)                         # Groq free TPM ~8k -> har minute ek
+            continue
         txt, info = gemini(PROMPT.format(kind='YouTube video ki POORI shabd-ba-shabd transcript (auto-caption, numbers galat ho sakte hain - shak ho to "(transcript galat ho sakti hai)" likho)', known=known)
                            + '\n\n---- TRANSCRIPT ----\n' + body[:CHUNK], json_out=True)
         if not txt and info == 'quota used up this run' and os.environ.get('GROQ_API_KEY'):
@@ -159,7 +175,7 @@ def main():
         stat['transcripts_ok'] += 1; trd.add(vid); open(TR_DONE, 'a').write(vid + '\n'); done.add(vid)
         if vid not in open(DONE).read().split() if os.path.exists(DONE) else True: open(DONE, 'a').write(vid + '\n')
         time.sleep(15)
-    stat['transcripts_left'] = len(trs) - stat['transcripts_ok']
+    stat['transcripts_left'] = len(trs) - stat['transcripts_ok'] - stat.get('transcripts_groq', 0)
     # 2) books: finish a started book first, then the next one in books/order.txt (mix: study reports, classics, papers)
     prog = json.load(open(BOOKP)) if os.path.exists(BOOKP) else {}
     files = {os.path.basename(b): b for b in glob.glob(os.path.join(E, 'books', '*.txt'))}

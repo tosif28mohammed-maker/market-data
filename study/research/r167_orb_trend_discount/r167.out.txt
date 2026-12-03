@@ -1,0 +1,16 @@
+F&O stocks 218 days 75 2026-08-10 2026-11-27
+--- LONG
+plain ORB (all F&O stock-days)         n=11398 win= 38.2% avg=+0.043% med=-0.390 avgW=+1.24 avgL=-0.70 R=+0.002 SL%=47 days=75 | 08:-0.03 09:-0.07 10:+0.07 11:+0.20
+trend only                             n= 3073 win= 36.7% avg=+0.036% med=-0.436 avgW=+1.35 avgL=-0.73 R=-0.016 SL%=49 days=75 | 08:-0.09 09:-0.13 10:-0.00 11:+0.21
+open filter only                       n= 4457 win= 38.2% avg=+0.051% med=-0.395 avgW=+1.22 avgL=-0.68 R=+0.008 SL%=48 days=75 | 08:-0.04 09:-0.09 10:+0.07 11:+0.23
+CLAIM: trend + discount/premium open   n= 1433 win= 36.6% avg=+0.001% med=-0.452 avgW=+1.24 avgL=-0.71 R=-0.052 SL%=50 days=73 | 08:-0.08 09:-0.26 10:-0.11 11:+0.27
+CLAIM + skip big first candle          n= 1358 win= 35.9% avg=+0.004% med=-0.459 avgW=+1.24 avgL=-0.69 R=-0.054 SL%=52 days=73 | 08:-0.09 09:-0.24 10:-0.08 11:+0.25
+--- SHORT
+plain ORB (all F&O stock-days)         n=12276 win= 41.4% avg=+0.043% med=-0.345 avgW=+1.10 avgL=-0.71 R=+0.015 SL%=46 days=75 | 08:-0.05 09:+0.09 10:+0.07 11:+0.05
+trend only                             n= 4123 win= 38.7% avg=+0.008% med=-0.409 avgW=+1.17 avgL=-0.73 R=-0.033 SL%=49 days=75 | 08:-0.12 09:+0.03 10:+0.09 11:-0.01
+open filter only                       n= 4714 win= 43.9% avg=+0.104% med=-0.298 avgW=+1.12 avgL=-0.69 R=+0.073 SL%=44 days=75 | 08:-0.02 09:+0.15 10:+0.15 11:+0.14
+CLAIM: trend + discount/premium open   n= 1847 win= 40.9% avg=+0.067% med=-0.354 avgW=+1.17 avgL=-0.70 R=+0.019 SL%=46 days=74 | 08:-0.10 09:+0.11 10:+0.17 11:+0.02
+CLAIM + skip big first candle          n= 1742 win= 40.4% avg=+0.058% med=-0.366 avgW=+1.14 avgL=-0.67 R=+0.015 SL%=48 days=72 | 08:-0.11 09:+0.08 10:+0.21 11:-0.02
+--- CLAIM both sides
+both                                   n= 3280 win= 39.0% avg=+0.038% med=-0.400 avgW=+1.20 avgL=-0.71 R=-0.012 SL%=48 days=75 | 08:-0.09 09:-0.00 10:+0.04 11:+0.19
+placebo mean +0.043, claim pct-rank 42%

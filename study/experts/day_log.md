@@ -406,3 +406,9 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - Test r162 (AS-03 equity-curve on/off, survivorship-free F&O 2011-26): momentum top20 13.5%/DD −32.9 → अपनी curve<SMA6 पर cash 11.8/−23.8 (DD हर दौर कम), पर SMA10 9.1/−47.0 और SMA12 8.1/−42.5 उल्टे; EW और random पर भी CAGR घटा → **बेकार** (parameter पर टिका).
 - Test r163 (test_queue के 5 daily नियम, u500 2004-26): 50EMA breakout पर छोटी candle/कम volume वाले उल्टा *बेहतर* (−0.78 बनाम −1.41 20d); कम-volume dip के बाद breakout ≈ control; high-volume लाल candle का low/high टूटना ≈ base rate; हर 5 दिन पिछड़े शेयर काटना ग़लत (अगले 5 दिन losers +0.08, winners −0.30); pullback में Healthcare 52wH ≈ बाकी sectors → पाँचों **बेकार**. test_queue 269 waiting.
 - Test r164 (IPO-01 / AI-541783, u500 1049 IPO 2006-25, listing-day close proxy): week-1 buy → 1 साल में DD avg −27% (बाकी शेयर −24), 40% IPO −30% तक गिरे (बाकी 34%); 12m excess median −11, सिर्फ़ 40% बाज़ार से आगे. बड़े IPO (ऊँचा turnover): mean −1.5 (control +5.3), median −12.7, beat 39%, हर दौर median नीचे; 60/120/250 दिन रुककर ख़रीदना भी बुरा (−5/−10/−13) → **अभी analysis में** ("बड़े IPO से दूर रहो" सही दिशा; issue price/delisted IPO नहीं — असली नतीजा और बुरा हो सकता).
+
+## 3 Dec 21:11 run
+- Robot: collector 78 sources, 332 new/191 kept, Business Standard fail; Gemini quota 429 (videos_ok 0, transcripts 1), 1004 laptop transcripts baaki → reader me Groq-only fallback joda.
+- Test r167 (AI-5D8178/BE2690 ORB + 3-point daily trend + discount/premium open, m5 F&O 75 din): long +0.00%/trade win 36.6%, short +0.07% win 40.9%, plain ORB +0.04 → **बेकार**.
+- Test r168 (AI-1F6188 rel vol ≥5x + >1%, u500 2003-26): 20d excess −0.52 vs placebo −0.42 → **बेकार**. r168b: 250d high + rv≥5 → +0.61 (rv1-2 +0.04), 3/4 daur + → **अभी analysis में**.
+- test_queue: 37 judge (4 test, 15 blocked fundamentals, 8 blocked options, 8 generic/known).

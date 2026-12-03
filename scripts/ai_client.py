@@ -6,7 +6,7 @@ import json, os, time, datetime, urllib.request, urllib.error, csv, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 USAGE = os.path.join(ROOT, 'study', 'ai', 'usage.csv')
 GEMINI_MODELS = ['gemini-3.6-flash', 'gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.5-flash', 'gemini-flash-latest', 'gemini-2.5-flash']
-GROQ_MODELS = ['openai/gpt-oss-120b', 'llama-3.3-70b-versatile', 'openai/gpt-oss-20b']
+GROQ_MODELS = ['openai/gpt-oss-120b', 'openai/gpt-oss-20b', 'llama-3.1-8b-instant']   # 3 Dec: llama-3.3-70b HTTP 404 (hata)
 MISTRAL_MODELS = ['mistral-large-latest', 'mistral-medium-latest', 'mistral-small-latest']   # free 'Experiment' plan (3 Dec 2026) = backup
 _dead = set()   # providers out of quota in this run
 

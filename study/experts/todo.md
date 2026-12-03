@@ -335,3 +335,11 @@ Updated: 2026-12-02 23:35
 - [ ] (3 Dec, r165) forward 2026-12-02-it-decouple: ~31 Dec को IT EW vs Nifty (2 Dec close से 20 दिन) भरना
 - [ ] (3 Dec) i208 gold-loan NBFC: तिमाही credit cost/auction data (Muthoot/Manappuram results) — robot fetcher?
 - [ ] (3 Dec) chain naval-shipbuilding: NGC weapons/sensor fit (BEL हिस्सा), warship steel, propulsion supplier पक्का करना
+
+## 3 Dec 21:11 run
+- [x] gemini_reader: Gemini quota khatam hone par ab Groq-only transcript mode (GROQ_TR_MAX 15/run, 65s gap, 10k akshar) — 1004 laptop transcripts ruke the. ai_client se llama-3.3-70b (HTTP 404) hataya
+- [ ] Agle run: reader_status.json me transcripts_groq aur groq_fail dekhna; Groq notes ki quality 1-2 spot-check
+- [x] r167 ORB+trend+discount open (AI-5D8178/BE2690) बेकार; r168 rel vol 5x (AI-1F6188) बेकार, 250dH+≥5x analysis; test_queue 37 nipte (234 waiting)
+- [ ] r168 aage: 250dH+rv≥5 par −10/+20 stop/target + survivorship-free F&O universe
+- [ ] collector: Business Standard markets feed fail (3 Dec 15:20 UTC) — URL badalna
+- [ ] AI-F0D533/3A015D (pehli 15-min candle ≥₹20cr turnover + pullback) aur AI-F503FE (5-min 50/100 EMA + VWAP) — m5_all par test
