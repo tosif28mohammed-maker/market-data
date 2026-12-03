@@ -11,7 +11,7 @@ Updated: 2026-12-03 13:30 Kuwait. Tosif poochhein "kya pending hai" -> ye list (
 | A5 | Angel One SmartAPI | India account, Tosif Kuwait -> nahi chal raha. Hal data_hunter (G8) dhoondh raha | — | PENDING (delete nahi) |
 | A6 | Options ki 2-3 kitaabein (Natenberg, Sinclair 'Positional Option Trading', Connors) — sirf agar khareedna ho | asli option knowledge | — | Tosif ka faisla |
 | A7 | SEBI F&O P&L reports 2023/2024 + intraday 2024 PDF (laptop/office se download -> books/) | robot cloud se nahi le pa raha | 5 min | pending |
-| A9 | Mistral muft key -> GitHub secret MISTRAL_API_KEY | Gemini/Groq ruke to backup | — | DONE 3 Dec (robot se juda). Cerebras: card maangta -> chhoda |
+| A9 | Muft backup AI key | — | — | CHHODA 3 Dec: Cerebras card maangta, Mistral API 402 (paid). Gemini+Groq kaafi |
 | A8 | Bahut zaroori video jo robot na le paaye -> Tosif manually transcript/notes | kaam na ruke | — | jab Claude bataye |
 
 ## B. YouTube

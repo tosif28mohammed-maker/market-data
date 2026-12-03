@@ -41,6 +41,7 @@ def _call(provider, models, fn, tries=2):
                 if e.code == 429:
                     n429 += 1
                     if n429 >= 4: _dead.add(provider); _log(provider, m, False, 'quota 429 x4 -> stop'); return None, last
+                if e.code in (401, 402, 403): _dead.add(provider); _log(provider, m, False, f'HTTP {e.code} -> stop'); return None, last   # no plan/card -> skip fast
                 if e.code in (400, 404): break          # model not available / bad input -> next model
             except Exception as e:
                 last = str(e)[:120]
