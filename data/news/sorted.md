@@ -1,44 +1,44 @@
 # छँटी हुई खबरें — 2026-12-03 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
 
-कुल headlines 1185, छँटी 1185, काम की (ताकत ≥3, fact, एक कहानी एक बार) 356, अफ़वाह/राय/clickbait 246
+कुल headlines 1185, छँटी 694, काम की (ताकत ≥3, fact, एक कहानी एक बार) 295, अफ़वाह/राय/clickbait 132
 
-- [5/negative] macro: Stock Markets Today: Sensex Down Over 1,000 points; Nifty Too Plunged - Rediff.com
-- [5/negative] macro: Sensex plunges 1,200 points intraday, Nifty below 25,550: 5 reasons - Business Standard
-- [5/positive] market: The great FII comeback: Foreign investors pump record-breaking Rs 1.5 lakh crore into Indian stocks - Moneycontrol.com
-- [5/negative] Gold: Gold price fall puts India's gold loan market at risk; Borrowers face margin calls, lenders brace for losses - bfsi.economictimes.indiatimes.com
-- [5/mixed] LT: L&T wins mega orders worth up to ₹15,000 crore from GRSE; shares trade lower - Upstox
-- [5/positive] LT: L&T bags Rs 10,000-15,000 crore order from GRSE for two next-generation corvettes for Navy - The Financial Express
-- [5/positive] : Friedman Stock Surges More Than 95% in a Year: What's Behind the Rally? - TradingView
-- [5/positive] Solar: India’s Solar Capacity Reaches 175 GW, Contributing 31% To Total Installed Power Capacity - SolarQuarter
-- [5/positive] Unknown: 3 Vijay Kedia Stocks Rally Up to 62% in 2026; Here's What Is Driving the Gains - Trade Brains
-- [5/negative] Policy/Interest rates: Fed to raise interest rates this month and again early next year - Reuters
-- [5/negative] Policy/Interest rates: Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos
-- [5/positive] energy: Oil Prices Surge 5% After Tankers Hit Mines in Strait of Hormuz; Brent Settles at $94.79 - BigGo Finance
-- [5/negative] trade: US Proposes Section 301 "Excess Capacity" Tariffs of Up to 35% on 14 Economies, Including India and China - ChemAnalyst
-- [5/negative] TCS,INFY: Nifty IT index crashes 2.5% amid recovery in global AI shares; TCS, Infosys lead losses - TradingView
-- [5/negative] Market: Stock markets fall for 2nd day; Sensex dives 852 points amid rising oil prices, RBI rate hike fears - The New Indian Express
-- [5/positive] LT: Larsen & Toubro Wins ₹10,000-15,000 Crore Corvette Orders - Multibagg AI
-- [5/positive] LT: Larsen & Toubro Limited (NSE:LT) Secures Mega Orders for Two Naval Corvettes - Kalkine India
-- [4/negative] macro: Closing Bell, 2 December 2026: Sensex and Nifty Register Fall for the Second Straight Day - Kotak Neo
-- [4/negative] macro: Dec 02: Sensex, Nifty Extend Losses for Second Day as RBI Rate Concerns, Crude Surge - The Indian Awaaz
-- [4/negative] macro: Sensex settles 850 pts lower, Nifty ends below 25,700: 8 key factors behind market decline - Moneycontrol.com
+- [5/negative] : Stock Markets Today: Sensex Down Over 1,000 points; Nifty Too Plunged - Rediff.com
+- [5/negative] : Sensex plunges 1,200 points intraday, Nifty below 25,550: 5 reasons - Business Standard
+- [5/positive] N/A: The great FII comeback: Foreign investors pump record-breaking Rs 1.5 lakh crore into Indian stocks - Moneycontrol.com
+- [5/negative] Rates: RBI Set To Raise Repo Rate To 5.75% As Inflation Breaches 6% - TradingView
+- [5/negative] Rates: RBI’s Monetary Policy Committee Begins Three-Day Review; 25-Basis-Point Repo Rate Hike Expected - Hindusthan Samachar English
+- [5/negative] Financial Services: Gold price fall puts India's gold loan market at risk; Borrowers face margin calls, lenders brace for losses - bfsi.economictimes.indiatimes.com
+- [5/none] : GB Global case: Sebi bans 16 entities for up to 3 years over fund diversion - ETCFO.com
+- [5/negative] Tariffs: Trump Just Targeted 14 Trading Partners With New Tariffs. Getting Rid of Them May Be Harder Than Wall Street Thinks. - 24/7 Wall St.
+- [5/negative] Tariffs: US Proposes Section 301 "Excess Capacity" Tariffs of Up to 35% on 14 Economies, Including India and China - ChemAnalyst
+- [5/positive] COALINDIA.NS: Coal India Reports 120% Premium in November Coal E-Auctions; Shares Rise 1.54% - HDFC Sky
+- [5/positive] Index: Nifty above 30,000 by Dec 2027; Axis Securities names ICICI Bank, Eternal among 15 stock picks for up to 34% upside - ET Now
+- [5/positive] PCJ: PC Jeweller opens $109M QIP to shore up its balance sheet - Dealroom
+- [5/positive] PCJ: PC Jeweller shares see profit booking after QIP opens; floor price set at Rs 14.33 - Moneycontrol.com
+- [5/positive] Oil: RBI eases FX curbs, restores half of oil refiners' dollar demand to market - Reuters
+- [5/positive] Oil: RBI allows oil refiners to buy half their dollar needs from market as rupee touches 8-month high: Report - cfo.economictimes.indiatimes.com
+- [5/negative] Oil: India's Central Bank Adjusts Dollar Support for Oil Refiners - India News Network
+- [5/negative] IT: Nifty IT index crashes 2.5% amid recovery in global AI shares; TCS, Infosys lead losses - Moneycontrol.com
+- [4/negative] : Dec 02: Sensex, Nifty Extend Losses for Second Day as RBI Rate Concerns, Crude Surge - The Indian Awaaz
+- [4/negative] : Sensex settles 850 pts lower, Nifty ends below 25,700: 8 key factors behind market decline - Moneycontrol.com
+- [4/positive] MANIND: Man Industries shares jump over 9% as firm wins orders worth ₹1,200 cr - Business Standard
 - [4/positive] TIPCO: Tipco Engineering H1 FY27: PAT Up 92%, Two Family Firms Folded In, and a ‘6x Current Earnings’ That Waits on FY27 - Howl.Link
-- [4/positive] INDHOTEL: Indian Hotels raises FY27 revenue growth guidance after strong Q2 results - Business Standard
-- [4/negative] Currency: Rupee weakens past 93/USD as easing of FX curbs, dollar climb dents sentiment - Reuters
-- [4/positive] Taxation: GST Council removes arrest powers of tax officers, eases compliance rules for businesses - DD News
-- [4/positive] FDI: Cabinet approves changes in FDI rules for investments from countries sharing land border with India - DD News
-- [4/positive] Crypto: India to track crypto transactions more closely: New reporting rules put offshore exchanges in focus - WION
-- [4/negative] policy: Trump doubles down on tariffs as US weighs 25% duty on Indian goods - Open Magazine
-- [4/negative] INFY,SBIN,TCS,HCLTECH,TECHM: लाल निशान में खुला शेयर बाजार- इन्फोसिस, एसबीआई, टीसीएस, एचसीएल टेक, टेक महिंद्रा के शेयरों में बड़ी गिरावट - India TV Hindi
-- [4/negative] equities: Share Market Closing Bell: शेयर बाजार में भूचाल, सेंसेक्स 852 अंक टूटा, निफ्टी 25680 के नीचे बंद हुआ, रुपया भी ​कमजोर हुआ | Today, the Sensex closed at 83,630.6
-- [4/negative] Gold: UBS Group: Year-end gold price target lowered to $4,250; long-term outlook remains supported by central bank buying demand - Moomoo
-- [4/negative] Gold: Gold’s ‘disappointing year’ prompts UBS to cut year-end price forecast to $4,250/oz - Kitco
-- [4/negative] Gold: BofA sees gold struggling to hold $4,000 as Iran war oil shock keeps Fed hawkish - investingLive
-- [4/negative] Gold: UBS Cuts Gold Price Forecast for 2026 and 2027 Average - News and Statistics - IndexBox
-- [4/negative] TATASTEEL: Tata Steel scraps asset sales to APL Apollo after backlash - ETLegalWorld.com
-- [4/positive] HAL: HAL Stock Price Hits Fresh 52-Week High of ₹5,430.50 Amid Defence Order Prospects and Manufacturing Expansion - Kotak Neo
-- [4/positive] Defense: 2 defence stocks post 45%+ Q2 growth; one bags Rs 1,543 cr torpedo order - FlipItMoney
-- [4/positive] infrastructure: Steamhouse India shares rally 9% to hit 52-week high as firm bags EPC order worth ₹409 crore from GIDC - Upstox
-- [4/positive] HAL: Rs 4,766 cr in orders. Meet 2 defense electronics stocks with Honeywell and HAL as clients - The Financial Express
-- [4/negative] auto,banking: Sensex, Nifty extend losses as auto and banking stocks drag markets lower - India Today
-- [4/positive] : NELCAST. Share Price Today Up 9% - Equitymaster
+- [4/none] Rates: RBI keeps repo rate unchanged at 5.25%, retains neutral policy stance - DD News
+- [4/negative] Rates: RBI starts policy review amid inflation concerns, 25-bps rate hike expected on Friday - Telegraph India
+- [4/negative] Index: Sensex falls, snaps 2-day rally as RBI policy stance, high crude prices dent sentiment - DD News
+- [4/positive] HIL: Indian Hotels raises FY27 revenue growth guidance after strong Q2 results - Business Standard
+- [4/negative] trade: Trump doubles down on tariffs as US weighs 25% duty on Indian goods - Open Magazine
+- [4/negative] trade: US trade negotiators return to India as new tariff threat looms - PRESS Insider
+- [4/negative] index: Stock Market Crash:शेयर बाजार खुलते ही धड़ाम, सेंसेक्स 900 अंक टूटा; निवेशकों के ₹4 लाख करोड़ स्वाहा - swadesh news
+- [4/negative] index: ₹6 लाख करोड़ स्वाहा, Sensex के सिर्फ 4 शेयर ग्रीन, Nifty टूटकर 25670 पर बंद - Moneycontrol Hindi
+- [4/positive] group: Tata group stocks rally as Tata Sons board gives nod to listing plan - Business Standard
+- [4/positive] BHEL: Nifty bias bullish above 25,600; Vinay Rajani picks BHEL, GE Vernova - Business Standard
+- [4/negative] Precious Metals: UBS Group: Year-end gold price target lowered to $4,250; long-term outlook remains supported by central bank buying demand - Moomoo
+- [4/negative] Precious Metals: Gold’s ‘disappointing year’ prompts UBS to cut year-end price forecast to $4,250/oz - Kitco
+- [4/negative] Precious Metals: Gold price forecast 2026-2027: Fed rate hikes threaten recovery - Beinsure
+- [4/negative] Precious Metals: Gold Price Outlook: How Much Of A Threat Are Further Fed Rate Hikes In 2027? - Outlook Money
+- [4/negative] Precious Metals: BofA sees gold struggling to hold $4,000 as Iran war oil shock keeps Fed hawkish - investingLive
+- [4/mixed] Precious Metals: Gold Price Outlook 2027: Fed Path Decides Recovery or More Downside - Discovery Alert
+- [4/positive] Precious Metals: Silver Price Forecast: Trendline break puts $45.00 within reach - www.tmgm.com
+- [4/negative] Precious Metals: Silver Price Forecast: Elevated Real Yields Limit Recovery Potential - FXEmpire
+- [4/negative] Precious Metals: Silver Price Forecast: XAG/USD declines as strong US data backs hawkish Fed prospects - FXStreet
