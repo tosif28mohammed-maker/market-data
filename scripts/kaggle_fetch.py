@@ -25,7 +25,7 @@ for slug in WANT:
     d = os.path.join(TMP, slug.replace('/', '_')); os.makedirs(d, exist_ok=True)
     c, o = run(f'kaggle datasets files {slug} 2>&1 | head -40')
     rep.append(f'### {slug}'); rep.append('```'); rep.append(o[:2000]); rep.append('```')
-    if c != 0: continue
+    if c != 0 or 'Traceback' in o or '403' in o or '404' in o: continue
     c, o = run(f'kaggle datasets download -d {slug} -p "{d}" --unzip 2>&1 | tail -3')
     rep.append(f'download rc={c}: {o[-300:]}')
     files = [f for f in glob.glob(d + '/**/*', recursive=True) if os.path.isfile(f)]
