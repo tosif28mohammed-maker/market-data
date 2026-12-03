@@ -1,44 +1,44 @@
 # छँटी हुई खबरें — 2026-12-03 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
 
-कुल headlines 1185, छँटी 672, काम की (ताकत ≥3, fact, एक कहानी एक बार) 270, अफ़वाह/राय/clickbait 115
+कुल headlines 1185, छँटी 1185, काम की (ताकत ≥3, fact, एक कहानी एक बार) 356, अफ़वाह/राय/clickbait 246
 
-- [5/negative] ALKEM: Alkem flags ₹15.8 crore fraud by former CISO over rigging procurement process - ETPharma
-- [5/negative] Finance: Fed to raise interest rates this month and again early next year - Reuters
-- [5/negative] Finance: Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos
-- [5/negative] Finance: Citi Expects Back-To-Back Fed Rate Hikes, Warns Higher Borrowing Costs Could Slow AI Spending - TradingView
-- [5/negative] Finance: Two central bank rate hikes expected - Taipei Times
-- [5/positive] BEML: BEML Bags Rs. 3.2 bn Order from Coal India for 190 t Electric Dump Trucks - Construction World
-- [5/positive] COALINDIA: Coal India Reports 120% Premium in November Coal E-Auctions; Shares Rise 1.54% - HDFC Sky
+- [5/negative] macro: Stock Markets Today: Sensex Down Over 1,000 points; Nifty Too Plunged - Rediff.com
+- [5/negative] macro: Sensex plunges 1,200 points intraday, Nifty below 25,550: 5 reasons - Business Standard
+- [5/positive] market: The great FII comeback: Foreign investors pump record-breaking Rs 1.5 lakh crore into Indian stocks - Moneycontrol.com
+- [5/negative] Gold: Gold price fall puts India's gold loan market at risk; Borrowers face margin calls, lenders brace for losses - bfsi.economictimes.indiatimes.com
+- [5/mixed] LT: L&T wins mega orders worth up to ₹15,000 crore from GRSE; shares trade lower - Upstox
+- [5/positive] LT: L&T bags Rs 10,000-15,000 crore order from GRSE for two next-generation corvettes for Navy - The Financial Express
+- [5/positive] : Friedman Stock Surges More Than 95% in a Year: What's Behind the Rally? - TradingView
+- [5/positive] Solar: India’s Solar Capacity Reaches 175 GW, Contributing 31% To Total Installed Power Capacity - SolarQuarter
+- [5/positive] Unknown: 3 Vijay Kedia Stocks Rally Up to 62% in 2026; Here's What Is Driving the Gains - Trade Brains
+- [5/negative] Policy/Interest rates: Fed to raise interest rates this month and again early next year - Reuters
+- [5/negative] Policy/Interest rates: Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos
+- [5/positive] energy: Oil Prices Surge 5% After Tankers Hit Mines in Strait of Hormuz; Brent Settles at $94.79 - BigGo Finance
+- [5/negative] trade: US Proposes Section 301 "Excess Capacity" Tariffs of Up to 35% on 14 Economies, Including India and China - ChemAnalyst
+- [5/negative] TCS,INFY: Nifty IT index crashes 2.5% amid recovery in global AI shares; TCS, Infosys lead losses - TradingView
+- [5/negative] Market: Stock markets fall for 2nd day; Sensex dives 852 points amid rising oil prices, RBI rate hike fears - The New Indian Express
 - [5/positive] LT: Larsen & Toubro Wins ₹10,000-15,000 Crore Corvette Orders - Multibagg AI
 - [5/positive] LT: Larsen & Toubro Limited (NSE:LT) Secures Mega Orders for Two Naval Corvettes - Kalkine India
-- [4/negative] overall: Stock Markets Today: Sensex Down Over 1,000 points; Nifty Too Plunged - Rediff.com
-- [4/negative] overall: Sensex plunges 1,200 points intraday, Nifty below 25,550: 5 reasons - Business Standard
+- [4/negative] macro: Closing Bell, 2 December 2026: Sensex and Nifty Register Fall for the Second Straight Day - Kotak Neo
+- [4/negative] macro: Dec 02: Sensex, Nifty Extend Losses for Second Day as RBI Rate Concerns, Crude Surge - The Indian Awaaz
+- [4/negative] macro: Sensex settles 850 pts lower, Nifty ends below 25,700: 8 key factors behind market decline - Moneycontrol.com
 - [4/positive] TIPCO: Tipco Engineering H1 FY27: PAT Up 92%, Two Family Firms Folded In, and a ‘6x Current Earnings’ That Waits on FY27 - Howl.Link
 - [4/positive] INDHOTEL: Indian Hotels raises FY27 revenue growth guidance after strong Q2 results - Business Standard
-- [4/positive] IHCL: IHCL Reports Q2 FY2027 Financial Results - https://safariindia.com/
-- [4/positive] Currency: Indian Rupee rally against US Dollar sets a fresh eight-month high - www.tmgm.com
-- [4/positive] Currency: Rupee Hits Strongest Since March As Record Inflows And Corporate Dollar Sales Help - Investing.com India
-- [4/positive] Currency: Rupee Starts December With Gains After Best Month in Eight Years INR/USD - Bloomberg.com
-- [4/positive] Currency: Indian Rupee: RBI tightening offers support against US Dollar - Commerzbank - FXStreet
-- [4/positive] Steel: Union Budget 2027: Steelmakers seek levy relief, freight reforms to bridge 8-12% cost gap - Moneycontrol.com
-- [4/positive] Tax,Manufacturing: Budget 2027: FICCI seeks LTCG tax relief, ₹100 lakh crore manufacturing credit push - CNBC TV18
+- [4/negative] Currency: Rupee weakens past 93/USD as easing of FX curbs, dollar climb dents sentiment - Reuters
+- [4/positive] Taxation: GST Council removes arrest powers of tax officers, eases compliance rules for businesses - DD News
 - [4/positive] FDI: Cabinet approves changes in FDI rules for investments from countries sharing land border with India - DD News
-- [4/negative] Crypto,Regulation: India to track crypto transactions more closely: New reporting rules put offshore exchanges in focus - WION
-- [4/negative] shares: Stock Market Crash:शेयर बाजार खुलते ही धड़ाम, सेंसेक्स 900 अंक टूटा; निवेशकों के ₹4 लाख करोड़ स्वाहा - swadesh news
-- [4/negative] shares: ₹6 लाख करोड़ स्वाहा, Sensex के सिर्फ 4 शेयर ग्रीन, Nifty टूटकर 25670 पर बंद - Moneycontrol Hindi
-- [4/negative] shares: बाजार की शुरुआत गिरावट के साथ, Sensex 300 से ज्यादा अंक टूटा, Nifty 25900 के आसपास; दबाव में Bank Nifty - ETV Bharat
-- [4/negative] shares: Share Market Opening Bell: बड़ी गिरावट के साथ खुला शेयर बाजार, सेंसेक्स 728 अंक टूटा, निफ्टी 25710 के नीचे - दैनिक भास्कर हिन्दी
-- [4/negative] copper: Copper Posts Biggest Monthly Drop Since 2011 as Stronger Dollar Adds Pressure - TradingView
-- [4/positive] Tata group: Tata group stocks rally as Tata Sons board gives nod to listing plan - Business Standard
-- [4/negative] commodities: November Commodities Slump: Global Oil Prices Halt Five-Week Rally, LME Copper Posts Worst Month in Nearly 15 Years - BigGo Finance
-- [4/negative] LT: L&T wins mega orders worth up to ₹15,000 crore from GRSE; shares trade lower - Upstox
-- [4/positive] MTAR: MTAR Tech Shares Hit 20% Upper Circuit on SpaceX-Bloom Deal - Univest
-- [4/positive] LT: L&T bags Rs 10,000-15,000 crore order from GRSE for two next-generation corvettes for Navy - The Financial Express
-- [4/positive] LT: L&T wins mega GRSE orders for two Navy corvettes; Bernstein sees 13% upside - Business Today
-- [4/positive] NELCAST: NELCAST. Share Price Today Up 9% - Equitymaster
-- [4/positive] Automobile: JSW MG Motor India Records Highest-Ever Monthly Sales of 8,708 Units in November 2026; Up 51% YoY - Autopunditz
-- [4/positive] TVSMOTOR,BJAJ: Electric Two-Wheeler Sales November 2026 – Sales Surge 79% YoY; TVS Leads, Bajaj Closes the Gap - Autopunditz
-- [4/negative] Renewable Energy: Indian Green Energy Stocks Trade Lower as Sensex Drops 1%, Sectoral Selling Pressure Intensifies (02 December 2026) - SolarQuarter
-- [4/mixed] Power: India’s Coal Power Jumps 11.2% Despite 39% Solar Surge: Power Stocks in Focus - NiftyTrader
-- [4/positive] Renewable Energy: Gujarat Alkalies Signs Agreement for 65 MW Wind and 73.92 MWp Solar Hybrid Renewable Energy Project in Gujarat - Spherical Insights
-- [4/positive] Renewable Energy: A.P. Moller Capital Launches 5 GW India Renewable Platform, Closes First 300 MW Solar Project - Saur Energy
+- [4/positive] Crypto: India to track crypto transactions more closely: New reporting rules put offshore exchanges in focus - WION
+- [4/negative] policy: Trump doubles down on tariffs as US weighs 25% duty on Indian goods - Open Magazine
+- [4/negative] INFY,SBIN,TCS,HCLTECH,TECHM: लाल निशान में खुला शेयर बाजार- इन्फोसिस, एसबीआई, टीसीएस, एचसीएल टेक, टेक महिंद्रा के शेयरों में बड़ी गिरावट - India TV Hindi
+- [4/negative] equities: Share Market Closing Bell: शेयर बाजार में भूचाल, सेंसेक्स 852 अंक टूटा, निफ्टी 25680 के नीचे बंद हुआ, रुपया भी ​कमजोर हुआ | Today, the Sensex closed at 83,630.6
+- [4/negative] Gold: UBS Group: Year-end gold price target lowered to $4,250; long-term outlook remains supported by central bank buying demand - Moomoo
+- [4/negative] Gold: Gold’s ‘disappointing year’ prompts UBS to cut year-end price forecast to $4,250/oz - Kitco
+- [4/negative] Gold: BofA sees gold struggling to hold $4,000 as Iran war oil shock keeps Fed hawkish - investingLive
+- [4/negative] Gold: UBS Cuts Gold Price Forecast for 2026 and 2027 Average - News and Statistics - IndexBox
+- [4/negative] TATASTEEL: Tata Steel scraps asset sales to APL Apollo after backlash - ETLegalWorld.com
+- [4/positive] HAL: HAL Stock Price Hits Fresh 52-Week High of ₹5,430.50 Amid Defence Order Prospects and Manufacturing Expansion - Kotak Neo
+- [4/positive] Defense: 2 defence stocks post 45%+ Q2 growth; one bags Rs 1,543 cr torpedo order - FlipItMoney
+- [4/positive] infrastructure: Steamhouse India shares rally 9% to hit 52-week high as firm bags EPC order worth ₹409 crore from GIDC - Upstox
+- [4/positive] HAL: Rs 4,766 cr in orders. Meet 2 defense electronics stocks with Honeywell and HAL as clients - The Financial Express
+- [4/negative] auto,banking: Sensex, Nifty extend losses as auto and banking stocks drag markets lower - India Today
+- [4/positive] : NELCAST. Share Price Today Up 9% - Equitymaster
