@@ -318,3 +318,11 @@ Updated: 2026-12-02 23:35
 - [ ] P19 baaki: 37 Nifty50 + Next50 ka ROE/PE data (Tickertape 10 saal) — robot/dost se aage.
 - [ ] P20 GCSL: standalone fee income Q2FY27 -64%, SEBI ki 4 karrwai (aakhri 27-Oct-2026 Rs8 lakh), FY26 OCI 68cr vs PAT 13cr; SEBI 14-Oct-2026 SME consultation (market making/underwriting hatana). Watch: BSE SME IPO index <95,000, mahine me <10 IPO 2 mahine, naya SEBI order. GTT 790 rakho; Tosif ko bataya.
 - [ ] rules_all.csv (sab packet ke niyam) se top testable niyam robot backtest queue me: 9:30 Rs180 ITM, 9:30 gap OTM sell, RSI 52/32 quarterly, ORB+discount open, EBITDA+70% 13-qtr high, BankNifty Rs100 BTST.
+
+## 3 Dec 2026 (P21-P24)
+- [ ] P24: NSE scraping ki jagah — Fyers API (muft, NRI ke liye CONFIRMED) = intraday/daily/VIX; Angel SmartAPI backup; FII daily = NSDL FPI Monitor; deals/insider = BSE Reg-7 (dheemi rate) + Tickertape via dost. Tosif se: Fyers khata/API (ANGEL pending ke badle option). TOSIF_LIST me jodna.
+- [ ] Data repo PRIVATE karne par vichar (exchange data public repo = redistribution, P24 caution).
+- [ ] P22 andaza seekh: KARUR girawat = RBI hike dar (CPI 6.09%, SBI note 29-Nov) + futures short buildup; company khabar nahi. Niyam: chhote private bank -> RBI MPC se 5 din pehle CPI/hike-call watch; 'rate-sensitive' tag holdings me.
+- [ ] Holdings watch (P22): AJANTPHARM promoter pledge ~13% equity, 6-Nov 'top-up call' -> SAST Reg31 filings watch; SANSERA MF -4.9 pts 2 qtr + promoter sale; SHYAMMETL QIP upto Rs4500cr enabling; WELCORP FII 23% (FII-driven); GCSL warrants Rs358 (lock-in khulne par supply), Nov net bulk sell; MAHABANK/KARUR = RBI 4-Dec.
+- [ ] P23: 6 strategy ka koi public saboot nahi -> khud test, regime split: 20-Nov-2024, 1-Sep-2025 (Tuesday expiry), 6-Jan-2026 (lot 65), 3-Aug-2026 (closing auction 3:15).
+- [ ] P21 data (31 co. ab tak: P19 13 + P21 18) se WCS test shuru jab ~100 ho jaayein.

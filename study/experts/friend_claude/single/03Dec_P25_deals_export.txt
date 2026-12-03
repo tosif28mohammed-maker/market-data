@@ -1,0 +1,7 @@
+===== Prompt 03Dec_P25 — bulk/block deal + insider export (Tickertape) =====
+CHAT RULE: Do NOT write the answer in the chat. Create the downloadable file(s) named below. In chat write only: "File ready". Turn web search ON. Use the connected Tickertape tool. Never invent numbers; blank if not found; label CONFIRMED / REPORTED / UNSURE. No buy/sell advice. Do not ask what to do — start now.
+Your Tickertape deals tool reportedly holds NSE+BSE bulk/block deals since 2015. Export, as raw rows (one row per deal, with client name):
+A) For these 8 stocks, 1-Jan-2023 to today: NAVINFLUOR, SANSERA, WELCORP, SHYAMMETL, GCSL, MAHABANK, AJANTPHARM, KARURVYSYA.
+B) For all current Nifty 100 + Nifty Midcap 150 stocks, 1-Jan-2025 to today (do as many as fit; say where you stopped).
+C) Insider (PIT) trades for the 8 stocks, 1-Jan-2024 to today, raw rows if the tool gives names, else monthly totals.
+OUTPUT FILES: 03Dec_P25_deals.csv columns: symbol,date,exchange,deal_type(bulk/block),client,buy_sell,qty,avg_price,value_cr,pct_equity,source ; 03Dec_P25_insider.csv columns: symbol,date_or_month,person,category,buy_sell,qty,value_cr,source ; 03Dec_P25_answer.md (coverage, where stopped, data gaps).
