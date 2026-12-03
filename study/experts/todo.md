@@ -326,3 +326,9 @@ Updated: 2026-12-02 23:35
 - [ ] Holdings watch (P22): AJANTPHARM promoter pledge ~13% equity, 6-Nov 'top-up call' -> SAST Reg31 filings watch; SANSERA MF -4.9 pts 2 qtr + promoter sale; SHYAMMETL QIP upto Rs4500cr enabling; WELCORP FII 23% (FII-driven); GCSL warrants Rs358 (lock-in khulne par supply), Nov net bulk sell; MAHABANK/KARUR = RBI 4-Dec.
 - [ ] P23: 6 strategy ka koi public saboot nahi -> khud test, regime split: 20-Nov-2024, 1-Sep-2025 (Tuesday expiry), 6-Jan-2026 (lot 65), 3-Aug-2026 (closing auction 3:15).
 - [ ] P21 data (31 co. ab tak: P19 13 + P21 18) se WCS test shuru jab ~100 ho jaayein.
+
+## 3 Dec 2026 (P21b, P25)
+- [x] data/fundamentals_nifty100.csv (P19+P21+P21b jode). Baaki P21c (ENRIN se).
+- [ ] data/deals/tickertape_deals_2023_2026.csv (3,757 rows; 331 duplicate — dedupe pehle) + insider 8 holdings. Test: bade promoter/director sell ke baad 20/60 din return vs normal (event study).
+- [ ] P25 andaza seekh: KARUR peak 17-Nov se theek pehle 11-17 Nov me director B Ramesh Babu 30k + promoter group (Jeevarekha 30k, Usha, Mani, Nageswari) cluster selling = early signal tha. Niyam test: '5 din me 3+ insider sell' -> agle 20 din.
+- [ ] AJANTPHARM: promoter Ravi Agrawal Trust 9-Jun-2026 34.5 lakh share (~Rs1,024 cr) beche + ab pledge top-up. GCSL: promoter group Talent Investment Jan-2026 ~5.6 lakh beche.
