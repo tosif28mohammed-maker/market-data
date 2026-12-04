@@ -1,4 +1,4 @@
-# Intraday paper — 2026-12-04 (update 12:30 IST)
+# Intraday paper — 2026-12-04 (update 20:55 IST)
 
 Paper hai, asli paisa/order nahi. Option bhaav Black-Scholes + India VIX se andaza (robot ke paas live option bhaav nahi).
 S&P raat +0.06%, Nifty 20 din +7.7%, gap watch 31 shares
