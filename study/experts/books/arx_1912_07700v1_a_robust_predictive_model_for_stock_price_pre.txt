@@ -1,0 +1,421 @@
+A Robust Predictive Model for Stock Price Prediction Using Deep Learning and Natural Language Processing (arXiv 1912.07700v1, open access paper)
+
+          A Robust Predictive Model for Stock Price
+         Prediction Using Deep Learning and Natural
+                    Language Processing
+                         Sidra Mehtab                                                           Jaydip Sen
+             School of Computing and Analytics                                     School of Computing and Analytics
+                NSHM Knowledge Campus                                                  NSHM Knowledge Campus
+                        Kolkata, INDIA                                                       Kolkata, INDIA
+             email: sidramehtab.18@nshm.edu.in                                        email: jaydip.sen@nshm.com
+
+
+
+    Abstract—Prediction of future movement of stock prices            Sen proposes a granular approach to stock price
+has been a subject matter of many research work. There is a        prediction in short-term time frame using machine learning-
+gamut of literature of technical analysis of stock prices where    and deep learning-based models [9-10].
+the objective is to identify patterns in stock price movements
+and derive profit from it. Improving the prediction accuracy           There is also an extent of literature on technical analysis
+remains the single most challenge in this area of research. We     of stock prices where the objective is to identify patterns in
+propose a hybrid approach for stock price movement                 stock movements and derive profit from it. The literature is
+prediction using machine learning, deep learning, and natural      geared towards making money from stock price movements,
+language processing. We select the NIFTY 50 index values of        and various indicators like Bollinger Band, Moving Average
+the National Stock Exchange (NSE) of India, and collect its        Convergence Divergence (MACD), Relative Strength Index
+daily price movement over a period of three years (2015 –          (RSI), Moving Average, Momentum Stochastics, Meta Sine
+2017). Based on the data of 2015 – 2017, we build various          Wave etc., have been devised towards this end. There are
+predictive models using machine learning, and then use those       also patterns like Head and Shoulders, Triangle, Flag,
+models to predict the closing value of NIFTY 50 for the period     Fibonacci Fan, Andrew's Pitchfork etc., which are
+January 2018 till June 2019 with a prediction horizon of one       extensively used by traders for gain. These approaches
+week. For predicting the price movement patterns, we use a         provide the user with visual manifestations of the indicators
+number of classification techniques, while for predicting the
+                                                                   which helps the ordinary investors to understand which way
+actual closing price of the stock, various regression models
+                                                                   stock prices may move.
+have been used. We also build a Long and Short-Term Memory
+(LSTM)-based deep learning network for predicting the                  In this paper, we propose several machine learning and
+closing price of the stocks and compare the prediction             deep learning-based predictive models for predicting NIFTY
+accuracies of the machine learning models with the LSTM            50 stock price movement in NSE of India. We use daily
+model. We further augment the predictive model by                  stock price values for three years during 2015 – 2017 for
+integrating a sentiment analysis module on twitter data to         building the models, and apply the models to predict stock
+correlate the public sentiment of stock prices with the market     price movement and actual closing value of the stock with a
+sentiment. This has been done using twitter sentiment and
+                                                                   forecast horizon of one week on the test data. For the
+previous week closing values to predict stock price movement
+for the next week. We tested our proposed scheme using a
+                                                                   purpose of testing, we use NIFTY 50 stock price data during
+cross validation method based on Self Organizing Fuzzy Neural      the period of January 2018 till June 2019. The predictive
+Networks (SOFNN) and found extremely interesting results.          model is further augmented by incorporating a sentiment
+                                                                   analysis module that analyses public sentiments in Twitter on
+   Keywords—Stock         Price    Prediction,   Classification,   NIFTY 50 stocks. The output of the sentiment analysis
+Regression, LSTM, Sentiment Analysis, Granger Causality,           module is used as the second input to the model in addition
+Cross-validation, Self-Organizing Fuzzy Neural Networks.           to the historical NIFTY 50 data for the purpose of predicting
+                                                                   future stock price movement. Following the approach
+                      I.    INTRODUCTION                           proposed by Mittal and Goel, we have classified the public
+                                                                   sentiment in Twitter into four classes and studied the causal
+    Prediction of future movement of stock prices has been         effect of those sentiment classes on NIFTY 50 stock price
+the subject matter of many research work. On one hand, we          movement using Granger Causality Test [11].
+have proponents of the Efficient Market Hypothesis who
+claim that stock prices cannot be predicted. On the other              The rest of the paper is organized as follows. In Section
+hand, there are work that have shown that, if correctly            II, we explicitly define the problem at hand. Section III
+modeled, stock prices can be predicted with a fairly               provides a brief review of the related work on stock price
+reasonable degree of accuracy. The latter have focused on          movement prediction. In Section IV, we describe our
+choice of variables, appropriate functional forms and              research methodology. Extensive results on the performance
+techniques of forecasting. In this regard, Sen and Datta           of the predictive models are presented in Section V. This
+Chaudhauri propose a novel approach of stock price                 describes the details of all the predictive models built in this
+forecasting based on a time series decomposition approach of       work and the results they have produced. Finally Section VI
+the stock prices time series [1-8].                                concludes the paper.
+
+
+
+
+XXX-X-XXXX-XXXX-X/XX/$XX.00 ©20XX IEEE
+                 II.          PROBLEM STATEMENT                   value of the index, (iv) Low value of the index, (v) Close
+    The goal of our work is to collect the stock price of         value of the index, and (vi) Volume of the stock traded on a
+NIFTY 50 from the NSE of India and develop a robust               given date.
+forecasting framework for the stock price movement. We                 Using the six variables in the raw data, we derive the
+contend that price movement behavior on daily basis can be        following variables that we use later on for building our
+learned by powerful machine learning and deep learning-           predictive models. We used two approaches in forecasting -
+based approaches, and that knowledge can be gainfully             regression and classification. The two approaches involved a
+applied for predicting future price movement of stocks. In        little differences in using some of the variables, which we
+this work, we choose the prediction horizon as one week. We       will describe and explain later in this Section.
+hypothesize that the learning-based approaches can be
+further augmented by sentiment analysis of social media data          The following nine variables are derived and used in our
+in Twitter so that stock price movement can be predicted          forecasting models:
+with even higher accuracy. Here, we are not addressing the            a) month: it refers to the month to which a given record
+problem of forecasting of short-term movement of stock            belongs. This variable is coded into a numeric data, with "1"
+price for intra-day trader. Rather, our analysis will be more     referring to the month of January and "12" referring to the
+relevant to a long-term investors with an objective of long-      month of December. The value of the variable Month lies in
+term growth of stock prices.                                      the range [1, 12].
+    At any point of time in the Indian economy, given the             b) day_month: this variable refers to the day of the month
+appetite of financial market players including individuals,       to which a given record belongs. It is a numeric variable
+domestic institutions and foreign financial institutions, there   lying within the range [1, 31]. For example, the date 14th
+is a finite amount of fund that are deployed in the stock         February 2015 will have a value 14 against the variable
+market. This amount discounts the entire macroeconomics of        day_month.
+that time. This fund would be distributed among various
+stocks. Thus, on daily basis, if some stock prices are rising,        c) day_week: it is a numeric variable that refers to the day
+some other stock prices should be falling. Using our              of the week corresponding to a given record. This variable
+proposition, it will be possible for an investor to predict the   lies in the range [1, 5]. Monday is coded as 1, while Friday is
+movement pattern of NIFTY 50 which generally depicts the          coded as 5.
+stock market sentiment in India. The approach builds in               d) close_norm: it is a numeric variable that is computed
+indicators like momentum, pivot points and range, all based       as a standardized value of the percentage change in the Close
+on daily data on stock prices.                                    prices on two successive days. The computation of the
+                                                                  variable is done as follows. Suppose, we have two successive
+                       III.     RELATED WORK                      days: D1 and D2. Let the Close price of the stock for D1 is X1
+    The existing propositions in the literature for stock price   and that for D2 is X2. Then, close_norm for D2 computed as
+movement and stock rice predictions can be broadly                (X2 - X1)/X1 in terms of percentage.
+classified into three broad categories based on the choice of         e) low_norm: it is computed in the similar way as
+variables and approaches and techniques adopted in                close_norm as the percentage change in the Low values over
+modeling. The first category includes approaches that use         two successive days.
+simple regression techniques on cross sectional data [12-14].
+These models don’t yield very accurate results since stock            f) high_norm: it is also computed in the same way as the
+price movement is a highly non-linear process. The                close_norm as the percentage change in the High values over
+propositions in the second category exploit time series           two consecutive days.
+models and techniques using econometric tools like                   g) open_norm: this variable is also computed in the same
+Autoregressive Integrated Moving Average (ARIMA),                 way as close_norm as the percentage change in the Close
+Granger Causality Test, Autoregressive Distributed Lag            values over successive days.
+(ARDL) and Quantile Regression to forecast stock prices
+[15-17]. The third strand includes propositions using                h) vol_norm: computed as the percentage change in
+machine learning, deep learning and natural language              Volume over two consecutive days.
+processing for prediction of stock returns [17-19].                  k) range_norm: it is computed as a percentage change in
+    The drawback of the majority of the existing propositions     Range values for two successive days – the range on a day is
+in literature for stock price prediction is their inability to    computed as the difference between the High and the Low
+accurately predict highly dynamic and fast changing patterns      values on that day.
+in stock price movement. The current work attempts to                 After, we compute the values of the above nine variables
+address this shortcoming by exploiting the power of machine       for each day, for the NIFTY 50 data for the period January 2,
+learning with sentiment analysis of the social media.             2015 – June 28, 2019, we develop the machine learning and
+                                                                  deep learning models for classification and regression for
+                       IV.      METHODOLOGY                       predictive modeling.
+    In Section II, we mentioned that the goal of this work is         We use the data for the first three years (i.e., 2015 –
+to develop a framework for daily price movement of NIFTY          2017) for training the models, and test the models using the
+50. We collect the NIFTY 50 daily data from the period            remaining data, i.e., data for the period January 2, 2018 till
+January 2, 2015 till June 28, 2019 from the Yahoo Finance         June 28, 2019. In regression approach, based on the
+website [20]. The raw data consists of the following              historical movement of the stock prices, we predict the stock
+variables: (i) Date, (ii) Open value of the index, (iii) High     price for a horizon of one week. We use close_norm as the
+response variable, which is a continuous numeric variable.              been defined as calm, happy, alert and kind [11]. The
+The objective of the regression technique is to predict the             classified mood and the close_norm values of NIFTY 50 are
+close_norm value for each day in the next week, based on the            then fed as input to the SOFNN algorithm for predicting the
+historical data of stock price movement till the current week.          future values of the close_norm values of NIFTY 50.
+If the predicted close_norm is positive, then it will indicate
+that there is an expected rise the stock price on that day in               Motivated by the work of Mittal and Goel, we deploy
+comparison to its previous day, while a negative close_norm             Granger Causality test in order to validate our hypothesis that
+will indicate a fall in the stock price on the day.                     mood values returned by sentiment analysis algorithm has a
+                                                                        strong causality on the future values of the actual close_norm
+    In the classification approach, the response variable               values [11]. For this purpose, we compute the p-values of the
+close_norm is a categorical variable having two labels. For             Granger test for several lag periods. The p-value here
+developing the classification-based modes, we converted                 indicates the statistical significance of our hypothesis. In
+close_norm into a categorical variable that belongs to one of           other words, it depicts the likelihood of getting the causality
+the two classes – “0” or “1”. The value “0” indicating a                information by random chance. Thus, it is clear that lower p-
+negative close_norm value, while “1” signifying a positive              values imply stronger causality and higher predictive power.
+close_norm value. Hence, if the forecast model expects a rise
+                                                                            Since Granger Causality approach is based on linear
+in the close_norm value on the next day, then the close_norm
+for next day will be “1”. A predicted negative value of the             models, and we suspect a high degree of nonlinearity
+close_norm on the next day will be indicated by a “0”.                  between sentiment status measured by the mood values and
+                                                                        the actual close_norm values, we focus on developing
+   For both classification and regression approaches, we                nonlinear predictive models using mood values at different
+experimented with two cases.                                            lag (maximum lag value being used is 3 days) and the
+                                                                        current value of close_norm. Again, following the approach
+     Case I: We used the data for the period January 2, 2015            of Mittal and Goel, we designed a non-linear predictive
+till December 29, 2017 that consisted of 737 daily records,             model using Self-Organizing Fuzzy Neural Network
+for training the model. The predictive models are tested on             (SOFNN). Unlike Mittal and Goel, we use NEFCLASS for
+the training data itself to compute accuracy of the models on           JAVA for implementing SOFNN algorithm by designing a
+the training data. Thus, in this case, we make prediction on            five-layer fuzzy neural network that utilizes ellipsoidal
+weekly basis on the training data.                                      function as its basis function [11].
+     Case II: We apply the predictive models on the test data.              For measuring the accuracy of the SOFNN-based
+The test data comprises of data for the period January 2,               sentiment analysis-integrated model, however we don’t use
+2018 till June 28, 2019. The predictive power of the models             the k-fold sequential cross validation (k-SCV) [11]. Instead,
+is tested on the test data on prediction horizon of one week.           we train our predictive model on data till a given day, and
+    We use eight approaches to classification and eight                 test the the model by predicting the close_norm values for
+approaches to regression for building our forecasting                   the next week, and then compute the MAPE and the
+framework. The following classification models are built: (i)           correlation between the actual and predicted values of
+Logistic Regression, (ii) K-Nearest Neighbor (iii) Decision             close_norm.
+Tree, (iv) Bagging, (v) Boosting, (vi) Random Forest, (vii)
+Artificial Neural Network, and (viii) Support Vector                                     V.    PERFORMANCE RESULTS
+Machines. The models are tested using the following
+metrics: (i) sensitivity, (ii) specificity, (iii) positive predictive       In this Section, we provide a detailed discussion on the
+value, (iv) negative predictive value, and (v) classification           forecasting techniques that we have used and the results
+accuracy.                                                               obtained using those techniques. We first discuss the
+                                                                        classification techniques, then the regression techniques and
+    In similar line, we designed eight regression models                finally the sentiment analysis based SOFNN model.
+using the following methods: (i) Multivariate Regression, (ii)
+Decision Tree, (iii) Bagging, (iv) Boosting, (v) Random                     For evaluating the classification-based models, we use
+Forest, (vi) Artificial Neural Network, (vii) Support Vector            the following metrics:
+Machine, and (viii) Long- and Short-Term Memory (LSTM)                      Sensitivity: It is the ratio of the true positives (correctly
+Network. Among these approaches, LSTM is a deep learning                identified “1”s) to the total number of positives in the test
+method, while the rest are based on machine learning. For               dataset expressed as a percentage.
+the regression methods, we use Mean Absolute Percentage
+Error (MAPE), and correlation coefficient between the                       Specificity: It is the ratio of the true negatives (correctly
+actual and predicted values of the response variable (e.g.,             identified “0”s) to the total number of negatives in the test
+close_norm) as the two metrics.                                         dataset expressed as a percentage.
+
+    For further augmenting the predictive models, we use                   Positive Predictive Value (PPV): It is the ratio of the
+twitter sentiment analysis of NIFTY 50 related tweets during            number of true positives to the sum of the true positive cases
+the training and test periods. The raw tweets are first                 and false positive cases expressed as a percentage.
+extracted from the Twitter using Twitter Streaming APIs in                 Negative Predictive Value (NPV): It is the ratio of the
+Python. The raw tweets are preprocessed using bag-of-words              number of true negative cases to the sum of the true negative
+and lemmatization approaches in the SpaCy toolkit in                    cases and false negative cases expressed as a percentage.
+Python. The cleaned tweets are then fed into sentiment
+analysis algorithm in Python that classifies the tweets into               Classification Accuracy (CA): It is the ratio of the
+four mood classes for each day. Following the approach                  number of cases which are correctly classified to the total
+proposed by Mittal and Goel, the four mood classes have                 number of cases expressed as a percentage.
+    For comparing the performance of the regression models,                TABLE VIII.       SVM CLASSIFICATION RESULTS
+we use the Mean Absolute Percentage Error (MAPE) values                                   Case I                 Case II
+                                                                        Stock
+and the product moment correlation values between the                                Training Data             Test Data
+predicted and actual close_norm values of NIFTY 50. Tables                        Sensitivity    64.71   Sensitivity     71.67
+I – VIII depict the performance results of the machine                 NIFTY
+                                                                                  Specificity    78.53   Specificity     75.34
+                                                                                  PPV            18.13   PPV             20.77
+learning-based classification models.                                    50
+                                                                                  NPV            96.80   NPV             96.72
+                                                                                  CA             77.58   CA              75.03
+   TABLE I.       LOGISTIC REGRESSION CLASSIFICATION RESULTS
+
+       Stock
+                        Case I                  Case II              The performance results of the machine learning-based
+                   Training Data               Test Data         regression models are presented in Tables IX – XV.
+                 Sensitivity   42.86    Sensitivity     72.46
+                 Specificity   94.32    Specificity     81.08
+      NIFTY
+                 PPV           70.91    PPV             60.48            TABLE IX.       MULTIVARIATE REGRESSION RESULTS
+        50
+                 NPV           83.62    NPV             88.05
+                 CA            81.74    CA              78.62                             Case I                Case II
+                                                                        Stock
+                                                                                     Training Data             Test Data
+                                                                       NIFTY      Correlation     0.56   Correlation     0.53
+          TABLE II.       KNN CLASSIFICATION RESULTS
+                                                                         50       MAPE           35.02   MAPE           90.00
+                         Case I                Case II
+        Stock
+                    Training Data             Test Data                  TABLE X.        DECISION TREE REGRESSION RESULTS
+                  Sensitivity   64.29   Sensitivity    10.63
+                  Specificity   94.67   Specificity    94.98                              Case I                Case II
+       NIFTY                                                            Stock
+                  PPV           79.59   PPV            45.83                         Training Data             Test Data
+         50                                                            NIFTY      Correlation     0.98   Correlation     0.02
+                  NPV           89.13   NPV            72.67
+                  CA            87.25   CA             70.90             50       MAPE           60.73   MAPE           78.37
+
+  TABLE III.     DECISION TREE (CART) CLASSIFICATION RESULTS               TABLE XI.         BAGGING REGRESSION RESULTS
+
+                         Case I                  Case II                                  Case I                Case II
+       Stock                                                            Stock
+                    Training Data              Test Data                             Training Data             Test Data
+                 Sensitivity    40.66     Sensitivity    36.23         NIFTY      Correlation     0.70   Correlation     0.51
+                 Specificity    92.18     Specificity    89.77           50       MAPE           23.47   MAPE           29.32
+      NIFTY
+                 PPV            62.71     PPV            58.59
+        50
+                 NPV            82.78     NPV            77.89             TABLE XII.        BOOSTING REGRESSION RESULTS
+                 CA             79.60     CA             74.48
+                                                                                          Case I                Case II
+                                                                        Stock
+                                                                                     Training Data             Test Data
+        TABLE IV.       BAGGING CLASSIFICATION RESULTS                 NIFTY      Correlation     0.69   Correlation     0.55
+                        Case I                  Case II                  50       MAPE           16.72   MAPE           21.34
+       Stock
+                   Training Data               Test Data
+                 Sensitivity   68.13    Sensitivity     41.06           TABLE XIII.     RANDOM FOREST REGRESSION RESULTS
+                 Specificity   96.80    Specificity     85.33
+      NIFTY                                                                               Case I                Case II
+                 PPV           87.32    PPV             52.80           Stock
+        50                                                                           Training Data             Test Data
+                 NPV           90.38    NPV             78.37
+                 CA            89.80    CA              72.69          NIFTY      Correlation     0.95   Correlation     0.65
+                                                                         50       MAPE           15.23   MAPE           19.35
+   TABLE V.       BOOSTING (ADABOOST) CLASSIFICATION RESULTS
+                                                                                TABLE XIV.     ANN REGRESSION RESULTS
+                        Case I                   Case II
+      Stock                                                                               Case I                Case II
+                   Training Data               Test Data                Stock
+                Sensitivity    100.00    Sensitivity     54.60                       Training Data             Test Data
+                Specificity    100.00    Specificity     79.67         NIFTY      Correlation     0.73   Correlation     0.42
+      NIFTY                                                              50       MAPE           12.32   MAPE           25.72
+                PPV            100.00    PPV             45.89
+        50
+                NPV            100.00    NPV             84.75
+                CA             100.00    CA              73.66                  TABLE XV.      SVM REGRESSION RESULTS
+                                                                                          Case I                Case II
+     TABLE VI.       RANDOM FOREST CLASSIFICATION RESULTS               Stock
+                                                                                     Training Data             Test Data
+                        Case I                   Case II               NIFTY      Correlation     0.71   Correlation     0.75
+      Stock                                                              50       MAPE           17.31   MAPE           13.59
+                   Training Data               Test Data
+                Sensitivity    37.36     Sensitivity     72.95
+                Specificity    88.46     Specificity     63.51
+      NIFTY                                                          Finally, we apply a deep learning technique of regression
+                PPV            51.13     PPV             44.41
+        50                                                       using LSTM networks. LSTM is a variant of Recurrent
+                NPV            81.37     NPV             85.45
+                CA             75.97     CA              66.21   Neural Networks (RNNs) - neural networks with feedback
+                                                                 loops [21]. In such networks output at the current time slot
+          TABLE VII.      ANN CLASSIFICATION RESULTS             depends on the current inputs as well as previous state of the
+                        Case I                   Case II         network. However, LSTM overcomes the problem of
+      Stock                                                      vanishing and exploding gradients of RNNs during
+                   Training Data               Test Data
+                Sensitivity    68.12     Sensitivity      7.73   backpropagation in learning the weights of the network links
+                Specificity    91.31     Specificity     99.95   [21]. We use Python programming language and the
+      NIFTY
+                PPV            75.81     PPV             99.98   Tensorflow deep learning framework for implementing a
+        50
+                NPV            87.76     NPV             73.06
+                CA             83.17     CA              73.66   LSTM network and utilize the network to predict the
+close_norm values of NIFTY 50 time series on a weekly              metrics. However, for the test data set, Random Forest has
+forecast horizon. We have used Mean Absolute Error (MAE)           yielded the best results, on the average. Due to imbalanced
+as the loss function and ADAM as the optimizer. However,           nature of the NIFTY 50 dataset, ANN is found to have
+we train the network with different epoch values and batch         performed best on specificity and PPV, while performing
+sizes of the data under different cases and for different stocks   poorly on sensitivity. As expected, SVM has performed quite
+in order to obtain the optimum performance of the network.         well on all metrics except PPV.
+                                                                      For the regression techniques, we find while LSTM
+               TABLE XVI.   LSTM REGRESSION RESULTS                outperforms all machine learning techniques, it is
+                         Case I                 Case II            outperformed by the sentiment-augmented SOFNN
+       Stock                                                       algorithm based on natural language processing.
+                    Training Data              Test Data
+      NIFTY      Correlation    0.99     Correlation     0.99
+        50       MAPE           8.70     MAPE           10.75
+                                                                                              VI.     CONCLUSION
+                                                                       In this paper, we have presented several approaches to
+    For the NIFTY 50 training data, we use 80 epochs with a        stock price and movement prediction on a weekly forecast
+batch size of 60. On completion of the epoch 72, the loss was      horizon using eight regression and eight classification
+found to have converged to as low as 0.0102, which then            methods. These models are based on machine learning and
+slowly increased to a value of 0.0678, at the end of the epoch     deep learning approaches. We built, fine-tuned, and tested
+80. For test data set, 70 epochs with batch size 60 were found     these models using daily historical data of NIFTY 50 during
+to be adequate. The loss converged to 0.0102 at the end of         January 2, 2015 till June 28, 2019. The raw data is suitably
+epoch 62, and slowly increased to 0.0251 at the completion         pre-processed and suitable variables are identified for
+of the epoch 70. Table XVI presents the results obtained           building predictive models. After designing and testing the
+using the LSTM-based regression model.                             machine learning and deep learning-based models, the
+    Now, we present the results of our sentiment analysis-         predictive framework is further augmented by bringing in
+augmented predictive model. First, we present the p-values         public sentiment in the social media in addition to the
+of the Granger Causality test between the moods and the            historical stock prices, as the two inputs a fuzzy neural
+actual value of close_norm in the training data set at different   network-based SOFNN algorithm. The performance of this
+lags. Table XVII presents the results. The mood states             sentiment analysis-enhanced model is found to be the best
+calmness and happiness are found to be having stronger             among all models in its ability to accurately forecast the
+causality on the close_norm values. These moods are                stock price movement of NIFTY 50. The study has
+expected to yield more accurate prediction of close_norm.          conclusively proved that public sentiments in the social
+                                                                   media serve as a very significant input in predictive model
+                                                                   building for stock price movement.
+     TABLE XVII. GRANGER TEST P-VALUES AT DIIFERENT LAGS
+
+                                 Sentiment Class                                                  REFERENCES
+        Lag
+                   Clam         Happy       Alert      Kind
+                                                                   [1]   J. Sen and T. Datta Chaudhuri, "An alternative framework for time
+         1         0.0317       0.5867     0.0432     0.1278             series decomposition and forecasting and its relevance for portfolio
+         2         0.0389       0.2374     0.2168     0.1325             choice - a Comparative study of the Indian consumer durable and
+         3         0.0217       0.0874     0.3124     0.1653             small cap sector," Journal Economics Library, vol. 3, no. 2, pp. 303 -
+         4         0.0047       0.0542     0.3456     0.1732             326, 2016.
+         5         0.0154       0.0673     0.1257     0.2345
+                                                                   [2]   J. Sen and T. Datta Chaudhuri, "Decomposition of time series data of
+                                                                         stock markets and its implications for prediction - an application for
+TABLE XVIII. PERFORMANCE OF SENTIMENT AUGMNETED ALGORITHM                the Indian auto sector," In Proceedings of the 2nd National
+                                                                         Conference on Advances in Business Research and Management
+                       Case I                    Case II
+                                                                         Practices(ABRMP'2016), Kolkata, India, pp. 15-28.
+    ALGO            Training Data               Test Data
+                                                                   [3]   J. Sen and T. Datta Chaudhuri, "An investigation of the structural
+                Correlation       1.00   Correlation        1.00         characteristics of the Indian IT sector and the capital goods sector - an
+                                                                         application of the R programming language in time series
+    SOFNN       MAPE              4.37   MAPE               5.37
+                                                                         decomposition and forecasting," Journal of Insurance and Financial
+                Matched Cases     93 %   Matched Cases      86%          Management, vol. 1, no. 4, pp. 68 - 132, 2016.
+                                                                   [4]   J. Sen and T. Datta Chaudhuri, "A time series analysis-based
+                                                                         forecasting framework for the Indian healthcare sector," Journal of
+    The performance of the SOFNN algorithm with                          Insurance and Financial Management, vol. 3, no. 1, pp. 66 - 94, 2017.
+sentiment augmentation is presented in Table XVIII. First,
+                                                                   [5]   J. Sen and T. Datta Chaudhuri, "A predictive analysis of the Indian
+the SOFNN model is prepared using the training data set.                 FMCG sector using time series decomposition-based approach,"
+Then the sentiment values are provided as the second input               Journal of Economics Library, vol. 4, no. 2, pp. 206 - 226, 2017.
+to the model and the close_norm values are predicted for the       [6]   J. Sen, "A time series analysis-based forecasting approach for the
+next 5 days (i.e., one week). Same steps are repeated for the            Indian realty sector," International Journal of Applied Economic
+test dataset with same forecast horizon. The metric “matched             Studies, vol. 5, no. 4, pp. 8 - 27, 2017.
+cases” represents the percentage of cases the algorithm has        [7]   J. Sen, "A robust analysis and forecasting framework for the Indian
+been successfully able to catch the up/down pattern of the               mid cap sector using time series decomposition," Journal of Insurance
+                                                                         and Financial Management, vol. 3, no. 4, pp. 1- 32, 2017.
+stock price (i.e., close_norm) movement. It may be observed
+                                                                   [8]   J. Sen and T. Datta Chaudhuri, "Understanding the sectors of Indian
+that the SOFNN augmented with sentiment analysis has                     economy for portfolio choice," International Jouranl of Business
+outperformed the deep learning-based LSTM model.                         Forecasting and Marketing Intelligence, vol. 4, no. 2, pp. 178-222,
+                                                                         2018.
+   Among the classification techniques, Boosting quite
+                                                                   [9]   J. Sen and T. Datta Chaudhuri, "A robust predictive model for stock
+expectedly, performed the best for the training data set for all         price forecasting," In Proceedings of the 5th International Conference
+     on Business Analytics amd Intelligence, Bangalore, India, Dec 11-13,
+     2017.
+[10] J. Sen, “Stock price prediction using machine learning and deep
+     learning frameworks,” In Proceedings of the 6th International
+     Conference on Business Analytics and Intelligence, Bangalore, India,
+     December 20 – 22, 2018.
+[11] A. Mittal and A. Goel, “stock prediction using twitter sentiment
+     analysis”, Technical Report, Stanford University, 2012.
+[12] J. Jaffe, D. B. Keim, and R. Westerfield, "Earnings yields, market
+     values and stock returns," Journal of Finance, vol. 44, pp. 135 - 148,
+     1989.
+[13] E. F. Fama and K. R. French, "Size and book-to-market factors in
+     earnings and returns," Journal of Finance, vol 50, no. 1, pp. 131 - 155,
+     1995.
+[14] A. Chui and K. Wei, "Book-to-market, firm size, and the turn of the
+     year effect: evidence from Pacific basin emerging markets," Pacific
+     Basin Finance Journal, vol. 6, no. 3- 4, pp. 275 - 293, 1998.
+[15] A. Adebiyi, O. Adewumi, and C. K. Ayo, "Stock price prediction
+     using the ARIMA model," In Proc. of the International Conference on
+     Computer Modelling and Simulation, Cambridge, UK, pp. 105 - 111,
+     2014.
+[16] P Mondal, L. Shit, and S. Goswami, "Study of effectiveness of time
+     series modeling (ARMA) in forecasting stock prices," International
+     Journal of Computer Science, Engineering and Applications, vol. 4,
+     pp. 13 - 29, 2014.
+[17] M. Mostafa, "Forecasting stock exchange movements using neural
+     networks: empirical evidence from Kuwait," Expert Systems with
+     Applications, vol. 37, pp. 6302 - 6309, 2010.
+[18] Q. Wu, Y. Chen, and Z. Liu, "Ensemble model of intellligent
+     paradigms for stock market forecasting," In Proceedings of the IEEE
+     1st International Workshop on Knowledge Discovery and Data
+     Mining, Washington DC, USA, pp. 205 – 208, 2008.
+[19] T. A. Siddiqui and Y. Abdullah, "Developing a nonlinear model to
+     predict stock prices in India: an artificial neural networks approach,"
+     IUP Journal of Applied Finance, vol. 21, no. 3, pp. 36 - 39, 2015.
+[20] Yahoo Fiance Website: http://in.finance.yahoo.com
+[21] A. Geron, Hands-on Machine Learning with Scikit-Learn Keras &
+     Tensorflow, O’Reilly Publications, USA, 2019.
+

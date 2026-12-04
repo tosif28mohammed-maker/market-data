@@ -1,0 +1,432 @@
+Robust Analysis of Stock Price Time Series Using CNN and LSTM-Based Deep Learning Models (arXiv 2011.08011v2, open access paper)
+
+  This is the accepted version in the 4th IEEE Int. Conf. on Electronics, Communication and Aerospace Technology (ICECA’20), Coimbatore, INDIA, Nov 5 – 7, 2020
+
+
+
+  Robust Analysis of Stock Price Time Series Using
+   CNN and LSTM-Based Deep Learning Models
+
+            Sidra Mehtab                                                 Jaydip Sen                                          Subhasis Dasgupta
+     Department of Data Science                                 Department of Data Science                               Department of Data Science
+       Praxis Business School                                     Praxis Business School                                   Praxis Business School
+          Kolkata, INDIA                                             Kolkata, INDIA                                            Kolkata, INDIA
+      email: smehtab@acm.org                                    email: jaydip.sen@acm.org                                email: subhasis@praxis.ac.in
+
+    Abstract— Prediction of stock price and stock price                            patterns in stock price movement so that profitable decisions
+movement patterns has always been a critical area of research.                     can be made on stock market investments. A gamut of
+While the well-known efficient market hypothesis rules out any                     indicators has been proposed in the literature for
+possibility of accurate prediction of stock prices, there are                      characterizing the behavior of stock price movement. Some
+formal propositions in the literature demonstrating accurate                       of the important indicators like moving average convergence
+modeling of the predictive systems can enable us to predict                        divergence (MACD) and meta sine wave etc., provide the
+stock prices with a very high level of accuracy. In this paper,                    potential investors with visual representations enabling them
+we present a suite of deep learning-based regression models                        to make wise decisions in investments in the stock market.
+that yields a very high level of accuracy in stock price
+prediction. To build our predictive models, we use the                                  In this work, we present a suite of regression models for
+historical stock price data of a well-known company listed in                      forecasting of future stock prices of a well-known company
+the National Stock Exchange (NSE) of India during the period                       listed in the National Stock Exchange (NSE) of India. The
+December 31, 2012 to January 9, 2015. The stock prices are                         proposition includes three regression models that are built on
+recorded at five minutes interval of time during each working                      convolutional neural networks (CNNs) and four predictive
+day in a week. Using these extremely granular stock price data,                    models based on long-and-short-term memory (LSTM)
+we build four convolutional neural network (CNN) and five                          networks. The models differ in their architectural designs and
+long- and short-term memory (LSTM)-based deep learning
+                                                                                   input data structures.
+models for accurate forecasting of the future stock prices. We
+provide detail results on the forecasting accuracies of all our                        The contributions of the paper are three-fold. First, unlike
+proposed models based on their execution time and their root                       most of the existing propositions in the literature, the models
+mean square error (RMSE) values.                                                   presented here are designed to handle extremely granular
+    Keywords—Stock Price Prediction, Regression, Long and                          stock price data collected at 5 min interval of time. Second,
+Short-Term Memory Network, Convolutional Neural Network,                           our propositions include deep learning models that provide a
+Walk-Forward Validation, Multivariate Time Series.                                 very high level of accuracy in stock price forecasting. The
+                                                                                   most accurate model in this work yields a value of 0.00625
+                          I.     INTRODUCTION                                      as a ratio of root mean square error (RMSE) to the mean
+     Analysis of financial time series and prediction of future                    value of the target variable in the test data set. Third, the
+stock prices and future stock price movement patterns have                         proposed models are very fast in execution. The fastest
+been an active area of research over a considerable period of                      model took to 83.42s to execute over a training dataset
+time. While there are people who believe in the well-known                         consisting of 19500 records and a test dataset with 20500
+efficient market hypothesis and claim that it is impossible to                     records on the target hardware platform.
+forecast stock prices accurately, propositions exist in the                            The rest of the paper is organized as follows. In Section
+literature that demonstrate that it is possible to predict the                     II, we very briefly discuss some related work on forecasting
+values of stock prices with a very high level of accuracy                          of stock prices. Section III presents a detailed discussion on
+using optimally designed and fine-tuned models. The latter                         the stock price data that we have used, and the research
+have focused on the choice of variables, appropriate                               methodology we followed in this work. Detailed
+functional forms, and techniques of forecasting. Time series                       experimental results on the performance of our proposed
+decomposition of stock price data is also a popular approach                       suite of models are presented in Section IV. Finally, we
+for stock price forecasting [1-2]. The use of machine                              conclude the paper in Section V.
+learning and deep learning-based approaches are also
+adopted in some propositions [3]. An approach based on text                                                  II.    RELATED WORK
+mining and natural language processing in analyzing the                                Forecasting of future stock prices and stock price
+sentiments in the social media, and utilizing that information                     movement patterns have been an active area of research over
+in building a non-linear predictive model for accurate stock                       a long period of time. The propositions are quite diverse in
+price prediction has been proposed in the literature [4].                          their methodology and algorithms used by them. However,
+Deployment of a suite of convolutional neural networks                             most of the approaches can broadly categorized into three
+(CNN) for achieving a very high level of accuracy in the                           groups. The propositions belonging to the first category
+forecasting of the stock price has also been proposed [5].                         follow ordinary least square (OLS) regression or some form
+     Numerous contributions exist in the literature on                             of its variants on cross-sectional data [6-8]. Unfortunately,
+technical analysis of stock prices that attempt to identify                        models using this approach fail to achieve high accuracy in
+forecasting. This is because of the fact that the assumptions      work [5]. In the current work, in addition to exploiting the
+made by the models are, most often, not satisfied by the real-     power of CNN, we propose the application of long-and-
+world data. The propositions of the second category use time       short-term memory (LSTM) networks in analysis and
+series models using econometric approaches like                    forecasting on a complex multivariate time series.
+autoregressive integrated moving average (ARIMA), vector
+autoregression (VAR), and autoregressive distributed lag               CNNs have two processing layers that are responsible for
+(ARDL) [9-11]. Although, these models perform well on              carrying out the major computations [5]. While the
+financial time series data with dominant trend and                 convolutional layers are responsible for identifying the
+seasonality components, their performance on volatile data         important features from the input data, the pooling or sub-
+exhibiting high degree of randomness has been suboptimal.          sampling layers summarize those features and extract the
+The models in the third category are learning-based systems        most prominent among them in a neighborhood. The final
+that use various algorithm of machine learning, deep learning      pooling layer feeds its output into one or more dense layers,
+and natural language processing on structured and                  and the classification or regression tasks are performed.
+unstructured data including textual information in the social          LSTM is a variant of deep neural network that has the
+web [12-14]. The predictive models belonging to the third          capability to read and interpret sequential data like text or
+category are found to be most effective in handling volatile       time series [14]. LSTM networks have the ability to maintain
+and extremely granular financial time series data.                 their state information using memory cells and gates. The
+    The most common drawback of the majority of the                gates enable these networks to reject irrelevant information
+existing approaches for stock price prediction is their            of the past, remember important information in the current
+inability to effectively handle randomness in financial time       state, and capture the input to the system at the current
+series data. Our current work attempts to address this             instant of time, in order to produce the output as the forecast
+problem by exploiting the high learning abilities of               for the next time instant. The state vector in the LSTM
+convolutional neural networks (CNNs) and long-and-short-           memory cell carries out aggregation of the old information
+term memory (LSTM) networks.                                       received from the forget gates, and the most recent
+                                                                   information received from the input gates. Finally, the output
+                                                                   gates produce the output from the network at the current slot.
+                    III.   METHODOLOGY                             This output can be considered as the forecasted value
+    In this work, our main goal is to build a framework of         computed by the model for the next time [14].
+predictive models for accurately forecasting the open value            We propose seven different deep learning-based
+of the stock price of the company Bharat Forge listed in the       predictive models in this work. The models vary in their
+NSE, India. We use stock price data for the company Bharat         design, architecture, and input data shapes. Among these
+Forge for the period December 31, 2012 (which was a                models, three are based on CNN architecture and the
+Monday) to January 9, 2015 (which was a Friday). During            remaining four are built on LSTM networks. The models are:
+this period of time, the stock price data have been captured at    (i) CNN model with univariate input data of the previous one
+an interval of 5 minutes by the Metastock tool [15]. For           week, (ii) CNN model with univariate input data of the
+building the models, we use the stock price data for the           previous two weeks, (iii) CNN model with multivariate input
+period: December 31, 2012 to December 30, 2013. The                data of the previous two weeks, (iv) LSTM model with
+models are tested on the historical stock price data from          univariate input data of previous one week, (v) LSTM model
+December 31, 2013 to January 9, 2015. The entire dataset           with univariate input data of previous two weeks, (vi)
+has also been organized in a form of a weekly sequence of          Encoder-decoder LSTM model with univariate data of
+data from Monday to Friday. The training and the test              previous two weeks, (vii) Encoder-decoder LSTM model
+datasets consist of 19500 and 20500 records respectively.          with multivariate input data of previous two weeks.
+Each record consists of the following attributes: (i) date, (ii)
+time slot, (iii) open, (iv) high, (v) low, (vi) close, and (vii)       In the following, a brief outline on the architectural
+volume.                                                            details of the above models is presented. The details of these
+                                                                   models can be found in [5, 14].
+    We build seven deep learning-based regression models
+for forecasting stock prices. In the univariate models, the            The first model is built on a CNN architecture that takes
+variable open is used as the target variable, and the future       the previous one week’s data as the input and makes
+open values are predicted using its past values. In the            forecasting of the next week’s open values in a multi-step
+multivariate models, while open is still used as the response      walk-forward manner. The input data shape is (5,1)
+variable, other variables, e.g., high, low, close, and volume      indicating that only one attribute (i.e., open) of the stock
+are used as the predictors. For testing the models, an             price time series is used for the five days in the previous
+approach called multi-step forecasting with walk-forward           week. The model deploys one convolutional layer and one
+validation approach is followed [8]. Following this method,        max-pooling layer. The output of the max-pooling layer is
+the models are built using the records in the training dataset,    reshaped into a flat one-dimensional vector, and then the
+and then the open values of the Bharat Forge stock for the         flattened vectors is allowed to pass into a fully-connected
+next are forecasted. At the completion of one week, the            layer. Finally, the output layer predicts the open values for
+actual open values of that week are included in the training       the next five days. The model is trained using 20 epochs and
+dataset, and then the forecasts for the open values for the        a batch size of 4 using a rectified linear unit (ReLU) as the
+next week are made. At each round, forecasting of the open         activation function in the convolutional and the max-pooling
+values for the five days in the upcoming week is made.             layer, and ADAM as the optimizer. The architecture of the
+                                                                   model is presented in Fig. 1. We refer to this model as
+   We have demonstrated the efficacy and efficiency of             CNN#1 model.
+convolutional neural networks (CNNs) in time series
+analysis and forecasting in one of our recently published
+    The second model is also a CNN model that uses the                    LSTM layer consisting of 200 nodes. The output of the
+previous two weeks’ open values as its input, and forecasts               LSTM layer propagates through a dense layer that has 200
+the next week’s open values in a univariate manner. The                   nodes at its input and 100 nodes at the output. Finally, the
+architecture of the model is identical to that of CNN#1                   forecasted values are produced by the output layer that is
+model, except for the input data shape, which is (10, 1) for              connected to the fully-connected layer. The output layer has
+this model. We refer to this model as the CNN#2 model.                    100 nodes at its input and 5 nodes at the output. Fig.3 shows
+                                                                          the architecture of the model, which we refer to as LSTM#1.
+    The third model is a multivariate CNN model that uses
+the previous two week’s data as its input. Each of the five                   The fifth model and the second model in the LSTM suite
+variables, i.e., open, high, low, close, and volume is used as a          is also a univariate model with the previous two weeks’ open
+separate channel in a CNN. Two convolutional layers with                  values as the input. The architectural design and all
+32 filter maps with a kernel size of 3 are deployed in this               parameters of the models are all identical to those of the
+model. A max-pooling layer follows the second                             LSTM#1 model, except for the input data shape which is
+convolutional layer. Another convolutional layer followed by              (10,1). We call this model as LSTM#2.
+a second max-pooling layer process the data. One fully
+connected layer with 100 nodes processes the data after the                   The sixth model and the third one in the LSTM suite is an
+                                                                          encoder-decoder univariate model with the past two weeks’
+second max-pooling layer, before the output layer produces
+the forecast of the next five open values. Fig. 2 presents the            data as the input [14]. We call this model as LSTM#3, which
+architecture of the model, which we call as CNN#3 model.                  is shown in Fig. 4.
+
+
+
+
+                                                                          Fig. 3. The architecture of the univariate LSTM model (LSTM #1) with the
+                                                                          previous one week’s data as the input
+
+
+Fig. 1. The architecture of univariate CNN model (CNN#1) with prior one
+week’s data as the input
+
+
+
+
+                                                                          Fig. 4. The architecture of univariate encoder-decoder LSTM model
+                                                                          (LSTM#3) with prior two weeks’ data as the input
+
+
+
+
+Fig. 2. The architecture of multivariate CNN model (CNN# 3) with prior
+two weeks’ data as the input
+
+   The fourth model and the first of the LSTM suite is a
+univariate LSTM model that uses the previous one week’s
+open values to forecast the open values in the next week. The
+shape of the input data to the model is (5,1) as in the case of           Fig. 5. The architecture of the multivariate encoder-decoder LSTM with
+the CNN#1 model. The input data is passed through an                      prior two weeks’ data as input (LSTM #4)
+    The seventh and the fourth model in the LSTM suite is an           the actual open values in the test dataset for the model is
+encoder-decoder LSTM model that uses a multivariate time               found to be 0.0090. The mean RMSE values for the different
+series data as its input. The model receives the previous two          days in a week for the model are found to be 0.008051,
+weeks’ stock price data with all the variables. i.e., open,            0.008751, 0.008862, 0.009673, and 0.009689 respectively.
+high, low, close, and volume, as the inputs. Based on this             Fig.8 shows the variations of RMSE with respect to different
+multivariate input, the model forecasts the open values of the         days in a week as per the round 6 in Table III.
+stock for the five days in the next week. Fig. 5 shows the
+architecture of this model. We call this model LSTM #4.
+
+                IV.    PERFORMANCE RESULTS
+    In this Section, we present the performance results of the
+deep learning models. Each model is tested over 10 rounds,
+and the performance of the model is noted in terms of the
+overall RMSE, the RMSE values for the individual days of a
+week (i.e., Monday – Friday), the time needed to execute one
+round of the model, and the ratio of the RMSE to the mean
+of the actual open value in the test dataset. It may be noted
+that the number of records in the training and the test dataset
+                                                                       Fig. 6. RMSE of CNN#1 - univariate time series with the previous one-week
+were 19500 and 20250 respectively. The mean open value in              data as input (Round #5 of Table I)
+the test dataset is 628.53. The model has been executed on a
+computing machine consisting of an Intel i7 CPU with a                 TABLE II.     CNN REGRESSION RESULTS: UNIVARIATE TIMESERIES
+clock speed of 2.60 GHz – 2.569 GHz, and 16GB RAM, and                 WITH PREVIOUS TWO WEEKS DATA AS INPUT (CNN#2)
+running on 64-bit Windows 10 operating system. The                         No.       RMSE       Mon       Tue     Wed      Thu      Fri      Time
+execution time for each round is noted in seconds.                          1         3.994     2.70      3.90    4.10     4.20     4.80     87.80
+                                                                            2         3.544     2.50      3.20    3.50     3.90     4.30     84.92
+TABLE I.    CNN REGRESSION RESULTS: UNIVARIATE           TIMESERIES         3         4.833     4.60      4.30    4.60     4.80     5.70     88.05
+WITH ONE WEEK DATA AS INPUT (CNN#1)                                         4         3.774     2.80      3.50    4.00     4.10     4.20     82.78
+                                                                            5         3.913     3.10      3.70    4.10     4.10     4.40     89.22
+   No.        RMSE     Mon     Tue     Wed     Thu     Fri     Time         6         3.739     2.50      3.30    3.90     4.00     4.60     88.48
+    1          3.840   2.90    3.60    3.90    4.20    4.50    85.62        7         3.583     2.70      3.30    3.60     4.00     4.20     87.23
+    2          5.471   4.50    5.30    5.30    5.80    7.40    81.07        8         4.454     3.70      4.40    4.50     4.10     5.40     89.82
+    3          4.370   2.90    4.10    4.80    4.70    5.00    83.17        9         3.635     2.50      3.40    3.60     4.30     4.10     86.38
+    4          3.804   3.00    3.50    3.80    4.10    4.40    83.49       10         3.796     3.50      3.60    3.80     3.90     4.20     88.26
+    5          3.840   3.00    3.50    3.90    4.20    4.50    80.57      Mean       3.9265     3.06      3.66    3.97     4.14     4.59     87.29
+    6          3.964   3.20    3.80    4.00    4.20    4.50    82.74      Min         3.544     2.50      3.20    3.50     3.90     4.10     82.78
+    7          4.138   3.20    3.50    4.50    4.60    4.60    82.67      Max         4.833     4.60      4.40    4.60     4.80     5.70     89.82
+    8          3.852   3.00    3.40    3.80    4.20    4.50    86.20       SD        0.4122     0.69      0.42    0.37     0.26     0.55     2.11
+    9          4.364   3.60    4.30    4.40    4.80    4.60    83.98     RMSE/
+                                                                          Mean
+                                                                                     0.0062     0.005    0.006    0.006    0.007    0.007
+   10          3.944   2.90    3.90    3.90    4.10    4.70    84.64
+  Mean        4.1587   3.22    3.89    4.23    4.49    4.87    83.42
+  Min          3.804   2.90    3.40    3.80    4.10    4.40    80.57
+  Max          5.471   4.50    5.30    5.30    5.80    7.40    86.20
+   SD          0.507   0.50    0.58    0.51    0.53    0.90    1.80
+RMSE/Mean     0.0066   0.005   0.006   0.007   0.007   0.008
+
+
+
+    Table I presents the performance results of the CNN#1
+model. It is observed that the CNN#1 model takes, on an
+average, 83.42s for the execution of one round. It yields a
+mean value of the ratio of RMSE to the mean of the open
+values in the test dataset as 0.0066. The mean RMSE values
+of the model is found to increase consistently from Monday
+to Friday. Fig. 6 presents the performance results of the              Fig. 7. RMSE of CNN#2 – univariate time series with previous weeks’ data
+CNN#1 model for round #5 in Table I. The mean RMSEs                    as input (Round #1 of Table II)
+for the model for Monday to Friday have been found to be
+0.005123, 006189, 00673, 0.007144, and 0.007748.                       TABLE III.    CNN REGRESSION RESULTS: MULTIVARIATE TIME SERIES
+                                                                       WITH PREVIOUS TWO WEEKS’ DATA AS INPUT (CNN#3)
+    The performance results of the CNN#2 are presented in                  No.      RMSE      Mon       Tue      Wed      Thu      Fri       Time
+Table II. The model exhibits a mean execution time of                       1        9.522    8.80      8.90     9.50     11.00    9.20     115.71
+87.29s for one round, which is higher than that of the model                2        6.530    6.10      6.20     6.40      7.00    6.90     117.71
+                                                                            3        4.605    3.70      4.20     4.50      5.30    5.10     117.55
+CNN#1 model. The average value of the ratio of the RMSE                     4        6.120    5.90      6.20     5.80      6.50    6.20     116.81
+to the mean of the actual open values is 0.0062, which is                   5        4.047    3.10      4.10     4.10      4.30    4.60     114.25
+smaller than the corresponding value of the model CNN#1.                    6        5.084    3.70      5.20     5.10      5.50    5.70     115.22
+The mean RMSE of the model for the five days in a week                      7        4.179    3.60      4.10     4.20      4.30    4.60     116.57
+                                                                            8        5.001    5.00      5.50     4.50      4.80    5.10     116.57
+were 0.004868, 0.005823, 0.006316, 0.006587, and                            9        5.768    5.30      5.20     5.90      5.90    6.50     121.45
+0.007303 respectively. Fig. 7 depicts the variations of RMSE               10        6.002    5.40      5.40     5.70      6.20    7.00     113.24
+of the model as per the round #1in Table II.                              Mean      5.6858    5.06      5.5      5.57      6.08    6.09     116.45
+                                                                          Min        4.047    3.10      4.10     4.10      4.30    4.60     113.24
+   The performance results of the CNN#3 model are                         Max        9.522    8.80      8.90     9.50     11.00    9.20     121.45
+                                                                           SD        1.587    1.69      1.43     1.59      1.95    1.41      2.24
+presented in Table III. While the mean execution time for                 RMSE/
+                                                                                     0.009    0.008     0.009    0.009    0.010    0.010
+one round of the model is 116.45s, the RMSE to the mean of                 Mean
+                                                                            TABLE V.      LSTM REGRESSION RESULTS: UNIVARIATE TIMESERIES
+                                                                            WITH PREVIOUS TWO WEEKS’ DATA AS INPUT (LSTM#2)
+
+                                                                              No.      RMSE      Mon      Tue     Wed     Thu     Fri      Time
+                                                                               1       9.385     11.00    9.00    8.90    10.00   7.70    546.27
+                                                                               2       4.562      3.30    3.90    4.20     5.80   5.20    545.50
+                                                                               3       5.194      5.30    4.40    6.50     4.50   5.00    544.37
+                                                                               4       3.318      2.20    2.80    3.70     3.60   4.00    551.31
+                                                                               5       3.889      3.00    3.50    4.10     4.00   4.60    536.71
+                                                                               6       3.477      2.20    2.90    3.50     4.00   4.40    539.68
+                                                                               7       4.098      3.00    3.00    4.30     4.30   5.50    543.20
+                                                                               8       3.790      3.40    3.90    3.40     3.70   4.50    549.64
+                                                                               9       3.294      2.60    2.80    3.20     3.70   4.00    545.38
+                                                                              10       3.681      3.30    3.10    3.60     4.00   4.30    542.11
+                                                                             Mean      4.469      3.93    3.93    4.54     4.76   4.92    544.42
+                                                                             Min       3.294      2.20    2.80    3.20     3.60   4.00    536.71
+                                                                             Max       9.385     11.00    9.00    8.90    10.00   7.70    551.31
+Fig. 8. RMSE of CNN#3 – multivariate time series with the previous two        SD       1.824      2.63    1.86    1.79     1.95   1.09     4.33
+weeks’ data as input (Round #6 of Table III)                                 RMSE/
+                                                                                        0.007     0.006   0.006   0.007   0.008   0.008
+                                                                              Mean
+
+    Table IV presents the performance of the LSTM#1
+model. It is observed that the mean time of execution of one
+round of the model is 330.75s, while the value of the RMSE
+to the mean open value in the test dataset is 0.007. The mean
+RMSE of the model for different days in a week are
+0.006094, 0.006825, 0.00716, 0.007414, and 0.007716 for
+Monday to Friday respectively. Fig. 9 shows how the mean
+RMSE of the model varies for different days in a week as per
+the round 7 in Table IV.
+
+TABLE IV.     LSTM REGRESSION RESULTS: UNIVARIATE TIMESERIES
+WITH PREVIOUS ONE WEEK’S DATA AS INPUT (LSTM#1)
+
+  No.      RMSE       Mon      Tue      Wed      Thu      Fri       Time
+   1        3.967     3.30     3.50     4.10     4.20     4.60     323.55
+   2        4.773     3.30     4.60     5.50     4.80     5.10     333.50
+   3        6.976     7.60     6.50     7.20     6.80     6.70     322.84
+   4        4.466     3.00     4.60     4.20     4.80     5.40     311.59   Fig. 10. RMSE of LSTM#2- univariate LSTM model with the previous two
+   5        4.408     4.00     3.60     4.80     4.80     4.70     324.14   weeks’ data as input (Round #10 of Table V)
+   6        3.569     3.10     3.20     3.40     3.90     4.10     319.44
+   7        3.807     3.00     3.70     4.10     4.00     4.10     343.46
+   8        3.510     2.60     3.00     3.50     3.80     4.40     317.20   TABLE VI.     ENCODER-DECODER LSTM REGRESSION RESULTS:
+   9        4.297     4.60     5.30     3.30     4.10     3.90     356.06   UNIVARIATE TIMESERIES WITH TWO WEEKS DATA AS INPUT (LSTM#3)
+  10        4.928     3.80     4.90     4.90     5.40     5.50     355.71
+                                                                              No.      RMSE       Mon     Tue     Wed     Thu     Fri      Time
+ Mean      4.4701     3.83     4.29     4.50     4.66     4.85     330.75
+                                                                               1       6.315      6.10    6.40    6.50    6.30    6.20    307.80
+ Min        3.510     2.60     3.00     3.30     3.80     3.90     311.59
+                                                                               2       7.979      7.90    7.50    7.70    7.70    9.00    299.85
+ Max        6.976     7.60     6.50     7.20     6.80     6.70     356.06
+                                                                               3       3.710      2.30    3.50    3.90    4.10    4.40    321.85
+  SD        1.002     1.44     1.09     1.18     0.91     0.85     15.88
+                                                                               4       5.262      5.40    5.30    5.20    5.10    5.30    320.12
+ RMSE/
+  Mean
+            0.007     0.0061   0.0068   0.0072   0.0074   0.0077               5       4.891      4.90    5.10    4.90    4.80    4.70    282.49
+                                                                               6       3.489      2.50    3.10    3.50    3.90    4.20    279.04
+                                                                               7       5.232      5.00    5.40    5.50    4.80    5.40    308.66
+                                                                               8       4.102      3.50    4.10    4.10    4.30    4.50    314.91
+                                                                               9       4.024      2.90    3.60    4.10    4.50    4.70    314.40
+                                                                              10       7.747      5.90    7.60    8.00    8.40    8.60    315.02
+                                                                             Mean      5.275       4.64   5.16    5.34    5.39    5.70    306.41
+                                                                             Min       3.489      2.30    3.10    3.50    3.90    4.20    279.04
+                                                                             Max       7.979      7.90    7.60    8.00    8.40    9.00    321.85
+                                                                              SD       1.607      1.81    1.62    1.59    1.56    1.74    14.93
+                                                                             RMSE/
+                                                                              Mean
+                                                                                       0.0083     0.007   0.008   0.008   0.009   0.009
+
+
+
+
+Fig. 9. RMSE of LSTM#1- univariate LSTM time series with the previous
+one week’s data as input (Round #7 of Table IV)
+
+    Table V shows that the mean time for execution of one
+round of the model LSTM#2 is 544.2s, while the value of the
+ratio of RMSE to the mean of the actual open values in the
+test dataset is 0.007. The mean daily RMSE of the model for
+different days in a week are 0.006253, 0.006253, 0.007223,
+0.007573, and 0.007828 respectively. Fig. 10 depicts the way
+the mean RMSE of the model varies with different days in a                  Fig. 11. RMSE of LSTM#3 - univariate encoder-decoder LSTM model with
+week as per the round 10 in Table V.                                        the previous two weeks’ data as input (Round #3 of Table VI)
+TABLE VII.   ENCODER-DECODER LSTM REGRESSION RESULTS:                                                    V.     CONCLUSION
+MULTIVARIATE TIMESERIES WITH TWO WEEKS INPUT (LSTM#4)
+  No.       RMSE      Mon      Tue       Wed       Thu      Fri       Time
+                                                                                  In this paper, we have presented a suite of the deep
+   1         8.264     8.10    8.00       8.30      8.40    8.50     831.07   learning-based regression model for forecasting stock price
+   2         9.751     9.50    9.90       9.60      9.90    9.90     784.41   on a daily basis for a forecast horizon of one week. While
+   3         6.038     5.50    5.90       6.10      6.20    6.40     844.70   three models are built on CNN architecture, four regression
+   4         5.620     5.10    5.40       5.70      5.80    6.00     853.61
+   5         4.935     3.50    4.20       4.50      4.70    5.00     853.15   models are designed following LSTM networks. The models
+   6        10.447    10.20   10.30      10.50     10.50   10.70     825.15   were constructed using optimized hyperparameters and then
+   7         4.882     4.40    4.60       4.90      5.10    5.30     860.83   tested on extremely granular stock price data collected at an
+   8        10.320    10.30   10.10      10.30     10.40   10.60     849.05
+   9         7.859     7.40    7.80       7.90      8.00    8.20     832.85   interval of five minutes. Experimental results showed that
+  10         4.464     3.70    4.20       4.60      4.80    5.00     854.03   while the models exhibited wide divergence in their accuracy
+ Mean        7.204     6.77    7.04       7.24      7.38    7.56     838.92   and execution speeds, all of them yielded a very high level of
+ Min         4.395     3.50    4.20       4.50      4.70    5.00     784.41
+ Max        10.447    10.30   10.30      10.50     10.50   10.70     860.83
+                                                                              accuracy in their forecasting results. In general, the CNN-
+  SD         2.425     2.67    2.49       2.37      2.35    2.31     22.39    based models outperformed their LSTM counterparts both in
+ RMSE/
+  Mean
+            0.0115    0.011   0.011      0.012     0.012   0.012              terms of their execution speed and accuracy in prediction.
+
+                                                                                                           REFERENCES
+                                                                              [1]  J. Sen and T. Datta Chaudhuri, "An alternative framework for time
+                                                                                   series decomposition and forecasting and its relevance for portfolio
+                                                                                   choice - a comparative study of the Indian consumer durable and
+                                                                                   small cap sector”, Journal of Economics Library, vol 3, no 2, pp. 303
+                                                                                   - 326, 2016.
+                                                                              [2] J. Sen and T. Datta Chaudhuri, “An investigation of the structural
+                                                                                   charactersictics of the Indian IT sector and the capital goods sector –
+                                                                                   an application of the R programming language in time series
+                                                                                   decomposition and forecasting”, Journal of Insurance and Financial
+                                                                                   Management, vol 1, no 4, pp. 68-132, 2016.
+Fig. 12. RMSE of LSTM#4 - multivariate encoder-decoder LSTM model
+                                                                              [3] J. Sen, “Stock price prediction using machine learning and deep
+with the previous two weeks’ data as input (Round #8 of Table VII)
+                                                                                   learning frameworks”, In Proc.of the 6th International Conference on
+                                                                                   Business Analytics and Intelligence, Bangalore, India, 2018.
+    The performance results of the model LSTM#3 are
+                                                                              [4] S. Mehtab and J. Sen, “A robust predictive model for stock price
+presented in Table VI. The model takes a mean time of                              prediction using deep learning and natural language processing”, In
+306.41s for each round, and it yields a value of 0.0083 as the                     Proc. of the 7th International Conference on Business Analytics and
+ratio of the RMSE to the mean open value. The mean RMSE                            Intelligence, Bangalore, India, 2019.
+for different days in a week were found to be 0.007382,                       [5] S. Mehtab and J. Sen, “Stock price prediction using convolutional
+0.00821, 0.008496, 0.008576, and 0.009069 from Monday to                           neural network on a multivariate time series”, In Proc.of the 3rd
+Friday respectively. Fig.11 shows the variations of RMSE of                        National Conference on Machine Learning and Artificial Intelligence
+                                                                                   (NCMLAI’ 20), New Delhi, India, 2020.
+the model as per the round 3 in Table VI.
+                                                                              [6] Z. Ivanovski, N. Ivanovska, and Z. Narasanov, “The regression
+    Table VII presents the performance of the LSTM#4                               analysis of stock returns at MSE”, Journal of Modern Accounting and
+                                                                                   Auditing, vol 12, no 4, pp. 217-224, 2016.
+model. The model needs 838.92s, on an average, for each
+                                                                              [7] Y. E. Cakra and B. D. Trisedya, “Stock price prediction using linear
+round. The ratio of the RMSE to the mean open value in the                         regression based on sentiment analysis”, In Proc. of the International
+test dataset yielded by the model is 0.0115. The mean                              Conference on Advanced Computer Science and Information Systems
+RMSE values for the model with respect to different days in                        (ICACSIS’15), Depok, Indonesia, 2015.
+a week are 0.010771, 0.011201, 0.011519, 0.011742, and                        [8] S. S. Roy, D. Mittal, A. Basu, and A. Abraham, “Stock market
+0.012028 from Monday to Friday respectively. Fig. 12 shows                         forecasting using LASSO linear regression model”, In Proc. of Afro-
+                                                                                   European Conference for Industrial Advancement, pp. 371-381,
+how the RMSE varies over different days in a week for                              Addis Ababa, Ehiopia, 2014.
+LSTM#4 as per the round 8 in Table VII.                                       [9] C. N. Babu and B. E. Reddy, “A moving-average filter based hybrid
+                                                                                   ARIMA-ANN model for forecasting time series data”, Applied Soft
+TABLE VIII. COMPARISON        OF      DIFFERENT     MODELS    BASED      ON        Computing, vol 23, pp. 27-38, 2014.
+EXECUTION TIME AND RMSE                                                       [10] F. Saadaoui and O. B. Messaoud, “Multiscaled neural autoregressive
+            Execution Time                       RMSE/Mean                         distributed lag: A new empirical mode decomposition model for
+     Rank      Model       Value       Rank       Model      Value                 nonlinear time series forecasting”, International Journal of Neural
+      1      CNN #1      83.42s         1        CNN #2    0.00625                 Systems, vol 30, no 8, 2020.
+      2      CNN #2      87.29s         2        CNN #1    0.00662            [11] M. Kim and H. Sayama, “Predicting stock market movements using
+      3      CNN #3      116.45s        3        LSTM #2   0.00710                 network science: An information theoretic approach”, Applied
+      4      LSTM #3     306.41s        4        LSTM #1   0.00711
+                                                                                   Network Science, vol 35, 2017.
+      5      LSTM #1     330.75s        5        LSTM #3   0.00839
+      6      LSTM #2     544.42s        6        CNN #3    0.00905            [12] L. Wang, Y. Zeng, and T. Chen, “Back propagation neural network
+      7      LSTM #4     838.92s        7        LSTM #4   0.11461                 with adaptive differential evolution algorithm for time series
+                                                                                   forecasting”, Expert Systems with Applications, vol 42, no 2, pp. 855-
+                                                                                   863, 2015.
+     Table VIII provides a comparative analysis of all the                    [13] F. Rundo, “Deep LSTM with reinforcement learning layer for
+seven models that we have presented in this work. The                              financial trend prediction in FX high frequency trading system”,
+models are ranked based on two metrics: execution time, and                        Applied Sciences, vol 9, no 20, pp. 1-18, 2019.
+the ratio of RMSE to the mean open value in the test dataset.                 [14] S. Mehtab, J. Sen and A.Dutta, “Stock price prediction using machine
+It is observed that while the CNN #1 model is found to be the                      learning and LSTM-based deep learning models,” In Proc. of the 2nd
+fastest in execution, the model CNN #2 is the most accurate.                       Symposium on Machine Learning and Metaheuristic Algorithms and
+                                                                                   Applications, Chennai, India, October 2020. (Accepted)
+Overall, the CNN models are found to have outperformed
+                                                                              [15] Metastock tool: http://www.metastock.com
+their LSTM counterparts on both the metrics.
+

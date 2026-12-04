@@ -1,0 +1,666 @@
+On the Pricing of Currency Options under Variance Gamma Process (arXiv 2009.14113v1, open access paper)
+
+       On the pricing of currency options under variance
+
+                                  gamma process
+
+    Azwar Abdulsalam*               Gowri Jayprakash†                  Abhijeet Chandra‡§
+
+
+
+
+                                          Abstract
+
+The pricing of currency options is largely dependent on the dynamic relationship
+between a pair of currencies. Typically, the pricing of options with payoffs
+dependent on multi-assets becomes tricky for reasons such as the non-Gaussian
+distribution of financial variable and non-linear macroeconomic relations between
+these markets. We study the options based on the currency pair US dollar and
+Indian rupee (USD-INR) and test several pricing formulas to evaluate the
+performance under different volatility regimes. We show the performance of the
+variance gamma and the symmetric variance gamma models during different
+volatility periods as well as for different moneyness, in comparison to the modified
+Black-Scholes model. In all cases, variance gamma model outperforms Black-
+Scholes. This can be attributed to the control of kurtosis and skewness of the
+distribution that is possible using the variance gamma model. Our findings support
+the superiority of variance gamma process of currency option pricing in better risk
+management strategies.
+
+
+Keywords: Currency options, Variance gamma process, Risk management.
+
+JEL Codes: F31, G15, G32
+
+
+
+
+* Department of Electronics and Electrical Communication, IIT Kharagpur, India
+†
+  Department of Ocean Engineering and Naval Architecture, IIT Kharagpur, India
+‡
+  Vinod Gupta School of Management, Indian Institute of Technology Kharagpur, India
+§
+  Corresponding author. Email: abhijeet@vgsom.iitkgp.ac.in. Tel: +91-3222-281780.
+     On the pricing of currency options under variance
+
+                               gamma process
+
+Introduction
+
+
+  Currency options are an important instrument for traders to hedge against
+
+possible fluctuations in exchange rates and at the same time have high gain
+
+potentials while taking on limited risks. Since the introduction of option trading on
+
+USD-INR in NSE there has been an exponential growth in the volume of contracts
+
+traded from a monthly average of 139,296 contracts in 2010 to 54,078,805 in 2019.
+
+Thus it is imperative we have a robust model for pricing these contracts. In this
+
+paper we have carried out an empirical study to see the performance of variance
+
+gamma and the symmetric variance gamma model in pricing of USD-INR during
+
+different volatility periods as well as for different moneyness. The results were then
+
+compared with that obtained from the modified Black-Scholes. In all cases
+
+Variance gamma model was found to out-perform Black-Scholes. This can be
+
+attributed to the control of kurtosis and skewness of the distribution that is possible
+
+using the variance gamma model. Section II provide gives a brief overview of the
+
+different models we have considered and section III explores the empirical and
+
+statistical results from these models.
+
+
+
+
+                                          [2]
+Methodology
+
+
+1. Black-Scholes Garman–Kohlhagen Model:
+
+The modified Black-Scholes Model was proposed by Garman and Kohlhagen in
+
+1983 to take into account the difference in interest rates between two countries
+
+while valuing currency options. It is a pure diffusion process and does not involve
+
+any jump component. The modified Black-Scholes formula is:
+
+
+
+                 𝐶𝐵𝑆 = 𝑆𝑜 𝑁(𝑑1 )𝑒 −𝑟𝑓 𝑇 − 𝐾𝑁(𝑑2 )𝑒 −𝑟𝑑 𝑇                           (1)
+
+
+
+                𝑠
+             ln( )+(𝑟𝑑 −𝑟𝑓 +𝜎2 /2)𝑇
+                𝑘
+Where 𝑑1 =            𝜎√𝑇
+
+
+       𝑑2 = 𝑑1 − 𝜎√𝑇
+
+
+
+𝑁(. ) represents the cumulative normal distribution 𝑆𝑜 is the current exchange rate,
+
+𝑟𝑓 is the foreign interest rate 𝑟𝑑 is the domestic risk free interest rate and T is the
+
+time to expiration of the contract.
+
+2. Variance Gamma Model:
+
+The variance gamma model was proposed by Carr and Madan in 1992. Unlike most
+
+models in the literature Variance is a pure jump process with no continuous
+
+Martingale component [1]. Variance gamma process (𝑋(𝑡; 𝜎, 𝜈, 𝜃)) is basically
+
+geometric Brownian motion evaluated at random time having a gamma distribution
+
+i.e.
+
+
+
+                                          [3]
+                      𝑋(𝑡; 𝜎, 𝜈, 𝜃) = 𝑏(𝑇𝑡 ; 𝜃, 𝜎)                             (2)
+
+
+
+Where 𝑏(𝑇𝑡 ; 𝜃, 𝜎) represents a Brownian motion having drift 𝜃 and variance 𝜎 and
+
+𝑇𝑡 is the value of a Gamma process 𝛾(𝑡; 𝜇, 𝜈) at time t with mean 𝜇 = 1 and
+
+variance 𝜈. Thus the variance Gamma process involves two steps 1) picking a value
+
+of 𝑇𝑡 2) evaluating the Brownian motion 𝑏(𝑇𝑡 ; 𝜃, 𝜎). The conditional probability
+
+distribution of 𝑋 is given by:
+
+
+
+                                            1             𝑥−𝜃𝑔
+                      𝑓(𝑋|𝑇𝑡 = 𝑔) = 𝜎√2𝜋𝑔 exp ( 2𝜎2 𝑔 )                        (3)
+
+
+
+
+Thus the unconditional probability distribution is given by integrating over all
+
+possible values of 𝑇𝑡 i.e.
+                                 ∞
+                   𝑓𝑋(𝑡) (𝑋) = ∫0 𝑓(𝑋|𝑇𝑡 ) ∗ 𝛾(𝑡; 𝜇, 𝜈)                      (4.1)
+
+
+
+                                        𝑡
+                                            −1        𝑔
+                 ∞   1        𝑥−𝜃𝑔 𝑔𝜈 exp(− 𝜈)
+              = ∫0 𝜎√2𝜋𝑔 exp ( 2𝜎2 𝑔 )   𝑡
+                                              𝑡
+                                                 𝑑𝑔                          (4.2)
+                                       𝜈 𝜈 ∗Γ( )
+                                                  𝜈
+
+
+The kurtosis of the distribution is controlled by the factor 𝜈 and the skewness is
+
+captured by the factor 𝜃. If we assume the stock prices to follow a Variance Gamma
+
+process we have
+
+
+
+                𝑆(𝑡) = 𝑆(0)exp(𝑋(𝑡; 𝜎, 𝜈, 𝜃) + 𝜔𝑡 + 𝑟𝑡)                        (5)
+
+
+                                            [4]
+Where r is the risk free interest rate and 𝜔 is correction term required to make the
+
+overall measure martingale and is given by
+
+                                     𝑡                       𝜎2 𝜈
+                            𝜔 = 𝜈 𝑙𝑜𝑔 (1 − 𝜃𝜈 − 2 )                                (6)
+
+The distribution of stock price is thus dependent on the realization of the random
+
+variable 𝑇𝑡 which then is given by a log-normal distribution. For the unconditional
+
+probability distribution we have to integrate as done earlier in (4) which then results
+
+                                                                          𝑆(𝑡)
+in the following expression for the log returns (𝑧 = ln (𝑠(0))):
+
+                                  𝑡 1
+          𝜃𝑥                       −
+    2exp( 2 )                    2𝜈 4
+                          𝑥2                       1                2𝜎2
+     𝑡
+          𝜎
+             𝑡
+                  ∗ (2𝜎2         )       ∗ 𝐾 𝑡 −1 (𝜎2 ) √𝑥 2 ( 𝜈 + 𝜃 2 )           (7)
+   𝜈 𝜈 √2𝜋𝜎Γ( )            +𝜃2              𝜈 2
+             𝜈        𝜈
+
+
+
+
+Where K is the modified Bessel function of the second order and 𝑥 is given by
+
+
+
+                                     𝑡                       𝜎2 𝜈
+               𝑥 = 𝑧 − 𝑚𝑡 − 𝜈 𝑙𝑜𝑔 (1 − 𝜃𝜈 − 2 )                                    (8)
+
+
+
+Once the paramaters of the Variance gamma are selected i.e. 𝜈, 𝜃 and 𝜎 we can
+
+price an european option as follows:
+
+
+
+       𝐶𝑉𝐺 = 𝑒 −𝑟𝑇 𝔼(𝑆(0)exp(𝑋(𝑡; 𝜎, 𝜈, 𝜃) + 𝜔𝑡 + 𝑟𝑡) )                            (9)
+
+
+
+
+                                                       [5]
+Upon evaluating (9.1) on obtains the following closed form solution for the pricing
+
+of european currency option[2]:
+
+
+
+                              1−𝑐                         𝜈       𝑇
+𝐶𝑉𝐺 (𝑡) = 𝑆(𝑡)𝑒 −𝑟𝑓 𝑇 𝜓 (𝑑√ 𝜈 1 , (𝛼 + 𝑠)√1−𝑐 , 𝜈 ) −
+                                                              1
+
+
+
+              1−𝑐         𝜈       𝑇
+𝐾𝑒 −𝑟𝑓 𝑇 𝜓 (𝑑√ 𝜈 2 , 𝛼𝑠√1−𝑐 , 𝜈 )        (10)
+                              1
+
+
+
+
+                              1        𝑆(𝑡)                           𝑇   1−𝑐
+               Where 𝑑 = 𝑠 [ln ( 𝐾 ) + (𝑟𝑑 − 𝑟𝑓 )𝑇 + 𝜈 𝑙𝑛 (1−𝑐1 )]
+                                                                            2
+
+
+
+
+                                      𝑐1 = 𝜈(𝛼 + 𝑠)2 /2
+
+
+
+                                        𝑐2 = 𝜈𝛼 2 /2
+
+
+
+                                        𝛼 = −𝜃𝑠/𝜎 2
+
+
+
+                                                      𝜎
+                                      𝑠=
+                                                 𝜃 2
+                                           √   (  ) 𝜈
+                                            1 + 𝜎2
+
+
+
+
+The function 𝜓 is given in the appendix and is expressed in terms of modifed bessel
+
+function of second order and hypergeomteric function.
+
+
+
+
+                                                [6]
+Empirical Evidence
+
+
+
+
+Figure1: USD-INR exchange rate for the time period Nov 1st 2010 to Sep 28th 2012 divided into two periods
+based on the volatility. Low volatility period is from Nov 1 st 2010 to July 28th 2011 and high volatility is from
+July 28th 2011 to Sep 28th 2012.
+
+
+The data we have considered is the USD-INR option price for call options obtained
+
+from the National Stock Exchange-NSE for the duration of Nov 1st 2010 to Sep
+
+28th 2012. We have considered contracts having volume greater than 100 in order
+
+to avoid taking into consideration illiquid contracts which may not be priced
+
+appropriately. We have a total of 7312 contracts which averages to approximately
+
+80 contracts a week. To further understand the performance of the models in
+
+periods of high volatility and low volatility we have divided our timeline into two
+
+periods Nov 1st 2010 to July 28th 2011 as low volatility period and from July 28th
+
+2011 to Sep 28th 2012 as high volatility period as shown in Fig.1. The option data
+
+is then further divided based on the moneyness as at the money (ATM; S/K>0.95
+
+and S/K<1.05) in the money (ITM; S/K>1.05) and out of the money (S/K<0.95)
+
+for each period as shown in Table 1.
+
+
+                                                      [7]
+                                     TABLE 1
+
+       Moneyness              Low Volatility Period      High Volatility Period
+           ITM                          18                          675
+           ATM                         2565                        5909
+           OTM                          48                          648
+
+           Total                       2631                        7232
+
+
+   1. Historical data parameters:
+
+In table II we have shown the parameters for each distribution which fits with the
+
+historical data for the two time periods we have considered. For the case of Black-
+
+Scholes volatility (𝜎) was calculated by taking the variance of the historical data.
+
+For the case of Variance Gamma and symmetric Variance Gamma was calculated
+
+by making an initial approximation using the moment fucntions (11.1)-(11.4).
+
+These values were then used as initial guesses to fit the historical data with (7)
+
+using Nelder-Mead optimization algorithm.
+
+
+
+                   𝔼 (𝑋𝑡 ) = 𝑐 + 𝜃                                           (11.1)
+
+
+
+                    𝑉𝑎𝑟(𝑋𝑡 ) = 𝜎 2                                           (11.2)
+
+
+
+                                 3
+             𝔼 (𝑋𝑡 − 𝔼 (𝑋𝑡 )) = 3𝜎 2 𝜃𝜈                                      (11.3)
+
+
+
+                             4
+            𝔼 (𝑋𝑡 − 𝔼 (𝑋𝑡 )) = 3𝜎 4 (1 + 𝜈)                                  (11.4)
+
+
+
+                                         [8]
+                                           TABLE 2
+
+                  Parameters               Black-Scholes           Variance Gamma
+                     𝜎 (HV)                    0.1039                     0.1044
+                      (LV)                     (0.054)                   (0.0545)
+
+                     𝜃 (HV)                        -                    -0.00118
+                      (LV)                                              (0.00682)
+
+                     𝜈 (HV)                        -                       0.211
+                      (LV)                                                (0.083)
+
+Above Table shows the distribution parameters for the three models i.e. Black Scholes, Symmetric Variance
+Gamma and Variance Gamma. These values have been obtained by calibrating the model distribution with the
+daily log returns of the USD-INR exchange rate in the interval Dec 30th 2010 to April 30th 2012.
+
+The volatility(𝜎) for the low volatility time period was found to be 0.054 for Black-
+
+Scholes and 0.0544 and 0.0545 for the case of symmetric Variance Gamma and
+
+Variance Gamma respectively. For high volatility period it was found to be 0.1039
+
+for the case of Black-Scholes and 0.1044 for both the symmetric Variance Gamma
+
+and Variance Gamma models. The much higher value of 𝜎 obtained for all models
+
+in the high volatility period compared to the low volatility period is consistent with
+
+the time period division. The kurtosis of Variance Gamma and symmetric Variance
+
+Gamma given by 𝜅 = 3(1 + 𝜈) gives a value of 3.606 and 3.379 in the case of
+
+symmetric VG for low and high volatile periods respectively whereas for VG it
+
+was observed to be 3.633 and 3.249 for low and high volatile periods respectively.
+
+Skewness of the distribution specified by 𝜃 indicates a positive skewness for the
+
+low volatile period however for the high volatile period it is found to have a
+
+negative skewness.
+
+     2. Risk Neutral parameters:
+
+
+                                                    [9]
+In Table III is shown the mean weekly risk neutral parameters of the different
+
+models and their standard deviation. The weekly parameters have been calculated
+
+by minimizing the log-likelihood function ∑𝑀
+                                           𝑖=0 |log(ℂ𝑀𝑜𝑑𝑒𝑙𝑖 (𝜃1 , 𝜃2 , 𝜃3 , … )) −
+
+
+log(ℂ𝑀𝑎𝑟𝑘𝑒𝑡𝑖 )|, where ℂ𝑀𝑜𝑑𝑒𝑙 (𝜃1 , 𝜃2 , 𝜃3 , … ) is the option price calculated from the
+
+respective model and 𝜃1 , 𝜃2 , 𝜃3 , … are the various model parameters for which 𝑓 is
+
+minimum. The optimization algorithm used is Nelder-Mead and for the initial
+
+guess we used the parameters obtained from the historical values shown in Table
+
+II.
+
+                                       TABLE 3
+
+      Model            Mean           Standard          Maximum           Minimum
+                                      Deviation
+ Black-               0.08275           0.0216            0.1233            0.0455
+ Scholes:
+              𝜎
+ Variance
+ Gamma: 𝜈               0.099             0.06            0.3471            0.0091
+          𝜃            0.0026            0.0048           0.0188           -0.0028
+          𝜎             0.116           0.00517           0.8651             0.002
+
+
+
+
+The weekly risk neutral parameters obtained are tabulated and shown in table 3
+
+along with their statistical distribution.
+
+
+Out of Sample Performance:
+
+
+In order to the test the out of sample performance of the different models we have
+
+used one weeks on implied model parameters to predict the option price for the
+
+
+
+                                             [10]
+next week. This is in line with the previous works of Madan (1998). Below shown
+
+is the statistics of the percentage error of the two models.
+
+
+                                     TABLE 4
+
+     Model            Mean           Standard         Maximum        Minimum
+                                     Deviation
+ Black-               0.244            0.0786            0.511          0.11
+ Scholes
+                      0.191             0.052            0.301          0.11
+ LV period            0.272            0.0707            0.511         0.158
+ HV period
+
+   Variance          0.05848          0.03041            0.156         0.0012
+   Gamma
+
+ LV period            0.0446           0.0334            0.149         0.016
+ HV period             0.068            0.024            0.156         0.034
+
+
+
+
+In table 4 above is shown the mean absolute relative error i.e. (MAPE) =
+
+∑𝑛𝑖=1(ℂ𝑀𝑎𝑟𝑘𝑒𝑡𝑖 − ℂ𝑀𝑜𝑑𝑒𝑙𝑖 )/𝑛 . It is seen that overall mean of MAPE of Variance
+
+Gamma model with 0.0584 is much lower than that of Black Scholes’s 0.244. This
+
+is evidence to the robustness of the VG model compared to Black-Scholes. In order
+
+to understand the performance of the two models in different cases such as for
+
+based on the maturity of the contract as well as based on moneyness we have further
+
+compiled its performance in table 5 and 6. In table 5 is shown performance of the
+
+two models based on the maturity period.
+
+                                     TABLE 5
+
+
+
+
+                                         [11]
+Parameter     Mean    Standard    Maximum   Minimum
+                      Deviation
+  Black-      0.123     0.076      0.307     0.0012
+ Scholes
+ <30days
+
+  Black-      0.081     0.053      0.2876    0.023
+  Scholes
+>30days and
+ <60 days
+
+  Black-      0.038     0.041      0.238     0.015
+ Scholes
+ >60days
+
+ VG Short     0.035     0.023      0.125     0.0015
+  Term
+ <30 days
+
+ VG Med       0.015     0.031      0.301     0.0012
+   Term
+>30 and <60
+   days
+
+ VG Long      0.06      0.063      0.623     0.0018
+  Term
+   >60
+
+
+
+
+                      TABLE 6
+
+
+
+Parameter     Mean    Standard    Maximum   Minimum
+                      Deviation
+
+
+
+
+                         [12]
+    Black-           0.0034          0.0039            0.017           0.0001
+    Scholes
+     ITM
+
+    Black-            0.223           0.066            0.45            0.1014
+    Scholes
+     ATM
+
+    Black-            0.014           0.020            0.097           0.015
+    Scholes
+     OTM
+
+   VG Short          0.0118           0.021            0.121           0.003
+    Term
+    ITM
+
+   VG Med             0.0458         0.0271            0.116           0.012
+    Term
+    ATM
+
+   VG Long            0.011           0.021           0.1215           0.0013
+    Term
+    OTM
+
+
+
+
+Conclusions
+In this paper we have carried out an empirical study to see the performance of
+variance gamma and the symmetric variance gamma model in pricing of USD-INR
+during different volatility periods as well as for different moneyness. The results
+were then compared with that obtained from the modified Black-Scholes. In all
+cases Variance gamma model was found to out-perform Black-Scholes. This can
+be attributed to the control of kurtosis and skewness of the distribution that is
+possible using the variance gamma model.
+
+
+
+
+                                        [13]
+References
+
+   1. Agrawal, A. and K. Tandon (1994). Anomalies or Illusions? Evidence from
+      Stock Markets in Eighteen Countries. Journal of International Money and
+      Finance 13, 83-106.
+   2. Amihud, Y., and H. Mendelson (1980). Dealership Market: Market-making
+      with Inventory. Journal of Financial Economics 8, 31-53.
+   3. Amihud, Y., and H. Mendelson (1986). Asset Pricing and the Bid-ask
+      Spread. Journal of Financial Economics 17, 223-249.
+   4. Amihud, Y., and H. Mendelson (2006). Stock and Bond Liquidity and its
+      Effect of Prices and Financial Policies, Financial Markets and Portfolio
+      Management 20, 19-32.
+   5. Ariel, R. A.(1987). A Monthly E↵ect in Stock Returns. Journal of Financial
+      Economics 18, 161-174.
+   6. Benston, G., and R. Hagerman (1974). Determinants of Bid-ask Spreads in
+      the Over-the-counter Market. Journal of Financial Economics 1, 353-364.
+   7. Brennan, M.J., and A. Subrahmanyam (1996). Market Microstructure and
+      Asset Pricing: On the Compensation for Illiquidity in Stock Returns.
+      Journal of Financial Economics 41, 441-464.
+   8. Brunnermeier, Markus, and L.H. Pedersen (2009). Market Liquidity and
+      Funding Liquidity. Review of Financial Studies 22, 2201-2238.
+   9. Cadsby, Charles B., and M. Ratner (1992). Turn-of-month and Pre-holiday
+      Effect on Stock Returns: Some International Evidence. Journal of Banking
+      and Finance 16, 497-509.
+   10. Campbell, J. Y., S.J. Grossman, and J. Wang (1993). Trading Volume and
+      Serial
+   11. Correlation in Stock Returns. The Quarterly Journal of Economics 108,
+      905-939.
+   12. Chalmers, J.M.R., and G.B. Kadlec (1998). An Empirical Examination of
+      the Amortized Spread. Journal of Financial Economics 48, 159-188.
+
+
+
+                                      [14]
+13. Chan, K., and Y. Chung (1993). Intra-day Relationship among Index
+   Arbitrage, Spot, and Futures Volatility, and Spot Market Volume: A
+   Transaction Data Set. Journal of Banking and Finance 17, 663-687.
+14. Chordia, T., R. Roll, and A. Subrahmanyam (2001). Market Liquidity and
+   Trading Activity. Journal of Finance 56, 501-530.
+15. Copeland, T. E., and D. Galai (1983). Information E↵ects on the Bid-ask
+   Spread. Journal of Finance 38, 1457-1469.
+16. Coopu, S.K., J.C. Goth, and W.E. Avera (1985). Liquidity, Exchange
+   Listing and Common Stock Performance. Journal of Economics and
+   Business 37, 19-33.
+17. Datar, V.T, N.Y. Naik, and R. Radcli↵e (1998). Liquidity and Stock
+   Returns: An Alternative Test Journal of Financial Markets 1, 205-219.
+18. Demsetz, H. (1968). The Cost of Transacting. The Quarterly Journal of
+   Economics 82, 33-53.
+19. Easley, D., S. Hvidjaer, and M. O’Hara (1999). Is Information Risk a
+   Determinant of Asset Returns? Working paper, Cornell University, USA.
+20. Eleswarapu, V.R. (1997). Cost of Transacting and Expected Returns in the
+   NASDAQ Market. Journal of Finance 52, 2113-2127.
+21. Stoll, H. R. (2000). Friction. Journal of Finance 54, 1479-1514.
+22. Tinic, S. M. (1972). The Economics of Liquidity Services. The Quarterly
+   Journal of Economics 86, 79-93.
+23. Vives, X. (1995a). Short-term Investment and the Information Efficiency
+   of the Market. Review of Financial Studies 8, 3-40.
+24. Vives, X. (1995b). The Speed of Information Revelation in a Financial
+   Market Mechanism. Journal of Economic Theory 67, 178-204.
+25. Ward, Ronald W. (1974). Market Liquidity in the FCOJ Futures Market.
+   American Journal of Agricultural Economics 56, 150-154.
+26. World Federation of Exchanges Annual Statistics Report: Derivative
+   Markets (2011). http://www.world-exchanges.org/statistics/annual.
+
+
+
+
+                                    [15]
+

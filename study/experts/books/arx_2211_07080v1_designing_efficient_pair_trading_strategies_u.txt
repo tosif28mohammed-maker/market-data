@@ -1,0 +1,503 @@
+Designing Efficient Pair-Trading Strategies Using Cointegration for the Indian Stock Market (arXiv 2211.07080v1, open access paper)
+
+   Designing Efficient Pair-Trading Strategies Using
+      Cointegration for the Indian Stock Market
+                                                                Jaydip Sen
+                                                          Dept of Data Science
+                                                         Praxis Business School
+                                                            Kolkata, INDIA
+                                                       email: jaydip.sen@acm.org
+
+    Abstract— Pair-trading strategy is an approach that utilizes      short and the long positions for both stocks are detected
+the fluctuations between prices of a pair of stocks in a short-term   accurately. The performance of a portfolio is evaluated based
+time frame, while in the long-term the pair may exhibit a strong      on its annual return. Five sectors are chosen from the National
+association and co-movement pattern. When the prices of the           Stock Exchange(NSE) of India. Based on the NSE’s monthly
+stocks exhibit significant divergence, the shares of the stock that   report of Dec 31, 2021, the top ten stocks of each of the five
+gains at price are sold (a short strategy) while the shares of the    sectors are selected [2]. Pair trading portfolios are designed
+other stock whose price falls are bought (a long strategy). This      based on pairs from each sector that exhibited cointegration of
+paper presents a cointegration-based approach that identifies         the close prices for the training period Jan 1, 2018, to Dec 31,
+stocks listed in the five sectors of the National Stock Exchange
+                                                                      2020. The portfolios are tested on the return for the test period
+(NSE) of India for designing efficient pair-trading portfolios.
+Based on the stock prices from Jan 1, 2018, to Dec 31, 2020, the
+                                                                      Jan 1, 2021, to Dec 31, 2021.
+cointegrated stocks are identified and the pairs are formed. The          The work has three unique contributions. First, the work
+pair-trading portfolios are evaluated on their annual returns for     proposes a cointegration-based pair trading approach for stock
+the year 2021. The results show that the pairs of stocks from the     portfolio design that can be used to earn profit by the investors
+auto and the realty sectors, in general, yielded the highest          in the stock market. Second, the pair-trading models are
+returns among the five sectors studied in the work. However,          trained and evaluated on real-world stock market data and the
+two among the five pairs from the information technology (IT)
+                                                                      results are presented to demonstrate the effectiveness of the
+sector are found to have yielded negative returns.
+                                                                      models. Finally, since the stocks used in the pair-trading
+   Keywords— Cointegration, Correlation, Ordinary Least               portfolios are chosen from several sectors of the NSE, the
+Square (OLS) Regression, Residual Analysis, Augmented Dickey          results are good indicators of the potential profit the investors
+Fuller (ADF) test, Return, Pair-Trading, Portfolio Position.          can earn if they choose to invest in those sectors.
+                                                                          The paper is structured as follows. Section II briefly
+                      I.      INTRODUCTION                            discusses some related works on pair-trading portfolios.
+     Pair-trading strategy is a portfolio design approach that        Section III presents an outline of the methodology followed in
+exploits the fluctuations between prices of a pair of stocks in       the research. Section IV presents the results and their analysis.
+a short-term time frame, while in the long-term the pair              Section V concludes the paper and identifies future work.
+exhibits a co-movement pattern and mean-eversion behavior.
+Explained in simple terms, pair-trading identifies a pair of                              II.     RELATED WORK
+stocks that exhibits a strong correlation over a long-term
+period while in the short-term there may be a significant                 Portfolio design and optimization is a challenging problem
+variation in their prices. When their prices diverge widening         for which numerous solutions and approaches have been
+their spread, the stock gaining at price is supposed to be            proposed by researchers. Statistical arbitrage pair trading
+executed with a short strategy while the one experiencing a           refers to a broad approach that involves multivariate pair-
+fall is executed with a long strategy. Here, the term short refers    trading, generalized pair trading, or statistical arbitrage that
+to the selling of the shares of stock while the term long refers      has gained popularity over the years [3]. Several approaches
+to buying. When the prices of the two stocks exhibit a stable         to pair-trading-based portfolio design exist in the literature
+equilibrium, their spread reverts to its historical mean value.       including distance-based approaches [4], cointegration [5],
+At that point, the investors can earn profit by reversing their       time series [6], and stochastic optimization methods [7]. For
+portfolio positions. Pair-trading is considered a very simple         efficient portfolio design, various machine learning models
+yet effective approach to portfolio design. However, based on         have been used for the precise prediction of stock prices [8-
+its simple principles, a set of more complex and powerful             10]. Models built on multiobjective optimization [11],
+approaches to portfolio design and risk mitigation have               principal component analysis [12], deep learning [13-14], and
+evolved over the years. In this regard, the principles of long -      reinforcement learning [15] have also found applications in
+and short-term return anomalies including lead-lag anomalies,         portfolio optimization and pair-trading.
+and anomalies of return reversals are worth mentioning [1].                The present work involves designing portfolios based on
+    This work proposes a cointegration-based pair-trading             cointegrated pairs of stocks from five chosen sectors of the
+approach that identifies stock pairs that exhibit robust              NSE, India. First, from the five sectors, the top ten most
+cointegration in their prices over three years. Once the              influential stocks are identified. All the stocks belonging to a
+cointegrated pairs are identified, the pair-trading portfolios are    sector are analyzed on their correlation and cointegration
+formed and the performance of the portfolio is observed over          characteristics in the training data. Those pairs that are found
+a test period of one year. Suitable trigger points are identified     to exhibit robust cointegration are selected pair-trading. An
+using a very robust spread detection mechanism so that the            innovative trading strategy is then designed that provides the
+investors with reliable signals for triggering the short, long, or   assumes that a given pair, which is passed as the two
+no action needed for carrying out transactions in the portfolio      parameters to the function, is not cointegrated [16]. Hence,
+for one year from during the portfolio test period. At the end       pairs with p-values below the threshold of 0.05 are assumed
+of the test period, all the pairs are evaluated based on the         to be cointegrated. The p-values for the 45 pairs of stocks for
+annual return yielded by them. The returns yielded by the pairs      a given sector are represented in the form of a heatmap for
+also provide an insight into the sectoral profitability for the      effective visualization. The pairs for which p-values are less
+five sectors studied in this work. In summary, this work while       than 0.05 are considered for building the pair-trading
+proposing a robust approach to detect cointegration among the        portfolios.
+stocks of five sectors in the Indian stock market, also presents
+some useful information on the current returns and                   E. Building OLS Regression Model with the Pairs
+profitability of those sectors.                                          The pairs for which the null hypothesis of the
+                                                                     cointegration test has been rejected (i.e., the pairs which
+              III.     DATA AND METHODOLOGY                          exhibit cointegration) in Step D, an ordinary least square
+    The details of the data used and the methodology followed        (OLS) regression model is built. As a convention, the stock
+in this work are presented in this section. Cointegrated pairs       that has a higher mean value of its close price is chosen as the
+of stock are first identified based on the training data from five   predictor (i.e., independent) variable in the OLS model. The
+sectors of NSE, and portfolios are built on those pairs. The         OLS function defined in the linear_model submodule of the
+annual return yielded by the pair-trading portfolios are             stasmodels module of Python is used for building the model.
+computed. The pairs and the sectors are finally compared             The output of the OLS function has several components.
+based on the returns of the portfolios over the test period. In      Some important among them are the following. (i) The hedge
+the following, the nine steps involved in the research               ratio and the p-value of its t-statistics, (ii) The p-value of the
+methodology are discussed in detail.                                 F-statistics, (iii) The prob. of the Omnibus test statistics, (iv)
+                                                                     The value of the Durbin-Watson test statistics, (v) The prob.
+A. Choice of the Sectors for Analysis                                of the Jarque-Bera test statistics. The hedge ratio is the
+    From the list of sectors listed in the NSE, five are chosen      coefficient parameter and for the predictor to have significant
+so that they exhibit diversity in the stock market. The chosen       explanatory power on the target, the p-value of its t-statistics
+sectors are the following: auto, banking, information                must be significant. The p-value of the F-statistic of the model
+technology (IT), pharma, and realty. For each sector, the top        should be significant (i.e., smaller than 0.05) for the regression
+ten stocks are selected based on their influence on the              model to be accurate in its prediction. The Omnibus test
+respective sectors. The NSE’s report published on Dec 31,            statistic should also have a significant p-value so that it is
+2021, is used for selecting the stocks [2].                          confirmed that the predictor has a significant influence on the
+                                                                     target. The value of the Durbin-Watson test statistic should be
+B. Extraction of Historical Stock Prices from the Web                close to 2 so that there is no autocorrelation among the
+   The DataReader function of Python’s pandas_datareader             residuals. While values between 0 and 2 indicate the presence
+module is used to extract the historical prices of the stocks        of a positive autocorrelation, the residuals are assumed to
+from the Yahoo Finance website for the period from Jan 1,            exhibit a negative autocorrelation if the test statistic lies
+2018, to Dec 31, 2021. The close values of the stock prices are      between 2 and 4. The cointegrated pair of stocks should
+used for building the pair-trading models. The evaluation is         exhibit significant p-values for F-statistics and the Omnibus
+done based on the annual returns of the models on the test data      test, and no significant autocorrelation among the residuals of
+from Jan 1, 2021, to Dec 31, 2021. In the current study, we          the model. However, there is an additional requirement for
+have chosen pairs from the specific sectors and have not             cointegration, the residuals should be stationary. This
+considered pairs from diversified sectors like NIFTY 50.             condition is checked in the next step.
+C. Computation of the Correlation Matrix of Stock Returns            F. Stationarity Analysis of the Residuals of the OLS Model
+    At this step, a correlation matrix is generated for each             As the second step toward validating the cointegration
+sector using the heatmap function of the seaborn library to get      between a pair, the residuals of the OLS model are analyzed
+a rich visualization of the correlation coefficients among the       for the existence of a unit root (or the non-stationarity of the
+pairs of stocks in that sector. Since there are 10 stocks in a       residual series). The Augmented Dickey Fuller (ADF) test is
+sector, Pearson’s product-moment correlation coefficients            used for checking the presence of a unit root in the residual
+will be available for 45 distinct pairs. As a convention, the        series. The adfuller function defined in stattools submodule of
+correlation coefficients are computed based on the return            the statsmodels module of Python is used for carrying out the
+values of the close prices. For computing the return series for      ADF test. The ADF test yields test statistics and critical values
+each stock, the Python function pct_change function is used.         at 1% and 5% levels of significance. If the test statistic is
+While the correlation coefficients serve as rough indicators of      negative and it is smaller than the critical value at the 1% level
+the strength of linear association between a pair of stocks, they    of significance, or if the test statistic is positive and it is greater
+are incapable of identifying the presence of any cointegration       than the critical value at the 1% level of significance, the null
+between the pairs.                                                   hypothesis is rejected. The null hypothesis of the ADF test
+                                                                     assumes that there is a unit root in the time series, and hence
+D. Identifying the Cointegrated Pairs of Stocks                      the series is not stationary. If the null hypothesis fails to gather
+     A pair of time series variables are said to be cointegrated     enough support as judged from its p-value, the null hypothesis
+if they exhibit significant correlation in a long-term time frame    is rejected, and the series is assumed to be stationary. The
+while no relationship may be apparent in the short term. To          ADF test is used to check whether the residual series of the
+identify the pairs which are cointegrated, the coint function        OLS regression model is stationary. The stationarity of the
+defined in the stattools submodule under the statsmodels             residuals is a requirement for the cointegration of the pair.
+module of Python is used. The null hypothesis of the coint test      Hence, the stationarity of the residuals of the OLS is checked.
+G. Generating Trading Signals for the Pairs                           trigger, a long trigger, or no action needed, respectively for
+     After the cointegration for the pairs is validated, this step    asset2. A graph is plotted to identify the short and long trigger
+involves the generation of the trading signals for the pair. This     points for both stocks during the portfolio testing phase (i.e.,
+involves several sub-steps. First, a variable called ratio is         over the year 2021).
+designed that stores the daily value of the ratio of the close        I. Computation of the Returns of the Pair Portfolio
+value of the predictor time series (also called asset1) to the
+close value of the target (also called asset2). Second, the               In the final step, the portfolio returns for the year 2021 is
+standardized values of the variable ratio are computed by             computed. The pair-trading portfolio is formed on Jan 1, 2021,
+subtracting the mean value from each ratio value and dividing         with an initial capital of 100000 units for each asset (i.e., with
+the result by the standard deviation of the ratio values. The         a total investment of 200000 units). For each day over the test
+upper and lower limits of the Z-scores of the ratio values are        period, the sum of the holding values and the cash amount for
+computed by adding and subtracting the standard deviation             both the stocks are computed and stored in a variable total
+from the mean value, respectively. Since, the mean value of           portfolio value. At the end of Dec 31, 2021, the excess (or
+the Z-scores is 0 and their standard deviation is 1, hence the        deficit) of the total portfolio value over the total initial
+values of the upper and lower limit of the Z-score of the ratio       investment of 200000 units is computed to arrive at the profit
+are 1 and -1, respectively. Third, a pandas dataframe called          (or loss). In this computation, the transaction costs are
+signals is now created with the following six columns: (i) date       ignored. Based on the computed profit, the return of the
+(ii) asset1, consisting of the time series of the close values of     portfolio is derived.
+the first stock, (iii) asset2, consisting of the time series of the                     IV.       EXPERIMENTAL RESULTS
+close values of the second stock, (iv) Z score, consisting of the
+standardized values of the ratio, (v) upper limit, storing the            This section presents the detailed results of the
+upper limit of the Z scores (all entries are 1 under this column),    performances of the pair-trading portfolios for different
+and (vi) lower limit, storing the lower limit of the Z scores (all    sectors. Python 3.9.7 and its associated libraries of numpy,
+entries are -1 under this column).                                    pandas, matplotlib, statsmodels, and seaborn are used for data
+                                                                      extraction, designing, and testing of the pair-trading models.
+    Based on the Z-scores and their upper and lower limits, the       The models are trained and validated on the GPU environment
+trading signals for asset1 are now constructed. If the Z-score        of Google Colab.
+at a point exceeds the upper limit, then asset1 should be used
+with the short strategy, else the long strategy should be             A. Auto Sector
+followed. The short strategy for asset1 involves selling asset1,          Ten pairs in this sector yield significant p-values for their
+while the “long” strategy of asset1 involves buying more units        cointegration, as depicted in Fig 1. Among these ten pairs, the
+of asset1. A column signals1 is now added to the signals              following six are studied in this work: (i) Bharat Forge (BF)
+dataframe with an entry -1 for the short cases and entry of 1         and Ashok Leyland (AL), (ii) Eicher Motors (EM) and Ashok
+for the long cases for asset1. Another column signals2 is also        Leyland (AL), (iii) Maruti Suzuki (MS) and Eicher Motors
+added to the signals dataframe for asset2. The entries under          (EM), (iv) Maruti Suzuki (MS) and Ashok Leyland (AL), (v)
+signals2 differ in sign with those under signals1. In other           Eicher Motors (EM) and Bharat Forge (BF), and (vi) Maruti
+words, records with entry 1 under signals1 have an entry -1           Suzuki (MS) and Bharat Forge (BF).
+under signals2 and vice versa. This is because the trading
+strategies for the two assets are complementary in nature. At
+this point, the signals dataframe consists of the following
+columns: (i) date, (ii) asset1, (ii) asset2, (iii) Z-score, (iv)
+upper limit, (v) lower limit, (vi) signals1, and (vii) signals2.
+H. Identifying the Points of Investment Opportunities
+    To identify the portfolio positions, i.e., the points of
+undervalued investment opportunities for the two stocks, two
+additional columns are added to the signals dataframe. For the
+first stock (i.e., asset1), column positions1 is added. The
+entries under this column are computed based on the first-
+order difference of the singals1 column. Similarly, for the
+second stock, column positions2 is added based on the first-
+order difference values of the signals2 column. An entry of 0         Fig 1. The p-values for the cointegration between pairs for the auto sector
+under positions1 implies that there is no change in the current
+value of signals1 with its previous value. An entry of 1                   Due to space constraints, the results of the pair BF and AL
+indicates that signals1 has exhibited a change from 0 to 1,           are presented in detail. For the other pairs, only the annual
+while an entry of -1 implies that the change is from 1 to 0.          return figures for the year 2021 are presented. The daily close
+Similarly, the entries under column positions2                 are    prices of BF and AL are depicted for the training period (i.e.,
+determined. The records with positions1 value 1 correspond            Jan 1, 2018, to Dec 31, 2020) in Fig 2 to visually check the
+to a long trigger for asset1, while positions1 values 0 indicate      long-term association between them. As discussed in Section
+a short trigger for asset1. A record with positions1 entry of 1       III, the next step involves building an ordinary least square
+indicates that signal1 has changed its value from 0 to 1. In          (OLS) regression model with the BF time series as the
+other words, asset1 has received a long trigger. Similarly, a         predictor variable and the AL time series as the target. The
+short trigger is exhibited by a positions1 entry of -1. An entry      regression results are presented in Fig 3. The hedge ratio (i.e.,
+of 0 for postions1 indicates no action is needed for asset1.          the coefficient parameter for BF) is found to be 0.1839 with a
+Similarly, entries of -1, 1, and 0 for positions2 indicate a short    standard error of 0.01. The highly significant p-value of the F-
+statistic indicates that there is a strong linear relationship               pair-trading signal points are plotted in Fig 6, in which four
+between the two series. The Jarque-Bera test yielded a highly                types of signal points are identified, long strategy for BF, short
+significant p-value for the test statistic indicating the skewness           strategy for BF, long strategy for AL, and short strategy for
+and the kurtosis of the residuals of the model are not like those            AL. The four strategies are denoted by different symbols in
+of a normal distribution. The Durbin-Watson test statistic lies              Fig 6. Finally, with an initial investment of 1000000 units of
+between 0 and 2 indicating a positive autocorrelation among                  capital for each of the two stocks, the trading strategy is
+the residual. Finally, the Omnibus test results support the p-               initiated on Jan 1, 2021. Fig 7 depicts the daily values of the
+value of the F statistic indicating the presence of a strong                 portfolio for the year 2021. The value of the portfolio at the
+linear relationship between the target and the predictor. In the             end of the year is found to be 235269 which corresponds to an
+next step, the residuals of the model are computed and plotted.              annual return of 17.63%. Table I presents the annual returns
+                                                                             for the six pairs of stocks from the auto sector which exhibited
+                                                                             significant p-values in the cointegration test. All the pairs are
+                                                                             found to produce positive returns with the BF-AL pair
+                                                                             producing the highest return.
+
+
+
+
+Fig 2. Daily close prices plot for Bharat Forge and Ashok Leyland
+
+
+
+                                                                             Fig 6. The pair trading scenario for the stocks BF and AL – trading signals
+                                                                             and their positions identified
+
+
+
+
+Fig 3. The results of the OLS regression model with Ashok Leyland (asset2)
+as the target variable and Bharat Forge (asset1) as the predictor variable
+
+                                                                             Fig 7. The total value of the pair trading portfolio of BF and AL for the year
+                                                                             2021
+
+                                                                                   TABLE I. ANNUAL RETURNS OF AUTO SECTOR PAIR TRADING
+                                                                                   Stock Pair      Init Investment      Profit     Annual Return
+                                                                                   BF - AL              200000          35270          17.63
+                                                                                   EM - AL              200000          27773          13.89
+                                                                                   MS - EM              200000          23968          11.98
+                                                                                   MS - AL              200000          22503          11.25
+Fig 4. The residual plot of the BF- AL OLS model                                   EM - BF              200000          21608          10.80
+                                                                                   MS - BF              200000          20300          10.15
+
+                                                                             B. Banking Sector
+                                                                                 There are only three pairs from this sector that are found
+                                                                             to have significant p-values for their cointegration as depicted
+                                                                             in Fig 8. However, two additional pairs are included for the
+                                                                             analysis as their p-values are also close to the threshold value
+                                                                             of 0.05. The five pairs which are studied under this sector are
+                                                                             as follows: (i) State Bank of India (SB) and IDFC First Bank
+                                                                             (IF), (ii) Federal Bank (FB) and IDFC First Bank (IF), (iii)
+Fig 5. The Z-values of the ratio series and their limits for BF and AL       HDFC Bank (HD) and Kotak Mahindra Bank (KM), (iv)
+                                                                             ICICI Bank (IC) and Kotak Mahindra Bank (KM), and (v)
+    Fig 4 depicts the residual plot which looks like a stationary            Axis Bank (AX) and State Bank of India (SB).
+series. The Augmented Dickey Fuller (ADF) test on the
+residual series yielded a value of -2.7397 while the critical                    While the results of the pair SB and IF are discussed in
+value at 1% level of significance is -3.4392. The results of the             detail, for the remaining four pairs, only their annual return
+ADF test indicated that the residual series is not stationary.               values for the year 2021 are presented. The daily close prices
+However, as the BF and AL series are cointegrated, we                        of SB and IF are plotted in Fig 9. The OLS regression results
+proceed to execute with their pair-trading strategies. Fig 5                 with IF as the target variable and SB as the predictor variable
+depicts the plot of the Z-values of the ratio series and their               are presented in Fig 10. The hedge ratio is 0.1478, and the F-
+upper and lower limits. The ratio series represents the ratio of             statistic has a highly significant p-value. The residual series is
+the daily close prices of BF and AL for the training data. The               plotted in Fig 11.
+                                                                                 The plot of the Z-values of the ratio series and their upper and
+                                                                                 lower limits are shown in Fig 12. Fig 13 and Fig 14 show the
+                                                                                 trading signal points, and the daily total value of the portfolio
+                                                                                 for 2021, respectively. With an initial investment of 200000
+                                                                                 on Jan 1, 2021, the total value of the portfolio at the end of
+                                                                                 2021 is found to be 219926. The return yielded by the
+                                                                                 portfolio is 9.96%. Table II presents the returns of the
+                                                                                 portfolios of the five pairs of stocks in the banking sector, in
+                                                                                 which except for the pair AX-SB, all other pairs have
+                                                                                 produced positive returns.
+
+
+Fig 8. The p-values for the cointegration between pairs for the banking sector
+
+
+
+
+                                                                                 Fig 13. The pair trading scenario for the stocks SB and IF – trading signals
+                                                                                 and their positions identified
+
+
+
+Fig 9. Daily close prices plot for SBI and IDFC First Bank
+
+
+
+
+                                                                                 Fig 14. The total value of the pair trading portfolio of SB and IF for the year
+                                                                                 2021
+
+Fig 10. The results of the OLS regression model with IDFC First Bank                TABLE II. ANNUAL RETURNS OF BANKING SECTOR PAIR TRADING
+(asset2) as the target and SBI (asset1) as the predictor
+                                                                                       Stock Pair      Init Investment       Profit     Annual Return
+                                                                                       SB - IF              200000           19926           9.96
+                                                                                       FB - IF              200000           19300           9.65
+                                                                                       HD - KM              200000           11056           5.53
+                                                                                       IC - KM              200000            3638           1.82
+                                                                                       AX - SB              200000          -17575          -8.79
+
+                                                                                 C. IT Sector
+                                                                                     As depicted in Fig 15, six pairs exhibited significant p-
+                                                                                 values for their cointegration. These six pairs are as follows:
+                                                                                 (i) TCS (TC) and Coforge (CF), (ii) Infosys (IF) and HCL
+Fig 11. The residual plot for the SB-IF OLS model                                Tech (HC), (iii) Tech Mahindra (TM) and L&T Tech Services
+                                                                                 (LS), (iv) Wipro (WP) and L&T Tech Services (LS), (v) TCS
+                                                                                 (TC) and Wipro (WP), and (vi) HCL Tech (HC) and L&T
+                                                                                 Infotech (LI). The results for the pair TC-CF are presented in
+                                                                                 detail. Fig 16 exhibits the close values of the TC and the CF
+                                                                                 series for the period Jan 1, 2018, to Dec 31, 2020. The results
+                                                                                 of the OLS regression model built with TC as the predictor
+                                                                                 and CF as the target are presented in Fig 17. The hedge ratio
+                                                                                 is 0.7061. The highly significant p-value of the F-statistics
+                                                                                 indicates that there is a strong linear relationship between the
+                                                                                 two series TC and CF.
+
+Fig 12. The Z-values of the ratio series and their limits for SB and IF
+                                                                                     The residuals of the OLS model are plotted in Fig 18. The
+                                                                                 Z-values of the ratio with their upper and lower bounds are
+    The ADF test on the residual series yields a test statistic                  depicted in Fig 19. The ADF test on the ratio series yielded a
+value of -2.5566 while the critical value at 1% level of                         test statistic value of -1.2592, while the critical values at 1%
+significance is -3.4392. Hence, the residual series is not                       level of significance is -3.4392. The ADF test results indicate
+stationary. However, the pair trading strategy is still executed.                that the residual series is not stationary. However, the pair
+trading strategy is executed since the two series were found to                the pair for the year 2021. The total portfolio value for the TC-
+be cointegrated.                                                               CF pair at the end of 2021 is 217462. For an initial investment
+                                                                               of 200000, the pair yields a return of 8.73%. Table III presents
+                                                                               the portfolio return for the six pairs from the IT sector. Except
+                                                                               for two pairs (i.e., TC-WP and HC-LI), the remaining four
+                                                                               pairs have produced positive returns.
+
+
+
+
+Fig 15. The p-values for the cointegration between pairs for the IT sector
+                                                                               Fig 20. The pair trading scenario for the stocks TC and CF – the trading signals
+                                                                               and their positions identified
+
+
+
+
+Fig 16. Daily close prices plot for TCS (asset1) and Coforge (asset2)          Fig 21. The total value of the pair trading portfolio of TC and CF for the year
+                                                                               2021
+
+                                                                                      TABLE III. ANNUAL RETURNS OF IT SECTOR PAIR TRADING
+                                                                                     Stock Pair       Init Investment      Profit     Annual Return
+                                                                                     TC - CF               200000          17460           8.73
+                                                                                     IF - HC               200000          10940           5.47
+                                                                                     TM - LS               200000           6720           3.36
+                                                                                     WP - LS               200000           3740           1.87
+                                                                                     TC - WP               200000          -8660          -4.33
+                                                                                     HC - LI               200000          13580          -6.79
+Fig 17. The results of the OLS regression model with Coforge (asset2) as the   D. Pharma Sector
+target and TCS (asset1) as the predictor
+                                                                                   Fig 22 shows that two pairs have significant p-values for
+                                                                               their cointegration. Three additional pairs are included in the
+                                                                               study as their p-values are just marginally higher than the
+                                                                               threshold value of 0.05. The five pairs in the pharma sector
+                                                                               which are analyzed are as follows: (i) Lupin (LP) and Alkem
+                                                                               Labs (AK), (ii) Lupin (LP) and Biocon (BI), (iii) Dr. Reddy’s
+                                                                               Labs (DR) and Divi’s Labs (DV), (iv) Cipla (CI) and Biocon
+                                                                               (BI), and (v) Lupin (LP) and Laurus Labs (LR).
+
+
+Fig 18. The residual plot for the TC-CF OLS model
+
+
+
+
+Fig 19. The Z-values of the ratio series and their limits for the TC and CF    Fig 22. The p-values for the cointegration between pairs for the pharma sector
+
+   The signal points of the pair trading during 2021 are                           The pair LP-AK is analyzed in detail. The close values for
+depicted in Fig 20. Fig 21 exhibits the daily portfolio value for              the LP and the AK series for the period Jan 1, 2018, to Dec
+31, 2021, are plotted in Fig 23. The results of the OLS                       26. The ADF test on the ratio series yielded a test statistic
+regression model fitted on the training data with LP as the                   value of -2.0947, while the critical value at a 1% level of
+predictor and AK as the target are exhibited in Fig 24. The                   significance is -3.4392. The ADF test results indicate that the
+hedge ratio is 2.6030. A strong linear relationship between the               residual series is not stationary. However, the pair trading
+two series is indicated by a highly significant p-value of the                strategy is executed as the pair is found to be cointegrated. The
+F-statistic.                                                                  signal points for the short and long transactions for the pair
+                                                                              trading strategy in 2021 are presented in Fig 27. The daily
+                                                                              portfolio values for the pair in 2021 are exhibited in Fig 28.
+                                                                              The portfolio of the LP-AK pair is found to have yielded a
+                                                                              profit of 34986 with an initial investment of 200000. Hence,
+                                                                              the portfolio produced a return of 17.49%. Table IV presents
+                                                                              the returns for the five pairs from the pharma sector. Barring
+                                                                              LP-LR, the other pairs have yielded positive returns.
+
+
+Fig 23. Daily close prices plot for Lupin (asset1) and Alkem Labs (asset2)
+
+
+
+
+                                                                              Fig 28. The total value of the pair trading portfolio of LU and AK for the year
+                                                                              2021
+
+                                                                                 TABLE IV. ANNUAL RETURNS OF PHARMA SECTOR PAIR TRADING
+                                                                                    Stock Pair      Init Investment       Profit     Annual Return
+Fig 24. The results of the OLS regression model with Alkem Labs (asset2) as
+                                                                                    LP - AK              200000           34986          17.49
+the target variable and Lupin (asset1) as the predictor variable
+                                                                                    LP - BI              200000           26993          13.50
+                                                                                    DR - DV              200000           10942           5.47
+                                                                                    CI - BI              200000            7614           3.81
+                                                                                    LP - LR              200000          -15812          -7.91
+
+                                                                              E. Realty Sector
+                                                                                  As depicted in Fig 29, six pairs in this sector have
+                                                                              significant p-values for their cointegration. Alongside these
+                                                                              six pairs, another pair is included in the analysis since its p-
+                                                                              value is also very close to the threshold value of 0.05. The
+Fig 25. The residual plot for the LP-AK OLS model                             seven pairs included in the analysis are as follows: (i) Oberoi
+                                                                              Realty (OR) and Prestige Estate Projects (PE), (ii) DLF (DL)
+                                                                              and Oberoi Realty (OR), (iii) Phoenix Mills (PM), and
+                                                                              Prestige Estate Projects (PE), (iv) Oberoi Realty (OR) and
+                                                                              Sunteck (ST), (v) Oberoi Realty (OR) and Sobha (SB), (vi)
+                                                                              Brigade Enterprises (BE) and Godrej Properties (GP), (vii)
+                                                                              Phoenix Mills (PM) and Brigade Enterprises (BE).
+
+
+
+
+Fig 26. The Z-values of the ratio series and their limits for LP and AK
+
+
+
+
+                                                                              Fig 29. The p-values for the cointegration between pairs for the realty sector
+
+Fig 27. The pair trading scenario for the stocks LP and AK – the trading          The pair OR-PE is analyzed in detail. The results of the
+signals and their positions identified                                        OLS regression model built using the PE series as the target
+                                                                              variable and the OR as the predictor are presented in Fig 30.
+    The residual values are plotted in Fig 25. The Z-values of                The residual series is plotted in Fig 31. The ADF test produced
+the ratio and their upper and lower bounds are depicted in Fig                a test statistic value of -3.4499 while the critical value at 1%
+level of significance is -3.4392. The ADF test results indicate                    Two pairs of the IT sector have yielded negative returns and
+that the residual series is stationary. The signal points for the                  this sector also has yielded the lowest value of the max return.
+OR-PE pair trading in 2021 are presented in Fig 32. Fig 33                               TABLE VII. SUMMARY RESULTS OF PAIR TRADING PORTFOLIOS
+exhibits the daily portfolio values for the pair in 2021. The
+OR-PE pair has yielded a profit of 32488 with an initial                                 Sector       No of Pairs     Positive Return Pairs       Max Ret
+investment of 200000. The return for this pair is 16.24. Table                           Auto              6                    6                  17.63
+                                                                                         Pharma            5                    4                  17.49
+V presents the returns of the seven pairs of the realty sector.
+                                                                                         Realty            7                    7                  16.24
+                                                                                         Banking           5                    4                   9.96
+                                                                                         IT                6                    4                   8.73
+
+                                                                                                             V.        CONCLUSION
+                                                                                       This paper has presented a cointegration-based pair-
+                                                                                   trading approach for stocks chosen from five sectors listed in
+                                                                                   the NSE of India. The top ten stocks are selected from each
+                                                                                   sector and pair-trading portfolios are designed with the
+                                                                                   cointegrated pairs. The pair-trading portfolios are designed on
+                                                                                   the stock price data from Jan 1, 2018, to Dec 31, 2020, and
+Fig 30. The results of the OLS regression model with Prestige Estate (asset2)      they are evaluated over the year 2021. The auto sector and the
+as the target and Oberoi Realty (asset1) as the predictor
+                                                                                   realty sector produced the best results as all the cointegrated
+                                                                                   pairs from these two sectors yielded positive returns.
+                                                                                   However, two pairs from the IT sector and one each from the
+                                                                                   banking and the pharma sectors were found to have negative
+                                                                                   returns. Comparison of the cointegration-based approaches
+                                                                                   with the clustering-based approaches is a future research plan.
+                                                                                                                    REFERENCES
+                                                                                   [1]  H. Jacobs, “What explains the dynamics of 100 anomalies?”, Journal
+                                                                                        of Banking & Finance, vol 57, pp. 65-85, 2015.
+                                                                                   [2] NSE Website: http://www1.nseindia.com.
+Fig 31. The residual plot for the OR-PE OLS model
+                                                                                   [3] C. Krauss, “Statistical arbitrage pairs trading strategies: Review and
+                                                                                        outlook”, Journal of Economic Surveys, vol 31, no 2, pp 513-545.
+                                                                                   [4] M. Fil an L. Kristoufek, “Pairs trading in cryptocurrency markets”,
+                                                                                        IEEE Access, vol 8, pp. 172644-172651, 2020.
+                                                                                   [5] L. Shen, K. Shen, C. Yi and Y. Chen, “An evaluation of pairs trading
+                                                                                        in commodity futures markets”, Proc of IEEE Big Data’20, pp 5457-
+                                                                                        5462, Dec 10-13, 2020.
+                                                                                   [6] J. Sen and T. Datta Chaudhuri. “An investigation of the structural
+                                                                                        characteristics of the Indian IT sector and the capital goods sector – An
+                                                                                        application of the R programming language in time series
+Fig 32. The pair trading scenario for the stocks OR and PE – the trading signals        decomposition and forecasting, Journal of Ins. and Fin. Mgmt. vol 1,
+and their positions identified                                                          no 4, pp 68-132, 2016.
+                                                                                   [7] D-M. Zhu, J-W. Gu, F-H. Yu, T-K. Siu and W-K. Ching, “Optimal
+                                                                                        pairs trading with dynamic mean-variance objective”, Mathematical
+                                                                                        Method of Ops Res, vol 94, pp. 145-168, 2021.
+                                                                                   [8] S. Mehtab and J. Sen, "A time series analysis-based stock price
+                                                                                        prediction using machine learning and deep learning models", Int. J. of
+                                                                                        Bus. Forcstng. and Mktg. Int, vol 6, no 4, pp. 272-335, 2021.
+                                                                                   [9] S. Mehtab and J. Sen, “Stock price prediction using CNN and LSTM-
+                                                                                        based deep learning models”, Proc. of DASA, Nov 8-9, 2020, Bahrain.
+                                                                                   [10] S. Mehtab and J. Sen, "A robust predictive model for stock price
+                                                                                        prediction using deep learning and natural language processing", Proc.
+Fig 33. The total value of the pair trading portfolio of OR and PE for the year         of 7th BAICONF, Dec 5-7, 2019, Bangalore, India.
+2021                                                                               [11] Zhi Wang, X. Zhang, Z. Zhang and D. Sheng, “Credit portfolio
+    TABLE V. ANNUAL RETURNS OF REALTY SECTOR PAIR TRADING                               optimization: A multi-objective genetic algorithm approach”, Borsa
+                                                                                        Istanbul Review, vol 22, no 1, pp 69076, 2022.
+      Stock Pair       Init Investment      Profit     Annual Return               [12] J. Sen and S. Mehtab, "A comparative study of optimum risk portfolio
+      OR - PE               200000          32488          16.24                        and eigen portfolio on the Indian stock market,” Int. J. of Bus. Forcstng.
+      DL - OR               200000          27337          13.67                        and Mktg. Intl., vol 7, no 2, pp. 143-195, 2022.
+      PM - PE               200000          27184          13.59                   [13] J. Sen, A, Dutta and S. Mehtab, “Stock portfolio optimization using a
+      OR - ST               200000          24481          12.24                        deep learning LSTM model”, Proc. of MysuruCon’21, Oct 24-25,
+      OR – SB               200000          11711          5.86                         2021, Hassan, India.
+      BE – GP               200000           8339          4.17                    [14] J. Sen, S. Mondal and G. Nath, “Robust portfolio design and stock price
+      PM - BE               200000           4457          2.23                         prediction using an optimized LSTM model”, Proc of IEEE
+                                                                                        INDICON’21, pp 1-6, Dec 19-21, 2021, Guwahati, India.
+    A summary of results is exhibited in Table VI, in which
+                                                                                   [15] S-H. Kim, D-Y. Park and K-H. Lee, “Hybrid deep reinforcement
+for each sector, the number of pairs studied, the number of                             learning for pair trading”, Applied Sciences, vol 12, no 3, Jan 2022.
+pairs that produced positive returns, and the maximum return                       [16] J. G. MacKinnon, “Approximate asymptotic distribution functions for
+yielded by a pair for that sector are shown. All pairs from the                         unit-root and cointegration tests”, Journal of Business & Economic
+auto sector and the pharma have produced positive returns.                              Statistics, vol 12, no 2, pp. 167-176.
+

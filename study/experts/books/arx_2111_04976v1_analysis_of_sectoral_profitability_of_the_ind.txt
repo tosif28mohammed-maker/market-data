@@ -1,0 +1,695 @@
+Analysis of Sectoral Profitability of the Indian Stock Market Using an LSTM Regression Model (arXiv 2111.04976v1, open access paper)
+
+Analysis of Sectoral Profitability of the Indian Stock
+    Market Using an LSTM Regression Model
+              Jaydip Sen                                     Saikat Mondal                                Sidra Mehtab
+     Department of Data Science                      Department of Data Science                    Department of Data Science
+       Praxis Business School                           Praxis Business School                       Praxis Business School
+          Kolkata, INDIA                                    Kolkata, INDIA                              Kolkata, INDIA
+     email: jaydip.sen@acm.org                    email: saikatmondal15@gmail.com                   email: smehtab@acm.org
+
+
+
+
+    Abstract— Predictive model design for accurately                A rich set of well-defined patterns and indicators have been
+predicting future stock prices has always been considered an        proposed in the literature for this purpose.
+interesting and challenging research problem. The task
+becomes complex due to the volatile and stochastic nature of            The current work proposes a deep learning LSTM model
+the stock prices in the real world which is affected by             for accurately predicting future stock prices. The model
+numerous controllable and uncontrollable variables. This            automatically extracts past prices of the stocks using a
+paper presents an optimized predictive model built on long-         Python function that uses the ticker names of the stocks in
+and-short-term      memory       (LSTM)      architecture     for   NSE for an interval specified by a start date and an end date.
+automatically extracting past stock prices from the web over a      Using the historical prices of 70 stocks from seven sectors
+specified time interval and predicting their future prices for a    the model is used to predict the future stock prices. Based on
+specified forecast horizon, and forecasts the future stock          the prediction of the model, buy/sell decisions are taken for
+prices. The model is deployed for making buy and sell               each stock and finally, the total profit earned for each stock
+transactions based on its predicted results for 70 important        is computed. Based on the aggregate profit of all the stocks
+stocks from seven different sectors listed in the National Stock    for a given sector, the overall profitability of a sector is
+Exchange (NSE) of India. The profitability of each sector is        derived. A comparative analysis on the profitability of the
+derived based on the total profit yielded by the stocks in that     seven sectors and the prediction accuracy of the LSTM
+sector over a period from Jan 1, 2010 to Aug 26, 2021. The
+                                                                    model is evaluated.
+sectors are compared based on their profitability values. The
+prediction accuracy of the model is also evaluated for each              The main contribution of the current work is threefold.
+sector. The results indicate that the model is highly accurate in   First, an optimized deep learning model is proposed
+predicting future stock prices.                                     exploiting the power of LSTM architecture for predicting
+    Keywords—Stock Price Prediction, Long and Short-Term            future stock prices for robust portfolio design. Second, the
+Memory Network, Profitability, Portfolio, Mean Absolute Error.      LSTM prediction is used as a guide in making buy/sell
+                                                                    transactions on 70 stocks chosen from seven different sectors
+                                                                    listed in NSE, India. The high precision of the model
+                      I.    INTRODUCTION                            demonstrates its efficacy and effectiveness. Third, the returns
+    Predictive model design for precise prediction of future        of the stocks highlight the current profitability of investment
+stock prices has always been an interesting and challenging         and the volatilities of the seven sectors.
+task due to the volatile and stochastic nature of the stock             The paper is organized as follows. In Section II, some
+prices. Despite the proposition of the efficient market             existing works on portfolio design and stock price prediction
+hypothesis regarding the impossibility of such prediction,          are discussed briefly. Section III presents a description of the
+there are propositions in the literature that have been able to     methodology followed in this work. Section IV discusses the
+demonstrate that future stock prices can be predicted by            design of the proposed predictive model. Section V presents
+using advanced algorithms and predictive models. Time               extensive results and their analysis. Section VI concludes the
+series decomposition and exponential smoothing are the two          paper.
+oldest methods for stock price prediction [1]. The use of
+machine learning and deep learning systems for stock price                               II.   RELATED WORK
+prediction have been the most popular approach in recent
+times [2-5]. Bollen et al. demonstrate how the emotions in               Researchers have worked extensively on various
+the social web can significantly impact the volume of               challenges in precisely predicting future stock prices and
+transactions in stock markets [3]. The proposal is based on         designing optimum portfolios for effectively trading off the
+computing the public sentiments and establishing a                  associated risks and returns. Several approaches to time
+correlation between those moods and the DJIA index of the           series decomposition, statistical and econometric modeling
+US stock market. Some works have also shown the                     using methods like autoregressive integrated moving
+capability of convolutional neural networks (CNN) for               average (ARIMA), autoregressive distributed lag (ARDL),
+accurately forecasting stock prices [4].                            vector autoregression (VAR) are proposed in the literature
+                                                                    for predicting future stock prices [6]-[21]. There has been
+    Technical analysis of stocks for forecasting future prices      extensive use of learning-based algorithms and architectures
+is a very well-known approach. Several approaches to                in an attempt to increase the prediction accuracy of stock
+technical analysis have been proposed by researchers. These         prices and to enhance the robustness of stock portfolios [22]-
+approaches are based on identifying well-known patterns in          [37]. Several propositions of hybrid models exist in the
+the time series of the stock price and forming appropriate          literature that combines the learning algorithms with
+investment strategies for deriving profit out of investments.       sentiment information available in social media to arrive at
+more precise predictions [38]-[47]. Metaheuristics and              predicted, while the others are used as the explanatory
+several advanced heuristics approaches have also been               variables, also called the predictor variables. The default
+proposed for solving the portfolio optimization problem [48]-       number of LSTM nodes used in the model is 256. The
+[59]. For estimating and forecasting the future volatility of       default value of the number of LSTM layers used is two. For
+stock prices in the Indian stock market, the use of                 achieving a sufficient degree of regularization of the model,
+generalized autoregressive conditional heteroscedasticity           the percentage of dropout is set to a default value of 30. The
+(GARCH) is proposed in a recent work [60].                          loss function is chosen to be the Huber loss due to its
+                                                                    adaptive ability to handle complex data. The Adam optimizer
+    The current work proposes the use of a deep-learning            is used as the default optimizer for optimizing the gradient
+regression model based on the LSTM architecture for                 descent algorithm used in the learning. A batch size of 64
+accurately predicting future stock prices. Using the results        and 100 epochs are used by default for training the LSTM
+predicted by the model, buy or sell decisions are made and          model.
+the profit resulting from such buy/sell transactions are
+aggregated for a number of stocks which are selected from               (3) Processing the output of the model: This step
+seven critical sectors listed in the NSE, India. The gross ratio    involves the execution of a Python function that works on
+of profit earned from the stock over a specified period to the      two arguments, (i) the designed model in the previous step,
+mean price of the stock over the same period is taken as a          and (ii) the transformed and pre-processed data. Based on the
+metric for measuring the profitability of the stock. The            actual prices of the stock and the predicted prices returned by
+average of this ratio for several stocks belonging to the same      the model, the function performs some core tasks. These
+sector is considered as a measure of the profitability of the       tasks are described briefly in the following.
+overall sector. Several sectors are analyzed and their
+profitability measures are computed. The analysis of the                In situations where the price predicted by the model for
+results provides a potential investor in the Indian stock           the next day is greater the today’s price of the stock, the
+market with valuable insights about the profitability of            model will advise the investor to buy the stock today. The
+different sectors from the point of view of investment in           buy profit, however, is computed based on the actual price of
+stocks. Further, the work also demonstrates the effectiveness       the next day and not on the price that the model predicted on
+and efficacy of the predictive model.                               the previous day. The buy profits for all the days on which
+                                                                    the investors sold the stock are summed up to arrive at the
+                                                                    total buy profit for the stock.
+                     III.   METHODOLOGY
+                                                                        However, when the model finds that the predicted price
+    The methodology followed in this work involves five             for the next is smaller than the price of today, a sell strategy
+major steps. The steps are as follows: (1) Data acquisition         is proposed for the current day, and the selling profit is
+and loading, (2) Designing the model (3) Processing the             computed as the difference between today’s actual price of
+output of the model, (4) Plotting the output for visualization,     the stock and the actual price of the stock next day. The buy
+and (5) Predicting the future stock prices. In what follows,        profits for all days on which the stock was bought are
+the methods are discussed briefly.                                  summed up to compute the total sell profit for the stock.
+    (1) Data acquisition and loading: This step carries out            The total profit is computed by summing up the total buy
+extraction of the historical stock data from the Yahoo              profit with the total sell profit.
+Finance website, performs all necessary preprocessing and
+transformation of the raw data. The stock prices are extracted          To evaluate the accuracy of the prediction of the model,
+based on their ticker names, the start date, and the end date       this function also computes two metrics, the mean absolute
+for the data extraction. Python libraries are used for building     error, and the accuracy score. While the former depicts the
+the functions for performing this task. For all stocks, the start   mean of the absolute values of the difference between the
+date is chosen as Jan 1, 2010, while the end date is Aug 26,        actual and predicted prices, the latter represents the
+2021.                                                               percentage of cases in which the LSTM model could
+                                                                    successfully predict the direction of movement (i.e., up or
+    (2) Designing the model: In this step, the LSTM-based           down) of the next day’s price with respect to the price of the
+predictive model is designed. In designing the model, a             current day.
+function is used that uses the following parameters: (i) the
+length of the historical stock price data used as the input to          In the current work, there is an assumption of mandatory
+the model, (ii) the number of variables (i.e., features) used in    trading every day by a fictitious investor. When the
+the input, (iii) the number of nodes in the LSTM layer, (iv)        forecasted price for the next day is higher than the current
+the number layers in the model, (v) the percentage of nodes         day’s price, the investor compulsorily buys the stock, On the
+used in dropout for regularizing the model, (vi) the type of        other hand, if the forecasted price is smaller or equal to the
+loss function used in training and validation of the model,         current day’s price, then the investor goes for a mandatory
+(vii) the optimizer used, (viii) the batch size used in training    selling of the stock. In the analysis, the buy/sell profits are
+the model, and (ix) the number of epochs over which the             computed on the assumption of buy/sell of a unit equity
+model is trained. All these parameters are tunable. However,        share. However, the rate of returns for the stocks and the
+the following values have been used in the training and             sectors are not dependent on the number of equity shares
+validation phase of the model.                                      transacted as those are percentage figures.
+   The length of the historical stock price data used as n              (4) Plotting the output for visualization: Several
+input is 50 implying past 50 days stock price records are used      visualizations are made in this step. The plots which are
+in making the next prediction. The number of input features         particularly of importance are the training and validation loss
+used is five. These features are: open, high, low, close, and       plots of the model with respect to different epochs, and the
+volume. The variable close is used as the variable to be            plot of the actual and predicted stock prices by the LSTM.
+    (5) Predicting the future stock prices: This step involves    used due to its superior ability to combine the features of
+a function to compute the future values of the stock prices       MSE and MAE [61].
+based on the execution of the LSTM model. The forecast
+horizon is a tunable parameter of the function. However, in                          V.        EXPERIMENTAL RESULTS
+the current work, a forecast horizon of one day is used and
+the LSTM model predicted the price of the stock for the next          Seven important sectors are selected from the sectors of
+day.                                                              stocks listed in the NSE, India. These sectors are: (i) energy,
+                                                                  (ii) financial services, (iii) infrastructure, (iv) media, (v)
+                                                                  pharmaceutical, (vi) private banks, and (vii) public sector
+               IV.    THE MODEL ARCHITECTURE                      banks. Based on the report of NSE released on July 30, 2021,
+    As explained in Section III, the stock prices are predicted   the ten most significant stocks of these sectors are identified
+with a forecast horizon of one day, using an LSTM model.          [63]. These stocks contribute most significantly in the
+This section presents the details of the architecture and the     computation of the sectoral index to which they belong. The
+choice of various parameters in the model design. LSTM is         LSTM model is deployed for computing the total profit (the
+an extended and advanced, recurrent neural network (RNN)          sum of the buy and the sell profits) for each stock. The
+with a high capability of interpreting and predicting future      average of the ratio of the total profit to the mean price of
+values of sequential data like time series of stock prices or     each stock for the period of study (i.e., Jan 1, 2010 – Aug 26,
+text [61]. LSTM networks maintain their state information in      2021) is taken as the profitability metric for the sector. While
+some specially designed gates.                                    the models are built on Python libraries, the execution was
+                                                                  carried out on the Google Colab GPU [62]. The execution of
+                                                                  one epoch required 3 seconds, on average.
+
+
+
+
+                                                                  Fig. 2. The loss convergence of the LSTM model for Reliance Industries
+                                                                  stock for different values of epoch
+
+                                                                  TABLE I.    RESULTS OF THE ENERGY SECTOR
+   Fig. 1. The architecture of the LSTM model                       Stock    Profit in        Profit in       Total         Mean        Total Profit /
+                                                                             Buying            Selling        Profit        Price       Mean Price
+    For predicting the stock prices for the next day, an LSTM      RIL
+                                                                   PGC
+                                                                                322650
+                                                                                 12622
+                                                                                                  321096
+                                                                                                   12374
+                                                                                                                643746
+                                                                                                                 24996
+                                                                                                                                  439
+                                                                                                                                   90
+                                                                                                                                                  1466
+                                                                                                                                                   278
+model is designed and fine-tuned. The design of the model is       NTP            8648               8570        17218             98              176
+exhibited in Fig. 1. The model uses daily close prices of the      ONG
+                                                                   BPC
+                                                                                 43508
+                                                                                 85710
+                                                                                                   43241
+                                                                                                   87349
+                                                                                                                 86748
+                                                                                                                173059
+                                                                                                                                   84
+                                                                                                                                  116
+                                                                                                                                                  1033
+                                                                                                                                                  1492
+stock of the past 50 days as the input. The input data of 50       AGE           34516             34791         69307            462              150
+days with a single feature (i.e., close values) is represented     IOC
+                                                                   GAI
+                                                                                 27977
+                                                                                 33371
+                                                                                                   27614
+                                                                                                   33119
+                                                                                                                 55591
+                                                                                                                 33120
+                                                                                                                                   47
+                                                                                                                                   63
+                                                                                                                                                  1183
+                                                                                                                                                   526
+by the data shape of (50, 1). The input layer forwards the         TPC           25455             25051         50506             48             1052
+                                                                   HPC           49586             50066         99652             74             1347
+data to the first LSTM. The LSTM layer is composed of 256                                Avg. profit/mean price of the sector: 870
+nodes. The output from the LSTM layer has a shape of (50,
+256). Thus, from every record in the input, the LSTM nodes             Energy sector: The ten most significant stocks in the
+extract 256 features. A dropout layer is used after the first     energy sector listed in NSE are their weights in computing
+LSTM layer that randomly switches off the output of thirty        the sector index areas follows. Reliance Industries (RIL):
+percent of the nodes to avoid model overfitting. Another          33.75, Power Grid Corporation of India (PGC): 11.90, NTPC
+LSTM layer with the same architecture as the previous one         (NTP): 11.42, Oil & Natural Gas Corporation (ONG): 8.55,
+receives the output from the first and applies a dropout rate     Bharat Petroleum Corporation (BPC): 8.45, Adani Green
+of thirty percent. A dense layer with 256 nodes receives the      Energy (AGE): 7.86, Indian Oil Corporation (IOC): 5.33,
+output from the second LSTM. The dense layer’s output             GAIL (GAI): 5.04, Tata Power Corporation (TPC): 4.30, and
+yields the predicted close price. The forecast horizon may be     Hindustan Petroleum Corporation (HPC): 3.39. [63]. Table I
+adjusted to different values by changing a tunable parameter.     presents the results for the stock of the energy sector. For
+A forecast horizon of one day is used so that a prediction is     each stock, the total profit in selling and buying is computed
+made for the following day. The model is trained with a           from Jan 1, 2005, till Aug 26, 2021. The total profit is
+batch size of 64 and 100 epochs. With the exception of the        divided by the mean price of the stock so that the profit
+final output layer, the ReLU is used as the activation function   earned from the stock is normalized over its price. The
+for all layers. The sigmoid function is used for activation in    average of the ratios of the total profit to the mean price of
+the final output layer. The loss and the accuracy are             all the ten stocks in the sector is finally computed to arrive at
+measured using the Huber loss function and the mean               the overall profitability of the sector. The evaluation of loss
+absolute error function, respectively. The grid search method     in training and validation of the LSTM model over 100
+is used to find out the optimum values of the                     epochs for the leading stock of the sector, Reliance
+hyperparameters of the model. The Huber loss function is          Industries, is plotted in Fig. 2. The actual and predicted
+prices of the Reliance Industries stock by the LSTM model                                   Infrastructure sector: The ten most significant stocks of
+for the period Jan 1 to Aug 26, 2021, are plotted in Fig 3.                             this sector and their weights in the computation of the
+                                                                                        sectoral index are as follows. Reliance Industries (RIL):
+                                                                                        19.10, Larsen & Toubro (LNT): 13.71, Bharti Airtel (BAL):
+                                                                                        9.40, Ultra Tech Cement (UTC): 6.23, Grasim Industries
+                                                                                        (GSI): 4.20, Power Grid Corporation of India (PGC): 4.15,
+                                                                                        NTPC (NTP): 3.98, Adani Ports and Special Economic Zone
+                                                                                        (APZ): 3.51, Oil & Natural Gas Corporation (ONG): 2.98,
+                                                                                        and Bharat Petroleum Corporation (BPC): 2.95 [63]. The
+                                                                                        results of the infrastructure sector are presented in Table III.
+                                                                                        The training and validation loss for the LSTM model for
+                                                                                        Larsen & Toubro, the second most significant stock of this
+                                                                                        sector, are plotted in Fig. 6. It may be noted the plot for the
+Fig. 3. The actual vs. the LSTM-predicted price of Reliance Industries stock            first stock in this sector, Reliance Industries, is already
+from Jan 1, 2021, to Aug 26, 2021
+                                                                                        presented in Fig. 7. The actual and predicted prices of the
+                                                                                        Larsen & Toubro stock by the LSTM model for the period
+    Financial Services sector: As per the NSE report                                    Jan 1, 2021, and Aug 26, 2021, are depicted in Fig. 5.
+released on July 30, 2021, the ten most critical stocks in this
+sector and their respective weights in computing the sectoral                           TABLE III. RESULTS OF THE INFRASTRUCTURE SECTOR
+index are as follows. HDFC Bank (HDF): 23.20, ICICI                                       Stock    Profit in        Profit in       Total         Mean        Total Profit /
+Bank (ICB): 17.61, Housing Development Finance                                                     Buying            Selling        Profit        Price       Mean Price
+                                                                                         RIL          322650            321096        643746            439             1466
+Corporation (HDF): 16.40, Kotak Mahindra Bank (KMB):                                     LNT          223812            221486        445298            653              682
+9.05, Axis Bank (AXB): 6.80, State Bank of India (SBI):                                  BAL           65615             64933        130548            283              461
+                                                                                         UTC          775842            784734      1560576            2013              775
+6.18, Bajaj Finance (BJF): 6.16, Bajaj Finserv (BFS): 3.21,                              GSI          157608            158487        316095            475              665
+HDFC Life Insurance (HLI): 2.05, and SBI Life Insurance                                  PGC           12622             12374         24996             90              278
+                                                                                         NTP            8648               8570        17218             98              176
+Company (SLI): 1.80 [63]. The results of this sector are                                 APZ           52448             51735        104183            246              424
+presented in Table II. The training and validation loss for the                          ONG           43508             43241         86748             84             1033
+                                                                                         BPC           85710             87349        173059            116             1492
+LSTM model for HDFC Bank, the leading stock of this                                                            Avg. profit/mean price of the sector: 745
+sector, are plotted in Fig. 4. The actual and predicted prices
+of the HDFC Bank stock by the LSTM model for the period
+Jan 1, 2021, and Aug 26, 2021, are depicted in Fig. 5.
+TABLE II. RESULTS OF THE FINANCIAL SERVICES SECTOR
+  Stock     Profit in        Profit in       Total         Mean        Total Profit /
+            Buying            Selling        Profit        Price       Mean Price
+ HDB           254876            255689        510565            308             1658
+ ICB            65854             65638        131492            196              671
+ HDF           351029            344886        695915            804              866
+ KMB           266915            266947        533862            486             1098
+ AXB           153804            153861        307665            250             1231
+ SBI            83296             82541        165837            141             1176
+ BJF           596418            592903      1189321             831             1431   Fig. 6. The loss convergence of the LSTM model for Larsen & Toubro stock
+ BFS          1249371          1245330       2494701            2515              992   for different values of epoch
+ HLI             9873               9666        19539            532               37
+ SLI            15670             15247         30917            768               40
+                        Avg. profit/mean price of the sector: 920
+
+
+
+
+                                                                                        Fig. 7. The actual vs. the LSTM-predicted price of Larsen & Toubro stock
+                                                                                        from Jan 1, 2021, to Aug 26, 2021.
+
+Fig. 4. The loss convergence of the LSTM model for HDFC Bank stock for                      Media sector: The ten most significant stocks in the
+different values of epoch                                                               media sector and their weights used in the computation of the
+                                                                                        sectoral index, as per the report released by NSE on July 30,
+                                                                                        2021, are as follows. Zee Entertainment Enterprises (ZEE):
+                                                                                        28.28, PVR (PVR): 17.67, Sun TV Network (STN): 16.47,
+                                                                                        TV18 Broadcast (TVB): 10.38, Inox Leisure (INL): 8.49,
+                                                                                        Dish TV India (DTI): 6.92, Network 18 Media &
+                                                                                        Investments (NMI): 4.87, TV Today Network (TTN): 2.84,
+                                                                                        Jagran Prakashan (JPR): 2.33, and D. B. Corp (DBC): 1.76
+                                                                                        [63]. Table IV presents the results of the media sector. The
+                                                                                        training and validation loss for the LSTM model for Zee
+Fig. 5. The actual vs. the LSTM-predicted price of HDFC Bank stock from
+                                                                                        Entertainment Enterprises, the leading stock of this sector,
+Jan 1, 2021, to Aug 26, 2021.                                                           are plotted in Fig. 8. The actual and predicted prices of the
+Zee Entertainment stock by the LSTM model for the period
+Jan 1, 2021, and Aug 26, 2021, are depicted in Fig. 9.
+
+TABLE IV. RESULTS OF THE MEDIA SECTOR
+  Stock     Profit in        Profit in       Total         Mean        Total Profit /
+            Buying            Selling        Profit        Price       Mean Price
+ ZEE            84692             83727        168419            205              822
+ PVR           232693            234510        467203            664              704
+ STN            65575             66486        132061            363              364
+ TVB            12270             12397         24667             52              474
+ INL            41658             41862         83520            159              525   Fig. 10. The loss convergence of the LSTM model for the Sun Pharma stock
+ DTI            10540             10389         20929             58              361   for different values of epoch
+ NMI            69066             69169        138235            135             1024
+ TTN            48825             48935         97760            154              635
+ JPR            16748             16687         33435             91              367
+ DBC            25947             25945         51892            226              230
+                        Avg. profit/mean price of the sector: 551
+
+
+
+
+                                                                                        Fig. 11. The actual vs. the LSTM-predicted price of Sun Pharma stock from
+                                                                                        Jan 1, 2021, to Aug 26, 2021.
+
+Fig. 8. The loss convergence of the LSTM model for the Zee Entertainment                    Private Banks sector: The ten most significant stocks of
+stock for different values of epoch                                                     this sector and their weights used in deriving the sectoral
+                                                                                        index as per the NSE report released on July 30, 2021, are as
+                                                                                        follows. HDFC Bank (HDF): 25.47, ICICI Bank (ICB):
+                                                                                        24.87, Kotak Mahindra Bank (KMB): 12.77, Axis Bank
+                                                                                        (AXB): 12.47, IndusInd Bank (ISB): 10.67, Bandhan Bank
+                                                                                        (BNB): 3.55, Federal Bank (FDB): 3.15, Yes Bank (YSB):
+                                                                                        2.94, IDFC First Bank (IDF): 2.50, and RBL Bank (RBL):
+                                                                                        1.62 [63]. Table VI presents the results of the private banks
+                                                                                        sector. The training and validation loss for the LSTM model
+                                                                                        for ICICI Bank, the second most critical stock of this sector,
+Fig. 9. The actual vs. the LSTM-predicted price of Zee Entertainment stock              are plotted in Fig. 12. The actual and predicted prices of the
+from Jan 1, 2021, to Aug 26, 2021.                                                      ICICI Bank by the LSTM model for the period Jan 1, 2021,
+                                                                                        and Aug 26, 2021, are depicted in Fig. 13. The plots for the
+    Pharmaceutical sector: As per the report released by the
+                                                                                        HDFC Bank stock, the leading stock of this sector are
+NSE on July 30, 2021, the ten most significant stocks in this
+                                                                                        already depicted in Fig. 4 and Fig. 5 while discussing the
+sector and their weights used in the computation of the
+                                                                                        performance of the services sector.
+sectoral index are as follows. Sun Pharmaceutical Industries
+(SPI): 22.87, Divi’s Laboratories (DVL): 15.66, Dr. Reddy’s                             TABLE VI.      RESULTS OF THE PRIVATE SECTOR BANKS
+Laboratories (DRL): 15.66, Cipla (CIP): 12.79, Lupin
+(LPN): 7.29, Aurobindo Pharma (ARP): 7.05, Biocon                                         Stock     Profit in       Profit in        Total         Mean        Total Profit /
+                                                                                                    Buying           Selling         Profit        Price       Mean Price
+(BCN): 4.82, Alkem Laboratories (AKL): 4.18, Torrent                                     HDB           254876           255689        510565             308             1658
+Pharmaceuticals (TRP): 4.12, and Cadila Healthcare (CDH):                                ICB
+                                                                                         KMB
+                                                                                                        65854
+                                                                                                       266915
+                                                                                                                          65638
+                                                                                                                        266947
+                                                                                                                                      131492
+                                                                                                                                      533862
+                                                                                                                                                         196
+                                                                                                                                                         486
+                                                                                                                                                                          671
+                                                                                                                                                                         1098
+4.10 [63]. Table V presents the results of the pharma sector.                            AXB           153804           153861        307665             250             1231
+The training and validation loss for the LSTM model for Sun                              ISB
+                                                                                         BNB
+                                                                                                       287972
+                                                                                                        11875
+                                                                                                                        288941
+                                                                                                                          11685
+                                                                                                                                      576913
+                                                                                                                                        23560
+                                                                                                                                                         541
+                                                                                                                                                         421
+                                                                                                                                                                         1066
+                                                                                                                                                                           56
+Pharma, the leading stock of this sector, are plotted in Fig.                            FDB            21838             21830         43668             30             1456
+10. The actual and predicted prices of the Sun Pharma stock                              YSB
+                                                                                         IDF
+                                                                                                        37030
+                                                                                                         1541
+                                                                                                                          36417
+                                                                                                                            1535
+                                                                                                                                        73447
+                                                                                                                                         3076
+                                                                                                                                                          98
+                                                                                                                                                          48
+                                                                                                                                                                          749
+                                                                                                                                                                           64
+by the LSTM model for the period Jan 1, 2021, and Aug 26,                                RBL            21946             21894         43840            407              108
+2021, are depicted in Fig. 11.                                                                                  Avg. profit/mean price of the sector: 816
+
+
+
+TABLE V. RESULTS OF THE PHARMACEUTICALS SECTOR
+  Stock     Profit in        Profit in       Total         Mean        Total Profit /
+            Buying            Selling        Profit        Price       Mean Price
+ SPI           192050         190479        382529            247                1549
+ DVL           369872         368905        738777            742                 996
+ DRL           913373         911228       1824601           1379                1323
+ CPL           165214         165690        330904            279                1186
+ LPN           282170         284315        566485            576                 983
+ APL           186713         186215        372928            216                1727
+ BCN            47743           47644        95387            115                 829
+ AKL            75534           77084       152618           2102                  73
+ TRP           381069         382126        763195            689                1108
+ CDH            79284           79836       159120            172                 925   Fig. 12. The loss convergence of the LSTM model for ICICI Bank stock for
+                     Avg. profit/mean price of the sector: 1070                         different values of epoch
+                                                                                             Summary: Since the metric that computes the average of
+                                                                                        the ratios of the total profit to the mean values of the prices
+                                                                                        of the constituent stocks of a sector represents the overall
+                                                                                        return on investment for the sector, it is used for comparing
+                                                                                        the profitability of the seven sectors that have been analyzed.
+                                                                                        It is observed that the pharmaceutical sector with a value of
+                                                                                        1070 for the metric has the highest profitability, while the
+                                                                                        media sector is the least profitable with a value of 551 for the
+                                                                                        metric. Aurobindo Pharma stock yielded the highest
+                                                                                        profitability with a metric value of 1727, while HDFC Life
+Fig. 13. The actual vs. the LSTM-predicted price of ICICI Bank stock from               Insurance was found to be the least profitable.
+Jan 1, 2021, to Aug 26, 2021.
+                                                                                            Performance of the LSTM Model: Finally, the
+    Public Sector Banks: The ten most significant stock and                             performance of the LSTM is analyzed and presented. Three
+their weights used in computing the overall sectoral index as                           metrics are used for evaluating the performance of the LSTM
+per the NSE report released July 30, 2021, are as follows.                              model. The Huber loss (HL) is used to measure the loss
+State Bank of India (SBI): 30.32, Bank of Baroda (BOB):                                 exhibited by the model on the out-of-sample data (i.e., the
+17.74, Punjab National Bank (PNB): 13.93, Canara Bank                                   test data), the mean absolute error (MAE) denotes the mean
+(CNB): 13.03, Indian Bank (INB): 5.77, Bank of India                                    of the absolute values of the difference between the actual
+(BOI): 4.58, Union Bank of India (UBI): 4.20, Indian                                    price and the predicted price of the stock by the LSTM
+Overseas Bank (IOB): 3.08, Central Bank of India (CBI):                                 model on the test data, and the accuracy score (AS) computes
+2.46, and Bank of Maharashtra (BMH): 1.68 [63]. Table VII                               the percentage of cases for which LSTM predicted correctly
+presents the results of the public sector banks. The training                           the direction of movement of the stock price for the next day
+and validation loss for the LSTM model for State Bank of                                which was used by the investor to make buy/sell decisions.
+India, the leading stock of this sector, are plotted in Fig. 14.                        Tables VIII – XIV present the performance of the LSTM for
+The actual and predicted prices of the SBI stock by the                                 the seven sectors studied in this work. The model yielded the
+LSTM model for the period Jan 1, 2021, and Aug 26, 2021,                                lowest values for HL and MAE, for the pharma sector and
+are depicted in Fig. 15.                                                                the energy sector, respectively, while it produced the highest
+                                                                                        value of MAE for the pharma sector. Hence, the model has
+TABLE VII.     RESULTS OF THE PUBLIC SECTOR BANKS                                       been the most accurate for these sectors on the three metrics.
+                                                                                        On the other hand, the private bank sector and the pharma
+  Stock     Profit in        Profit in       Total         Mean        Total Profit /
+            Buying            Selling        Profit        Price       Mean Price
+                                                                                        sector exhibited the highest values for the metrics HL and
+ SBI            83296             82541       165837             141             1176   MAE respectively, while AS was the least for the private
+ BOB
+ PNB
+                30106
+                29002
+                                  30217
+                                  28631
+                                                60323
+                                                57633
+                                                                  94
+                                                                 102
+                                                                                  642
+                                                                                  565
+                                                                                        sector banks.
+ CNB            57489             57585       115074             240              479
+ INB            28406             28501         56907            157              362
+ BOI            57519             56400       113919             168              678
+                                                                                        TABLE VIII. LSTM PERFORMANCE ON ENERGY SECTOR
+ UBI            35410             34854         70264            121              581
+                                                                                                   Stock     Huber Loss      Mean Abs. Err.     Acc. Score
+ IOB            18456             18256         36712             53              693
+                                                                                                RIL              0.000026           17.740238     0.982772
+ CBI            12856             12852         25708             72              357
+                                                                                                PGC              0.000073           32.441517     0.985097
+ BMH             6316               6404        12720             31              410
+                                                                                                NTP              0.000153           38.784095     0.975520
+                        Avg. profit/mean price of the sector: 594
+                                                                                                ONG              0.000044            5.590920     0.989788
+                                                                                                BPC              0.000059            7.784823     0.974158
+                                                                                                AGE              0.000270           43.544380     0.979591
+                                                                                                IOC              0.000048            4.691075     0.993661
+                                                                                                GAI              0.000056            5.435705     0.981848
+                                                                                                TPC              0.000078            3.620325     0.992169
+                                                                                                HPC              0.000062            8.699118     0.988254
+                                                                                                Average          0.000087           16.833220     0.984286
+
+
+                                                                                        TABLE IX.       LSTM PERFORMANCE ON FINANCIAL SERVICES SECTOR
+                                                                                                Stock      Huber Loss       Mean Abs. Err.      Acc. Score
+                                                                                               HDB             0.000017             6.851545        0.992169
+                                                                                               ICB             0.000043            18.879620        0.991462
+                                                                                               HDF             0.000051            24.315115        0.992537
+                                                                                               KMB             0.000038            10.726920        0.989889
+                                                                                               AXB             0.000052             6.682780        0.983111
+ Fig. 14. The loss convergence of the LSTM model for the SBI stock for                         SBI             0.000064            12.863342        0.987480
+                                                                                               BJF             0.000025            28.742176        0.953092
+different values of epoch                                                                      BFS             0.000021           144.067423        0.991416
+                                                                                               HLI             0.000617           351.685975        0.988636
+                                                                                               SLI             0.000526           522.597639        0.978022
+                                                                                               Average         0.000145           112.741254        0.984781
+
+
+                                                                                        TABLE X.        LSTM PERFORMANCE ON INFRASTRUCTURE SECTOR
+                                                                                                   Stock    Huber Loss       Mean Abs. Err.     Acc. Score
+                                                                                                RIL             0.000026            17.740238     0.982772
+                                                                                                LNT             0.000060           39.3666145     0.988285
+                                                                                                BAL             0.000077            14.211189     0.976546
+                                                                                                UTC             0.000030           274.140146     0.989270
+                                                                                                GSI             0.000048            43.921914     0.989339
+                                                                                                PGC             0.000073            32.441517     0.985097
+                                                                                                NTP             0.000153            38.784095     0.975520
+                                                                                                APZ             0.000050            53.421672     0.974398
+                                                                                                ONG             0.000044             5.590920     0.989788
+Fig. 15. The actual vs. the LSTM-predicted price of SBI stock from Jan 1,                       BPC             0.000059             7.784823     0.974158
+2021, to Aug 26, 2021.                                                                          Average         0.000062            52.740313     0.982517
+TABLE XI.     LSTM PERFORMANCE ON MEDIA SECTOR                     studied for exploring their profitability and the accuracy of
+         Stock    Huber Loss      Mean Abs. Err.     Acc. Score    prediction of the LSTM model on the stocks of those sectors.
+        ZEE           0.000068           20.988791      0.987207
+        PVR
+        STN
+                      0.000076
+                      0.000099
+                                         71.057895
+                                         97.795559
+                                                        0.977573
+                                                        0.981183
+                                                                                                REFERENCES
+        TVB           0.000097           13.785009      0.984507   [1]  J. Sen, "A study of the Indian metal sector using time series
+        INL           0.000081           24.253819      0.984043
+        DTI           0.000102            5.232211      0.988489        decomposition-based approach", In: S. Basar et al. (eds), Selected
+        NMI           0.000150           18.672747      0.973233        Studies of Economics and Finance, pp. 105-152, Cambridge Scholars
+        TTN           0.000080           40.188656      0.987179        Publishing, UK, 2018.
+        JPR           0.000085           22.151428      0.988032
+        DBC           0.000134           61.818736      0.989343   [2] J. Sen, "Stock price prediction using machine learning and deep
+        Average       0.000097           37.594485      0.984079        learning frameworks", Proc. of the 6th International Conference on
+                                                                        Business Analytics and Intelligence, Dec 2018, Bangalore, India.
+TABLE XII.    LSTM PERFORMANCE ON PHARMACETICAL SECTOR             [3] J. Bollen, H. Mao, and X. Zeng, "Twitter mood predicts the stock
+                                                                        market", Journal of Comp. Science, vol. 2, pp. 7046-7056, 2011.
+         Stock    Huber Loss      Mean Abs. Err.     Acc. Score
+        SPI          0.000039             6.106475      0.994523   [4] S. Mehtab and J. Sen, "Stock price prediction using convolutional
+        DVL          0.000017            23.620531      0.995570        neural networks on a multivariate time series", Proc. of the 3rd
+        DRL          0.000032            60.127631      0.990603        National Conference on Machine Learning and Artificial Intelligence
+        CPL          0.000039             9.493322      0.991366
+        LPN          0.000046            15.948761      0.996942        (NCMLAI' 20), Feb 2020, New Delhi, India.
+        APL          0.000046             7.098335      0.987421   [5] J. Sen, S. Mehtab, and G. Nath, “Stock price prediction using deep
+        BCN          0.000044            15.722546      0.984634
+        AKL          0.000173          1171.005451      0.962963
+                                                                        learning models”, Lattice - The Machine Learning Journal, vol. 1, no.
+        TRP          0.000033            27.379740      0.988285        3, pp. 34-40, 2020.
+        CDH          0.000033            27.379740      0.988285   [6] J. Sen and T Datta Chaudhuri, "An alternative framework for time
+        Average      0.000050           136.388253      0.988059
+                                                                        series decomposition and forecasting and its relevance for portfolio
+                                                                        choice: A comparative study of the Indian consumer durable and
+TABLE XIII. LSTM PERFORMANCE ON PRIVATE BANKS SECTOR                    small cap sectors", Journal of Economics Library, vol. 3, no. 2, pp.
+         Stock    Huber Loss      Mean Abs. Err.     Acc. Score         303-326, 2016.
+        HDB           0.000017            6.851545     0.992169    [7] J. Sen, “Stock composition of mutual funds and fund style: a time
+        ICB           0.000043           18.879620     0.991462
+                                                                        series decomposition approach towards testing for consistency”,
+        KMB           0.000038           10.726920     0.989889
+        AXB           0.000052            6.682780     0.983111         International Journal of Business Forecasting and Marketing
+        ISB           0.000049           21.770370     0.988248         Intelligence (IJBFMI), vol. 4, no. 3, pp. 235-292, 2018.
+        BNB           0.000842          169.656113     0.949367
+        FDB           0.000048            1.172474     0.978774
+                                                                   [8] J. Sen and T. Datta Chaudhuri, “Decomposition of time series data to
+        YSB           0.000071            9.951633     0.987212         check consistency between fund style and actual fund composition of
+        IDF           0.000281           19.174256     0.945652         mutual funds”, Proc. of the 4th International Conference on Business
+        RBL           0.000309          115.524336     0.983051         Analytics and Intelligence (ICBAI’16), December 19-21, 2016,
+        Average       0.000175           38.039005     0.978894
+                                                                        Bangalore, India.
+                                                                   [9] Y. Du, "Application and analysis of forecasting stock price index
+TABLE XIV. LSTM PERFORMANCE ON PUBLIC SECTOR BANKS
+                                                                        based on combination of ARIMA model and BP neural network",
+         Stock    Huber Loss      Mean Abs. Err.     Acc. Score         Proc. of the IEEE CCDC, June 9-1, 2018, China, pp. 2854-2857.
+        SBI           0.000120            8.081225     0.984009
+        BOB           0.000120            8.081225     0.984009
+                                                                   [10] J. Sen and T. Datta Chaudhuri, “Understanding the sectors of Indian
+        PNB           0.000076            8.056016     0.990354         economy for portfolio choice”, International Journal of Business
+        CNB           0.000088           35.559916     0.987952         Forecasting and Marketing Intelligence (IJBFMI), Vol. 4, No. 2, pp.
+        INB           0.000099           45.528190     0.985735         178-222, 2018.
+        BOI           0.000083           21.947678     0.988273
+        UBI           0.000081           12.192439     0.985885    [11] J. Sen T. Datta Chaudhuri, “A predictive analysis of the Indian
+        IOB           0.000069            7.970885     0.990405         FMCG sector using time series decomposition-based approach”,
+        CBI           0.000079           11.657904     0.983776         Journal of Economics Library, vol. 4, no. 2, pp. 206-226, 2017.
+        BMH           0.000088            8.960729     0.988180
+        Average       0.000090           16.803621     0.986858    [12] J. Sen and T. Datta Chaudhuri, “A time series analysis-based
+                                                                        forecasting framework for the Indian healthcare sector”, Journal of
+                                                                        Insurance and Financial Management, vol. 3, no. 1, pp. 66-94, 2017.
+                      VI.        CONCLUSION
+                                                                   [13] I. Khandelwal, R. Adhikari, and G. Verma, “Time series forecasting
+    This paper has presented an LSTM model for predicting               using hybrid ARIMA and ANN models based on DWT
+future stock prices. The model is optimized with suitably               decomposition”, Procedia Comp Science, vol. 48, pp. 173-179, 2015.
+designed layers and regularized using the dropout                  [14] J. Sen and T. Datta Chaudhuri, “An Investigation of the Structural
+regularization method. The historical stock prices for 70               Characteristics of the Indian IT Sector and the Capital Goods Sector –
+                                                                        An Application of the R Programming Language in Time Series
+stocks from seven different sectors listed in NSE, India are            Decomposition and Forecasting”, Journal of Insurance and Financial
+automatically extracted from the web from Jan 1, 2010, Aug              Management, vol. 1, no. 4, pp. 68-132, 2016.
+26, 2021. The model is used for predicting the future stock        [15] P-F. Pai and C-S. Lin, “A hybrid ARIMA and support vector
+prices with a forecast horizon of 1 day, and based on the               machines model in stock price forecasting”, Omega, pp. 497-505,
+predicted output of the model buy/sell decisions are taken.             2015.
+The total profit earned from the buy/sell transactions for a       [16] L. Wang, F. Ma, J. Liu, L., and Yang, “Forecasting stock price
+stock is normalized by its mean price over the entire period            volatility: New evidence from the GARCH-MIDAS model”, Int.
+                                                                        Journal of Forecasting, vol. 36, no. 2, pp. 684-694, 2020.
+to arrive at the profitability measure of the stock. The
+                                                                   [17] Ning, Y., Wah, L. C. and Erdan, L. (2019) "Stock price prediction
+profitability figures of all stocks in a given sector are               bases on error correction model and Granger causality test", Cluster
+summed up to derive the overall profitability of the sector. It         Computing, Vol. 22, pp. 4849-4858.
+is observed that while the pharma sector is the most               [18] J. Sen and T. Datta Chaudhuri, “Decomposition of Time Series Data
+profitable one, the least profitable one is the media sector.           of Stock Markets and its Implications for Prediction – An Application
+The accuracy of the predictive model is measured using three            for the Indian Auto Sector”, Proc. of the 2nd National Conference on
+metrics, Huber loss, mean absolute error (MAE), and the                 Advances in Business Research and Management Practices
+                                                                        (ABRMP’16), pp. 15-28, 8-9 January 2016, Kolkata, India.
+accuracy score. It is observed that the LSTM model is highly
+accurate in its prediction for all stocks analyzed in the study.   [19] J. Sen and T. Datta Chaudhuri, “A framework for predictive analysis
+                                                                        of stock market indices – A study of the Indian auto sector”, Clacutta
+As a future scope of work, some other sectors also will be              Business School Journal of Management Practices, vol. 2, no. 2, pp.
+                                                                        1-20, December 2015.
+[20] J. Sen “A time series analysis-based forecasting approach for the             Trans. on Knowledge and Data Engg, vol. 31, no. 31, pp. 1094-1108,
+     Indian realty sector”, International Journal of Applied Economic              2019.
+     Studies, vol. 5, no. 4, pp. 8-27, August, 2017.                          [40] N. Jing, Z. Wu, and H. Wang, “A hybrid model integrating deep
+[21] J. Sen, “A robust analysis and forecasting framework for the Indian           learning with investor sentiment analysis for stock price prediction”,
+     mid cap sector using time series decomposition approach”, Journal of          Expert Systems with Applications, vol. 178, 2019.
+     Insurance and Fininacial Management (JIFM), vol. 3, no. 4, pp. 1-32,     [41] G. V. Attigeri, M. M. M. Pai, R. M. Pai, and A. Nayak, “Stock
+     2017.                                                                         market prediction: A big data approach”, Proc. of IEEE TENCON
+[22] S. Mehtab and J. Sen, "Stock price prediction using CNN and LSTM-             2015, Macao, China, pp. 1-5, November 1-4, 2015.
+     based deep learning models", Proc. of Int. Conf. on Decision Aid Sc.     [42] M-Y. Chen, C-H. Liao, and R-P. Hsieh, “‘Modeling public mood and
+     and Appl. (DASA), pp. 447-453, Nov 8-9, 2020, Bahrain.                        emotion: stock market trend prediction with anticipatory computing
+[23] S. Mehtab, J. Sen and A.Dutta, "Stock price prediction using machine          approach”, Comp. in Human Behavior, vol. 101, pp. 402-408, 2019.
+     learning and LSTM-based deep learning models", In: Thampi, S. M.         [43] R. H. Galvez and A. Gravano, “Assessing the usefulness of online
+     et al. (eds.) Machine Learning and Metaheuristics Algorithms and              message board mining in automatic stock prediction systems”,
+     Applications (SoMMA'20), pp. 88-106, vol 1386, Springer, Singapore.           Journal of Computational Science, vol. 19, pp. 43-56, 2017.
+[24] J. Sen and T. Datta Chaudhuri, “A robust predictive model for stock      [44] B. Weng, M. A. Ahmed, and F. M. Megahed, “Stock market one-day
+     price forecasting”, Proc. of the 5th International Conference on              ahead movement prediction using disparate data sources”, Expert
+     Business Analytics and Intelligence (BAICONF’17), Bangalore, India,           Systems with Applications, vol. 79, pp. 153-163, 2017.
+     December 11-13, 2017.
+                                                                              [45] A. Mittal and A. Goel, Stock Prediction Using Twitter sentiment
+[25] D. Lv, S. Yuan, M. Li, and Y. Xiang, “An empirical study of machine           Analysis, Technical Report, Stanford University, 2012.
+     learning algorithms for stock daily trading strategy”, Math. Problems
+     in Engineering, vol. 2019, Article ID: 7816154, pp. 1-30, 2019.          [46] W. Medhat, A. Hassan, and H. Korashy, “Sentiment analysis and
+                                                                                   applications: A survey”, Ain Shams Engg Journal, vol. 5, no. 4, pp.
+[26] B. Yang, Z-J. Gong, and W. Yang, “Stock market index prediction               1093-1113, 2014.
+     using deep neural network ensemble”, Proc. of the 336th IEEE
+     CCC'17, July 26-28, Dalian, China, pp. 3882-3887, 2017.                  [47] K. Nam and N. Seong, “Financial news-based stock movement
+                                                                                   prediction using causality analysis of influence in the Korean stock
+[27] M. Ballings, D. V. den Poel, N. Hespeels, and R. Gryp, “Evaluating            market”, Decision Support Systems, vol. 117, pp. 100-112, 2019.
+     multiple classifiers for stock price direction prediction”, Expert
+     Systems with Applications, vol. 42, no. 20, pp.7046-7056, 2015.          [48] C. Chen and Y. Zhou, (2018) “Robust multi-objective portfolio with
+                                                                                   higher moments”, Expert Sys. with Appl, vol. 100, pp. 165-181, 2018.
+[28] S. Mehtab, J. Sen, and S. Dasgupta, “Robust analysis of stock price
+                                                                              [49] L. L. Macedo, P. Godinho, and M. J. Alves, “Mean-semivariance
+     time series using CNN and LSTM-based deep learning models”,
+                                                                                   portfolio optimization with multi-objective evolutionary algorithms
+     Proc. of the IEEE 4th International Conference on Electronics,
+                                                                                   and technical analysis rules”, Expt Sys with Appl, vol. 79, pp. 33-42,
+     Communication, and Aerospace Technology (ICECA’20), pp. 1481-
+                                                                                   2017.
+     1486, Coimbatore, India November 5-7 2020.
+                                                                              [50] G. A. V. Pai, “Fuzzy decision theory based metaheuristic portfolio
+[29] Y-P. Wu, K-P. Wu, and H-M. Lee, “Stock trend prediction by
+                                                                                   optimization and active rebalancing using interval type-2 fuzzy sets”,
+     sequential chart pattern via k-means and AprioriAll algorithm”, Proc.
+                                                                                   IEEE Trans. on Fuzzy Systems, vol. 25, no. 2, pp. 377-391, 2017.
+     of the IEEE TAAI’12, Nov 16-18, Tainan, pp. 176-181, 2012.
+[30] S. Mehtab and J. Sen, “A time series analysis-based stock price          [51] B. Y. Qu, Q. Zhou, J. M. Xiao, J. J. Liang, and P. N. Suganthan,
+     prediction using machine learning and deep learning models”,                  “Large-scale portfolio optimization using multiobjective evolutionary
+     International Journal of Business Forecasting and Marketing                   algorithms and preselection methods”, Mathematical Problems in
+     Intelligence (IJBFMI), Vol. 6, No. 4, 272-335, 2021.                          Engineering, pp. 1-14, 2017.
+[31] W. Bao, J. Yue, and Y. Rao, “A deep learning framework for               [52] J. Sen and S. Mehtab, “A comparative study of optimum risk
+     financial time series using stacked autoencoders and long-and-short-          portfolio and eigen portfolio on the Indian stock market”,
+     term memory”, PLoS ONE, vol. 12, no, 7, e0180944, 2017.                       International Journal of Business Forecasting and Marketing
+                                                                                   Intelligence (IJBFMI), Inderscience Journal. (In press)
+[32] J. Sen, A. Dutta, and S. Mehtab, “Profitability analysis in stock
+     investment using an LSTM-based deep learning model”, Proc. of the        [53] J. Sen, A. Dutta, and S. Mehtab, “Stock portfolio optimization using a
+     IEEE 2nd International Conference on Emerging Technologies                    deep learning LSTM model”, Proc. of the IEEE MysuruCon’21,
+     (INCET’21), pp. 1-9, Belgaum, India, May 21-23, 2021.                         October 24-25, 2021, Mysore, India. (Accepted for publication)
+[33] M. Binkowski, G. Marti, and P. Donnat, “Autoregressive                   [54] J. Sen, S. Mehtab, A. Dutta, S. Mondal, and G. Nath, “Precise stock
+     convolutional neural networks for asynchronous time series”, Proc. of         price prediction for optimized portfolio design using an LSTM
+     the 35th International Conference on Machine Learning (ICML'18),              model”, Proc. of the 10th Internatiocal Conference on Data Analytics,
+     pp. 580-589, Stockholm, Sweden, July 10-15, 2018.                             October 3-7, 2021, Barcelona, Spain. (Accepted for publication)
+                                                                              [55] O. Ertenlice and C. B. Kalayci, “A survey of swarm intelligence for
+[34] J. Sen and S. Mehtab, “Accurate stock price forecasting using robust
+                                                                                   portfolio optimization: Algorithms and applications”, Swarm and
+     and optimized deep learning models”, Proc. of the IEEE International
+                                                                                   Evolutionary Computation, vol. 39, pp. 36-52, 2018.
+     Conference on Intelligent Technologies (CONIT’21), pp. 1-9,
+     Hubballi, India, June 25-27, 2021.                                       [56] S. Almahdi and S. Y. Yang, “A constrained portfolio trading system
+                                                                                   using particle swarm algorithm and recurrent reinforcement learning”,
+[35] J. Sen and S. Mehtab, “Design and analysis of robust deep learning
+                                                                                   Expert Systems with Applications, vol. 130, pp. 145-156, 2019.
+     models for stock price prediction”, In: J Sen (ed.), Machine Learning:
+     Algorithms, Models and Applications, IntechOpen Publishers,              [57] S. Petchrompo, A. Wannakrairot, and A. K. Parlikad, “Pruning pareto
+     London, UK, 2021. (Book chapter in press).                                    optimal solutions for multi-objective portfolios asset management”,
+[36] S. Mehtab and J. Sen, Time Series Analysis-Based Stock Price                  European Journal of Operations Research, May 2021 (In press).
+     Prediction Using Machine Learning and Deep Learning Models,              [58] A. Reveiz-Herault, “An active asset management investment process
+     Technical Report, No: NSHM_KOL_2020_SCA_DS_1, 2020. DOI:                      for drawdown-averse investors”, Intelligent Systems in Accounting,
+     10.13140/RG.2.2.14022.22085/2.                                                Finance & Management, vol. 23, no. 1-2, pp. 85-96, 2016.
+[37] S. Mehtab and J. Sen, “Analysis and forecasting of financial time        [59] Z. Wang, X. Zhang, Z. Zhang, and D. Sheng, “Credit portfolio
+     series using CNN and LSTM-based deep learning models”, Proc. of               optimization: A multiobjective genetic algorithm approach”, Bora
+     the 2nd International Conference on Advances in Distributed                   Istanbul Review, Jan 2021 (In press).
+     Computing and Machine Learning (ICADCML’21), Bhubaneswar,                [60] J. Sen, S. Mehtab, and A. Dutta, “Volatility modeling of stocks from
+     India, January 15-16, 2021.                                                   selected sectors of the Indian economy using GARCH,” Proc. of the
+[38] S. Mehtab and J. Sen, “A robust predictive model for stock price              IEEE ASIANCON, August 28-29, 2021. (Accepted for publication).
+     prediction using deep learning and natural language processing”,         [61] A. Geron. Hands-On Machine Learning with Scikit-Learn, Keras, and
+     Proc. of the 7th International Conference on Business Analytics and           Tensorflow, 2nd Edition, OReilly Media Inc, USA, 2019.
+     Intelligence (BAICONF’19), Bangalore, India, December 5-7, 2019.         [62] Google Colab: https://colab.research.google.com
+[39] L. Shi, Z. Teng, L. Wang, Y. Zhang, and A. Binder, “DeepClue:            [63] NSE Website: http://www1.nseindia.com.
+     Visual interpretation of text-based deep stock prediction”, IEEE
+

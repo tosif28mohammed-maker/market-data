@@ -1,0 +1,582 @@
+Velocity- and Regime-Aware Detection of Intraday Options Market Manipulation, with Explainable Attribution (arXiv 2608.05373v1, open access paper)
+
+                                                  Velocity- and Regime-Aware Detection of Intraday Options
+                                                      Market Manipulation, with Explainable Attribution
+                                                                     Alexander Chen                                                       Maria Hybinette∗
+                                                                     University of Georgia                                               University of Georgia
+                                                                      Athens, GA, USA                                                     Athens, GA, USA
+                                           Abstract                                                                  ingredient: ground truth. This work uses two enforcement actions
+                                           Intraday market manipulation is hard to detect because its footprint      that, unusually, provide it.
+                                           is brief, buried in millions of quotes, and statistically similar to         In the Indian BANKNIFTY index-options case, aggressive trading
+                                           ordinary volatility. Detectors reach high recall only by flagging         in index constituents was timed to move the index in favor of large
+                                           so many other days that measured precision collapses, producing           options positions. The footprint lasted minutes and spread across
+                                           alerts no regulator can act on. We show that this manipulation            thousands of option quotes. An interim order of the Securities
+                                           leaves a distinctive dynamic signature: a pump-and-crash pattern          and Exchange Board of India (SEBI) supplies dated manipulation
+                                           visible in the velocity of market state, rather than its level.           days, enumerated with per-day strategy attribution in the order
+                                              We build a minute-level detection pipeline, strictly partitioned in    itself [27].
+                                           time, and based on smoothed state velocity: option-Delta velocity            In SEC v. Patel (2026), brought by the U.S. Securities and Ex-
+
+
+
+
+arXiv:2608.05373v1 [q-fin.TR] 5 Aug 2026
+                                           for index options and price velocity for equities. We explain every       change Commission, a trader pumped thinly traded U.S. equities
+                                           alert with SHAP attribution. We hold the test period strictly out-of-     with rapid-fire orders and dumped his position within minutes.
+                                           sample and fix all thresholds before evaluation. On the locked Indian     The complaint alleges more than a thousand such episodes. The
+                                           BANKNIFTY index-options test, the plain autoencoder recovers 10           complaint’s appendix names the tickers and the dates. Two markets,
+                                           of 10 regulator-identified manipulation days.                             two instruments, one dynamic signature: a fast, forced rise followed
+                                              Conditioning detection on market regimes inferred by a hidden          by an immediate collapse.
+                                           Markov model yields an instructive negative result. The regimes              A detector for this setting must satisfy three demands at once.
+                                           are descriptively distinct, but using them trades recall for precision.   (1) It must achieve high recall: a missed manipulation day is a
+                                           Under the closed-world assumption that all unlabeled days are             regulatory failure. (2) It must achieve workable precision: a system
+                                           normal, precision remains near 25%.                                       that flags a large fraction of normal days is ignored in practice. (3) It
+                                              The same dynamic appears in thinly traded U.S. equities (SEC           must be explainable: a regulator cannot act on an alert that merely
+                                           v. Patel, 2026). The shape of the signature survives the transfer; its    says a day looks unusual. Regulators need to know which days, and
+                                           velocity magnitude does not. A pump-reversal shape score ranks            why.
+                                           the complaint’s alleged manipulation days with an area under the             Preliminary experiments with our initial anomaly-detection
+                                           receiver operating characteristic curve (AUC) of 0.91 (ARQQ) and          baseline exposed a central limitation: the model recovered every
+                                           0.81 (ACY). On the ARQQ worked example, the score peaks inside            regulator-identified day, but its precision was only about 30%. Closer
+                                           the minute window documented in the complaint.                            inspection showed that it was responding to generic outliers rather
+                                              Finally, exact SHAP attribution over every alert shows that un-        than the manipulation mechanism. Hourly aggregation can obscure
+                                           confirmed alerts share the regulator-identified days’ attribution         the signal further by erasing the minute-scale pattern before any
+                                           profile (cosine similarity 0.99). The precision ceiling is consistent     model sees it (Section 3).
+                                           with incomplete enforcement labels rather than detector failure.             This work makes five contributions:
+                                           What transfers across markets and instrument types is the dynamic              (1) A minute-level, strictly time-partitioned detection pipeline
+                                           signature itself.                                                                  built on smoothed state velocity. Its core feature is Delta-
+                                                                                                                              velocity, motivated by the pump-and-crash signature of the
+                                           CCS Concepts                                                                       manipulation.
+                                           • Computing methodologies → Machine learning.                                  (2) An out-of-sample evaluation on a sequestered test period,
+                                                                                                                              with thresholds fixed in advance. The plain autoencoder
+                                           Keywords                                                                           detects 10 of 10 held-out regulator-identified manipulation
+                                                                                                                              days, traced date-for-date to the enforcement order [27].
+                                           market manipulation detection, anomaly detection, market surveil-
+                                                                                                                          (3) A regime-aware analysis with a negative result. Volatility
+                                           lance, explainable AI, SHAP, hidden Markov models, options mar-
+                                                                                                                              regimes inferred by a hidden Markov model (HMM) and
+                                           kets, enforcement data
+                                                                                                                              selected by the Bayesian information criterion (BIC) are
+                                           1    Introduction                                                                  descriptively distinct, yet conditioning on them trades re-
+                                                                                                                              call for precision. The precision ceiling is consistent with
+                                           Intraday market manipulation is a moving target for regulators,
+                                                                                                                              label incompleteness and was not resolved by any tested
+                                           and evaluating detectors against it is usually blocked by a missing
+                                                                                                                              architecture.
+                                           ∗ Corresponding author.
+                                                                                                                          (4) Cross-market, cross-instrument validation on enforcement
+                                                                                                                              labels. In SEC v. Patel (2026), the shape of the signature
+                                                                                                                 Alexander Chen and Maria Hybinette
+
+
+        survives transfer to thinly traded equities while velocity        events [13] detect crypto pumps whose labels come from the pro-
+        magnitude does not, with the complaint’s per-ticker, per-         moters’ own channels, and path-signature features, an encoding of
+        date record as ground truth.                                      trajectory shape, support unsupervised detection in the same set-
+    (5) Exact SHAP (SHapley Additive exPlanations) attribution            ting [3]. These are the nearest precedents for shape-based scoring;
+        over every alert day (2,624 exactly explained rows, additiv-      none evaluates against regulatory enforcement labels or options-
+        ity error < 10−18 ). Unconfirmed alerts share the regulator-      market state.
+        identified days’ attribution profile. This is consistent with        This distinction matters in markets. Legitimate crashes, expiry
+        label incompleteness and gives regulators an actionable           effects, liquidity shocks, and news events can all look anomalous.
+        explanation per alert.                                            A detector that scores each quote or time step independently may
+   Taken together, these contributions show that enforcement-             flag volatile days without identifying the manipulation mechanism.
+linked ground truth can anchor an explainable surveillance screen.        Our approach keeps these baselines, but changes the target fea-
+Across the two cases, what transfers is the minute-scale shape of         ture: instead of detecting unusual option levels alone, we detect
+market-state change, not its raw magnitude.                               unusual state movement through smoothed Delta velocity and
+                                                                          pump-reversal shape.
+2 Related Work
+                                                                          2.3    Options Microstructure and Greek-Based
+2.1 Market Manipulation and Surveillance
+                                                                                 Features
+Market manipulation detection differs from ordinary anomaly de-
+                                                                          Options manipulation differs from equity-price anomaly detection
+tection because the output is not merely a statistical warning; it
+                                                                          because the relevant state is not only the traded price of the op-
+must support regulatory review. The economics of trade-based ma-
+                                                                          tion or the underlying asset. Option prices depend on moneyness,
+nipulation are documented in [1]; the practical requirements of
+                                                                          time to expiry, implied volatility, and Greeks such as Delta and
+market surveillance are framed in [2], and contextual time-series
+                                                                          Gamma [5, 10, 18]. A price move that appears large in raw op-
+anomaly detection for manipulation appears in [7]. Ensemble meth-
+                                                                          tion space may be ordinary once strike, expiry, and volatility are
+ods over hidden Markov models support sequence classification in
+                                                                          accounted for. Conversely, a rapid change in Delta can expose a
+financial data [12], and a patented stream-anomaly method in this
+                                                                          short-lived dislocation that price levels mute.
+line was deployed at JPMorgan to flag inappropriate trading behav-
+                                                                             This structure motivates Greek-based features. Delta summarizes
+ior [4]; these systems operate on proprietary behavioral data rather
+                                                                          the option’s directional exposure to the underlying, while implied
+than public enforcement labels. These settings emphasize a central
+                                                                          volatility captures the market’s option-specific risk assessment.
+difficulty: manipulative trading is intentionally brief, strategic, and
+                                                                          Near expiry, Gamma effects can make Delta move quickly even
+designed to resemble ordinary market activity.
+                                                                          without manipulation, which complicates detection. Prior work on
+   A further challenge is evaluation. Many manipulation-detection
+                                                                          option market quality and liquidity also shows that option prices
+studies rely on synthetic injections, simulated trading patterns, or
+                                                                          and spreads vary systematically with contract characteristics and
+self-labeled anomalies because enforcement-linked manipulation
+                                                                          trading conditions [17, 19]. Our pipeline treats Delta velocity as a
+labels are scarce; a recent ICAIF line of work trains on synthetic
+                                                                          dynamic state variable rather than a static Greek, and evaluates
+data precisely because real labels are rare [16]. A smaller thread
+                                                                          whether the resulting signal separates manipulation-like pump-
+uses enforcement material directly, at coarse granularity: hourly
+                                                                          reversal behavior from ordinary expiry and volatility effects.
+blocks hand-labeled from 2003 SEC lawsuits [6], later revisited with
+isolation-forest ensembles [21], and a small daily ticker-day bench-
+mark built partly from SEC documents [20]. This work extends that
+                                                                          2.4    Explainable and Context-Aware Detection
+lineage to minute-resolution, two-jurisdiction enforcement labels         For surveillance, detection alone is insufficient: an alert must also be
+with per-day strategy attribution. This makes our setting closer          interpretable and placed in a market context. Model-agnostic attri-
+to forensic surveillance: we evaluate against enforcement-linked          bution methods such as SHAP [15] and LIME [25] are widely used
+dates from documented cases and treat unlisted days as unverified         to explain black-box predictions. In finance, explainability has been
+comparison days rather than true negatives. This label structure          applied most often to fraud detection in credit-card, accounting,
+motivates both our recall-first evaluation and our caution in inter-      and transactional data; options-market manipulation is less stud-
+preting precision.                                                        ied, especially when the explanatory features are option-specific
+                                                                          quantities such as implied volatility, Delta, and Delta velocity.
+2.2    Anomaly Detection in Financial Time Series                            Context is equally important because an observation that is
+                                                                          anomalous in a calm market may be ordinary during a volatile
+Isolation Forest [14], one-class classifiers [26], and autoencoder-
+                                                                          regime. Latent regime models, including hidden Markov models,
+based models are standard tools for unsupervised anomaly detection
+                                                                          trace back to classical regime-switching work in [9, 24] and have
+in financial time series, with deep methods surveyed in [23]. Their
+                                                                          been applied to financial data in [22]. We use regime inference not
+strength is that they require little or no labeled manipulation data.
+                                                                          for forecasting or portfolio allocation, but as a diagnostic test of
+Their weakness is that they usually learn what is statistically rare,
+                                                                          whether regime-conditional thresholds can separate manipulation-
+not what is manipulative. The pump-and-dump literature illustrates
+                                                                          like velocity spikes from legitimate volatility.
+both the promise and the label problem: rule-based threshold de-
+tectors [11] and supervised models over social-media-announced
+Velocity- and Regime-Aware Detection of Intraday Options Market Manipulation, with Explainable Attribution
+
+
+                      47500           pump: +600 pts                                                                     The Crash Signal
+
+                      47250           in minutes                  strike 47,200
+
+
+ BANKNIFTY index
+                      47000                                                                        0.030
+                      46750
+
+(real, Jan 17 2024)
+                                                                                                   0.025
+                      46500
+                                                                                                   0.020
+                      46250
+                                                                                        Velocity
+                                                                                                   0.015
+                      46000
+                                                                                                   0.010
+
+                        0.0                                                                        0.005
+
+                        0.2                        the Mountain                                    0.000
+                                                                                                        09:00   10:00     11:00             12:00   13:00   14:00   15:00
+                        0.4
+     Put Delta
+    (idealized)         0.6                                                             Figure 2: The same event in velocity space: the pump and the
+                                                                                        snap-back produce two spikes absent from normal trading:
+                        0.8
+                                                                                        the feature the detector consumes.
+                        1.0
+                              09:15   11:00              13:00        15:00                From shape to feature: velocity. Models cannot see shapes, but
+                                              time of day (IST)                         they can see rate of change. The mountain creates two large velocity
+                                                                                        spikes, one on the pump and one on the snap-back, that are absent
+Figure 1: The signature, real and idealized. Top: one-minute                            in normal trading (Figure 2). We engineer Delta-velocity. For each
+BANKNIFTY index on January 17, 2024 (project data): a 600-                              day, strike, option type, and expiry, let Δ̄𝑡(15) denote the trailing
+point pump in minutes toward the pinned 47,200 strike, then                             mean of 15 available Delta observations and 𝜏𝑡 the timestamp of
+a day-long reversal. Bottom: the idealized Mountain in Put-                             observation 𝑡. The implemented feature is
+Delta space that the detector’s velocity feature targets. The
+event is dynamic; its price level never leaves the plausible                                                                         Δ̄𝑡(15) − Δ̄𝑡(15)
+                                                                                                                                                   −1
+                                                                                                                        𝑣𝑡 =                           .                    (1)
+range.                                                                                                                            (𝜏𝑡 − 𝜏𝑡 −1 )/minute
+                                                                                        On uninterrupted one-minute quotes, the smoothing span is 15
+2.5                    Summary: The Gap This Work Fills                                 minutes. Values are blanked when adjacent observations are less
+Each of these threads solves part of the problem, and each stops                        than 0.5 or more than 2 minutes apart, and grouping by day prevents
+short. Surveillance studies name the conduct but rarely provide                         overnight differences.
+enforcement-linked labels suitable for evaluation. Generic anomaly                         Why levels and hourly bars fail. Hourly averaging crushes a 10-
+detectors find outliers, not mechanisms. Option-pricing theory                          minute spike into a small bump before any model sees it. Static Delta
+supplies the Greeks, but treats them as static risk measures rather                     levels capture position but not speed. Row-independent scoring
+than detection features. Attribution methods explain models, yet                        breaks the pump→peak→crash sequence. Velocity features address
+they are seldom applied to market manipulation with instrument-                         all three limitations: minute-level resolution preserves the spike,
+specific features. Regime models describe volatility well, but their                    and the rate of change writes the local dynamics into every row, so
+value as a manipulation filter has not been tested. This work brings                    even a row-level model sees the sequence. Sequence architectures
+all five together in a mechanism-specific detector built on option-                     themselves were tested and did not help (Section 5).
+state dynamics. It is evaluated against enforcement-linked dates in
+two markets, explained alert by alert, and used to test the regime                         Not every manipulation is a Mountain. The enforcement record
+hypothesis. We are not aware of prior work that combines these                          attributes three of the eighteen days to a second strategy, extended
+elements in an options-market manipulation setting.                                     marking of the close: sustained selling pressure through the final
+                                                                                        trading hour, aimed at the settlement price, with no pump and no
+3                 The Manipulation Signature                                            reversal [27]. That strategy paints no Mountain; on its quietest
+                                                                                        day the index path is nearly flat. The distinction matters for what
+The gap identified above starts with the signature itself, so we begin
+                                                                                        follows: a signature detector should excel where the signature exists
+there.
+                                                                                        and struggle where it does not, and Section 5 shows the errors fall
+   The “Mountain.” The pump-and-reversal strategy produces a                            exactly along this line.
+characteristic pump-and-crash pattern. The option Delta is forced
+up sharply and then crashes back, forming a transient “mountain”                        4               Method
+shape (Figure 1) that decouples option behavior from the underlying                     The method has four parts. A minute-level feature captures the
+index. Near the strike, small index moves change Delta sharply. This                    signature. A time-partitioned protocol keeps the evaluation faithful
+is a dynamic event, not a high price level.                                             to the timeline. Regime conditioning tests whether market context
+                                                                                                                  Alexander Chen and Maria Hybinette
+
+
+separates manipulation from volatility. Attribution explains every          Table 1: Locked-test results, all seven models (2024: 10
+alert.                                                                      regulator-identified days among 209). Precision, F1, and accu-
+                                                                            racy follow the closed-world convention that every unlisted
+4.1    Minute-level pipeline and Delta-velocity                             day is negative; the labels do not verify that assumption, so
+We load BANKNIFTY spot and options data and resample them                   reported precision is a floor.
+at one-minute frequency. Delta is smoothed with a trailing mean
+of 15 available observations within each (day, strike, type, expiry)            Model                       Recall   Alerts   Precision      F1
+group; on uninterrupted one-minute quotes this spans 15 minutes.                Autoencoder                  10/10     41       24.4%      39.2%
+Velocity is divided by elapsed minutes and blanked when adjacent                HMM posterior-weighted AE    10/10     41       24.4%      39.2%
+observations are outside the 0.5–2.0-minute interval. Grouping                  One-Class SVM                 9/10     42       21.4%      34.6%
+by day prevents overnight differences. The baseline feature set is              Attention AE                  9/10     47       19.2%      31.6%
+{Option_Price, Implied_Vol, Delta_Velocity}. We validated the Delta             Isolation Forest              8/10     31       25.8%      39.0%
+computation independently on 2024 U.S. options for five liquid sym-             Type-specific IF              8/10     34       23.5%      36.4%
+bols, using one-minute quotes and vendor Greeks from ThetaData.                 HMM hard-regime AE            7/10     26       26.9%      38.9%
+Across 56.5 million quote comparisons, the same Black-Scholes
+computation reproduces vendor Delta at a Pearson correlation of
+                                                                            plain autoencoder by enumerating all feature coalitions, then ag-
+0.9995 or better. Only isolated same-day-expiry put strata exceed
+                                                                            gregate row-level attributions into a per-day attribution profile.
+the locked error gates.
+                                                                            SHAP explains how much each feature adds to or subtracts from a
+                                                                            baseline, the autoencoder’s average reconstruction error over the
+4.2    Time-partitioned split and calibration
+                                                                            background sample, to reach a row’s final error. These signed con-
+The feature is only as credible as the protocol around it. Models           tributions are expressed in units of reconstruction error rather than
+are trained on 2022 data, which contain no regulator-identified             probabilities, and the three sum exactly to the row’s deviation from
+days. Thresholds are calibrated on 2023 development data, and 2024          the baseline. Section 7 averages absolute values so contributions of
+is held out as a sequestered test period. We select thresholds on           opposite sign do not cancel. The analysis asks two questions. First,
+validation with a recall-first row-quantile grid and lock them before       which features drive the model’s alerts, and does the answer differ
+examining any test label; train, validation, and test dates are disjoint.   between regulator-identified and unconfirmed days? Second, do
+Row-level decisions are aggregated into a daily anomaly hit rate.           the attribution profiles of the highest-scoring unconfirmed alerts
+This rate is more stable than a raw count because the number of             resemble those of regulator-identified days, consistent with undocu-
+option rows varies by day.                                                  mented events, or do they resemble ordinary volatility, indicating a
+                                                                            precision failure? This turns the detector’s mysteries into evidence
+4.3    Regime-aware detection                                               a regulator can act on.
+The central failure mode of a single global detector is that manip-
+ulation days and legitimately volatile days occupy the same high-           5     Experiments: BANKNIFTY
+velocity tail. We test whether conditioning detection on the pre-              Setup. The data are one-minute BANKNIFTY spot and options
+vailing market regime separates them. A Gaussian hidden Markov              bars for 2022–2024 from a public archival dataset [8], with Greeks
+model [24] is fit on four training-year market-state features: signed       computed as in Section 4.1 and the three-feature set {Option_Price,
+return, absolute return, 15-observation rolling volatility, and intra-      Implied_Vol, Delta_Velocity}. Models were trained on 2022 data,
+day range. The Bayesian information criterion (BIC) selects four            which contain no regulator-identified days. Thresholds were cali-
+descriptively distinct states: state 0 is the calmest, state 3 the most     brated on 2023, whose eight identified days served as development
+volatile, and states 1–2 are intermediate. Each observation receives        ground truth, and were fixed before any 2024 label was examined.
+the state with the highest forward-filtered posterior probability, so       The locked test year contains 209 trading days, of which ten are
+future returns do not determine its current state. We then build two        regulator-identified manipulation days. All 18 dates match the en-
+regime-aware detectors. The hard regime variant uses a reconstruc-          forcement order’s Table 44 exactly [27]; the order attributes 15
+tion model trained for the assigned regime, with a global-model             of the 18 to an intraday pump-and-reversal strategy and 3 to an
+fallback for states that lack support. Its pooled scores face one           extended marking-the-close strategy (October 4, 2023 in the cali-
+shared row threshold and one shared daily threshold, calibrated on          bration year; May 8 and July 10, 2024 in the test year), a distinction
+the validation year and locked before test scoring. The posterior-          Section 8 returns to. Here, a positive label means a date identi-
+weighted variant instead blends reconstruction errors using the             fied by the regulator as part of the alleged manipulation. Unlisted
+HMM’s state posteriors. The hypothesis is that regime-specific              dates are treated as negative for metric bookkeeping only; they are
+norms stop flagging volatile but legitimate days while manipula-            unverified, not established as normal.
+tion remains extreme within its own regime.                                    On the locked 2024 test set, the plain autoencoder detected 10
+                                                                            of 10 regulator-identified days (F1 = 39.22%) with 41 alert days;
+4.4    Explainable attribution                                              the Isolation Forest baseline detected 8 of 10 with 31 alerts, and
+Detection without explanation is not actionable for a regulator.            the one-class support vector machine (SVM) 9 of 10 with 42 (Ta-
+For each alert day, we compute exact SHAP values [15] on the                ble 1). Under the closed-world convention, precision sits between
+                                                                            19% and 27% across seven models. This is the central tension the
+Velocity- and Regime-Aware Detection of Intraday Options Market Manipulation, with Explainable Attribution
+
+
+
+                                                   MC                                 MC                                 |return|                                       100
+                          H     H    H        H    H    H        H    H         H     H                         1.2
+         Autoencoder                                                                                                     volatility
+
+
+
+
+                                                                                           mean value (×10 3)
+                                                                                                                1.0      range                                           80
+                          H     H    H        H    H    H        H    H         H     H
+
+                                                                                                                                                      obs (thousands)
+  HMM posterior-wt AE
+                                                                                                                0.8                                                      60
+       One-Class SVM      H     H    H        H    H    H        H    H         H     M
+                                                                                                                0.6
+          Attention AE    H     H    H        H    M    H        H    H         H     H                                                                                  40
+                                                                                                                0.4
+       Isolation Forest   H     H    H        H    H    H        H    H         M     M                                                                                  20
+                                                                                                                0.2
+       Type-specific IF   H     H    H        H    H    H        H    H         M     M
+                                                                                                                0.0                                                       0
+  HMM hard-regime AE      H     H    M        H    M    H        H    M         H     H                                 0                2                                    0   1   2   3
+                                                                                                                      calm        1 churning 3
+                          3   17    r6   6
+                                         r1   y8   y1   5   9
+                                                            y2       19    3        10                                       directional     crisis
+                    Jan   Jan   Ma   Ap       Ma             Jun          Jul   Jul
+                                                   Ma   Ma
+
+                                                                                           Figure 4: The BIC-selected four-state regime model, profiled
+Figure 3: Detection outcomes on the ten regulator-identified                               over the full 701-day period (256,677 minute rows). All three
+test dates. Misses cluster on the two marking-the-close days                               plotted features are per-minute fractional moves of the index
+(MC: May 8, July 10) and July 3, though no single model                                    and share one dimensionless scale: 1.0 on the axis is 10−3 , or
+misses both MC days; the plain and posterior-weighted au-                                  0.1% of the index level. States are descriptively distinct, from
+toencoders detect all ten.                                                                 calm (state 0) to crisis (state 3); the intermediate states do not
+                                                                                           order strictly by volatility.
+paper examines. No model dominates every objective: the plain and
+posterior-weighted autoencoders maximize recall and F1, while the                          validation and test days that survive preprocessing. Latent volatil-
+hard-regime model minimizes review volume at the cost of three                             ity regimes are BIC-selected and descriptively distinct (Figure 4;
+misses.                                                                                    state 0 the calmest, state 3 the most volatile), but regime awareness
+   Supplementary models. The sequence-aware attention autoen-                              alone does not resolve the manipulation–volatility overlap. A di-
+coder recovered 9 of 10 days but had the largest review load (47                           rect comparison reaches the same conclusion. A regime-percentile
+alert days) and the lowest precision. A type-specific Isolation Forest                     variant and a long short-term memory (LSTM) autoencoder each
+matched the baseline’s 8 of 10. Added architectural capacity did not                       recover 8 of 10 days, with 31 alert days for the regime model and 39
+add detection power on this feature set.                                                   for the LSTM. Regime information buys review-burden efficiency,
+                                                                                           not recall. The remaining bottleneck appears to be label scope, not
+   The second strategy, seen in the errors. Model errors are structured                    model architecture.
+rather than random: they follow the enforcement record’s own strat-
+egy attribution (Section 3). The test year’s two marking-the-close                         6                    Experiments: Cross-Market Validation (SEC v.
+days are where the weaker models most often fail. Both Isolation
+                                                                                                                Patel)
+Forest variants and the one-class SVM miss July 10; the hard-regime
+and attention models miss May 8 (Figure 3, MC columns). These                              We next test whether the dynamic signature transfers from Indian
+days have no Mountain to see: their pressure is concentrated in the                        index options to U.S. equities. In SEC v. Patel [28], the complaint’s
+final hour and barely marks the index path. Detection is marginal                          Attachment A names the manipulated tickers and dates, provid-
+and footprint-dependent. Most models catch May 8, whereas only                             ing rare per-event ground truth for U.S. markets. We focus first
+the autoencoder variants recover July 10.                                                  on the complaint’s two worked examples, ACY and ARQQ (35 al-
+   A detector built for the pump-and-reversal signature reported,                          leged ticker-days), using one-minute bars and a prespecified pump-
+accurately, which days contain that signature. The residual visibility                     reversal shape score: price rises over ten minutes and gives back
+of the marking-the-close days suggests that pre-built positions and                        within five, weighted by volume participation.
+final-hour activity still disturb the joint feature distribution. This                        The option-state features that feed the BANKNIFTY autoencoder
+alignment is a strong tendency, not a rule. Both Isolation Forest                          (option price, implied volatility, and Delta-velocity) do not exist
+variants also miss one pump-and-reversal day, July 3, and the hard-                        for equities. The shape score is the trajectory form of the same dy-
+regime model misses March 6 and June 19. Because June 19 is the                            namic, applied to the instrument that remains. Velocity magnitude
+highest-velocity day in the Section 8 ranking, the latter misses                           alone performs near chance in this setting (area under the receiver
+reflect regime routing rather than weak footprints.                                        operating characteristic curve, or AUC, near 0.5; a perfect ranking
+                                                                                           is 1.0). These securities are thinly traded, extreme minutes are com-
+   Regime-aware results: a negative result. The hard-regime autoen-                        mon, and the manipulator’s footprint hides in that background. The
+coder reduces the alert load from 41 to 26 days and attains the                            shape score, by contrast, ranks alleged days at AUC 0.91 [0.84–0.97]
+highest closed-world precision (26.9%), but it detects only 7 of 10                        for ARQQ (11 of 17 in the top-17) and 0.81 [0.73–0.87] for ACY,
+regulator-identified days. The reduction in review volume costs                            with bootstrap confidence intervals from 10,000 resamples.
+recall. The posterior-weighted variant reproduces the plain autoen-                           On the ARQQ worked example (October 8, 2021), the score’s
+coder’s daily decisions exactly, with zero differences across the 454                      global peak falls at 14:33, inside the complaint’s alleged 13:11–14:35
+                                                                                           window (Figure 5). The complaint identifies that minute as the
+                                                                                                                            Alexander Chen and Maria Hybinette
+
+
+                 19.5                                                                day: 2,624 rows across all 41 alert days, with maximum additivity
+                                                     alleged window 13:11 14:35
+                 19.0                                                                error 4 × 10−19 . Exactness refers to the attribution computation; the
+                                                                                     64 rows from each day are a deterministic sample, not the day’s
+
+
+ARQQ price ($)
+                 18.5
+                                                                                     full record.
+                 18.0
+                 17.5                                                                    What drives the alerts. Across all alerts, Option_Price carries
+                                                                                     40.5% of mean absolute attribution, Implied_Vol 39.0%, and Delta_
+                 17.0
+                                                  score peak 14:33                   Velocity 20.5%, a pattern visible in Figure 6 as the darker option-
+                 16.5                                                                price and implied-volatility columns. Delta-velocity is the feature
+                                                                                     that makes the signature visible at minute resolution (Section 3), but
+                                                                                     it is not the dominant attribution: the model alerts on a joint distur-
+      vol (k)
+                  50                                                                 bance of price, volatility, and dynamics. These shares are observed
+                                                                                     results, not prespecified criteria, and they motivate framing the
+                   0                                                                 signature as a shared attribution profile rather than a single-feature
+                        10:00   11:00   12:00   13:00       14:00    15:00   16:00   tell.
+                                         time of day (ET)
+                                                                                         Unconfirmed alerts share the profile. The mean cosine similarity
+ Figure 5: ARQQ, October 8, 2021 (one-minute bars). The com-                         between each unconfirmed alert’s attribution profile and the mean
+ plaint’s alleged window is shaded; the shape score’s global                         regulator-identified-day profile is 0.9894 (Figure 6). Cosine similar-
+ peak (14:33) falls inside it, at the start of the dump. ARQQ is                     ity deliberately ignores magnitude and tests whether alerts share
+ thinly traded and does not trade in every minute; the price                         the same attribution mix. In this nonnegative attribution setting,
+ line connects consecutive traded minutes, and the volume                            it ranges from 0.0 (no overlap in the contributing features) to 1.0
+ panel shows where trading occurred.                                                 (identical attribution proportions). The observed value of 0.9894
+                                                                                     shows very strong consistency between unconfirmed alerts and
+                                                                                     regulator-identified days. This supports label incompleteness with-
+ start of the dump. The ACY result is weaker: its global peak falls                  out relabeling any date as manipulation. Because the comparison
+ outside the alleged window, and its spring-2021 meme-rally period                   uses only three nonnegative features, we do not treat it as a unique
+ produces organically mountain-shaped days. Some of those days                       manipulation fingerprint; that is not its role here, and a shared
+ may themselves be unlisted events. Attachment A begins only at                      profile could also characterize extreme days in general rather than
+ the defendant’s May 25 broker warning, while the complaint’s own                    manipulation in particular. A matched comparison points in the
+ worked example predates it. The labels demonstrably undercount                      same direction. We paired the ten identified days with ten unlisted
+ in both markets.                                                                    non-alert days matched on realized volatility, expiry distance, and
+                                                                                     weekday, yielding 494,626 rows. The identified days still separated
+    Robustness on the broader universe. A supplementary workflow
+                                                                                     in Delta-velocity distribution, so the contrast is not an artifact of
+ extends beyond the two worked examples. It uses 22 causal mi-
+                                                                                     cherry-picked calm days.
+ crostructure features over 493 alleged ticker-days from the com-
+ plaint’s wider universe, with a locked test of 31 alleged days against                 The regulator’s reading. For each alert the system reports which
+ 49 comparison days. A global autoencoder attains recall 0.968 at                    features drove it and how closely its profile matches the documented
+ precision 0.517 (F1 0.674). A regime-conditioned variant routes days                cases. The two highest-scoring unconfirmed alerts (June 4–5, 2024)
+ with a hidden Markov model over lagged market-state features and                    coincide with the general-election result sessions and have two
+ recovers all 31 alleged days, but at a higher review burden (71 versus              plausible readings. They may reflect extreme legitimate volatility, or
+ 57 comparison alerts per 100 control days). The same label caveat                   they may contain activity resembling the documented mechanism
+ applies: comparison days are not verified negatives. The signature                  during an unusually volatile session. The system’s output is a review
+ is not an artifact of two selected tickers, and the regime lesson                   priority, not a verdict. High consensus on an unlisted day warrants
+ repeats across markets. Regime conditioning trades review burden                    contract-level and event-context investigation before the alert is
+ against sensitivity; it does not change what is detectable.                         counted as either a false positive or an undocumented event.
+
+ 7               Explainability                                                      8    Discussion and Limitations
+ Having evaluated detection and cross-market transfer, we return                     Precision remains the central challenge. Even with velocity features
+ to the BANKNIFTY alerts and ask what drove them.                                    and leakage-safe evaluation, single-threshold precision sits near
+                                                                                     25%, and an LSTM autoencoder did not improve it: manipulation and
+     Exact attribution over every alert. The plain autoencoder was
+                                                                                     legitimate volatility are genuinely close in feature space. Part of that
+ frozen as an immutable checkpoint and replayed without refitting;
+                                                                                     closeness is adversarial. The enforcement record’s worked example
+ reconstruction scores matched saved values to within 5 × 10−13 .
+                                                                                     was timed to a session that opened sharply lower on earnings news,
+ Because the model uses three features, exact SHAP computation
+                                                                                     so the pump resembled dip-buying and the decline resembled the
+ is tractable: all 23 = 8 feature coalitions can be enumerated, so no
+                                                                                     day’s own sentiment. By choosing already volatile sessions as cover,
+ approximation algorithm is needed. Using a deterministic 64-row
+                                                                                     a manipulator guarantees overlap with legitimate volatility in any
+ empirical background, we explained 64 fixed rows from each alert
+                                                                                     magnitude-based feature.
+Velocity- and Regime-Aware Detection of Intraday Options Market Manipulation, with Explainable Attribution
+
+
+
+
+                           (a) January–May 22, 2024                                                           (b) May 29–October 2024
+
+Figure 6: Per-day mean absolute SHAP attribution profiles for all 41 plain-autoencoder alert days of the locked 2024 test. Rows
+are alert days, tagged case (regulator-identified), consensus (high multi-model agreement), audit (the June 4–5 election sessions),
+or unlisted; columns are the three input features. Both panels share one color scale: color encodes mean absolute attribution
+magnitude, and rows are not normalized to sum to one. Regulator-identified and unconfirmed alerts share a common attribution
+profile.
+
+
+   What suppression hides. A ranking of all 455 trading days in                         assumption can bias precision downward; it does not change recall
+2023–2024 by smoothed Delta-velocity makes the strategy split                           on the identified dates. Because the source is a contested interim
+concrete (rank 1 is the largest signal). The two weakest signals                        order, the dates are regulator-identified, not adjudicated.
+among the eighteen identified days are extended-marking-the-
+                                                                                           Magnitude is not economics. Velocity magnitude tracks the ma-
+close days: July 10 ranks 115th and October 4 ranks 113th. The
+                                                                                        nipulation’s profitability only weakly. Across the eighteen identified
+third marking-the-close day, May 8, ranks 55th, consistent with
+                                                                                        days, the rank correlation between per-day smoothed velocity and
+its broader detectability (Section 5). By contrast, the pump-and-
+                                                                                        the order’s per-day profit figures is 0.33 and not statistically signifi-
+reversal day June 19 ranks first across the full sample. The strategy
+                                                                                        cant. The most profitable day, January 17, 2024, ranks only 28th of
+associated with most detector misses produces the least velocity
+                                                                                        455 trading days by velocity. How much profit the strategy earned
+signal.
+                                                                                        and how strongly it moved Delta are different quantities. This is
+   The marking-the-close result also exposes a boundary of public
+                                                                                        the options-market form of the equities finding (Section 6): the
+data. On July 10 the index’s final hour is nearly flat. Only regulators’
+                                                                                        signature is the shape of the move, not its size.
+participant-attributed data reveal the documented aggression: more
+than 35% of market-wide constituent-futures volume in that hour.                           Scope and discipline. All reported results come from a single
+Public bars show observed price moves, not moves that were pre-                         checkpointed run. An earlier development run held the feature
+vented. The two sources are complementary: a public-data screen                         set and time split fixed but differed in architecture, feature clean-
+identifies days that merit attributed-data forensics, while the attrib-                 ing, training caps, cached rows, and calibrated thresholds. Indi-
+uted layer is indispensable for suppression-style conduct.                              vidual models’ recall moved in both directions between the two
+                                                                                        runs, so cross-run comparisons are not controlled experiments and
+   Label scope. As defined in Section 5, the labels are positive-only:
+                                                                                        are not made here. The threshold is an operational choice rather
+the order identifies alleged manipulation dates but does not verify
+                                                                                        than a scientific one. A label-free reference (the 85th percentile of
+unlisted dates as normal. The order formed the labeled set by first
+                                                                                        validation-normal hit rates) is close to the recall-calibrated value;
+selecting the 30 most profitable days for minute-level review. A
+                                                                                        in deployment, the cut would reflect review capacity over ranked
+day with the same pattern but smaller profit could therefore be
+                                                                                        days. The Patel evaluation covers the complaint’s two worked-
+absent from the set. Reported precision is a floor because the closed-
+                                                                                        example tickers. It validates the signature’s transfer across markets
+world calculation counts every unverified alert as a failure. This
+                                                                                                                                       Alexander Chen and Maria Hybinette
+
+
+and instrument types, not universal generalization. On ACY, the                              banknifty-options-data-2020-2024. Accessed July 16, 2026. Redistributed data
+unweighted shape score outperforms the prespecified primary (0.87                            are not included; a frozen working copy is preserved in the project archive..
+                                                                                         [9] James D. Hamilton. 1989. A New Approach to the Economic Analysis of Nonsta-
+versus 0.81), so both are reported.                                                          tionary Time Series and the Business Cycle. Econometrica 57, 2 (1989), 357–384.
+                                                                                             doi:10.2307/1912559
+9    Future Work                                                                        [10] John C. Hull. 2018. Options, Futures, and Other Derivatives (10 ed.). Pearson.
+                                                                                        [11] Josh Kamps and Bennett Kleinberg. 2018. To the Moon: Defining and Detecting
+These limitations motivate graph-based detection of the spot–option                          Cryptocurrency Pump-and-Dumps. Crime Science 7, 1 (2018). doi:10.1186/s40163-
+                                                                                             018-0093-5
+decoupling as a cross-market edge anomaly; contrastive representa-                      [12] Maxime Kawawa-Beaudan, Srijan Sood, Soham Palande, Ganapathy Mani, Tucker
+tion learning (e.g., TS-TCC) to better separate legitimate volatility                        Balch, and Manuela Veloso. 2024. Ensemble methods for sequence classification
+from manipulation; streaming detection for near-real-time alerts;                            with hidden Markov models. arXiv preprint arXiv:2409.07619 (2024).
+                                                                                        [13] Massimo La Morgia, Alessandro Mei, Francesco Sassi, and Julinda Stefa. 2023. The
+and a false-positive triage workflow to surface the cause of each                            Doge of Wall Street: Analysis and Detection of Pump and Dump Cryptocurrency
+unconfirmed alert.                                                                           Manipulations. ACM Transactions on Internet Technology 23, 1 (2023). doi:10.
+                                                                                             1145/3561300
+                                                                                        [14] Fei Tony Liu, Kai Ming Ting, and Zhi-Hua Zhou. 2008. Isolation Forest. In
+10     Conclusion                                                                            Proceedings of the Eighth IEEE International Conference on Data Mining (ICDM).
+Two countries, two markets, two instrument types, one signature.                             413–422. doi:10.1109/ICDM.2008.17
+                                                                                        [15] Scott M. Lundberg and Su-In Lee. 2017. A Unified Approach to Interpreting Model
+A regulator in Mumbai documented eighteen dated days of index-                               Predictions. In Advances in Neural Information Processing Systems 30 (NeurIPS).
+options manipulation; a complaint in New York enumerated more                           [16] Karim Mahrous and Roberto Di Pietro. 2025. TSTR for Financial Fraud: Learn-
+                                                                                             ing to Detect Manipulation Without Real Data. In Proceedings of the 6th ACM
+than a thousand pump-and-dump episodes in thinly traded equities.                            International Conference on AI in Finance (ICAIF). doi:10.1145/3768292.3770393
+Records like these are what detector evaluation has lacked. To our                      [17] Stewart Mayhew. 2002. Competition, Market Structure, and Bid-Ask Spreads in
+knowledge, this work is the first to operationalize them at minute                           Stock Option Markets. Journal of Finance 57, 2 (2002), 931–958.
+                                                                                        [18] Robert C. Merton. 1973. Theory of Rational Option Pricing. The Bell Journal of
+resolution in a leakage-safe evaluation against enforcement-grade                            Economics and Management Science 4, 1 (1973), 141–183.
+ground truth. With these records, the pipeline recovered every held-                    [19] Dmitriy Muravyev and Neil D. Pearson. 2020. Options Trading Costs Are Lower
+out regulator-identified day in the options case, ranked alleged days                        than You Think. The Review of Financial Studies 33, 11 (2020), 4973–5014. doi:10.
+                                                                                             1093/rfs/hhaa010
+at AUC 0.91 in the equities case, and attached an exact attribution                     [20] Sandeep Neela. 2025. AIMM: An AI-Driven Multimodal Framework for Detecting
+to every alert it raised.                                                                    Social-Media-Influenced Stock Market Manipulation. arXiv:2512.16103.
+                                                                                        [21] Hugo Núñez Delafuente, César A. Astudillo, and David Díaz. 2024. Ensemble
+   The enforcement order traced the same underlying dynamic by                               Approach Using k-Partitioned Isolation Forests for the Detection of Stock Market
+hand: minute-wise parsing, index movement and Delta-exposure                                 Manipulation. Mathematics 12, 9 (2024), 1336. doi:10.3390/math12091336
+build-up charts across thirty candidate days, assembled after the                       [22] Peter Nystrup, Henrik Madsen, and Erik Lindström. 2018. Dynamic Portfolio
+                                                                                             Optimization Across Hidden Market Regimes. Quantitative Finance 18, 1 (2018),
+fact. Converging on the same dynamic from opposite directions                                83–95. doi:10.1080/14697688.2017.1342857
+is strong evidence it is the right thing to measure. This pipeline                      [23] Guansong Pang, Chunhua Shen, Longbing Cao, and Anton van den Hengel. 2021.
+measures it for every trading day and explains every alert; what                             Deep Learning for Anomaly Detection: A Review. Comput. Surveys 54, 2 (2021),
+                                                                                             1–38. doi:10.1145/3439950
+was a forensic reconstruction becomes a surveillance screen.                            [24] Lawrence R. Rabiner. 1989. A Tutorial on Hidden Markov Models and Selected
+   The pump-and-reversal manipulation, in both cases, was de-                                Applications in Speech Recognition. Proc. IEEE 77, 2 (1989), 257–286. doi:10.
+                                                                                             1109/5.18626
+tectable not by how extreme the market’s state became but by                            [25] Marco Tulio Ribeiro, Sameer Singh, and Carlos Guestrin. 2016. “Why Should I
+the shape of how it moved. The pump-and-reversal dynamic sur-                                Trust You?”: Explaining the Predictions of Any Classifier. In Proceedings of the
+vives transfer across countries, markets, and instrument types. Raw                          22nd ACM SIGKDD International Conference on Knowledge Discovery and Data
+                                                                                             Mining. 1135–1144. doi:10.1145/2939672.2939778
+magnitude does not.                                                                     [26] Bernhard Schölkopf, John C. Platt, John Shawe-Taylor, Alex J. Smola, and
+                                                                                             Robert C. Williamson. 2001. Estimating the Support of a High-Dimensional
+References                                                                                   Distribution. Neural Computation 13, 7 (2001), 1443–1471. doi:10.1162/
+                                                                                             089976601750264965
+ [1] Rajesh K. Aggarwal and Guojun Wu. 2006. Stock Market Manipulations. The            [27] Securities and Exchange Board of India. 2025. Interim Order in the Matter of
+     Journal of Business 79, 4 (2006), 1915–1953. doi:10.1086/503652                         Index Manipulation by Jane Street Group. Order WTM/AN/MRD/MRD-SEC-
+ [2] Michael Aitken, Douglas Cumming, and Feng Zhan. 2015. High Frequency                    3/31013/2025-26, July 3, 2025. https://www.sebi.gov.in/enforcement/orders/jul-
+     Trading and End-of-Day Price Dislocation. Journal of Banking & Finance 59               2025/interim-order-in-the-matter-of-index-manipulation-by-jane-street-
+     (2015), 330–349. doi:10.1016/j.jbankfin.2015.06.011                                     group_95040.html; the 18 examination-period days with per-day strategy
+ [3] Erdinc Akyildirim, Matteo Gambara, Josef Teichmann, and Syang Zhou. 2022. Ap-           attribution appear in Table 44, pp. 93–94. The order is interim and contested;
+     plications of Signature Methods to Market Anomaly Detection. arXiv:2201.02441.          dates are regulator-identified, not adjudicated.
+ [4] Tucker Richard Balch, Veronica Mejia Bustamante, Naan Cho, Matthew Howard,         [28] U.S. Securities and Exchange Commission. 2026. SEC v. Harsh V. Patel, No.
+     Maxime Kawawa-Beaudan, Ganapathy Mani, Ivan Rankenburg, Andrew J.                       1:26-cv-03203 (S.D.N.Y. filed Apr. 20, 2026). Complaint and Attachment A; SEC
+     Schrager, Srijan Sood, Jared Vann, and Manuela Veloso. 2026. Method and                 Litigation Release No. 26532. https://www.sec.gov/files/litigation/complaints/
+     system for detecting anomalous behavior in stream data. US Patent 12,585,762            2026/comp26532.pdf.
+     B2, assigned to JPMorgan Chase Bank, N.A. Granted March 24, 2026.
+ [5] Fischer Black and Myron Scholes. 1973. The Pricing of Options and Corporate
+     Liabilities. Journal of Political Economy 81, 3 (1973), 637–654.
+ [6] David Diaz, Babis Theodoulidis, and Pedro Sampaio. 2011. Analysis of Stock
+     Market Manipulations Using Knowledge Discovery Techniques Applied to Intra-
+     day Trade Prices. Expert Systems with Applications 38, 10 (2011). doi:10.1016/j.
+     eswa.2011.04.066
+ [7] Koosha Golmohammadi and Osmar R. Zaïane. 2015. Time Series Contextual
+     Anomaly Detection for Detecting Market Manipulation in Stock Market. In
+     Proceedings of the IEEE International Conference on Data Science and Advanced
+     Analytics (DSAA). doi:10.1109/DSAA.2015.7344856
+ [8] Ayush Gupta. 2023. Indian Nifty and Banknifty Options Data 2020–2024.
+     Kaggle dataset. https://www.kaggle.com/datasets/ayushsacri/indian-nifty-and-
+

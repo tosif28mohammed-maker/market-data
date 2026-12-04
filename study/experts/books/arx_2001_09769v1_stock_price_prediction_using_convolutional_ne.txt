@@ -1,0 +1,533 @@
+Stock Price Prediction Using Convolutional Neural Networks on a Multivariate Timeseries (arXiv 2001.09769v1, open access paper)
+
+ Stock Price Prediction Using Convolutional Neural
+       Networks on a Multivariate Timeseries
+                        Sidra Mehtab                                                          Jaydip Sen
+             School of Computing and Analytics                                    School of Computing and Analytics
+                NSHM Knowledge Campus                                                NSHM Knowledge Campus
+                      Kolkata, INDIA                                                       Kolkata, INDIA
+                 email: smehtab@acm.org                                              email: jaydip.sen@acm.org
+
+
+
+    Abstract—Prediction of future movement of stock prices         approach to stock price prediction in short-term time frame
+has been a subject matter of many research work. On one            using machine learning and deep learning-based models [9-
+hand, we have proponents of the Efficient Market Hypothesis        10].
+who claim that stock prices cannot be predicted, on the other
+hand, there are propositions illustrating that, if appropriately       Mehtab and Sen propose a highly accurate forecasting
+modelled, stock prices can be predicted with a high level of       framework that exploits the power of text mining and natural
+accuracy. There is also a gamut of literature on technical         language prepossessing in analyzing the sentiments in the
+analysis of stock prices where the objective is to identify        investment market and utilizing that information in non-
+patterns in stock price movements and profit from it. In this      linear multivariate predictive framework based on Self-
+work, we propose a hybrid approach for stock price prediction      Organizing Fuzzy Neural Networks (SOFNN) [11].
+using machine learning and deep learning-based methods. We
+select the NIFTY 50 index values of the National Stock                 There is also an extent of literature on technical analysis
+Exchange (NSE) of India, over a period of four years: 2015 –       of stock prices where the objective is to identify patterns in
+2018. Based on the NIFTY data during 2015 – 2018, we build         stock movements and derive profit from it. The literature is
+various predictive models using machine learning approaches,       geared towards making money from stock price movements,
+and then use those models to predict the “Close” value of          and various indicators like Bollinger Band, Moving Average
+NIFTY 50 for the year 2019, with a forecast horizon of one         Convergence Divergence (MACD), Relative Strength Index
+week, i.e., five days. For predicting the NIFTY index              (RSI), Moving Average, Momentum Stochastics, Meta Sine
+movement patterns, we use a number of classification methods,      Wave etc., have been devised towards this end. There are
+while for forecasting the actual “Close” values of NIFTY index,    also patterns like Head and Shoulders, Triangle, Flag,
+various regression models are built. We, then, augment our         Fibonacci Fan, Andrew's Pitchfork etc., which are
+predictive power of the models by building a deep learning-        extensively used by traders for gain. These approaches
+based regression model using Convolutional Neural Network          provide the user with visual manifestations of the indicators
+(CNN) with a walk-forward validation. The CNN model is fine-       which helps the ordinary investors to understand which way
+tuned for its parameters so that the validation loss stabilizes    stock prices may move.
+with increasing number of iterations, and the training and
+validation accuracies converge. We exploit the power of CNN            In this paper, we propose several machine learning and
+in forecasting the future NIFTY index values using three           deep learning-based predictive models for predicting NIFTY
+approaches which differ in number of variables used in             50 stock price movement in NSE of India. We use daily
+forecasting, number of sub-models used in the overall models       stock price values for the period January 5, 2015 till
+and, size of the input data for training the models. Extensive     December 28, 2018 as the training dataset for the purpose of
+results are presented on various metrics for all classification    building the models, and apply the models to predict stock
+and regression models. The results clearly indicate that CNN-      price movement and actual closing value of the stock with a
+based multivariate forecasting model is the most effective and
+                                                                   forecast horizon of one week on the test data. For the
+accurate in predicting the movement of NIFTY index values
+                                                                   purpose of testing, we use NIFTY 50 stock price data during
+with a weekly forecast horizon.
+                                                                   the period of December 31, 2018 till December 27, 2019.
+   Keywords—Stock       Price   Prediction,  Classification,       The prediction framework is further augmented by
+Regression, Convolutional Neural Network, Multivariate Time        incorporating powerful deep learning based Convolutional
+Series.                                                            Neural Network (CNN) models for achieving extremely high
+                                                                   level of accuracy in prediction of NIFTY 50 index values for
+                                                                   the test dataset. Three approaches have been followed in
+                      I.   INTRODUCTION
+                                                                   designing CNN models. In the first approach, we build a
+    Prediction of future movement of stock prices has been         univariate autoregressive model that predicts the index
+the subject matter of many research work. On one hand, we          values for the next week based on the previous “Close”
+have proponents of the Efficient Market Hypothesis who             values of the NIFTY index in the training dataset. The
+claim that stock prices cannot be predicted. On the other          second approach follows a multivariate method with each of
+hand, there are work that have shown that, if correctly            the variables “Open”, “Low”, “High”, “Close” of the NIFTY
+modeled, stock prices can be predicted with a fairly               index in the training dataset for forecasting the “Close” value
+reasonable degree of accuracy. The latter have focused on          of the next week. In the third approach, we build a set of
+choice of variables, appropriate functional forms and              multiple sub-models with each of the four variables being
+techniques of forecasting. In this regard, Sen and Datta           used to construct a separate CNN for univariate forecasting
+Chaudhauri propose a novel approach of stock price                 and combining them into a final composite forecast for the
+forecasting based on a time series decomposition approach of       “Close” values for the next week.
+the stock prices time series [1-8]. Sen proposes a granular
+
+
+XXX-X-XXXX-XXXX-X/XX/$XX.00 ©20XX IEEE
+    The rest of the paper is organized as follows. In Section      [17-20]. The third strand includes propositions using
+II, we explicitly define the problem at hand. Section III          machine learning, deep learning and natural language
+provides a brief review of the related work on stock price         processing for prediction of stock returns [21-24].
+movement prediction. In Section IV, we describe our
+research methodology. Extensive results on the performance             The drawback of the majority of the existing propositions
+of the predictive models are presented in Section V. This          in literature for stock price prediction is their inability to
+section describes the details of all the predictive models built   accurately predict highly dynamic and fast changing patterns
+in this work and the results they have produced. Finally           in stock price movement. The current work attempts to
+Section VI concludes the paper.                                    address this shortcoming by exploiting the power of
+                                                                   Convolutional Neural Networks in learning the past behavior
+                                                                   stock price movements and making a highly accurate
+                  II.          PROBLEM STATEMENT                   forecast for the future behavior of the stock market.
+    The goal of our work is to collect the stock price of
+NIFTY 50 from the NSE of India over a reasonably long
+period of five years, and develop a robust forecasting
+framework for the forecasting the NIFTY index values. We                               IV.    METHODOLOGY
+believe that past movement patterns of daily NIFTY index               In Section II, we mentioned that the goal of this work is
+values can be learned by powerful machine learning and             to develop a framework for daily price movement of NIFTY
+deep learning-based approaches, and that knowledge can be          50. We collect the NIFTY 50 daily data for the period:
+gainfully applied for predicting future movement NIFTY             January 5, 2015 till December 27, 2019 from the Yahoo
+index values. In this work, we choose a prediction horizon of      Finance website [25]. The raw data consists of the following
+one week and hypothesize that the machine learning-based           variables: (i) Date, (ii) Open value of the index, (iii) High
+approaches can be further augmented by powerful deep               value of the index, (iv) Low value of the index, (v) Close
+learning-based methods so that NIFTY index movement can            value of the index, and (vi) Volume of the stock traded on a
+be predicted with even higher accuracy. To validate our            given date.
+hypothesis, in our past work, we used sentiment analysis in
+the web to build highly accurate predictive models for                  Using the six variables in the raw data, we derive the
+forecasting future NIFTY index values [11]. In the present         following variables that we use later on for building our
+work, we follow three different approaches in building             predictive models. We used two approaches in forecasting -
+Convolutional Neural Networks (CNN) in order to augment            regression and classification. The two approaches involved a
+to predictive power of our forecasting models. Here, we are        little difference in using some of the variables, which we will
+not addressing the problem of forecasting of short-term            describe and explain later in this Section.
+movement of stock price for intra-day trader. Rather, our              The following nine variables are derived and used in our
+analysis will be more relevant to a medium-term investor           forecasting models:
+who might be interested in weekly forecast of the NIFTY
+index values.                                                          a) month: it refers to the month to which a given record
+                                                                   belongs. This variable is coded into a numeric data, with "1"
+    At any point of time in the Indian economy, given the          referring to the month of January and "12" referring to the
+appetite of financial market players including individuals,        month of December. The value of the variable month lies in
+domestic institutions and foreign financial institutions, there    the range [1, 12].
+is a finite amount of fund that is deployed in the stock
+market. This amount discounts the entire macroeconomics of             b) day_month: this variable refers to the day of the month
+that time. This fund would be distributed among various            to which a given record belongs. It is a numeric variable
+stocks. Thus, on daily basis, if some stock prices are rising,     lying within the range [1, 31]. For example, the date 14th
+some other stock prices should be falling. Using our               February 2015 will have a value 14 against the variable
+proposition, it will be possible for an investor to predict the    day_month.
+movement pattern of NIFTY 50 which generally depicts the               c) day_week: it is a numeric variable that refers to the day
+stock market sentiment in India. The approach builds in            of the week corresponding to a given record. This variable
+indicators like momentum, pivot points and range, all based        lies in the range [1, 5]. Monday is coded as 1, while Friday is
+on daily data on stock prices.                                     coded as 5.
+                                                                       d) close_perc: it is a numeric variable that is computed as
+                        III.     RELATED WORK
+                                                                   a standardized value of the percentage change in the Close
+    The existing propositions in the literature for stock price    prices on two successive days. The computation of the
+movement and stock price predictions can be broadly                variable is done as follows. Suppose, we have two successive
+classified into three broad categories based on the choice of      days: D1 and D2. Let the Close price of the stock for D1 is X1
+variables and approaches and techniques adopted in                 and that for D2 is X2. Then, close_perc for D2 computed as
+modeling. The first category includes approaches that use          (X2 - X1)/X1 in terms of percentage.
+simple regression techniques on cross sectional data [12-16].
+These models don’t yield very accurate results since stock             e) low_perc: it is computed in the similar way as
+price movement is a highly non-linear process. The                 close_norm as the percentage change in the Low values over
+propositions in the second category exploit time series            two successive days.
+models and techniques using econometric tools like                     f) high_perc: it is also computed in the same way as the
+Autoregressive Integrated Moving Average (ARIMA),                  close_norm as the percentage change in the High values over
+Granger Causality Test, Autoregressive Distributed Lag             two consecutive days.
+(ARDL) and Quantile Regression to forecast stock prices
+   g) open_perc: this variable is also computed in the same        Logistic Regression, (ii) K-Nearest Neighbor (iii) Decision
+way as close_norm as the percentage change in the Open             Tree, (iv) Bagging, (v) Boosting, (vi) Random Forest, (vii)
+values over successive days.                                       Artificial Neural Network, and (viii) Support Vector
+                                                                   Machines. The models are tested using the following
+   h) vol_perc: computed as the percentage change in               metrics: (i) sensitivity, (ii) specificity, (iii) positive predictive
+Volume over two consecutive days.                                  value, (iv) negative predictive value, and (v) classification
+   k) range_perc: it is computed as a percentage change in         accuracy.
+Range values for two successive days – the range on a day is           In similar line, we designed eight regression models
+computed as the difference between the High and the Low            using the following methods: (i) Multivariate Regression, (ii)
+values on that day.                                                Decision Tree, (iii) Bagging, (iv) Boosting, (v) Random
+    After, we compute the values of the above nine variables       Forest, (vi) Artificial Neural Network, (vii) Support Vector
+for each day, for the NIFTY 50 data for the period January 5,      Machine, and (viii) CNN-based multi-step ahead forecasting.
+2015 – December 27, 2019, we develop the machine learning          Among these approaches, CNN is a deep learning method,
+and deep learning models for classification and regression         while the rest are based on machine learning. For the
+for predictive modeling.                                           regression methods, we use Root Mean Square (RMSE), and
+                                                                   correlation coefficient between the actual and predicted
+    We use the data for the first four years (i.e., January 5,     values of the response variable (i.e., close_perc) as the two
+2015 – December 28, 2018) for training the models, and test        metrics.
+the models using the remaining data, i.e., data for the period
+December 31, 2018 till December 27, 2019. In regression                In order to make forecasting robust and more accurate,
+approach, based on the historical movement of the stock            we train a CNN model. CNNs are proven to be extremely
+prices, we predict the stock price for a horizon of one week.      effective in modeling challenging computer vision and image
+A week consists of five days - denoted as “mon”, “tue”,            processing problems [26]. In this work, we have explored the
+“wed”, “thu”, and “fri” respectively. In fact, our training data   power of CNN in forecasting on a complex multivariate time
+consists of data of 208 weeks and the test data contains data      series of NIFTY 50 index values. CNNs have two major
+of 52 weeks. We use close_perc as the response variable,           types of processing layers – convolutional layers and pooling
+which is a continuous numeric variable. The objective of the       or subsampling layers. The convolutional layers read an
+regression technique is to predict the close_perc value for        input such as 2-dimensional image or a one-dimensional
+each day in the next week, based on the historical data of         signal using a kernel by reading the data in small segments at
+stock price movement till the current week. If the predicted       a time and scans across the entire input field. Each read
+close_perc is positive, then it will indicate that there is an     results in an interpretation of the input that is projected onto
+expected rise in the stock price on that day in comparison to      a filter map and represents an interpretation of the input. The
+its previous day, while a negative close_perc will indicate a      pooling or the subsampling layers take the feature map
+fall in the stock price on the day.                                projections and still them to the most essential elements,
+                                                                   such as using a signal averaging (average pool) or signal
+    In the classification approach, the response variable          maximizing process (max pool). The convolution and
+close_perc is a categorical variable having two labels. For        pooling layers are repeated at depth, providing multiple
+developing the classification-based modes, we converted            layers of abstraction of the input signals. The output of the
+close_perc into a categorical variable that belongs to one of      final pooling layer is fed into one or more fully-connected
+the two classes – “0” or “1”. The value “0” indicating a           layers that interpret what has been read and maps this
+negative close_perc value, while “1” signifying a positive         internal representation to a class value.
+close_perc value. Hence, if the forecast model expects a rise
+in the close_perc value on the next day, then the close_perc           We used the power of CNN in multi-step time series
+for next day will be “1”. A predicted negative value of the        forecasting in the following way. The convolutional layers
+close_norm on the next day will be indicated by a “0”.             are used to read sequences of input data and automatically
+                                                                   extract features. The pooling layers are used for distilling the
+   For both classification and regression approaches, we           extracted features and in focusing attention on the most
+experimented with two cases.                                       salient elements. The fully connected layers are deployed to
+     Case I: We used the data for the period January 5, 2015       interpret the internal representation and output a vector
+till December 28, 2018 that consisted of 1040 daily records        representing multiple time steps. The benefits that CNN
+for training the model. In other words, training data included     provides in our forecasting job are the automatic feature
+data for 208 weeks, where each week consisted of five days.        learning and the ability of the model to output a multi-step
+The predictive models are tested on the training data itself to    vector directly.
+compute accuracy of the models on the training data. Thus,             We have used CNN in forecasting stock prices in two
+in this case, we make prediction on weekly basis on the            different ways. In recursive or direct forecast strategy, the
+training data.                                                     model makes one-step predictions and outputs are fed as
+     Case II: We apply the predictive models on the test data.     inputs for subsequent predictions. In the other approach, we
+The test data comprises of data for the period December 28,        used CNNs to predict the entire output sequence as a one-
+2018 till December 27, 2019. Hence, the test data consisted        step prediction of the entire vector. Using these two
+of records for 52 weeks. The predictive power of the models        approaches, we build three different types of CNN models
+is tested on the test data on prediction horizon of one week.      for multi-step time series forecasting of stock prices as
+                                                                   follows:
+   We use eight approaches of classification and eight
+approaches of regression for building our forecasting                  (1) Multi-step time series forecasting with univariate
+framework. The following classification models are built: (i)              input data.
+   (2) Multi-step time series forecasting with multivariate        providing each one-dimensional time series to the model as a
+       input data via channels. In this case, each input           separate channel of input. In this case, CNN uses a separate
+       sequence is read as a separate channel, like different      kernel and reads each input sequence onto a separate set of
+       channels of an image (e.g., red, green, blue).              filter maps, essentially learning features from each input time
+                                                                   series variable. As in the previous case, we modified the
+   (3) Multi-step time series forecasting with multivariate        way the training and the test data are fed into the model and
+       input data via sub-models. In this case, each input         the way the model is designed. Four input variables are used
+       sequence is read by a different CNN sub-model and           with two weeks of prior data for the purpose of training the
+       the internal representations are combined before            model. The increase in the amount of data requires a larger
+       being interpreted and used to make a prediction.            and more sophisticated model that is trained for longer time.
+    In the following, we provide brief details of the design of    We used two convolutional layers with 32 filter maps
+the CNN model for each of the above three cases.                   followed by a pooling layer, then another convolutional layer
+                                                                   with 16 feature maps and pooling. The fully connected layer
+     In the first case, we design a CNN for multi-step time        that interprets the features is increased to 100 nodes and the
+series forecasting using only the univariate sequence of the       model is fit for 70 epochs with a batch size of 16 samples.
+close_perc values. In other words, given some number of
+prior days of “close_perc” values, the model predicts the              In the third case, i.e., with multi-step time series
+next standard week of stock market operation. A standard           forecasting with multivariate input data with sub-models, we
+week consists of five days – Monday to Friday. The number          have a separate sub-CNN model for each of the four input
+of prior days used as input defines the one-dimensional (1D)       variable, which we refer to as the multi-headed CNN model.
+data of close_perc values that the CNN will read and learn         The configuration of the model, including the number of
+for extracting features. There are several choices in deciding     layers and their hyperparameters, are modified to optimize
+on the size and nature of the input to the CNN for training        the overall model performance. The multi-headed model is
+such as: (a) all prior days till the week for which the            specified using the more flexible functional API for defining
+close_perc values to be predicted, (ii) the prior seven days       Keras models [27]. The program designed for this approach
+only before the week of prediction, (iii) the prior two weeks      loops over each input variable and creates a sub-model that
+(i.e., 10 days, as each week consists of 5 days), (iv) prior one   takes a one-dimensional sequence of 10 days (two weeks) of
+month, (v) the prior week and the week to be predicted in the      data and outputs a flat vector containing a summary of the
+previous year. Since, there is no obvious best choice here, we     learned features from the sequence. Each of these vectors can
+have tested the performance of the model on different input        are merged by concatenation to make one very long vector
+sizes and observed the performance of the model under each         that is then interpreted by some fully-connected layers before
+such cases. Based on the choice of the input, the training         the forecast of the next week is made. The model needs four
+data, the test data and prediction process of the model are        arrays as input – one each for the sub-models. We achieved
+accordingly designed.                                              this by creating a list of three-dimensional (3D) arrays,
+                                                                   where each 3D array contains [samples, timestamps, 1], with
+    The multi-step time series forecasting approach is             one feature.
+essentially an autoregression process. Whether univariate or
+multivariate, the prior time series data is used for forecasting
+the values for the next week. With one-week prior data used                         V.    PERFORMANCE RESULTS
+for building the CNN, we had a small amount of data and                In this Section, we provide a detailed discussion on the
+hence a very light model. We used only one convolution             forecasting models that we have used and the results
+layer with 16 filters and a kernel size of 3. In other words, it   obtained using those models. We first discuss the
+means that the input sequence of five days is read with a          classification models, then the machine learning -based
+convolutional operation in three time steps at a time and this     regression models and finally the CNN-based deep learning
+operation is performed 16 times. A pooling layer reduces           regression model.
+these feature maps by one-fourth of their size before the
+internal representation is flattened to one long vector. This is       For evaluating the classification-based models, we use
+then interpreted by a fully-connected layer before the output      the following metrics:
+layer predicts the close_perc values for the next five days.           Recall: It is the ratio of the true positives (correctly
+The “ADAM” implementation of the stochastic gradient               identified “1” s) to the total number of positives in the test
+descent algorithm has been used in the model with 20 epochs        dataset expressed as a percentage.
+and a batch size of 4. For computing the error in prediction,
+we use RMSE as the metric. With a small batch size and the             Specificity: It is the ratio of the true negatives (correctly
+stochastic nature of the gradient descent algorithm, the model     identified “0” s) to the total number of negatives in the test
+will learn a slightly different mapping of the inputs to the       dataset expressed as a percentage.
+outputs every time it is trained. This implies that                    Precision: It is the ratio of the number of true positives to
+performance results may vary in different runs of the model.       the sum of the true positive cases and false positive cases
+With the same multi-step univariate autoregressive approach,       expressed as a percentage.
+we increased the number of prior days to 10 days (i.e., two
+weeks) and trained the model and observed the RMSE of its             Negative Predictive Value (NPV): It is the ratio of the
+forecasted values for the next week.                               number of true negative cases to the sum of the true negative
+                                                                   cases and false negative cases expressed as a percentage.
+    In the second case, i.e., with multi-channel CNN
+approach, we use each of the four time series variables:              Classification Accuracy (CA): It is the ratio of the
+close_perc, open_perc, high_perc, and low_prec for                 number of cases which are correctly classified to the total
+forecasting the next week’s close_perc values. We do this by       number of cases expressed as a percentage.
+    For comparing the performance of the regression models,                 TABLE VIII.      SVM CLASSIFICATION RESULTS
+we use the Root Mean Square Error (RMSE) values and the                                   Case I                 Case II
+                                                                        Stock
+product moment correlation values between the predicted                               Training Data             Test Data
+and actual close_perc values of NIFTY 50. Tables I – VIII                         Recall         64.71   Recall          71.67
+depict the performance results of the machine learning-based                      Specificity    78.53   Specificity     75.34
+                                                                       NIFTY
+                                                                                  Precision      18.13   Precision       20.77
+classification models.                                                   50
+                                                                                  NPV            96.80   NPV             96.72
+                                                                                  CA             77.58   CA              75.03
+   TABLE I.       LOGISTIC REGRESSION CLASSIFICATION RESULTS
+
+       Stock
+                        Case I                  Case II              The performance results of the machine learning-based
+                    Training Data              Test Data         regression models are presented in Tables IX – XV.
+                 Recall        43.34    Recall          73.21
+                 Specificity   95.38    Specificity     82.02
+       NIFTY
+                 Precision     71.22    Precision       61.57            TABLE IX.        MULTIVARIATE REGRESSION RESULTS
+         50
+                 NPV           85.21    NPV             89.02
+                 CA            82.78    CA              81.62                             Case I                Case II
+                                                                        Stock
+                                                                                     Training Data             Test Data
+                                                                       NIFTY      Correlation     0.61   Correlation     0.57
+          TABLE II.       KNN CLASSIFICATION RESULTS
+                                                                         50       RMSE           33.02   RMSE           92.00
+                         Case I                Case II
+        Stock
+                    Training Data             Test Data                  TABLE X.         DECISION TREE REGRESSION RESULTS
+                  Recall        65.66   Recall         21.22
+                  Specificity   96.65   Specificity    94.98                              Case I                Case II
+       NIFTY                                                            Stock
+                  Precision     81.54   Precision      45.83                         Training Data             Test Data
+         50                                                            NIFTY      Correlation     0.98   Correlation     0.52
+                  NPV           92.12   NPV            72.67
+                  CA            87.25   CA             70.90             50       RMSE           61.73   RMSE           798.41
+
+  TABLE III.     DECISION TREE (CART) CLASSIFICATION RESULTS               TABLE XI.         BAGGING REGRESSION RESULTS
+
+                         Case I                  Case II                                  Case I                Case II
+       Stock                                                            Stock
+                     Training Data              Test Data                            Training Data             Test Data
+                 Recall         42.88     Recall         39.24         NIFTY      Correlation     0.72   Correlation     0.55
+                 Specificity    93.21     Specificity    89.23           50       RMSE           24.45   RMSE           29.02
+      NIFTY
+                 Precision      64.82     Precision      61.23
+        50
+                 NPV            84.51     NPV            79.21             TABLE XII.        BOOSTING REGRESSION RESULTS
+                 CA             81.23     CA             79.49
+                                                                                          Case I                Case II
+                                                                        Stock
+                                                                                     Training Data             Test Data
+        TABLE IV.       BAGGING CLASSIFICATION RESULTS                 NIFTY      Correlation     0.71   Correlation     0.59
+                        Case I                  Case II                  50       RMSE           18.72   RMSE           241.36
+       Stock
+                    Training Data              Test Data
+                 Recall        69.21    Recall          42.61           TABLE XIII.     RANDOM FOREST REGRESSION RESULTS
+                 Specificity   97.36    Specificity     87.31
+       NIFTY                                                                              Case I                Case II
+                 Precision     88.51    Precision       53.74           Stock
+         50                                                                          Training Data             Test Data
+                 NPV           91.62    NPV             79.42
+                 CA            91.24    CA              73.72          NIFTY      Correlation     0.95   Correlation     0.68
+                                                                         50       RMSE           14.72   RMSE           19.26
+   TABLE V.       BOOSTING (ADABOOST) CLASSIFICATION RESULTS
+                                                                                TABLE XIV.     ANN REGRESSION RESULTS
+                        Case I                   Case II
+      Stock                                                                               Case I                Case II
+                    Training Data               Test Data               Stock
+                Recall         100.00    Recall          55.21                       Training Data             Test Data
+                Specificity    100.00    Specificity     81.57         NIFTY      Correlation     0.71   Correlation     0.44
+      NIFTY                                                              50       RMSE           16.32   RMSE           28.72
+                Precision      100.00    Precision       48.62
+        50
+                NPV            100.00    NPV             85.76
+                CA             100.00    CA              74.64                  TABLE XV.      SVM REGRESSION RESULTS
+                                                                                          Case I                Case II
+     TABLE VI.       RANDOM FOREST CLASSIFICATION RESULTS               Stock
+                                                                                     Training Data             Test Data
+                        Case I                   Case II               NIFTY      Correlation     0.73   Correlation     0.78
+      Stock                                                              50       RMSE           17.31   RMSE           15.59
+                    Training Data              Test Data
+                Recall         39.46     Sensitivity     74.91
+                Specificity    89.15     Specificity     64.72
+      NIFTY                                                          We now present the results for the CNN-based regression
+                Precision      53.42     Precision       47.82
+        50                                                       approach for forecasting the stock prices with a forecast
+                NPV            83.21     NPV             87.51
+                CA             78.42     CA              68.34   horizon of one week. Table XVI presents the results of multi-
+                                                                 step time series forecasting with univariate data containing
+          TABLE VII.      ANN CLASSIFICATION RESULTS             only the close_perc values with a training data size of one
+                        Case I                   Case II         week. We found that overall RMSE for the model with a
+      Stock                                                      training data input size of 5 (i.e., only one-week prior data),
+                    Training Data               Test Data
+                Recall         70.12     Recall          21.22   the overall RMSE was 0.895, while RMSE for individual
+                Specificity    93.34     Specificity     99.72   week days were 09., 1.3, 0.7, 0.7, and 0.7 for Monday,
+      NIFTY
+                Precision      76.71     Precision       99.98   Tuesday, Wednesday, Thursday, and Friday respectively.
+        50
+                NPV            88.23     NPV             75.03
+                CA             85.41     CA              75.41   Fig. 1 presents the plot of the RMSE for individual day of the
+week. The plot exhibited an interesting observation – RMSE
+for Tuesdays is appreciably higher as compared to the other
+days in a week. The network design details were discussed in
+Section IV.
+
+ TABLE XVI.      CNN REGRESSION RESULTS – UNIVARIATE TIMESERIES
+           WITH PREVIOUS WEEK DATA AS THE TRAINING INPUT
+
+   Stock                 Case I                       Case II
+                     Training Data                  Test Data
+  NIFTY        Correlation         0.98      Correlation          0.96
+    50         RMSE overall        0.98      RMSE                 0.90
+               Matched Cases      100%       Matched Cases        80%
+
+
+                                                                            Fig. 2. RMSE with two-weeks’ data as input to univariate forecasting
+
+
+                                                                              TABLE XVIII. CNN REGRESSION RESULTS – MULTIVARIATE
+                                                                          TIMESERIES WITH PREVIOUS TWO WEEKS DATA AS THE TRAINING INPUT
+                                                                            Stock               Case I                         Case II
+                                                                                            Training Data                     Test Data
+                                                                          NIFTY       Correlation         0.99       Correlation         0.97
+                                                                            50        RMSE overall        0.99       RMSE                0.93
+                                                                                      Matched Cases      100%        Matched Cases      100%
+
+
+                                                                             We now present the results of our third approach to
+                                                                         forecasting using CNN models. As discussed in Section IV,
+   Fig. 1. RMSE with one-week data as input to univariate forecasting    this approach involves multi-step time series forecasting with
+                                                                         multivariate input data with sub-models. We have a separate
+     Now, we increased the training data size from 5 to 10,              sub-CNN model for each of the four input variables-
+i.e., we provided two weeks’ data as an input to the CNN for             close_perc, open_perc, high_perc, and low_perc. As
+univariate forecasting. The details of the network design are            mentioned earlier, in this approach, we have a separate sub-
+discussed in Section IV earlier. The overall RMSE for the                CNN model or head for each input variable, which we refer
+entire week’s forecast was found to be 0.895 with RMSE for               to as a multi-headed CNN model. The details of design of
+the individual days being 0.9, 1.3, 0.7, 0.7, and 0.7 for                this network configuration has been presented earlier in
+Monday, Tuesday, Wednesday, Thursday, and Friday                         Section IV. Table XIX and Figure 3 present the overall
+respectively. These results were found to be exactly identical           performance of this approach. The RMSE for the individual
+to what we observed in with a training data size of 5.                   days in a week were found to be 1.2, 1.5, 0.8, 0.9, and 0.9 for
+However, the matched cases in the test data improved to                  Monday, Tuesday, Wednesday, Thursday, and Friday
+100% and correlation coefficient between the forecasted and              respectively. The overall RMSE for the method was found to
+actual values of open_perc for both the training and test data           be equal to 1.098, which is the highest among all the three
+were found to have increased marginally in this case. The                approached that we have studied using CNN.
+results for this case are presented in Table XVII and Fig. 2.
+                                                                         TABLE XIX. CNN REGRESSION RESULTS – MULTIVARITE TIMESERIES
+ TABLE XVII. CNN REGRESSION RESULTS – UNIVARIATE TIMESERIES               WITH EACH VARIABLE BEING USED FOR BUILDING A SEPARATE CNN
+     WITH PREVIOUS TWO WEEKS DATA AS THE TRAINING INPUT                    MODEL WITH THE WITH TWO WEEKS DATA AS THE TRAINING INPUT
+   Stock                Case I                        Case II               Stock               Case I                         Case II
+                    Training Data                    Test Data                              Training Data                     Test Data
+ NIFTY        Correlation         0.99      Correlation         0.97      NIFTY       Correlation         0.99       Correlation         0.97
+   50         RMSE overall        0.98      RMSE                0.90        50        RMSE overall        0.98       RMSE                1.09
+              Matched Cases      100%       Matched Cases      100%                   Matched Cases      100%        Matched Cases      100%
+
+
+
+
+    For the second configuration, where we used the CNN
+model for multi-step forecasting with multiple channel with
+each channel serving as an input variable, the results
+obtained were encouraging. We used the network
+configuration that we discussed earlier in Section IV. The
+overall RMSE in this case with an input of two weeks’ data
+was found to be 0.4. The individual RMSE were 0.3, 0.4,
+0.3, 0.3, 0.2 for Monday, Tuesday, Wednesday, Thursday,
+and Friday respectively. An appreciable improvement in
+forecast accuracy was observed in this method using
+multivariate time series approach as compared to the                        Fig. 3. RMSE with two-weeks’ input data to multivariate model with
+                                                                                    each variable being used to model a separate CNN
+univariate autoregressive method presented earlier.
+    Among the classification methods that we have used, the                       [6]  J. Sen, "A time series analysis-based forecasting approach for the
+training accuracy for boosting, quite expectedly, was found                            Indian realty sector," International Journal of Applied Economic
+                                                                                       Studies, vol. 5, no. 4, pp. 8 - 27, 2017.
+to have yielded the best results. However, for the test dataset,
+                                                                                  [7] J. Sen, "A robust analysis and forecasting framework for the Indian
+Random Forest produced the overall best results. Since the                             mid cap sector using time series decomposition," Journal of Insurance
+NIFTY 50 data was imbalanced with majority number of                                   and Financial Management, vol. 3, no. 4, pp. 1- 32, 2017.
+records belonging to Class “0”, ANN performed extremely                           [8] J. Sen and T. Datta Chaudhuri, "Understanding the sectors of Indian
+well on specificity, and precision, while it worked very                               economy for portfolio choice," International Jouranl of Business
+poorly on recall. boosting, quite expectedly, performed the                            Forecasting and Marketing Intelligence, vol. 4, no. 2, pp. 178-222,
+best for the training dataset. SVM performed quite well, on                            2018.
+the average, on all metrics except for precision.                                 [9] J. Sen and T. Datta Chaudhuri, "A robust predictive model for stock
+                                                                                       price forecasting," In Proceedings of the 5th International Conference
+    Among the regression models, all the three CNN-models                              on Business Analytics amd Intelligence, Bangalore, India, Dec 11-13,
+outperformed the machine learning-based approaches.                                    2017.
+However, among the three CNN models, the one that                                 [10] J. Sen, “Stock price prediction using machine learning and deep
+                                                                                       learning frameworks,” In Proceedings of the 6th International
+exploited multi-variate features of the training dataset with                          Conference on Business Analytics and Intelligence, Bangalore, India,
+walkover cross validation (i.e., our second approach in CNN)                           December 20 – 22, 2018.
+yielded the maximum forecast accuracy on the test dataset.                        [11] S. Mehtab and J. Sen, “A robust predictive model for stock price
+                                                                                       prediction using deep learning and natural language processing”, In
+                                                                                       Proceedings of the 7th International Conference on Business Analytics
+                      VI. CONCLUSION                                                   and Intelligence, Bangalore, India, December 5 – 7, 2019.
+    In this paper, we have presented several approaches to                        [12] J. Jaffe, D. B. Keim, and R. Westerfield, "Earnings yields, market
+stock price and movement prediction on a weekly forecast                               values and stock returns," Journal of Finance, vol. 44, pp. 135 - 148,
+horizon using eight regression and eight classification                                1989.
+methods. These models are based on machine learning and                           [13] E. F. Fama and K. R. French, "Size and book-to-market factors in
+                                                                                       earnings and returns," Journal of Finance, vol 50, no. 1, pp. 131 - 155,
+deep learning approaches. We built, fine-tuned, and then                               1995.
+tested these models using daily historical data of NIFTY 50
+                                                                                  [14] A. Chui and K. Wei, "Book-to-market, firm size, and the turn of the
+during January 5, 2015 till December 27, 2019. The raw data                            year effect: evidence from Pacific basin emerging markets," Pacific
+is suitably pre-processed and suitable variables are identified                        Basin Finance Journal, vol. 6, no. 3- 4, pp. 275 - 293, 1998.
+for building predictive models. After designing and testing                       [15] S. Basu, “The relationship between earnings yield, market value and
+the machine learning and deep learning-based models, the                               return for NYSE common stocks: further evidence”, Journal of
+predictive framework is further augmented building three                               Financial Economics vol 12, no 1, pp. 129 – 156, 1983.
+Convolutional Neural Network models with univariate and                           [16] B. Rosenberg, K. Reid, and R. Lanstein, “Persuasive evidence of
+multivariate approaches with varying input data size and                               market inefficiency”, Journal of Portfolio Management, vol 11, pp. 9
+                                                                                       – 17, 1985.
+network configurations. The performance of these CNN-
+                                                                                  [17] A. Adebiyi, O. Adewumi, and C. K. Ayo, "Stock price prediction
+based deep learning models was found to have far too                                   using the ARIMA model," In Procrrdings of the International
+superior to that of the machine-learning based predictive                              Conference on Computer Modelling and Simulation, Cambridge, UK,
+models. The study has conclusively elicited that fact that                             pp. 105 - 111, 2014.
+deep learning-based models have much higher capability in                         [18] P Mondal, L. Shit, and S. Goswami, "Study of effectiveness of time
+extracting and learning the features of a training dataset than                        series modeling (ARMA) in forecasting stock prices," International
+their corresponding machine learning counterparts. It also                             Journal of Computer Science, Engineering and Applications, vol. 4,
+                                                                                       pp. 13 - 29, 2014.
+reveals the fact that multivariate analysis enables building
+more accurate forecasting models than univariate analysis.                        [19] J. E. Jarrett and E. Kyper, “ARIMA modelling with intervention to
+                                                                                       forecast and analyze Chinese stock prices,” International Journal of
+We would explore the possibility of exploiting the power of                            Engineering Business Management, vol 3, no 3, pp. 53 – 58, 2011.
+Generative Adversarial Networks (GAN) in forecasting stock                        [20] S. Mishra, “The quantile regression approach to analysis of dynamic
+price movement as a future scope of our work.                                          interaction between exchange rate and stock returns in emerging
+                                                                                       markets: case of BRIC nations”, IUP Journal of Financial Risk
+                                                                                       Management , vol 13, no 1, pp. 7 – 27, 2016.
+                               REFERENCES
+                                                                                  [21] M. Mostafa, "Forecasting stock exchange movements using neural
+[1]   J. Sen and T. Datta Chaudhuri, "An alternative framework for time                networks: empirical evidence from Kuwait," Expert Systems with
+      series decomposition and forecasting and its relevance for portfolio             Applications, vol. 37, pp. 6302 - 6309, 2010.
+      choice - a comparative study of the Indian consumer durable and
+                                                                                  [22] Q. Wu, Y. Chen, and Z. Liu, "Ensemble model of intellligent
+      small cap sector," Journal of Economics Library, vol. 3, no. 2, pp. 303
+                                                                                       paradigms for stock market forecasting," In Proceedings of the IEEE
+      - 326, 2016.
+                                                                                       1st International Workshop on Knowledge Discovery and Data
+[2]   J. Sen and T. Datta Chaudhuri, "Decomposition of time series data of             Mining, Washington DC, USA, pp. 205 – 208, 2008.
+      stock markets and its implications for prediction - an application for
+                                                                                  [23] T. A. Siddiqui and Y. Abdullah, "Developing a nonlinear model to
+      the Indian auto sector," In Proceedings of the 2nd National
+                                                                                       predict stock prices in India: an artificial neural networks approach,"
+      Conference on Advances in Business Research and Management
+                                                                                       IUP Journal of Applied Finance, vol. 21, no. 3, pp. 36 - 39, 2015.
+      Practices(ABRMP'2016), Kolkata, India, pp. 15-28.
+                                                                                  [24] M. Jaruszewicz and J. Mandziuk, “One day prediction of Nikkei
+[3]   J. Sen and T. Datta Chaudhuri, "An investigation of the structural
+                                                                                       index considering information from other stock markets”, In
+      characteristics of the Indian IT sector and the capital goods sector - an
+                                                                                       Proceedings of the International Conference on Artificial Intelligence
+      application of the R programming language in time series
+                                                                                       and Soft Computing, pp. 1130 – 1135, Tokyo, December, 2004.
+      decomposition and forecasting," Journal of Insurance and Financial
+      Management, vol. 1, no. 4, pp. 68 - 132, 2016.                              [25] Yahoo Fiance Website: http://in.finance.yahoo.com
+[4]   J. Sen and T. Datta Chaudhuri, "A time series analysis-based                [26] A. Geron, Hands-on Machine Learning with Scikit-Learn Keras &
+      forecasting framework for the Indian healthcare sector," Journal of              Tensorflow, O’Reilly Publications, USA, 2019.
+      Insurance and Financial Management, vol. 3, no. 1, pp. 66 - 94, 2017.       [27] J. Brownlee, “Introduction to Time Series Forecasting with Python”,
+[5]   J. Sen and T. Datta Chaudhuri, "A predictive analysis of the Indian              Jason Brownlee, 2019.
+      FMCG sector using time series decomposition-based approach,"
+      Journal of Economics Library, vol. 4, no. 2, pp. 206 - 226, 2017.
+
