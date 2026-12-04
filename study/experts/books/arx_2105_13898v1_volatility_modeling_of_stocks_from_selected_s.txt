@@ -1,0 +1,729 @@
+Volatility Modeling of Stocks from Selected Sectors of the Indian Economy Using GARCH (arXiv 2105.13898v1, open access paper)
+
+This is the accepted version in the IEEE Asian Conference on Innovation Technology (IEEE ASIANCON 2012), Pune, INDIA, Aug 28-29, 202121
+
+
+Volatility Modeling of Stocks from Selected Sectors
+       of the Indian Economy Using GARCH
+              Jaydip Sen                                      Sidra Mehtab                                     Abhishek Dutta
+     Department of Data Science                        Department of Data Science                      Department of Data Science
+       Praxis Business School                            Praxis Business School                            Praxis Business School
+          Kolkata, INDIA                                    Kolkata, INDIA                                    Kolkata, INDIA
+     email: jaydip.sen@acm.org                          email: smehtab@acm.org                     email: duttaabhishek0601@gmail.com
+
+
+    Abstract— Volatility clustering is an important                    volatility with its index value can be gainfully exploited by
+characteristic that has a significant effect on the behavior of        the investors in making long-term investment strategies for
+stock markets. However, designing robust models for accurate           building their portfolios.
+prediction of future volatilities of stock prices is a very
+challenging research problem. We present several volatility                While there are numerous factors that can affect the
+models based on generalized autoregressive conditional                 volatility of stock markets, regional and economic factors
+heteroscedasticity (GARCH) framework for modeling the                  such as taxation policies, monetary and fiscal policies,
+volatility of ten stocks listed in the national stock exchange         including interest rates, have a significant impact on the
+(NSE) of India. The stocks are selected from the auto sector           directional changes in the market, influencing the volatility
+and the banking sector of the Indian economy, and they have a          by a substantial degree. In India, for example, when the
+significant impact on the sectoral index of their respective           central bank, the Reserve Bank of India, announces any
+sectors in the NSE. The historical stock price records from Jan        change in the short-term interest rates for the banks, the
+1, 2010, to Apr 30, 2021, are scraped from the Yahoo Finance           volatility in the stock market immediately goes up. Higher
+website using the DataReader API of the Pandas module in the           volatility that is associated with bear markets usually leads to
+Python programming language. The GARCH modules are                     investors rebalancing their portfolios of stocks.
+built and fine-tuned on the training data and then tested on the
+out-of-sample data to evaluate the performance of the models.               However, accurate forecasting of future volatility in the
+The analysis of the results shows that asymmetric GARCH                stock market is a very difficult task. Despite the availability
+models yield more accurate forecasts on the future volatility of       of a large number of propositions and models in the
+stocks.                                                                literature, most of these models are found to work sub-
+    Keywords—Volatility Clustering, GARCH, Residuals,                  optimally in real world applications leading to an inaccurate
+Asymmetric GARCH, GJR-GARCH, EGARCH, Fixed Window                      forecast of volatility. This paper presents a gamut of
+Forecasting, Expanding Window Forecasting, MAE, RMSE.                  volatility models based on the approach of generalized
+                                                                       autoregressive conditional heteroscedasticity (GARCH) [2].
+                                                                       We build the models using the historical stock price data in
+                       I.   INTRODUCTION                               the NSE from Jan 1, 2010, to Apr 30, 2021. Ten stocks are
+    While building robust and high precision models for                chosen from two important sectors of the Indian economy-
+accurate prediction of future stock has been considered a hot          the auto sector and the banking sector. From each of these
+area of research, measuring and forecasting volatility in              two sectors, the top five stocks are chosen, and several
+future stock values poses a more challenge. Interestingly,             GARCH models are built, fine-tuned, and then backtested on
+even though volatility in the stock market can present a               the out-of-sample data. Extensive analysis is done on the
+significant risk to the investors, when correctly modeled and          evaluation of the performance of the volatility models.
+harnessed, it can be a source of substantial return in                     The work has two major contributions. First, it proposes
+investments. Even if stock markets may fluctuate, crash, or            a set of GARCH models, which are built, fine-tuned, and
+surge, there is always a window of opportunity for profit if           backtested on real world stock price data over a period of
+volatility in the market can be exploited. Classically,                more than ten years from different sectors of the Indian stock
+volatility is a measure of the dispersion of a return series of a      market. Second, it provides a benchmark of comparison of
+stock, and it is measured by the standard deviation of the             the volatility of the two sectors, which are studied in this
+return series. The standard deviation of a return series of the        work. Proper knowledge of the volatilities of the two sectors
+stock shows how closely the return values from the stock are           will enable a potential investor to understand the associated
+grouped or clustered around its mean value. If the return              risk and return of the sectors.
+values are tightly coupled with each other over a period of
+time, the standard deviation, and hence the volatility of the              We organize the paper as follows. Section II briefly
+series, is small. On the other hand, a high value of standard          presents some of the important recent works on volatility
+deviation implies significant volatility in the series. In a           modeling. Section III present a discussion on how the
+recent research work carried out by Crestmont Research, the            relevant data are extracted and a step-by-step approach
+relationship between the performance of stock markets and              followed in the research methodology. Section IV presents
+their volatility has been studied [1]. Based on the analysis of        extensive results on the volatility of two important sectors of
+Standard & Poor's 500 Index (S&P500), Crestmont Research               the NSE of India. Finally, Section V concludes the paper.
+found that higher volatility in the stock market is usually
+associated with a higher probability of a declining index,                                II. RELATED WORK
+while lower volatility is more likely to lead to a rise in the            Researchers have done extensive works on the volatility
+index of the stock market. This association of stock market            analysis of stock markets and the design of robust portfolio
+systems based on the forecast of volatility and future stock       value, and the long-term future values also tend to be higher.
+prices using sophisticated predictive models [3-6]. A              We compute the Hurst exponent for all stocks using a
+significant number of models based on the GARCH (1,1)              function that computes the autocorrelations at all possible
+framework have been proposed, and it has been observed             lags in the series with a maximum lag of 100.
+that the generalized distribution of the residuals of these
+models is more accurate in assessing the volatility of the             After computing the Hurst exponent of a stock based on
+series than other models of residuals [7]. While some studies      its close index, we compute the volatility of the series. The
+found that the asymmetric GJR-GARCH model produces                 daily volatility is determined by computing the standard
+more accurate forecasts on conditional variances when the          deviation of the daily return values. The monthly and the
+volatility is higher, in most of the real-world scenarios, the     annual volatility values are computed by multiplying the
+EGARCH model yields more accurate forecasts in situations          daily volatility by a factor of the square root of 21 and the
+of asymmetric volatility [8]. It has been observed that            square root of 252, respectively, assuming that there are 21
+GARCH-based volatility models yield more stable and                working days in a month and 252 working days in a year.
+robust forecasts while the sensitivity of entropy-based            For computing the standard deviation of a series, the std
+forecasts is higher [9]. Hence, the entropy-based models           function defined in Python is used.
+react faster in response to the availability of new                    (3) Study of the statistical properties of the return series
+information. The return analysis of fifteen important sectors      and the log return series: In this step, we compute the return
+of the Indian economy has been done based on the forecasted        series and the log return series. For obtaining the return
+output of a deep learning-based long-and-short-term memory         series, we use the pct_change function in Python. The log
+(LSTM) network model [10]. The study reveals that while            return series is computed by first applying the log function
+the FMCG sector remains the most profitable one, the               on the close values of the stock. The log function is defined
+aggregate returns of the power sector are the lowest.              in the NumPy library. The successive differences of the log
+Multivariate GARCH models have also been proposed for              values over different days are computed using the diff
+analyzing the volatilities of several contemporaneous time         function. Finally, the results of the diff function are
+series [11].                                                       multiplied by 100 to obtain the percentage of log return
+                                                                   values. We plot the return series, the log return series, their
+                                                                   Q-Q (Quantile-Quantile) plots, the autocorrelation function
+               III.   DATA AND METHODOLOGY
+                                                                   (ACF) plots, and the partial autocorrelation function
+    The methodology we followed in this work consists of           (PACF) plots. For plotting these graphs, we use a max lag
+ten steps. In the following, the steps are described in detail.    value of 100 so that significant lags for the ACF and PACF
+     (1) Data extraction: We use the DataReader API from           plots can be identified, even if the lag values are high. The
+the panadas module to extract the stock price data from the        Q-Q plots reveal the important statistical measures of the
+Yahoo Finance website. The parameters passed to the                series like mean, standard deviation, skewness, and kurtosis.
+DataReader function are the ticker name of the stock, the              (4) Fitting a GARCH (1,1) model with a constant mean
+website from which the records are extracted, the start date,      and normally distributed residuals: In this step, we build
+the end date, and the attributes of the data extracted. For        volatility models for the stock price time series. First, we
+example, for extracting Maruti Suzuki stock price records          build a GARCH (1,1) with a constant mean and normally
+listed in the NSE from the Yahoo Finance website from the          distributed residuals. A GARCH model of this type can be
+date start to the date end, with the attributes high, low, open,   expressed as (1) in which               and           represent the
+close, volume, and adjusted close, the required python code        residual and the variance at the time instant t-1, respectively,
+is: maruti = web.DataReader ('MARUTI.NS', 'yahoo', start,             represents that variance at time instant t. The first term, ω
+end)[['High', 'Low', 'Open', 'Close', 'Adj Close']]. For all the   represents a constant variance that corresponds to the long-
+stocks, we use the start date as Jan 1, 2010, and the end date     run average volatility, the coefficient α represents the effect
+as Apr 30, 2021.                                                   of the square of the residual value at time instant t-1, and the
+    (2) Hurst exponent and volatility computation: Once the        coefficient β represents the effect of the variance at time
+stock price records are extracted, we compute the Hurst            instant t-1 on the volatility at time instant t, i.e., .
+exponent of the time series of the close prices. The Hurst                                                                        (1)
+exponent is a measure of the long-term behavior of a time
+series. It measures the autocorrelations among the values at           The GARCH model uses residuals as the volatility
+different lags in a time series and computes the rates at which    shocks. For the GARCH (1,1) model at this step, we assume
+the autocorrelations decrease with the lag values. Based on        that the residuals follow a normal distribution with a zero
+these computations, Hurst exponent calculates a measure that       mean. The residual at time instant t,  is given by (2). In (2)
+determines whether a time series regresses strongly to a             represents the return at time instant t and is the mean
+mean value or clusters towards a direction, upward to              value of the return series.
+downward. A value of the Hurst exponent between 0 to 0.5
+indicates a time series exhibiting long-term switching                                                                            (2)
+between successive high and low values. For these types of
+time series, a high value is usually followed by a low value.          Using the arch_model function defined in the arch
+A value of 0.5 for the Hurst exponent implies a time series        module of Python, we fit a GARCH (1,1) model with
+consisting of uncorrelated values. For these types of time         constant mean and normally distributed residuals. Using the
+series, the autocorrelations decay exponentially and quickly       summary function of the model, we determine the values of
+go down to zero. Time series with Hurst exponent values            the parameters ω, α, and β of the GARCH model and their
+between 0.5 to 1 have long-term positive correlations,             respective p-values. The Akaike information criteria (AIC)
+wherein a high value is likely to be followed by another high      of the model is also found out. The standardized residuals
+and the conditional volatility of the return series are plotted         If         then larger shocks increase the conditional
+as predicted by the GARCH model. The standardized                  variance if (                   , else the conditional variance
+residuals are the residual values normalized by the volatility     is decreased. If         the shock in variance       is positive
+values.                                                            if the shocks        are less than the mean. Therefore, the
+    (5) Fitting a GARCH (1,1) model with a constant mean           negative shocks in returns cause the shock to the conditional
+and skewed-t distributed residuals: Since the stock return         variance to be positive if is much less than 1.
+and the log return values usually do not follow a normal               Both GJR-GARCH (1,1,1) and EGARCH (1,1,1) models
+distribution, we fine-tune the GARCH model built in Step 4         are implemented using the arch_model function in Python
+by assuming the residuals to follow a skewed t distribution        with the parameters p=1, q=1, and o=1, and the error
+rather than a normal distribution. A t-distribution is             distribution set to t. The summary functions of the models are
+symmetric around its mean like a normal distribution, but          invoked to determine the values of the parameters ω, α, γ,
+since it has a much wider spread of its two tails, it can          and β, and their respective p-values. We plot the return series
+accommodate values that are far away from the mean value.          with the forecasted volatility values of GJR-GARCH and
+We also plot the volatility of the GARCH (1,1) model with          EGARCH models to check how close the forecasted
+skewed-t error distribution with respect to the daily return of    volatility values are with respect to the actual volatility
+the stock to verify how accurately the GARCH model is able         values of the return series.
+to capture the pattern of variations of the daily return series.       (9) Testing the accuracy of the EGARCH volatility
+    (6) Identifying the best-fit ARMA model for the log            forecasting: In this step, we use two different methods of
+return series: In this step, we find the best-fit autoregressive   forecasting, the expanding window method and the fixed
+moving average (ARMA) model for the log return series of           window method, to compute the forecasted volatility using
+the stock. We use the auto_arima function defined in the           the EGARCH model on the out-of-sample data from Jan 1,
+pmdarima module of Python for finding the best-fit model.          2021, to Apr 30, 2021. In the fixed window method, based
+The model that yields the lowest value for Bayesian                on the previous five days' volatility values, the volatility
+information criteria (BIC) is the optimum one. We also note        values for the next five days are forecasted. In this case, the
+the number of iterations needed to find the best-fit model.        size of the training window (i.e., five days) remains constant.
+                                                                   However, for the expanding window method, the size of the
+    (7) Fitting the ARMA residuals into a GARCH (1,1)              training window increases with the number of rounds of
+model: The best ARMA model is fitted on the log return             forecasting. Finally, the forecasted volatility values versus
+series, and the residuals of the model are computed using the      the actual volatility of the return series are plotted.
+resid attribute of the model. A GARCH (1,1) model with
+zero mean (as the residuals are assumed to have a zero mean)          (10) Backtesting the EGARCH models on the out-of-
+is then fitted into the residuals of the ARMA model. Using         sample data: In the final step, we carry out backtesting of the
+the summary function of the GARCH model, we find out the           EGARCH model on the return series and compute the mean
+parameters ω, α, and β and their corresponding p-values. The       absolute error (MAE), and the root mean square error
+AIC of the model is also noted. The significance levels of the     (RMSE) of the model.
+p-values show the goodness of fit of the GARCH model into
+the ARMA model’s residuals.                                                       IV. EXPERIMENTAL RESULTS
+    (8) Fitting asymmetric volatility models on the return             This section presents extensive experimental results on
+series and evaluating the goodness of fits of the models:          the performance of the various volatility models based on
+The GARCH models built in the previous steps assume that           GARCH.
+positive and negative news have a similar impact on the
+volatility. This assumption does not hold good in the real             For the purpose of our study, we select two important
+world, where the impact of negative news on the volatility of      sectors of stocks listed in the NSE. These two sectors are the
+return is more than the impact of positive news. To                auto sector and the banking sector. We identify the top five
+effectively model the volatility of the return series, GARCH       stocks from each of these two sectors based on the NSE
+models must have the capability of handling the asymmetric         indexogram reports [12]. We use the Python programming
+nature of the impact. We build two asymmetric models for           language version 3.7.4 for implementing the GARCH
+this purpose, (i) GJR-GARCH and (ii) EGARCH.                       models in this work. Using the DataReader function of the
+                                                                   pandas_datareader module, the historical stock price records
+    The GJR-GARCH (1,1,1) model is given by (3). In (3), γ         are extracted from Jan 1, 2010, to Apr 30, 2021, from the
+is an asymmetric parameter and           is a dummy variable.      Yahoo Finance website. The GARCH models are built using
+When             ,          , and when              ,          .   the arch_model function defined in the arch module of
+In other words, if the residual in the previous time instant       Python. The orders of the ARMA models are determined
+was negative, the dummy variable          is assigned a value of   using the auto_arima function defined in the pmdarima
+1, while a positive residual value in the previous time instant    module in Python. The models are trained and tested on a
+implies a zero value for the dummy variable.                       system with an Intel i7-9750H processor, having a clock
+                                                                   speed of 2.60GHz-2.59 GHz, 16 GB RAM, running on the
+                                                            (3)    operating system of Windows 10. We present extensive
+   The EGARCH (1,1,1) model is given by (4)                        results for the two sectors in the following.
+                                                                       Auto sector: The top five stocks of the auto sector listed
+                                                            (4)
+                                                                   in the NSE are: (i) Maruti Suzuki India (MSZ), (ii) Mahindra
+   In (4), the value of the function         is evaluated using    and Mahindra (MAH), (iii) Tata Motors (TAM), (iv) Bajaj
+                                                                   Auto (BAJ), and (v) Hero MotoCorp (HMC). The respective
+                                   and           .                 percentages of weights of these five stocks used in
+computing the auto sector index are as follows: MSU-18.72,                          times the gradients are updated (Grad Eval), and the value of
+MMH-15.72, TMO-11.50, BAJ-10.89, HMC-7.99 [12].                                     the log-likelihood function (Log-Likelihood).
+    The Hurst exponents and the daily, monthly, and annual
+volatility values of the stocks are presented in Table I. Due to
+space constraints, we present the visuals for only the topmost
+stock from each sector. Figure 1 presents some important
+characteristics of the log return series of the Maruti Suzuki
+stock. Figure 2 depicts the properties of the daily volatility
+series of the Maruti Suzuki stock. From Table 1, it is evident
+that the stocks BAJ, MAH, and HMC exhibit mean-reverting
+characteristics, while the series of MSZ and TAM show a
+mild mean-reverting property based on their Hurst exponent
+values. The annual volatility (which is used as the measure of
+the volatility of a series) is the highest for TAM, while BAJ
+exhibits the lowest value of annual volatility.
+
+                                                                                    Fig. 2. Maruti Suzuki daily volatility: (a) the daily volatility plot, (b) the Q-Q
+                                                                                    plot, (c) the ACF plot, (d) the PACF plot
+
+
+                                                                                    TABLE II. LOG RETURN SERIES PROPERTIES OF AUTO SECTOR STOCKS
+                                                                                          Stock         Mean            SD           Skew      Kurt          ACF (q)          PACF (p)
+                                                                                          BAJ            0.00           1.66         -0.49      67.49              85              85
+                                                                                          MSZ            0.00           1.87         -1.26     138.36              80              90
+                                                                                          TAM            0.00           2.70          9.06     671.83             100             100
+                                                                                          MAH            0.00           1.95          1.32     104.24             100             100
+                                                                                          HMC            0.00           1.86          2.03     102.87             100             100
+
+
+                                                                                    TABLE III. LOG RETURN DAILY VOLATILITY SERIES OF AUTO SECTOR
+                                                                                       Stock       Mean               SD          Skew             Kurt             ACF (q)       PACF (p)
+Fig. 1. Maruti Suzuki daily log return: (a) the daily log return plot, (b) the Q-     BAJ          0.00               7.74         6108           997913              40             80
+                                                                                      MSZ          0.00              11.24        21686          5824844              40             40
+Q plot, (c) the ACF plot, (d) the PACF plot.                                          TAM          0.00              24.87       341563         286164821            100            100
+                                                                                      MAH          0.00               9.48         9193          1642584              90             90
+TABLE I.      HURST EXP. AND VOLATILITY OF AUTO SECTOR STOCKS                         HMC          0.00               9.53        10860          2176305              50             60
+
+         Stock      Hurst Exp      Daily Vol    Moth. Vol      Ann. Vol             TABLE IV. GARCH (1,1) MODEL FITTING FOR AUTO SECTOR STOCKS
+        BAJ           0.4508          1.66          7.62         26.41
+        MSZ           0.5104          1.87          8.55         29.62
+                                                                                      Stock        # Iterations              Func Eval        Grad Eval                 Log Likelihood
+        TAM           0.5221          2.73         12.51         43.32
+                                                                                      BAJ                 10                    64                   10                     -5272.09
+        MAH           0.4854          1.96          8.96         31.05
+                                                                                      MSZ                 13                    79                   13                     -5515.69
+        HMC           0.4410          1.87          8.56         29.64
+                                                                                      TAM                 16                    98                   16                     -6603.94
+                                                                                      MAH                 12                    73                   12                     -5652.86
+    Tables II and III present important statistical properties of                     HMC                 11                    67                   11                     -5534.73
+the log return series and the daily volatility of the log return
+series of the auto sector stocks. From Table II, it is evident                      TABLE V. AUTO SECTOR GARCH (1,1) MODEL WITH NORMAL ERROR
+that while the mean values of the log return series of all the                      Stock               mu                   omega             alpha[1]                 beta[1]
+                                                                                                                                                                                         AIC
+stocks are zero, the standard deviation, the skewness, and the                                  coeff        p-val     coeff      p-val      coeff        p-val     coeff     p-val
+                                                                                    BAJ         0.078        0.008     0.101      0.054      0.049        0.005     0.914     0.000     10552.2
+kurtosis for TAM are the highest. The same observation is                           MSZ         0.103        0.001     0.159      0.164      0.058        0.018     0.892     0.000     11039.4
+noted in Table III. It is, therefore, concluded that TAM is the                     TAM         0.045        0.322     0.036      0.543      0.024        0.299     0.972     0.000     13215.9
+                                                                                    MAH         0.073        0.025     0.052      0.029      0.046        0.000     0.941     0.000     11313.7
+most volatile stock in the auto sector. BAJ, on the other                           HMC         0.036        0.257     0.153      0.136      0.071        0.016     0.885     0.000     11077.5
+hand, is found to exhibit the lowest volatility in this sector.
+Both ACF and PACF plots for the daily log return series and                              Table V presents the summary of the GARCH (1,1)
+the daily volatility series are found to be significant over                        model with constant mean, and normally distributed error.
+large values of lags. We plotted the ACF and the PACF                               The parameter mu refers to the constant mean, omega refers
+graphs for a max value of lag of 100 and found that these                           to the constant variance that corresponds to the long-run
+plots are significant over large lags. These are evident from                       average volatility, alpha is the new information (i.e., the
+Figures 1 and 2.                                                                    innovation) in the current round that was not available in the
+    Next, we fit a GARCH (1,1) model on the return series                           previous round, and beta refers to the forecasted volatility of
+using a constant mean, volatility model as GARCH, and the                           the previous period. In simple words, alpha is the coefficient
+error distribution as normal. We use the arch_model function                        of the square of the residuals in the previous round, and beta
+with parameters, p=1, q=1, mean=constant, vol=GARCH,                                is the coefficient associated with the variance of the previous
+and dist=normal. Table IV presents the results for the                              round. The higher the value of alpha, the bigger is the impact
+GARCH (1,1) model fitting on the return series of the five                          of the shock. On the other hand, the larger the value of beta,
+stocks of the auto sector. The columns in Table IV show                             the longer is the shock duration. It is observed in Table V,
+respectively the name of the stocks (Stock), the number of                          the value of alpha is the highest for MSZ, while for TAM, it
+iterations needed to fit the model into the return series data                      is the lowest. Hence, the impact of a shock (i.e., a sudden
+(#Iterations), the number of times the function (i.e., the log-                     change) is the most in MSZ, while that is the least for the
+likelihood function) is evaluated (Func Eval), the number of                        TAM stock. On the other hand, based on the values of beta,
+the duration of shock is found to be the longest for TAM,                                       information criteria, we identify the best-fit ARMA model
+while it is the shortest for HMC.                                                               for the log return series of the stocks. Table VI presents the
+                                                                                                results. It is observed that for all five stocks, ARMA (0,0,0)
+                                                                                                (0,0,0) with no intercept is the best-fit model. The residuals
+                                                                                                of this ARMA are then fitted into a zero-mean GARCH (1,1)
+                                                                                                model. Table VII presents the results for the five stocks. It is
+                                                                                                observed that the p-values of most of the alpha and the beta
+                                                                                                coefficients are significant, indicating that the residuals have
+                                                                                                fitted very well into the constant mean GARCH model.
+
+
+
+
+Fig. 3. Maruti Suzuki standardized residuals and conditional volatility of the
+constant mean GARCH model with normal error
+
+   Figure 3 exhibit the patterns of the standardized residuals
+and the conditional volatility of the MSZ stock as computed
+by the GARCH (1,1) model built on the assumption of a
+constant mean and normally distributed residuals.
+
+TABLE VI. BEST FIT ARMA MODELS FOR AUTO SECTOR STOCKS
+          Stock        Best ARMA Model                         AIC         BIC
+         BAJ       (0, 0, 0) (0, 0, 0) No Intercept           10751.78    10757.70
+         MSZ       (0, 0, 0) (0, 0, 0) No Intercept           11402.67    11408.60              Fig. 5. Maruti Suzuki GARCH residual with the fitted ARMA model
+         TAM       (0, 0, 0) (0, 0, 0) No Intercept           12470.07    13476.03
+         MAH       (0, 0, 0) (0, 0, 0) No Intercept           11647.40    11653.33
+         HMC       (0, 0, 0) (0, 0, 0) No Intercept           11381.74    11387.68              TABLE VIII. CONSTANT MEAN GJR-GARCH MODEL ON AUTO SECTOR
+                                                                                                             mu             omega         alpha             gamma             beta
+                                                                                                Stock
+                                                                                                          coef    pval   coef   pval   coef   pval   coef       pval   coef          pval
+TABLE VII. GARCH MODEL ON ARMA RESIDUALS FOR AUTO SECTOR                                        BAJ      0.017    0.51   0.11   0.09   0.01   0.24   0.08       0.01   0.92          0.00
+                                                                                                MSZ      0.025    0.37   0.07   0.01   0.01   0.21   0.08       0.00   0.93          0.00
+ Stock       omega              alpha[1]                 beta[1]                                TAM      0.010    0.82   0.08   0.37   0.01   0.35   0.04       0.07   0.96          0.00
+                                                                         # Obs        AIC       MAH      0.029    0.34   0.05   0.01   0.02   0.05   0.05       0.00   0.94          0.00
+          coeff   p-val      coeff      p-val         coeff     p-val
+ BAJ      0.101   0.051      0.050      0.006         0.913     0.000    2788        10545.40   HMC     -0.020    0.49   0.08   0.26   0.03   0.24   0.04       0.01   0.93          0.00
+ MSZ      0.172   0.197      0.057      0.032         0.889     0.000    2790        11044.70
+ TAM      0.029   0.379      0.019      0.115         0.977     0.000    2790        13195.00
+ MAH      0.054   0.024      0.046      0.000         0.940     0.000    2790        11302.20
+                                                                                                TABLE IX. CONSTANT MEAN EGARCH MODEL ON AUTO SECTOR
+ HMC      0.149   0.139      0.070      0.014         0.886     0.000    2790        11057.10                mu             omega         alpha             gamma             beta
+                                                                                                Stock
+                                                                                                          coef    pval   coef   pval   coef   pval    coef      pval   coef          pval
+                                                                                                BAJ      0.012    0.71   0.03   0.02   0.10   0.00   -0.06      0.00   0.97          0.00
+    Next, we change the error model from normal to skewed-                                      MSZ      0.022    0.44   0.03   0.00   0.09   0.00   -0.06      0.00   0.98          0.00
+                                                                                                TAM     -0.021    0.63   0.30   0.20   0.09   0.01   -0.04      0.00   0.99          0.00
+t. In the financial time series, the residuals are not normal                                   MAH      0.021    0.50   0.03   0.00   0.11   0.00   -0.05      0.00   0.98          0.00
+
+most of the time, and hence, the assumption of the residuals                                    HMC     -0.024    0.40   0.04   0.06   0.15   0.00   -0.02      0.07   0.97          0.00
+
+
+following a skewed-t distribution is more realistic. We use
+                                                                                                    For further improving the accuracy of the GARCH
+the arch_model function to fit a GARCH (1,1) model with
+                                                                                                models, we build two asymmetric models using the concepts
+the parameter dist=skewt and keeping all other parameters
+                                                                                                of GJR-GARCH and EGARCH. The asymmetric models
+the same as in the GARCH (1,1) model built earlier with the
+                                                                                                more effectively capture the volatility of financial times
+assumption of normally distributed residuals. Figure 4
+                                                                                                series of the real world. We first fit a GJR-GARCH model on
+depicts the GARCH model volatility with skewed-t
+                                                                                                the return series of the auto sector stocks. The arch_model
+distributed residuals vs. the daily return values for the MSZ
+                                                                                                function is called with the following parameters: p=1, q=1,
+stock. It is evident that the GARCH model is able to capture
+                                                                                                o=1, vol=GARCH, and dist=t. This creates a GJR-GARCH
+the volatility pattern of the return series very accurately.
+                                                                                                (1,1,1) model having a constant mean value, residuals
+                                                                                                following a t distribution, and the volatility with an
+                                                                                                asymmetric GARCH pattern. The asymmetric shock
+                                                                                                considered in this model is of one lag. Table VIII shows the
+                                                                                                model summary of the five stocks of the auto sector. It is
+                                                                                                found that almost all the gamma and the beta coefficients are
+                                                                                                significant. Thus, the one-lag asymmetric shocks and one-lag
+                                                                                                variances are found to be the most significant predictors in
+                                                                                                the GJR-GARCH volatility model of the auto sector stocks.
+Fig. 4. Maruti Suzuki volatility of GARCH model with skewed-t distribution                          Finally, we build another asymmetric volatility model
+error vs. daily return                                                                          using EGARCH (1,1,1). Unlike other GARCH models,
+                                                                                                EGARCH does not have any requirement of the alpha and
+   To further improve the GARCH (1,1) model, next, we                                           the beta parameters to be non-negative. Hence, EGARCH
+model the log-returns of the close prices of the stock with an                                  model building requires less amount of time. We use the
+ARMA model and then fit the residuals of the ARMA                                               arch_model function with the parameter vol=EGARCH and
+models to estimate the volatility of the log return series with                                 the rest of the values of the parameters identical to what has
+a new GARCH model. For this purpose, we use the                                                 been used in the GJR-GARCH model. Table IX presents the
+auto_arima function defined in the pmdarima module of                                           summary of the EGARCH models for the auto sector stocks.
+Python. Using the auto_arima function and BIC as the                                            The model is found to be a very good fit on the return values
+of the stocks as almost all alpha, gamma, and beta                           reason for the high MAE and RMSE values for TAM is due
+coefficients are significant. Table X presents the BIC values                to the high volatility of the stock.
+for the GJR-GARCH and EGARCH models for the auto
+sector stocks. Except for MAH, the BIC for the EGARCH                              Banking sector: The five stocks that contribute most
+model is found to be lower than that of the corresponding                    significantly in the computation of the banking sector index
+GJR-GARCH model. Figure 6 exhibits the return series of                      of the NSE and their respective weights in percentage figures
+MSZ, the GJR-GARCH volatility, and the EGARCH                                are: (i) HDFC Bank (HDB) – 27.41, (ii) ICICI Bank (ICB) –
+volatility. It is evident, the performance of both the GARCH                 21.09, Axis Bank (AXB) – 14.30, Kotak Mahindra Bank
+models are almost identical, and both the models have                        (KMB) – 13.02, State Bank of India (SBI) – 11.74 [12].
+accurately captured the volatility of the return series of MSZ.                  Table XII presents the Hurst exponent, the daily,
+                                                                             monthly, and annual volatility of the five stocks of the
+                                                                             banking sector. It is evident that AXB, ICB, and SBI exhibit
+                                                                             a very mild trending nature, while HDB and KMB are mean-
+                                                                             reverting types. While AXB is the most volatile stock, HDB
+                                                                             exhibits the least volatility among the five stocks.
+
+                                                                             TABLE XII. HURST EXP. AND VOLATILITY OF BANKING SECTOR STOCKS
+                                                                                       Stock       Hurst Exp       Daily Vol           Moth. Vol       Ann. Vol
+                                                                                      AXB            0.5161            2.32              10.61          36.77
+                                                                                      HDB            0.4926            1.50               6.89          23.88
+                                                                                      ICB            0.5048            2.18              10.00          34.65
+                                                                                      KMB            0.4895            1.83               8.41          29.12
+Fig. 6. Maruti Suzuki plot of daily return vs. GJR-GARCH-fitted volatility            SBI            0.5093            2.22              10.15          35.16
+and EGARCH-fitted volatility
+
+TABLE X. GJR-GARCH AND EGARCH MODEL BIC FOR AUTO SECTOR
+              Stock       GJR-GARCH BIC      EGARCH BIC
+              BAJ             10335.27          10334.19
+              MSZ             10754.15          10739.47
+              TAM             12940.56          12920.59
+              MAH             11186.22          11188.57
+              HMC             10880.33          10873.16
+
+
+
+
+                                                                             Fig. 8. HDFC Bank daily log return: (a) the daily log return plot, (b) the Q-Q
+                                                                             plot, (c) the ACF plot, (d) the PACF plot.
+
+                                                                                 Table XIII and Figure 8 present some important
+                                                                             statistical properties of the log return series of the banking
+Fig. 7. Maruti Suzuki GARCH forecasts – fixed window forecast, expanding     sector stocks. While all return series have zero mean values,
+window forecast vs. daily return (Period: Jan 1, 2021 –May 1, 2021)
+                                                                             the SD of the AXB stock is found to be the highest. The
+    Using the expanding rolling window method and the                        magnitude of the skewness and the kurtosis of AXB are also
+fixed rolling window method, we forecast the volatility of the               found to be the highest among all the five stocks of the
+MSZ return series from Jan 1, 2021, for 80 data points.                      banking sector indicating that it is the most volatile one
+Figure 7 exhibits the results. It is evident that both the                   among the banking sector stocks. The significant lags for the
+forecasting methods have yielded identical forecasts. It is                  ACF and the PACF plots of the log return series of all the
+also clearly seen that the models have been able to forecast                 stocks are found to be very high. For plotting the ACF and
+the volatility of the return series quite effectively.                       PACF, a maximum lag value of 100 has been used.
+                                                                                 Table XIV and Figure 9 depict the characteristics of the
+TABLE XI. PERFORMANCE OF THE EGARCH MODEL ON AUTO SECTOR                     volatility of the log return series of the stocks. Again, we find
+                      Stock         MAE       RMSE                           that the mean values of all the volatility values of the daily
+                    BAJ
+                    MSZ
+                                     3.06
+                                     3.85
+                                                7.37
+                                               10.27
+                                                                             log return are zero. AXB exhibits the highest value for the
+                    TAM              8.14      29.50                         SD, the skewness, and the kurtosis of the volatility of the log
+                    MAH
+                    HMC
+                                     4.12
+                                     3.86
+                                                9.51
+                                                9.81
+                                                                             return series. The volatility of SBI also shows high values of
+                                                                             skewness and kurtosis. The significant lags for the ACF and
+    To evaluate the performance of the EGARCH model on                       the PACF plots are found to be high for the volatility series
+the return series of the auto sector stocks, we carry out                    as well.
+backtesting of the model. Table XI presents the mean
+absolute error (MAE) and the root mean square error                          TABLE XIII. LOG RETURN SERIES PROPERTIES OF BANKING SECTOR
+(RMSE) of the model for all five stocks. For computing the                    Stock     Mean        SD        Skew            Kurt          ACF (q)        PACF (p)
+MAE and the RMSE values, we use the                                           AXB
+                                                                              HDB
+                                                                                            0.00
+                                                                                            0.00
+                                                                                                   2.33
+                                                                                                   1.50
+                                                                                                               -9.55
+                                                                                                               -0.55
+                                                                                                                              609.54
+                                                                                                                               52.40
+                                                                                                                                                 100
+                                                                                                                                                  65
+                                                                                                                                                                  95
+                                                                                                                                                                  65
+mean_absolute_error and the mean_squared_error functions                      ICB           0.00   2.18        0.15           184.19              80              80
+                                                                              KMB           0.00   1.83        -0.39           84.21              40              40
+defined in the metric submodule of the sklearn module. The                    SBI           0.00   2.20        5.18           265.97              95              95
+TABLE XIV. LOG RETURN DAILY VOLATILITY OF BANKING SECTOR                                                  the variance of the last round of volatility forecasting. A high
+   Stock      Mean               SD          Skew           Kurt          ACF (q)           PACF (p)      value of alpha causes more impact of a shock on the
+  AXB
+  HDB
+              0.00
+              0.00
+                                24.09
+                                 6.88
+                                            460932
+                                              4338
+                                                        472592483
+                                                           584839
+                                                                            40
+                                                                            40
+                                                                                              40
+                                                                                              45
+                                                                                                          volatility, while a large beta value causes the impact to
+  ICB         0.00              12.72        28823        8842304           60                60          remain effective over a longer period of time. SBI is found to
+  KMB
+  SBI
+              0.00
+              0.00
+                                 8.54
+                                15.58
+                                              6328
+                                             85234
+                                                           885018
+                                                         45649397
+                                                                            60
+                                                                            20
+                                                                                              60
+                                                                                              20
+                                                                                                          have the highest value of alpha, while the parameter value is
+                                                                                                          the lowest for HDB. Hence, the impact of a shock is the
+                                                                                                          highest for SBI, and it is the least for HDB. On the basis of
+                                                                                                          the beta values, HDB has the longest duration of the impact
+                                                                                                          of a shock, while SBI has the least duration of an impact.
+                                                                                                              The standardized residuals and the conditional volatility
+                                                                                                          of the HDB stock return series as computed by the GARCH
+                                                                                                          (1,1) model are shown in Figure 10. This GARCH model is
+                                                                                                          built based on two assumptions: (i) a constant mean of the
+                                                                                                          return series and (ii) normally distributed residuals.
+
+                                                                                                          TABLE XVII. BEST FIT ARMA MODELS FOR BANKING SECTOR STOCKS
+                                                                                                                   Stock       Best ARMA Model                         AIC         BIC
+                                                                                                                   AXB     (0, 0, 0) (0, 0, 0) No Intercept           10751.78    12642.05
+                                                                                                                   HDB     (0, 0, 0) (0, 0, 0) No Intercept           10204.09    10210.03
+                                                                                                                   ICB     (0, 0, 0) (0, 0, 0) No Intercept           12265.54    12271.47
+                                                                                                                   KMB     (0, 0, 0) (0, 0, 0) No Intercept           11304.02    11309.95
+Fig. 9. HDFC Bank daily volatility: (a) the daily volatility plot, (b) the Q-Q                                      SBI    (0, 0, 0) (0, 0, 0) No Intercept           12316.88    12322.82
+plot, (c) the ACF plot, (d) the PACF plot
+
+TABLE XV. GARCH (1,1) MODEL FITTING FOR BANKING SECTOR
+  Stock       # Iterations              Func Eval     Grad Eval             Log Likelihood
+  AXB               10                     62                10                    -6031.98
+  HDB               12                     72                12                    -4776.36
+  ICB               13                     77                13                    -5983.41
+  KMB               12                     71                12                    -5445.46
+  SBI                9                     56                 9                    -6057.60
+
+
+    As in the case of the auto sector stocks, we fit a constant-
+mean GARCH (1,1) model on the return series with normally
+distributed residuals. The arch_model function is used with                                               Fig. 11. HDFC Bank volatility of GARCH model with skewed-t distribution
+                                                                                                          error vs. daily return
+the parameters, p=1, q=1, mean=constant, vol=GARCH, and
+dist=normal. Table XV presents results of the model fitting                                                   As we did for the auto sector stocks, to make our models
+on the five stocks of the banking sector. The significance of                                             more realistic, we build a GARCH model with the
+the column names of Table XV is the same as that of Table                                                 assumption of the residuals following a skewed-t distribution
+IV, which has already been explained earlier.                                                             instead of a normal distribution. In building this model, the
+                                                                                                          function arch_model is used with the parameter dist=skewt.
+TABLE XVI. BANKING SECTOR GARCH (1,1) WITH NORMAL ERROR
+                                                                                                          The other parameters are kept identical to those used in the
+Stock              mu                     omega      alpha[1]                     beta[1]
+                                                                                                 AIC      GARCH model with normally distributed residuals. Figure
+           coeff        p-val     coeff      p-val   coeff        p-val   coeff      p-val
+AXB        0.118        0.002     0.173      0.002   0.077        0.000   0.889      0.000      12072.0   11 depicts the GARCH model volatility with skewed-t
+HDB        0.113        0.000     0.034      0.021   0.062        0.000   0.923      0.000       9560.7   distributed residuals and the daily return values of the HDB
+ICB        0.111        0.003     0.243      0.001   0.080        0.000   0.869      0.000      11974.8
+KMB        0.114        0.000     0.109      0.056   0.074        0.000   0.892      0.000      10898.9   stock. It is seen that the volatility model very closely
+ SBI       0.021        0.625     0.582      0.047   0.159        0.061   0.736      0.000      12123.2   followed the daily return volatility of the stock.
+
+                                                                                                          TABLE XVIII. BANKING SECTOR GARCH MODEL ON ARMA RESIDUALS
+                                                                                                           Stock      omega             alpha[1]                 beta[1]
+                                                                                                                                                                                 # Obs        AIC
+                                                                                                                   coeff   p-val     coeff      p-val         coeff     p-val
+                                                                                                           AXB     0.185   0.002     0.080      0.000         0.883     0.000    2790        12068.50
+                                                                                                           HDB     0.034   0.020     0.061      0.000         0.923     0.000    2790         9565.48
+                                                                                                           ICB     0.230   0.000     0.077      0.000         0.874     0.000    2790        11947.50
+                                                                                                           KMB     0.113   0.058     0.075      0.000         0.890     0.000    2790        10891.70
+                                                                                                           SBI     0.512   0.030     0.137      0.021         0.765     0.000    2790        12068.70
+
+
+
+
+Fig. 10. HDFC Bank standardized residuals and conditional volatility of the
+constant mean GARCH model with normal error
+
+    The summary of the constant-mean GARCH (1,1) model
+with normally distributed residuals for the banking sector
+stocks is presented in Table XVI. As explained earlier, the
+parameters mu, omega, alpha, and beta refer to the constant
+mean, the long-term constant variance, the coefficient of the
+square of the last round residual value, and the coefficient of                                           Fig. 12. HDFC Bank GARCH residual with the fitted ARMA model
+    Next, we fine-tune the GARCH (1,1) model. We build an                                   TABLE XXI. GJR-GARCH AND EGARCH BIC FOR BANKING SECTOR
+ARMA model using the log-returns of the close prices of the                                                Stock      GJR-GARCH BIC       EGARCH BIC
+stocks. The residuals of the ARMA model are fitted into a                                                 AXB
+                                                                                                          HDB
+                                                                                                                           11901.02
+                                                                                                                            9433.43
+                                                                                                                                              11908.21
+                                                                                                                                               9428.42
+GARCH model to estimate the long-term volatility of the log                                               ICB              11764.83           11763.56
+return series. The auto_arima function defined in the                                                     KMB
+                                                                                                          SBI
+                                                                                                                           10764.76
+                                                                                                                           11870.66
+                                                                                                                                              10761.22
+                                                                                                                                              11866.09
+pmdarima module of Python is used to identify the order of
+the ARMA model. With the BIC as the information criteria,
+the order of the best-fit ARMA model is determined. This
+ARMA model is fitted on the log return series of the stocks.
+Table XVII depicts the results. Similar to the auto sector
+stocks, for all the five stocks of the banking sector, the
+ARMA (0,0,0) (0,0,0) with no intercept is found to be the
+best-fit model. A zero-mean GARCH (1,1) model is fitted
+into the residuals of the ARMA model. The summary of the                                    Fig. 14. HDFC Bank forecasts – fixed window forecast, expanding window
+GARCH model is presented in Table XVIII. Most of the                                        forecast vs. daily return (Period: Jan 1 –May 1, 2021)
+coefficients of omega, alpha, and beta are found to have                                    TABLE XXII. PERFORMANCE OF EGARCH MODEL ON BANKING SECTOR
+significant p-values indicating a very good model fit.
+                                                                                                                   Stock         MAE        RMSE
+                                                                                                                AXB               5.67       19.42
+TABLE XIX. CONSTANT MEAN GJR-GARCH ON BANKING SECTOR                                                            HDB               2.34        6.25
+                                                                                                                ICB               5.00       11.70
+             mu             omega         alpha             gamma             beta                              KMB               3.51        7.96
+Stock
+          coef    pval   coef   pval   coef   pval   coef       pval   coef          pval
+                                                                                                                SBI               5.27       17.81
+AXB      0.033    0.34   0.12   0.00   0.02   0.07   0.09       0.00   0.92          0.00
+HDB      0.057    0.01   0.02   0.02   0.02   0.08   0.07       0.00   0.94          0.00
+ICB     -1.182    0.00   0.09   0.00   0.00   1.00   0.12       0.00   0.93          0.00
+KMB
+SBI
+          0.07
+         0.011
+                  0.01
+                  0.75
+                         0.06
+                         0.29
+                                0.02
+                                0.00
+                                       0.03
+                                       0.06
+                                              0.03
+                                              0.01
+                                                     0.06
+                                                     0.05
+                                                                0.00
+                                                                0.01
+                                                                       0.93
+                                                                       0.86
+                                                                                     0.00
+                                                                                     0.00
+                                                                                                                       V.       CONCLUSION
+                                                                                                In this paper, we have proposed several volatility models
+TABLE XX. CONSTANT MEAN EGARCH ON BANKING SECTOR                                            based on different variants of GARCH. The models are built
+Stock        mu            Omega          alpha             gamma             beta          on the historical stock price data from Jan 1, 2010, to Apr 30,
+AXB
+          coef
+         0.023
+                  pval
+                  0.51
+                         coef
+                         0.04
+                                pval
+                                0.00
+                                       coef
+                                       0.13
+                                              pval
+                                              0.00
+                                                      coef
+                                                     -0.07
+                                                                pval
+                                                                0.00
+                                                                       coef
+                                                                       0.98
+                                                                                     pval
+                                                                                     0.00   2021. The stocks are chosen from the auto sector and the
+HDB
+ICB
+         0.049
+        -0.016
+                  0.02
+                  0.63
+                         0.11
+                         0.03
+                                0.00
+                                0.00
+                                       0.10
+                                       0.11
+                                              0.00
+                                              0.00
+                                                     -0.06
+                                                     -0.09
+                                                                0.00
+                                                                0.00
+                                                                       0.99
+                                                                       0.98
+                                                                                     0.00
+                                                                                     0.00
+                                                                                            banking sector of the NSE of India. The models are fine-
+KMB
+SBI
+         0.067
+         0.004
+                  0.00
+                  0.90
+                         0.02
+                         0.08
+                                0.00
+                                0.01
+                                       0.12
+                                       0.16
+                                              0.00
+                                              0.00
+                                                     -0.05
+                                                     -0.03
+                                                                0.00
+                                                                0.03
+                                                                       0.98
+                                                                       0.95
+                                                                                     0.00
+                                                                                     0.00
+                                                                                            tuned and then backtested on the out-of-sample data to
+                                                                                            estimate their accuracy in the prediction of future volatility
+                                                                                            of the stocks. While it is observed that asymmetric GARCH
+                                                                                            models outperform their symmetric counterparts, EGARCH
+                                                                                            is found to have yielded the most accurate results.
+                                                                                                                           REFERENCES
+                                                                                            [1]  E. Easterling, Volatility in Perspective, Crestmont Research, 2021.
+                                                                                            [2]  T.      Bollerslev,     "Generalized      autoregressive    conditional
+                                                                                                 heteroskedasticity", J. Econ. vol. 31, no.3, pp. 307-327, 1986.
+Fig. 13. HDFC Bank plot of daily return vs. GJR-GARCH-fitted volatility                     [3] S. Mehtab and J. Sen, "Stock price prediction using convolutional
+and EGARCH-fitted volatility                                                                     neural network on a multivariate time series", Proc. of the 3rd
+                                                                                                 National Conference on Machine Learning and Artificial Intelligence
+     As in the case of auto sector stocks, for making the                                        (NCMLAI' 20), Feb 2020, New Delhi, India.
+volatility model more accurate, we build two asymmetric                                     [4] S. Mehtab, J. Sen and A. Dutta, "Stock price prediction using
+models, EJR-GARCH and EGARCH. The asymmetric                                                     machine learning and LSTM-based deep learning models", In:
+                                                                                                 Thampi. S. M. et al. (eds), SoMMA'20, vol 1386, pp. 88-106,
+models more effectively capture the volatility of financial                                      Springer.
+times series of the real world. First, the GJR-GARCH model                                  [5] L. Qiuna, H. Liyan, W. Yipemg, and Y. Libo, "Stock net entropy:
+is built using the arch_model function with the parameters                                       Evidence from the Chinese growth enterprise market", Entropy, vol.
+p=1, q=1, o=1, vol=GARCH, and dist=t. A constant-mean                                            20, no. 10, 805, 2018.
+GJR-GARCH model is created whose residuals follow a t                                       [6] D. K. Chronopoulos, F. I. Papadimitriou, and N. Vlastakis,
+distribution, with one-lag asymmetric shock as significant.                                      "Information demand and stock return predictability", Journal of Int.
+The summary of the model is presented in Table XIX. Since                                        Money and Finance, vol. 80, pp. 59-74, February 2018.
+all gamma and beta coefficients are significant, it is clear that                           [7] M. Kim and S. Lee, "Test for tail index constancy of GARCH
+                                                                                                 innovations based on conditional volatility", Ann Inst Stat Math, vol.
+the one-lag asymmetric shocks and one-lag variances are the                                      71, pp. 947-081, Springer, 2019.
+dominating components of the model. The results of the                                      [8] Y-C. Wang, J-J. Tsai, and X. Li, "What drives China's 2015 stock
+EGARCH (1,1) model in Table XX indicates a better model                                          market surges and turmoil?", Asia-Pacific J. of Fin. Studies, vol. 48,
+fit that the GJR-GARCH (1,1) since all the coefficients are                                      no. 3, pp. 410-436, 2019.
+significant here. From Table XXI, it is evident that the BIC                                [9] D. T. Pele, E. Lazar, and A. Dufour, "Information theory and
+of the EGARCH model is smaller than that of GJR-GARCH                                            measures of market risk", Entropy, vol. 19, no. 5, 226, 2017.
+for all stock excepts AXB, indicating its better fit into the                               [10] J. Sen, A. Dutta, and S. Mehtab, "Profitability analysis in stock
+stock price data. Figure 14 exhibits the return series of HDB                                    investment using an LSTM-based deep learning model", Proc. of the
+and the volatilities of the GJR-GARCH and the EGARCH.                                            2nd IEEE Int.Conf. on Emerging Tech (INCET'20), Paper ID: 890,
+                                                                                                 May 21-23, 2021, Belgaum, India. (Accepted for publication)
+Table XXII presents the mean absolute error (MAE) and the
+                                                                                            [11] L. Bauwens, S. Laurent, and J. V. Rombouts, "Multivariate GARCH
+root mean square error (RMSE) of the EGARH model for                                             models: A survey", Journal of Applied Economics, vol. 21, no. 1, pp.
+all five stocks of the banking sector. It is evident that the                                    79-109, 2006.
+model has performed very well on the out-of-sample data.                                    [12] NSE Sectoral Indices: URL
+

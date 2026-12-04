@@ -1,0 +1,315 @@
+Understanding the Impact of News Articles on the Movement of Market Index: A Case on Nifty 50 (arXiv 2412.06794v1, open access paper)
+
+   Understanding the Impact of News Articles on the
+    Movement of Market Index: A Case on Nifty 50
+       Subhasis Dasgupta                         Pratik Satpati                 Ishika Choudhary               Jaydip Sen
+   subhasisdasgupta1@acm.org              pratik05062021@gmail.com          raiishika15@gmail.com         jaydip.sen@acm.org
+     Praxis Business School,              Praxis Tech School, Kolkata         Praxis Tech School,        Praxis Business School,
+             Kolkata                                                                 Kolkata                     Kolkata
+
+Abstract- In the recent past, there were several works on the        gap with topic specific sentiments. The objective of the study
+prediction of stock price using different methods. Sentiment         was to predict the index movement for one day in future.
+analysis of news and tweets and relating them to the
+movement of stock prices have already been explored. But,                The work was not really meant for predicting the index
+when we talk about the news, there can be several topics such        value in future. Rather, it was done on NIFTY 50 index to
+as politics, markets, sports etc. It was observed that most of       understand the impact of news sentiments of various news
+the prior analyses dealt with news or comments associated            items on the movement of the index. And to the best of the
+with particular stock prices only or the researchers dealt with      knowledge of the researchers, no such prior work was done on
+overall sentiment scores only. However, it is quite possible         movement of this index based on several news topics. Hence,
+that different topics having different levels of impact on the       a comparative analysis was not possible for this work.
+movement of the stock price or an index. The current study              The rest of the paper is organized as follows. Section II
+focused on bridging this gap by analysing the movement of            deals with the related work where some previous works are
+Nifty 50 index with respect to the sentiments associated with        highlighted. Section III discusses the methodology at length
+news items related to various different topic such as sports,        and section IV deals with the analysis and subsequent results.
+politics, markets etc. The study established that sentiment          Finally, section V concludes the work with conclusive
+scores of news items ofdifferent other topics also have a            remarks.
+significant impact on the movement of the index.
+                                                                                           II. RELATED WORK
+Keywords: VADER, DistilBERT, Web scraping, Sentiment
+Analysis, Ridge Regression, Lasso Regression, Elastic Net                In the past, there were significant numbers of research
+                                                                     work in stock price predictions. The researchers used
+                       I.   INTRODUCTION                             univariate sequence modelling such as ARIMA, Hidden
+    It is a known fact that if a stock market’s movements can        Markov Model (HMM) [6], LSTM [7] and GRU [8]. In fact,
+be predicted, great fortune can be accumulated within a very         ensemble models were also used for predicting the stock
+short period. However, the drivers of stock market are quite         prices. There were researchers who attempted to solve this
+large in number, and it is governed significantly by the             problem of predicting stock prices using financial metrics such
+investors’ sentiments [1]. However, it was also seen by              as sharp ratio and GARCH model [9], [10] and sharp ratio with
+researchers that when the overall market sentiments are not          deep learning models [10]. There are also research works in
+getting affected by any sudden stimulus (e.g. war or                 this area using reinforcement learning [11]. Recently, the same
+bankruptcy of a large organization etc.), the stock market’s         problem was tried to be solved after incorporating sentiment
+movements can be predicted by their recent past data [2]. This       scores associated with the news or reviews available in social
+process is effective for a stock which is less volatile in nature.   media or newspapers [12], [13], [14]. However, there is a lack
+However, for a more volatile stock, the predictions suffer a lot     of research contribution in this area when topic-based
+due to investors’ sentiment. In univariate models, external          sentiment analysis is required to be used for predicting stock
+variables do not play any role. But it is to be understood that      price or index movements. The current study tried to
+stock market is driven by many different factors at both micro       investigate if apart from market related news is there any other
+and macroeconomic levels. Hence, along with its recent past          type of news that can have a significant impact on the stock
+data, others influential factors are also required to be included    price movement.
+in the model for a better predictive accuracy. There are
+researches available where the researchers used sentiment                                  III. METHODOLOGY
+scores to predict stock prices [3], [4], [5]. However, a gap was          To conduct the study, a significant number of news items
+observed in this area of research as the researchers used the        were required to be collected first. To collect the news items,
+overall sentiment score as predictor apart from the past data of     the archive of a popular Indian newspaper was chosen. The
+the same stock price. The current project tried to bridge the        newspaper was Economic Times. During the COVID
+                                                                     pandemic, stock market all over the world got severely
+affected. From the year 2021, India started recovering from         BERT model was 110 million for the base model and for the
+the grip of the pandemic. Hence, for this study, data were          large model, the number was 340 million. DistilBERT [18] is
+collected from Jan 2021 till 22nd Feb 2024. The news data           a lighter version of BERT with number of parameters being
+were scrapped from the archive of the Economic Times using          66 million, much lesser than that of BERT. However, the
+a python package BeautifulSoup. Total number of news                model’s performance was close to BERT (~97% of BERT’s
+scraped was above 4 lakhs. While gathering data, due attention      performance). Due to the lighter version, DistilBERT runs
+                                                                    faster than BERT and for text classification task, there is not a
+was given to make sure that the scrapping process could not
+                                                                    significant drop of performance compared to the original
+load the host server due to repeated pings within a very short
+                                                                    BERT model. Hence, it was deemed fit for extracting
+duration of time. In this study, not an individual stock price      sentiment scores of headlines. VADER sentiment analyser
+was predicted. Rather, market index of NIFTY 50 was chosen          always gives a neutral sentiment when the word under
+for prediction within the same period. For extracting the           consideration is not a part of the sentiment lexicon. For
+topics, no modelling technique was used. The links of the           example, “Humanitarian act” is positive in sense and any such
+news items were created in such a way that the topics were          act should have positive sentiment. But VADER sentiment
+mentioned in the new links only. For example, if a news was         analyser gives a neutral sentiment. But DistilBERT model
+belonging to politics, the news link contained the word politics    gives a strong positive sentiment because it was trained on 16
+in it and using regular expression, the topic was extracted quite   GB BERT data (3.3 billion words). Hence, understanding the
+easily from the link itself. Not only that, but each news item      context and is much better for DistilBERT and hence the
+was also accompanying with the news headline and hence,             classification efficacy. It is quite natural to assume that if the
+while scraping the data, dates, headlines, news links and the       sentiment of the news headline is positive, the sentiment of the
+                                                                    corresponding news would also be positive. Hence, extracting
+actual news were extracted and saved as pickle files. The
+                                                                    sentiment scores of headlines was considered appropriate for
+topics were extracted from the news links and attached to the       the analysis. DistilBERT gives binary outcome, i.e.,
+existing dataset. Afterwards, sentiment analysis was                POSITIVE and NEGATIVE along with the probability score
+performed. For sentiment analysis, two separate methods were        of the predicted class. For the current study, the requirement
+employed as described below.                                        was a numeric score. Hence, the probabilities were used to
+                                                                    extract the corresponding regression scores. For example, if
+    (1) Sentiment analysis with VADER                               the predicted class is POSITIVE with probability 98%, then
+                                                                                                  0.98
+     Sentiment analysis with VADER [15] is a sentiment              the regression score is log (        ) = 1.69 and if the predicted
+                                                                                                  1−0.98
+lexicon-based analysis. Here, the text is broken down to its        class is NEGATIVE with the probability score of 98%, the
+individual words and for each word the sentiment score is                                        1−0.98
+                                                                    regression score is log (        ) = −1.69. DistilBERT is
+                                                                                                0.98
+extracted. The scores range between -4 to +4 which are
+                                                                    slower than VADER even with NVIDIA T4 GPU available in
+normalized to lie between -1 to +1. A +1 scores denotes the
+                                                                    Google Colab. Hence, this method was not used for extracting
+highest positive sentiment and a -1 denotes a lowest negative       sentiment scores of the news as the text length for the news
+sentiment. Finally, a composite score is calculated using the       were much higher than that of the headlines and it would have
+formula,                                                            taken much longer time to analyse the news and give the
+                                                                    sentiment score by DistilBERT.
+                    (∑𝑤𝑜𝑟𝑑 𝑠𝑐𝑜𝑟𝑒𝑠)
+           𝑠=                                      (1)
+                √(∑𝑤𝑜𝑟𝑑 𝑠𝑐𝑜𝑟𝑒𝑠 2 + 𝛼)                                                 IV. RESULTS AND ANALYSIS
+where, ∑𝑤𝑜𝑟𝑑 𝑠𝑐𝑜𝑟𝑒 denotes the sum of all individual word’s             The web scrapping part of this study was a significant task
+sentiment score and 𝛼 is a smoothing parameter which typical        as all the news articles of each day were collected for more
+value is 15. Sentiment analysis with VADER is quite simple          than three years. The total number of data points collected was
+and fast. For extracting the overall sentiment of a news, this      above 400k and it took nearly 20 days to scrape the data in a
+method is quite applicable as the number of words used in a         way so that the webserver was never overloaded due to
+proper news coverage can go easily beyond 500 words and             repeated requests sent within a small duration of time. After
+                                                                    the collecting the data, topics were extracted from the URL
+VADER sentiment analyser works well in such scenarios. But          links of the news articles. The number of such topics were 53
+the same was not used for finding sentiment scores associated       but there were many topics available which were having very
+with the news headlines.                                            low frequency of occurrence. The threshold frequency was
+                                                                    taken as 200 and all the topics which were below this threshold
+    (2) Sentiment analysis with DistilBERT                          were neglected. Thus, finally, there were 22 topics left for
+     After the transformer model proposed by Vaswani et al.         further analysis. In the processed dataset, for each headline
+[16], the first most prominent model came to existence was          and the corresponding news, there was the associated topic
+BERT [17] which stands for Bidirectional Encoder                    and the associated data of publication. Next, for news,
+Representation from Transformers. BERT was a model for              VADER sentiment analysis was used to extract the overall
+serious Natural Language Understanding task such as                 sentiment of each news item and DistilBERT was used to
+summarization, question and answer system, text                     extract the sentiment score of each headline. The sentiment
+classification etc. However, the number of parameters in a          scores were added to the existing dataset and the resulted tall
+dataset was reshaped to a wide dataset where each row had a         algorithms were used. Two such commonly used algorithms
+unique date and there were 22 columns having the topics and         are Ridge and Lasso regression.
+the sentiment scores were there at the intersection of a date
+and a topic. Missing values in the sentiment scores were
+replaced by 0. In fact, two such datasets were produced. One
+with sentiment scores of news and the second was with
+sentiment scores of news headlines. The dataset of NIFTY 50
+data from 1st Jan 2021 till 22nd Feb 2024 were also
+downloaded. This dataset contained “Open”, “High”, “Low”
+and “Close” values of the NIFTY 50 index date wise. The
+NIFTY 50 dataset contained periodic missing values because
+stock market stays close on Saturdays and Sundays. But it was
+quite natural to assume that news of Saturdays and Sundays
+can easily influence the movement of the Index on Monday.
+That is why, the news sentiment dataset was left joined with
+the NIFTY 50 dataset so that sentiment scores of the Saturdays
+and Sundays were not removed during joining two datasets.
+                                                                      Figure 1. Performance of linear regression model on test
+The missing values introduced due to left joining in the
+                                                                                  data with lagged data up to lag 3
+variables “Open”, “High”, “Low” and “Close” were filled
+with forward fill process (i.e., last value carry forward). This
+way two complete set of datasets were created with two
+different sets of sentiment scores. The “Close” variable was
+considered as the target variable. Next, for each dataset, two
+different lags were considered, i.e., up to 3 lags and up to 5
+lags. It was assumed that movement of NIFTY 50 index was
+dependent of immediate past news and hence, these two
+separate lag values were considered in the analysis. Thus, in
+total, 4 datasets were created. Total number of data points in
+each dataset was above 1000 and the datasets were split into
+training and test datasets. The training dataset was comprising
+of data points between 1st Jan 2021 till 31st Aug 2023. The test
+dataset was comprising of data points between 1st Oct 2023 to
+22nd Feb 2024. Web scraping was hampered for several days
+in the month of September 2023 due to which the data for the
+whole month was discarded. With up to 3 lags, the number of           Figure 2. Performance of linear regression model on test
+columns increased from 26 to 78 and with up to 5 lags, the                        data with lagged data up to lag 5
+number of columns increased from 26 to 130. Since the
+number of columns was more, affine function based                       The comparative analysis is shown in Table 1. It can be
+regression analysis was considered for this study. First,           seen that regularized regression scores, after fine tuning,
+multiple regression analysis was conducted with the lagged          produced better results with sentiment scores than that of
+values of the available columns. After training the models,         without sentiment scores. Lasso regression performed very
+they were applied on the corresponding test data. The               badly as it brought down the coefficients of many variables to
+prediction of the models vis-à-vis the actual data are shown in     0. Ridge regression, on the other hand, brought down the
+Figure 1 and Figure 2 for lag 3 and lag 5 respectively. The         coefficients of the less important variables to a small value but
+prediction was matching the actual index movement quite             did not make them zero. This helped the model to perform in
+closely. The RMSE values are also mentioned in the                  a much better way than Lasso regression. Lasso and Ridge
+corresponding graphs. However, for comparative study, it was        regression are two extremes and Elastic Net is a model that
+necessary to check the RMSE scores for a model which was            lies in between the two extremes. Performance of Elastic Net
+trained on only the lagged values of “Open”, “High”, “Low”          was found best for the dataset without any sentiment score.
+and “Close”. The RMSE observed was 134.85.
+                                                                        The next analysis involved the similar steps that was done
+    That way, with VADER sentiment scores on the news data,         earlier but the sentiment scores were based on news headlines
+a marginal improvement in RMSE was observed with up to              using DistilBERT model. With DistilBERT, the
+lag 3 data. But the performance went down with up to lag 5          understanding of the context and the associated sentiments
+data. Linear regression has several important assumptions           were extracted more accurately and that helped in achieving
+related to the distribution of errors and multicollinearity. Even   better performance in prediction. Table 3 shows the
+though the results were impressive, the condition number was        performance of the predictive models using sentiment scores
+very high and the error terms were significantly deviated from      extracted by DistilBERT. It can be seen that there is a
+the normal distribution. Hence, regularized regression              significant drop in the RMSE score of both Ridge and Lasso
+                                                                    regression when these sentiment scores were used.
+   Table 1. Performance comparison of models with and               50 index movement. The models are capable of predicting the
+ without sentiment scores of news using VADER sentiment             NIFTY 50 index value of only 1 day in future. The top 5 most
+                           scores                                   positively contributing sentiment features are shown in Table
+                                                                    4 for the Ridge model since it was the best model found with
+      Model          RMSE          RMSE        RMSE                 DistilBERT based sentiment scores of news headlines.
+                     (Without      (With       (With
+                     sentiment     sentiment   sentiment            Table 4. Top 5 positively contributing sentiment features in
+                     scores        scores      scores                Ridge regression based on DistilBERT sentiment scores.
+                     (lag 3))      (lag 3))    (lag 5))
+      Linear         134.85        134.15      136.99                     Detail        Features                  Coeff.
+      Regression
+      Ridge          203.78        180.7       186.10                                   market_lag3                0.026783
+      Regression                                                            Ridge       market_lag1                0.019582
+      Lasso          3367.2        3780.78     3791.10                    regression    market_lag2                0.018240
+      Regression                                                           with lags    politics_and_nation_l
+      Elastic Net    174.81        395.56      392.02                       up to 3     ag1                        0.010176
+      Regression
+                                                                                        international_lag3         0.009357
+                                                                                        market_lag3                0.021886
+Table 2. Top 5 positively contributing sentiment features in                            politics_and_nation_l
+  Ridge regression based on VADER sentiment scores.                         Ridge       ag5                        0.017608
+                                                                          regression
+                                                                           with lags    market_lag2                0.017419
+      Detail         Features                  Coeff.
+                                                                            up to 5     market_lag1                0.017335
+                     market_lag1                0.017038
+                                                                                        politics_and_nation_l
+         Ridge       market_lag2                0.008143                                ag1                        0.013276
+       regression
+        with lags    industry_lag2              0.006105
+         up to 3     industry_lag1              0.005057                Since the number of variables was quite high, feature
+                     industry_lag3              0.004473            importance plot having all features cannot be shown here.
+                     market_lag1                0.008773            However, top 5 most positively contributing sentiment
+                                                                    features are shown in Table 2 for Ridge Regression. The
+         Ridge       market_lag3                0.001816
+                                                                    coefficients are quite low due to the fact that the lagged
+       regression    top_trending_product
+        with lags    s_lag1                     0.001619            features of “Open”, “High”, “Low” and “Close” were all
+         up to 5                                                    scaled down to the range of [0,1] for faster convergence.
+                     national_lag2              0.001597            Hence, the target variable was also scaled down which led to
+                     magazines_lag4             0.001545            smaller coefficient values. Ridge and Lasso Regression has
+                                                                    hyperparameters and the hence, Grid Search algorithm was
+                                                                    used to get the best set of hyperparameters. As per Table 4,
+    Table 3.Performance comparison of models with and
+                                                                    two things have become quite prominent. Firstly, news related
+    without sentiment scores of news using DistilBERT
+                    sentiment scores.                               to market has greater amount of influence on the NIFTY 50
+                                                                    index and secondly, political and nation related news also have
+      Model          RMSE          RMSE        RMSE                 got good amount of influence on the movement of the said
+                     (Without      (With       (With                index.
+                     sentiment     sentiment   sentiment
+                     scores        scores      scores                                      V. CONCLUSION
+                     (lag 5))      (lag 3))    (lag 5))
+      Linear         137.76        128.78      137.45                   The prime objective of the current study was to find out
+      Regression                                                    which news items have significant impact of the movement of
+      Ridge          206.01        128.74      136.98               NIFTY 50. In the present study sentiment scores were used to
+      Regression                                                    predict NIFTY 50 index of next day based on lagged values of
+      Lasso          3372.02       223.45      224.52               the sentiment scores of news and news headlines respectively.
+      Regression                                                    The models used in this study were linear models namely
+      Elastic Net    175.88        133.79      135.77               Linear Regression, Ridge Regression, Lasso Regression and
+      Regression                                                    Elastic Net. The study showed that sentiment scores
+                                                                    associated with different news articles have different level of
+                                                                    impacts on the movement of index and it is not required to use
+   From Table 1 and Table 3 it is quite evident that lagged
+                                                                    more sophisticated ML based models to get a good prediction.
+values up to 3 lags are in a better position to predict the NIFTY
+                                                                    The study focused on the impact of 22 different news topics
+on the movement of Nifty 50 and it was found out that news                     Computer Science and Artificial Intelligence, 2018, pp.
+related to markets and politics have significant impact on the                 556–561.
+movement of this index. However, it is important to extract             [11]   X. Wu, H. Chen, J. Wang, L. Troiano, V. Loia, and H.
+                                                                               Fujita, “Adaptive stock trading strategies with deep
+the sentiment scores as accurately as possible. The study
+                                                                               reinforcement learning methods,” Inf Sci (N Y), vol. 538, pp.
+showed that Ridge Regression performed in a much better way
+                                                                               142–158, 2020.
+with sentiment scores extracted using DistilBERT. However,              [12]   W. Khan, M. A. Ghazanfar, M. A. Azam, A. Karami, K. H.
+it would be wrong to generalize the findings for any other                     Alyoubi, and A. S. Alfakeeh, “Stock market prediction
+index or stock price. The current study focused only on the                    using machine learning classifiers and social media, news,”
+NIFTY 50 index. More comprehensive analysis can be done                        J Ambient Intell Humaniz Comput, pp. 1–24, 2022.
+by considering multiple indexes and multiple stock prices               [13]   J.-Y. Huang, C.-L. Tung, and W.-Z. Lin, “Using social
+also.                                                                          network sentiment analysis and genetic algorithm to
+                                                                               improve the stock prediction accuracy of the deep learning-
+                     ACKNOWLEDGEMENTS                                          based approach,” International Journal of Computational
+                                                                               Intelligence Systems, vol. 16, no. 1, p. 93, 2023.
+The researchers acknowledge the contributions of Debapratim             [14]   H. Maqsood et al., “A local and global event sentiment
+Gupta, Ishika Sarkar, Aryan Dalal and Chandan Bhattacharya                     based efficient stock exchange forecasting using deep
+in this work by helping the researchers to collect the data                    learning,” Int J Inf Manage, vol. 50, pp. 432–451, 2020.
+based on the codes supplied by the researchers.                         [15]   C. Hutto and E. Gilbert, “Vader: A parsimonious rule-based
+                                                                               model for sentiment analysis of social media text,” in
+                          REFERENCES                                           Proceedings of the international AAAI conference on web
+                                                                               and social media, 2014, pp. 216–225.
+[1]     W. Y. Lee, C. X. Jiang, and D. C. Indro, “Stock market          [16]   A. Vaswani et al., “Attention is all you need,” Adv Neural
+        volatility, excess returns, and the role of investor                   Inf Process Syst, vol. 30, 2017.
+        sentiment,” J Bank Financ, vol. 26, no. 12, pp. 2277–2299,      [17]   J. Devlin, M.-W. Chang, K. Lee, and K. Toutanova, “Bert:
+        2002.                                                                  Pre-training of deep bidirectional transformers for language
+[2]     B. U. Devi, D. Sundar, and P. Alli, “An effective time series          understanding,” arXiv preprint arXiv:1810.04805, 2018.
+        analysis for stock trend prediction using ARIMA model for       [18]   V. Sanh, L. Debut, J. Chaumond, and T. Wolf, “DistilBERT,
+        nifty midcap-50,” International Journal of Data Mining &               a distilled version of BERT: smaller, faster, cheaper and
+        Knowledge Management Process, vol. 3, no. 1, p. 65, 2013.              lighter,” arXiv preprint arXiv:1910.01108, 2019.
+[3]     J. Li, H. Bu, and J. Wu, “Sentiment-aware stock market
+        prediction: A deep learning method,” in 2017 international
+        conference on service systems and service management,
+        IEEE, 2017, pp. 1–6.
+[4]     X. Li, P. Wu, and W. Wang, “Incorporating stock prices and
+        news sentiments for stock market prediction: A case of
+        Hong Kong,” Inf Process Manag, vol. 57, no. 5, p. 102212,
+        2020.
+[5]     M. Makrehchi, S. Shah, and W. Liao, “Stock prediction
+        using event-based sentiment analysis,” in 2013
+        IEEE/WIC/ACM International Joint Conferences on Web
+        Intelligence (WI) and Intelligent Agent Technologies (IAT),
+        IEEE, 2013, pp. 337–342.
+[6]     X. Zhang, Y. Li, S. Wang, B. Fang, and P. S. Yu,
+        “Enhancing stock market prediction with extended coupled
+        hidden Markov model over multi-sourced data,” Knowl Inf
+        Syst, vol. 61, pp. 1071–1090, 2019.
+[7]     J. Sen and S. Mehtab, “Accurate stock price forecasting
+        using robust and optimized deep learning models,” in 2021
+        International Conference on Intelligent Technologies
+        (CONIT), IEEE, 2021, pp. 1–9.
+[8]     Y. Gao, R. Wang, and E. Zhou, “Stock prediction based on
+        optimized LSTM and GRU models,” Sci Program, vol.
+        2021, pp. 1–8, 2021.
+[9]     L. Liu and Q. Chen, “How to compare market efficiency?
+        The Sharpe ratio based on the ARMA-GARCH forecast,”
+        Financial Innovation, vol. 6, no. 1, p. 38, 2020, doi:
+        10.1186/s40854-020-00200-6.
+[10]    P. Oncharoen and P. Vateekul, “Deep learning using risk-
+        reward function for stock market prediction,” in
+        Proceedings of the 2018 2nd International Conference on
+

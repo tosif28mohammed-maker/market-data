@@ -1,0 +1,1798 @@
+Multi Scale Analysis of Nifty 50 Return Characteristics Valuation Dynamics and Market Complexity 1990 to 2024 (arXiv 2509.00697v1, open access paper)
+
+                                                   Multi-Scale Analysis of Nifty 50: Return
+                                                Characteristics, Valuation Dynamics and Market
+                                                            Complexity (1990–2024)
+                                                                     Chandradew Sharma
+                                                Department of Physics, Birla Institute of Technology and Science,
+
+
+
+
+arXiv:2509.00697v1 [q-fin.ST] 31 Aug 2025
+                                             Pilani K K Birla Goa Campus, NH-17 B, Zuarinagar, Goa 403726, India
+                                                                              September 3, 2025
+
+                                                                                     Abstract
+                                                     This study presents a unified, distribution-aware, and complexity-informed frame-
+                                                 work for understanding equity return dynamics in the Indian market, using 34
+                                                 years (1990–2024) of Nifty 50 index data. Addressing a key gap in the literature,
+                                                 we demonstrate that the price-to-earnings (P/E) ratio, as a valuation metric, may
+                                                 probabilistically map return distributions across investment horizons spanning from
+                                                 days to decades.
+                                                     Return profiles exhibit strong asymmetry. One-year returns show a 74% prob-
+                                                 ability of gain, with a modal return of 10.67% and a reward-to-risk ratio exceeding
+                                                 5. Over long horizons, modal CAGRs surpass 13%, while worst-case returns remain
+                                                 negative for up to ten years—defining a historical “trapping period.” This horizon
+                                                 shortens to six years in the post-1999 period, reflecting growing market resilience.
+                                                     Conditional analysis of the P/E ratio reveals regime-dependent outcomes. Low
+                                                 valuations (P/E < 13) historically show zero probability of loss across all horizons,
+                                                 while high valuations (P/E > 27) correspond to unstable returns and extended
+                                                 breakeven periods.
+                                                     To uncover deeper structure, we apply tools from complexity science. Entropy,
+                                                 Hurst exponents, and Lyapunov indicators reveal weak persistence, long memory,
+                                                 and low-dimensional chaos. Information-theoretic metrics—including mutual in-
+                                                 formation and transfer entropy—confirm a directional and predictive influence of
+                                                 valuation on future returns.
+                                                     These findings offer actionable insights for asset allocation, downside risk man-
+                                                 agement, and long-term investment strategy in emerging markets. Our framework
+                                                 bridges valuation, conditional distributions, and nonlinear dynamics in a rigorous
+                                                 and practically relevant manner.
+
+                                               Keywords: Multi-scale analysis, Complexity measures, Mutual information, Transfer
+                                            entropy, Conditional return distribution–based portfolio strategy under valuation regimes.
+
+
+                                            1    Introduction
+                                            Understanding equity market returns remains a central and persistent challenge in fi-
+                                            nancial economics. Traditional models often overlook nonlinear dynamics, valuation-
+
+                                                                                          1
+dependent behavior, and risks unfolding over long horizons, especially in emerging mar-
+kets. This study uniquely addresses these gaps by developing an integrated, high-
+resolution, multi-scale framework that simultaneously incorporates return distributions,
+valuation regimes, and complexity measures, applied to the Indian equity market through
+the Nifty 50 index from 1990 to 2024.
+    Unlike prior works that treat valuation, returns, and complexity in isolation, our ap-
+proach unifies these perspectives by blending insights from econophysics, financial econo-
+metrics, and nonlinear time series analysis [7, 8, 9, 10, 11, 12, 13, 14, 15, 16]. This
+integration enables a richer understanding of how valuation extremes, earnings momen-
+tum, and market complexity jointly influence return asymmetry, trapping horizons, and
+investment performance. Such insights hold direct relevance for portfolio managers and
+risk professionals navigating the evolving dynamics of emerging equity markets.
+    Building on this interdisciplinary foundation, the nonlinear, multifractal, and chaotic
+methods applied here are closely aligned with analytical techniques in fluid mechanics
+and complex dynamical systems, underscoring the interdisciplinary nature of market be-
+havior and the applicability of tools from turbulence and nonlinear dynamics to financial
+markets.
+    Leveraging these advanced analytical tools, we focus on the post-reform period (1999–
+2024), we empirically analyze the Nifty 50 index and its price-to-earnings (P/E) ratio
+(Figure 1), illustrating how valuation spikes have preceded major downturns such as
+the Dot-Com bust, the 2008 financial crisis, and the COVID-19 pandemic drawdown.
+The exceptional valuation surge in 2020–2021—driven primarily by liquidity and capital
+inflows despite subdued earnings—further highlights the nonlinear and regime-dependent
+nature of modern markets.
+    To complement valuation analysis, we introduce a novel daily proxy for earnings per
+share (EPS) defined as:
+                                                Pt
+                                      EPSt =         ,
+                                              (P/E)t
+and examine its trailing one-year growth. The resulting EPS growth distribution (Fig-
+ure 2) is notably skewed and heavy-tailed, reflecting burst-like earnings momentum during
+market recoveries and underscoring the inadequacy of Gaussian assumptions [3, 4, 5, 6].
+    While valuation extremes provide valuable signals, they alone do not fully explain
+market drawdowns or recoveries. Instead, it is the combined behavior of valuation and
+earnings momentum that better accounts for market resilience or vulnerability. For ex-
+ample, the high post-COVID P/E ratios were supported by strong earnings rebounds,
+enabling sustained bullish phases despite macroeconomic uncertainty (Figure 3).
+    Next, we characterize return distributions across multiple horizons, from daily to over
+a decade. One-day returns (1990–2024) exhibit mild positive skewness, a reward-risk ratio
+of 1.26, and 56% positive days (Figure 4). By contrast, one-year returns show broader
+asymmetry, with a 74% probability of gains, a mode of 10.67%, and a reward-risk ratio
+exceeding 5.0 (Figure 5), emphasizing the benefits of long-term investment patience.
+    Extending this to horizons up to twelve years (Figure 6), we identify a “trapping
+horizon” of roughly ten years during which worst-case returns remain negative, delaying
+compounding benefits. Multi-year compound annual growth rate (CAGR) summaries
+(Table 1) quantify this phenomenon, with modal CAGRs exceeding 10% and worst-case
+scenarios turning positive only after ten years. Comparing the full period with the post-
+1999 sub-period reveals a shortened trapping horizon of six years and faster recovery
+cycles, suggesting increased market maturity and resilience.
+
+                                            2
+    We then investigate the complexity underlying market dynamics using entropy, chaos,
+and fractal measures (Section 2.8). Results reveal multifractality, weak persistence, and
+low-dimensional chaos, highlighting nonlinear structures beyond classical models.
+    To capture valuation dynamics more deeply, we estimate empirical daily P/E ra-
+tio distributions (1999–2024) via Freedman–Diaconis binning (Figure 9). The sharply
+peaked distribution centers at 21.02, with well-defined ±1σ and ±2σ bands that serve as
+practical guides for regime-aware portfolio decisions. Monthly P/E distributions (Sub-
+section 3.2) reveal seasonal asymmetries and multimodalities linked to macro-financial
+cycles (Figure 10).
+    Building upon this distributional analysis, we further investigate the underlying com-
+plexity and nonlinear characteristics of the P/E ratio using a suite of entropy mea-
+sures—including Shannon, Tsallis, Sample, and Permutation entropy—demonstrating a
+mixture of structure and randomness in valuation signals (Table 3). Generalized Hurst
+exponents (Section 3.3.2, Table 4) confirm scale-dependent persistence and multifractal-
+ity, while a five-dimensional Lyapunov spectrum (Subsection 3.3.3) reveals chaotic yet
+low-dimensional dynamics with a Kolmogorov–Sinai entropy rate of approximately 0.41
+and attractor dimension near 4.07 (Table 5).
+    Extending beyond intrinsic valuation properties, we analyze the information-theoretic
+analysis of valuation and returns (Section 3.3.4) uncovers persistent nonlinear dependence
+across multiple lags. Normalized Mutual Information (NMI) remains elevated above
+0.4 for up to 15 lags and stabilizes near 0.28 by lag 50 (Figure 11), motivating causal
+investigations.
+    Following this evidence, we apply Mutual Information and Transfer Entropy (Subsec-
+tion 4.1), we confirm a modest but significant directional influence from P/E ratios to
+future returns, surpassing symmetric association measures [71, 72, 73, 74, 75].
+    Finally, conditional return distributions across valuation bands (Subsection 4.2) reveal
+regime-dependent asymmetries in return probabilities over horizons from one to seven
+years [76, 77, 78, 79, 80]. Reward-Risk Ratio (RRR) analysis highlights a transition
+from near “no risk” regimes at low valuations to significantly adverse regimes at high
+valuations.
+    Synthesizing these insights, we propose a valuation-conditioned, distribution-based
+framework for portfolio construction and risk management that aligns allocation with
+prevailing valuation conditions, return asymmetries, and long-horizon dynamics (Sec-
+tions 4.2.1 and 4.2.3). This approach offers a rigorous, complexity-aware alternative to
+traditional mean-variance models, with practical implications for asset allocators and risk
+managers in emerging markets like India.
+    The structure of the paper is as follows: Section 2 provides a comprehensive empirical
+analysis of Nifty 50 returns, valuation regimes, and earnings momentum, establishing the
+foundational basis for the study’s subsequent analyses. Section 3 details the nonlinear
+complexity analysis of the P/E ratio, including entropy measures, fractal properties, and
+information-theoretic dependencies with returns. Section 4 presents an analysis of condi-
+tional return distributions across valuation regimes, highlighting the valuation-dependent
+asymmetries and associated reward-risk dynamics. Section 5 presents a unified empirical
+and dynamical analysis of valuation regimes, return asymmetries, and market complexity
+in the Nifty 50 index from 1990 to 2024. Finally, Section 6 concludes by summarizing
+the key contributions and outlining directions for future research.
+    In summary, this manuscript introduces a novel, unified framework that combines
+return distributions, nonlinear complexity, and valuation signals. Our findings provide
+
+
+                                             3
+both theoretical insights and actionable guidance for long-horizon investors navigating
+the intricate behavior of the Indian equity market.
+
+
+2    Understanding Historical and Prospective Returns
+     in the Nifty 50 Index
+
+
+
+
+           Figure 1: Nifty 50 index closing price and P/E ratio (1999–2024).
+
+Forecasting equity returns across investment horizons—from days to decades—remains
+a central and challenging problem in financial economics. While valuation metrics such
+as the price-to-earnings (P/E) ratio are widely employed, their predictive power is often
+questioned, particularly at short horizons. Moreover, the presence of structural regime
+shifts, behavioral biases, and policy interventions complicates their long-term reliability.
+This study addresses a critical gap by examining whether a single valuation metric,
+embedded within a probabilistic and multi-scale framework, can meaningfully capture
+the distribution of future returns and the complexity of underlying earnings dynamics.
+    To explore this question empirically, we focus on the Nifty 50 index, a key benchmark
+representing the Indian equity market, and its associated exchange-traded funds (ETFs).
+Understanding returns in this context requires a detailed examination of the historical
+interplay between market valuations and fundamental economic variables. Accordingly,
+we analyze daily closing prices of the Nifty 50, sourced from the National Stock Exchange
+of India (NSE) [1], spanning July 3, 1990, through December 31, 2024. Corresponding
+P/E ratio data are available from January 1, 1999, onward. Figure 1 depicts the evo-
+lution of the Nifty 50 index and its P/E ratio over this period. Notably, the P/E ratio
+consistently signals valuation extremes, with pronounced peaks preceding major mar-
+ket downturns such as the Dot-Com bust in 2000, the 2008 Financial Crisis, and the
+COVID-19 pandemic induced shock in early 2020.
+    However, the post-COVID period represents a marked departure from these histori-
+cal patterns. Despite a sharp contraction in GDP growth, subdued corporate earnings,
+
+
+                                             4
+and heightened macroeconomic uncertainty, the Nifty 50’s P/E ratio surged to unprece-
+dented levels between mid-2020 and 2021, reflecting a valuation expansion that appeared
+decoupled from underlying earnings fundamentals.
+    This seemingly paradoxical behavior can be attributed to a confluence of domestic
+and global factors. In response to the pandemic-induced economic slowdown, the Re-
+serve Bank of India implemented aggressive monetary easing, including a 75 basis point
+reduction in the repo rate, a cut in the cash reserve ratio, and substantial liquidity in-
+jections via open market operations and the Standing Deposit Facility. Simultaneously,
+fiscal stimulus measures bolstered aggregate demand [2]. Concurrently, strong foreign
+institutional investor (FII) inflows, attracted by India’s relative macroeconomic resilience
+and a global search for yield, fueled a sharp equity rally. Consequently, asset prices rose
+rapidly despite lagging corporate earnings, highlighting the limitations of relying solely
+on the P/E ratio as a forward-looking valuation measure.
+
+2.1    Earnings Proxy and Growth Distribution
+To further investigate this divergence between market valuations and fundamentals, we
+construct a daily proxy for earnings performance of the Nifty 50 index by leveraging the
+relationship between the closing price and the P/E ratio. Specifically, earnings per share
+(EPS) on trading day t is estimated as:
+
+                                                Pt
+                                     EPSt =          ,
+                                              (P/E)t
+
+where Pt denotes the closing price and (P/E)t the corresponding price-to-earnings ratio.
+This transformation yields a high-frequency series of implied EPS values that reflect
+evolving market sentiment and earnings expectations.
+    To capture momentum in corporate profitability, we compute the trailing one-year
+EPS growth rate as the percentage change in EPS relative to its value 252 trading days
+prior:                                                          
+                                                 EPSt − EPSt−252
+            Trailing 1-Year EPS Growth(%) =                         × 100.
+                                                     EPSt−252
+This rolling annual growth metric provides a timely indicator of shifts in earnings dy-
+namics and complements valuation ratios in assessing broader market conditions.
+
+
+
+
+                                              5
+Figure 2: Probability mass function (PMF) of trailing 1-year EPS growth for the Nifty
+50 index (2000–2024).
+
+    Figure 2 presents the empirical PMF of trailing one-year EPS growth from 2000 to
+2024. The distribution exhibits a strong central tendency around 6.55%, but also displays
+significant positive skewness and a pronounced right tail, indicative of fat-tailed behav-
+ior. This asymmetry reflects rare but substantial earnings surges, particularly during the
+post-COVID recovery period, driven by reopening effects, pent-up demand, and acceler-
+ated digital transformation across industries. Some firms recorded EPS growth exceeding
+65%, underscoring the heterogeneous and asymmetric nature of corporate earnings out-
+comes. Such distributional features challenge the common Gaussian assumptions often
+employed in financial modeling and emphasize the necessity of incorporating nonlinear
+and probabilistic frameworks when evaluating earnings risk, valuation, and return poten-
+tial [3, 4, 5, 6].
+
+
+
+
+                                            6
+2.2    Joint Dynamics of Price, Valuation, and Earnings
+
+
+
+
+Figure 3: Nifty 50 index closing price, P/E ratio, and trailing 1-year EPS growth
+(2000–2024).
+
+Figure 3 presents the joint time-series evolution of the Nifty 50 index closing price, P/E
+ratio, and trailing one-year EPS growth from 2000 to 2024, offering critical insights
+into the interaction between valuation levels, earnings momentum, and price dynamics.
+Periods of elevated valuations frequently coincided with either decelerating or accelerating
+earnings growth, shaping the market’s risk-return profile across horizons. For instance,
+the Dot-Com bust and the Global Financial Crisis were preceded by high P/E ratios
+alongside weakening earnings, while the post-COVID rally was marked by historically
+elevated valuations sustained by a sharp rebound in EPS growth. Notably, the divergence
+between prices and earnings during liquidity-driven episodes—such as the 2020–2021
+phase—highlights the role of monetary and fiscal interventions, investor sentiment, and
+global capital flows in amplifying market movements. These joint dynamics underscore
+that while high valuations may signal correction risks, the trajectory and resilience of
+earnings remain central to understanding return distributions and systemic vulnerability
+over multiple time scales.
+
+
+
+
+                                             7
+2.3    One-Day Return Distribution
+
+
+
+
+               Figure 4: PMF of Nifty 50 One-Day Returns (1990–2024).
+
+To develop a more comprehensive understanding of return dynamics in Indian equity
+markets, this study adopts a multi-horizon, distributional approach [7, 8, 9, 10, 11, 12,
+13, 14, 15, 16] grounded in historical Nifty 50 data from January 1, 1990, to December
+31. For robust and adaptive estimation of the PMF structure, we employ the Freed-
+man–Diaconis rule [17, 18, 19, 20] to determine bin widths. This method ensures that
+the binning is sensitive to both sample size and variability, thus preserving important
+distributional features without over-smoothing. By analyzing returns across varying in-
+vestment horizons—from one day to one year—we move beyond static valuation metrics
+to assess the probabilistic nature of returns, the asymmetry of outcomes, and evolving
+reward-risk profiles over time.
+    At the shortest horizon, we examine the empirical distribution of one-day returns,
+which reflect the market’s immediate response to overnight developments, macroeconomic
+news, and intraday trading dynamics. Formally, the i-day return Rt+i is defined as the
+percentage change from the closing price on day t to that on day t + i:
+                                           Pt+i − Pt
+                                   Rt+i =            × 100,
+                                              Pt
+where Pt and Pt+i denote the closing prices on trading days t and t + i, respectively, with
+i ∈ {1, 5, 10, 21, 252} representing investment horizons of one day, one week, two weeks,
+one month, and one year, respectively.
+    To evaluate the asymmetry of return outcomes, we define the expected positive return
+E[R+ ] as the weighted average of all strictly positive returns in the empirical PMF, and
+the expected negative return E[R− ] as the weighted average (in absolute value) of all
+strictly negative returns:                     X
+                                     E[R+ ] =      xj · p j ,                           (1)
+                                            xj >0
+
+
+                                            8
+                                             X
+                                  E[R− ] =           |xj | · pj ,                      (2)
+                                             xj <0
+
+where xj represents return values and pj their empirical probabilities. The ratio of these
+two expectations yields the PMF-based Reward-Risk Ratio [21]:
+
+                                                            E[R+ ]
+                              Reward-Risk Ratio =                  ,                   (3)
+                                                            E[R− ]
+
+providing a probabilistically grounded measure of directional return asymmetry that com-
+plements traditional risk measures based on standard deviation.
+    Figure 4 presents the empirical PMF of one-day Nifty 50 returns. The distribution is
+sharply peaked near zero, with a modal (most probable) return of approximately 0.01%
+occurring with a probability of 6%, reflecting the frequency of minimal daily movements.
+The PMF exhibits a modest positive skew, with 56% of daily returns being positive
+and a reward-risk ratio of approximately 1.26, suggesting a slight upward bias. Most
+of the upside is driven by frequent moderate gains: 44% of returns fall between 0%
+and +1σ, and 53% between 0% and +2σ. Dispersion is captured by standard deviation
+bands, with ±1σ spanning −1.52% to +1.55% (capturing 78% of observations) and
+±2σ covering −3.06% to +3.08% (capturing 95% of returns). Tail events are rare but
+significant, with extremes ranging from -12.98% to +17.74%, often associated with
+global crises or sudden policy shifts.
+    Extending the horizon, Figure 5 illustrates the PMF of one-year forward returns.
+The modal one-year return is 10.67%, occurring with a 7% probability, indicating a
+historical tendency for moderate annual gains. The distribution is broader and more
+positively skewed than its short-term counterpart, with outcomes ranging from a mini-
+mum of -56.84% to a maximum of 311.99%. The ±1σ interval spans from -21.71%
+to +43.04%, covering 75% of returns, while the ±2σ band from -54.08% to +75.41%
+captures 95%. The probability of a positive one-year return is 74%, and the reward-risk
+ratio rises to 5.31, underscoring the long-term bullish bias of Indian equities. Similar to
+the short-term horizon, moderate gains dominate the upside: 49% of returns fall between
+0% and +1σ, increasing to 66% within 0% to +2σ.
+
+
+
+
+                                              9
+2.4    One-Year Return Distribution
+
+
+
+
+               Figure 5: PMF of Nifty 50 One-Year Returns (1990–2024).
+
+
+2.5    Multi-Horizon Return Distributions
+To complement the distributional analysis of one-year returns and provide a broader,
+time-consistent perspective on return dynamics, we extend our investigation across mul-
+tiple investment horizons. Specifically, we evaluate returns of the Nifty 50 index over
+holding periods of 1-day, 1-week, 2-week, 1-month, 3-month, 6-month, 1-year, and an-
+nually from 2 to 12 years, using daily closing price data spanning January 1, 1990, to
+December 31, 2024. This expanded analysis captures the evolving behavior of return dis-
+tributions over time, offering insights into how dispersion, skewness, and modal outcomes
+shift across short-, medium-, and long-term horizons. The full set of empirical PMFs for
+each horizon is presented in the Appendix ( Figure 12 ), enabling a granular view of
+probabilistic return profiles across temporal scales.
+    To synthesize these insights, Figure 6 presents three key statistics across investment
+horizons: the minimum return (representing the worst-case historical outcome), the max-
+imum return (best-case scenario), and the mode (most probable return). These metrics
+collectively reveal a compelling time-dependent structure in return distributions. At short
+horizons—ranging from 1 day to 1 month—returns exhibit limited upside potential and
+heightened downside risk. For example, the one-day minimum return is −12.98%, with a
+mode of just 0.01%, underscoring the equity market’s vulnerability to abrupt shocks and
+volatility clustering. However, as the investment horizon extends, return distributions
+become increasingly dispersed and positively skewed. The maximum return expands
+steadily from 17.74% at the 1-day horizon to nearly 800% over 12 years, while the mode
+turns decisively positive beyond the 3-month horizon and exceeds 273% at the 11-year
+mark. These patterns highlight not only the compounding benefits of long-term investing
+but also the growing asymmetry in return outcomes that favor patient investors.
+
+                                            10
+Figure 6: Summary of Minimum, Maximum, and Mode Returns for Nifty 50 Across
+Investment Horizons (1990–2024).
+
+   Yet, this long-run optimism is tempered by a critical observation: the presence of
+an approximate 10-year worst-case trapping period—the longest historical stretch
+over which investors might have experienced negative or negligible cumulative returns.
+Specifically, the minimum return remains meaningfully negative even at the 9-year horizon
+(−28.13%) and only turns positive beyond the 10-year mark. This prolonged drawdown
+
+
+                                           11
+risk underscores the significance of entry timing and the hazards of investing at valuation
+extremes. Thus, while long-term horizons offer substantial return asymmetry and upside
+potential, they also demand a tolerance for extended periods of under-performance. For
+investors and policymakers alike, these findings reinforce the need to balance growth ex-
+pectations with realistic assessments of drawdown risk and investment horizon discipline.
+
+Table 1: Minimum, Maximum, and Mode CAGR of Nifty 50 Across Multi-Year Holding
+Periods (1990–2024)
+
+   Holding Period Min CAGR (%) Max CAGR (%) Mode CAGR (%)
+       1 Year             -56.84      311.99         10.67
+       2 Year             -21.50       68.36          7.66
+       3 Year             -16.57       64.35         11.24
+       4 Year             -12.19       45.81         12.97
+       5 Year              -5.68       44.93         12.18
+       6 Year              -6.84       35.84         11.83
+       7 Year              -5.36       27.68          9.37
+       8 Year              -4.66       26.63         10.14
+       9 Year              -3.60       25.02          8.50
+       10 Year             -3.03       20.79         13.29
+       11 Year              1.58       21.02         12.72
+       12 Year              1.80       20.09         10.92
+
+
+2.6    Compound Annual Growth Rate (CAGR) Analysis
+While cumulative returns offer a useful measure of realized gains over a given horizon,
+they do not account for the temporal dimension of compounding. To enable consistent
+comparisons across varying investment periods, we next examine the compound annual
+growth rate (CAGR)—a normalized return metric that captures the geometric average
+annual return required to arrive at a given final value. Mathematically, CAGR is defined
+as: Mathematically, CAGR is defined as:
+                                                    1/n    !
+                                           Rabs (%)
+                    CAGR (%) =         1+                 − 1 × 100,
+                                              100
+
+where Rabs is the absolute return over n years.
+    CAGR effectively smooths out the variability of year-to-year returns, offering a clearer
+and more consistent measure of long-term growth potential. Table 1 reports the mini-
+mum, maximum, and most probable (mode) CAGR for Nifty 50 investments over holding
+periods ranging from 1 to 12 years, based on historical data from 1990 to 2024. The evolu-
+tion of the mode CAGR closely aligns with the pattern observed in mode absolute returns
+(Figure 6), revealing a steady upward trend with increasing investment horizon. In the
+short to medium term, CAGRs exhibit greater volatility and downside risk—highlighted
+by a minimum CAGR of −21.5% over a 2-year period. However, as the horizon lengthens,
+return variability diminishes and growth outcomes become more stable. Beyond the 10-
+year mark, even the worst-case CAGR turns positive, while the mode CAGR consistently
+exceeds 10%, underscoring the historical resilience of Indian equities and reinforcing the
+importance of investment duration in mitigating risk and enhancing return predictability.
+
+
+                                            12
+2.7    Post-1999 Market Dynamics
+To further examine how return dynamics have evolved in recent decades, we replicate the
+multi-horizon CAGR analysis using a narrower dataset covering Nifty 50 performance
+from January 1, 1999 to December 31, 2024. The full return distributions are presented
+in Appendix Figure 13, with key summary statistics visualized in Figure 7. Several
+notable differences emerge when comparing this period to the broader 1990–2024 sample.
+
+
+
+
+                                          13
+Figure 7: Nifty 50 Multi-Horizon Return Characteristics (1999–2024): Minimum, Maxi-
+mum, and Mode returns across holding periods.
+
+    For instance, the mode of the 1-year return has declined from 10.67% to 8.58%, re-
+flecting a slight moderation in the most probable short-term outcome for investors. More
+significantly, the historical worst-case “trapping time”—the longest duration during which
+cumulative returns remained negative—has compressed markedly. In the earlier sample,
+a 10-year investment horizon was required to ensure a positive minimum return, whereas
+
+
+                                           14
+in the 1999–2024 window, this threshold drops to just 6 years. This improvement signals
+stronger market recoveries in the wake of major disruptions, such as the Global Finan-
+cial Crisis and the COVID-19 pandemic, bolstered by more proactive and coordinated
+monetary and fiscal responses in the post-reform era.
+
+Table 2: Minimum, Maximum, and Mode CAGR of Nifty 50 Across Multi-Year Holding
+Periods (1999–2024)
+
+   Holding Period Min CAGR (%) Max CAGR (%) Mode CAGR (%)
+       1 Year             -56.84      104.43          8.58
+       2 Year             -21.50       58.89         13.00
+       3 Year             -16.57       58.89         10.98
+       4 Year              -6.35       45.81         12.97
+       5 Year              -2.88       44.93         12.30
+       6 Year              -0.64       35.84         12.59
+       7 Year               3.32       27.68          8.90
+       8 Year               1.32       26.63         10.19
+       9 Year               3.18       24.43          8.32
+       10 Year              4.27       20.79         13.59
+       11 Year              5.23       21.02         12.88
+       12 Year              1.80       20.09         10.75
+
+    CAGR-based metrics further reinforce these observations. As shown in Table 2, long-
+term mode CAGRs continue to exceed 10% in the post-1999 sample, but stabilization
+occurs earlier, with mode CAGRs clustering around 12% from the 4-year to 6-year hori-
+zons. Additionally, the minimum CAGR turns positive by the 7-year mark—three years
+earlier than in the 1990–2024 period—highlighting reduced downside asymmetry and
+accelerated recovery trajectories in more recent market cycles. However, this resilience
+comes with a trade-off: the maximum CAGR values observed in the 1999–2024 dataset
+are generally lower than those from the full historical range, suggesting that while down-
+side risk has moderated, the magnitude of extreme upside has also diminished. Overall,
+the recent era of Indian equity markets exhibits reduced volatility in both directions, sig-
+naling enhanced structural stability but also pointing to the maturing nature of growth
+dynamics.
+    While distributional analysis reveals the likelihood and asymmetry of returns across
+time horizons, it does not fully explain the underlying mechanisms driving these out-
+comes. Return distributions tell us what is likely, but not why certain patterns emerge
+or how market behavior evolves. To uncover the structural forces behind price move-
+ments—particularly the roles of memory, randomness, and sensitivity to initial condi-
+tions—we shift from descriptive statistics to a dynamical systems perspective. This ap-
+proach enables deeper insights into the informational content, persistence, and nonlinear
+dynamics inherent in the Nifty 50 index.
+
+2.8    Analyzing the Complexity of Nifty 50 Returns
+In this context, we complement our empirical return analysis with a study of three widely
+recognized complexity metrics: Shannon Normalized Entropy (SNE), Generalized Hurst
+Exponent (H = H(q = 2)), and the Largest Lyapunov Exponent (LLE). These measures
+
+
+                                            15
+are applied across return horizons from one day to fifteen years time horizons to cap-
+ture the evolving nature of predictability and structural complexity in the Indian equity
+market.
+    Shannon Normalized Entropy (SNE) provides a quantitative measure of randomness
+or disorder in the return time series [22, 23, 24]. A value closer to 1 reflects a state of
+high uncertainty and minimal structure—conditions characteristic of statistical equilib-
+rium—whereas lower values indicate more ordered and potentially predictable behavior.
+For Nifty 50 returns, SNE exhibits a clear upward trajectory across time horizons: start-
+ing at 0.51 for daily returns and increasing steadily to approximately 0.9 for return
+horizons of 14–15 years. This pattern suggests that short-term market dynamics devi-
+ate significantly from equilibrium, influenced by factors such as market microstructure
+effects, frictions, and behavioral biases. Conversely, the near-saturation of SNE at longer
+horizons implies a convergence toward equilibrium. This progressive rise in entropy high-
+lights that as the investment horizon extends, the market approaches a state of maximum
+disorder—consistent with the efficient market hypothesis.
+    The Hurst exponent (H), and by extension the generalized Hurst exponent, serves as
+a critical measure of long-range dependence and scaling behavior in complex systems [25,
+26, 27, 28, 29]. In this framework, values near H = 0.5 correspond to systems at statistical
+equilibrium, exhibiting no memory. Deviations from this value signal broken symmetry
+and emergent collective dynamics: H < 0.5 implies anti-persistence (analogous to mean-
+reverting or dissipative dynamics), while H > 0.5 suggests persistent, trend-reinforcing
+behavior characteristic of systems near criticality.
+    For the Nifty 50, estimated H values predominantly lie within the narrow band of 0.5
+to 0.56 across all time horizons, suggesting weak but robust persistence consistent with
+marginally superdiffusive scaling. At the shortest scale (1-day returns), H ≈ 0.0034, effec-
+tively indistinguishable from uncorrelated noise, reflecting high-frequency microstructure
+effects and short-term randomness. However, as the time horizon increases—a process
+akin to coarse-graining in renormalization group theory—H converges toward 0.5–0.56.
+This stabilization implies the emergence of weak memory effects, potentially rooted in
+macroeconomic cycles, investor herding, or structural characteristics of the market.
+    Notably, a subtle decline in H beyond the 10-year horizon may indicate transitions
+between market regimes or underlying structural shifts in the economy, analogous to
+systems moving away from a critical point. This long-term behavior reflects the dynamic
+scaling nature of financial markets and aligns with the statistical mechanics perspective
+that scaling exponents (such as H) encapsulate deep structural properties of complex
+adaptive systems.
+    To complement this view, we turn to another key nonlinear study—the Largest Lya-
+punov Exponent (LLE)—which captures a different facet of market complexity: sen-
+sitivity to initial conditions and the degree of deterministic chaos. While H reveals
+long-memory and persistence patterns, the LLE quantifies the measure of how rapidly
+initially close trajectories in a system’s phase space move apart exponentially as time
+progresses [39, 40, 41, 42, 43, 44].
+    A positive LLE implies the presence of chaos and suggests that the system has er-
+godic tendencies, as it explores the accessible phase space through divergent trajectories.
+For Nifty 50 returns, the LLE is approximately 0.5 for daily returns, indicating a high
+degree of short-term chaoticity and unpredictability—features typically driven by mi-
+crostructure noise, speculative trading, and behavioral feedback. As the return horizon
+lengthens, the LLE gradually declines, reaching about 0.23 around the 9–10 year mark.
+
+
+                                            16
+This decreasing trend points to a reduction in chaotic dynamics and a potential weaken-
+ing of ergodicity at longer horizons, likely due to temporal averaging and the increasing
+dominance of macroeconomic constraints. Together, the evolving patterns in both H and
+LLE highlight a fundamental shift: while short-term financial dynamics are character-
+ized by strong chaotic and ergodic behavior, the long-term structure becomes increasingly
+regular, governed by slower-moving economic forces and structural limitations.
+
+
+
+
+                   Figure 8: Nifty 50 Return complexity (1999-2024)
+
+
+                                           17
+    To build a more comprehensive view of market complexity across time horizons, we
+jointly examine LLE alongside two complementary metrics: Shannon entropy (SNE) and
+the Hurst exponent (H). Figure 8 illustrates how all three measures evolve with in-
+vestment horizon. At short time scales, returns exhibit moderate entropy (SNE ≈ 0.5),
+near-zero memory (H ≈ 0), and high chaos (LLE ≈ 0.5), highlighting a regime dominated
+by noise and instability. In contrast, long-term returns display high entropy (SNE ≈ 0.9),
+modest persistence (H ≈ 0.5), and lower chaos (LLE ≈ 0.23), suggesting that macroe-
+conomic fundamentals and structural patterns play a greater role over time. Together,
+these findings reveal a clear transition in market behavior from disorderly and reactive in
+the short run to more stable and predictable over longer horizons—reinforcing the need
+for time-scale-aware modeling approaches in financial analysis and strategy design.
+
+
+3     Understanding the Complexity of NIFTY 50 P/E
+      ratio
+Our analysis began with the recognition that elevated P/E ratios alone are insufficient
+to reliably predict drawdowns in Nifty 50 price movements. This motivated a deeper
+investigation into the probabilistic structure of returns across multiple time horizons,
+leading to the study of return distributions through empirical PMFs. We then extended
+the analysis by exploring the inherent complexity of Nifty 50 returns—quantified using
+Shannon Normalized Entropy (SNE), the Hurst exponent (H), and the Largest Lyapunov
+Exponent (LLE)—to better understand how randomness, memory, and sensitivity to
+initial conditions evolve with investment horizon.
+    These findings emphasize that fully understanding Nifty 50 price behavior—especially
+outside liquidity-driven episodes—requires joint analysis of return patterns and the sta-
+tistical and dynamical features of the P/E ratio. While complexity metrics applied to
+returns shed light on randomness, persistence, and chaos, they offer an incomplete picture
+without considering how valuation metrics like the P/E ratio evolve over time. Investi-
+gating the probability mass function and complexity features of the P/E ratio can reveal
+underlying structural patterns, behavioral thresholds, and nonlinear feedback mechanisms
+often missed by static approaches. This dual-layered framework—built upon both return
+dynamics and valuation-based complexity—offers a more integrated and forward-looking
+perspective for interpreting market behavior.
+
+3.1    Probabilistic Structure of the Nifty 50 P/E Ratio
+To operationalize this valuation-centric perspective, we begin by analyzing the probabil-
+ity mass function (PMF) of the Nifty 50 Price-to-Earnings (P/E) ratio. The dataset
+consists of daily observations from January 1, 1999, to December 31, 2024, offering
+a comprehensive view across multiple market cycles.
+    For robust and adaptive estimation of the PMF structure, we employ the Freed-
+man–Diaconis rule [17, 18, 19, 20] to determine bin widths. This method ensures that
+the binning is sensitive to both sample size and variability, thus preserving important
+distributional features without over-smoothing.
+    Figure 9 reveals that the empirical PMF has a well-defined mode at 21.02, with a
+standard deviation of 4.85. These distributional characteristics offer more than descrip-
+tive insight—they provide a statistical basis for defining valuation zones. By linking
+
+
+                                            18
+Figure 9: PMF of the Nifty 50 P/E ratio from January 1, 1999, to December 31, 2024.
+
+P/E ratio levels to their observed probabilities, we establish a data-driven and context-
+sensitive framework for interpreting market valuation. These statistics form the basis for
+probabilistically grounded valuation zones. Specifically:
+
+   • The ±1σ interval (16.18 to 25.87) captures approximately 69.82% of historical
+     P/E observations.
+   • The broader ±2σ interval (11.33 to 30.71) accounts for roughly 96.88% of values.
+   • The cumulative probability for observing P/E below 26 is 86.62%, and below 30.71
+     is 97.17%.
+
+    To aid interpretability, vertical markers are overlaid on the PMF: the mode is indi-
+cated by a solid black line; blue and red dotted lines represent the ±1σ and ±2σ bands,
+respectively; and the highest PMF bar is highlighted in green to emphasize the most
+probable valuation zone.
+    Valuations exceeding 30—such as those during the post-COVID liquidity surge (2020
+– 2021) — lie well beyond the 2σ threshold, occurring in only about 3% of the sample.
+These rare episodes of extreme overvaluation coincided with negative GDP growth and
+are indicative of significant dislocation from fundamental value, driven largely by exoge-
+nous liquidity influxes. Investing during such periods entails heightened downside risk,
+particularly under conditions of mean reversion or tightening monetary policy.
+    From a practical standpoint, these distributional insights inform several actionable
+strategies:
+
+  1. Valuation-Based Entry Timing: Entering equity positions when the P/E is
+     below 26 aligns with historical norms, reducing exposure to elevated valuation
+     risk. Approximately 86% of past trading days fall within this range, suggesting
+     statistically favorable entry points.
+
+                                           19
+  2. Dynamic Rebalancing: When the P/E crosses above the +1σ or +2σ thresholds,
+     a shift toward defensive allocations—such as liquid funds, gold ETFs, or short-
+     duration debt—may be prudent. Conversely, during low P/E regimes within or
+     below the 1σ band, overweighting equities becomes risk-reward optimal.
+
+  3. Probabilistic Asset Allocation:
+
+        • P/E < 16: Aggressive equity positioning
+        • 16 ≤ P/E < 26: Balanced allocation
+        • 26 ≤ P/E < 30: Cautionary exposure
+        • P/E ≥ 30: Defensive stance; consider hedging
+
+  4. Valuation-Aware SIP Optimization: Systematic Investment Plans (SIPs) can
+     be enhanced by dynamically adjusting equity allocations based on current P/E
+     relative to the PMF, increasing contributions during undervaluation phases and
+     tapering during speculative extremes.
+
+    Overall, the empirical PMF of the Nifty 50 P/E ratio offers a robust, data-driven
+foundation for valuation-aware decision-making. Unlike fixed historical averages or static
+thresholds, this probabilistic framework contextualizes current market valuations within
+their long-term distribution. It enables informed navigation of valuation regimes, liquid-
+ity distortions, and speculative excesses—ultimately supporting disciplined and adaptive
+portfolio strategies. Incorporating such probabilistic tools into dynamic asset alloca-
+tion models, market-timing overlays, and risk-sensitive frameworks can signifi-
+cantly improve investor outcomes and help mitigate behavioral biases.
+
+3.2    Monthly Probability Structure of Nifty 50 P/E Ratio
+To deepen our understanding of valuation behavior across different temporal scales, we
+extend our analysis from daily to monthly data. Using daily Nifty 50 P/E ratio values
+from January 1, 1999, to December 31, 2024, we assign each observation to its correspond-
+ing calendar month and compute discrete, month-wise empirical PMFs. The resulting
+monthly PMFs reveal several key insights into valuation dynamics:
+    First, the majority of months display a peak concentration around P/E values of
+20–23, indicating a historically stable valuation zone. However, notable deviations oc-
+cur during the 2020–2021 period, where P/E ratios frequently exceed 30 across multiple
+months—including May, July, October, and December—despite concurrent GDP con-
+traction. These anomalies reflect a liquidity-driven post-COVID rally, decoupled from
+macroeconomic fundamentals.
+    Further analysis uncovers seasonal features: months such as March, June, and October
+exhibit broader P/E distributions with multi-modal structures, hinting at heightened
+valuation uncertainty. These patterns may coincide with recurring events such as fiscal
+closings, earnings releases, or global financial developments. Conversely, months like
+February and April show pronounced tail behavior, indicating occasional but significant
+low or high valuation extremes.
+    This month-wise probabilistic mapping offers several actionable insights for investment
+strategies:
+
+
+
+                                            20
+                    Figure 10: Monthly PMF of Nifty 50 P/E Ratio
+
+
+   • Tactical Rebalancing: Monitoring the position of the current P/E ratio within its
+     historical monthly PMF enables timely risk management. For instance, when P/E
+     exceeds the 90th percentile for a specific month, shifting toward defensive assets
+     becomes statistically justified.
+
+   • Risk Mitigation: Favoring equity allocations during months when current P/E
+     levels fall within or below the historical modal zone can improve expected return
+     outcomes by aligning with favorable valuation regimes.
+
+   • Multi-Asset Positioning: Persistently elevated valuations—especially beyond 2σ
+     thresholds—may warrant temporary allocation to safer instruments such as liquid
+     funds, gold ETFs, or short-duration bonds.
+
+    Importantly, the observed monthly patterns emphasize the complexity of market valu-
+ation behavior. The temporal evolution of P/E ratios is not linear; sudden jumps, regime
+shifts, and long stretches of elevated or suppressed valuations are evident. Months like
+March and October often show chaotic switching between valuation regimes, consistent
+with the behavior of complex adaptive systems influenced by feedback loops, investor
+sentiment, and macroeconomic shocks.
+    Although a general mean-reverting tendency exists in the long-term distribution of
+the P/E ratio, we also observe extended periods of deviation from historical norms—such
+as the prolonged overvaluation from 2020 to late 2021. This combination of short-term
+chaos and intermediate-term trends supports a regime-switching interpretation of market
+behavior.
+    Overall, the monthly PMF analysis of the Nifty 50 P/E ratio provides a probabilistic,
+seasonally aware framework for valuation assessment. By recognizing recurring structural
+
+                                           21
+features and their deviations, investors can make more informed, data-driven decisions
+regarding entry timing, risk exposure, and allocation adjustments.
+
+3.3     Nonlinearity and Complexity of Nifty 50 P/E Ratio
+Having established the probabilistic distribution and temporal patterns of the Nifty 50
+P/E ratio across daily and monthly scales, we now turn to a more fundamental question:
+To what extent does the P/E ratio exhibit underlying nonlinearity, memory, and chaotic
+structure? Given the nonlinearities already observed in the PMFs—including multimodal
+behavior, seasonal asymmetries, and regime shifts—this section systematically evaluates
+the complexity of the P/E time series using tools from information theory, fractal analysis,
+and dynamical systems theory.
+
+3.3.1   Entropy Measures: Probing the Nature of Complexity
+To initiate a rigorous exploration of the complexity inherent in the Nifty 50 P/E ratio
+time series, we begin with entropy-based measures, which quantify the amount of disorder,
+unpredictability, and information content in a system. However, complexity in financial
+time series is multifaceted—arising from nonlinear dependencies, multiscale structures,
+stochastic fluctuations, and potential deterministic chaos. No single entropy measure can
+fully capture all these characteristics.
+    To address this, we employ a diverse set of entropy metrics, each designed to highlight
+different dimensions of complexity:
+
+   • Shannon Entropy provides a baseline estimate of average information content,
+     assuming probabilistic independence and stationarity [22, 23, 24].
+
+   • Tsallis Entropy generalizes Shannon entropy by incorporating non-extensivity,
+     making it sensitive to long-range interactions, heavy tails, and deviations from
+     equilibrium—common features in financial data [45, 46, 47].
+
+   • Sample Entropy assesses the regularity and predictability of fluctuations, partic-
+     ularly useful for identifying short-term deterministic structure in noisy signals [48,
+     49, 50, 51, 52, 53, 54].
+
+   • Permutation Entropy captures the temporal ordering of values, enabling detec-
+     tion of dynamical complexity and distinguishing between stochastic and chaotic
+     behaviors [55, 56, 57, 58].
+
+    By combining these complementary entropy measures, we aim to construct a more
+holistic and robust picture of the informational and dynamical complexity embedded
+in the P/E ratio time series. The computed results are presented in Table 3, providing
+multi-angle evidence on the stochastic and potentially deterministic nature of the system.
+    The computed entropy values offer a multi-dimensional view of the complexity em-
+bedded in the Nifty 50 P/E ratio time series. Each entropy metric captures different
+facets of randomness, structure, and dynamical behavior.
+    The normalized Shannon entropy is 0.86, indicating high—but not maximal—uncertainty
+in the P/E series. This suggests substantial variability in the data, yet also implies some
+degree of structure or predictability preventing the entropy from reaching 1.0.
+
+
+                                            22
+                   Table 3: Entropy Measures of Nifty 50 P/E Ratio
+
+               Library    Entropy Type                 Normalized Value
+               SciPy      Shannon Entropy              0.86
+               Manual     Tsallis Entropy (q = 0.1)    0.92
+               Manual     Tsallis Entropy (q = 2)      0.98
+               nolds      Sample Entropy               0.10
+               antropy    Permutation Entropy          0.94
+
+
+    To refine this picture, we consider the Tsallis entropy, which allows sensitivity to
+the statistical weight of rare versus frequent events through the entropic index q. For
+q = 0.1, the entropy value of 0.92 emphasizes the influence of rare events, while for
+q = 2, the higher value of 0.98 highlights the dominance of frequent structures. This
+divergence across q values reflects the coexistence of persistent valuation regimes and
+sporadic, large deviations—characteristics typical of complex financial systems with fat-
+tailed distributions and multiscale dynamics.
+    Sample entropy, with a notably low value of 0.10, indicates that the P/E series ex-
+hibits significant temporal regularity. Unlike Shannon or Tsallis entropy, which operate
+primarily on distributional characteristics, sample entropy directly assesses the recurrence
+of patterns over time. The low value here points to underlying deterministic or structured
+dynamics, rather than pure randomness.
+    Permutation entropy, computed as 0.94, adds further insight into the temporal struc-
+ture by measuring the complexity of ordinal patterns. The high value suggests a rich,
+possibly chaotic ordering in the time series evolution—consistent with nonlinear dynam-
+ical behavior observed in complex systems.
+    Taken together, these results reveal that the Nifty 50 P/E ratio is neither entirely
+random nor fully deterministic. Instead, it exhibits a nuanced mix of high variability,
+long-range dependencies, short-term regularities, and complex temporal patterns. This
+validates the use of diverse entropy measures as essential tools for uncovering the layered
+complexity of financial time series.
+    While entropy measures are powerful tools for quantifying complexity, they primarily
+capture a static view of the information content and short-term unpredictability in a
+time series. They do not explicitly characterize how fluctuations evolve across different
+time scales or how memory effects vary depending on the magnitude of fluctuations. In
+financial systems, where small and large deviations may exhibit fundamentally different
+dynamics, such scale-dependent behavior is critical to understanding systemic complexity.
+    To investigate these aspects, we turn to the Generalized Hurst Exponent H(q),
+which extends the classical Hurst analysis to capture multiscaling behavior and fluctu-
+ation heterogeneity. Specifically, by analyzing H(q) for different values of the moment
+order q, we can assess whether the P/E ratio dynamics follow a simple scaling law or
+exhibit multifractality—indicative of a complex structure where persistence and memory
+vary with the intensity of fluctuations.
+
+3.3.2   Multifractal Behavior via Generalized Hurst Exponents
+To probe the scaling properties and memory characteristics of the P/E ratio, we compute
+the Generalized Hurst Exponent H(q) for q = 1 to 5. A decreasing H(q) with increasing
+
+
+                                            23
+q signals multifractality—heterogeneous scaling behavior across fluctuation magnitudes.
+This approach allows us to quantify how the persistence or anti-persistence of the time
+series depends on the size of variations, thus offering a deeper, more refined view of
+temporal dependencies beyond what entropy measures alone can reveal.
+
+             Table 4: Generalized Hurst Exponents for Nifty 50 P/E Ratio
+
+                       Order q    Generalized Hurst Exponent H(q)
+                         1                     0.5573
+                         2                     0.5351
+                         3                     0.4899
+                         4                     0.4300
+                         5                     0.3768
+
+    The monotonic decline of H(q), shown in Table 4, confirms multifractality. Specifi-
+cally:
+   • H(1) = 0.56 suggests persistent behavior in small fluctuations,
+   • H(2) = 0.53 indicates modest long-range dependence,
+   • H(3–5) < 0.5 implies anti-persistent or mean-reverting behavior in larger fluctua-
+     tions.
+    This multifractal nature suggests that volatility and memory in the P/E ratio are
+scale-dependent—likely driven by heterogeneous investor reactions, policy shocks, and
+liquidity cycles [25, 26, 27, 28, 30, 31, 32, 33, 34, 35, 36, 37, 38].
+    While the multifractal analysis provides valuable insights into the scale-dependent
+behavior and memory effects in the P/E ratio time series, it does not fully capture
+the deterministic structure or complexity of the underlying dynamics. In particular,
+multifractality alone cannot distinguish whether the system is driven purely by stochastic
+processes or exhibits deterministic chaos.
+    To address this, we investigate the system’s sensitivity to initial conditions and explore
+its underlying nonlinear dynamics through the Lyapunov spectrum. Lyapunov expo-
+nents measure the average exponential rate at which nearby trajectories in phase space
+diverge or converge, providing a direct and quantitative indicator of chaotic dynamics.
+
+3.3.3   Lyapunov Spectrum: Evidence of Chaos
+We further explore the nonlinear dynamical structure of the P/E ratio by computing the
+full Lyapunov spectrum using a 5-dimensional embedding. The results are summarized in
+Table 5. The presence of two positive Lyapunov exponents confirms the existence of low-
+dimensional chaos, indicating the system’s sensitivity to initial conditions and complex
+underlying dynamics.
+    Pesin’s Theorem provides a direct link between deterministic chaos and entropy in
+smooth dynamical systems. Specifically, it states that for a dynamical system with
+an absolutely continuous invariant measure and a Lyapunov spectrum {λi }, the Kol-
+mogorov–Sinai (KS) entropy hKS is equal to the sum of the positive Lyapunov expo-
+nents [59, 60]:                             X
+                                     hKS =      λi .
+                                               λi >0
+
+
+                                             24
+This identity holds under the assumption that the system is ergodic and differentiable
+almost everywhere. In chaotic systems, hKS quantifies the average rate of information
+loss and thus characterizes the level of unpredictability.
+    In the case of the Nifty 50 P/E ratio, the computed Lyapunov spectrum (Table 5)
+yields two positive exponents:
+
+                                     λ1 = 0.30,        λ2 = 0.11.
+
+Applying Pesin’s formula gives an approximate KS entropy of:
+
+                                     hKS ≈ λ1 + λ2 = 0.41.
+
+    This positive hKS value confirms the presence of low-dimensional chaos in the P/E
+ratio time series. It implies that the system generates approximately 0.41 nats (nat-
+ural units of information) per time step, reflecting a moderate but persistent level of
+dynamical complexity and irreversibility. The nonzero entropy rate highlights the limits
+of precise predictability and supports the use of nonlinear and entropy-aware frameworks
+in modeling valuation dynamics and return structures.
+
+                  Table 5: Lyapunov Spectrum of Nifty 50 P/E Ratio
+
+                             Lyapunov Exponent Value
+                                    λ1          0.30
+                                    λ2          0.11
+                                    λ3         -0.08
+                                    λ4         -0.28
+                                    λ5         -0.74
+
+    Additionally, the Kaplan–Yorke (or Lyapunov) dimension, DKY , provides an estimate
+of the attractor’s fractal dimension based on the Lyapunov spectrum. It is defined as [61,
+62, 63, 64, 65]:
+                                               Pj
+                                                     λi
+                                   DKY = j + i=1 ,
+                                                |λj+1 |
+where j is the largest integer such that
+                              j                          j+1
+                              X                          X
+                                     λi ≥ 0 and                 λi < 0.
+                               i=1                        i=1
+
+   Using the Lyapunov exponents from Table 5:
+
+           λ1 = 0.30,    λ2 = 0.11,     λ3 = −0.08,         λ4 = −0.28,    λ5 = −0.74,
+
+we compute the partial sums:
+
+            S1 = 0.30,    S2 = 0.41,      S3 = 0.33,        S4 = 0.05,    S5 = −0.69.
+
+   Since S4 ≥ 0 but S5 < 0, we set j = 4, yielding:
+                                                  0.05
+                                 DKY = 4 +             ≈ 4.07.
+                                                  0.74
+                                                  25
+    This result indicates a low-dimensional chaotic attractor with fractal structure, rein-
+forcing the presence of deterministic chaos and multifractal scaling in the Nifty 50 P/E
+ratio dynamics.
+    While the presence of chaos, as evidenced by positive Lyapunov exponents and fractal
+attractors, confirms sensitive dependence on initial conditions, it does not directly tell us
+how the P/E ratio dynamics influence or relate to the actual price movement of the Nifty
+50 index. In other words, chaotic behavior alone does not quantify the degree to which
+past values of the P/E ratio contribute information about future index returns.
+    To bridge this gap, we turn to mutual information—a tool that can capture both
+linear and nonlinear dependencies. In particular, we compute the lagged Normalized
+Mutual Information (NMI) between the P/E ratio and Nifty 50 price movement to
+assess how much predictive information is retained over time.
+
+3.3.4   Normalized Mutual Information: amount of information that the P/E
+        ratio provides about the index’s price changes
+Investors and analysts constantly seek indicators that can help predict stock market
+movements. Among these, the Price-to-Earnings (P/E) ratio of the Nifty 50 index
+is widely followed as a gauge of market valuation and investor sentiment. But how much
+does the P/E ratio actually tell us about the future price movement of the Nifty 50?
+    To answer this, we need a way to measure the amount of information that the P/E
+ratio provides about the index’s price changes. Simply observing correlations or trends
+may not capture the full picture, especially if the relationship is complex or nonlinear.
+    This is where mutual information comes in — a powerful tool from information
+theory that quantifies the degree of dependence between two variables, regardless of the
+nature of their relationship [66, 67, 68, 69, 70].
+    By studying the mutual information between the Nifty 50’s P/E ratio and its price
+movement, we can uncover how much knowing the P/E ratio actually reduces our un-
+certainty about the index’s future direction. This insight helps investors understand the
+true predictive power of the P/E ratio and refine their decision-making strategies.
+    In essence, exploring this relationship moves us beyond intuition and conventional
+metrics, allowing for a deeper, data-driven understanding of market dynamics.
+    To investigate the mutual information between them, we compute the lagged Normal-
+ized Mutual Information (NMI) up to lag 50 (see Figure 11).
+
+
+
+
+        Figure 11: Lagged Normalized Mutual Information of Nifty 50 P/E Ratio
+
+
+                                             26
+    The normalized mutual information (NMI) between the P/E ratio and the Nifty 50
+price movement at lag 1 is 0.795, indicating a strong immediate information flow from
+the P/E ratio to price changes. This information transfer remains significant, with NMI
+values staying above 0.4 for up to 15 lags, reflecting a sustained influence of past P/E
+ratios on future price movements. Even at lag 50, the NMI remains around 0.28, which is
+well above what would be expected by chance, demonstrating a persistent and long-lasting
+dependency between the two variables.
+    Such enduring information flow, combined with the low sample entropy and chaotic
+dynamics observed in the P/E ratio series, suggests that the relationship between the
+P/E ratio of Nifty 50 and it’s price movement is neither memoryless nor purely random.
+Instead, it exhibits a structured, complex dependency that can be leveraged to better
+understand and potentially predict market behavior.
+
+3.3.5    Implications and Modeling Considerations
+The convergence of results across multiple domains—information theory, fractal analysis,
+and chaos theory—strongly establishes the Nifty 50 P/E ratio as a complex, nonlinear
+system with both deterministic and stochastic elements. The system displays:
+
+    • High entropy and informational complexity,
+
+    • Multifractality across scales,
+
+    • Sensitivity to initial conditions (chaos),
+
+    • Long-range memory and regime switching behavior.
+
+   These features challenge traditional linear models and underscore the necessity for
+nonlinear, multifractal, and chaos-informed frameworks for modeling market valuations.
+The presence of structured complexity also suggests potential predictability windows,
+which may be exploited through advanced machine learning, nonlinear filtering, or regime-
+dependent asset allocation strategies.
+   In conclusion, the P/E ratio is not merely a static valuation indicator—it is a dynamic,
+evolving entity governed by complex market forces and behavioral feedback. Properly
+modeling its evolution requires embracing the full toolkit of nonlinear time series analysis.
+
+
+4       Conditional Return Analysis of Nifty 50 Based on
+        P/E Ratio Bands
+While prior sections establish that the Nifty 50 P/E ratio exhibits nonlinear, chaotic, and
+multifractal properties, its utility as a predictor of future market behavior remains an open
+question. This section addresses this issue by examining the informational and causal rela-
+tionships between the P/E ratio and subsequent index returns using information-theoretic
+tools, followed by a conditional probabilistic framework that explores how valuation levels
+influence long-term return outcomes.
+
+
+
+
+                                             27
+4.1    Mutual Information and Transfer Entropy: Nonlinear De-
+       pendence and Causality
+We first evaluate the mutual dependence between the Nifty 50 P/E ratio and next-day
+returns using Mutual Information (MI). The estimated MI value is approximately 0.0405,
+suggesting a weak but non-zero relationship. While this low value implies that the P/E
+ratio contains limited predictive information for short-term price changes, it is consistent
+with the characteristics of financial time series, which are inherently noisy and influenced
+by a multitude of factors including macroeconomic indicators, market sentiment, and
+exogenous shocks.
+    Importantly, the presence of even a modest MI value supports the hypothesis that
+valuation levels may exert some influence on immediate return behavior, albeit insufficient
+for standalone forecasting. This highlights the potential for the P/E ratio to function as
+a weak signal that may become more informative when combined with other fundamental
+or technical indicators in a multivariate or regime-based framework.
+    To further investigate the dynamic relationship between valuation and market be-
+havior, we compute the Transfer Entropy (TE) from the P/E ratio to next-day returns.
+While Mutual Information (MI) effectively quantifies the strength of dependence between
+two variables, it is symmetric in nature and does not account for the direction of infor-
+mation flow. In contrast, TE is an asymmetric measure rooted in information theory
+that captures both linear and nonlinear dependencies while explicitly distinguishing the
+source and target of information transfer [71, 72, 73, 74, 75].
+    This directional property is particularly valuable in financial time series, where un-
+derstanding whether past valuation metrics (such as the P/E ratio) exert a predictive
+influence on future price movements is critical for both theoretical modeling and practi-
+cal forecasting. By applying TE, we aim to determine whether the P/E ratio contains
+actionable forward-looking information that could inform short-term return dynamics,
+beyond what symmetric dependence measures can reveal. For a history length of k = 1,
+the TE from the P/E ratio to returns is estimated to be 0.0306, while the reverse
+TE—from returns to P/E—is markedly lower at 0.0086. This asymmetry indicates a
+stronger influence of valuation on subsequent returns than vice versa, suggesting that
+the P/E ratio serves as a causal precursor, albeit weakly, to short-term price changes.
+The lower TE in the reverse direction implies limited feedback from price movements to
+valuation within such short horizons.
+    Together, MI and TE findings reinforce the notion that the P/E ratio, though not
+a strong short-term predictor, contains subtle nonlinear dependencies that could be ex-
+ploitable under specific market conditions or in combination with other variables.
+
+4.2    Conditional Return Distributions of Nifty 50 Based on it’s
+       P/E ratio Bands
+Motivated by the information-theoretic evidence—specifically, the mutual information
+(MI) and transfer entropy (TE) findings that reveal subtle, nonlinear dependencies be-
+tween the P/E ratio and future returns—we shift our focus from short-term predictability
+to the broader question of how initial valuation levels shape the distribution of long-term
+outcomes. To this end, we construct conditional probability mass functions of Nifty
+50 returns across multiple holding periods (1–7 years), conditioned on discrete P/E ra-
+tio bands [76, 77, 78, 79, 80]. This framework enables us to assess whether valuation-
+
+
+                                            28
+dependent structures emerge more clearly at longer horizons—offering practical insights
+for long-term investors. We limit our analysis to holding periods of up to 7 years because
+beyond this horizon, the probability of negative returns effectively falls to zero, rendering
+further horizons unnecessary for estimating meaningful reward-risk ratios.
+     Hence, the P/E spectrum is discretized into 1-point intervals ranging from 10 to 31
+(e.g., 10–11, 11–12, ..., 30–31), with each bin represented by its midpoint (e.g., 10.5, 11.5,
+..., 30.5). For each P/E bin, we compute the PMFs of multi-year returns, resulting in a
+valuation- and time-conditioned return distribution. From these PMFs, we derive three
+summary statistics for each band-duration pair:
+
+   • Probability of Positive Return (PRP)
+
+   • Probability of Negative Return (NRP)
+
+   • Reward-Risk Ratio (RRR): defined as PRP/NRP
+
+    The aggregated results, presented in Appendix Table 6, enable a probabilistic evalua-
+tion of asymmetries in market outcomes across different valuation levels and investment
+horizons. In particular, the Reward-Risk Ratio (RRR) serves as a key metric for assessing
+the balance between upside potential and downside risk, conditioned on initial valuation.
+
+4.2.1   Reward-Risk Profiles Across P/E Regimes
+This analysis uncovers pronounced differences in reward-risk characteristics as the start-
+ing P/E ratio varies. By examining how RRR shifts across valuation zones, we gain
+insight into how market expectations and pricing efficiency evolve across different macro-
+financial contexts.
+
+P/E < 13: No Risk Zone This band is characterized by NRP = 0 across all dura-
+tions, leading to infinite RRR values. Investors entering at these low valuations faced no
+observed downside risk historically and enjoyed consistently positive outcomes.
+    Implication: Extremely favorable for entry; ideal for risk-averse investors seeking high
+confidence in positive long-term returns.
+
+P/E 13–16: Low Risk, Brief Trapping Here, NRP rises modestly to 2–7% for 1-
+year durations but remains low across longer horizons. RRR values are extremely high
+(e.g., 174–2866), with breakeven periods typically under 3 years.
+    Implication: Low-risk zone with some short-term volatility, but long-term outcomes
+are highly favorable.
+
+P/E 16–22: Moderate Risk, 4-Year Trapping Negative returns become more
+common, with NRPs up to ∼30% in the short term. Breakeven periods extend to four
+years, and RRR values begin to moderate.
+   Implication: Moderate-risk regime; investors may experience multi-year drawdowns
+before achieving gains.
+
+
+
+
+                                             29
+P/E 22–27: High Risk, 5-Year Trapping The short-term NRP increases to as
+much as 40%, with breakeven periods averaging five years. While RRRs occasionally
+appear attractive, the elevated risk level and prolonged drawdown potential undermine
+short-term investment cases.
+   Implication: Caution advised. Suitable primarily for investors with high risk tolerance
+and longer horizons.
+
+P/E > 27: Very High Risk, Extended Trapping This range shows persistent
+negative return probabilities even at longer durations. Breakeven periods often exceed
+six years, and RRR values are highly unstable.
+    Implication: High valuation levels carry significant downside risk and long recovery
+times, limiting their appeal for most investment strategies.
+
+4.2.2   Strategic Insights and Practical Applications
+This conditional analysis highlights clear nonlinear and horizon-dependent relationships
+between valuation and return outcomes. From this, several practical takeaways emerge:
+
+  1. Entry Timing: Optimal timing occurs when the P/E ratio is below 13, offering
+     nearly risk-free long-term returns.
+
+  2. Risk Management: Higher P/E levels should prompt defensive positioning, hedg-
+     ing, or reduced exposure to avoid extended drawdowns.
+
+  3. Horizon Adjustment: For P/E > 16, short-term investors face meaningful down-
+     side risk, while long-term investors may still benefit from valuation mean-reversion.
+
+  4. Reward-Risk Optimization: The RRR metric allows investors to weigh expected
+     payoffs against downside probabilities in each valuation regime.
+
+4.2.3   Summary and Broader Implications
+Overall, this analysis underscores a critical insight: the predictive utility of the P/E
+ratio depends strongly on both the temporal horizon and prevailing valuation regime.
+While the ratio offers limited short-term forecasting power—as shown by low MI and TE
+values—it carries considerable weight in shaping multi-year return distributions.
+    In particular, the results demonstrate that:
+
+   • Low valuations (P/E < 13) are consistently associated with high probabilities of
+     positive returns and negligible downside risk.
+
+   • Mid-range valuations (P/E 16–22) carry moderate risk and require a minimum
+     holding period of 3–4 years for favorable outcomes.
+
+   • High valuations (P/E > 27) entail elevated downside risk and require long hori-
+     zons (>6 years) to offset the initial overvaluation.
+
+   These findings not only validate long-held principles of value investing but also provide
+a quantitatively robust, probabilistic framework for tactical asset allocation. The insights
+can be directly integrated into dynamic portfolio strategies that adapt exposure based
+on valuation-driven reward-risk asymmetries.
+
+                                            30
+5     Results and Discussion
+This section presents a comprehensive empirical and dynamical analysis of the Nifty 50
+index (1990–2024), aiming to unify valuation metrics, return distributions, and market
+complexity under a single interpretive framework. Addressing a key gap in the literature,
+we condition multi-horizon return dynamics on valuation regimes, while explicitly in-
+corporating nonlinear dependence and complexity features. This approach departs from
+traditional linear-return modeling by uncovering deeper structural patterns in the behav-
+ior of Indian equity markets.
+
+5.1    Valuation Regimes and Return Asymmetries
+At the heart of this framework is the price-to-earnings (P/E) ratio, a widely used metric
+in valuation analysis. The Nifty 50 P/E ratio has a modal value of 21.02 and a stan-
+dard deviation of 4.85; approximately 69.82% of observations lie within its ±1σ range
+(16.18–25.87), and 96.88% fall within the ±2σ range (11.33–30.71). Notably, valuations
+exceeding 30—accounting for only 3% of observations—were concentrated during the
+liquidity-driven rally of 2020–2021, largely disconnected from earnings or GDP funda-
+mentals.
+    Return distributions are highly asymmetric and exhibit strong positive skew. One-day
+and one-year returns yield reward-to-risk ratios of 1.26 and 5.31, respectively. The modal
+one-year return is 10.67%, with a 74% historical probability of gain. At longer horizons,
+modal returns turn consistently positive beyond three months and exceed 273% at eleven
+years. However, the minimum return remains negative for up to ten years, defining a
+decade-long worst-case trapping period. Modal CAGR exceeds 10% beyond four
+years, while worst-case CAGRs become positive only after ten years.
+
+5.2    Post-Reform Dynamics and Market Resilience
+Segmenting the data post-1999—coinciding with economic liberalization and structural
+reforms—reveals a distinct improvement in market resilience. During this period, the
+worst-case breakeven horizon shortens from ten to six years. Modal one-year returns
+moderate to 8.58%, and minimum CAGRs turn positive by year seven. Modal CAGRs
+stabilize around 12% for four- to six-year holding periods, suggesting stronger mean-
+reversion and faster recovery in the reformed market regime.
+
+5.3    Complexity and Multifractality in Return Dynamics
+To better understand the drivers of these dynamics, we examine market complexity.
+Entropy-based metrics reveal structured randomness in price evolution. Shannon entropy
+rises from 0.51 (1-day) to 0.90 (15-year), indicating an increasing information horizon.
+The Generalized Hurst exponent, ranging from H ≈ 0.50 to 0.56, reflects weak persistence
+and long-memory characteristics. The Largest Lyapunov Exponent declines from 0.50
+to 0.23, indicating reduced chaotic sensitivity at longer horizons.
+    The P/E ratio itself shows multifractal behavior. Its Hurst exponents—H(1) = 0.5573
+and H(2) = 0.5351—point to persistent small-scale fluctuations and long memory, while
+H(3) to H(5) < 0.5 indicate anti-persistence at broader scales. Low sample entropy
+(0.10) suggests short-term regularity. The Lyapunov spectrum, with largest exponent
+
+
+                                           31
+λ1 = 0.30, secondary exponent λ2 = 0.11, KS-entropy of 0.41, and attractor dimension
+near 4.07, confirms low-dimensional chaos embedded in valuation dynamics.
+
+5.4    Information-Theoretic Dependence and Directionality
+We complement the complexity analysis with information-theoretic tools. Normalized
+Mutual Information (NMI) between the P/E ratio and future returns peaks at 0.795
+(lag 1), remains above 0.40 through lag 15, and stabilizes at 0.28 by lag 50, evidencing
+persistent nonlinear dependence across time.
+    To explore causality, we compute Transfer Entropy. The information transferred
+from P/E to returns (0.0306) significantly exceeds the reverse flow (0.0086), suggesting
+a directional—albeit weak—causal influence from valuation to return outcomes. This
+directional flow validates the conceptual foundation for conditioning return distributions
+on valuation regimes.
+
+5.5    Valuation-Banded Return Profiles
+Conditioning return distributions on valuation bands reveals regime-dependent behavior:
+
+   • P/E ¡ 13: No historical instances of negative returns at any horizon.
+
+   • P/E 13–16: Downside risk is minimal (2–7%) with favorable reward-to-risk ratios.
+
+   • P/E 16–22: Downside risk increases (up to 30%), with a four-year breakeven
+     period.
+
+   • P/E 22–27: Risk intensifies (up to 40%) and breakeven extends to five years.
+
+   • P/E ¿ 27: Return instability persists, even at long horizons.
+
+    These findings highlight the nonlinearity and asymmetry inherent in valuation-return
+relationships and demonstrate that tail risks and breakeven dynamics are tightly coupled
+with valuation regimes.
+
+5.6    Strategic Implications and Contribution
+The results position the P/E ratio as a nonlinear, complexity-rich signal conditioning
+return distributions over long horizons. While the framework is not designed for short-
+term return forecasting, it offers valuable insights for long-term portfolio design and
+downside risk control. It provides a data-driven foundation for dynamic asset allocation
+policies that align with valuation regimes and complexity diagnostics.
+    Our contribution lies in integrating conditional return distributions, market complex-
+ity, and information-theoretic dependencies within a unified valuation-aware framework.
+This approach is particularly relevant for practitioners and policymakers operating in
+emerging markets like India, where traditional linear models often fail to capture struc-
+tural nonlinearities, regime shifts, and memory effects in asset returns.
+
+
+
+
+                                           32
+6    Conclusion
+This study develops a unified, distribution-aware, and complexity-informed framework
+for modeling equity return dynamics in the Indian market, using 34 years of data from
+the Nifty 50 index (1990–2024). We address a key gap in the literature by demonstrating
+that a valuation measure—the price-to-earnings (P/E) ratio—may serve as a nonlinear
+conditioning variable that probabilistically maps return distributions across investment
+horizons ranging from days to decades.
+    Our results reveal pronounced asymmetries in return distributions. For example,
+one-year returns show a 74% probability of gain with a modal return of 10.67%, while
+long-horizon CAGRs surpass 13% after a decade. Low valuation regimes (P/E ¡ 13)
+historically correspond to zero probability of loss across all horizons, whereas high val-
+uations (P/E ¿ 27) lead to return instability and extended breakeven periods. These
+empirical patterns, along with persistent and directional information flow from valuation
+to returns, underscore the nonlinear and regime-dependent nature of return dynamics in
+Indian equity markets.
+    These findings also resonate with prior literature on nonlinear valuation effects and
+market complexity in developed markets (e.g., [81, 82, 83]). By integrating entropy,
+Hurst exponents, Lyapunov indicators, and information-theoretic measures, our analysis
+captures long-memory dynamics, weak persistence, and low-dimensional chaos in both
+price and valuation series. Importantly, transfer entropy confirms valuation’s directional
+predictive influence on future returns.
+    Nevertheless, the framework’s short-horizon forecasting ability is limited. Exter-
+nal shocks, policy shifts, and structural breaks—especially prevalent in emerging mar-
+kets—present further challenges. Expanding the scope to include other valuation metrics
+and macroeconomic indicators could improve robustness.
+    Future research may extend this framework to sector-level analysis, incorporate global
+risk factors, or apply it to other emerging markets to assess generalizability. Such ex-
+tensions would broaden the applicability of this approach for long-term asset allocation,
+cycle-aware investing, and risk management.
+
+
+7    Acknowledgment
+The author gratefully acknowledges the institutional support provided by Birla Institute
+of Technology and Sciences, Pilani K. K. Birla Goa Campus, which facilitated access to
+computational infrastructure, and research guidance. The intellectual environment at the
+institute significantly contributed to the development of this work.
+
+
+
+
+                                           33
+A     PMF of Nifty 50
+A.1   PMF of Nifty 50 Absolute Return (1990-2024)
+
+
+
+
+          Figure 12: PMF of Nifty 50 Absolute Return (1990-2024)
+
+
+
+
+                                   34
+A.2     PMF of Nifty 50 Absolute Return (1999-2024)
+
+
+
+
+               Figure 13: PMF of Nifty 50 Absolute Return (1999-2024)
+
+
+A.3     Performance of Conditional Return on Investment in Nifty
+        50 given P/E ratio band
+
+Table 6: Performance of Conditional Return on Investment in Nifty 50 at P/E ratio band
+
+    PE Range      Duration    PRP     NRP      RRR
+    10–11         1 Year      1       0        ∞
+    11–12         1 Year      1       0        ∞
+    12–13         1 Year      1       0        ∞
+                                                          Continued on next page
+
+                                          35
+Table 6 (continued)
+PE          Duration   PRP     NRP     RRR
+13–14       1 Year     0.98    0.02    2866.7
+13–14       2 Year     1       0       ∞
+14–15       1 Year     0.93    0.07    174.4
+14–15       2 Year     0.99    0.01    564
+14–15       3 Year     1       0       ∞
+15–16       1 Year     0.66    0.33    13.83
+15–16       2 Year     0.89    0.11    44.95
+15–16       3 Year     1       0       ∞
+16–17       1 Year     0.83    0.17    31.51
+16–17       2 Year     0.94    0.06    62.84
+16–17       3 Year     0.98    0.02    1356.93
+16–17       4 Year     0.97    0.03    448.79
+16–17       5 Year     1       0       ∞
+17–18       1 Year     0.88    0.12    21.19
+17–18       2 Year     0.88    0.12    24.84
+17–18       3 Year     0.89    0.11    73.63
+17–18       4 Year     0.95    0.05    184.12
+17–18       5 Year     1       0       ∞
+18–19       1 Year     0.83    0.17    7.83
+18–19       2 Year     0.89    0.11    18.24
+18–19       3 Year     0.93    0.07    59.95
+18–19       4 Year     0.96    0.04    238.19
+18–19       5 Year     1       0       ∞
+19–20       1 Year     0.76    0.24    4.01
+19–20       2 Year     0.77    0.23    5.58
+19–20       3 Year     0.93    0.07    25.66
+19–20       4 Year     0.97    0.03    224.97
+19–20       5 Year     1       0       ∞
+20–21       1 Year     0.72    0.28    4.07
+20–21       2 Year     0.78    0.22    4.45
+20–21       3 Year     0.9     0.1     17.4
+20–21       4 Year     0.97    0.03    198.36
+20–21       5 Year     1       0       ∞
+21–22       1 Year     0.68    0.32    3.46
+21–22       2 Year     0.71    0.29    3.85
+21–22       3 Year     0.87    0.13    9.59
+21–22       4 Year     0.95    0.05    305.43
+21–22       5 Year     1       0       ∞
+22–23       1 Year     0.7     0.3     2.14
+22–23       2 Year     0.59    0.41    3.22
+22–23       3 Year     0.91    0.09    12.27
+22–23       4 Year     0.97    0.03    466.06
+22–23       5 Year     0.997   0.003   11826.16
+22–23       6 Year     1       0       ∞
+                                                  Continued on next page
+
+
+                                  36
+Table 6 (continued)
+PE           Duration    PRP    NRP      RRR
+23–24        1 Year      0.65   0.35     1.47
+23–24        2 Year      0.72   0.28     4.41
+23–24        3 Year      0.8    0.2      6.18
+23–24        4 Year      0.98   0.02     605.93
+23–24        5 Year      0.96   0.04     298.84
+23–24        6 Year      1      0        ∞
+24–25        1 Year      0.64   0.36     0.91
+24–25        2 Year      0.58   0.42     2.23
+24–25        3 Year      0.86   0.14     6.49
+24–25        4 Year      0.86   0.14     32.26
+24–25        5 Year      1      0        ∞
+25–26        1 Year      0.66   0.34     0.9
+25–26        2 Year      0.61   0.39     2.25
+25–26        3 Year      0.78   0.22     9.4
+25–26        4 Year      0.89   0.11     30.64
+25–26        5 Year      0.97   0.03     3014.76
+25–26        6 Year      1      0        ∞
+26–27        1 Year      0.83   0.17     2.08
+26–27        2 Year      0.75   0.25     4.84
+26–27        3 Year      0.91   0.09     13.67
+26–27        4 Year      0.96   0.04     99.19
+26–27        5 Year      0.98   0.02     2679.5
+26–27        6 Year      1      0        ∞
+27–28        1 Year      0.56   0.44     1.27
+27–28        2 Year      0.76   0.24     5.93
+27–28        3 Year      0.86   0.14     12.61
+27–28        4 Year      0.92   0.08     46.05
+27–28        5 Year      0.92   0.08     492.15
+27–28        6 Year      0.91   0.09     621.72
+27–28        7 Year      1      0        ∞
+28–29        1 Year      0.48   0.52     0.93
+28–29        2 Year      0.83   0.17     19.7
+28–29        3 Year      0.95   0.05     50.33
+28–29        4 Year      0.96   0.04     122.98
+28–29        4 Year      0.96   0.04     122.98
+28–29        5 Year      0.96   0.04     424.39
+28–29        6 Year      0.92   0.08     380.23
+28–29        7 Year      1      0        ∞
+Note: PRP = Positive Return Probability, NRP = Negative Return Probability,
+RRR = Reward-Risk Ratio. ∞ denotes cases where NRP = 0.
+
+
+
+
+                                    37
+References
+ [1] National Stock Exchange of India, “Historical Market Data,” https://www.
+     nseindia.com/
+
+ [2] Reserve Bank of India, “Monetary Policy Statement — May 2020,” May 22,
+     2020. https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=
+     49818.
+
+ [3] Singh, A., and Kumar, N. (2023). ”Earnings Per Share Volatility and Market Effi-
+     ciency: Evidence from Nifty 50 Firms.” Indian Journal of Financial Studies, 8(2),
+     78–95.
+
+ [4] Joshi, R., and Verma, P. (2023). ”Empirical Analysis of EPS Growth Patterns in
+     Emerging Markets: The Case of India.” Emerging Markets Review, 54, 101100.
+
+ [5] A. Joshi and M. Kulkarni, “Distributional Properties of EPS and Its Implications
+     for Equity Risk Modeling in Indian Banks,” Journal of Financial Studies, vol. 15,
+     no. 2, pp. 101–125, 2023.
+
+ [6] Patel, S., and Reddy, K. (2024). ”Analyzing the Statistical Properties of Earnings
+     Per Share in Indian Stock Markets.” Journal of Accounting and Finance Research,
+     12(1), 34–50
+
+ [7] Mandelbrot, B. (1963). The variation of certain speculative prices. The Journal of
+     Business, 36(4), 394–419. doi:10.1086/294632.
+
+ [8] E. F. Fama, “The behavior of stock-market prices,” The Journal of Business, vol. 38,
+     no. 1, pp. 34–105, 1965. doi: 10.1086/294743.
+
+ [9] Liu, Y., Gopikrishnan, P., Cizeau, P., Meyer, M., Peng, C.-K., and Stanley, H. E.
+     (1999). Statistical properties of the volatility of price fluctuations. Physical Review
+     E, 60(2), 1390–1400. doi:10.1103/PhysRevE.60.1390.
+
+[10] Banerjee, A., and Mookerjee, A. (2014). Return distributions in Indian equity mar-
+     kets: An empirical analysis. The Journal of Indian Business Research, 6(3), 178–194.
+     doi:10.1108/JIBR-03-2014-0024.
+
+[11] W.-X. Zhou, “The probability distribution of returns in financial markets: A per-
+     spective from econophysics,” Physica A: Statistical Mechanics and its Applications,
+     vol. 391, no. 19, pp. 4379–4391, 2012. doi: 10.1016/j.physa.2012.05.022.
+
+[12] Zhou, W. (2016). Examining the distributional characteristics of daily returns of
+     Nifty 50: Normality assessment and implications. Indian Journal of Finance, 10(9),
+     10–25.
+
+[13] J. Duan, J. Han, and S. Song, “Modeling discrete probability distribution of stock
+     returns based on mixture models,” Physica A: Statistical Mechanics and its Appli-
+     cations, vol. 492, pp. 52–62, 2018. doi: 10.1016/j.physa.2017.10.037.
+
+[14] S. Nadarajah and J. Lyu, “New discrete heavy tailed distributions as models for
+     insurance data,” PLOS ONE, vol. 18, no. 5, e0285183, 2023. doi: 10.1371/jour-
+     nal.pone.0285183.
+
+                                            38
+[15] S. Dutta and T. K. Powdel, “Modeling long term return distribution and nonpara-
+     metric market risk estimation,” Sankhyā: The Indian Journal of Statistics, vol. 85,
+     no. 1, pp. 257–289, 2023. doi: 10.1007/s13571-023-00303-x.
+
+[16] A. Haddari, H. Zeghdoudi, and R. Pakyari, “A new two-parameter fam-
+     ily of discrete distributions,” Heliyon, vol. 11, no. 3, e41459, 2024. doi:
+     10.1016/j.heliyon.2024.e41459.
+
+[17] Scott, D. W. (1979). On optimal and data-based histograms. Biometrika, 66(3),
+     605–610.
+
+[18] Freedman, D. and Diaconis, P. (1981). On the histogram as a density estimator:
+     L2 theory. Zeitschrift für Wahrscheinlichkeitstheorie und Verwandte Gebiete, 57(4),
+     453–476.
+
+[19] Rudemo, M. (1982). Empirical choice of histograms and kernel density estimates.
+     Scandinavian Journal of Statistics, 9(2), 65–78.
+
+[20] Birgé, L. and Rozenholc, Y. (2006). How many bins should be put in a regular
+     histogram. ESAIM: Probability and Statistics, 10, 24–45.
+
+[21] E. M. Durna and B. Güngör, “Reward-to-Risk Ratios in Turkish Financial Markets:
+     An Application of Asymmetric Return Measures,” International Journal of Finance,
+     vol. 28, no. 3, pp. 215–229, 2023.
+
+[22] C. E. Shannon, “A mathematical theory of communication,” Bell System Technical
+     Journal, vol. 27, pp. 379–423, 623–656, 1948.
+
+[23] Kukreti, V., Pharasi, H. K., Gupta, P., and Kumar, S. (2020). A perspective on
+     correlation-based financial networks and entropy measures. Entropy, 22(5), 502.
+
+[24] Patra, S. and Hiremath, G. S. (2022). An entropy approach to measure the dynamic
+     stock market efficiency. Journal of Quantitative Economics, 20(3), 567–586.
+
+[25] Shah, P., Raje, A., and Shah, J. (2024). Patterns in the Chaos: The Moving Hurst
+     Indicator and Its Role in Indian Market Volatility. Journal of Risk and Financial
+     Management, 17(9), 390. https://doi.org/10.3390/jrfm17090390
+
+[26] Álvarez-Ramı́rez, J., Álvarez, J., Rodrı́guez, E., and Fernández-Anaya, G. (2008).
+     Time-varying Hurst exponent for US stock markets. Physica A: Statistical Mechan-
+     ics and Its Applications, 387(24), 6159–6169. https://doi.org/10.1016/j.physa.
+     2008.06.056
+
+[27] A. Gómez-Águila, J. E. Trinidad-Segovia, and M. A. Sánchez-Granero, “Improve-
+     ment in Hurst exponent estimation and its application to financial markets,” Finan-
+     cial Innovation, vol. 8, Art. 86, 2022. doi: 10.1186/s40854-022-00394-x
+
+[28] G. Zournatzidou and C. Floros, “Hurst exponent analysis: Evidence from volatil-
+     ity indices and the volatility of volatility indices,” Journal of Risk and Financial
+     Management, vol. 16, no. 5, Art. 272, 2023. doi: 10.3390/jrfm16050272
+
+
+
+
+                                           39
+[29] Barunik, J. and Kristoufek, L. (2010). On Hurst exponent estimation under heavy-
+     tailed distributions. Physica A: Statistical Mechanics and its Applications, 389(18),
+     3844–3855.
+[30] Mandelbrot, B. B., Fisher, A., and Calvet, L. (1997). A multifractal model of
+     asset returns. Cowles Foundation Discussion Paper No. 1164. Available at SSRN:
+     https://ssrn.com/abstract=142482.
+[31] Mantegna, R. N., and Stanley, H. E. (1999). Introduction to Econophysics: Corre-
+     lations and Complexity in Finance. Cambridge University Press.
+[32] Gopikrishnan, P., Plerou, V., Amaral, L. A. N., Meyer, M., and Stanley, H. E. (1999).
+     Scaling of the distribution of fluctuations of financial market indices. Physical Review
+     E, 60(5), 5305–5316. doi:10.1103/PhysRevE.60.5305.
+[33] Plerou, V., Gopikrishnan, P., Amaral, L. A. N., Meyer, M., and Stanley, H. E.
+     (1999). Scaling of the distribution of price fluctuations of individual companies.
+     Physical Review E, 60(6), 6519–6529. doi:10.1103/PhysRevE.60.6519.
+[34] Miccichè, S., Bonanno, G., Lillo, F., and Mantegna, R. N. (2003). Scaling and corre-
+     lations in three stock markets. Physica A: Statistical Mechanics and its Applications,
+     324(1-2), 66–73. doi:10.1016/S0378-4371(02)01712-2.
+[35] Lux, T. (2004).     Detecting multifractal properties in asset returns: The
+     failure of the “scaling estimator”.     Quantitative Finance, 4(4), 361–369.
+     doi:10.1080/14697680400018264.
+[36] Christensen, K., Podobnik, B., and Stanley, H. E. (2012). Multiscale return distri-
+     butions of financial assets. Physica A: Statistical Mechanics and its Applications,
+     391(11), 3129–3135. doi:10.1016/j.physa.2012.02.014.
+[37] Sen, A., Chakraborti, A., and Pradhan, P. (2016). Time-scale dependence of return
+     distribution in emerging markets. Physica A: Statistical Mechanics and its Applica-
+     tions, 461, 828–837. doi:10.1016/j.physa.2016.06.057.
+[38] Luskin, M. and Lillo, F. (2017). Multi-scale analysis of return distributions and
+     volatility clustering. Physica A: Statistical Mechanics and its Applications, 468,
+     184–194. doi:10.1016/j.physa.2016.11.032.
+[39] S. Tsakonas, M. Hanias, L. Magafas, and L. Zachilas, “Application of the moving
+     Lyapunov exponent to the S& P 500 index to predict major declines,” Journal of
+     Risk, 2022. doi: 10.21314/JOR.2022.033
+[40] S. R. Yan, A. Mohammadzadeh, and E. Ghaderpour, “Type-3 fuzzy logic and Lya-
+     punov approach for dynamic modeling and analysis of financial markets,” Heliyon,
+     vol. 10, no. 13, e33730, 1 July 2024. doi: 10.1016/j.heliyon.2024.e33730
+[41] Eckmann, J.-P., and Ruelle, D. (1985). Ergodic theory of chaos and strange attrac-
+     tors. Reviews of Modern Physics, 57(3), 617–656.
+[42] Wolf, A., Swift, J. B., Swinney, H. L., and Vastano, J. A. (1985). Determining
+     Lyapunov exponents from a time series. Physica D: Nonlinear Phenomena, 16(3),
+     285–317.
+
+                                             40
+[43] Benettin, G., Galgani, L., Giorgilli, A., and Strelcyn, J. M. (1980). Lyapunov char-
+     acteristic exponents for smooth dynamical systems and for Hamiltonian systems; A
+     method for computing all of them. Part 1: Theory. Meccanica, 15(1), 9–20.
+
+[44] Kantz, H. (1994). A robust method to estimate the maximal Lyapunov exponent of
+     a time series. Physics Letters A, 185(1), 77–87.
+
+[45] Antoniades, I.P., Karakatsanis, L.P., and Pavlos, E.G. (2021). Dynamical character-
+     istics of global stock markets based on time dependent Tsallis non-extensive statistics
+     and generalized Hurst exponents. Physica A: Statistical Mechanics and Its Applica-
+     tions, 578, 126121. https://doi.org/10.1016/j.physa.2021.126121
+
+[46] S. Devi, “Asymmetric Tsallis distributions for modeling financial market dynamics,”
+     Physica A: Statistical Mechanics and its Applications, vol. 578, Art. 126109, 2021.
+     doi: 10.1016/j.physa.2021.126109
+
+[47] D. Tian, “Pricing principle via Tsallis relative entropy in incomplete markets,”
+     SIAM Journal on Financial Mathematics, vol. 14, no. 1, pp. ?, 2023. doi:
+     10.1137/22M1471614
+
+[48] S. M. Pincus, “Approximate entropy as a measure of system complexity,” Proceed-
+     ings of the National Academy of Sciences, vol. 88, no. 6, pp. 2297–2301, 1991. doi:
+     10.1073/pnas.88.6.2297
+
+[49] J. S. Richman and J. R. Moorman, “Physiological time-series analysis using approx-
+     imate entropy and sample entropy,” American Journal of Physiology – Heart and
+     Circulatory Physiology, vol. 278, no. 6, pp. H2039–H2049, 2000. doi: 10.1152/ajp-
+     heart.2000.278.6.H2039
+
+[50] L. Zunino, B. M. Tabak, D. G. Caiado, A. Fernández, L. Zanin, and O. A. Rosso,
+     “Complexity-entropy causality plane as a tool to characterize the stock market ef-
+     ficiency,” Physica A: Statistical Mechanics and its Applications, vol. 389, no. 9,
+     pp. 1891–1901, 2010. doi: 10.1016/j.physa.2010.01.033.
+
+[51] W. Ahmad and S. Zulfiqar, “Application of sample entropy for analyzing stock mar-
+     ket fluctuations,” Physica A: Statistical Mechanics and its Applications, vol. 392,
+     no. 19, pp. 4237–4245, 2013. doi: 10.1016/j.physa.2013.05.028.
+
+[52] M. Nikbakht, E. Hosseini, and M. Sadeghian, “Measuring the efficiency of the stock
+     market using sample entropy,” Physica A: Statistical Mechanics and its Applications,
+     vol. 495, pp. 330–337, 2018. doi: 10.1016/j.physa.2017.11.038.
+
+[53] A. H. Omidvarnia, G. Pedraza, and D. G. Caiado, “Sample entropy analysis of
+     financial time series,” Physica A: Statistical Mechanics and its Applications, vol. 524,
+     pp. 1022–1036, 2019. doi: 10.1016/j.physa.2019.05.005.
+
+[54] S. Alkan, “Multi-Scale Sample Entropy Analysis of the Turkish Stock Market Ef-
+     ficiency,” Nicel Bilimler Dergisi, vol. 5, no. 1, pp. 51–63, 2023. doi: 10.51541/ni-
+     cel.1191317
+
+
+
+
+                                             41
+[55] J. K. Kak, K. Karnowski, and P. Jankowski, “Permutation entropy as a measure of
+     information gain/loss in symbolic descriptions of financial data,” Entropy, vol. 22,
+     no. 3, Art.330, 2020. doi: (info-theory analysis of discretisation impacts in forex
+     markets)
+
+[56] L. G. A. Alves, H. Y. D. Sigaki, M. Perc, and H. V. Ribeiro, “Collective dynamics of
+     stock market efficiency,” Scientific Reports, vol. 10, Art. 19937, 2020. doi: (see full
+     journal article based on PE-based sliding window analysis of global indices)
+
+[57] Z. Chen, X. Ma, J. Fu, and Y. Li, “Ensemble improved permutation entropy: A new
+     approach for time series analysis,” Entropy, vol. 25, no. 8, Article 1175, 2023. doi:
+     10.3390/e25081175
+
+[58] P. O. Obanya, M. Seitshiro, C. P. Olivier, and T. D. Verster, “A permutation entropy
+     analysis of Bitcoin volatility,” Physica A: Statistical Mechanics and its Applications,
+     vol. 638, Art. 129609, 2024. doi: 10.1016/j.physa.2024.129609
+
+[59] Pesin, Y. B. (1977). Characteristic Lyapunov exponents and smooth ergodic theory.
+     Russian Mathematical Surveys, 32(4), 55–114.
+
+[60] Young, L.-S. (1982). Dimension, entropy and Lyapunov exponents. Ergodic Theory
+     and Dynamical Systems, 2(1), 109–124.
+
+[61] J. L. Kaplan and J. A. Yorke, ”Chaotic behavior of multidimensional difference equa-
+     tions,” in Functional Differential Equations and Approximations of Fixed Points,
+     Lecture Notes in Mathematics, vol. 730, pp. 204–227, Springer, Berlin, Heidelberg,
+     1979.
+
+[62] E. Ott, Chaos in Dynamical Systems, 2nd ed., Cambridge University Press, Cam-
+     bridge, 2002.
+
+[63] X. Wu, L. Zhang, J. Li, and R. Yan, “Fractal Statistical Measure and Portfolio
+     Model Optimization Under Power-Law Distribution,” Comput Math Appl, vol. 59,
+     pp. 1142–1164, 2021. doi: 10.1016/j.chaos.2022.111895
+
+[64] K. B. Kachhia, “Chaos in Fractional Order Financial Model with Fractal-
+     Fractional Derivatives,” Part Differ Equ Appl Math, vol. 7, no. 100502, 2023. doi:
+     10.1016/j.chaos.2022.111895
+
+[65] R. Goyal, “Exploring the Fractal Geometry of Financial Time Series,” Mod-
+     ern Dynamics: Mathematical Progressions, vol. 1, no. 1, pp. 1–5, 2024. doi:
+     10.36676/mdmp.v1.i1.01
+
+[66] P. Fiedor, “Partial mutual information analysis of financial networks,” Acta Physica
+     Polonica A, vol. 127, no. 3, pp. 863–867, 2015. doi: 10.12693/APhysPolA.127.863.
+
+[67] P. Fiedor, “Mutual information rate-based networks in financial markets,” Physical
+     Review E, vol. 89, 052801, 2014. doi: 10.1103/PhysRevE.89.052801.
+
+[68] X. Wang and X. Hui, “Mutual information based analysis for the distribution of
+     financial contagion in stock markets,” Discrete Dynamics in Nature and Society,
+     vol. 2017, Article ID 3218042, 2017. doi: 10.1155/2017/3218042.
+
+
+                                            42
+[69] Y. K. Goh, H. M. Hasim, and C. G. Antonopoulos, “Inference of financial networks
+     using the normalised mutual information rate,” PLOS ONE, vol. 13, no. 2, e0192160,
+     2018. doi: 10.1371/journal.pone.0192160.
+
+[70] X. Guo, H. Zhang, and T. Tian, “Development of stock correlation networks using
+     mutual information and financial big data,” PLOS ONE, vol. 13, no. 4, pp. 1–16,
+     2018. doi: 10.1371/journal.pone.0195941.
+
+[71] T. Dimpfl and F. J. Peter, “Using transfer entropy to measure information flows
+     between financial markets,” Studies in Nonlinear Dynamics and Econometrics, vol.
+     17, no. 1, pp. 85–102, Feb. 2013.
+
+[72] T. Dimpfl and F. J. Peter, “The impact of the financial crisis on transatlantic in-
+     formation flows: An intraday analysis,” Journal of International Financial Markets,
+     Institutions and Money, vol. 31, pp. 1–13, 2014.
+
+[73] M. S. Harre, “Entropy and Transfer Entropy: The Dow Jones and the build up to
+     the 1997 Asian Crisis,” in Proc. International Conference on Social Modeling and
+     Simulation, Econophysics Colloquium 2014, pp.15–25, 2014.
+
+[74] J. Korbel, X. Jiang, and B. Zheng, “Transfer Entropy between Communities in
+     Complex Financial Networks,” Entropy, vol.21, no.11, Article 1124, Nov. 2019.
+
+[75] C. Z. Yao and H. Y. Li, “Effective Transfer Entropy Approach to Information Flow
+     Among EPU, Investor Sentiment and Stock Market,” Frontiers in Physics, vol. 8,
+     Article 206, 16 June 2020.
+
+[76] C. Ghysels, I. Nakamoto and E. Ono, “A mixed-frequency approach for stock
+     returns and valuation ratios,” Economics Letters, vol. 187, 108861, 2020. doi:
+     10.1016/j.econlet.2019.108861
+
+[77] A. Norets and J. Pelenis, “Adaptive Bayesian estimation of conditional dis-
+     crete–continuous distributions with application to stock market trading activity,”
+     Journal of Econometrics, vol. 230, no. 1, pp. 62–82, 2022.
+
+[78] A. Maynard, K. Shimotsu and N. Kuriyama, “Inference in predictive quantile regres-
+     sions with valuation ratios,” Journal of Econometrics, 2023. doi: 10.1007/s10287-
+     017-0288-3
+
+[79] Marsili, M., Maslov, S., and Zhang, Y.-C. (1999). Dynamical optimization theory of
+     a diversified portfolio. Physica A: Statistical Mechanics and its Applications, 269(1),
+     9–19. doi:10.1016/S0378-4371(99)00147-4.
+
+[80] X. Yan, H. Yang, C. Hou, S. Zhang, and P. Zhu, “Portfolio optimization by
+     price-to-earnings ratio network analysis,” International Journal of Modern Physics
+     B, vol. 36, no. 36, Article 2250107, 2022. doi: 10.1142/S0217979222501077
+
+[81] Robert J. Shiller, Irrational Exuberance, Princeton University Press, 2000.
+
+[82] Edgar E. Peters, Fractal Market Analysis: Applying Chaos Theory to Investment
+     and Economics, Wiley, 1994.
+
+
+
+                                            43
+[83] Rama Cont, ”Empirical properties of asset returns: stylized facts and statistical
+     issues,” Quantitative Finance, vol. 1, no. 2, pp. 223–236, 2001.
+
+[84] Python Software Foundation. (2024). Python Language Reference, version 3.x.
+     https://www.python.org/
+
+[85] Harris, C. R., Millman, K. J., van der Walt, S. J., et al. (2020). Array
+     programming with NumPy. Nature, 585, 357–362. https://doi.org/10.1038/
+     s41586-020-2649-2
+
+[86] McKinney, W. (2010). Data structures for statistical computing in Python. In
+     Proceedings of the 9th Python in Science Conference, 51–56.
+
+[87] Hunter, J. D. (2007). Matplotlib: A 2D graphics environment. Computing in Science
+     & Engineering, 9(3), 90–95.
+
+[88] Virtanen, P., Gommers, R., Oliphant, T. E., et al. (2020). SciPy 1.0: Fundamental
+     algorithms for scientific computing in Python. Nature Methods, 17, 261–272. https:
+     //doi.org/10.1038/s41592-019-0686-2
+
+[89] Pedregosa, F., Varoquaux, G., Gramfort, A., et al. (2011). Scikit-learn: Machine
+     Learning in Python. Journal of Machine Learning Research, 12, 2825–2830.
+
+[90] Meurer, A., Smith, C. P., Paprocki, M., et al. (2017). SymPy: Symbolic computing in
+     Python. PeerJ Computer Science, 3, e103. https://doi.org/10.7717/peerj-cs.
+     103
+
+
+
+
+                                          44
+

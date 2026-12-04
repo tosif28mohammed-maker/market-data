@@ -1,0 +1,1225 @@
+NIFTY Financial News Headlines Dataset (arXiv 2405.09747v1, open access paper)
+
+                                                        NIFTY Financial News Headlines Dataset
+
+
+                                                               Raeid Saqur                                      Ken Kato
+
+
+
+
+arXiv:2405.09747v1 [q-fin.CP] 16 May 2024
+                                                       Department of Computer Science                 Department of Computer Science
+                                                            University of Toronto                          University of Toronto
+                                                       raeidsaqur@cs.toronto.edu                      ken.kato@mail.utoronto.ca
+
+                                                               Nicholas Vinden                                 Frank Rudzicz
+                                                        Department of Computer Science                   Faculty of Computer Science
+                                                             University of Guelph                           Dalhousie University
+                                                           nvinden@uoguelph.ca                                 frank@dal.ca
+
+
+
+                                                                                          Abstract
+                                                     We introduce and make publicly available the NIFTY Financial News Headlines
+                                                     dataset, designed to facilitate and advance research in financial market forecasting
+                                                     using large language models (LLMs). This dataset comprises two distinct versions
+                                                     tailored for different modeling approaches: (i) NIFTY-LM (DLM ), which targets
+                                                     supervised fine-tuning (SFT) of LLMs with an auto-regressive, causal language-
+                                                     modeling objective, and (ii) NIFTY-RL (DRL ), formatted specifically for alignment
+                                                     methods (like reinforcement learning from human feedback (RLHF)) to align
+                                                     LLMs via rejection sampling and reward modeling. Each dataset version provides
+                                                     curated, high-quality data incorporating comprehensive metadata, market indices,
+                                                     and deduplicated financial news headlines systematically filtered and ranked to
+                                                     suit modern LLM frameworks. We also include experiments demonstrating some
+                                                     applications of the dataset in tasks like stock price movement and the role of LLM
+                                                     embeddings in information acquisition/richness. The NIFTY dataset along with
+                                                     utilities (like truncating prompt’s context length systematically) are available on
+                                                     Hugging Face at NIFTY Dataset.
+
+
+                                            1   Introduction
+                                            Recent advances in deep learning research have significantly changed our approach to solving complex
+                                            problems in many fields. GraphCast’s [29] success in weather forecasting, and AlphaFold’s [24]
+                                            breakthrough success in 3D protein structure prediction are two emblematic examples of modern
+                                            machine learning (ML) successes that have supplanted or radically shifted decades-old (complex,
+                                            heuristic) approaches. Financial market forecasting is a hard problem, arguably more complex than
+                                            any of the aforementioned issues. While the allure of solving this problem extends well beyond
+                                            the academic and scientific communities (for obvious, intrinsic rewards), the core problem can
+                                            be formalized from an RL (or optimal control) perspective by setting up the problem as a (highly
+                                            complex) partially observable MDP (POMDP) [25]. The true, plausibly large number of variables
+                                            and mechanics that move the market are hidden or unobservable. Thus, reliable market simulation,
+                                            thereby generating randomized market value trajectories to train agents in simulation, is not yet
+                                            effective, making market prediction in essence a one-shot learning task with only one true trajectory or
+                                            available environment history. Any mapping of input observations (ot ∈ O) to output price movement
+                                            (i.e., market/environment reaction) learned via traditional ML techniques does not generalize well
+                                            to out-of-domain (or regime-shifted) distributions due to the hidden, underlying correlation and
+                                            covariate shifts in a dynamic market regime [2, 15]. Basically, even if we are able to train a model
+                                            Preprint. Under review.
+that fits perfectly to past market trajectories (i.e., success in backtesting), it does not guarantee future
+accuracy.
+News headlines are reasonable, albeit extremely abstract, proxies for approximating the underlying
+factors that move markets. In this work, we contribute a news headlines dataset curated over the past
+decade in a manner that can be easily consumed by modern LLM models, frameworks, and pipelines;
+thereby allowing fast and broader research participation, including from the public community.
+
+Contributions Our main contributions with this work are: 1. The NIFTY dataset: We open-source
+the large language modelling and preference tuning dataset used for our work. NIFTY, or the News-
+Informed Financial Trend Yield, has the longest coverage of news headlines from the past decade
+(2010 to 2023). The curated dataset includes topic tags, relevant filtered and deduplicated financial
+market news, and provides the most comprehensive, high-quality financial research dataset to date
+for the community.
+2. Role of LM Embeddings in the quality of observations or news data: We perform a comprehensive
+analysis and discussion on the quality of source embeddings in terms of information gain from the
+corresponding input observations or news data. We present two interesting findings from the analysis:
+i. the underlying LLM architectural blocks (encoder, decoder, and encoder-decoder) of models
+matter, and ii. model size matters, i.e., the rich get richer since embeddings from larger LMs (by
+parameter size) tend to have better information gain compared to smaller-variants and architectures
+of the same family §B.
+
+Organization The rest of the paper is organized as follows: §2 details the NIFTY dataset, §3
+discusses and proposes a few uses and applications in research using the contributed dataset, and §4
+presents selected experiments and baseline results for aiding future research.
+
+
+2     NIFTY Financial News Headlines Dataset
+
+The News-Informed Financial Trend Yield (NIFTY) dataset is a processed and curated daily news
+headlines dataset for the stock (US Equities) market price movement prediction task. NIFTY
+is comprised of two related datasets, NIFTY-LM and NIFTY-RL. In this section we outline the
+composition of the two datasets, and additional details.
+
+Dataset statistics     Table 1 and Table 2 present pertinent statistics related to the dataset.
+
+
+Table 1: Statistics and breakdown of splits sizes        Table 2: Date Ranges of news headlines in splits
+
+Category                              Statistics         Split Num. Samples            Date range
+Number of data points                   2111             Train      1477       2010-01-06 to 2017-06-27
+Number of Rise/Fall/Neutral label 558 / 433 / 1122       Valid      317        2017-06-28 to 2019-02-12
+Train/Test/Evaluation split       1477 / 317 / 317       Test        317       2019-02-13 to 2020-09-21
+
+
+
+2.1   Methodology: Data Procurement and Aggregation
+
+The dataset aggregates high-quality news headlines that are related to the financial market movement.
+For example, the headline: “Justin Trudeau gets divorced”, while dominant, is not germane or likely
+to influence the stock market. We first aggregated news headlines from various news sources by
+internet scraping from accessible sites. Then we fed the aggregated news through a textual topic
+modeling model trained to rank and isolate headlines related to financial topics. Our pipeline then
+deduplicates, filters and ranks the headlines per day. Finally, we select the top headlines from the
+ranked list that respects the prompting ‘context length’ of LLMs (we tried to accommodate Llama 2
+class models and above), although the context length is no longer a limiting factor for SoTA LLMs.
+
+
+                                                     2
+  Estée Lauder Cuts Profit Goals as Coronavirus Slows Travel Sales | Russia Blocks OPEC Response to Coronavirus | Yum China Shows Coronavirus Outbreak Curbs
+  China’s Consumption | Hedge-Fund Billionaire’s Deal for Mets Collapses | Fed’s Quarles Calls Current Stance on Interest Rates Appropriate |Pinterest’s Revenue
+  Topped $1 Billion in 2019 |NYSE Owner Abandons Potential eBay Deal | T-Mobile Projects More Customer Gains in 2020 | Aurora Cannabis Chief Executive To
+  Depart Amid Layoffs | Meredith Shares Rally as Publishing Giant Digests Time Inc. | CBD Producer GenCanna Files for Bankruptcy | Risky Corporate Debt to Take
+  Center Stage in 2020 Stress Tests | Tyson Feels Weight of Lower Poultry Prices | China Tariff Relief Boosts Stock Market | Shale Gas Swamps Asia, Pushing LNG
+  Prices to Record Lows | FAA Flags Warning-Light Problem with 737 MAX | Juul Raises $700 Million From Investors | Shares of NYSE Owner Slide on Fresh eBay
+  Deal Jitters | Deutsche Bank Shares Rally on Capital Group Stake | Kellogg Lowers Expectations for 2020 | New York Times Posts Strong Subscription Growth |
+  Mnuchin Says U.S. 2020 Growth to Be Less Than 3% Due to Boeing | ArcelorMittal Posts Earnings Beat Despite Tough Times for Steelmakers | Canadian Antitrust
+  Officials Probe Farm Giants | Zantac Recall Weighs on Sanofi’s Earnings |News Corp Posts Lower Profit, Revenue |
+
+
+Figure 1: A snapshot of the ‘news‘ key value on date: 2020-02-06, at the upstart of the global
+coronavirus epidemic. Our πLM policy’s prompt is composed of task instruction as query prefix,
+market context, and this news value concatenated: s.t. xp ← (xinstruction ; xcontext ; xnews ). The
+semantic text colors red, and green conveys negative and positive sentiments. The day’s market
+relevant news was dominated by mostly negative sentiments.
+2.2     Dataset Structure
+
+Each dataset split corresponds to a ‘jsonl‘ file containing each day’s record as a JSON object line.
+Each JSON-object line of the DLM contain high-quality, processed (one-turn) conversational query,
+where a query xq comprises of a prompt xp and a response xr , i.e., xq = (xp ; xr ). Thus, this dataset
+samples can be used for supervised fine-tuning (SFT) of a pretrained LM policy using the language
+modeling objective. Similarly, the NIFTY-RL dataset compiles a preferences dataset for rejection
+sampling and RL fine-tuning availing samples of chosen and rejected labels, as shown in Equation (1):
+
+                                             n                oN
+                               DRL =           x(i)  (i)   (i)
+                                                p , xrw , xrl                            where (xrw ≻ xrl | xp )                                                   (1)
+                                                                               i=1
+
+
+
+
+  Anticipate the direction of the $SPY by analyzing market data and news from 2020-02-06.
+
+
+                                          (a) Instruction component of a πLM policy query xq .
+
+
+
+   date, open, high, •••, pct_change, macd, boll_ub, boll_lb, rsi_30, •••, close_60_sma
+
+   2020-01-27, 323.03, 325.12, •••, -0.016, 2.89, 333.77, 319.15, 56.26, ••• , 317.40
+   2020-01-28, 325.06, 327.85, •••, 0.0105, 2.59, 333.77, 319.55, 59.57, ••• , 317.78
+      •••.                 ••••
+   2020-02-04, 328.07, 330.01, •••, 0.0152, 1.3341, 333.60, 321.26, •••, 319.41
+   2020-02-05, 332.27, 333.09, •••, 0.0115, 1.7247, 334.15, 321.73, •••, 319.82
+
+
+(b) The market’s history is provided as the past t days of numerical statistics like the (OHLCV) price (in blue)
+and common technical indicators (in orange) (e.g. moving averages) data.
+Figure 2: Breaking down the instruction or prompt prefix, and market context components of a
+prompt, xp .
+
+2.3     NIFTY-LM: SFT Fine-tuning Dataset
+
+The NIFTY-LM prompt dataset was created to finetune and evaluate LLMs on predicting future
+stock movement given previous market data and news headlines. The dataset was assembled by
+aggregating information from various internet news sources from January 6, 2010, to September 21,
+2020 – including headlines from The Wall Street Journal and Reuters News, as well as market data of
+the $SPY index from Yahoo Finance. The NIFTY-LM dataset consists of:
+
+• Meta data: Dates and data ID.
+• Prompt (xp ): LLM question (xquestion ), market data from previous days (xcontext ), and news
+  headlines (xnews ).
+
+
+                                                                                 3
+• Response: Qualitative movement label (xr ) ∈ {Rise, F all, N eutral}, and percentage change of
+  the closing price of the $SPY index.
+
+To generate LLM questions, (xquestion ), we followed the self-instruct [59] framework where we
+used the OpenAI GPT-4 model to create 20 variations of the instruction below:
+
+         Create 20 variations of the instruction below.
+         Examine the given market information and news headlines data on DATE to
+         forecast whether the $SPY index will rise, fall, or remain unchanged. If you think
+         the movement will be less than 0.5%, then return ’Neutral’. Respond with Rise,
+         Fall, or Neutral and your reasoning in a new paragraph.
+
+Where DATE would be substituted later, during the training phase with a corresponding date.
+
+Context The key ‘context’ (xcontext ) was constructed to have newline delimited market metrics
+over the past T (≈ 10) days (N.B. Not all market data for the past days for were available and therefore
+prompts might have less than 10 days of market metrics.).
+Table 3 show the details of financial context provided in each day’s sample.
+
+
+            Table 3: Summary of the dataset columns with their respective descriptions.
+Column Name            Description
+Date                   Date of the trading session
+Opening Price          Stock’s opening market price
+Daily High             Highest trading price of the day
+Daily Low              Lowest trading price of the day
+Closing Price          Stock’s closing market price
+Adjusted Closing Price Closing price adjusted for splits and dividends
+Volume                 Total shares traded during the day
+Percentage Change      Day-over-day percentage change in closing price
+MACD                   Momentum indicator showing the relationship between two moving averages
+Bollinger Upper Band Upper boundary of the Bollinger Bands, set at two standard deviations above the average
+Bollinger Lower Band Lower boundary, set at two standard deviations below the average
+30-Day RSI             Momentum oscillator measuring speed and change of price movements
+30-Day CCI             Indicator identifying cyclical trends over 30 days
+30-Day DX              Indicates the strength of price trends over 30 days
+30-Day SMA             Average closing price over the past 30 days
+60-Day SMA             Average closing price over the past 60 days
+
+
+
+News Headlines (xnews ): Final list of filtered headlines from the aggregation pipeline. The
+non-finance related headlines were filtered out by performing a similarity search with SBERT model,
+"all-MiniLM-L6-v2" [42]. Each headline was compared to a set of artificially generated financial
+headlines generated by GPT-4, with the prompt "Generate 20 financial news headlines". Headlines
+with a similarity score below 0.2, were excluded from the dataset. To respect the prompting ‘context
+length’ of LLMs, in instances where the prompt exceeded a length of 3000 words, a further refinement
+process was employed. This process involved the elimination of words with a tf-idf [43] score below
+0.2 and truncating the prompt to a maximum of 3000 words.
+It is also important to note that the dataset does not encompass all calendar dates within the specified
+time range. This limitation emanates from the trading calendar days, and absence of relevant financial
+news headlines for certain dates.
+
+Label (xr ): The label is determined by the percentage change in closing prices from one day to
+the next, as defined in equation 2. This percentage change is categorized into three labels: {Rise, Fall,
+Neutral}, based on the thresholds specified in equation 3.
+
+
+                                                     4
+                                       Closing Pricet − Closing Pricet−1
+                                                                          
+                    P CTchange =                                               × 100%                  (2)
+                                               Closing Pricet−1
+                             
+                             Fall           if P CTchange < −0.5%
+                         xr = Neutral        if − 0.5% ≤ P CTchange ≤ 0.5%                             (3)
+                             
+                              Rise           if P CTchange > 0.5%
+
+2.4   NIFTY-RL: Preferences Dataset
+
+The preference dataset is a variation of the fine-tuning dataset and it is designed for alignment training
+of LLMs using reward model. In NIFTY-RL, labels are omitted and replaced with chosen and rejected
+results. The chosen result is a label corresponding to a rise, a fall or neutral movement in the stock
+market and is equivalent to the response in NIFTY-LM. The rejected result is a random label not
+equal to the chosen label.
+
+• Metadata: Includes dates and data identifiers.
+• Prompt (xp ): Includes an LLM instruction (xquestion ), preceding market data (xcontext ), and
+  relevant news headlines (xnews ).
+• Chosen Result: A qualitative movement label (xr ) from {Rise, F all, N eutral} indicating the
+  predicted market trend.
+• Rejected Result: A label (xr ) randomly selected from {Rise, F all, N eutral, Surrender}\{xr },
+  representing an incorrect market prediction.
+
+3     Usage and Applications
+Here we discuss some plausible applications and usage of the contributed dataset. In the following
+section §4, we provide a few examples of such applications and numerical results as baseline.
+
+Stock Movement (SM) Task Training and testing of (LLM) experts for the financial market (stock)
+price movement classification and forecasting may be the foremost and straight-forward application
+of NIFTY.
+
+Reward based alignment of Language Models Tuning pretrained LMs using reward feedback
+and RL enables remarkable capabilities of current chat-bots and assistants to follow instructions.
+The RLHF pipeline [69, 50, 38] is a well-formulated approach in the NLP domain. While variants
+to RLHF have been proposed [40], we discuss only the popular RLHF pipeline for our purposes
+here. At a high-level, the RLHF pipeline starts with fine-tuning a pre-trained LM in supervised
+manner (typically with the same LM objective, but on new, high-quality domain-specific data) to
+obtain π SF T , then training a reward model fθRM that, once trained, is able to evaluate (usually
+pairs of) LM generated prompt (xp ) completions: (x̂1r , x̂2r ) ∼ π SF T (xp ) and provide scalar reward
+fθRM (x̂r ) → r ∈ R. A human labelled preferences dataset is typically used for the reward model
+training using MLE objective. In the final step, the domain fine-tuned LM, and the trained reward
+model is used to fine-tune an aligned policy using RL (e.g. PPO [44]) where π SF T acts as the
+reference based policy: π ref . PPO uses the base, reference model to impose a KL-divergence penalty
+during RL fine-tuning using reward feedback to ensure the fine-tuned model does not deviate or
+diverge too far away from the base policy and preventing unwanted scenarios like mode-collapse to
+high-reward answers. The NIFTY-RL dataset was especially formatted with rejection-sampling labels
+to facilitate such LLM alignment using desired techniques.
+
+Role of Embeddings in Information Acquisition The significant amount of textual data with
+semantic and temporal connections allow the dataset to be used for a plethora of NLP research
+topics including answering questions about LM embeddings like: ‘do larger models produce richer
+embeddings’ in terms of information gain? We detail an example experiment design and findings in
+the §4.
+
+
+                                                    5
+Regime-Switching in Finance The NIFTY dataset enables the SoTA LLM capabilities for advanc-
+ing research in the challenging financial regime-switching domain. In empirical finance literature,
+regime switching processes are modeled as Markovian Switching Models, introduced by the seminal
+work of Hamliton [16], in the 1990s. The canonical regime switching problem can be presented by
+letting ot be an outcome variable for a market process, which recurrently depends on its own past
+history, yt−1 , εt representing random shocks and (for ML/RL community, a conveniently termed)
+st ∈ {0, 1, ..., k} a discrete random variable modeling some underlying regime process at time,
+t. Then regimes affect the intercept(mean), µst , auto-correlation, ϕst , and volatility, σst , of the
+process [18]:
+
+                           ot = µst + ϕst ot−1 + σst εt ,   εt ∼ iid(0, 1).                        (4)
+Enthusiastic readers are encouraged to read [14, 17, 18] for a detailed overview of Markovian
+switching models. For a comprehensive appreciation and answer to ‘why regime adaptation is
+important?’, we highly encourage reading [2, 15]. Modern deep learning based techniques essentially
+subsume and skip the problem of regime classification as an intermediary step to some means (like
+market prediction), and allow the distributional latent embeddings to encapsulate the true regime
+state from some input data (as a belief b encoding from POMDP formulation).
+
+Problem Formulation: Market Movement as a POMDP Aligned with the regime switching
+formulation, we model the task of market movement direction as a POMDP problem. We detail
+pertaining canonical definitions and terminology in the Appendix §A. Here, we decompose the
+POMDP problem as an MDP over belief states (author?) [25]. Thus, a policy’s belief state at time
+t, bt can be seen as a sufficient statistic of the history ht towards deciding optimal actions.
+Going forward, observation at time t, ot , will be referred to as a LM query, xq comprised of a prompt
+xpt and action prediction label from previous time step: x̂rt−1 (Fig. 2).
+
+4     Experiments
+Here we present preliminary results as baselines for demonstrating some of the usage and applications
+of the dataset alluded to in §3.
+
+4.1   Stock Movement (SM) Task
+
+We show an example of SM classification task using the popular Llama family of LLMs. We explored
+some variants of each of the presented models by supervised fine-tuning (SFT) of the base language
+model using NIFTY and three other SM datasets from the recently released Flare Stock Movemente
+Dataset that standardizes various existing financial domain evaluation tasks (like sentiment analysis,
+headlines classification, NER, etc.) using consistent LM queries xq . The benchmark uses the
+widely adopted LM-Eval LLM evaluation harness [13]. The three SM task datasets are: the CIKM
+datset [61], StockNet ACL [64], and BigData22 [49]. Table 4 shows their statistics. Full benchmark
+details is in the appendix §C.1.
+
+                    Table 4: Summary of Flare stock price movement datasets.
+                     Data      Stocks Tweets Days Start Date End Date
+                     ACL18       87   106,271 696 2014-01-02 2015-12-30
+                     BigData22   50   272,762 362 2019-07-05 2020-06-30
+                     CIKM18      38   955,788 352 2017-01-03 2017-12-28
+
+
+4.2   Role of LM embeddings in information acquisition
+
+Here, we extend the discussion of model scalability and its implications on semantic clustering.
+Specifically, we explore the question: ‘Do larger models produce richer embeddings’ in terms of
+information gain using the NIFTY dataset.
+Our experiments here, detailed in Appendix §B, demonstrate the Hypothesis: larger models generate
+more informative embeddings, which in turn enhance the granularity of semantic clustering. This
+
+
+                                                  6
+Table 5: Performance of a single baseline expert Llama-2-7b-chat with 4 variants (LoRA SFT
+adapters) on the NIFTY Stock Price Movement Prediction Task (test split).
+
+             Base Expert               Expert Variants (SFT w/ LORA Adapters)
+              Llama-2-7b Llama-2-7b Llama-2-7b Llama-2-7b            Llama-2-7b
+Metrics ↑
+                 chat    chat + nifty chat + acl18 chat + bigdata22 chat + cikm18
+F1 Score          0.24             0.21            0.23               0.28                 0.28
+Accuracy          0.26             0.45            0.25               0.29                 0.28
+Precision         0.32             0.15            0.31               0.29                 0.29
+Recall            0.33             0.33            0.29               0.28                 0.28
+
+Table 6: Performance of a single baseline expert Meta-Llama-3-8B-Instruct with 4 variants (LoRA
+SFT adapters) on the NIFTY Stock Price Movement Prediction Task (test split).
+
+            Base Expert                   Expert Variants (SFT w/ LORA Adapters)
+            Llama-3-8B Llama-3-8B         Llama-3-8B         Llama-3-8B          Llama-3-8B
+Metrics ↑
+              Instruct Instruct + nifty Instruct + acl18 Instruct + bigdata22 Instruct + cikm18
+F1 Score        0.29           0.30              0.20                0.26                  0.25
+Accuracy        0.38           0.40              0.26                0.30                  0.29
+Precision       0.26           0.27              0.25                0.29                  0.28
+Recall          0.33           0.35              0.29                0.30                  0.29
+
+increased granularity is particularly relevant in the financial domain, where precise interpretation of
+market-related news can significantly impact predictive accuracy.
+By leveraging higher-dimensional vector spaces provided by these larger models, we observe a
+clear increase in information gain for market movement, location (Fig. 3), and genre tasks. These
+findings corroborate our hypothesis regarding the critical role of model size in semantic analysis and
+forecasting in finance.
+
+
+
+
+                                                                              (d) Location Information
+   (a) GPT2-SMALL           (b) GPT2-MEDIUM               (c) GPT2-Large      Gain
+Figure 3: (a-c): Visualizations of 2D t-SNE projections of embedded clusters (using HDBSCAN with
+minimum cluster size of 10) for models GPT2-[SMALL, MEDIUM, LARGE]. Each datapoint is an
+embedding of a news headline with a location tag in [U.S, Europe, Asia, Middle East, Latin America].
+Each colour is associated with a cluster of headlines. The background purple hue are datapoints
+belonging to the outlier cluster. (d): Information gain added when clustering model embeddings
+together on the headline location task. Information gain increases with number of model parameters.
+Pattern persists across model architectures: GPT2 models are shown in blue, BERT models in red,
+and T5 models in green.
+
+
+
+
+                                                  7
+References
+ [1] Julio Cesar Salinas Alvarado, Karin Verspoor, and Timothy Baldwin. Domain adaption of
+     named entity recognition to support credit risk assessment. In Proceedings of the Australasian
+     Language Technology Association Workshop 2015, pages 84–90, 2015.
+
+ [2] Andrew Ang and Allan Timmermann. Regime changes and financial markets. Annu. Rev.
+     Financ. Econ., 4(1):313–337, 2012.
+
+ [3] Dogu Araci. Finbert: Financial sentiment analysis with pre-trained language models. arXiv
+     preprint arXiv:1908.10063, 2019.
+
+ [4] Alamir Labib Awad, Saleh Mesbah Elkaffas, and Mohammed Waleed Fakhr. Stock market
+     prediction using deep reinforcement learning. Applied System Innovation, 6(6), 2023.
+
+ [5] Tom Brown, Benjamin Mann, Nick Ryder, Melanie Subbiah, Jared D Kaplan, Prafulla Dhariwal,
+     Arvind Neelakantan, Pranav Shyam, Girish Sastry, Amanda Askell, et al. Language models are
+     few-shot learners. Advances in neural information processing systems, 33:1877–1901, 2020.
+
+ [6] Tom B. Brown, Benjamin Mann, Nick Ryder, Melanie Subbiah, Jared Kaplan, Prafulla Dhariwal,
+     Arvind Neelakantan, Pranav Shyam, Girish Sastry, Amanda Askell, Sandhini Agarwal, Ariel
+     Herbert-Voss, Gretchen Krueger, Tom Henighan, Rewon Child, Aditya Ramesh, Daniel M.
+     Ziegler, Jeffrey Wu, Clemens Winter, Christopher Hesse, Mark Chen, Eric Sigler, Mateusz
+     Litwin, Scott Gray, Benjamin Chess, Jack Clark, Christopher Berner, Sam McCandlish, Alec
+     Radford, Ilya Sutskever, and Dario Amodei. Language models are few-shot learners. In Hugo
+     Larochelle, Marc’Aurelio Ranzato, Raia Hadsell, Maria-Florina Balcan, and Hsuan-Tien Lin,
+     editors, Advances in Neural Information Processing Systems 33: Annual Conference on Neural
+     Information Processing Systems 2020, NeurIPS 2020, December 6-12, 2020, virtual, 2020.
+
+ [7] Ricardo JGB Campello, Davoud Moulavi, and Jörg Sander. Density-based clustering based on
+     hierarchical density estimates. Proceedings of the 17th Pacific-Asia conference on knowledge
+     discovery and data mining (PAKDD), pages 160–172, 2013.
+
+ [8] Zhiyu Chen, Wenhu Chen, Charese Smiley, Sameena Shah, Iana Borova, Dylan Langdon,
+     Reema Moussa, Matt Beane, Ting-Hao Huang, Bryan R Routledge, et al. Finqa: A dataset of
+     numerical reasoning over financial data. In Proceedings of the 2021 Conference on Empirical
+     Methods in Natural Language Processing, pages 3697–3711, 2021.
+
+ [9] Zhiyu Chen, Shiyang Li, Charese Smiley, Zhiqiang Ma, Sameena Shah, and William Yang
+     Wang. Convfinqa: Exploring the chain of numerical reasoning in conversational finance question
+     answering. arXiv preprint arXiv:2210.03849, 2022.
+
+[10] Wei-Lin Chiang, Zhuohan Li, Zi Lin, Ying Sheng, Zhanghao Wu, Hao Zhang, Lianmin Zheng,
+     Siyuan Zhuang, Yonghao Zhuang, Joseph E. Gonzalez, Ion Stoica, and Eric P. Xing. Vicuna:
+     An open-source chatbot impressing gpt-4 with 90%* chatgpt quality, March 2023.
+
+[11] Kevin Clark, Minh-Thang Luong, Quoc V Le, and Christopher D Manning. Electra: Pre-training
+     text encoders as discriminators rather than generators. arXiv preprint arXiv:2003.10555, 2020.
+
+[12] J. de Curtò, I. de Zarzà, G. Roig, J.C. Cano, P. Manzoni, and C.T. Calafate. Llm-informed
+     multi-armed bandit strategies for non-stationary environments. Electronics, 12:2814, 2023.
+
+[13] Leo Gao, Jonathan Tow, Stella Biderman, Sid Black, Anthony DiPofi, Charles Foster, Laurence
+     Golding, Jeffrey Hsu, Kyle McDonell, Niklas Muennighoff, Jason Phang, Laria Reynolds, Eric
+     Tang, Anish Thite, Ben Wang, Kevin Wang, and Andy Zou. A framework for few-shot language
+     model evaluation. September 2021.
+
+[14] Massimo Guidolin. Markov switching models in empirical finance. In Missing data methods:
+     Time-series methods and applications, pages 1–86. Emerald Group Publishing Limited, 2011.
+
+[15] Massimo Guidolin and Allan Timmermann. Size and value anomalies under regime shifts.
+     Journal of Financial Econometrics, 6(1):1–48, 2008.
+
+
+                                                8
+[16] James D Hamilton. A new approach to the economic analysis of nonstationary time series and
+     the business cycle. Econometrica: Journal of the econometric society, pages 357–384, 1989.
+[17] James D Hamilton. Analysis of time series subject to changes in regime. Journal of econometrics,
+     45(1-2):39–70, 1990.
+[18] James D Hamilton. Regime switching models. In Macroeconometrics and time series analysis,
+     pages 202–209. Springer, 2010.
+[19] Trevor Hastie, Robert Tibshirani, and Jerome Friedman. The Elements of Statistical Learning:
+     Data Mining, Inference, and Prediction. Springer, 2009.
+[20] Hugging Face.    Transformers documentation.              https://huggingface.co/docs/
+     transformers/, 2024. Accessed: 2024-02-01.
+[21] Ting Jiang et al. Scaling sentence embeddings with large language models. ArXiv, 2023.
+[22] Zhengyao Jiang, Dixing Xu, and Jinjun Liang. A deep reinforcement learning framework for
+     the financial portfolio management problem. arXiv preprint arXiv:1706.10059, 2017.
+[23] Zhengyao Jiang, Dixing Xu, and Jinjun Liang. Financial trading as a game: A deep reinforce-
+     ment learning approach. Preprint submitted to arXiv, 2017.
+[24] John et al. Jumper. Highly accurate protein structure prediction with alphafold. Nature,
+     596(7873):583–589, Aug 2021.
+[25] Leslie Pack Kaelbling, Michael L Littman, and Anthony R Cassandra. Planning and acting in
+     partially observable stochastic domains. Artificial intelligence, 101(1-2):99–134, 1998.
+[26] Jacob Devlin Ming-Wei Chang Kenton and Lee Kristina Toutanova. Bert: Pre-training of deep
+     bidirectional transformers for language understanding. In Proceedings of NAACL-HLT, pages
+     4171–4186, 2019.
+[27] Corentin Kervadec et al. Unnatural language processing. ArXiv, 2023.
+[28] Mandar Kulkarni, Praveen Tangarajan, Kyung Kim, and Anusua Trivedi. Reinforcement
+     learning for optimizing rag for domain chatbots, 2024. Accepted at AAAI 2024 Workshop on
+     Synergy of Reinforcement Learning and Large Language Models.
+[29] Remi Lam, Alvaro Sanchez-Gonzalez, Matthew Willson, Peter Wirnsberger, Meire Fortunato,
+     Ferran Alet, Suman Ravuri, Timo Ewalds, Zach Eaton-Rosen, Weihua Hu, et al. Graphcast:
+     Learning skillful medium-range global weather forecasting. arXiv preprint arXiv:2212.12794,
+     2022.
+[30] Yang Li, Yangyang Yu, Haohang Li, Zhi Chen, and Khaldoun Khashanah. Tradinggpt: Multi-
+     agent system with layered memory and distinct characters for enhanced financial trading
+     performance, 2023.
+[31] Dakuan Lu, Jiaqing Liang, Yipei Xu, Qianyu He, Yipeng Geng, Mengkun Han, Yingsi Xin,
+     Hengkui Wu, and Yanghua Xiao. Bbt-fin: Comprehensive construction of chinese financial
+     domain pre-trained language model, corpus and benchmark. arXiv preprint arXiv:2302.09432,
+     2023.
+[32] Macedo Maia, Siegfried Handschuh, André Freitas, Brian Davis, Ross McDermott, Manel
+     Zarrouk, and Alexandra Balahur. Www’18 open challenge: financial opinion mining and
+     question answering. In Companion proceedings of the the web conference 2018, pages 1941–
+     1942, 2018.
+[33] Pekka Malo, Ankur Sinha, Pekka Korhonen, Jyrki Wallenius, and Pyry Takala. Good debt or
+     bad debt: Detecting semantic orientations in economic texts. Journal of the Association for
+     Information Science and Technology, 65(4):782–796, 2014.
+[34] Pekka Malo, Ankush Sinha, Pekka Korhonen, Jyrki Wallenius, and Pyry Takala. Good debt
+     or bad debt: Detecting semantic orientations in economic texts. Journal of the Association for
+     Information Science and Technology, 65(4):782–796, 2014.
+
+
+                                                 9
+[35] L. McInnes, J. Healy, and J. Melville. UMAP: Uniform Manifold Approximation and Projection
+     for Dimension Reduction. ArXiv e-prints, February 2018.
+
+[36] National Institute of Standards and Technology (NIST). Reuters dataset at trec. https:
+     //trec.nist.gov/data/reuters/reuters.html, 2024. Accessed: 2024-02-01.
+
+[37] OpenAI. Openai api. https://www.openai.com/, 2024. Accessed: 2024-02-01.
+
+[38] Long Ouyang, Jeff Wu, Xu Jiang, Diogo Almeida, Carroll L Wainwright, Pamela Mishkin,
+     Chong Zhang, Sandhini Agarwal, Katarina Slama, Alex Ray, et al. Training language models to
+     follow instructions with human feedback, 2022. URL https://arxiv. org/abs/2203.02155, 13,
+     2022.
+
+[39] Karl Pearson. Liii. on lines and planes of closest fit to systems of points in space. The London,
+     Edinburgh, and Dublin Philosophical Magazine and Journal of Science, 2(11):559–572, 1901.
+
+[40] Rafael Rafailov, Archit Sharma, Eric Mitchell, Stefano Ermon, Christopher D Manning, and
+     Chelsea Finn. Direct preference optimization: Your language model is secretly a reward model.
+     arXiv preprint arXiv:2305.18290, 2023.
+
+[41] Colin Raffel, Noam Shazeer, Adam Roberts, Katherine Lee, Sharan Narang, Michael Matena,
+     Yanqi Zhou, Wei Li, and Peter J. Liu. Exploring the limits of transfer learning with a unified
+     text-to-text transformer. Journal of Machine Learning Research, 21(140):1–67, 2020.
+
+[42] Nils Reimers and Iryna Gurevych. Sentence-bert: Sentence embeddings using siamese bert-
+     networks, 2019.
+
+[43] Claude Sammut and Geoffrey I. Webb, editors. TF–IDF, pages 986–987. Springer US, Boston,
+     MA, 2010.
+
+[44] John Schulman, Filip Wolski, Prafulla Dhariwal, Alec Radford, and Oleg Klimov. Proximal
+     policy optimization algorithms. arXiv preprint arXiv:1707.06347, 2017.
+
+[45] Raj Sanjay Shah, Kunal Chawla, Dheeraj Eidnani, Agam Shah, Wendi Du, Sudheer Chava,
+     Natraj Raman, Charese Smiley, Jiaao Chen, and Diyi Yang. When flue meets flang: Benchmarks
+     and large pre-trained language model for financial domain. arXiv preprint arXiv:2211.00083,
+     2022.
+
+[46] Claude E Shannon. A mathematical theory of communication. The Bell System Technical
+     Journal, 27(3):379–423, 1948.
+
+[47] ShareGPT. Sharegpt. https://sharegpt.com, 2024. Accessed: 2024-02-01.
+
+[48] Ankur Sinha and Tanmay Khandait. Impact of news on the commodity market: Dataset and
+     results. In Advances in Information and Communication: Proceedings of the 2021 Future of
+     Information and Communication Conference (FICC), Volume 2, pages 589–601. Springer, 2021.
+
+[49] Yejun Soun, Jaemin Yoo, Minyong Cho, Jihyeong Jeon, and U Kang. Accurate stock movement
+     prediction with self-supervised learning from sparse noisy tweets. In 2022 IEEE International
+     Conference on Big Data (Big Data), pages 1691–1700. IEEE, 2022.
+
+[50] Nisan Stiennon, Long Ouyang, Jeffrey Wu, Daniel Ziegler, Ryan Lowe, Chelsea Voss, Alec
+     Radford, Dario Amodei, and Paul F Christiano. Learning to summarize with human feedback.
+     Advances in Neural Information Processing Systems, 33:3008–3021, 2020.
+
+[51] Weihao Tan, Wentao Zhang, Shanqi Liu, Longtao Zheng, Xinrun Wang, and Bo An. True
+     knowledge comes from practice: Aligning llms with embodied environments via reinforcement
+     learning. arXiv preprint arXiv:2401.14151, 2024.
+
+[52] Rohan Taori, Ishaan Gulrajani, Tianyi Zhang, Yann Dubois, Xuechen Li, Carlos Guestrin, Percy
+     Liang, and Tatsunori B. Hashimoto. Stanford alpaca: An instruction-following llama model.
+     https://github.com/tatsu-lab/stanford_alpaca, 2023.
+
+
+                                                 10
+[53] Hugo Touvron, Thibaut Lavril, Gautier Izacard, Xavier Martinet, Marie-Anne Lachaux, Timo-
+     thée Lacroix, Baptiste Rozière, Naman Goyal, Eric Hambro, Faisal Azhar, et al. Llama: Open
+     and efficient foundation language models. arXiv preprint arXiv:2302.13971, 2023.
+
+[54] Hugo Touvron, Thibaut Lavril, Gautier Izacard, Xavier Martinet, Marie-Anne Lachaux, Timo-
+     thée Lacroix, Baptiste Rozière, Naman Goyal, Eric Hambro, Faisal Azhar, et al. LLaMA: Open
+     and efficient foundation language models. ArXiv preprint, abs/2302.13971, 2023.
+
+[55] Hugo Touvron, Louis Martin, Kevin Stone, Peter Albert, Amjad Almahairi, Yasmine Babaei,
+     Nikolay Bashlykov, Soumya Batra, Prajjwal Bhargava, Shruti Bhosale, et al. Llama 2: Open
+     foundation and fine-tuned chat models. arXiv preprint arXiv:2307.09288, 2023.
+
+[56] Laurens van der Maaten and Geoffrey Hinton. Visualizing data using t-sne. Journal of machine
+     learning research, 9(Nov):2579–2605, 2008.
+
+[57] Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez,
+     Lukasz Kaiser, and Illia Polosukhin. Attention is all you need. In Isabelle Guyon, Ulrike von
+     Luxburg, Samy Bengio, Hanna M. Wallach, Rob Fergus, S. V. N. Vishwanathan, and Roman
+     Garnett, editors, Advances in Neural Information Processing Systems 30: Annual Conference
+     on Neural Information Processing Systems 2017, December 4-9, 2017, Long Beach, CA, USA,
+     pages 5998–6008, 2017.
+
+[58] Yizhong Wang, Yeganeh Kordi, Swaroop Mishra, Alisa Liu, Noah A Smith, Daniel Khashabi,
+     and Hannaneh Hajishirzi. Self-instruct: Aligning language model with self generated instruc-
+     tions. arXiv preprint arXiv:2212.10560, 2022.
+
+[59] Yizhong Wang, Yeganeh Kordi, Swaroop Mishra, Alisa Liu, Noah A. Smith, Daniel Khashabi,
+     and Hannaneh Hajishirzi. Self-instruct: Aligning language models with self-generated instruc-
+     tions, 2023.
+
+[60] John Wieting, Jonathan Mallinson, and Kevin Gimpel. Learning paraphrastic sentence em-
+     beddings from back-translated bitext. In Martha Palmer, Rebecca Hwa, and Sebastian Riedel,
+     editors, Proceedings of the 2017 Conference on Empirical Methods in Natural Language
+     Processing, pages 274–285, Copenhagen, Denmark, September 2017. Association for Computa-
+     tional Linguistics.
+
+[61] Huizhe Wu, Wei Zhang, Weiwei Shen, and Jun Wang. Hybrid deep sequential modeling for
+     social text-driven stock prediction. In Proceedings of the 27th ACM international conference on
+     information and knowledge management, pages 1627–1630, 2018.
+
+[62] Shijie Wu, Ozan Irsoy, Steven Lu, Vadim Dabravolski, Mark Dredze, Sebastian Gehrmann,
+     Prabhanjan Kambadur, David Rosenberg, and Gideon Mann. Bloomberggpt: A large language
+     model for finance. arXiv preprint arXiv:2303.17564, 2023.
+
+[63] Qianqian Xie, Weiguang Han, Xiao Zhang, Yanzhao Lai, Min Peng, Alejandro Lopez-Lira, and
+     Jimin Huang. Pixiu: A large language model, instruction data and evaluation benchmark for
+     finance. arXiv preprint arXiv:2306.05443, 2023.
+
+[64] Yumo Xu and Shay B Cohen. Stock movement prediction from tweets and historical prices.
+     In Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics
+     (Volume 1: Long Papers), pages 1970–1979, 2018.
+
+[65] Yi Yang, Mark Christopher Siy Uy, and Allen Huang. Finbert: A pretrained language model for
+     financial communications. arXiv preprint arXiv:2006.08097, 2020.
+
+[66] Xinli Yu, Zheng Chen, Yuan Ling, Shujing Dong, Zongyi Liu, and Yanbin Lu. Temporal data
+     meets llm – explainable financial time series forecasting, 2023.
+
+[67] Haohan Zhang, Fengrui Hua, Chengjin Xu, Jian Guo, Hao Kong, and Ruiting Zuo. Unveiling
+     the potential of sentiment: Can large language models predict chinese stock price movements?,
+     2023.
+
+
+                                                11
+[68] Zhuosheng Zhang, Hanqing Zhang, Keming Chen, Yuhang Guo, Jingyun Hua, Yulong Wang,
+     and Ming Zhou. Mengzi: Towards lightweight yet ingenious pre-trained models for chinese.
+     arXiv preprint arXiv:2110.06696, 2021.
+[69] Daniel M Ziegler, Nisan Stiennon, Jeffrey Wu, Tom B Brown, Alec Radford, Dario Amodei,
+     Paul Christiano, and Geoffrey Irving. Fine-tuning language models from human preferences.
+     arXiv preprint arXiv:1909.08593, 2019.
+
+
+
+
+                                             12
+Appendices
+Appendix Contents
+
+A Definitions and Terminology                                                                           13
+
+B Do Larger Models Produce Richer Embeddings?                                                           14
+    B.1 Experiments . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         16
+    B.2 Results and Main Findings . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .           17
+
+C Additional Details                                                                                    20
+    C.1 FLARE Benchmark Datasets . . . . . . . . . . . . . . . . . . . . . . . . . . . . .              20
+
+D Additional Related Work                                                                               21
+    D.1 History of using PLMs, then LLMs in the Financial domain . . . . . . . . . . . . .              21
+    D.2 More Related Works . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .            21
+
+A     Definitions and Terminology
+Markov Decision Process (MDP) An MDP is defined by a tuple (S, A, T, R, γ, p0 ) where S is
+a set of states (state space), A is a set of actions, T : S × A → Π(S) is the transition function,
+R : S → R is the reward function, γ ∈ [0, 1] is the discount factor, and p0 : S → [0, 1] is the
+distribution over initial states. A policy over an MDP is a function π : S → Π(A), and is optimal if it
+maximizes the expected discounted sum of rewards.
+                                                                    !
+                                                     X
+                                                              i
+                                          L = Eπ,T           γ R(si ) ,                                 (5)
+                                                     si ∈τ
+where τ = (s0 , a0 , . . . , sT ) is a trajectory.
+
+Partially Observable Markov Decision Process (POMDP) A POMDP is a generalisation of an
+MDP defined by the tuple (S, A, T, O, ω, R, γ, p0 ) where O is a set of observations and ω : S →
+Π(O) is the observation function. An agent in a POMDP thus only receives an observation (i.e.,
+partial information about the state) rather than the actual state of the environment. Therefore, policies
+on POMDPs act based on the history of observations received and actions taken at timestep t.
+
+Belief MDPs Since using the complete history is impractical, many algorithms instead use belief
+states b : O → Π(S), which is a probability distribution over possible states updated at each timestep,
+given history ht comprising of previous observations. Intuitively, it can be thought of an agent
+maintaining a ‘belief’ – a probability distribution over what it thinks the true state of the environment
+might be.
+The belief update after taking the action a ∈ A and receiving observation o ∈ O is done through the
+following equation:
+                       bao (s′ ) = P (s′ | b, a, o)
+                                   ω (s′ , o) s T (s, a, s′ ) b(s)
+                                             P
+                                 =                                        ∀s′ ∈ S,                      (6)
+                                             P (o | b, a)
+where P (o | b, a) = s′ ω (s , o) s T (s, a, s′ ) b(s).
+                             ′
+                    P              P
+
+We can formulate any POMDP problem as an MDP over belief states (author?) [25]. Thus, an
+agent’s belief state at time t, bt can be seen as a sufficient statistic of the history ht towards deciding
+optimal actions.
+
+
+                                                     13
+B    Do Larger Models Produce Richer Embeddings?
+
+
+
+
+Figure 4: Information Gain in Clustered Prompt Embeddings (IG-CluPE): A novel method of
+measuring a LLM’s ability to capture rich semantic contextualization of a corpus of text prompts with
+corresponding classifications. Prompt embeddings are extracted from outputs of the last-hidden-layer
+of transformer models to create an embedding space optimized for linear separability of points from
+each class. The effectiveness of a model’s ability to group points with similar features together is
+measured through t-SNE clustering and information gain.
+
+
+In this section, we do an analysis of prompt embeddings to provide evidence for the efficacy of LLM
+alignment finetuning, and the information density of NIFTY over other Flare stock movement datasets.
+When processing prompts, transformer models like LLaMA-2 [55] produce large-dimensional vectors
+that capture the structure and semantic features. Consequentially, prompt embeddings localized in
+a group contain more similar semantic features than those of sentences of further distance in the
+embedding space [60]. Specifically, we investigate to what degree a model’s embedding is able
+to group prompts identical market movement directions together. To do this we use t-SNE [56] to
+generate embeddings for all NIFTY, ACL18, BigData22, and CIKM18 prompts, we measure the
+Information Gained (IG) after clustering.
+
+
+IG-CluPE: Information Gain in Clustered Prompt Embeddings Generating rich embeddings
+from large langugage model prompts has been a key research topic for a number of years now. A
+properly trained LLM can produce an embedding space that captures deep prompt-wise semantic
+relationships. Using pretrained transformer [57] based architectures such as GPT [6], T5 [41], BERT
+[26], and LLaMA-2 [55] have a proven ability to capture semantic structures of prompts in richest
+ways possible. With IG-CluPE, we propose a method that uses prompt embeddings from LLaMA-2’s
+last hidden layer, and we use information gain in prompt clustering to measure the information
+density of the produced embedding space in order to capture the power of our models and to measure
+information richness of a suite of financial market movement datasets.
+Generating information gain of an embedded space from IG-CluPE is outlined in these steps:
+
+
+1. Embedding Generation: We feed through each tokenized prompt (xp ) through our LLaMA-2
+model, extracting and saving the outputs from the final hidden layer of the transformer as prompt
+embeddings.
+
+
+2. Prompt Clustering: Once embeddings are generated for all prompts, we use t-distributed
+Stochastic Neighbor Embedding (t-SNE) [56] to cluster all prompts. For purposes of visualization we
+also use HDBSCAN [7] for creating cluster figures in Cartesian space.
+
+
+3. Information Gain Measurement: We measure the information gain of clustering each prompt
+with equation 14, where L is a set of M tags (l1 , l2 , . . . , lM ), T is a multiset of N tags such that each
+element t ∈ T is also in L, and {P1 , P2 , . . . , PK } is a partition of T into K clusters.
+
+
+                                                     14
+                                          |{i ∈ T : label of i = l}|
+                                 p(l, T ) =                                                         (7)
+                                                     |T |
+                                            X
+                                  H(T ) = −     p(l, T ) log2 p(l, T )                              (8)
+                                                l∈L
+                                              K
+                                              X |Pk |
+                                HC (P ) =                  H(Pk )                                   (9)
+                                                    |T |
+                                              k=1
+                                     IG = HC (P ) − H(T )                                          (10)
+
+Intuition and reasoning The intuition behind using a last-hidden-layer embedding clustering-based
+approach to measure information richness is rooted in the optimization processes of classification
+models. By analyzing the embeddings from the final hidden layer of a neural network, we can assess
+how well the model captures and discriminates between different classes of data. Clustering these
+embeddings allow us to both qualitatively and quantitatively evaluate the separability and density
+of the data representations, reflecting the model’s ability to generalize and its sensitivity to various
+financial features. This approach not only offers insights into the model’s internal representations but
+also allows us to generalize which datapoints share pertinent features to stock movement prediction.
+By using the last-hidden-layer of a transformer architecture, preceding a single-layer fully connected
+neural module, we ensure that during training the model is optimized for linear separability of the
+last-hidden-layer embedding space. Therefore, we pose that in an optimized model a single data point
+has an increased probability of being surrounded by data points of the same class, as compared to a
+worse performing model. We then borrow a technique of measuring the degree of cluster homogeneity
+through information gain in decision tree optimization, described in equations 7 - 14.
+
+Related Works with Last Layer Embeddings Generating prompt embeddings with LLMs is a rich
+and vibrant field of study, owing to their usefulness in knowledge representation in a field dominated
+by “black box” algorithms. Examples like Jiang et al. (2023) [21] enhancing sentence embeddings
+through in-context learning, Kervadec et al. (2023) [27] analyzing responses to machine-generated
+prompts, reveal significant differences in model responses and network processing pathways.
+
+Advantages of IG-CLuPE over classification accuracies Although we state that a model’s IG-
+CluPE score is proportional of the model’s ability to perform a downstream classification task it
+was optimized for, we find that using IG-CluPE has a set of marked advantages over only using
+classification accuracy for model evaluation. Clustering prompt allows us to better interpret model
+decision, and lets us view which prompt features the model finds useful in prompt classification.
+Whereas viewing model performance solely through the lens of classification accuracy groups each
+prompt into one of N categories, IG-CluPE allows us to peer into the prompt space and visualize how
+the model groups similar points. We can look at false negatives and see which other prompts are
+closest to that prompt in the embedding space.
+Model information density analysis through IG-CluPE is additionally insightful in the domain of
+comparing the efficacy of similar LLM models, or when comparing the information density of similar
+datasets. A IG-CluPE can guide model design by peering into the inner workings of the model
+and identifying weak points. For example, in the context of semantic classification, if a model
+predominantly groups prompts of classes HAPPY and EUPHORIC together, we could tweak training
+methodology to include more cases of these classes in the dataset. Then another embedding space
+can be created, and results compared. Additionally, we can also look at how information density
+in the context of identically trained models embedding prompts of similar datasets. A dataset with
+a modified/additional set of features can guide the models ability to correctly classify text phrases.
+A clustered embedding space for each dataset can highlight how our model utilize changes in the
+feature set.
+In this section, we test both of these cases by using IG-CluPE to measure information richness of
+models with three distinct architecture types (encoder-only, decoder-only and encoder-decoder) with
+increasing sizes (by model parameters).
+
+
+                                                      15
+B.1   Experiments
+
+Testing if larger models create richer embeddings is predicated on a model’s ability to group datapoints
+with similar features together. The features we measure are realized in three tasks: market movement,
+location, and genre. Each headline in the NIFTY dataset contains a single “Tag” that acts as a label
+for the category to which the headline belongs. For each task, we subsample the NIFTY, taking
+only task-specific tags and omitting all other rows. The tags used in the location and genre tasks
+are designed to be mutually exclusive, so a data point cannot correctly belong to two clusters. A
+well-performing model will create homogeneous clusters, consisting of headlines with the same tag.
+For the market movement task, we are interested in measuring how an LLM’s semantic perception of
+a news headline can be indicative of market movement, so we only include tags relating to markets
+and finance. Further, in this task, we are not interested in clusters with the homogeneous tags, but
+instead we measure whether headlines in a cluster are indicative of homogeneous market movement.
+A well performing model clusters points with similar direction and magnitude of market movement
+from the date that each headline was published. Datasets N IF T YL , N IF T YG , and N IF T YM M
+are created as subsets of NIFTY with only their corresponding tags. The tags used are shown in
+Table 7.
+
+
+                        Table 7: Summary of Tasks and Their Characteristics
+       Task                                        Tags                          Headline Count
+       Market Movement            Finance, Business, Markets, Earnings                69,068
+       Location              U.S, Europe, Asia, Middle East, Latin America            49,446
+       Genre                 Politics, World News, Business and Economy,             382,698
+                            Science and Environment, Health, Entertainment,
+                             Sports, Opinion and Editorial, Human Interest
+
+
+
+For each model architecture, we test multiple sizes of pretrained models, each with a different number
+of parameters. Each model was tested using Huggingface’s transformer package [20], with the
+exception of the OPENAI-ADA2, OPENAI-SMALL, and the OPENAI-LARGE models, whose
+embeddings were gathered using OpenAI’s API [37]. Parameter counts have not been disclosed
+for any of their embedding models, however OpenAI have noted that OPENAI-SMALL is a larger
+model than OPENAI-LARGE. For the T5 models, we used the small, base, and large models; and
+for the BERT models we used the tiny, mini, small, medium and base models. Parameter counts for
+each public model are available in Table 8. Model’s GPT2, T5, and BERT were chosen to include a
+decoder-only, encoder-decoder, and encoder-only model respectively.
+For each model, we generated embeddings for each headline in N IF T YM M , N IF T YL , and
+N IF T YG datasets. Each model inputs a tokenized headline and outputs an embeddings (model
+embeddings are shown in 8). In order to better visualize each embedding space, we used the t-
+distributed Stochastic Neighbor Embedding (t-SNE) [56] algorithm in order to reduce the dimensions
+of each embedding into 2 dimensions that are then plotted. t-SNE was chosen as its density-based
+approach outperformed principle component analysis (PCA) and uniform manifold approximation
+and projection (UMAP) [39, 35] in putting headlines into discrete clusters.
+After the dimensionality of each embedding is reduced to 2 with t-SNE, we use HDBSCAN [7] to
+cluster our set of datapoints into discrete clusters. We require a minimum cluster size of 10 points.
+Datapoints that do not fit into a cluster are marked as outliers and put into their own “outlier" cluster.
+To quantify the information gain achieved through clustering, we initially computed the entropy of
+the unclustered multiset of tags in N IF T YL , denoted TL . The entropy for the base tags, H(TL ),
+was calculated using the equation 12. Following clustering with HDBSCAN, we computed the total
+entropy of the set of clusters P, HC (PT ), using equation 13. Information gain associated with the
+clustering of location tags in described in equation 14, and produced IGL = HC (PT ) − H(TL ) [46].
+This process is repeated for the genre tasks, using dataset N IF T YG .
+
+
+                                                   16
+                                            |{i ∈ T : label of i = l}|
+                                   p(l, T ) =                                                           (11)
+                                                       |T |
+                                              X
+                                    H(T ) = −     p(l, T ) log2 p(l, T )                                (12)
+                                                  l∈L
+                                                K
+                                                X |Pk |
+                                  HC (P ) =                  H(Pk )                                     (13)
+                                                      |T |
+                                                k=1
+                                       IG = HC (P ) − H(T )                                             (14)
+
+where L is a set of M tags (l1 , l2 , . . . , lM ), T is a multiset of N tags such that each element t ∈ T is
+also in L, and {P1 , P2 , . . . , PK } is a partition of T into K clusters.
+For the market movement task, each headline is associated with a percent daily change in market value.
+Given its continuous nature, we adopted a variance-based approach as an alternative to information
+gain [19]. The initial variance, σ 2 (T ) (equation15), was calculated across the embeddings before
+clustering. Post-clustering, the variance within each cluster, σ 2 (Pk ), was computed, and a weighted
+sum of these variances provided the overall variance after clustering, σC2 (P ) (equation 16). The
+reduction in variance, is denoted RV , and is described in equation 17.
+
+
+                                        σ 2 (T ) = Var(T )                                              (15)
+                                                      K
+                                                      X      |Pk | 2
+                                        σC2 (P ) =                 σ (Pk )                              (16)
+                                                              |T |
+                                                      k=1
+                                           RV = σ (T ) − σC2 (P )
+                                                       2
+                                                                                                        (17)
+
+This variance reduction approach aligns with our objective to discern the LLM’s capability to
+semantically cluster financial news in a manner indicative of market movement. A model that is
+able to cluster headlines with similar percent-changes in market movement, leads to low per-cluster
+market movement variance, and a higher levels of information gained post-clustering.
+
+B.2   Results and Main Findings
+
+Information gain resulted from clustering our list of model’s embeddings are summarized in Table 7,
+and Figure 5. Overall, we find that there is a strong trend that models with a larger amount of
+parameters have a higher amount of information gain in the market movement, location, and
+genre tasks. This leads credence to imply that larger models have the capability of creating richer
+embeddings on a plethora of tasks, and using larger models can lead to bigger gains in downstream
+tasks such as predicting market movement.
+Images of subset of model clusters are available in Figure 3.
+
+
+
+
+                                                        17
+                        Table 8: Model Performance and Information Gain
+                                                        Reduction of Variance Information Gain
+  Model              Parameter Count Embedding Size
+                                                         Market Movement Location Genre
+  BERT-TINY                 4M               128                 0.38            1.00        0.80
+  BERT-MINI                11M               256                 0.55            1.27        1.18
+  BERT-SMALL               29M               512                 0.58            1.60        1.34
+  BERT-MEDIUM              41M               512                 0.57            1.57        1.33
+  BERT-BASE               109M               768                 0.61            1.68        1.32
+  BERT-LARGE              340M              1024                 0.59            1.33        1.30
+  T5-SMALL                 60M               512                 0.60            1.48        1.31
+  T5-BASE                 222M               768                 0.55            1.51        1.37
+  T5-LARGE                770M              1024                 0.58            1.61        1.39
+  GPT2-SMALL              124M               768                 0.52            1.07        1.02
+  GPT2-MEDIUM             355M              1024                 0.55            0.77        0.97
+  GPT2-LARGE              774M              1280                 0.56            1.36        1.35
+  GPT2-XL                 1.5B              1600                 0.53            1.55        1.30
+  OPENAI-SMALL                -             1536                 0.45            1.88        1.33
+  OPENAI-LARGE                -             3072                 0.49            1.89        1.36
+
+
+
+
+   (a) Market Movement Task              (b) Location Task                  (c) Genre Task
+Figure 5: Reduction in variance (a) and information gain (b-c) added when clustering model
+embeddings together on the market movement, location, and genre tasks. Multiple sizes of GPT2
+(blue), T5 (green), and BERT (red) models are plotted with trend line showing increase in parameter
+count leading to higher clustered reduction in variance and information gain. Strong correlations
+between parameter count and information gain are shown for all 3 model types in the location and
+genre tasks. In the market movement task, variance is reduced when parameter counts are increased
+for the GPT2 and BERT models, but not for T5 models. Although not shown in (a-c), due to having
+undisclosed parameter counts, OPENAI-LARGE outperformed OPENAI-SMALL in each task. All
+results are available in Table 8.
+
+
+
+
+                                                18
+(a) SMALL - Market Movement            (b) SMALL - Location               (c) SMALL - Genre
+
+
+
+
+(d) MEDIUM - Market Move-
+ment                                  (e) MEDIUM - Location               (f) MEDIUM - Genre
+
+
+
+
+(g) LARGE - Market Movement            (h) LARGE - Location                (i) LARGE - Genre
+Figure 6: Visualizations of 2D t-SNE projections of embedded clusters on market movement, location,
+and genre tasks for models GPT2-SMALL, GPT2-MEDIUM, and GPT2-LARGE. Each point is a
+reduced and clustered headline embedding from N IF T Y with tags outlines in Table 7. Each colour
+represent a cluster of at least 10 points. The background purple hue are points that belong to the
+"outlier" cluster. Results in Table 8 suggest larger models produce more granularity of semantic
+clustering.
+
+
+
+
+                                                19
+C      Additional Details
+C.1    FLARE Benchmark Datasets
+
+  Table 9: The dataset details in the FLARE Benchmark, reproduced here from [63] as reference.
+Data        Task                            Raw Instruction Data Types                Modalities       License
+FPB       sentiment analysis            4,845        48,450 news                      text              CC BY-SA 3.0
+FiQA-SA sentiment analysis              1,173        11,730 news headlines, tweets text                 Public
+Headline  news headline classification 11,412        11,412 news headlines            text              CC BY-SA 3.0
+NER       named entity recognition      1,366        13,660 financial agreements      text              CC BY-SA 3.0
+FinQA     question answering            8,281         8,281 earnings reports          text, table       MIT License
+ConvFinQA question answering            3,892         3,892 earnings reports          text, table       MIT License
+BigData22 stock movement prediction 7,164             7,164 tweets, historical prices text, time series Public
+ACL18     stock movement prediction 27,053           27,053 tweets, historical prices text, time series MIT License
+CIKM18    stock movement prediction 4,967             4,967 tweets, historical prices text, time series Public
+
+
+
+Table 10: Example prompts for the tasks in the FLARE Benchmark, reproduced here from [63] as
+reference
+Data      Prompt
+FPB       "Analyze the sentiment of this statement extracted from a financial news article.
+          Provide your answer as either negative, positive or neutral.
+          For instance, ’The company’s stocks plummeted following the scandal.’ would be classified as negative."
+FiQA-SA "What is the sentiment of the following financial {category}:
+          Positive, Negative, or Neutral?"
+Headline  "Consider whether the headline mentions the price of gold.
+          Is there a Price or Not in the gold commodity market indicated in the news headline?
+          Please answer Yes or No."
+NER       "In the sentences extracted from financial agreements in U.S. SEC filings,
+          identify the named entities that represent a person (‘PER’), an organization (‘ORG’),
+          or a location (‘LOC’). The required answer format is: ‘entity name, entity type’.
+          For instance, in ’Elon Musk, CEO of SpaceX, announced the launch from Cape Canaveral.’,
+          the entities would be: ’Elon Musk, PER; SpaceX, ORG; Cape Canaveral, LOC’"
+FinQA     "Given the financial data and expert analysis, please answer this question:"
+ConvFinQA "In the context of this series of interconnected finance-related queries and the additional information
+          provided by the pretext, table data, and post text from a company’s financial filings,
+          please provide a response to the final question. This may require extracting information
+          from the context and performing mathematical calculations. Please take into account the information provided
+          in the preceding questions and their answers when formulating your response:"
+BigData22 "Analyze the information and social media posts to determine if the closing price of {tid}
+          will ascend or descend at {point}. Please respond with either Rise or Fall."
+
+
+
+FPB(Financial Phrase Bank) Introduced by [33]. It contains 14,780 example sentences from
+finance related news which are labelled positive, negative or neutral by experts in the field.
+
+FiQA-SA Introduced by [32]. It contains a total of 1,174 examples from news headlines and tweets.
+Each example contains the sentence and the sentence snippet associated with the target entity, aspect,
+and sentiment score. An Aspect label (Level 1) takes on one of four possible labels (Corporate,
+Economy, Market or Stock), and Level 2 Aspect label takes on one of twenty-seven possible labels
+(Appointment, Risks, Dividend Policy, Financial, Legal, Volatility, Coverage, Price Action, etc.).
+
+News Headline Classification           Introduced by [48]. Applicable only the the commodities market,
+specifically gold.
+
+NER (Named Entity Recognition) This task aims to detect and isolate crucial financial entities
+such as persons, organizations and locations. In the FLARE benchmark, the authors used the FIN
+dataset [1] which includes sentences from the public financial agreements through U.S. Security and
+
+
+                                                         20
+Exchange Commission(SEC) filings and manually annotated entity types from LOCATION(LOC),
+ORGANIZATION(ORG) and PERSON(PER). (Adopted from 63)
+
+FinQA For this task, the authors use two datasets; FinQA [8] and ConvFinQA [9]. FinQA consists
+of Q&A pairs annotated by experts and their corresponding earnings reports from S&P 500 companies.
+ConvFinQA is a multi-turn Q&A version of the FinQA.
+
+Stock Movement Prediction Datasets and Tasks: Flare-SM tasks FLARE proposed by (au-
+thor?) [63], extends to include one financial prediction task – the CIKM dataset [61] as an evaluation
+task among (four) other general financial NLP tasks. Under the hood, this benchmark is a fork of the
+‘lm-eval‘ harness [13] with addendums. Other stock price movement prediction from social dataset
+include StockNet [64] which is mainly stock tweets of 88 stock tickers from 9 financial market
+industries from Twitter over two years (from 2014-2015) aligned with their corresponding historical
+price data. BigData22 [49] is another more recent tweets dataset comprising of tweets about 50 stock
+tickers during the period 2019-07-05 to 2020-06-30.
+
+D     Additional Related Work
+In this section we enclose works encompassing ML/AI/RL based techniques for financial mar-
+ket downstream tasks, specifically tasks pertaining to market forecasting (that can be movement
+prediction, or, regression tasks of price forecasting).
+
+D.1   History of using PLMs, then LLMs in the Financial domain
+
+Many PLMs for the financial domain have been proposed by continual pre-training PLMs with
+large-scale financial texts. [3] proposed the first financial PLM called FinBERT that pre-trained
+BERT [26] with open released financial corpus such as TRC2financial [36] and Financial Phrase
+Bank [34]. FinBERT outperforms neural network methods such as LSTM in financial sentiment
+classification tasks. [65] further proposed FinBERT by pre-training BERT with a 4.9 billion tokens
+financial communication corpus, which outperforms BERT on three financial sentiment classification
+datasets. [45] proposed FLANG, a financial PLM with BERT and ELECTRA [11] as the backbone.
+Besides English, financial PLMs in other languages, such as Chinese, were also proposed, such as
+Mengzi-fin [68] and BBT-FinT5 [31].
+
+Financial LLM Evolution Latest, [62] proposed BloombergGPT, the first financial large language
+model with 50 billion parameters, that is pre-trained with mixed datasets from the general and
+financial domain. However, neither the model nor pre-trained domain datasets are released. The
+model is also not instruction-following like other LLMs such as ChatGPT and GPT-4. Meta AI’s
+LLaMA [53] was the first open-source LLM with parameters ranging from 7B and 13B to 65B that
+gained widespread traction in the research and open-source community. LLaMA-13B has comparable
+and even better performance than GPT-3 [5] with 175B parameters on common sense reasoning
+tasks. Following efforts have been proposed to improve LLaMA for instruction following like
+ChatGPT, by instruction tuning. Such as the Alpaca [52] model by fine-tuning LLaMA-7B with 52K
+instruction-following samples generated with the self-instruct method [58]. [10] proposed Vicuna-
+13B by fine-tuning LLaMA-13B with 70K conversation data from ShareGPT [47]. It can generate
+better answers to user’s questions compared with Alpaca. However, there are no open-sourced LLMs
+and instruction-tuning data entirely focused on the financial domain. FinMA [63] series of model
+along with the recently release Flare benchmark aims to fill this void, however, these models uses
+(Llama 1 [54]) as the base model that were not tuned to be instruction following assistants.
+
+D.2   More Related Works
+
+We enclose further works from related literature with high-level breakdown of their key contributions
+in each that may be of interest to target audience at the intersection of finance, RL and downstream
+financial tasks.
+
+      1. Financial Trading as a Game: A Deep Reinforcement Learning Approach [23]
+         • Stock trading AI
+
+
+                                                 21
+   • Stock market as a dynamic environment that can be modeled as a game
+   • Deep Q Network learns to trade from market data features
+2. A Deep Reinforcement Learning Framework for the Financial Portfolio Management Prob-
+   lem [22]
+   • DRL to dynamically allocate funds among a set of assets
+   • MDPs to model the portfolio management task and employs a policy gradient method to
+     optimize the investment strategy
+3. True Knowledge Comes from Practice: Aligning LLMs with Embodied Environments via
+   Reinforcement Learning [51]
+   • Uses powers of LLM knowledge base, and RL’s environment alignment to make better
+     decisions
+   • novel parameter-efficient training architecture where the actor and critic share one frozen
+     LLM equipped with low-rank adapters (LoRA) updated by PPO
+4. Stock Market Prediction Using Deep Reinforcement Learning [4]
+   • Introduction of a New Framework: Proposes a combined architecture leveraging ANN,
+     LSTM, NLP, and DRL techniques for predicting stock market trends, specifically focusing
+     on gold stocks.
+   • Utilization of Sentiment Analysis: Employs natural language processing to process news
+     and social media data, enhancing the prediction accuracy through sentiment analysis.
+   • Incorporation of Historical Data: Uses historical stock price data from major platforms
+     like SandP, Yahoo, and NASDAQ to inform the predictive model.
+   • Application of LSTM and VMD: Applies LSTM networks for price prediction and
+     Variational Mode Decomposition (VMD) for signal processing, improving prediction
+     reliability.
+   • Innovative Use of BERT and TF-IDF: Enhances sentiment analysis phase by fine-tuning
+     BERT models with TF-IDF for maximum accuracy in interpreting financial news senti-
+     ment.
+   • Conclusive Evidence of Efficacy: Provides conclusive results showing the effectiveness
+     of the integrated approach in predicting stock market trends, particularly for gold stocks,
+     with high accuracy and improved profitability potential.
+5. LLM-Informed Multi-Armed Bandit Strategies for Non-Stationary Environments [12]
+   • innovative strategy for the multi-armed bandit problem in dynamic environments by
+     integrating large language models (LLMs) to guide decision-making.
+   • nparameter-efficient architecture combining LLMs with reinforcement learning to opti-
+     mize the balance between exploration and exploitation.
+6. Temporal Data Meets LLM – Explainable Financial Time Series Forecasting([66])
+   • Introduction to LLM in Finance: Investigates LLMs’ capability for explainable financial
+     forecasting, addressing challenges like cross-sequence reasoning and multi-modal signal
+     integration.
+   • Methodology: Utilizes NASDAQ-100 stock data, company metadata, and economic/finan-
+     cial news for LLM-based forecasting, employing GPT-4 and Open LLaMA models.
+   • Experiments with GPT-4 and Open LLaMA: Demonstrates zero-shot/few-shot inference
+     and fine-tuning techniques to enhance forecasting performance.
+   • Superior Performance Over Traditional Models: Shows that LLM approaches, particu-
+     larly GPT-4 with Chain of Thought (COT), outperform traditional ARMA-GARCH and
+     gradient-boosting tree models in accuracy and explanation quality.
+   • Future Directions: Suggests further research into extending studies to other stock indexes,
+     integrating more data types, and exploring fine-tuning of larger LLMs for enhanced
+     reasoning capabilities.
+7. Unveiling the Potential of Sentiment: Can Large Language Models Predict Chinese Stock
+   Price Movements?[67]
+   • Benchmark and Framework Development: The authors introduce a comprehensive bench-
+     mark and a standardized back-testing framework to objectively assess the performance of
+     various LLMs in extracting sentiment factors from Chinese financial news texts.
+
+
+                                           22
+   • Model Comparison: Three types of models are compared: generative LLM (ChatGPT),
+     Chinese language-specific pre-trained LLM (Erlangshen-RoBERTa), and financial domain-
+     specific fine-tuned LLM classifier (Chinese FinBERT).
+   • Sentiment Extraction and Trading Strategy: The study involves extracting sentiment
+     factors from a large volume of Chinese news summaries and constructing quantitative
+     trading strategies to evaluate the models’ performance through back-tests.
+   • Results: The Erlangshen-RoBERTa model outperforms the others in terms of annual return,
+     risk-adjusted return, and excess return, demonstrating the importance of language-specific
+     pre-training and fine-tuning in sentiment analysis for the Chinese stock market.
+   • Conclusions: The research highlights the potential of LLMs in enhancing quantitative
+     stock trading strategies by leveraging sentiment analysis, emphasizing the effectiveness of
+     language-specific models and methodologies over general model size for Chinese financial
+     texts.
+8. Reinforcement Learning for Optimizing RAG for Domain Chatbots [28]
+   • The paper presents a method to optimize Retrieval Augmented Generation (RAG) for
+     domain chatbots by using Reinforcement Learning (RL) to reduce the number of tokens
+     required from a Large Language Model (LLM), thus saving costs while maintaining or
+     slightly improving accuracy.
+   • It introduces a policy-based model that decides whether to fetch FAQ context for a query
+     or not, demonstrating significant cost savings ( 31percent) and improved retrieval accuracy
+     through experimental results.
+9. TradingGPT: Multi-Agent System with Layered Memory and Distinct Characters for En-
+   hanced Financial Trading Performance [30]
+   • Introduces a multi-agent framework utilizing Large Language Models (LLMs) with
+     layered memories to improve financial trading decisions, aligning closer to human memory
+     processes.
+   • Proposes a novel method where trading agents are equipped with individualized charac-
+     ters and risk preferences to diversify trading strategies and enhance market opportunity
+     identification.
+   • Incorporates real-time multi-modal data processing for comprehensive financial analysis,
+     enabling agents to adapt quickly to market changes for both daily and high-frequency
+     trading.
+   • Details the system architecture, including memory formulation based on individual and
+     inter-agent experiences, and the design of training and testing workflows to optimize
+     trading strategies.
+   • Demonstrates potential for superior trading performance through the simulation of realistic
+     trading scenarios, aiming for future application in various domains beyond finance, like
+     gaming and healthcare.
+
+
+
+
+                                           23
+
