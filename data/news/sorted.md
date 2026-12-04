@@ -1,44 +1,44 @@
 # छँटी हुई खबरें — 2026-12-04 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
 
-कुल headlines 1171, छँटी 509, काम की (ताकत ≥3, fact, एक कहानी एक बार) 176, अफ़वाह/राय/clickbait 142
+कुल headlines 1171, छँटी 767, काम की (ताकत ≥3, fact, एक कहानी एक बार) 334, अफ़वाह/राय/clickbait 131
 
-- [5/positive] PIRAMAL: Piramal Pharma Gets USFDA EIR for UK Manufacturing Facility - Rediff MoneyWiz
-- [4/none] rates: RBI keeps repo rate unchanged at 5.25%, retains neutral policy stance - DD News
-- [4/negative] rates: India’s RBI Set for a Second Consecutive Interest-Rate Hike - Bloomberg
-- [4/positive] INDHOTEL: Indian Hotels raises FY27 revenue growth guidance after strong Q2 results - Business Standard
-- [4/positive] Tax: GST Council removes arrest powers of tax officers, eases compliance rules for businesses - DD News
-- [4/positive] Defense: Two gazette notifications and sweeping changes in the DRDO - India Today
-- [4/negative] Foreign Investment: Cabinet approves changes in FDI rules for investments from countries sharing land border with India - DD News
-- [4/mixed] Textiles: India-US Trade Deal: Will a Proposed 17% Tariff Give Indian Textiles an Edge? | Retail News India - Apparel Resources
-- [4/negative] Exports: US 17% tariff deal to offer limited edge, leave Indian exporters behind 52 economies: GTRI - Daily Excelsior
-- [4/negative] Exports: India to lose out despite lower US tariff: GTRI flags wider exporter disadvantage - Telegraph India
-- [4/negative] Trade: A 17% US tariff may not be a win for India: GTRI flags disadvantage against 52 economies - Moneycontrol.com
-- [4/negative] Market: लगातार दूसरे दिन टूटा शेयर बाजार, सेंसेक्स 852 और निफ्टी 223 अंक लुढ़का, निवेशकों के डूबे 5.94 लाख करोड़ रुपये - युगवार्ता
-- [4/negative] KOTAKBANK,TCS: Sensex Crash: खुलते ही बाजार धड़ाम, 700 अंक टूटा सेंसेक्स, निफ्टी 25,750 के नीचे; कोटक बैंक-TCS 2% टूटे - ETV Bharat
-- [4/negative] Gold: UBS Group: Year-end gold price target lowered to $4,250; long-term outlook remains supported by central bank buying demand - Moomoo
-- [4/positive] Gold: Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off - The Korea Times
-- [4/mixed] Gold: Gold Forecast: XAU/USD Rebounds Off Support, While Goldman Sachs Cuts Gold Targets - FXLeaders
-- [4/negative] IT: Salesforce Earnings Beat Estimates But Weak Q4 Outlook Raises Concerns For Indian IT Stocks - Kotak Neo
-- [4/positive] Aerospace/Defense: Maharashtra's InspeCity Secures Taiwan Deal for 17 Satellite Propulsion Systems - Analytics India Magazine
-- [4/negative] Trade: India-US trade deal finalised multiple times but changing US policies delayed progress: Piyush Goyal - Devdiscourse
-- [4/negative] PAYTM: The India Bet Warren Buffett Never Made: Paytm, POSCO And Deals That Fizzled - Outlook Business
-- [4/positive] VEEGALAND: Equism Capital buys ₹7-crore stake in Veegaland Developers via bulk deal - ET Realty
-- [4/positive] BEML: BEML Secures ₹767.54 Crore Defence Order for Self-Propelled Mine Buriers; Shares Rise 0.05% - HDFC Sky
-- [4/positive] BEML: BEML Limited rebounds 17% in one month after order - Multibagg AI
-- [4/positive] MIDHANI: MIDHANI Share Price: Aerospace Orders to Drive Growth - Univest
-- [4/positive] BEML: BEML shares gain 2% on bagging order worth over ₹767 crore from defence ministry; check details - Upstox
-- [4/positive] BEML: BEML bags ₹767.54 crore order from Defence Minsitry; Order book tops ₹20,000 cr - The Financial Express
-- [4/positive] MANAKSIA: Multibagger stock Manaksia Coated surges 11% on ₹800 crore MoU with 3 OEMs - Business Standard
-- [4/positive] APLAPOLLO: APL Apollo zooms 5% as Tata Steel revises deal; what's driving the stock? - Business Standard
-- [4/positive] ENCUBE: Encube Ethicals to float ₹2,830 cr IPO, price band set at ₹625-₹657 - ETPharma
-- [4/positive] AUROPHARMA: Aurobindo Pharma arm receives US FDA report for Andhra Pradesh unit; inspection closed - CNBC TV18
-- [4/positive] Investment: SETL invests ₹70 Cr for 19.19% stake in GL HAKKO - scanx.trade
-- [4/negative] Green Energy: Indian Green Energy Stocks Trade Lower as Sensex Drops 1%, Sectoral Selling Pressure Intensifies (02 December 2026) - SolarQuarter
-- [4/positive] Solar Energy: India’s Solar Capacity Reaches 175 GW, Contributing 31% To Total Installed Power Capacity - SolarQuarter
-- [4/positive] Trade: US largely puts tariff framework in place, says Goyal; hopeful of crossing hump on trade deal in near future - The New Indian Express
-- [4/negative] Tariff: Trump says tariffs making US rich, claims over $22 trillion in manufacturing investments - ET Manufacturing
-- [4/negative] Tariff: Trump Team Revs Up Messaging to Sell Unpopular Tariffs - Bloomberg
-- [4/positive] Trade: India flags positive signs from US trade talks in New Delhi - Free Malaysia Today
-- [4/positive] Trade: India and U.S. conclude three-day discussions on initial trade agreement phase - FlipItMoney
-- [4/positive] Trade: India, US conclude 3-day BTA negotiations - The Pioneer
-- [4/negative] Tariff: "Because of Tariffs more money flowing into US": Trump bats for tariffs, claims "financial numbers up" because of them - Babushahi.com
+- [5/negative] Finance: The RBI's next monetary policy decision is due tomorrow, with most economists and bankers anticipating a repo rate hike. A CNBC-TV18 poll shows 80% expect a 25-
+- [5/none] Finance: RBI policy meeting tomorrow: What lies ahead for interest rates, bond yields and debt mutual fund investors? - Livemint
+- [5/none] Finance: RBI MPC Meeting December 2026: Schedule, repo rate decision time, expectations - CNBC TV18
+- [5/negative] Finance: India’s RBI Set for a Second Consecutive Interest-Rate Hike - Bloomberg
+- [5/negative] Macro: RBI MPC: 90% of economists see 25 bps rate hike; GDP growth forecast may be raised - CNBC TV18
+- [5/negative] Macro: RBI MPC: Is another rate hike coming despite strong GDP growth? - India Today
+- [5/negative] Macro: RBI likely to hike rates, growth set to moderate in second half - Forbes India
+- [5/negative] Macro: Strong GDP growth leaves the RBI with a harder rate call | Policy Circle - Policy Circle
+- [5/negative] Macro: Inflation vs growth: Is RBI poised to front-load a 50 bps hike or opt for 25 bps in Dec? - The Financial Express
+- [5/positive] Sigma Advanced Systems: Multibagger defence stock Sigma Advanced Systems jumps 430% in a year, 18% in 5 days: Should you buy after recent rally? - Livemint
+- [5/none] Solar: Stock Market Today: This Smallcap Company Executes Rs 22.5-Crore Solar Deal; Do You Own Stock? - شبكة تواصل الإخبارية
+- [5/none] Solar: MSP Steel & Power Signs ₹3.50 Crore Solar Stake Agreement - Multibagg AI
+- [5/negative] Financials: Fed to raise interest rates this month and again early next year - Reuters
+- [5/negative] Financials: A Dec. 9 Fed Rate Hike Looks Almost Certain. Here's What Could Still Surprise Stock Investors. - Yahoo Finance
+- [5/negative] Financials: The Fed Is Expected to Rates Again: Here's What It Means for Savers | Banking Advice | U.S. News - U.S. News & World Report
+- [5/negative] Equities: Equities skid on Iran-Israel escalation; Sensex drops 2,700 pts, Nifty below 24,700 - DD News
+- [4/negative] : Sensex, Nifty slide nearly 1% as crude oil prices surge amid Iran conflict - DD News
+- [4/negative] IT: IT surrenders November gains; Sensex, Nifty fall for 3rd day, Bank Nifty sheds 1,500 points so far in December - Fortune India
+- [4/positive] TATASTEEL,PAYTM: Stocks to Watch Today, Dec 2: Tata Steel’s ₹28,000 Cr U-Turn, Paytm and More - NiftyTrader
+- [4/positive] Market: BSE secures SEBI approval to launch derivative contracts on MSCI BSE India Index - Upstox
+- [4/none] Finance: RBI Monetary Policy Date and Time: Check December 4 Repo Rate Decision Schedule and Rate Hike Expectations - Kotak Neo
+- [4/negative] Finance: RBI keeps repo rate unchanged at 5.25%, retains neutral policy stance - DD News
+- [4/negative] Finance: RBI Repo Rate Decision: Will Your Home And Car Loans Become More Expensive? - NDTV
+- [4/positive] Macro: Crisil raises India's FY27 GDP growth forecast to 7.3% - ETCFO.com
+- [4/negative] Macro: ‘Silent killer’: Inflation creeps back into India’s growth debate, PM Modi's adviser warns - The Economic Times
+- [4/negative] Macro: India's growth story faces a price problem: PM's adviser calls inflation a 'silent killer' - Business Upturn
+- [4/negative] Macro: High Q2 GDP deflator suggests rising pass-through of cost pressures - The Financial Express
+- [4/positive] INDIANHOTELS: Indian Hotels raises FY27 revenue growth guidance after strong Q2 results - Business Standard
+- [4/positive] Technology: “Compute Is Power, Demand Accelerating,” Says NVIDIA CEO Jensen Huang as Q2 Results Beat Estimates - DD News
+- [4/positive] JKSHAH: J.K. Shah Commerce Education Limited Approves Q2 FY27 Results - Multibagg AI
+- [4/positive] LEMONTREE: Top 3 Hotel Stocks with Strong Q2 Results to Watch in 2027: Lemon Tree, Chalet and Indian Hotels - Univest
+- [4/positive] BSE: Melstar Information Technologies Approves ₹5 Crore Rights Issue - Multibagg AI
+- [4/negative] finance: Sebi flags risks of unregulated foreign securities after account breaches - Business Standard
+- [4/negative] HDFCBANK,BOI: HDFC Bank, Bank of India: NIFTY Bank, PSU Bank decline ahead of RBI policy; what Bernstein said on banking stocks - Upstox
+- [4/none] currency: Indian Rupee: Dollar Demand and Monetary Policy - Kalkine India
+- [4/none] currency: Firmer dollar, RBI's partial easing of FX measures may temper rupee rally - bfsi.economictimes.indiatimes.com
+- [4/positive] currency: Indian Rupee finds support against US Dollar from RBI tightening - Commerzbank - www.tmgm.com
+- [4/positive] Taxation: PM Modi shares FM Sitharaman’s article highlighting next-gen GST reforms - DD News
+- [4/positive] Taxation: GST Council removes arrest powers of tax officers, eases compliance rules for businesses - DD News
+- [4/positive] Manufacturing: PM Modi outlines reform-driven growth roadmap, manufacturing push and women-led development - DD News
