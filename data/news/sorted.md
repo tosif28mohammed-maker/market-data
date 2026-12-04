@@ -1,44 +1,44 @@
-# छँटी हुई खबरें — 2026-12-03 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
+# छँटी हुई खबरें — 2026-12-04 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
 
-कुल headlines 1185, छँटी 694, काम की (ताकत ≥3, fact, एक कहानी एक बार) 295, अफ़वाह/राय/clickbait 132
+कुल headlines 1171, छँटी 509, काम की (ताकत ≥3, fact, एक कहानी एक बार) 176, अफ़वाह/राय/clickbait 142
 
-- [5/negative] : Stock Markets Today: Sensex Down Over 1,000 points; Nifty Too Plunged - Rediff.com
-- [5/negative] : Sensex plunges 1,200 points intraday, Nifty below 25,550: 5 reasons - Business Standard
-- [5/positive] N/A: The great FII comeback: Foreign investors pump record-breaking Rs 1.5 lakh crore into Indian stocks - Moneycontrol.com
-- [5/negative] Rates: RBI Set To Raise Repo Rate To 5.75% As Inflation Breaches 6% - TradingView
-- [5/negative] Rates: RBI’s Monetary Policy Committee Begins Three-Day Review; 25-Basis-Point Repo Rate Hike Expected - Hindusthan Samachar English
-- [5/negative] Financial Services: Gold price fall puts India's gold loan market at risk; Borrowers face margin calls, lenders brace for losses - bfsi.economictimes.indiatimes.com
-- [5/none] : GB Global case: Sebi bans 16 entities for up to 3 years over fund diversion - ETCFO.com
-- [5/negative] Tariffs: Trump Just Targeted 14 Trading Partners With New Tariffs. Getting Rid of Them May Be Harder Than Wall Street Thinks. - 24/7 Wall St.
-- [5/negative] Tariffs: US Proposes Section 301 "Excess Capacity" Tariffs of Up to 35% on 14 Economies, Including India and China - ChemAnalyst
-- [5/positive] COALINDIA.NS: Coal India Reports 120% Premium in November Coal E-Auctions; Shares Rise 1.54% - HDFC Sky
-- [5/positive] Index: Nifty above 30,000 by Dec 2027; Axis Securities names ICICI Bank, Eternal among 15 stock picks for up to 34% upside - ET Now
-- [5/positive] PCJ: PC Jeweller opens $109M QIP to shore up its balance sheet - Dealroom
-- [5/positive] PCJ: PC Jeweller shares see profit booking after QIP opens; floor price set at Rs 14.33 - Moneycontrol.com
-- [5/positive] Oil: RBI eases FX curbs, restores half of oil refiners' dollar demand to market - Reuters
-- [5/positive] Oil: RBI allows oil refiners to buy half their dollar needs from market as rupee touches 8-month high: Report - cfo.economictimes.indiatimes.com
-- [5/negative] Oil: India's Central Bank Adjusts Dollar Support for Oil Refiners - India News Network
-- [5/negative] IT: Nifty IT index crashes 2.5% amid recovery in global AI shares; TCS, Infosys lead losses - Moneycontrol.com
-- [4/negative] : Dec 02: Sensex, Nifty Extend Losses for Second Day as RBI Rate Concerns, Crude Surge - The Indian Awaaz
-- [4/negative] : Sensex settles 850 pts lower, Nifty ends below 25,700: 8 key factors behind market decline - Moneycontrol.com
-- [4/positive] MANIND: Man Industries shares jump over 9% as firm wins orders worth ₹1,200 cr - Business Standard
-- [4/positive] TIPCO: Tipco Engineering H1 FY27: PAT Up 92%, Two Family Firms Folded In, and a ‘6x Current Earnings’ That Waits on FY27 - Howl.Link
-- [4/none] Rates: RBI keeps repo rate unchanged at 5.25%, retains neutral policy stance - DD News
-- [4/negative] Rates: RBI starts policy review amid inflation concerns, 25-bps rate hike expected on Friday - Telegraph India
-- [4/negative] Index: Sensex falls, snaps 2-day rally as RBI policy stance, high crude prices dent sentiment - DD News
-- [4/positive] HIL: Indian Hotels raises FY27 revenue growth guidance after strong Q2 results - Business Standard
-- [4/negative] trade: Trump doubles down on tariffs as US weighs 25% duty on Indian goods - Open Magazine
-- [4/negative] trade: US trade negotiators return to India as new tariff threat looms - PRESS Insider
-- [4/negative] index: Stock Market Crash:शेयर बाजार खुलते ही धड़ाम, सेंसेक्स 900 अंक टूटा; निवेशकों के ₹4 लाख करोड़ स्वाहा - swadesh news
-- [4/negative] index: ₹6 लाख करोड़ स्वाहा, Sensex के सिर्फ 4 शेयर ग्रीन, Nifty टूटकर 25670 पर बंद - Moneycontrol Hindi
-- [4/positive] group: Tata group stocks rally as Tata Sons board gives nod to listing plan - Business Standard
-- [4/positive] BHEL: Nifty bias bullish above 25,600; Vinay Rajani picks BHEL, GE Vernova - Business Standard
-- [4/negative] Precious Metals: UBS Group: Year-end gold price target lowered to $4,250; long-term outlook remains supported by central bank buying demand - Moomoo
-- [4/negative] Precious Metals: Gold’s ‘disappointing year’ prompts UBS to cut year-end price forecast to $4,250/oz - Kitco
-- [4/negative] Precious Metals: Gold price forecast 2026-2027: Fed rate hikes threaten recovery - Beinsure
-- [4/negative] Precious Metals: Gold Price Outlook: How Much Of A Threat Are Further Fed Rate Hikes In 2027? - Outlook Money
-- [4/negative] Precious Metals: BofA sees gold struggling to hold $4,000 as Iran war oil shock keeps Fed hawkish - investingLive
-- [4/mixed] Precious Metals: Gold Price Outlook 2027: Fed Path Decides Recovery or More Downside - Discovery Alert
-- [4/positive] Precious Metals: Silver Price Forecast: Trendline break puts $45.00 within reach - www.tmgm.com
-- [4/negative] Precious Metals: Silver Price Forecast: Elevated Real Yields Limit Recovery Potential - FXEmpire
-- [4/negative] Precious Metals: Silver Price Forecast: XAG/USD declines as strong US data backs hawkish Fed prospects - FXStreet
+- [5/positive] PIRAMAL: Piramal Pharma Gets USFDA EIR for UK Manufacturing Facility - Rediff MoneyWiz
+- [4/none] rates: RBI keeps repo rate unchanged at 5.25%, retains neutral policy stance - DD News
+- [4/negative] rates: India’s RBI Set for a Second Consecutive Interest-Rate Hike - Bloomberg
+- [4/positive] INDHOTEL: Indian Hotels raises FY27 revenue growth guidance after strong Q2 results - Business Standard
+- [4/positive] Tax: GST Council removes arrest powers of tax officers, eases compliance rules for businesses - DD News
+- [4/positive] Defense: Two gazette notifications and sweeping changes in the DRDO - India Today
+- [4/negative] Foreign Investment: Cabinet approves changes in FDI rules for investments from countries sharing land border with India - DD News
+- [4/mixed] Textiles: India-US Trade Deal: Will a Proposed 17% Tariff Give Indian Textiles an Edge? | Retail News India - Apparel Resources
+- [4/negative] Exports: US 17% tariff deal to offer limited edge, leave Indian exporters behind 52 economies: GTRI - Daily Excelsior
+- [4/negative] Exports: India to lose out despite lower US tariff: GTRI flags wider exporter disadvantage - Telegraph India
+- [4/negative] Trade: A 17% US tariff may not be a win for India: GTRI flags disadvantage against 52 economies - Moneycontrol.com
+- [4/negative] Market: लगातार दूसरे दिन टूटा शेयर बाजार, सेंसेक्स 852 और निफ्टी 223 अंक लुढ़का, निवेशकों के डूबे 5.94 लाख करोड़ रुपये - युगवार्ता
+- [4/negative] KOTAKBANK,TCS: Sensex Crash: खुलते ही बाजार धड़ाम, 700 अंक टूटा सेंसेक्स, निफ्टी 25,750 के नीचे; कोटक बैंक-TCS 2% टूटे - ETV Bharat
+- [4/negative] Gold: UBS Group: Year-end gold price target lowered to $4,250; long-term outlook remains supported by central bank buying demand - Moomoo
+- [4/positive] Gold: Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off - The Korea Times
+- [4/mixed] Gold: Gold Forecast: XAU/USD Rebounds Off Support, While Goldman Sachs Cuts Gold Targets - FXLeaders
+- [4/negative] IT: Salesforce Earnings Beat Estimates But Weak Q4 Outlook Raises Concerns For Indian IT Stocks - Kotak Neo
+- [4/positive] Aerospace/Defense: Maharashtra's InspeCity Secures Taiwan Deal for 17 Satellite Propulsion Systems - Analytics India Magazine
+- [4/negative] Trade: India-US trade deal finalised multiple times but changing US policies delayed progress: Piyush Goyal - Devdiscourse
+- [4/negative] PAYTM: The India Bet Warren Buffett Never Made: Paytm, POSCO And Deals That Fizzled - Outlook Business
+- [4/positive] VEEGALAND: Equism Capital buys ₹7-crore stake in Veegaland Developers via bulk deal - ET Realty
+- [4/positive] BEML: BEML Secures ₹767.54 Crore Defence Order for Self-Propelled Mine Buriers; Shares Rise 0.05% - HDFC Sky
+- [4/positive] BEML: BEML Limited rebounds 17% in one month after order - Multibagg AI
+- [4/positive] MIDHANI: MIDHANI Share Price: Aerospace Orders to Drive Growth - Univest
+- [4/positive] BEML: BEML shares gain 2% on bagging order worth over ₹767 crore from defence ministry; check details - Upstox
+- [4/positive] BEML: BEML bags ₹767.54 crore order from Defence Minsitry; Order book tops ₹20,000 cr - The Financial Express
+- [4/positive] MANAKSIA: Multibagger stock Manaksia Coated surges 11% on ₹800 crore MoU with 3 OEMs - Business Standard
+- [4/positive] APLAPOLLO: APL Apollo zooms 5% as Tata Steel revises deal; what's driving the stock? - Business Standard
+- [4/positive] ENCUBE: Encube Ethicals to float ₹2,830 cr IPO, price band set at ₹625-₹657 - ETPharma
+- [4/positive] AUROPHARMA: Aurobindo Pharma arm receives US FDA report for Andhra Pradesh unit; inspection closed - CNBC TV18
+- [4/positive] Investment: SETL invests ₹70 Cr for 19.19% stake in GL HAKKO - scanx.trade
+- [4/negative] Green Energy: Indian Green Energy Stocks Trade Lower as Sensex Drops 1%, Sectoral Selling Pressure Intensifies (02 December 2026) - SolarQuarter
+- [4/positive] Solar Energy: India’s Solar Capacity Reaches 175 GW, Contributing 31% To Total Installed Power Capacity - SolarQuarter
+- [4/positive] Trade: US largely puts tariff framework in place, says Goyal; hopeful of crossing hump on trade deal in near future - The New Indian Express
+- [4/negative] Tariff: Trump says tariffs making US rich, claims over $22 trillion in manufacturing investments - ET Manufacturing
+- [4/negative] Tariff: Trump Team Revs Up Messaging to Sell Unpopular Tariffs - Bloomberg
+- [4/positive] Trade: India flags positive signs from US trade talks in New Delhi - Free Malaysia Today
+- [4/positive] Trade: India and U.S. conclude three-day discussions on initial trade agreement phase - FlipItMoney
+- [4/positive] Trade: India, US conclude 3-day BTA negotiations - The Pioneer
+- [4/negative] Tariff: "Because of Tariffs more money flowing into US": Trump bats for tariffs, claims "financial numbers up" because of them - Babushahi.com
