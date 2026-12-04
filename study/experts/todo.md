@@ -1,5 +1,5 @@
 # Source study — todo (कुछ भी भूलना नहीं)
-Updated: 2026-12-02 23:35
+Updated: 2026-12-04 21:40
 
 ## Robot (GitHub) — दिया हुआ
 - [x] 22 Nov 22:15 Tosif: **पहले किताबें, YouTube बाद में.** gemini_reader अब: Tosif links → books (हर run 8 हिस्से तक) → YouTube queue सिर्फ़ सारी किताबें ख़त्म होने के बाद. World scan reader के बाद.
@@ -343,3 +343,9 @@ Updated: 2026-12-02 23:35
 - [ ] r168 aage: 250dH+rv≥5 par −10/+20 stop/target + survivorship-free F&O universe
 - [ ] collector: Business Standard markets feed fail (3 Dec 15:20 UTC) — URL badalna
 - [ ] AI-F0D533/3A015D (pehli 15-min candle ≥₹20cr turnover + pullback) aur AI-F503FE (5-min 50/100 EMA + VWAP) — m5_all par test
+
+## 4 Dec 21:11 run
+- [x] r172 (BB alert, gap reversal, PDH 5m, FII mahina) — चारों बेकार
+- [ ] test_queue 366 waiting (aaj Groq ne 133 jode) — har run ~40 judge
+- [ ] Business Standard feed Google News par badla — agle collector status me jaanchna
+- [ ] FII daily itihaas (2010+) robot — 3 naye claims (AI-C0354D/9DCD49/6DCCC4) iske intezaar me

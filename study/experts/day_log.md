@@ -412,3 +412,8 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - Test r167 (AI-5D8178/BE2690 ORB + 3-point daily trend + discount/premium open, m5 F&O 75 din): long +0.00%/trade win 36.6%, short +0.07% win 40.9%, plain ORB +0.04 → **बेकार**.
 - Test r168 (AI-1F6188 rel vol ≥5x + >1%, u500 2003-26): 20d excess −0.52 vs placebo −0.42 → **बेकार**. r168b: 250d high + rv≥5 → +0.61 (rv1-2 +0.04), 3/4 daur + → **अभी analysis में**.
 - test_queue: 37 judge (4 test, 15 blocked fundamentals, 8 blocked options, 8 generic/known).
+
+## 4 Dec 21:11 run
+- Robot: collector 78 sources, 442 new/294 kept; Business Standard RSS fail → Google News (site:business-standard.com) feed par badla; YouTube transcripts GitHub se RequestBlocked (laptop robot de raha). Gemini 429 (quota), Groq chal raha — aaj 133 naye claims test_queue me.
+- test_queue 40 judge: 6 test, 14 blocked (FII daily/option chain/central-bank gold/index VWAP), 20 one-off levels/exchange info/known parivar.
+- Test r172: (A) Nifty BB(20,2) alert-candle — long +0.05% win25% tgt22%, short +0.13% win20%, placebo ~0 → **बेकार**; (B) gap-up + 9:30 tak high na tute short +0.04%, 2021-26 −0.01 → **बेकार**; (C) FII record mahina — same-month corr 0.59, agle mahine −0.05 → **बेकार** (Nov 2026 akela ≥1 lakh cr); (D) 5-min PDH breakout +0.004% → **बेकार**.
