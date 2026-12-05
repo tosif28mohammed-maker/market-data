@@ -10,7 +10,7 @@ Updated: 2026-12-03 13:30 Kuwait. Tosif poochhein "kya pending hai" -> ye list (
 | A4 | Kaggle free account + API token -> GitHub secret KAGGLE_KEY | Nifty 1-min 2015-24 (intraday niyam ka lamba test) | 10 min | DONE 3 Dec: data/intraday_long (Nifty/BankNifty/FinNifty/VIX 1-min 2015-May 2026) |
 | A5 | Angel One SmartAPI | India account, Tosif Kuwait -> nahi chal raha. Hal data_hunter (G8) dhoondh raha | — | PENDING (delete nahi) |
 | A6 | Options ki 2-3 kitaabein (Natenberg, Sinclair 'Positional Option Trading', Connors) — sirf agar khareedna ho | asli option knowledge | — | Tosif ka faisla |
-| A7 | SEBI F&O P&L reports 2023/2024 + intraday 2024 PDF (laptop/office se download -> books/) | robot cloud se nahi le pa raha | 5 min | pending |
+| A7 | SEBI F&O P&L reports 2023/2024 + intraday 2024 PDF (laptop/office se download -> books/) | robot cloud se nahi le pa raha | 5 min | DONE 5 Dec: 5 PDF books/SEBI_* (2026 wali 2 nayi studies bhi) |
 | A10 | Fyers khata + API app (muft; NRI ko API milta hai — dost-Claude P24 CONFIRMED). Angel SmartAPI ki jagah sabse aasaan raasta | NSE scraping band karke kanooni data | 15-20 min | Tosif ka faisla |
 | A9 | Muft backup AI key | — | — | CHHODA 3 Dec: Cerebras card maangta, Mistral API 402 (paid). Gemini+Groq kaafi |
 | A8 | Bahut zaroori video jo robot na le paaye -> Tosif manually transcript/notes | kaam na ruke | — | jab Claude bataye |
