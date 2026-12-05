@@ -1,0 +1,23 @@
+# Crazy Silver Price Warning! Most People Have No Idea What's Coming for Silver, MASSIVE Move Ahead!!
+स्रोत: transcript: Hot Commodities  · https://www.youtube.com/watch?v=5lu-f5WylPY · Gemini ने पढ़ा 2026-12-05 17:22 UTC
+
+## Point-by-point
+- Silver ki price mein 6 hafto me price double hone ke baad ($25-$35 se $100 tak) extreme overbought condition bani, jiske baad retail traders ki emotional chasing ke wajah se sharp intermediate correction aaya.
+- Physical Silver me 6 saal se lagatar structural deficit (aapoorti ki kami) chal raha hai jo industrial, electronics aur renewable energy demand se driven hai.
+- Bade Institutional Asset Managers jo physical bullion (sona/chandi) nahi khareed sakte, wo market sell-off ke dauran blue-chip mining ETFs (GDX, SIL) aur blue-chip mining stocks (Newmont, Wheaton) khareedte hain, jisse ye stocks metal price ke muqable kam girte hain aur jaldi bounce karte hain.
+- Mining companies ke liye Crude Oil ki lagat Silver/Gold price ke muqable 2008-2011 bull run ke 1/4th level par hai, jo mining companies ke profit margin ko zardast support deti hai.
+- Fed Interest Rate hikes ka Gold ke saath koi direct negative correlation nahi hai. 1975-1980 me Fed rate 19% tak badhe par Gold $50 se $850 aur Silver $50 tak pahuncha.
+- Gold ke long-term trend ko predict karne ke liye Fed Fund Rate ke bajaye US St. Louis Fed M2 Money Supply growth curve sabse behter indicator hai.
+- Bade Money-Center Banks ka technical support levels todna broad market (S&P 500) crash aur debt crisis ka leading indicator hota hai.
+- Broad Index agar apne intermediate sell signal ke baad annual momentum baseline ko 3% se zyada tod de, to ye multi-month primary bear market ki pusti karta hai.
+- Traditional Moving Average Crossovers (jaise 200 DMA) bohot false signals aur whipsaws dete hain; iski jagah Price-to-MA Momentum Oscillator par 3-point trendline breaks use karna chahiye.
+
+## Niyam
+- [new/yes] Jab physical Gold aur Silver spot market me naya low banayein, par blue-chip mining ETFs (GDX, SIL) aur large mining stocks previous low hold karein ya positive divergence dikhayein, tab mining stocks me long position lein. | entry: Gold/Silver ke sharp drop ke dauran mining ETFs/stocks par positive intraday divergence par entry lein | exit: number nahi diya | stop: number nahi diya
+- [new/yes] Gold/Silver mining stocks me tabhi invest karein jab Crude Oil price vs Gold/Silver ratio multi-decade historical low zone me ho (mining energy cost kam hone se margins high rehte hain). | entry: Oil-to-Gold price ratio bottom quadrant me aane par mining stocks accumulate karein | exit: number nahi diya | stop: number nahi diya
+- [new/yes] Fed Fund Rate badhne par Gold short mat karein; 50 saal ka backtest (1975-1980) batata hai ki 19% rate hikes ke bawajood Gold $50 se $850 tak gaya. | entry: Rate hikes ke dauran bhi long gold position banaye rakhein agar money supply (M2) badh rahi ho | exit: number nahi diya | stop: number nahi diya
+- [new/yes] St. Louis Fed M2 Money Supply YoY expansion curve (>5-6% YoY growth) ko Gold long-term bull market ka primary macro trigger maanein. | entry: US M2 Money Supply me parabolic/sustained growth par Gold accumulate karein | exit: M2 money supply me multi-quarter contraction aane par | stop: number nahi diya
+- [new/yes] Bade money-center banking stocks jab apne key technical support levels ko broad index (S&P 500 / Nifty) se pehle aur tez raftaar se tod dein, tab broad equity market me short/defensive hedging position lein. | entry: Major Banking Index support breakdown ke baad broad market index par short/hedge entry | exit: number nahi diya | stop: number nahi diya
+- [new/yes] Agar broad index intermediate sell signal ke baad apne 1-year annual momentum line se 3% neeche break kar jaye, to confirmed primary bear market me entry maanein. | entry: Index annual momentum line se 3% niche close hone par aggressive short / equity exit | exit: number nahi diya | stop: number nahi diya
+- [new/yes] Price Moving Average Crossovers (jaise 200 DMA) ki jagah Price-to-MA Momentum Oscillator par 3-point trendline floor breaks ko pehle aur reliable reversal signal ke roop me use karein. | entry: Momentum Oscillator par 3-point trendline/support break hone par entry lein (Price trendline break ka wait na karein) | exit: Momentum Oscillator par opposite trendline break par exit | stop: number nahi diya
+- [new/no] Logical: Parabolic rally (jaise 6 hafto me 2x move) ke baad high prices par FOMO me chase karke buy na karein; hamesha multi-month base consolidation zone me hi position banayein. | entry: Base consolidation zone ($25-$35) me khareedein; $100 jaise vertical pump ke baad chasing se bachein | exit: number nahi diya | stop: number nahi diya

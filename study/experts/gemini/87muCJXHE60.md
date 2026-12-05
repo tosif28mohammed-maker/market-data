@@ -1,0 +1,17 @@
+# Volume Breakout Strategy Explained | Entry, Stop Loss, Target & All Doubts Cleared
+स्रोत: transcript: vijay peswani · https://www.youtube.com/watch?v=87muCJXHE60 · Gemini ने पढ़ा 2026-12-05 17:22 UTC
+
+## Point-by-point
+- Volume breakout scanner criteria: Filter universe to Market Cap > 2000 Crore and Price (Close) > ₹30 to eliminate illiquid penny stocks.
+- Morning 30-minute blackout rule: Subah 9:15 se 9:30/9:45 AM (pehla aadha ghanta) koi trade execute mat karo. Yeh time scanner se stocks filter karne aur overtrading/noise se bachne ke liye hai.
+- Scanner timing filter: Unhi stocks par trade karo jo market open ke pehle 30 minutes ke andar scanner mein trigger ho chuke hon. Der se aane wale stocks ko ignore karo.
+- Daily overhead resistance filter: 15-minute breakout lene se pehle Daily chart par check karo. Agar stock kisi major daily resistance ke theek niche hai to trade drop kar do (trap hone ka risk hota hai). Trade tabhi lo jab stock All-Time High par ho ya nearest daily resistance tak kam se kam 1:3 ka clear room/space ho.
+- 15-Minute Red Candle Setup: Pehle 30 minutes ke high ke upar sustain karne ke baad 15-minute timeframe par ek pullback/red candle banni chahiye. Entry tab leni hai jab price us 15-minute red candle ke high ko cross karke 1-2 minute sustain kare. Stop loss usi red candle ke low ke niche lagana hai.
+- Target and Exit: Intraday target 1:3 se 1:4 risk-reward ratio par book karo.
+- No Swing Carryover: Agar koi stock din me 12-13% ka massive volume move de chuka ho to use swing ke liye carry forward mat karo; intraday profit book karke exit karo.
+
+## Niyam
+- [new/yes] 15-Minute Red Candle Pullback Entry on Volume Breakouts: After the first 30 minutes, if a high-volume stock is trading above its first 30-min range high, enter long when price breaks above the high of a 15-minute red pullback candle and sustains for 1-2 minutes; place SL at the low of that red candle and target 1:3 to 1:4 R:R. | entry: Price breaks above the high of a 15-minute red candle (occurring after 9:45 AM) and sustains for 1-2 minutes, provided price is above the first 30-minute session high. | exit: Book profit at 1:3 to 1:4 risk-to-reward ratio intraday or exit before market close. | stop: Immediately below the low of the triggering 15-minute red candle.
+- [new/yes] Daily Overhead Resistance Filter: Do not enter an intraday breakout trade if the stock is trading immediately below a major Daily timeframe horizontal swing resistance; only take trades if the stock is at an All-Time High or has adequate open room to the nearest resistance. | entry: Filter rule: Allow long entries only if distance to next daily swing resistance allows at least a 1:3 R:R, or if stock is at 52-week/all-time high. | exit: N/A | stop: N/A
+- [new/yes] 30-Minute Morning Execution Blackout: Strictly do not execute any trade between 9:15 AM and 9:45 AM; only shortlist stocks that trigger in the volume scanner during this initial 30-minute window and execute setups only after 9:45 AM. | entry: Shortlist stocks triggered in scanner between 9:15 and 9:45 AM; enter trades only post-9:45 AM. | exit: Standard intraday square-off. | stop: Setup specific.
+- [new/yes] No Swing Carry on Extended Intraday Breakouts: Do not convert intraday volume breakout trades into swing positions if the stock has extended 12% to 13% intraday on heavy volume; strictly exit intraday at 1:3 to 1:4 R:R. | entry: N/A | exit: Mandatory intraday exit at 1:3 to 1:4 R:R or before 3:20 PM; no overnight carry. | stop: N/A

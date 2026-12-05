@@ -1,0 +1,19 @@
+# The Biggest Threat To India’s Economy! Ft. Jayant Mundhra | RM Podcast
+स्रोत: transcript: Rahul Malodia Podcast · https://www.youtube.com/watch?v=0UlVSmfq_hM · Gemini ने पढ़ा 2026-12-05 17:22 UTC
+
+## Point-by-point
+- Viksit Bharat 2047 Target: 30 Trillion Dollar GDP ke target ko hasil karne ke liye rashtriya sthar par 7% real growth inhenuf nahi hai, balki state-level par 15% annual compounding growth ki zaroorat hai.
+- Real CPI vs Official CPI: Government ka official CPI (4-6%) real inflation ko under-report karta hai kyunki isme healthcare diagnostics (15-20% annual rise), higher education (15-20% annual rise), aur INR vs Yuan/Dollar depreciation (Yuan 19% YoY costly) ka realistic weightage nahi hai. Realistic portfolio target 12-15% inflation adjust karke banana chahiye.
+- Manufacturing & PLI Reality: Indian manufacturing me risk premium (unpredictable policy changes, PLI disbursement delays like ₹3000 cr committed vs ₹60 cr paid) ke karan businesses 18-20% IRR demand karte hain, jabki China me 6% IRR par bhi factories lag jaati hain.
+- State Freebies Impact: State governments dwara cash transfers aur freebies par vishal kharcha (jaise Maharashtra me ₹45,000 cr Ladki Bahin, ₹41,000 cr farm loan waiver) karne se local manufacturing me labor supply shortage paida ho rahi hai (Mahindra factories hit) aur capex delay ho raha hai.
+- Solar / EV Clean Tech Bottlenecks: Indian solar cell/module manufacturers ka production cost global import price se ~65% mehenga hai kyunki 100% advanced machinery China/Germany se import ya re-route (Singapore/South Korea) karni padti hai.
+- AI & Job Automation Threat: AI/Automation ka assar sirf 80 lakh IT/BFSI white-collar jobs par nahi, balki unke dependent consumption ecosystem (real estate, hospitality, transport - approx 8 crore log) par padega.
+- Pre-IPO Red Flags (Zepto Example): Agar kisi pre-IPO company ki valuation internal wealth-management networks dwara inflate ki ja rahi ho aur SBI Mutual Fund jaise marquee institutional anchors valuation cap (e.g. $5B+ se ghata kar $2.5B ya ₹18/share) lagaein, to retail ko aisi IPOs se dur rehna chahiye.
+- Quick Commerce Key Metrics: Quick commerce me GMV ke bajaye Average Order Value (AOV), delivery distance cost, aur advertising revenue share primary metrics hain. Low AOV wahi players sustain nahi kar sakte jab marketing spend cut hota hai.
+
+## Niyam
+- [new/yes] Investment decision me official CPI (4-6%) ke bajaye real cost-of-living inflation (12-15%) ko hurdle rate maanein; long-term portfolio ka target kam se kam 15-18% CAGR hona chahiye. | entry: Portfolio planning and stock selection phase | exit: number nahi diya | stop: number nahi diya
+- [new/yes] Indian manufacturing sector ke stocks chunne ke liye minimum project hurdle rate (IRR) threshold 18-20% hona chahiye (China ke 6% baseline ke muqable) taaki policy risk premium cover ho sake. | entry: Fundamental screening stage | exit: number nahi diya | stop: number nahi diya
+- [new/yes] Un Pre-IPO ya Naye IPO stocks se bachein jahan DII/Anchor Mutual Funds (jaise SBI MF) valuation ko pehle ke private round valuation se >50% discount par lene ki shart rakh rahe hon. | entry: Do not enter IPO if tier-1 MFs reject anchor allocation | exit: N/A | stop: N/A
+- [new/yes] Clean Energy / Solar manufacturing companies me invest karte samay unhe avoid karein jinki production cost global import price se 50%+ adhik ho aur 80%+ critical machinery single-country import par nirbhar ho. | entry: Fundamental filter | exit: number nahi diya | stop: number nahi diya
+- [new/partly] Quick Commerce / Hyperlocal Retail platforms ki valuation check karte samay GMV ke bajaye Average Order Value (AOV) ko primary metric banayein; AOV market-leader (Blinkit) se kam hone par valuation premium na dein. | entry: Valuation screening | exit: number nahi diya | stop: number nahi diya

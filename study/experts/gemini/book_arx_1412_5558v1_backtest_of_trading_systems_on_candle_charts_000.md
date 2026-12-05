@@ -1,0 +1,19 @@
+# Backtest of Trading Systems on Candle Charts (Maier-Paape & Platen, arXiv:1412.5558)
+स्रोत: book: arx_1412_5558v1_backtest_of_trading_systems_on_candle_charts.txt · arx_1412_5558v1_backtest_of_trading_systems_on_candle_charts.txt · Gemini ने पढ़ा 2026-12-05 17:22 UTC
+
+## Point-by-point
+- Candle/Bar chart par backtesting karte samay intra-bar sequence pata na hone par 'Situation Not Uniquely Decidable' (SNU) paida hoti hai (jaise ek hi candle me Target aur Stop-loss dono hit hona).
+- Paper 4 resolution strategies define karta hai: Worst Case (wc - trader ke liye sabse bura outcome), Best Case (bc - sabse accha outcome), Ignore (ig - trade/signal ko statistical sample se hata dena), Exact (ex - tick data ya smaller timeframe data load karke sequence resolve karna).
+- Limit order entry execution: Agar agle bar ka Low <= l* hai, to entry price hamesha min(Open, l*) hoga. Agar gap-down open ho jaye, to fill Open par hoga na ki limit price par.
+- Stop-buy order entry execution: Agar agle bar ka High >= b* hai, to entry price hamesha max(Open, b*) hoga. Agar gap-up open ho jaye, to fill Open par hoga na ki stop level par.
+- Active position exit gap handling: Agar long position me bar ka Low <= Stop-loss (s*) ho, exit price min(Open, s*) hoga. Agar gap-down open stop-loss ke niche ho (Open <= s*), exit turant Open price par record hoga.
+- Active position target gap handling: Agar bar ka High >= Target (t*) ho, exit price max(Open, t*) hoga. Agar gap-up open target ke upar ho (Open >= t*), exit turant Open price par record hoga.
+- Tick size rounding convention: Backtest computation me rounding bias se bachne ke liye long position me stop level b* aur target level t* ko round UP karein, jabki stop-loss level s* aur limit price l* ko round DOWN karein nearest valid tick size par.
+
+## Niyam
+- [new/yes] Backtest execution logic for Limit Buy: Agar candle Low <= limit price l* ho, to entry price = min(Open, l*) par execute karein; agar Open > l* ho to fill = l*, agar Open <= l* (gap-down) ho to fill = Open. | entry: min(Open, l*) jab Low <= l* | exit: Setup ke exit rules ke anusar | stop: Setup ke stop level ke anusar
+- [new/yes] Backtest execution logic for Stop Buy: Agar candle High >= stop level b* ho, to entry price = max(Open, b*) par execute karein; agar Open < b* ho to fill = b*, agar Open >= b* (gap-up) ho to fill = Open. | entry: max(Open, b*) jab High >= b* | exit: Setup ke exit rules ke anusar | stop: Setup ke stop level ke anusar
+- [new/yes] Backtest Stop-Loss Exit Execution with Gap: Open long trade me agar candle Low <= Stop-loss s* ho, to exit price = min(Open, s*) par execute karein (agar Open <= s* ho to market gap-down ki wajah se exit = Open par hoga). | entry: Already open trade | exit: min(Open, s*) | stop: s*
+- [new/yes] Backtest Target Exit Execution with Gap: Open long trade me agar candle High >= Target t* ho, to exit price = max(Open, t*) par execute karein (agar Open >= t* ho to gap-up ki wajah se exit = Open par hoga). | entry: Already open trade | exit: max(Open, t*) | stop: Setup stop level
+- [new/yes] Simultaneous Stop-Loss and Target Hit Ambiguity (SNU) Resolution: Agar ek hi candle me High >= t* aur Low <= s* dono ho jayein (aur s* < Open < t*), to robust backtest me Worst-Case assumption lein (exit at s*), ya lower timeframe tick data load karke exact sequence verify karein. | entry: Already open trade | exit: Worst case: s*, Best case: t*, ya Ignore trade | stop: s*
+- [new/yes] Tick Size Quantization / Rounding Rule: Backtest data feed par rounding error se bachne ke liye long setup me b* (stop buy) aur t* (target) ko hamesha UP round karein, aur s* (stop loss) aur l* (limit price) ko hamesha DOWN round karein nearest valid tick size par. | entry: N/A (data preprocessing) | exit: N/A | stop: Round down to tick size
