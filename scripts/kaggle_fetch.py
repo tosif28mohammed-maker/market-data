@@ -19,7 +19,8 @@ for q in ['nifty minute', 'nifty 1 minute', 'banknifty minute', 'nifty options i
     rep.append(f'### "{q}"'); rep.append('```'); rep.append(o[:2500]); rep.append('```')
 
 # 2) download candidates
-WANT = ['debashis74017/nifty-50-minute-data', 'debashis74017/nifty-bank-minute-data']
+WANT = ['debashis74017/nifty-50-minute-data']
+KEEP = {'NIFTY 50_minute.csv': 'NIFTY50', 'NIFTY BANK_minute.csv': 'BANKNIFTY', 'INDIA VIX_minute.csv': 'INDIAVIX', 'NIFTY FIN SERVICE_minute.csv': 'FINNIFTY'}
 rep.append('## Download')
 for slug in WANT:
     d = os.path.join(TMP, slug.replace('/', '_')); os.makedirs(d, exist_ok=True)
@@ -31,11 +32,10 @@ for slug in WANT:
     files = [f for f in glob.glob(d + '/**/*', recursive=True) if os.path.isfile(f)]
     for f in files:
         name = os.path.basename(f); low = name.lower(); mb = os.path.getsize(f) / 1e6
-        keep = low.endswith('.csv') and ('minute' in low or '1min' in low or '_1m' in low or 'nifty' in low) \
-               and not any(k in low for k in ['3minute', '5minute', '10minute', '15minute', '30minute', '60minute', 'day'])
+        keep = name in KEEP   # sirf 4 index (3 Dec: pehli run ne 1GB rakh diya tha)
         rep.append(f'- {name} {mb:.1f} MB -> {"RAKHA" if keep else "chhoda"}')
         if not keep: continue
-        dst = os.path.join(OUT, slug.split('/')[1] + '__' + name + '.gz')
+        dst = os.path.join(OUT, KEEP[name] + '_1min_2015_2026.csv.gz')
         with open(f, 'rb') as a, gzip.open(dst, 'wb', 9) as b: shutil.copyfileobj(a, b)
         z = os.path.getsize(dst) / 1e6
         if z > 90:   # GitHub file limit -> saal-war tod do

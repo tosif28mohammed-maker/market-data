@@ -7,7 +7,7 @@ Updated: 2026-12-03 13:30 Kuwait. Tosif poochhein "kya pending hai" -> ye list (
 | A1 | Office PC par YouTube robot: Python install + office_pc_robot.zip (tools/laptop/) -> OFFICE_PC_24_GHANTE.bat (token ek baar paste; Startup mein khud judta) | 24 ghante 1 video/min; pending 64 + nayi | 10-15 min | DONE 29 Nov (chal raha) |
 | A2 | Laptop robot: naya yt_robot.py (SSL fix) se 23 scripts ka backup upload | — (scripts browser se already upload ho gayi) | 2 min | optional |
 | A3 | Dost ke Claude: video packet ab ROBOT khud banata hai (29 Nov) — study/experts/friend_claude/auto/LATEST.md me download links; 7 packet (139 video) taiyaar. Purane 9 haath-wale batch bhi baaki | Claude usage bachat: robot saaf/chhota karta hai (raw ka ~25%) | har packet 1 chat | jab maangein tab link dena |
-| A4 | Kaggle free account + API token -> GitHub secret KAGGLE_KEY | Nifty 1-min 2015-24 (intraday niyam ka lamba test) | 10 min | pending |
+| A4 | Kaggle free account + API token -> GitHub secret KAGGLE_KEY | Nifty 1-min 2015-24 (intraday niyam ka lamba test) | 10 min | DONE 3 Dec: data/intraday_long (Nifty/BankNifty/FinNifty/VIX 1-min 2015-May 2026) |
 | A5 | Angel One SmartAPI | India account, Tosif Kuwait -> nahi chal raha. Hal data_hunter (G8) dhoondh raha | — | PENDING (delete nahi) |
 | A6 | Options ki 2-3 kitaabein (Natenberg, Sinclair 'Positional Option Trading', Connors) — sirf agar khareedna ho | asli option knowledge | — | Tosif ka faisla |
 | A7 | SEBI F&O P&L reports 2023/2024 + intraday 2024 PDF (laptop/office se download -> books/) | robot cloud se nahi le pa raha | 5 min | pending |
