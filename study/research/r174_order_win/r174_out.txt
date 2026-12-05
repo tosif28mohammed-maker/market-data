@@ -1,0 +1,12 @@
+CLEAN events 63
+  ex_d0 n 60 mean 0.99 median 0.25 pos% 56.7
+  f1 n 60 mean -0.26 median -0.47 pos% 38.3
+  f5 n 55 mean -0.42 median -0.96 pos% 36.4
+  f10 n 37 mean -1.64 median -1.83 pos% 37.8
+         f1          f5         f10      
+      count  mean count  mean count  mean
+react                                    
+d0<=0    26 -0.33    23 -0.04    13  1.40
+0-3      23 -0.04    21 -0.63    17 -3.40
+>3       11  0.83    11  0.44     7 -1.67
+ clean f5 real -0.17 random 5/95% [-1.02  1.37]

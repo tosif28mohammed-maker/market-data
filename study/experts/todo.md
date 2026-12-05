@@ -349,3 +349,7 @@ Updated: 2026-12-04 21:40
 - [ ] test_queue 366 waiting (aaj Groq ne 133 jode) — har run ~40 judge
 - [ ] Business Standard feed Google News par badla — agle collector status me jaanchna
 - [ ] FII daily itihaas (2010+) robot — 3 naye claims (AI-C0354D/9DCD49/6DCCC4) iske intezaar me
+## 5 Dec research run
+- [x] r173 GAPFADE news vs no-news gap (UNCLEAR), r174 order-headline drift (बेकार), r175 5-asset equal weight (काम का, allocation)
+- [ ] forward 2026-12-05-newsgap: हर live GAPFADE trade को news/no-news tag (r173b_live.py) — 100 news trades या 31 Mar 2027 पर फ़ैसला
+- [ ] G-NEWSHIST: NSE announcements archive robot (r173/r174 को 3 साल पर)
