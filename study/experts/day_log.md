@@ -417,3 +417,8 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - Robot: collector 78 sources, 442 new/294 kept; Business Standard RSS fail → Google News (site:business-standard.com) feed par badla; YouTube transcripts GitHub se RequestBlocked (laptop robot de raha). Gemini 429 (quota), Groq chal raha — aaj 133 naye claims test_queue me.
 - test_queue 40 judge: 6 test, 14 blocked (FII daily/option chain/central-bank gold/index VWAP), 20 one-off levels/exchange info/known parivar.
 - Test r172: (A) Nifty BB(20,2) alert-candle — long +0.05% win25% tgt22%, short +0.13% win20%, placebo ~0 → **बेकार**; (B) gap-up + 9:30 tak high na tute short +0.04%, 2021-26 −0.01 → **बेकार**; (C) FII record mahina — same-month corr 0.59, agle mahine −0.05 → **बेकार** (Nov 2026 akela ≥1 lakh cr); (D) 5-min PDH breakout +0.004% → **बेकार**.
+
+## 5 Dec 21:11 run
+- Robot: collector 78 sources, 0 fail (102 new/72 kept); YouTube transcript GitHub se RequestBlocked (laptop robot de raha). Reader: 30 transcripts + 8 book hisse, 172 rules (Gemini videos 0 — quota), transcripts_left 1346, books_left 48.
+- test_queue 36 judge: 4 test, 10 blocked (fundamentals/PCR/LBMA), 6 backtest-method (sim me pehle se), 16 known/generic.
+- Test r176: (A) AI-6938B1 stairstep +0.88%/trade, win 21% (placebo +0.50) → **बेकार**; (B) AI-0E92B9 weekly box breakout stop-mid 2R: target 42%, +1.56 vs random +1.10, har daur aage → **अभी analysis में**; (C) AI-C4CDB1 GSR≥100: 2 daur, dono silver +43% 6m → analysis (GSR 82.8); r176c AI-8C5362 silver Sep-Oct seasonal −0.25 → **बेकार**.

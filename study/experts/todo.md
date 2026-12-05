@@ -1,5 +1,5 @@
 # Source study — todo (कुछ भी भूलना नहीं)
-Updated: 2026-12-04 21:40
+Updated: 2026-12-05 21:40
 
 ## Robot (GitHub) — दिया हुआ
 - [x] 22 Nov 22:15 Tosif: **पहले किताबें, YouTube बाद में.** gemini_reader अब: Tosif links → books (हर run 8 हिस्से तक) → YouTube queue सिर्फ़ सारी किताबें ख़त्म होने के बाद. World scan reader के बाद.
@@ -353,3 +353,8 @@ Updated: 2026-12-04 21:40
 - [x] r173 GAPFADE news vs no-news gap (UNCLEAR), r174 order-headline drift (बेकार), r175 5-asset equal weight (काम का, allocation)
 - [ ] forward 2026-12-05-newsgap: हर live GAPFADE trade को news/no-news tag (r173b_live.py) — 100 news trades या 31 Mar 2027 पर फ़ैसला
 - [ ] G-NEWSHIST: NSE announcements archive robot (r173/r174 को 3 साल पर)
+
+## 5 Dec 21:11 run se
+- [ ] AI-0E92B9 weekly box breakout (r176 analysis): forward watch — har Shanivaar naye weekly close breakouts (8w box<=15%, risk<8%) list karke 2R/stop-mid dekhna; survivorship-free (F&O 2011-26 list) par dohraana
+- [ ] AI-C4CDB1 GSR>=100 forward: GSR 82.8 (4 Dec 2026) — 100 paar ho to silver-vs-gold 63/126/252 din
+- [ ] test_queue intraday (AI-79FF3B/8AE956/8F350D/E9EC60/FCC247/1F95F0/CA1D9C/BEE5B9) — m5 data 6+ mahine hone par
