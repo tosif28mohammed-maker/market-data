@@ -1,44 +1,23 @@
 # छँटी हुई खबरें — 2026-12-05 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
 
-कुल headlines 1150, छँटी 559, काम की (ताकत ≥3, fact, एक कहानी एक बार) 246, अफ़वाह/राय/clickbait 63
+कुल headlines 1150, छँटी 60, काम की (ताकत ≥3, fact, एक कहानी एक बार) 19, अफ़वाह/राय/clickbait 9
 
-- [4/negative] Policy/Rates: RBI Hikes Repo Rate by 50 bps to 6% – Inflation, Growth and Monetary Policy Explained - Vajiram & Ravi
-- [4/negative] Policy/Rates: RBI hikes repo rate by 50 bps to 6%, retains 'calibrated tightening' stance - Business Standard
-- [4/negative] Policy/Rates,Foreign Investment: RBI raises repo rate to 6%, eases foreign investment rules to deepen debt market; experts weigh in on economic and market implications - Bureaucrats India
-- [4/negative] Policy/Rates: India surprises with outsized hike, stays hawkish as inflation risks grow - Reuters
-- [4/negative] : RBI hikes repo rate, revises GDP forecast: What it means for growth, inflation - Forbes India
-- [4/negative] : India’s central bank raises rates by 50 basis points as inflation broadens - The Real Economy Blog
-- [4/negative] : RBI MPC raises FY27 inflation forecast to 5.3%, projects GDP growth at 7.5% - Business Standard
-- [4/negative] : RBI raise the Repo Rate by 50 bps to 6.00% in December, vs. 5.75% expected - FXStreet
-- [4/negative] : RBI’s outsized rate hike to check rising costs, GDP growth forecast raised - The Indian Express
-- [4/positive] Bank: NIFTY50 and SENSEX jump 0.3% after 50 bps rate hike; NIFTY Bank surges 800 points; FY27 GDP forecast raised to 7.5% - Upstox
-- [4/negative] Trading Academy: SEBI launches criminal proceedings against Avadhut Sathe Trading Academy, founder - ETLegalWorld.com
-- [4/mixed] HCLTECH,AXISBANK,ULTRACEMCO: Top gainers and losers, Dec 4: HCLTech soars 4%, Axis Bank jumps 3%, UltraTech Cement drops 3%; check list - Upstox
-- [4/negative] SPICJ: CTI urges Centre to monitor SpiceJet crisis, seeks refunds; salaries, ban on new bookings - The Hawk
-- [4/negative] SPICJ: SpiceJet suspends scheduled flights till December 10, charter flights to operate - The Hawk
-- [4/positive] Index: Market rallies after RBI rate hike, Sensex jumps 1 pc - The Hawk
-- [4/negative] Rates: RBI MPC decision today: Economists expect up to 50 bps repo rate hike - The Hawk
-- [4/positive] Other: BCC Fuba Standalone September 2026 Net Sales at Rs 29.43 crore, up 73% Y-o-Y - Moneycontrol.com
-- [4/mixed] IHCL: IHCL Reports Q2 FY2027 Financial Results - https://safariindia.com/
-- [4/mixed] JKSH: J.K. Shah Commerce Education Limited Approves Q2 FY27 Results - Multibagg AI
-- [4/negative] Other: Alexander Stamps and Coin Limited (BSE:511463) Posts Q2 FY27 Results as Auditors Issue a Disclaimer of Conclusion - Kalkine India
-- [4/positive] ZF: ZF CVCS FY26 margin hits 12% as Q2 total income rises 30.7% - Multibagg AI
-- [4/negative] Rates: Live: 25 bps rate hike expected | Cybersecurity scare rattles global markets | US Dollar surges - Moneycontrol.com
-- [4/mixed] Infrastructure: Prabhatam Infra Venture (BSE:531647) Refiles Q2 FY27 Consolidated Results - Kalkine India
-- [4/negative] Rates: Outsized RBI rate hike helps Indian rupee hold ground in face of firmer dollar - Reuters
-- [4/positive] Currency: 50 bps surprise RBI Repo Rate hike to 6% nudges USD/INR lower towards 92.85 - www.tmgm.com
-- [4/negative] Currency: Rupee Falls to 93 vs USD After RBI Rate Hike Decision - Rediff MoneyWiz
-- [4/positive] Currency: Rupee jumps to 92.82/dollar, 10-yr bond yield rises 8bps on RBI MPC outcome - Business Standard
-- [4/negative] Real Estate: ‘Naive policy’: Investor exodus strips 82,000 rentals from market following tax reforms - Real Estate
-- [4/negative] Apparel: Indian apparel could face higher US duties than 52 rival economies even with a trade deal - Apparel Views
-- [4/negative] Apparel: US trade deal may leave Indian textile exporters less competitive than 52 economies: GTRI - ET Retail
-- [4/negative] Apparel: A 17% US tariff may not be a win for India: GTRI flags disadvantage against 52 economies - Moneycontrol.com
-- [4/positive] IT-Banking: रेपो रेट 0.50% बढ़ने से शेयर बाजार चढ़ा: सेंसेक्स 430 अंक चढ़कर 83,797 पर बंद, निफ्टी 50 अंक ऊपर; IT-बैंकिंग श... - Dainik Bhaskar
-- [4/positive] Banking: RBI के फैसले के बाद बाजार में तेजी! रेपो रेट 6% होने के बाद भी सेंसेक्स 400 अंक चढ़ा, बैंक शेयरों में धूम - ETV Bharat
-- [4/positive] General: Market Closed Today: रेपो दर बढ़ोतरी के बावजूद शेयर बाजार में तेजी, सेंसेक्स चढ़ा - Navodaya Times
-- [4/mixed] Gold: RBI Monetary Policy December 2026 Meeting: How does repo rate impact gold prices? Experts decode hike decision impact - Livemint
-- [4/negative] Gold: India gold demand falls 29% in Q3 as record prices curb jewellery and investment buying: WGC report - The Retail Jeweller India
-- [4/positive] Index: Sensex zooms 800 pts despite RBI's 50 bps hike: What bolstered D-St bulls? - Business Standard
-- [4/negative] Gold, Silver: Gold Falls ₹3,500, Silver Crashes Nearly ₹9,500 as RBI Rate Hike and Strong Dollar Hit Bullion - https://ascendants.in/
-- [4/positive] Semiconductors: SanDisk Shares Rally 11% As AI Storage Demand Rises And NAND Supply Constraints Support Growth Outlook - Kotak Neo
-- [4/positive] HCLTECH: Why Is Nifty IT Rising Today When Kospi Just Crashed 5%? HCL Tech Leads the Surprise Rally - NiftyTrader
+- [4/positive] Equities: Closing Bell, 4 December 2026: Sensex and Nifty Snap Losing Streak; Close on a High - Kotak Neo
+- [4/positive] Equities: Sensex Rises 430 Points, Nifty Ends at 25,699 - HDFC Sky
+- [4/negative] Equities: Sensex, Nifty fall nearly 2 percent amid US–Iran war - DD News
+- [4/none] Rates: RBI MPC 50 bps repo rate hike decision impact on Sensex, Nifty: How Stock Market fared as Guv Sanjay Malhotra announced - Livemint
+- [4/negative] Finance: RBI Hikes Repo Rate by 50 bps to 6% – Inflation, Growth and Monetary Policy Explained - Vajiram & Ravi
+- [4/negative] Finance: RBI hikes repo rate by 50 bps to 6%, retains 'calibrated tightening' stance - Business Standard
+- [4/negative] Finance: RBI raises repo rate to 6%, eases foreign investment rules to deepen debt market; experts weigh in on economic and market implications - Bureaucrats India
+- [4/negative] Finance: RBI raises interest rate to 6%: What it means for your EMIs, savings - The Indian Express
+- [4/negative] Finance: EMIs to rise as RBI ups repo rate 50 bps, biggest increase in 4 years - The Times of India
+- [4/negative] Finance: RBI repo rate in 2026: MPC raises rates by 75 bps in two consecutive hikes - BusinessLine
+- [4/negative] Finance: India surprises with outsized hike, stays hawkish as inflation risks grow - Reuters
+- [4/negative] BOB: Bank Of Baroda Raises Lending Rate By 50 Bps After RBI Move - Sarkaritel.com
+- [4/positive] Equities: Indian stocks rise, bonds fall as RBI intensifies inflation fight with jumbo hike - Reuters
+- [3/positive] Equities: Stock Markets Today: Sensex, NIfty trading in green - Rediff.com
+- [3/negative] Equities: Sensex, Nifty decline as geopolitical tensions and rising oil prices pressure markets - DD News
+- [3/positive] Equities: Global Markets Rebound; Sensex, Nifty Open Higher - DD News
+- [3/negative] Equities: Sensex, Nifty post notable losses over global tensions - DD News
+- [3/mixed] Equities: FII Selling Returns on 3 December as Foreign Investors Offload ₹1,096 Crore; DIIs Remain Net Buyers of Stocks - Kotak Neo
+- [3/negative] Finance: Loans to turn costlier as RBI raises repo rate to 6% - The Hindu
