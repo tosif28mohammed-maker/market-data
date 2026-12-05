@@ -7,12 +7,12 @@ SILVER_USD dd<=-40%: n=3 dates=['2008-09-05', '2011-12-14', '2026-03-26'] | 60d 
 SILVER_USD dd<=-60%: n=2 dates=['2013-06-26', '2026-11-18'] | 60d ev=[17.7] avg=17.7 all=3.4 | 120d ev=[7.9] avg=7.9 all=7.1 | 250d ev=[13.2] avg=13.2 all=16.0 | further worst drop in 250d=[np.float64(-0.3), np.float64(-11.0)]
 GOLD_INR dd<=-20%: n=6 dates=['2006-06-14', '2008-08-15', '2008-11-13', '2013-04-15', '2021-03-04', '2026-06-24'] | 60d ev=[9.2, 5.7, 32.8, 1.1, 11.6, 11.1] avg=11.9 all=3.5 | 120d ev=[10.9, 31.8, 30.1, 10.2, 8.1] avg=18.2 all=7.4 | 250d ev=[2.0, 37.5, 49.7, 6.7, 18.1] avg=22.8 all=16.6 | further worst drop in 250d=[np.float64(-0.5), np.float64(0.0), np.float64(0.0), np.float64(-1.6), np.float64(-1.2), np.float64(-14.0)]
 GOLD_INR dd<=-30%: n=1 dates=['2026-11-20'] | 60d ev=[] avg=nan all=3.5 | 120d ev=[] avg=nan all=7.4 | 250d ev=[] avg=nan all=16.6 | further worst drop in 250d=[np.float64(0.0)]
-SILVER_INR dd<=-40%: n=3 dates=['2008-09-10', '2013-04-15', '2026-06-09'] | 60d ev=[-3.5, -9.6, 1.6] avg=-3.8 all=4.3 | 120d ev=[36.1, 6.0, -35.9] avg=2.1 all=8.8 | 250d ev=[63.9, -5.4] avg=29.2 all=19.7 | further worst drop in 250d=[np.float64(-11.5), np.float64(-12.9), np.float64(-40.3)]
-SILVER_INR dd<=-60%: n=1 dates=['2026-11-18'] | 60d ev=[] avg=nan all=4.3 | 120d ev=[] avg=nan all=8.8 | 250d ev=[] avg=nan all=19.7 | further worst drop in 250d=[np.float64(-11.6)]
-GOLD_USD now: 3760.6 on 2026-12-03, dd from peak -29.3%
-SILVER_USD now: 46.0 on 2026-12-03, dd from peak -60.0%
-GOLD_INR now: 349682.8 on 2026-12-03, dd from peak -28.6%
-SILVER_INR now: 4276.0 on 2026-12-03, dd from peak -59.4%
+SILVER_INR dd<=-40%: n=3 dates=['2008-09-10', '2013-04-15', '2026-06-09'] | 60d ev=[-3.5, -9.6, 1.6] avg=-3.8 all=4.2 | 120d ev=[36.1, 6.0, -35.9] avg=2.1 all=8.8 | 250d ev=[63.9, -5.4] avg=29.2 all=19.7 | further worst drop in 250d=[np.float64(-11.5), np.float64(-12.9), np.float64(-40.3)]
+SILVER_INR dd<=-60%: n=1 dates=['2026-11-18'] | 60d ev=[] avg=nan all=4.2 | 120d ev=[] avg=nan all=8.8 | 250d ev=[] avg=nan all=19.7 | further worst drop in 250d=[np.float64(-11.6)]
+GOLD_USD now: 3783.3 on 2026-12-04, dd from peak -28.9%
+SILVER_USD now: 45.7 on 2026-12-04, dd from peak -60.3%
+GOLD_INR now: 349009.4 on 2026-12-04, dd from peak -28.7%
+SILVER_INR now: 4214.3 on 2026-12-04, dd from peak -60.0%
 
 ## ET-02 IT basket ['TCS', 'INFY', 'WIPRO', 'HCLTECH', 'TECHM', 'MPHASIS', 'PERSISTENT', 'COFORGE', 'LTTS'], months 275 (2004-01-31..)
 rupee strong fx<=-1.5: n=39 same-month IT excess=-2.67 next1m=0.51 (IT ahead 38%) next3m=0.60
@@ -25,4 +25,4 @@ middle: n=183 same-month IT excess=-0.40 next1m=-0.34 (IT ahead 48%) next3m=-0.7
    2003-12: n=60 same=-1.11 next1m=-1.16 next3m=-1.20
    2013-26: n=123 same=-0.05 next1m=0.06 next3m=-0.47
 corr(fx 1m, IT excess same month)=0.29, next month=0.03
-last 6 months fx: [0.94, -0.32, 0.7, -0.94, -2.27, -0.0] IT excess: [-12.72, 15.64, -0.27, -8.53, 30.3, -3.6]
+last 6 months fx: [0.94, -0.32, 0.7, -0.94, -2.27, -0.01] IT excess: [-12.72, 15.64, -0.27, -8.53, 30.3, -3.6]

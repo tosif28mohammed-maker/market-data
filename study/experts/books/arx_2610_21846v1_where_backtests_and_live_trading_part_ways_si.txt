@@ -1,0 +1,528 @@
+Where Backtests and Live Trading Part Ways: Six Defects from One Intraday System (arXiv 2610.21846v1, open access paper)
+
+                                     Working paper · 24 September 2026 · alexvidovich.com/papers
+
+
+
+                                        Working papers available at alexvidovich.com/papers
+                                                                                                                   Working
+                                                                                                                    Paper
+                                Alex Vidovich · Working Papers                                                   September 2026
+                                                                                                                 Not investment
+                                                                                                                      advice
+                                            research homepage: https://alexvidovich.com
+
+
+
+
+Where Backtests and Live Trading Part Ways: Six Defects
+from One Intraday System
+Alex Vidovicha,*, Zivana Zerjalb
+a
+    Independent researcher · alexvidovich.com
+b
+    Independent researcher · zivanazerjal.com
+* Corresponding author.
+E-mail addresses: support@alexvidovich.com (A. Vidovich), support@zivanazerjal.com (Z. Zerjal)
+
+
+
+A R T I C L E          I N F O              A B S T R A C T
+
+Article history:                            Backtests of intraday strategies can drift away from what the live system actually
+Working paper, 24 September 2026            does; in our case, the drift never showed in summary statistics. We report six
+Prepared for SSRN                           defects found while running one intraday US equity system live and comparing its
+                                            live days with their backtest replay. Three came from data: a default feed that
+JEL classification:
+                                            carried a small fraction of real opening volume, historical prices adjusted for
+G17
+                                            dividends that live orders never see, and data the live system downloaded but the
+C52
+                                            backtest never did. Two came from code: a sizing step that exceeded a limit the live
+C63
+                                            account enforces, and UTC timestamps read as New York time. One came from
+C81
+                                            configuration: settings that were switched on but never reached the code that
+C88
+                                            places orders. For each we give the symptom, the size of the error, the cause and
+Keywords:                                   the test or control that now guards against it. All six sat where two paths that
+backtesting                                 should agree had drifted apart. We close with a ten-point checklist. We make no
+backtest–live parity                        claim about whether the system is profitable.
+implementation error
+market data quality
+                                            Figures come from the authors' dated research log, which is not public. Some
+intraday trading                            figures are rounded or withheld to protect the live system.
+regression testing
+research infrastructure
+
+
+
+                                                                      reports implementation defects in data, code, clocks and
+1. Introduction and setting                                           configuration. They bias a backtest before any statistics
+Related work. Most writing on backtest failure is about               run. The safeguards in that literature assume correct
+statistics: overfitting from many trials (Bailey, Borwein,            inputs, so they cannot catch these.
+López de Prado & Zhu 2014; López de Prado 2018) and                   The system. The system trades a fixed universe of 97–
+research protocols that control it (Arnott, Harvey &                  98 US stocks intraday from 1-minute bars, and makes its
+Markowitz 2019). Data problems in high-frequency                      decision shortly after the open. It has run in production
+market data are documented for academic datasets                      on a paper account and with real money. Its entry, exit,
+(Holden & Jacobsen 2014). Configuration and pipeline                  filter and sizing rules are not described here. None of the
+debt is well described for machine-learning systems                   defects needs them.
+(Sculley et al. 2015). This paper sits between these. It
+
+
+
+                                                                  1
+The research stack. Market data comes from Alpaca's                inputs are right, and Defect 5 shows how long a wrong
+market-data API. One fetch function serves both the                input can go unseen. Parity shows that the harness
+backtest cache builder and the live runner. Bars are               copies live. It does not show that its results generalize.
+cached to disk by date, and research scripts read the              Every parity day so far fell in US summer time (Section
+cache. We call the main backtest the parity harness. It            5).
+drives the same strategy code the live runner uses, with
+                                                                   A second harness in the same repository shows what
+its daily inputs and decision-time quotes fetched from
+                                                                   happens without the parity test. It derived its daily
+the broker, and it is checked against live fills. Research
+                                                                   inputs offline instead of fetching them. At the same size
+scans are one-off scripts that read the cache directly.
+                                                                   limit it returned less than half the parity harness's figure,
+Parity with live is the first test a harness must                  because it misread its inputs and dropped the trades that
+pass. A backtest is a claim about what the live system             moved the total most. It told a confident, wrong story
+would have done, so we replay days the live system                 about which days drove the result. It was caught when
+actually traded and compare. We check both paper and               one of the authors remembered a different shape and
+real-money days. The difference matters: a paper                   asked for a check, and it was retired the same day. That
+account's fills are simulated by the broker, so a paper-fill       same retired harness had matched the live decision on 7
+match tests the harness against the broker's simulator,            of 8 real-money dates, and the later correction in our log
+not against the market. Real-money days count for more.            does not dispute that match. So matching decisions on
+Most harness figures in this paper, including every parity         the days checked did not catch a broken harness.
+check below, were produced while Defect 5 was present.             Matching decisions is necessary, not sufficient.
+The text says where its effect is known; elsewhere it is
+unmeasured.                                                        2. The six defects
+   Real-money days. Five real-money days were                      Each defect has four parts. Symptom is what we saw.
+   replayed. On two, an execution check that exists only           Magnitude is how much the answer moved, as the log
+   in live changed what was traded; such trades are                states it. Root cause is what was wrong. Detection
+   excluded from the slippage test by a rule set in                test is the automated test, or where none exists the
+   advance. Two matched live and passed a pre-                     control, that now guards against it. Tests are described
+   registered slippage bar: replay and live results for the        rather than named. Appendix B gives one worked
+   same trade may differ by 5% of the replay result or by          example.
+   a small fixed dollar floor, whichever is larger. The
+                                                                   2.1 Defect 1 — The default feed is not the
+   fifth day diverged. It was later traced to Defect 5; with
+                                                                   consolidated tape
+   the fix, the replay takes live's trade and passes the
+   bar. A later real-money pass turned out to be two               Symptom. While preparing a six-month A/B backtest,
+   errors cancelling (Section 3); with Defect 5 fixed and          we compared one live trade against the cached bars for
+   that second gap still open, the same day now fails the          the same minutes. The cache's opening-minute volume
+   bar on a sizing artifact. The two passes above were             was a tiny fraction of what live had seen. A scan of all 98
+   unchanged by the fix.                                           cached 2026 trading days found at least one liquid name
+   Earlier, mostly paper days. After the fixes for Defects         with a 9:30 bar under 50,000 shares on every single day.
+   1 and 2, the harness matched the live decision on 5 of          Two details hid it. Full-day volume totals in the cache
+   5 days, a result produced while Defect 5 was present            were correct; only the per-minute split at the open was
+   and so provisional. Four were paper fills and one was           thin. And live was unaffected: its decision-time fetch
+   real money; that day predates the slippage bar. At the          matched the consolidated tape to the share.
+   account's real size limit it reproduced live share
+                                                                   Magnitude. Two log entries disagree on the range: 0.1–
+   counts and results within slippage.
+                                                                   0.5% of true opening-minute volume and 0.1–2%. We
+The live-only execution checks are deliberate: they need           use the later, wider range.
+live data the harness does not replay. Section 5 lists them
+as a known gap.
+
+Per-trade dollars differ even on matched days, because
+the harness uses a cached spread and live uses the real
+quote. So we never trust a single-trade backtest figure on
+its own. We trust the harness's decisions and aggregates
+more than its single trades, and only as far as the
+evidence above reaches. That trust holds only once the
+
+
+                                                               2
+Table 1. Opening-minute volume, same minute, two                    A runtime check covers what a pinned parameter
+sources (stocks anonymized; shares rounded)                         cannot: a new code path or a vendor change. At
+Comparison            Minute   Shares         Share of              decision time, if opening volume has collapsed
+                      (ET)                    consolidated          against the prior day across nearly the whole universe
+Consolidated tape     9:30     ~650,000       100%                  at once, the live system logs a warning and an alert
+(SIP), Stock A
+                                                                    event. It never blocks a trade. Its unit test feeds in a
+Single-exchange       9:30     ~11,000        —
+                                                                    universe-wide collapse and asserts that every name is
+feed (IEX), same
+minute                                                              flagged. The reasoning, stated in the test: a collapse
+No feed parameter,    9:30     same as IEX    —                     like that across the whole universe at once is not a
+same minute                                                         normal market event. A market-wide disrupted open
+Cache vs              9:30     ~7,900 vs      0.2%                  could trip it, and its false-alarm rate is unknown
+consolidated, Stock            ~3.4 million                         (Section 5).
+B
+Cache vs              9:30     ~2,600 vs      0.5%               Lesson. Pin every vendor parameter that changes what
+consolidated, Stock            ~550,000                          the data means, even when today's default looks right.
+A
+                                                                 Then check, at the point of use, a property of the data the
+Cache vs              9:32     ~3,000 vs      1.4%               bug would break.
+consolidated, Stock            ~210,000
+A
+                                                                 2.2 Defect 2 — Dividend-adjusted                    history
+Every feature built from opening-minute data was                 against unadjusted live fills
+wrong. For one stock and minute, the difference was              Symptom. After Defect 1 we rebuilt the dataset and ran
+large enough to flip a decision. Opening prices were off         the parity harness. One replayed trade, a paper-account
+as well.                                                         fill, did not match. The price-basis problem does not
+On two months replayed both ways, the same trades                depend on who fills the order. One bar in the rebuilt
+were chosen. The thin cache understated one month and            dataset sat 0.68% below the live price basis, with volume
+overstated the other, and in the second it turned one            identical to the share. A same-day scan found 37 of the
+losing trade into a winning one. Two months, one error           98 symbols shifted the same way, every one a dividend
+each way, cannot separate noise from bias. What they do          payer. The log's examples range from −0.68% to −1.65%.
+show is that one month's figure could be off in either           Magnitude. On that trade, the harness combined an
+direction with nothing in the summary to say so. This            unadjusted entry price with an adjusted exit price. The
+comparison was made while Defect 5 was present;                  replay result came out far from the live result on the
+whether Defect 5 touched it is unmeasured.                       same trade. The first two full runs on the new dataset
+The defect also voided an earlier finding. A permutation         were invalidated.
+test run on the thin cache (p = 0.217) was marked invalid        Table 2. One decision-time bar, Stock C, four sources
+and later retired.                                               Source                Close vs live   Volume      Price
+                                                                                       fill basis                  basis
+Root cause. The fetch request carried no feed
+                                                                 Live order            reference       —           unadjusted
+parameter. In our test, a historical request without one
+                                                                 Old cache             matches         identical   unadjusted
+returned single-exchange (IEX) data instead of the
+consolidated tape (SIP); Table 1's third row is the proof.       Fresh pull, no        matches         identical   unadjusted
+                                                                 adjustment setting
+Alpaca documents the default as the best feed the user's
+                                                                 Rebuilt dataset,      −0.68%          identical   adjusted
+subscription allows (Alpaca 2026). We did not establish          adjustment "all"
+why the live runner's same-day requests, through the
+same function, matched the consolidated tape. The                After re-pulling unadjusted prices, entry and exit on that
+mistake was ours: we never pinned the parameter. While           trade matched live to the cent. The remaining gap was
+checking the fix we also hit the clock trap that later           share count only, a known sizing difference.
+became Defect 4.
+                                                                 Root cause. Three and a half weeks before discovery, a
+Detection test. Two layers.                                      commit switched the fetch's adjustment setting from
+                                                                 split-only to "all", which on Alpaca includes dividends.
+   A request-recording test calls the fetch function
+                                                                 That setting restates a historical bar on the latest price
+   through a fake session that records every request, and
+                                                                 basis. A bar from date D, fetched later, has every
+   asserts that every request pins the consolidated feed.
+                                                                 dividend after D subtracted. Live fetches same-day bars,
+   Appendix B shows the pattern.
+                                                                 when no later dividend exists, and live orders fill at
+
+
+
+                                                             3
+unadjusted prices anyway. So the setting was harmless in             size. Test with a position already at the limit. That is the
+live and wrong in every backtest.                                    case that breaks.
+
+Detection test. A request-recording test, the same                   2.4 Defect 4 — The clock is UTC, the market is
+pattern as Defect 1's, asserts that every request asks for           New York
+unadjusted ("raw") prices. What found the defect was not
+                                                                     Symptom. While preparing a new study, we noticed a
+a unit test. It was the parity step: before trusting a rebuilt
+                                                                     research scan picking the opening bar with the fixed key
+dataset, replay one live trade and match entry and exit to
+                                                                     "13:30". The caches store bar timestamps in UTC. 13:30
+the real fill.
+                                                                     UTC is 9:30 ET only during daylight saving time. In
+Lesson. Adjusted prices answer "what was this worth,                 winter it is 8:30 ET, an hour before the open.
+in today's terms". A backtest must answer "what price
+                                                                     Magnitude. The study period had 129 winter days, 30%
+would my order have filled at that day". Use unadjusted
+                                                                     of the sample. On a 13-day winter sample, 16% of stock-
+prices for execution simulation.
+                                                                     mornings (one stock on one morning) were scored on a
+2.3 Defect 3 — A sizing step that scaled past the                    pre-market bar and 84% were silently dropped by a
+binding limit                                                        completeness check. The log applies these shares to all
+                                                                     winter days. So the scans described about 70% of the
+Symptom. A live loss prompted a line-by-line read of
+                                                                     period, plus a pre-market slice, and reported it as the
+that day's raw decision record. Two size numbers
+                                                                     whole period. Eleven scans were affected. All were
+disagreed: a per-trade ceiling, and the size live actually
+                                                                     patched and re-run the same morning. A second form of
+took, which the account's buying power capped. Live was
+                                                                     the bug turned up during the re-runs: four scripts built
+right: buying power was the real limit, and it binds well
+                                                                     the hour as 13 + minutes // 60, which hard-codes the
+below that ceiling. Tracing the same arithmetic through
+                                                                     summer offset. A run that fixed only the first form briefly
+the backtest found the reverse problem. There, a later
+                                                                     printed a positive result for one idea. It vanished with the
+sizing step could push a position above the limit.
+                                                                     second fix and was never quoted.
+Magnitude. In the reference backtest, 20 of 61
+                                                                     Table 3. Four rows from the corrected table (rates
+simulated fills were sized at a notional the live account            omitted)
+can never take. The log estimated that backtest's dollar
+                                                                     Study   Before (UTC       After (New York key)     Verdict
+figures at about 18% too large in absolute size, and                         key)
+ordered every earlier dollar figure discarded. The fix
+                                                                     A       2,207 stock-      3,024 stock-mornings     unchanged
+changed notionals, not which trades were taken: the fill                     mornings
+count was 61 before and after. This backtest was run                 B       rejected          rejected                 unchanged
+while Defect 5 was present, so Defect 5's effect on these            C       rejected          rejected, all variants   unchanged
+figures is unmeasured.                                                                         negative
+                                                                     D       count 127         count 167                —
+It was the second defect of this shape. Nine days earlier
+the harness had not modeled buying power at all and
+                                                                     We chose these four of the table's rows to show both
+oversized the real account several-fold; Defect 3 is the
+                                                                     outcomes: verdicts that held and numbers that moved.
+part of that gap the first fix left behind. A third instance         Study A's sample grew by the winter mornings the bug
+appeared later (Section 3).                                          had dropped. In the full table, no verdict flipped, and
+Root cause. Sizing is a chain of steps. The strategy code            almost every number moved. A reviewer who checks only
+applied the buying-power limit correctly. A later step,              verdicts will not see it.
+one that can increase size, then multiplied the already-
+                                                                     Root cause. Clock times were compared as strings, and
+limited notional with no second limit. Live was never
+                                                                     the string held for one season only. The same trap had
+exposed: it re-checks real buying power at order time,               been logged months earlier, when matching "09:30"
+and the field the late step read exists only in the backtest.        against a UTC timestamp made a correct cache look
+Detection test. A unit test builds a setup already at its            broken. It was written down as an operational note, not
+limit, applies the size-increasing step, and asserts that            turned into shared code, so it came back. The parity
+the ceiling, the notional and the share count are all                harness and the live runner were never affected. Both
+unchanged. The fix is structural: each setup now carries             parse timestamps into time-zone-aware objects.
+its limit, so any later step can re-apply it.                        Detection test. There is no unit test for this yet; we
+Lesson. In a chain of sizing steps, apply the binding                checked while writing this paper. The control is one
+limit last, or re-apply it after every step that can increase        shared helper that converts cache timestamps to the New
+
+
+
+
+                                                                 4
+York clock, plus a written rule: a bare string slice of a         Lesson. Build the research data request from the live
+cache timestamp is a bug on sight. The missing test is            system's own list of required inputs, never from the list
+simple: one winter date and one summer date, asserting            of things it trades. Never let a missing input fall back
+9:30 ET resolves to the right bar on both.                        silently to a neutral value; make it loud. And chase every
+                                                                  unexplained parity divergence. This one reached every
+Lesson. Never compare clock times as strings. Convert
+                                                                  harness run for four months.
+to the exchange's time zone once, in one shared function.
+Put a winter day and a summer day in every time-                  2.6 Defect 6 — "Enabled in config" is not
+dependent test.                                                   "connected in the execution path"
+
+2.5 Defect 5 — Data the live path downloads and                   Symptom. This is a family. The log lists six members,
+the replay did not                                                and three of them had been named as one class earlier.
+                                                                  We show three.
+Symptom. One real-money day would not reconcile:
+live and the replay made different decisions. The log              1. An exit rule that was on and ignored. The live
+recorded the cause as an input that differed between the              monitor replays the open trade through the backtest
+two, and left it open. Three weeks later we chased it. The            simulator and acts only on exit reasons in an honored
+input depends on data the live system downloads in                    set. A new rule's reason was not in the set. Live
+addition to the stocks it trades. The replay downloaded               ignored the rule. Worse, the simulation ended at the
+only the stocks it trades.                                            ignored exit, which hid every later exit that was
+                                                                      honored.
+Magnitude. With that data missing, the input silently
+read zero in the replay (or was only partly computed, on          2. A sizing rule wired only into the backtest. It was
+days with some of the data present), in every harness run            implemented in a branch that runs only when a
+for about four months. The input feeds several decision              backtest-only field is set. The live order path never
+rules, so in the replay they all ran on a wrong value. With          used it, and two live trades were sized as if the rule
+the data restored, the replay reproduced live's value                did not exist. Its "end-to-end confirmation" had
+exactly and made the same decision as live, within the               checked that the flag loaded into config, not that
+slippage bar. Across 20 real-money mornings, restoring               orders changed. A planned upgrade had been armed
+it changed one decision in twenty. These 20 mornings                 into the same dead branch; switching it on would
+compared the replay before and after the fix; they were              have done nothing.
+not scored against live.                                          3. Invisible settings. Three settings were read by the
+                                                                     code but not declared in the config file, and one of
+Two further effects matter more than the one day. First,
+                                                                     them was on by default. An audit found 53 keys read
+an earlier difference between live and replay had been
+                                                                     by production code but undeclared, about a quarter of
+put down to different quote timing. The arithmetic of
+                                                                     the surface. While generating those declarations from
+this defect matches that difference exactly; the log calls
+                                                                     code defaults, we found the service's startup file
+the re-attribution "likely, not proven". Second, every
+                                                                     carried five stale settings of its own. One, the switch
+harness figure produced during those four months
+                                                                     that turns order execution on, existed only there.
+carries this defect. Their size and direction of error are
+                                                                     Shipping the generated default would have silently
+unknown, because none has been re-run yet.
+                                                                     put the live system into dry-run.
+Root cause. Live fetches its data from its own list of
+                                                                  Magnitude. No single dollar number. In each case live
+required inputs. The replay built its data request from
+                                                                  behavior differed from what the research assumed.
+the list of traded stocks. The two lists had once matched,
+and drifted apart when the traded list changed. So the            Root cause. Settings, code paths and tests each looked
+research path asked for less data than the live path. And         right on their own. Nothing checked that a setting
+a missing input did not raise an error. It fell back to a         changed an observable action. One regression map was
+neutral default, which here meant zero.                           itself false assurance: it listed four keys the runtime
+                                                                  never reads, so its test passed while guarding nothing.
+Detection test. Three tests were written first and failed
+for the right reasons. The harness now warns, and                 Detection test. Three layers.
+records the gap in every day's output, whenever a                    A mapping test reads the declared config and asserts
+required input is missing. The harness and the replay                that every exit flag set to on maps to a reason in the
+now request the live path's own list of required data, and           live monitor's honored set. A second test pins that
+a test asserts that the extra data is in that request. The           every mapped key is really read by production code.
+gap can no longer be silent.
+
+
+
+                                                              5
+   A presence test asserts that every key the code reads             step that test does not cover. The project also keeps a
+   is declared. A neutrality test asserts that loading the           research graveyard, one entry per rejected idea with the
+   declared values gives a config identical to the code              test that rejected it; it works like a regression test for
+   defaults, apart from documented exceptions.                       ideas. But a rejection is only as good as the harness that
+   A preflight script, with its own tests, runs twice a day          made it, so every rejection recorded while Defect 5 was
+   on the live server. It checks behavior in logs and                present is provisional until re-run (our reading).
+   output files, not settings.
+                                                                     4. The checklist
+Lesson. For every setting, test that it changes
+something observable in the path that places orders.                 Table 4. Ten checks, each traced to a defect
+
+Declare every key the code reads. Then check behavior in             #     Check                                                       Defect
+production logs, because the config file may not be the              1     Pin the data feed in every request; test the parameter      1
+only place settings live.                                            2     At decision time, alarm if opening volume collapses         1
+                                                                           across the whole universe at once
+3. What the six have in common                                       3     Use unadjusted prices for execution simulation; test        2
+                                                                           the parameter
+Each sat where two paths that should agree had
+                                                                     4     Replay live trades regularly and match decisions,           2, Sec. 1
+drifted apart. Defect 1: one function, a historical                        prices and sizes; after any data change, match one fill
+request and a live same-day request that came back from                    to the cent
+different feeds. Defect 2: a historical query and a same-            5     Re-apply the binding size limit after every step that       3
+day one. Defect 3: a field that exists only in the backtest.               can increase size; test at the limit
+
+Defect 4: research scans and a harness that parses time              6     Convert timestamps in one shared exchange-time              4
+                                                                           helper, tested on a winter and a summer day
+correctly. Defect 5: the data list the live path requests
+                                                                     7     Build the replay's data request from the live path's list   5
+and the one the replay requested. Defect 6: configuration
+                                                                           of required inputs; make any missing input loud,
+and the code that places orders. In the first five, the path               never a silent default
+closer to live (live itself, or the parity harness) was right.       8     Chase every unexplained difference between replay           5
+In the sixth, the research modeled behavior live never                     and live to its root cause
+had. The classes are general; the magnitudes are ours.               9     For every setting, test that it changes an observable       6
+                                                                           action in the order path; declare every key the code
+None was found by reviewing summary results.                               reads
+Defect 1 erred in both directions. Defect 4 moved almost             10    Check live behavior in logs daily, not settings             6
+every number and flipped no verdict. Defect 5 changed
+one real-money decision in twenty. Defect 3 moved every              5. Limitations
+dollar figure, but without a true figure to compare,
+                                                                          One system, one vendor, one account. The
+nothing looked wrong. A bug that makes results absurd
+                                                                          magnitudes, and the dollar sizes in particular, are
+gets caught. These made results look plausible.
+                                                                          ours and do not transfer. Vendor behavior described
+Most were found by a narrow, concrete look. One                           here is what we observed on our subscription in
+live trade against the cache. One bar from four sources.                  2026, and may differ elsewhere or change. The defect
+One day's decision record, re-read. One script's key,                     classes are general, but we have not shown how often
+checked before a new study. One unexplained real-                         they occur elsewhere.
+money day, chased to the end. The system's own logs, on                   Selection of the six. We chose one clear instance
+the first live session after a change. The exception is part              per class: the one with the clearest record and the
+of Defect 6: after the third instance of that class, a                    clearest test. The paper mentions larger errors that
+systematic audit found the undeclared keys. Once a class                  are not among the six (the retired harness in Section
+has recurred, sweeping for it pays.                                       1, the earlier oversizing in Defect 3). An earlier draft
+Written lessons did not stop recurrence. The clock                        carried a method defect: a permutation test run on a
+trap was logged and came back months later. The sizing-                   population that lacked one of the live system's day-
+chain lesson of Defect 3 came back as well. Fixing Defect                 level rules. We dropped it because its deciding
+5 exposed that live and replay applied a size cap at                      evidence was a harness run made while Defect 5 was
+different points in the sizing chain. On one real-money                   present. The log does not count its defects.
+day the two errors cancelled and produced a false pass.                   Omitted figures. To protect the live system, some
+We have since turned most lessons into tests, but one                     figures are rounded or left out. The dollar floor of the
+data point already says tests alone are not enough:                       slippage bar is withheld. On small trades a fixed floor
+Defect 3's test was in place, and its class came back in a
+
+
+
+                                                                 6
+can be looser than 5% of the result, so a reader cannot             own features behave across a split date.
+judge how strict the real-money passes were.                        The volume alarm only warns. Its false-alarm
+Interactions. The defects were found and fixed one                  and miss rates are unknown.
+at a time. How they interacted while several were                   Detection bias. These are the defects a narrow look
+present at once was not measured.                                   happened to hit. Others may exist. No test has yet
+Self-report. The log was written by the same team                   been seen catching a recurrence, and one class has
+that made the errors. Entries are dated and most                    already recurred past its test (Section 3).
+name a commit.
+Unmeasured effect of Defect 5. Every harness                    Appendix A. Before and after, per defect
+figure produced while Defect 5 was present carries it,          Table 5. Summary (figures as stated in the research log)
+including figures in this paper and rejections
+                                                                 Defect          Before the fix        After the fix        How long it
+recorded in the research graveyard. None has been                                                                           lived
+re-run yet, and the size and direction of the error are          1. Feed         opening-minute        consolidated;        about 11 weeks
+unknown.                                                                         volume ~0.1–2%        matches live to
+                                                                                 of consolidated       the share
+A thin parity basis. The current harness's real-
+                                                                 2.              37 of 98 symbols      entry and exit       3.5 weeks
+money record is seven days. One predates the
+                                                                 Adjustment      shifted; one bar      match live to
+slippage bar. On two, a live-only execution check                                −0.68%                the cent
+changed what was traded. Three pass, one of them                 3. Size limit   20 of 61 fills past   all fills within     start unknown
+only after the Defect 5 fix. One passed only because                             the live limit;       the limit; same
+                                                                                 ~18% too large        61 fills
+two errors cancelled, and now fails until the size-cap
+fix is built. Some real-money days have not been                 4. Clock        129 winter days       all days on New      one day in the
+                                                                                 (30%) mis-read or     York keys; no        scans; the trap
+replayed on the current harness. The other parity                                dropped               verdict flipped      had been
+checks used paper fills, which the broker simulates                                                                         logged months
+                                                                                                                            before
+(Section 1). Every parity day fell in US summer time,
+so no check has yet covered a winter day, which is               5. Missing      one input read as     replay requests      about four
+                                                                 data            zero; restoring it    live's data list;    months
+Defect 4's season.                                                               changed one           missing inputs
+Known gaps between harness and live. Two                                         decision in 20        flagged
+                                                                                 replayed real-
+execution checks exist only in live, because they need                           money mornings
+live data the harness does not replay. One size cap is           6. Wiring       exit ignored;         class-level tests;   exit rule 1 day;
+applied at different points in the sizing chain; a fix is                        sizing rule dead in   all keys             sizing rule 10
+queued, not built. The harness also does not model                               live; 53              declared; one        days live;
+                                                                                 undeclared keys;      config source        startup
+every account-level rule of the live system.                                     execution switch                           settings since
+Small samples. Defect 1's dollar effect rests on two                             in one file only                           June, removed
+                                                                                                                            in July
+months. Defect 4's error shares come from a 13-day
+winter sample.
+                                                                Appendix B. A worked test: record the
+Controls without tests. Defect 4 has a shared
+helper and a rule, but no unit test.
+                                                                request, not the response
+Splits. Unadjusted prices fix dividend drift but leave          The tests for Defects 1 and 2 share one pattern.
+stock splits in the data. We have not checked how our           Pseudocode of the pattern (the real tests are separate
+                                                                functions):
+
+def test_every_bar_request_pins_feed_and_price_basis():
+    recorded = []
+
+    class RecordingSession:                  # stands in for the HTTP client
+        def get(self, url, params=None, timeout=None):
+            recorded.append(dict(params or {}))
+            return EmptyBarsResponse()       # no bars, so no network is needed
+
+    fetch_bars(RecordingSession(), ["SYM1", "SYM2"], start, end)
+
+    assert recorded, "no request was made"
+    assert all(p.get("feed") == "sip" for p in recorded)
+    assert all(p.get("adjustment") == "raw" for p in recorded)
+
+
+
+
+                                                            7
+The test checks what the code asks for, not what the                 (accessed September 24, 2026).
+vendor sends back. It needs no network and no                     Arnott, R., Harvey, C. R., & Markowitz, H. (2019). A backtesting
+credentials. It fails the moment anyone drops or changes             protocol in the era of machine learning. Journal of Financial
+a parameter, and it keeps working even if the vendor's               Data Science, 1(1), 64–74.
+defaults change. The same pattern covers Defect 5:                   https://doi.org/10.3905/jfds.2019.1.064
+record the symbols the replay requests, and assert they           Bailey, D. H., Borwein, J. M., López de Prado, M., & Zhu, Q. J.
+include every symbol on the live path's required-data list.          (2014). Pseudo-mathematics and financial charlatanism:
+                                                                     The effects of backtest overfitting on out-of-sample
+Use of AI tools                                                      performance. Notices of the American Mathematical
+                                                                     Society, 61(5), 458–471. https://doi.org/10.1090/noti1105
+During the preparation of this work, the authors used
+Claude (Anthropic) as a research assistant, to help write         Holden, C. W., & Jacobsen, S. (2014). Liquidity measurement
+the project's code and research log, run the logged                 problems in fast, competitive markets: Expensive and cheap
+analyses and draft this text. The authors chose the                 solutions. Journal of Finance, 69(4), 1747–1785.
+                                                                    https://doi.org/10.1111/jofi.12127
+research questions, made the keep-or-kill decisions and
+verified the results. The output was reviewed, edited and         López de Prado, M. (2018). Advances in Financial Machine
+verified by the authors, who take full responsibility for           Learning. Hoboken, NJ: Wiley. ISBN 978-1-119-48208-6.
+the content.                                                      Sculley, D., Holt, G., Golovin, D., Davydov, E., Phillips, T.,
+                                                                     Ebner, D., Chaudhary, V., Young, M., Crespo, J.-F., &
+References                                                           Dennison, D. (2015). Hidden technical debt in machine
+                                                                     learning systems. In Advances in Neural Information
+Alpaca (2026). Market Data FAQ.
+   https://docs.alpaca.markets/docs/market-data-faq                  Processing Systems 28 (pp. 2503–2511).
+
+
+
+
+                                                              8
+

@@ -1,0 +1,634 @@
+Convergence of Estimated Option Price in a Regime switching Market (arXiv 1506.03621v2, open access paper)
+
+                                                    Convergence of Estimated Option Price in a Regime switching
+                                                                             Market
+
+                                                                            Anindya Goswami∗                    Sanket Nandan †
+
+
+
+
+arXiv:1506.03621v2 [q-fin.PR] 29 Mar 2016
+                                                                                            October 21, 2018
+
+
+                                                Abstract: In an observed semi-Markov regime, estimation of transition rate of regime switching
+                                            leads towards calculation of locally risk minimizing option price. Despite the uniform convergence of
+                                            estimated step function of transition rate, to meet the existence of classical solution of the modified
+                                            price equation, the estimator is approximated in the class of smooth functions and furthermore,
+                                            the convergence is established. Later, the existence of the solution of the modified price equation is
+                                            verified and the point-wise convergence of such approximation of option price is proved to answer
+                                            the tractability of its application in Finance. To demonstrate the consistency in result a numerical
+                                            experiment has been reported.
+                                                Keywords: semi-Markov processes, Volterra integral equation, non-local parabolic PDE, lo-
+                                            cally risk minimizing pricing, optimal hedging
+                                                    Classification No.: 60K15, 91B30, 91G20, 91G60.
+
+
+                                            1        Introduction
+
+                                            Among the researchers of financial market modelling and derivative pricing, regime switching econ-
+                                            omy is a popular choice, owing to its simplicity and mathematical tractability, along with its ability
+                                            to incorporate fluctuations of market parameters. See DiMasi et al [1994]; Mamon & Rodrigo
+                                            [2005]; Joberts & Rogers [2006]; Deshpande & Ghosh [2008]; Basak et al [2011]; Ghosh & Goswami
+                                             [2009] and references therein for more details. Broadly speaking, regime switching economy refers
+                                            to a class of mathematical models of financial securities where the market parameters such as ex-
+                                            pected growth rate, volatility, interest rate etc are assumed to evolve as a stochastic process with
+                                            finite state space. Therefore, for obvious reason, a fair price of a contingent claim under such
+                                            market assumption, depends on the law of this finite state process. In practice, the law of such
+                                            regime switching is not known a priori. If the regimes are observed, then one can perhaps estimate
+                                            the transition rate of the regime switching and calculate an option price using the estimator. This
+                                            approach would be satisfactory provided the calculated price is ‘close’ to the theoretical price in
+                                            some sense. In this paper we examine validity of such approach. Since the market, under discussion,
+                                            is incomplete, there are multiple fair prices. We consider the unique locally risk minimizing price
+                                            as in Schweizer [2001] and often do not mention explicitly.
+                                            In this paper we consider semi-Markov regimes which subsumes the popular Markov regimes as
+                                                ∗
+                                                    IISER, Pune 411008, India; email: anindya@iiserpune.ac.in
+                                                †
+                                                    IISER, Pune 411008 India; email: sanketnandan@gmail.com
+
+
+
+
+                                                                                                      1
+well. It is known that unlike Markov case, the transition rate in this generality cannot be written
+as a constant matrix. The rate of semi-Markov process turns out to be a matrix valued measurable
+function on [0, ∞). Nevertheless, it is possible to construct a sequence of MLE of certain finite
+dimensional projections of the transition rate function and then establish the almost sure conver-
+gence of the sequence to the transition rate function Sansom & Thomson [2001]; Ouhbi & Limnios
+ [1999]. On the other hand, it appears that the price function of a European option satisfies a
+differential equation (see Ghosh & Goswami [2009] for more details) in which the transition rate
+appears as a parameter. It is shown in Goswami et al [2015] that this equation admits a classical
+solution if the transition rate satisfies certain conditions including differentiability. Therefore it is
+important to ensure two things. Firstly, if the transition rate function is replaced by a smoothed
+version of a member of the sequence of MLE, in the differential equation, does the equation still
+admit a classical solution? Secondly, if one gets a sequence of approximated price in the above
+manner, does it converge to the theoretical price? We answer both of these in the affirmative. We
+also illustrate this convergence result by one numerical experiment.
+The rest of this paper is arranged as follows. In Section 2 the mathematical model of the financial
+market and the pricing equation is briefly presented. A particular smooth approximation of the
+transition rate function is constructed in Section 3. It also contains the convergence result of the
+smooth approximation. In Section 4, we show that using the sequence of estimator of transition
+rate function, one can construct an approximating sequence of the European call option price which
+converges to the true price. Finally some numerical experiments are reported in Section 5.
+
+
+2    Market model and pricing
+
+Here we consider a market consisting of only two assets among which one is a locally risk-free asset,
+such as a money market account and another is a risky asset, such as stock. Let {Xt }t≥0 be a
+semi-Markov process on a finite state space X = {1, 2, . . . , θ} with transition probabilities from
+state i to state j as pij and conditional holding time distributions given the present state i and
+next state j as F (·|i). Assume that (Ω, F, P ) is the underlying complete probability space which
+also contains a Wiener process {Wt }t≥0 that is independent to {Xt }t≥0 . We model the hypothetical
+state (assumed to be observable) of the market by {Xt }t≥0 and assume that the bank interest rate,
+volatility coefficient, and the growth rate evolve as functions of Xt and are denoted as r(Xt ), σ(Xt )
+and µ(Xt ) respectively. We denote the consecutive transition times of Xt by {Tn }n≥0 with T0 = 0
+and the holding time at t by Yt . The price of risk-free and risky assets are denoted by {Bt }t≥0 and
+{St }t≥0 respectively and are given by
+                                             Z t
+                                Bt = exp( r(Xu )du),                                               (1)
+                                              0
+                              dSt = St (µ(Xt )dt + σ(Xt )dWt ), S0 > 0                               (2)
+where σ is positive valued and r, µ are nonnegative maps. Let Ft be the filtration of F generated
+by Xt and St and satisfying the usual hypothesis. In Ghosh & Goswami [2009] it is shown that
+this market model does admit an equivalent martingale measure, thus it is arbitrage free under
+admissible strategy. It turns out that the above market is incomplete. Therefore, no-arbitrage price
+of a derivative might not be unique. In this paper we consider locally risk minimizing option price
+which exists uniquely Ghosh & Goswami [2009]. For more details about this pricing approach in
+a more general setup we refer Schweizer [2001] and the references therein.
+In order to obtain a representation of the option price we further assume that
+
+
+                                                   2
+(A1) (i) F (y|i) ∈ C 2 ([0, ∞)) ∀i
+     (ii) F (y|i) < 1 ∀i and y > 0
+     (iii)(pij ) is an irreducible probability matrix.
+
+We denote the instantaneous transition rate function as λij (y) which is given by
+                            P (XTn+1 = j, y < YTn+1 ≤ y + ∆y|XTn = i, YTn+1 > y)
+                        lim                                                      .
+                       ∆y↓0                          ∆y
+                    f (y|i)
+Thus λij (y) = pij 1−F  (y|i) .
+In this paper, as an example, we consider a European call option, on St with strike price K and
+maturity time T . Then the contingent claim (ST − K)+ is FT measurable. It is shown in Ghosh
+& Goswami [2009] and Goswami et al [2015] that the locally risk minimizing price of this claim
+at time t is a function of t, St , Xt and Yt and that, ϕ say, is the unique solution in the class of
+functions of at most linear growth of the initial boundary value problem
+                ∂                   ∂                        ∂                  1     ∂2
+                   ϕ(t, s, i, y) +     ϕ(t, s, i, y) + r(i)s ϕ(t, s, i, y) + σ 2 (i)s2 2 ϕ(t, s, i, y)
+                ∂t                 ∂y                       ∂s                  2     ∂s
+                X
+                    λij (y)[ϕ(t, s, j, 0) − ϕ(t, s, i, y)] = r(i)ϕ(t, s, i, y),                              (3)
+                j6=i
+
+defined on
+                          D := {(t, s, i, y) ∈ (0, T ) × R+ × X × (0, T )|y ∈ (0, t)},                       (4)
+with boundary conditions
+                         lim ϕ(t, s, i, y) = 0, ∀t ∈ [0, T ],
+                         s↓0
+
+                         ϕ(T, s, i, y) = (s − K)+ ; s ∈ R+ ; 0 ≤ y ≤ T ; i = 1, 2, ..., θ.                   (5)
+In Goswami et al [2015] it is shown that the above problem is equivalent to a Volterra integral equa-
+tion of second kind which can be comfortably solved numerically using a step by step quadrature
+method.
+
+
+3     Approximation of transition rate
+
+We augment the semi-Markov process Xt with the holding time process Yt to obtain a process
+(X, Y ) = (Xt , Yt )t≥0 , which is clearly Markov.
+Because of the deterministic nature of (Xt , Yt ) during every interval (Tn , Tn+1 ), the dynamics of
+(Xt , Yt ) can be described by a discrete time Markov process (Xn , Yn )n≥0 where we define Xn := XTn
+and Yn := YTn − = Tn − Tn−1 . Thus the augmented Markov process can uniquely be specified with
+initial distribution as P (X0 = j) := p(j), YT0 = 0 and the following semi-Markov kernel,
+
+               P (Xn+1 = j, Yn+1 ≤ y|X0 , X1 , ..., Xn , Y1 , ..., Yn ) := pXn j F (y|Xn )
+                                                                               (a.s.)           (6)
+               +                                                                 P
+for all y ∈ R and 1 ≤ j ≤ θ. We denote Qij (y) := pij F (y|i) ∀i 6= j, λi (y) := j∈X ,j6=i λij (y),
+          Ry
+Λi (y) := 0 λi (u)du. We see, F (y|i) = θj=1 Qij (y) and also
+                                       P
+
+                   dF (u|i)                    X                                        X
+                            = f (u|i) =                 pij f (u|i) = (1 − F (u|i))               λij (u).
+                     du
+                                            j∈X ,j6=i                                 j∈X ,j6=i
+
+
+
+
+                                                           3
+By solving the above ODE for F , one obtains
+
+                       ln(1 − F (y|i)) = −Λi (y), which implies F (y|i) = 1 − exp(−Λi (y)).
+
+Hence
+                                            θ
+                                            X
+                                                  Qij (y) = 1 − exp(−Λi (y)).                                      (7)
+                                            j=1
+
+
+Consider a history of augmented Markov process censored at fixed time τ ,
+
+                                   H(τ ) = (X0 , X1 , · · · , XNτ , Y1 , Y2 , · · · , YNτ , Uτ ),
+
+where Nτ is the number of transitions before time τ and Uτ := τ − TNτ is the backward recur-
+rence time. The associated log-likelihood function is maximized to obtain the maximum likelihood
+estimator(MLE) of the transition rate function, λij (·). The likelihood function for H(τ ) is
+                                                     θ
+                                                     X                        Nτ
+                                                                               Y −1
+                           L(τ ) = p(X0 )(1 −               QXNτ l (Uτ ))             pXl Xl+1 f (Yl+1 |Xl ).
+                                                      l=1                      l=0
+
+Thus from (7),
+                                                                     τ −1
+                                                                    NY
+                           −1
+                  p(X0 )        L(τ ) = exp(−ΛXNτ (Uτ ))                    exp(−ΛXl (Yl+1 ))λXl ,Xl+1 (Yl+1 ).
+                                                                    l=0
+
+Then we consider log-likelihood as
+                                                      τ −1
+                                                     NX
+           l(τ ) := log{p(X0 )−1 L(τ )} =                    (log λXl ,Xl+1 (Yl+1 ) − ΛXl (Yl+1 )) − ΛXNτ (Uτ ).
+                                                      l=0
+
+                                                                            τ
+We consider (vk )0≤k≤M −1 , a regular subdivision of [0, τ ] with step ∆τ = M and M = bτ 1+α c where
+α > 0, to define for i 6= j ∈ X and y > 0
+                                                             M
+                                                             X −1
+                                              λ∗ij (y) :=           λijk 1(vk ,vk+1 ] (y),                         (8)
+                                                              k=0
+
+where λijk = λij (vk ). After replacing λ by the step function λ∗ in the expression of l(τ ) one obtains,
+
+                                              XM
+                                               X −1
+                                                            (dijk log λijk − λijk vik ),                           (9)
+                                             i,j∈S k=0
+
+where
+               Nτ
+               X  −1
+      vik :=         (Yl+1 ∧ vk+1 − vk )1{i}×(vk ,∞) (Xl , Yl+1 ) + (Uτ ∧ vk+1 − vk )1{i}×(vk ,∞) (XNτ , Uτ ),
+               l=0
+
+and
+                                               τ −1
+                                              NX
+                                    dijk :=           1{i}×{j}×(vk ,vk+1 ] (Xl , Xl+1 , Yl+1 ).
+                                               l=0
+
+
+
+                                                                     4
+Hence the estimator of λijk which maximizes the functional in (9), is given by
+                                        (
+                                          dijk /vik if vik > 0;
+                                λ̂ijk =                                                                   (10)
+                                          0          otherwise.
+Thus we obtain an estimator of λ∗ij (y), given by,
+                                               M
+                                               X −1
+                              λ̂ij (y, τ ) =            λ̂ijk 1(vk ,vk+1 ] (y) + λ̂ij0 1{0} (y).          (11)
+                                                k=0
+
+We have the following result.
+Lemma 3.1. Fix α ∈ (0, 1/2). Under the assumptions of (A1), the estimator λ̂ij (·, τ ), is uniformly
+strongly consistent for λij (·), on [0, T ] in the sense that
+
+                   max sup |λ̂ij (y, τ ) − λij (y)| → 0, almost surely, as τ → ∞.
+                    i6=j y∈[0,T ]
+
+
+                                                                                                 f (y|i)
+Proof. If (A1) holds, one can directly derive from the definition of λij (y) that λij (y) = pij 1−F  (y|i) .
+Now by summing over j ∈ X \ {i} and then integrating on [0, y) both the sides, one obtains
+Λi (y) = − ln(1 − F (y|i)). Thus under assumption (A1) Λi (y) is in C 2 ([0, ∞)). Hence, for any i 6= j,
+λij : [0, ∞) → [0, ∞) is well defined and continuously differentiable. Now the rest of the proof
+follows from Theorem 1(b) of Ouhbi & Limnios [1999].
+In view of the above Lemma, we fix α ∈ (0, 1/2) for the rest of this paper. Note that λ̂(·, τ )
+is a step function and thus it is discontinuous. We aim to obtain an approximation of λ in the
+class of smooth functions so that the approximation can be used to obtain an approximated price
+function by solving appropriate system of differential equations. To this end we consider B 2 -
+spline interpolation of λ̂(·, τ ). We first extend it on R by assigning λ̂(y, τ ) = λ̂(0, τ ) ∀y < 0 and
+λ̂(y, τ ) = λ̂(T1 , τ ) ∀y > T1 := arg maxy∈[T,τ ] λ̂(y, τ ) and setting vk := k∆τ , for all k ∈ Z. Set
+
+                          (y − vk )2
+      Bk2 (y) =                            1            (y)
+                   (vk+2 − vk )(vk+1 − vk ) [vk ,vk+1 )
+                                                                                 
+                          (y − vk )(vk+2 − y)               (vk+3 − y)(y − vk+1 )
+                   +                                +                               1[vk+1 ,vk+2 ) (y)
+                       (vk+2 − vk+1 )(vk+2 − vk ) (vk+2 − vk+1 )(vk+3 − vk+1 )
+                             (vk+3 − y)2
+                   +                                1           (y).
+                     (vk+3 − vk+2 )(vk+3 − vk+1 ) [vk+2 ,vk+3 )
+For each i 6= j, we interpolate the data points (vk , λ̂ij(k−1) ) and we denote the spline interpolation
+of λ̂ij as λ̃ij which is given by
+                                         ∞
+                                         X                                     ∞
+                                                                               X
+                      λ̃ij (y, τ ) :=           λ̂ij (vk+2 , τ )Bk2 (y) =            λ̂ij(k+1) Bk2 (y).   (12)
+                                        k=−∞                                 k=−∞
+
+Since for each i 6= j, λ̂ijk is non-negative for every k, from the property of B-spline, λ̃ij is a
+non-negative function.
+Lemma 3.2. Under (A1)
+                                    max sup |λ̂ij (y, τ ) − λ̃ij (y, τ )| → 0
+                                        i6=j y∈[0,T ]
+
+as τ → ∞.
+
+
+                                                                5
+Proof. From Theorem 6.6.4 of Kincaid & Cheney [2010], for each i 6= j, supy∈[0,T ] |λ̂ij (y, τ ) −
+λ̃ij (y, τ )| ≤ 2ω[0,T ] (λ̂ij (·, τ ); ∆τ ) where ωI (f, δ) := sup{|f (t) − f (s)||t, s ∈ I, |t − s| = δ} is the
+modulus of continuity. Again it follows from Lemma 3.1, that for a given ε > 0 there is a N such
+that P (N < ∞) = 1 and for τ ≥ N , maxi6=j supy∈[0,T ] |λ̂ij (y, τ ) − λij (y)| < ε. Thus for τ > N ,
+ω[0,T ] (λ̂ij (·, τ ); ∆τ ) ≤ ω[0,T ] (λij (·); ∆τ ) + 2ε. Since λij (·) is continuous, its modulus of continuity
+converges to zero as ∆τ → 0. Therefore, we get as τ → ∞, ω(λ̂ij (·, τ ); ∆τ ) → 0. Hence the
+result.
+Lemma 3.1 and 3.2 lead to the following result.
+
+Theorem 3.3. Under (A1)
+
+                             max sup |λ̃ij (y, τ ) − λij (y)| → 0, a.s., as τ → ∞.
+                              i6=j [0,T ]
+
+
+
+4     Approximation of price function
+
+It is shown in the previous section that a convergent sequence of smooth approximations of transi-
+tion rate function can be constructed using a combination of non-parametric MLE and B2 spline.
+Having this result, it is tempting to solve (3)-(5) with the smooth approximation of transition rate
+to obtain an approximation of price function. Needless to mention that such approximation is
+reliable only when certain continuous dependency of the solution on the transition rate function is
+established for the concerned initial boundary value problem. Such result is not readily available
+for the non-local degenerate type of parabolic PDE, we consider here. In this section we establish
+the convergence of such approximate price function to the true price. For the sake of preciseness
+we propose the following definition.
+
+Definition 4.1. Let λ̃ : X × X × [0, ∞) → [0, ∞) an approximation of the transition rate function
+λ and ϕ the solution of the problem (3)-(5). If (3)-(5), after the function λ is replaced by λ̃, admits
+a unique classical solution ϕ̃, then ϕ̃ is called the TBA (Transition rate based approximation) of ϕ
+with parameter λ̃.
+
+Goswami et al [2015] presents a set of fairly general sufficient condition on λ̃, which ensures
+existence of a unique classical solution of the modified equation.
+
+Lemma 4.1. Under (A1), the TBA of ϕ (as in (3)-(5)) with parameter λ̃(·, τ ) (as in (12))exists
+for sufficiently large value of τ .
+                                  P                                Ry
+Proof. We define λ̃i (y, τ ) := j6=i λ̃ij (y, τ ), Λ̃i (y, τ ) = 0 λ̃i (y, τ )dy, F̃ (y|i, τ ) := 1−exp(−Λ̃i (y, τ )),
+           R ∞ λ̃ (y,τ )
+and p̂ij := 0 λ̃ij(y,τ ) 1(0,∞) (λ̃i (y, τ ))dF̃ (y|i, τ ). If we can show that there is a τ0 > 0 such that for
+                   i
+τ ≥ τ0 , the sufficient conditions in Goswami et al [2015] hold i.e., (i) λ̃(·, τ ) is in C 1 ([0, ∞)), (ii)
+limy→∞ Λ̃i (y, τ ) = ∞ for each i, and (iii) p̂ij is irreducible, then the existence of TBA of ϕ follows
+from Theorem 3.2 of Goswami et al [2015].
+We note that from the property of B-spline, (i) holds. Again since for each i, limy→∞ Λi (y) =
+limy→∞ − ln(1 − F (y|i)) = ∞, from Theorem 3.3 there is a τ0 > 0 such that for τ ≥ τ0 , (ii) holds.
+We first note that to prove (iii), it is sufficient to show that if pij > 0 for some i 6= j, then p̂ij is
+                                                 f (y|i)
+also positive. Now if pij > 0, λij (y)(= pij 1−F     (y|i) ) is not identically zero. Hence using Theorem
+
+
+
+
+                                                          6
+3.3, there exists a τ1 > 0 such that for any τ > τ1 , λ̃ij (y, τ ) is not identically zero. Thus
+                                          Z ∞
+                                                        λ̃ij (y, τ )
+                              p̂ij   =                                 1(0,∞) (λ̃i (y, τ ))dF̃ (y|i, τ )
+                                               0        λ̃i (y, τ )
+                                          Z ∞
+                                     =              λ̃ij (y, τ )e−Λ̃i (y,τ ) dy
+                                               0
+                                     > 0.
+
+
+We state the main result below.
+
+Theorem 4.2. Under (A1) for a large value of τ , let, ϕ̃τ be the TBA of ϕ with parameter λ̃(·, τ ).
+Then, ϕ̃τ converges to ϕ point-wise, as τ → ∞.
+
+In order to prove this theorem, we need the the following lemma.
+
+Lemma 4.3. Let {St }t≥0 be as in (2). Then
+                                             Z T
+                                                          S0 CT   
+                                           E[    St dt] ≤    e −1                                          (13)
+                                              0           C
+for some positive constant C.
+
+Proof. We know, (2) has a closed form solution given by
+                              Z t                        Z t          
+                                             1 2
+                  St = S0 exp      {µ(Xu ) − σ (Xu )}du +     σ(Xu )dWu .                                  (14)
+                                0            2             0
+
+We introduce the following constants
+                                             
+                                        1 2
+                         c := max µ(i) − σ (i) ,                                 d := max{σ 2 (i)}.
+                              i∈X       2                                               i∈X
+
+Clearly,                                                                 Z t                 
+                                     St ≤ S0 exp(ct) exp                         σ(Xu )dWu .               (15)
+                                                                             0
+We observe,
+                         Z t                                 ∞ Z Tn ∧t
+                                                             X
+                               σ(Xu )dWu =                                       σ(XTn−1 )dWu
+                          0                                  n=1 Tn−1 ∧t
+                                                             X∞
+                                                        =          σ(XTn−1 )(WTn ∧t − WTn−1 ∧t )
+                                                             n=1
+                                                   Rt
+Hence, the conditional distribution of 0 σ(Xu )dWu given FtX is normal with mean zero and variance
+                                         ∞
+                                         X
+                                               σ 2 (XTn−1 )(Tn ∧ t − Tn−1 ∧ t),
+                                         n=1
+
+where FtX is the filtration of F generated by X = {Xu }u∈[0,t] .
+
+
+                                                                        7
+Now using the formula of variance of a log-normal random variable, we get,
+               Z t                            Z t                  
+                                                                        X
+        E exp        σ(Xu )dWu       = E E exp           σ(Xu )dWu Ft
+                  0                                   0
+                                                     ∞
+                                           "                                          !#
+                                                  1X 2
+                                     = E exp            σ (XTn−1 )(Tn ∧ t − Tn−1 ∧ t)
+                                                  2
+                                                    n=1
+                                                     ∞
+                                           "                                !#
+                                                  dX
+                                     ≤ E exp            (Tn ∧ t − Tn−1 ∧ t)
+                                                  2
+                                                    n=1
+                                              
+                                              d
+                                     = exp      t .
+                                              2
+Using above inequality we obtain from (15),
+                                                                d                d
+                                           E(St ) ≤ S0 ect e 2 t = S0 e(c+ 2 )t .
+
+Since St is nonnegative we apply Tonelli’s theorem and the above relation to get,
+                              Z T            Z T
+                            E      St dt =         ESt dt
+                                       0                    0
+                                                                Z T
+                                                                             d
+                                                      ≤ S0              e(c+ 2 )t dt
+                                                                    0
+                                                              S0  (c+ d )T   
+                                                      =              e 2    −1 .
+                                                           (c + d2 )
+
+
+Proof of Theorem 4.2. We define the difference of the functions ϕ and its TBA ϕ̃τ to be,
+
+                                  ψ τ (t, s, i, y) := ϕ(t, s, i, y) − ϕ̃τ (t, s, i, y).
+
+Now, by considering the initial boundary value problems satisfied by ϕ(t, s, i, y) and ϕ̃τ (t, s, i, y)
+respectively, one obtains directly that ψ τ satisfies the following initial boundary value problem,
+    ∂                       ∂                  1           ∂2                   X
+       ψ(t, s, i, y) + r(i)s ψ(t, s, i, y) + σ 2 (i)s2 2 ψ(t, s, i, y) +             λij (y)(ψ(t, s, j, 0) − ψ(t, s, i, y))
+    ∂t                      ∂s                 2          ∂s
+                                                                                j6=i
+                           X
+                                                        τ                 τ
+    = r(i)ψ(t, s, i, y) −    (λij (y) − λ̃ij (y, τ ))(ϕ̃ (t, s, j, 0) − ϕ̃ (t, s, i, y)),
+                           j6=i
+
+defined on
+                         D := {(t, s, i, y) ∈ (0, T ) × R+ × X × (0, T )|y ∈ (0, t)},
+with conditions
+                                        lim ψ(t, s, i, y) = 0, ∀t ∈ [0, T ],
+                                           s↓0
+
+                         ψ(T, s, i, y) = 0, s ∈ R+ ; 0 ≤ y ≤ T ; i = 1, 2, · · · , θ.
+
+We rewrite the above system of equations as,
+                       ∂
+                          ψ(t, s, i, y) + Lψ(t, s, i, y) = r(i)ψ(t, s, i, y) − f τ (t, s, i, y),                  (16)
+                       ∂t
+
+
+                                                             8
+where
+                                        ∂2
+                                          
+                            ∂  1                           X
+   (Lψ)(t, s, i, y) := r(i)s + σ 2 (i)s2 2 ψ(t, s, i, y) +   λij (y)(ψ(t, s, j, 0) − ψ(t, s, i, y)),
+                            ∂s 2        ∂s
+                                                                                                    j6=i
+
+and                                           X
+                    f τ (t, s, i, y) :=              (λij (y) − λ̃ij (y, τ ))(ϕ̃τ (t, s, j, 0) − ϕ̃τ (t, s, i, y)).
+                                              j6=i
+
+Note that, L is the infinitesimal generator of (S̃t , Xt , Yt ) satisfying
+
+                                                  dS̃t = S̃t (r(Xt− )dt + σ(Xt− )dWt ),
+
+where Xt is a semi-Markov process with transition rate λij (y) and Yt is the holding time process.
+Then, using Feynman-Kac formula,
+                                      Z 0          !
+                           Z                  T                     t
+              ψ τ (t, s, i, y) = E[               exp −                     r(Xu )du η τ (t0 )dt0 |S̃t = s, Xt = i, Yt = y],             (17)
+                                          t                     t
+
+where,
+                                                          η τ (t) = f τ (t, S̃t , Xt , Yt ).
+
+From Theorem 3.3, we have the uniform convergence of λ̃ij (y, τ ) to λij (y) in y ∈ [0, T ], almost
+surely. Or, in other words we get, for any given (> 0), ∃N s.t. P (N < ∞) = 1 and for τ ≥ N,
+
+                                              |λ̃ij (y, τ ) − λij (y)| < ε ∀y ∈ [0, T ].                                                 (18)
+
+Using Theorem 3.2 of Goswami et al [2015], there exists constants k1 and k2 such that 0 ≤
+ϕ̃τ (t, s, i, y) ≤ k1 + k2 s for all i, y and τ ≥ N . Hence from (18),
+
+                                                         f τ (t, s, i, y) ≤ ε(k1 + k2 s).
+
+Therefore, by applying Lemma 4.3, we assert that for all large τ , |η τ (t, ω)| is dominated by a fixed
+integrable function. Thus using dominated convergence theorem, we can see
+                                            Z 0           !
+                                 Z                       T                         t
+         lim ψ τ (t, s, i, y) = lim E[                       exp −                     r(Xu )du η τ (t0 )dt0 |S̃t = s, Xt = i, Yt = y]
+          τ                           τ              t                         t
+                                 Z T       Z t0         !
+                             = E[    exp −      r(Xu )du lim η τ (t0 )dt0 |S̃t = s, Xt = i, Yt = y]
+                                              t                         t                       τ
+
+                             = 0.
+
+Hence, ϕ̃τ converges to ϕ point-wise, as τ → ∞.
+
+Remark 4.1. In this section, as an example, we consider a European call option to illustrate the
+the convergence of TBA of price. It is important to note that one can have similar convergence
+results for other derivatives such as put option price, barrier option price, compound option price
+etc. as the prices satisfy similar system of PDEs.
+
+
+
+
+                                                                                   9
+5    Numerical experiment
+
+We firstly illustrate the convergence result as in Lemma 3.1 through considering an example of a
+semi-Markov process and estimating its transition rate over different time scales of the history of
+the process. In order to compute and present the actual estimation error, we simulate the example
+having three hypothetical states {1, 2, 3} and the holding time distribution as
+
+                                          f (y) := ye−y for y > 0,
+
+and we choose the transition matrix as
+                                                              
+                                                   0.0 0.1 0.9
+                                        (pij ) =  0.4 0.0 0.6  .
+                                                   0.7 0.3 0.0
+
+Therefore, the theoretical transition rate function for any y ≥ 0, is given by,
+
+                                         f (y|i)          y
+                       λij (y) = pij               = pij       ∀i, j ∈ S and i 6= j.
+                                       1 − F (y|i)       y+1
+
+The convergence as τ → ∞ is illustrated by plotting two different norms of the difference between
+λ̂ and λ∗ on [0, T ] where T = 4 for many different values of τ . Although the convergence result
+is established only for sup norm, but we find it interesting to illustrate the L2 norm also. In the
+Figure 1, τ variable is taken on the horizontal axis and the computed norms of error is plotted on
+the vertical axis. In the plots, logarithmic trend lines are fitted to visualize the trends. To illustrate
+
+
+
+
+                                       Figure 1: Convergence of MLE
+
+the convergence of TBA of a European call option price function we consider a market where the
+
+
+                                                     10
+volatility and instantaneous interest rate at each regime are given as follows
+
+                                    (r(1), r(2), r(3)) = (0.3, 0.6, 0.7)
+
+                                   (σ(1), σ(2), σ(3)) = (0.2, 0.2, 0.2).
+The strike price K is 1 and the maturity T is 1 unit. Figure 2 shows convergence of TBA of price
+function through the plot of sup norm of the error for the estimation, computed as
+
+                                    Error := ||ψ τ (0, ·, i, 0)1[0,5] ||sup .
+
+The L2 norm of ψ τ (0, ·, i, 0)1[0,5] is also plotted and finally a logarithmic trend line is added to each
+of the data series.
+
+
+
+
+                            Figure 2: Convergence of approximation error
+
+
+   Acknowledgement: The authors are grateful to Jayant Deshpande and Mrinal K. Ghosh for
+very useful discussions.
+
+
+References
+Basak G. K., Ghosh Mrinal K. and Goswami A., Risk Minimizing Option Pricing for a Class of
+  Exotic Options in a Markov-Modulated Market, Stoch. Ann. App. 29:2(2011), 259-281.
+
+Deshpande A. and Ghosh M. K., Risk Minimizing Option Pricing in a Regime Switching Market,
+  Stoch. Ann. App. 26(2008), 313-324.
+
+DiMasi G. B., Kabanov Y. and Runggaldier W. J., Mean-Variance hedging of options on stocks
+  with Markov volatility. Theory Probab. Appl., Vol. 39 (1994), 173-181.
+
+
+                                                       11
+Ghosh M. K. and Goswami A., Risk Minimizing Option Pricing in a Semi-Markov Modulated
+ Market, SIAM J. Control Optim. 48(2009), 1519-1541.
+
+Goswami, A., Patel, J., Shevgaonkar, P., A system of degenerate non-local parabolic PDE and
+ application, 2015. arXiv:1506.01467 [math.AP].
+
+Joberts A. and Rogers L. C. G., Option pricing with Markov-modulated dynamics, SIAM J. Control
+  Optim. 44(2006), 2063-2078.
+
+Kincaid D. and Cheney W., Numerical Analysis: Mathematics of Scientific Computing, American
+  Mathematical Society; 3rd Revised edition (2002).
+
+Mamon R. S. and Rodrigo M. R., Explicit solutions to European options in a regime switching
+ economy, Operations Research Letters 33(2005), 581-586.
+
+Ouhbi, B. Limnios, N., Nonparametric estimation for semi-Markov processes based on its hazard
+ rate functions. Stat. Inference Stoch. Process., 2(1999), 151-173.
+
+Sansom, John and Thomson, Peter, Fitting hidden semi-Markov models to breakpoint rainfall data,
+  J. Appl. Probab. 38A (2001), 142157.
+
+Schweizer, M., A guided tour through quadratic hedging approaches(2001). In E.Jouini, J.Cvitanić,
+  & M.Musiela (Eds.), Option pricing interest rates and risk management. Cambridge: Cambridge
+  University Press, 538-574.
+
+
+
+
+                                               12
+

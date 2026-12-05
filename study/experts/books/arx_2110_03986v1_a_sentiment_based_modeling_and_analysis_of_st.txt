@@ -1,0 +1,802 @@
+A sentiment-based modeling and analysis of stock price during the COVID-19: U- and Swoosh-shaped recovery (arXiv 2110.03986v1, open access paper)
+
+                                           A sentiment-based modeling and analysis of stock price during the
+                                           COVID-19: U- and Swoosh-shaped recovery
+                                                    Anish Rai,1, a) Ajit Mahata,1, b) Md.Nurujjaman,1, c) Sushovan Majhi,2, d) and Kanish Debnath3, e)
+                                                    1)
+                                                       Department of Physics, National Institute of Technology Sikkim, Sikkim, India-737139.
+                                                    2)
+                                                       School of Information, University of California, Berkeley, USA
+                                                    3)
+                                                       Department of Economics, Flame University, Pune, India-412115
+                                                    (Dated: 11 October 2021)
+                                                    Recently, a stock price model is proposed by A. Mahata et al. [Physica A, 574, 126008 (2021)] to understand
+                                                    the effect of COVID-19 on stock market. It describes V- and L-shaped recovery of the stocks and indices,
+                                                    but fails to simulate the U- and Swoosh-shaped recovery that arises due to sharp crisis and prolong drop
+                                                    followed by quick recovery (U-shaped) or slow recovery for longer period (Swoosh-shaped recovery). We
+                                                    propose a modified model by introducing a new variable θ that quantifies the sentiment of the investors.
+                                                    θ = +1, 0, − 1 for positive, neutral and negative sentiment, respectively. The model explains the movement
+
+
+
+
+arXiv:2110.03986v1 [q-fin.ST] 8 Oct 2021
+                                                    of sectoral indices with positive φ showing U- and Swoosh-shaped recovery. The simulation using synthetic
+                                                    fund-flow (Ψst ) with different shock lengths (TS ), φ, negative sentiment period (TN ) and portion of fund-flow
+                                                    (λ) during recovery period show U- and Swoosh-shaped recovery. The results show that the recovery of the
+                                                    indices with positive φ becomes very weak with the extended TS and TN . The stocks with higher φ and λ
+                                                    recover quickly. The simulation of the Nifty Bank, Nifty Financial and Nifty Realty show U-shaped recovery
+                                                    and Nifty IT shows Swoosh-shaped recovery. The simulation result is consistent with the real stock price
+                                                    movement. The time-scale (τ ) of the shock and recovery of these indices during the COVID-19 are consistent
+                                                    with the time duration of the change of negative sentiment from the onset of the COVID-19. This study may
+                                                    help the investors to plan their investment during different crises.
+
+
+                                           During the COVID-19 pandemic, the stock mar-                    Huang transform. The analysis may help the in-
+                                           ket experienced a massive crash in March 2020.                  vestors plan their entry and exit positions during
+                                           All the indices and stocks witnessed a major fall,              such crisis.
+                                           but their recoveries were not the same. Different
+                                           types of recoveries are seen during the pandemic,
+                                           such as V-, L-, U-, Swoosh-shaped recovery. The
+                                           dynamics of stock market crashes can be investi-                I.   INTRODUCTION
+                                           gated with the help of mathematical models. An
+                                           existing model explains the V- and L-shaped re-                    Modeling stock price dynamics is an important objec-
+                                           covery of stocks and indices during the COVID-19                tive for the stock market, and a reasonably accurate pre-
+                                           panidemic. However, the model have limitations                  diction can result in a good profit.1 Various models, algo-
+                                           in explaining the U- and Swoosh-shaped recov-                   rithms and data mining techniques are often developed
+                                           eries. We have modified the existing model to                   and applied to predict the behaviour of stock prices.1–8
+                                           understand the U- and Swoosh-shaped recovery                    While models have been developed with parameters like
+                                           of the stock price. The main parameter is the fi-               return and dividend9–11 , others that adjust for seasonal
+                                           nancial antifragility of the company. Fund-flow                 stock trading are also available to create a profitable trad-
+                                           by the institutional investors and sentiment of                 ing strategy.12 Due to the complex nature of the stock
+                                           the investors are the variables used in the model.              markets, modeling the complete dynamics is very diffi-
+                                           The model simulation of the stock price during                  cult.13–17 However, modeling the stock market dynamics
+                                           COVID like shock has been studied using differ-                 to study the effect of a crisis like the COVID-19 may be
+                                           ent shock lengths, negative sentiment lengths, fi-              possible and useful.18
+                                           nancial antifragility and fund-flow. The model                     The COVID-19 pandemic shook the stock market
+                                           simulation is also carried out to study the U- and              around the globe severely.19–24 The panic among the in-
+                                           Swoosh-shaped recovery of Indian sectoral indices               vestors due to the pandemic was so severe that the mar-
+                                           during the COVID-19 pandemic. The time-scales                   ket crashed beyond justification within few days.24–26
+                                           of these sectors are calculated using the Hilbert-              During the COVID-19 crisis, there were many quality
+                                                                                                           stocks and sectors, which were resilient to the crisis
+                                                                                                           and outperformed the overall market.26–30 These quality
+                                           a) Electronic mail: anishrai412@gmail.com                       stocks recovered very quickly from the crash, i.e., show-
+                                           b) Electronic mail: ajitnonlinear@gmail.com                     ing V-shaped recovery. On the other hand, many stressed
+                                           c) Electronic mail: md.nurujjaman@nitsikkim.ac.in               stocks did not show signs of speedy recovery.25,27
+                                           d) Electronic mail: smajhi@berkeley.edu
+                                                                                                              Recently, the stock price dynamics during the COVID-
+                                           e) Electronic mail: kanish.debnath@flame.edu.in
+                                                                                                           19 pandemic is modeled by A. Mahata et al.27 They con-
+                                                                                                                         2
+
+sidered financial anti-fragility of the company and fund-     Given the unabated spread of the COVID-19, additional
+flow by the foreign and domestic institutional investors      relief measures of Rs. 2.65 trillion was announced on 14th
+as the main parameter and variable of the model, re-          November 2020. In addition to these relief measures, the
+spectively. The parameter financial anti-fragility shows      decrease in the COVID cases and easing of the lockdown
+the financial strength of a company to fulfill its short      rules lead to the positive change in the investors sen-
+term liabilities. It acts as a survival indicator of a com-   timent that resulted in the recovery of the stock price.
+pany during a crisis. Hence, investors look for such fi-      Hence, in order to simulate the stock price, the exist-
+nancially antifragile stocks to get higher returns during     ing model needs to be modified to include the investor’s
+a crisis.27–33 Institutional investors also play an impor-    sentiment.
+tant role in the price movement as they are (a) responsi-        The main aim of this paper is to propose an updated
+ble for huge fund inflow/outflow in the market; (b) they      model incorporating investors’ sentiment in the existing
+influence the smaller investors significantly.27,34–41 How-   model formulated by A. Mahata et al.27 Our proposed
+ever, in the sectors like banking, finance, realty and IT,    model simulates the stock price movement of the sec-
+the stocks and indices even with positive financial an-       toral indices that showed U-shaped and Swoosh-shaped
+tifragility took longer time to recover during the COVID-     recovery during the COVID-19 pandemic. We have con-
+19 pandemic, i.e., they displayed U-shaped and Swoosh-        sidered the normalized net fund-flow due to institutional
+shaped recovery during the prolonged COVID-19 pan-            investors, sentiment and financial antifragility as the vari-
+demic.26 The reason for U-shaped recovery is that af-         ables and parameter in the modified model, respectively.
+ter the sharp crash, many factors like Government strict      The simulation have been done for the real normalized
+measures, relaxation in loan payment, closure of con-         fund-flow data (Ψt ) and also for artificially generated
+struction sites lead to a prolonged drop and late recovery.   fund-flow (Ψst ). The simulation results are consistent
+The IT sector showed a Swoosh-shaped recovery as after        with the real stock price movement during the pandemic.
+the sharp crash, the recovery was slow due to less inflow     We have also identified the time-scale of shock and re-
+of funds. The study of the dynamics of these recoveries       covery of the sectoral indices. Ψst is used to analyze the
+are important. Hence, the model proposed by A. Mahata         effects of different shock lengths, anti-fragility, negative
+et al.27 needs to be modified to describe such dynamics.      sentiment lengths and fund-flow during recovery on the
+   A study on investors’ expectations following the stock     stock price movement.
+market crash in March 2020 revealed that the investors           The rest of the paper is organized as follows: Sec. II
+largely became pessimistic about stock market returns         describes the model studied in this paper. Sec. III repre-
+in the short run (less than 1 year) even when their long      sents the technique used for the estimation of the time-
+run (10 years) expectations of the economy and stock          scale. Sec. IV represent the results obtained. Finally, we
+markets remained largely unaltered.42 A similar study         have concluded the results in Sec. V.
+on households’ stock market outlook observed that indi-
+viduals who have experienced loss during past stock mar-
+ket crashes expect slower recovery.43 In response to the      II.   MODEL FORMULATION
+rapid spread of the COVID-19, strict lockdown measures
+were implemented in different countries. These factors
+lead to negative sentiment among the investors, that was         A modified model for the stock price has been de-
+reflected in the stock prices of various indices and com-     veloped for the shock and recovery period during the
+panies.19,44 Generally, if the sentiment of the investors     COVID-19 pandemic. The Subsec. II A states the ex-
+remain negative, recovery becomes slow. However, an-          isting model and Subsec. II B describes the formulation
+nouncements of certain measures by the Governments            of the modified model using the sentiment variable.
+helped to change the sentiment of the investors towards
+the stock market that lead to the recovery.45
+   In India, on 26th March 2020, the finance minister(FM)     A.    Existing Model
+announced the Pradhan Mantri Garib Kalyan Yojana of
+Rs. 1.7 trillion.46–48 On the following day, the Reserve         A stock price model developed by A. Mahata et al.27
+Bank of India (RBI) reduced the repo rate by 75 basis         can explain V-shaped and L-shaped recovery of the stock
+points to 4.40 percent, lowered the cash reserve ratio by     market during the COVID-19 crisis. Ψt by the foreign in-
+100 basis points to 3.00 percent, and announced other         stitutional investors and domestic institutional investors
+measures that together aimed at injecting liquidity of        is considered as the main variable of the model. The basis
+Rs. 4.74 trillion into the system. On 12th May 2020, the      for consideration of Ψt as a variable is due to the facts
+Prime Minister announced the comprehensive Atmanirb-          that institutional investors are (a) responsible for huge
+har package for the Indian economy that worked out to 10      fund inflow/outflow in the market; (b) the influence of
+percent of the Indian GDP, making it among the largest        institutional investors on the retail investors are signifi-
+in the world.49 The package, after including the previous     cant.27,34–41,50 Ψt is defined as the difference between the
+announcements by the FM and the RBI, promised for a           fund inflow and fund outflow by the Foreign Institutional
+economic stimulus of Rs. 20 trillion in multiple tranches.    Investor (FII) and Domestic Institutional Investor (DII).
+                                                                                                                            3
+
+Let ∆Dt be the net fund-flow (inflow or outflow) due to          of time because of grim business outlook and strict lock-
+FII and DII combined at time t.                                  down measures. However, the sentiment turned positive
+                                                                 due to various measures taken by the Government. In
+                                                                 India, different measures like decrease in repo rate and
+                             ∆Dt                                 cash reserve ratio by the RBI, economic stimulus pack-
+                  Ψt =                                    (1)
+                         max(abs(∆Dt ))                          ages by the Indian Government, decrease in the COVID
+                                                                 cases and easing of lockdown measures helped to change
+Ψt is the normalized net fund-flow that is used for stock        the sentiment positively towards the stock market. The
+price updation.                                                  effect of such measures in stock market is observed dur-
+   An important parameter of the model is the financial          ing the second financial quarter of 2020. After that, the
+antifragility (φ) which is defined as the ratio of the dif-      above sectors rallied for a prolonged period. Hence, sen-
+ference between current assets (χ) and current liabilities       timent of the investors is one important factor that plays
+(ζ) to operating expenses (ξ). φ signifies the company’s         an important role in the stock price movement.51,52
+ability to mitigate the current liabilities with their cur-         The sentiment variable (θ) can be negative sentiment,
+rent assets. Current assets are those assets that can be         neutral sentiment and positive sentiment. When the in-
+converted in liquidity during the current operating cycle        vestors are bearish towards the market or a particular
+to meet up with the current liabilities. φ of ith company        sector, we assign a negative sentiment in the model. In
+is calculated as                                                 a similar way, positive sentiment is assigned when the
+                                                                 investors are bullish. A neutral sentiment describes a
+                              χi − ζi                            situation where the investors have no interest in the sec-
+                       φi =           .                   (2)    tor/company. Neutral sentiment is an ideal case as there
+                                 ξi
+                                                                 will always be buying and selling of stocks. Mathemati-
+  The φ for a sectoral index can be written as                   cally, θ is defined as
+                              PN
+                                1   φi                                          
+                        φ=               ,                (3)                   +1, if sentiment is positive
+                                                                                
+                                N
+                                                                             θ=   0, if sentiment is neutral
+where N is number of company in any sectoral index. φ
+                                                                                
+                                                                                −1, if sentiment is negative
+acts as the control parameter for the price movement.
+  Finally, the model is defined as                                    So, the modified model can be written as
+
+
+         Pt+1 = Pt {1 + λΨt },           during shock     (4)               Pt+1 = Pt {1 + λΨt },     during shock        (6)
+         Pt+1 = Pt {1 + λΨt φ},           otherwise       (5)               Pt+1 = Pt {1 + λΨt φθ},    otherwise          (7)
+
+   During the shock period, the model simulation is in-             where Ψt , φ, λ are the net normalized fund-flow by the
+dependent of φ as the investors try to sell their holding        institutional investors, financial anti-fragility and coeffi-
+irrespective of the fundamentals of the company to in-           cient of Ψt , respectively which is discussed in detail in
+crease the cash holding. For Indian stocks, the value of         Subsec II A. The value of λ is guessed on the basis of the
+φ is usually in the range −2 < φ < 2.                            real normalized net fund-flow due to mutual fund (MF)
+   λ is the coefficient of Ψt which shows the portion of         and foreign portfolio investor (FPI) which is shown in
+net fund-flow towards a particular sector/company by             Fig. 1. For Indian market, the time duration of negative
+the institutional investors. λ is different for different sec-   θ is from 3 months to 7 months.
+tors. Though this model explains the V- and L-shaped                In Subsec. II B 1, we have simulated the stock price
+recoveries of stocks, it fails to explain the U- and Swoosh-     movement from Eqn. 6- 7 using Ψst to study the dynam-
+shaped recoveries that depends mainly on the sentiment.          ics of stock price during COVID like shocks. Further, in
+Sentiment-based modification is discussed below.                 Subsec. II B 2, we have studied the stock price dynamics
+                                                                 using the Ψt and φ of the sectoral indices in Eqn. 6- 7.
+
+B. Modification of the existing Model: Sentiment based
+analysis                                                         1.    COVID-like shock
+
+  There are many stocks with positive anti-fragility in             In order to understand the effect of COVID like cri-
+sectors like banking, finance, realty and IT that did not        sis on the stock price, we need to study the model
+show V-shaped recovery during the COVID-19 pandemic.             under different shock lengths (TS ), negative sentiment
+They rather remained in L-shaped for a long period. The          lengths (TN ), financial anti-fragility (φ) and fund-flow
+main reason is that the sentiment regarding these sectors        during the recovery period. We have divided the fund-
+remained negative or neutral for a considerable period           flow distribution into five segments, i.e., normal, shock,
+                                                                                                                                     4
+
+negative sentiment, recovery and post recovery peri-                                     1.1
+                                                                                                         Bank
+ods. We have taken the distribution of Ψst for those                                     1.0             Finance
+
+
+
+
+                                                                  Normalised Fund flow
+periods as N (0, 0.28), N (−0.237, 0.56), N (0.009, 0.41),                                                          (a)
+                                                                                                         IT
+N (0.17, 0.53), and N (0.051, 0.43), respectively. The dis-                              0.9             Realty
+tribution is similar to the distribution of real fund-flow                               0.8
+data. The values of λ are chosen from Fig. 1 in ad-hoc
+basis depending on the portion of fund-flow in various                                   0.7
+sectors. In the present study, the values of λ during nor-                               0.6
+mal, shock, negative sentiment, recovery and post recov-
+ery period are λ = 0.3, 0.4, 0.2, 0.6, 0.3, respectively.                                0.5
+   In order to understand the U-shaped and Swoosh-                                             Mar        Jun         Sep      Dec
+shaped recovery of stocks during different crisis, we have                                             Time (monthly)
+carried out the simulation considering different possibil-                               1.1
+ities. Firstly, we have fixed φ = 0.9 and period of neg-                                                  Bank
+                                                                                         1.0
+
+
+
+
+                                                                  Normalised Fund flow
+ative sentiment, TN = 50 day (D), and varied TS = 15                                                      Finance   (b)
+D, 30 D, 45 D, and 60 D, respectively. Secondly, for                                                      IT
+                                                                                         0.9              Realty
+fix TS = 25 D and TN = 130 D, φ’s are varied as
+φ = 0.6, 0.8, 1.0 and 1.2. Thirdly, we have varied the                                   0.8
+negative sentiment periods as TN = 25 D, 50 D, 75 D,
+and 100 D keeping φ = 0.9 and TS = 25 D. Finally, we                                     0.7
+have varied the fund-flow during the recovery period by                                  0.6
+changing the λ value as λ = 0.05, 0.15, 0.25, 0.35 keeping
+φ, TS and TN at 0.9, 25 D and 0 D, respectively. The                                     0.5
+detailed analyses results are discussed in Subsec. IV A.                                        Mar        Jun           Sep   Dec
+                                                                                                      Time (fortnightly)
+
+                                                              FIG. 1. Plot (a) represents the monthly data of the nor-
+2.   COVID-19 shock
+                                                              malized fund-flow due to mutual fund in the Bank, Finance,
+                                                              Realty and Information Technology (IT) sectors. Plot (b)
+   The model simulation of stock price during the             represents the fortnightly data of the normalized fund-flow
+COVID-19 has been done considering Ψt , φ and θ for           due to FPI in the Bank, Finance, Realty and Information
+the Indian stock market. θ represents the sentiment of        Technology (IT) sectors.
+the investors. Ψt is the real net normalized fund-flow due
+to the institutional investors. The daily fund-flow data is
+available in the Moneycontrol website.53 φ of a company
+is estimated using Eqn. 2. The current assets, current        due to the change in sentiment from bearish to bullish
+liabilities and operating expenses are taken from the fi-     as compared to other sectors. The sectors like Bank,
+nancial report of a company that is available in Bombay       Finance and Realty took longer time to recover due to
+Stock Exchange Ltd.54                                         less inflow of funds. The main reason of less fund-flow
+   The coefficient λ is estimated from the fund-flow to a     in these sectors is negative sentiment. Considering the
+particular sector due to the DIIs and Foreign portfolio in-   proportionality of fund-flow in various sectors, we have
+vestors (FPIs). In this study, the sectoral fund-flow data    chosen the value of λ as λ = 0.4, 0.9, 0.05, 0.4, 0.3 for
+due to Mutual fund investor (MFI) is taken as DII data.       the Nifty Bank, λ = 0.4, 0.8, 0.05, 0.5, 0.4 for the Nifty
+Fig. 1(a) represents the MFI normalized monthly fund-         Financial and λ = 0.5, 0.9, 0.05, 0.4, 0.5 for the Nifty
+flow in Realty (Green), Information Technology (Black),       Realty during pre-covid, shock, negative sentiment, re-
+Finance (Red) and Bank (Blue). These sectoral fund-           covery and post recovery period, respectively. As there
+flow data are obtained from Securities and Exchange           was no negative sentiment towards the Nifty IT, we have
+Board of India (SEBI).55 Fig. 1(b) represents the FPI         chosen λ = 0.5, 0.6, 0.2, 0.8 for pre-covid, shock, recov-
+normalized fortnightly fund-flow in Realty (Green), In-       ery and post recovery period, respectively. The results of
+formation Technology (Black), Finance (Red) and Bank          the analysis is given in Subsec. IV B.
+(Blue). The data are taken from National Securities De-          The negative sentiment in banking, finance, realty sec-
+pository Ltd. (NSDL), India.56 The plots clearly show         tors during the COVID-19 pandemic can be confirmed
+that the fund-flow decreased drastically during the on-       by estimating the time scales of shock and recovery of
+set of the COVID-19 pandemic. It shows that after the         these sectors. The time scale of shock and recovery of
+crash, the infusion of funds was not rapid in the above       the IT sector is also calculated to confirm that it did not
+sectors. This indicates that the investors are cautious       have a negative sentiment, but its recovery was not swift.
+to invest in these sectors. Further, the plots show that      Sec. III describes the technique used in the calculation of
+the fund-flow in the IT sector increased gradually com-       the time-scale of the above sectoral indices. The results
+pared to the other sectors. The inflow of funds may be        of the time-scale analysis is given in Subsec. IV C.
+                                                                                                                              5
+
+III.     TECHNIQUES FOR TIME-SCALE ANALYSIS                     where
+                                                                                p                                 Dn (t)
+   In order to identify and analyze the different relevant           an (t) =    Cn2 (t) + Dn2 (t) and tan θ(t) =        .
+                                                                                                                  Cn (t)
+time-scales (τ ) that our data-set inherits, we employ the
+Hilbert-Huang transform (HHT).57 HHT consists of two            The instantaneous frequency of the IMF is then calcu-
+parts; (a) Empirical mode decomposition (EMD) and (b)           lated by: ω(t) = dθ(t)
+                                                                                     dt . To each IMF, we can also asso-
+Hilbert spectrum. For a time-series that is either station-
+                                                                ciate its time-scale τ by averaging ω1 over the entire data
+ary or linear, its intrinsic time-scale can easily be com-
+                                                                length. The time-scale of IMFs are particularly impor-
+puted. In the face of non-stationary and nonlinear be-
+                                                                tant to identify relevant events, such as shock, recovery,
+havior presented by the data, such an inference becomes
+                                                                etc., and their persistence. It is worth noting that the
+non-trivial. It is evident that our stock-market data is far
+                                                                sifting process picks out the IMFs in the increasing order
+from being adherent to the assumptions of linearity and
+                                                                of their time-scale.
+weak-stationarity; see14,57 for the assumptions. Empiri-
+cal mode decomposition is one of the handful of successful
+data analysis tools available for such time-series data. In     B.   STATISTICAL SIGNIFICANCE TEST (SST)
+this subsection, we give a very brief overview of how the
+method has been designed to work, along with a statis-
+tical treatment to discern which intrinsic time-scales are         Our analysis also entails a statistical treatment of the
+particularly relevant and statistically significant.            data-set, assuming that our data might be erroneous. As
+                                                                with any physical signal, the true stock-price data is also
+                                                                inevitably mixed with different types of noise. The non-
+A.      EMPIRICAL MODE DECOMPOSITION (EMD)                      linear and non-stationary nature of the data makes it dif-
+                                                                ficult to filter the noise from the true signal. However, we
+                                                                can assign statistical significance to the computed IMFs
+   As discussed in57 , the EMD method uses the sifting
+                                                                to decide whether they are just white noise, or they really
+process to decompose an empirical time-series Xt into
+                                                                carry some information/trend.58,59 To build context for
+simple oscillatory modes, each of them is called an in-
+                                                                comparison, we follow58 to briefly discuss the probability
+trinsic mode function (IMF).
+                                                                distribution of the IMFs and their energy density, when
+   More specifically, one can write
+                                                                computed from white noise.
+                             k
+                             X                                     The energy density En of the n-th IMF, Cn , is defined
+                      Xt =         Cn (t) + r(t),               by
+                             n=1
+                                                                                                 N
+where Cn (t) is the n-th IMF and r(t) is the residue which                                   1 X 2
+                                                                                      En =        C (j),
+is usually a monotone function capturing the average                                         N j=1 n
+trend of the data. Each IMF satisfies to following prop-
+erties:                                                         where N denotes the number of data points. We also
+       1. In the entire data-set, the number of extrema (max-   define the notion of mean period Tn of Cn to be the
+          ima and minima) and zero crossings should be equal    number of local maxima and diving it by T , the total
+          or differ by one, and                                 length. As empirically observed in58 , the IMFs (except
+                                                                for n = 1) from a normalized Gaussian white noise data-
+       2. At any point, the mean value of the envelope de-      set have the identical spectral shape in terms of the ln T -
+          fined by the local maxima and the envelope defined    axis. The observation leads to the the following relation
+          by the local minima should be zero.                   for the n-th IMF (n 6= 1) of a Gaussian white noise series:
+For more details on the sifting process and the mathe-                                 ln E n + ln T n = 0,                  (8)
+matical properties of IMFs, the reader is encouraged to
+consult.57                                                      where
+  Despite the analogy with simple oscillations, an IMF                                      R
+can have time-varying amplitude and frequency. The in-                                        Sln T,n d[ln T ]
+                                                                                   Tn = R
+stantaneous frequency of any IMF, Cn , can be computed                                       Sln T,n d[ln T ]/T
+using its Hilbert transform:
+                           Z +∞                               is the spectrum-weighted mean period and E n is the
+                     1           Cn (s)                         mean energy density. For very large N , the En and Tn
+            Dn (t) = P V                ds ,
+                     π       −∞ t − s                           are good estimators of E n and T n , respectively.
+where P V denotes the Cauchy principal value of the in-            Using the equation 8, the probability distribution of
+tegral. By the nature of Hilbert transform, we can have         the energy density of the IMFs of a Gaussian white
+an analytic signal,                                             noise data-set is also established. The the distribution
+                                                                of y = ln En has been shown to approximately follow
+             Zn (t) = Cn (t) + iDn (t) = an (t)eiθn (t) ,       N (−x, N2 ex ), where x = ln T n . As a consequence, one
+                                                                                                                               6
+
+can derive the energy spread lines at different level of
+significance using the following formula:                                     2.0            =0.6
+                               r                                                             =0.8     (a)
+                                  2 x                                                        =1.0
+
+                                                                Stock Price
+                   y = −x ± k       e2 ,
+                                  N                                                          =1.2
+where k = 2.326 a for 99% confidence interval as an ex-                       1.0
+ample. The (Tn , En ) pair for the n-th IMF Cn that con-
+tains information is expected to lie outside the spread
+lines at 99% confidence level.58
+                                                                               0
+                                                                                    0   50          100     150    200   250
+IV.   RESULTS AND DISCUSSION
+                                                                              1.5
+   We have presented the simulation result of COVID-like                                 =0.05
+                                                                                                     (b)
+shock using Ψst in Subsec. IV A. In Subsec. IV B, we an-                                 =0.15
+alyze the simulated stock price obtained using Ψt during                                 =0.25
+
+                                                               Stock Price
+the COVID-19 pandemic for the (1) Nifty Bank, (2) Nifty
+                                                                              1.0
+                                                                                         =0.35
+Financial, (3) Nifty Realty and (4) Nifty IT. The result
+of time-scale analysis of these indices is presented in Sub-
+sec. IV C. The daily stock price data are downloaded for                      0.5
+the period of 1st July 2019 to 31st May 2021 from NSE
+website.60
+                                                                               0
+                                                                                    0   50          100     150    200   250
+A.    Simulation of COVID-like shock                                                                  Time (day)
+
+   Fig. 2(a) represents the plot of U-shaped recovery of       FIG. 2. Plot (a) shows the U-shaped recovery using synthetic
+stock price for different φ using Ψst for a fix TS =25 D and   data for fixed TS = 25 D and φ = 0.6, 0.8, 1.0 and 1.2. Plot
+TN =130 D. The plots show the simulated stock price for        (b) represents the Swoosh-shaped recovery for fixed φ = 0.9,
+φ = 0.6, 0.8, 1.0, 1.2 in red, green, blue and black color,    TS = 25 D and λ = 0.05, 0.15, 0.25, 0.35 during the recov-
+respectively. During the negative sentiment period, they       ery period. D represents day and φ represents the financial
+did not show any signs of recovery even though φ > 0.          antifragility. For the simulation, initial condition is taken as
+When the sentiment becomes positive, the stocks with           0.5
+positive φ starts recovering. The figure shows that the
+stocks with the highest φ recovers rapidly and outper-
+forms its peer. The rate of recovery decreases with de-        in red, green, blue and black, respectively. The figure
+crease in the value of φ. These analyses show that the         shows that the stocks with shortest shock length, i.e.,
+recovery rate directly depends on the φ when the senti-        TS = 15 D recovers quickly to its initial level after the
+ment is positive.                                              sentiment turns positive. An extended TS will also af-
+   In order to understand the Swoosh-shaped recovery,          fect the recovery period. The stock with the least TS
+we have considered TN = 0 D, TS = 25 D and φ = 0.9.            will have maximum recovery period. The recovery pe-
+Fig. 2(b) represents the Swoosh-shaped recovery for dif-       riod will decrease as the TS increases. This is clearly
+ferent portion of fund allocated (λ) during the recovery       seen in Fig. 3(a) for stocks with TS = 45 D, 60 D. Hence,
+period. The plots in red, green, blue and black represent      the recovery of positive φ stocks also gets affected with
+the stock price for λ as 0.05, 0.15, 0.25 and 0.35 during      the increase in TS .
+the recovery period, respectively. The figure shows that          Fig. 3(b) represents the U-shaped recovery for differ-
+when there is no negative sentiment, price starts recover-     ent TN with φ = 0.9 and TS = 25 D. The plots show the
+ing after the shock period is over. The recovery depends       simulated stock price for TN = 25 D, 50 D, 75 D, 100 D
+only on the fund-flow by the investors. Fig. 2(b) shows        in red, green, blue and black, respectively. The fig-
+that the stock with highest λ, i.e., 0.35 recovers rapidly.    ure shows that for a fix φ, the recovery of stocks de-
+The recovery of stocks with λ = 0.05, 0.15 is slow. The        pend on the TN . Fig. 3(b) shows that the stocks with
+rate of recovery is directly proportional to the fund-flow.    TN = 25 D shows faster recovery than the stocks with
+Hence, the recovery not only depends on the sentiment          TN = 50 D, 75 D, 100 D. The recovery starts only after
+but is also dependent on the portion of fund allocated.        the sentiment becomes positive. A long TN affects the
+   Fig. 3(a) represents the U-shaped recovery for different    recovery period which can be seen in Fig. 3(b). The re-
+TS with φ = 0.9 and TN = 50 D. The plots show the              covery period decreases with an increase in TN . It clearly
+simulated stock price for TS = 15 D, 30 D, 45 D, 60 D          shows that the sentiment of the investors is very impor-
+                                                                                                                           7
+
+                                                                              35000
+                             T S =15 D                                                            OD
+                                                                                                  SD    (a)
+                             T S =30 D        (a)
+                 1.5
+
+
+
+Stock Price
+                             T S =45 D
+                 1.0         T S =60 D                                        25000
+
+
+                 0.5
+
+
+
+                                                                Stock Price
+                                                                              15000
+                       0    40           80         120   160                 16000
+                                                                                                  OD
+                                                                                                       (b)
+                            T N=25 D                                                              SD
+                 2.5                          (b)
+                            T N=50 D
+
+
+
+   Stock Price
+                            T N=75 D                                          12000
+                 1.5        T N=100 D
+
+
+
+                 0.5                                                          8000
+                                                                                 1 Jan   21 Apr      06 Aug    20 Nov
+                                                                                                  Time (Day)
+                       0    50           100       150    200
+                                          Time (day)            FIG. 4. Plot (a) represents the original stock price movement
+                                                                of the Nifty Bank (−OD) and its corresponding model sim-
+FIG. 3. Plot (a) represents the U-shaped recovery using the     ulated stock price movement (− − SD) with φ = 1.04 and
+synthetic data for fixed φ = 0.9 and TS = 15 D, 30 D, 45 D      TS = 21 D. Plot (b) represents the original stock price move-
+and 60 D. Plot (b) represents the U-shaped recovery using       ment of Nifty Financials (−OD) and its corresponding model
+synthetic fund-flow data for fixed φ = 0.9 and TS = 25 D        simulated stock price movement (− − SD) with φ = 0.80 and
+with TN = 25 D, 50 D, 75 D and 100 D. For the simulation,       TS = 21 D
+initial condition is taken as 0.5. D and φ represent day and
+financial antifragility.
+                                                                market’s sentiment turned bullish, however, this senti-
+                                                                ment did not last for long in the banking and financial
+tant for the stocks to recover. Until the sentiment be-         sectors. Though, a slight recovery during the month of
+comes positive, no fundamentally strong company can             May is seen in these sectors due to the change of sen-
+recover and performs well.                                      timent of the investors which is captured in both Origi-
+                                                                nal and Simulated stock price as shown in Fig. 4(a) and
+                                                                4(b). From the 4th week of September 2020, strong re-
+B.               Simulation of the COVID-19 shock               coveries in these sectors were seen due to the positive
+                                                                sentiment of the investors. During this period, the fund
+   Figs. 4(a) and 4(b) represent the model simulated stock      inflow towards these sectors was increased significantly
+price (−− line) using Ψt and original stock price (solid        as shown in Fig. 1. The inflow of funds may also be due
+line) of the Nifty Bank and Nifty Financial, respectively       to the expectation of the investors that the government
+during the COVID-19 pandemic. The simulation results            might announce some stimulus package for the recovery
+show that the stock price crash started from the 1st week       of economy. The government’s announcement of a stim-
+of March 2020 and fell for around 20-25 D till 1st week of      ulus package of Rs. 2.65 lakh crore during the 2nd week
+April 2020. After a severe crash, they did not show the         of November 202047 and the decrease in the number of
+signs of recovery for a considerable period as the investors    COVID cases made the investors even more bullish. As a
+had a very bearish/negative sentiment towards these sec-        result, there was regular inflow of funds which lead to the
+tors. Hence, these stocks could not recover though they         recovery of these sectors. The model simulation shows a
+were financially anti-fragile. In order the give a boost to     U-shaped recovery which is consistent with the original
+reviving the economy, the Indian government announced           stock price movement of the Nifty Bank and Nifty Fi-
+a COVID relief package of Rs. 20 trillion on May 12,            nancial. It may be due to the negative sentiment of the
+202046 This amount was to be invested in different sec-         investors that led to these financially strong sectors for
+tors in different tranches including a special liquidity fa-    U-shaped recovery.
+cility for Mutual Funds for Rs. 50,000 crore. The stock            Figs. 5(a) and 5(b) represent the original stock price
+                                                                                                                                    8
+
+                                                                           30000
+TABLE I. The table shows the correlation coefficient (ν) and      OD
+the p-value between the Original data (OD) and the simulated               20000
+data (SD).                                                                  1000
+                                                                  IMF 1        0
+         Nifty Bank Nifty Financial Nifty Realty     Nifty IT
+                                                                           -1000
+P-val 9.86 × 10−120 1.41 × 10−105 1.81 × 10−76 1.44 × 10−136                2000
+   ν           0.930          0.911        0.848        0.948     IMF 2       0
+                                                                           -2000
+              30000                                              IMF 3
+                                                                            1000
+                                                                               0
+                                   OD    (a)                               -1000
+                                   SD                                       2000
+                                                                 IMF 4         0
+                                                                           -2000
+              20000                                                         2000
+                                                                 IMF 5         0
+                                                                           -2000
+                                                                            5000
+                                                                 IMF 6         0
+
+
+
+Stock Price
+                                                                           -5000
+
+                                                                 Residue
+              10000                                                        28000
+                                                                           26000
+                                                                           24000
+                                    OD         (b)                                    Mar 20   May 20    Aug 20   Oct 20   Dec 20
+                                    SD
+                300                                                                                 Time (Day)
+
+                                                                 FIG. 6. Plot represents the original data (OD) of the Nifty
+                250                                              Bank and its IM F1 -IM F6 . Residue represents the overall
+                                                                 trend of the original data.
+
+                200
+                                                                 their recovery did not last long as seen in Fig. 5(b). A
+                150                                              steady recovery was seen from the month of November
+                  1 Jan   21 Apr      06 Aug         20 Nov      2020 due to the stimulus package announcement by the
+                                   Time (Day)                    Indian government and decrease in the COVID cases in
+                                                                 India. These reasons lead to the change of the sentiment
+FIG. 5. Plot (a) shows the original stock price movement         which resulted in the steady recovery of stock price.
+of the Nifty IT(−OD) and its corresponding model simulated          We have also calculated the correlation coefficient (ν)
+stock price movement (−−SD) with φ = 0.45 and TS = 21 D.         between original stock price and the simulated stock price
+Similarly, plot (b) shows the original stock price movement of   which is shown in Table I. ν values show that there is
+Nifty Realty (−OD) and its corresponding model simulated
+                                                                 a high correlation between the real data and our model
+stock price movement (−−SD) with φ = 0.71 and TS = 21 D.
+                                                                 simulated data for all the four sectors. The p-value is also
+                                                                 calculated for the same which is within a 95% confidence
+                                                                 level, i.e., less than 0.05.
+(solid line) and simulated price (−−line) for the Nifty IT
+and Nifty Realty, respectively. Fig. 5(a) shows that after
+the shock period, the IT sector recovers slowly showing
+Swoosh-shaped recovery. Though there was no negative             C.         Time-scale Analysis
+sentiment towards IT sectors, the fund-flow in this sector
+was less compared to the Pharma and FMCG sectors.27                 HHT technique is applied to calculate the time-scale
+As a result, we have seen slow recovery in the IT sec-           (τ ) of shock and recovery of sectoral indices during the
+tor. Fig. 5(a) shows that there is some deviation between        COVID-19 pandemic. Fig. 6 represents the original data
+simulated and original stock price during the months of          (OD) of the Nifty Bank, its six IMFs and residue ob-
+August-September 2020. During this period, ψt was neg-           tained from the EMD technique. The residue represents
+ative though the fund-flow towards the IT sector was             the overall trend of the OD. A statistical significance test
+positive [Fig. 1]. Simulation using Ψt may have created          (SST) of the decomposed IMFs of all the indices are car-
+such deviation. Similar to the Nifty Bank and Nifty Fi-          ried out and are represented in Fig. 7. The plot shows
+nancial, the Nifty Realty also shows U-shaped recovery           the SST at 99% significance level. IMFs which lie within
+as seen in Fig. 5(b). Though the stocks with U-shaped            the significance level may contain noise. In case of Nifty
+showed some initial recovery during the month of May             Bank and Nifty Financial all the IMFs contain informa-
+2020 due to the announcement of COVID relief pack-               tion except IMF4 and IMF5, i.e., IMF4 and IMF5 are in-
+age, the sentiment of investors did not last long. Hence,        side the significance level. For Nifty IT, IMF4 lies within
+                                                                                                                           9
+
+
+TABLE II. Measure of events correlation coefficient (ν) between original data (OD) and its IMFs. Significance test of the
+correlation coefficient of all the IMFs with the OD have been performed. IM F6 shows the maximum correlation with the OD
+for Nifty Bank, Nifty Financial and Nifty Realty, whereas, in case of Nifty IT IM F5 gives maximum correlation. The p-value
+of the IM F s are also calculated for all the four indices. τ represents the time-scale of the shock and recovery in days (D)
+          IMF         NIFTY BANK              NIFTY FINANCIAL             NIFTY REALTY                 NIFTY IT
+                    τ           P-val ν       τ          P-val    ν      τ         P-val ν        τ         P-val    ν
+          IMF1      4           0.095 0.102   4          0.189 0.079      4        0.503 0.040    4         0.462 0.057
+          IMF2 10 1.71 × 10−07 0.311          9          0.253 0.0696     6        0.712 0.023    8         0.525 0.0488
+          IMF3 20               0.011 0.153 18           0.159 0.086 14            0.741 0.020 20           0.990 -0.001
+          IMF4 48               0.020 0.141 43 3.45 × 10−04 0.215 32               0.086 0.104 46           0.041 0.156
+          IMF5 94               0.012 0.152 121          0.003 0.177 80            0.166 0.084 142 3.60 × 10−40 0.804
+          IMF6 245 1.01 × 10−106 0.912 245 9.64 × 10−112 0.919 241 5.43 × 10−67 0.819
+
+
+        2                                                       taken by the indices to recover during the COVID-19
+                                                                pandemic.
+
+        0
+                                                                V.   CONCLUSION
+
+        -2
+                                                                   In this paper, we have modified an existing model
+                                                                of stock price dynamics to explain the U-shaped and
+ln E    -4                                                      Swoosh-shaped recovery during the COVID-19 pan-
+                                                                demic. In our simulation, we have considered net fund-
+                                                                flow by the institutional investors (Ψt ) as the main vari-
+        -6                                                      able, and financially anti-fragility (φ) and sentiment of
+                          99% LEVEL                             the investors (θ) as the main parameters. In our simula-
+                          99 % LEVEL                            tion, we have considered that stock price crash is totally
+                          LINEAR LINE
+        -8                NIFTY BANK                            governed by Ψt . Whereas, θ and φ are important pa-
+                          NIFTY IT
+                          NIFTY FINANCIAL
+                                                                rameters during the recovery of stock price. The model
+                          NIFTY REALTY                          simulates the stock price considering different TS , TN , φ
+       -10                                                      and λ during the recovery period. The model simulated
+             0   1   2      3          4    5      6      7     result and the real stock price are also consistent during
+                                ln T                            the COVID-19 pandemic. We have also identified the τ
+                                                                from the original data using the HHT technique.
+FIG. 7. Plot represents the significance test of the IMFs of       We have obtained U-shaped recovery of stocks for
+the Nifty Bank, Nifty Financials, Nifty Realty and Nifty IT     φ = 0.6, 0.8, 1.0, 1.2 using the synthetic fund-flow data
+sectoral indices with 99% significance level.                   (Ψst ) with TN = 130 D and TS = 25 D. After the
+                                                                sentiment of the investor changes to positive, the stock
+                                                                with a higher φ outperforms the others. We have also
+the significance level and for Nifty Realty, IMF5 is within     obtained U-shaped recovery of stocks with φ > 0 for
+the confidence level.                                           different TS . When TS = 15 D and 30 D, the stock
+   We have calculated the τ , i.e., time-scale from shock       price recovers to its pre-shock value after the TN is over.
+till recovery, of U-shaped and Swoosh-shaped sectoral in-       However, with an extended TS the recovery of positive
+dices during the COVID-19 by identifying the dominant           φ stocks also becomes difficult. The recovery of stock
+IMF. For this, we have calculated the correlation coeffi-       under different TN is also studied. We have obtained U-
+cient (ν) and p-value between the original stock price and      shaped recovery for different TN with TS = 25 D and
+all the IMFs. Table II contains the τ , ν and p-value of all    φ = 0.9. The stock price recovers for TN = 25 D and
+the IMFs. Considering this, and the result of the SST we        50 D showing U-shaped recovery. When the TN is ex-
+have identified the dominant IMF. Figs. 8(a)- 8(d) rep-         tended beyond 50 D the recovery of positive φ stocks
+resent the original data (solid line) and their dominant        also becomes difficult. Lastly, we have obtained Swoosh-
+IMF (−− line) of Nifty IT, Nifty Bank, Nifty Financial          shaped recovery of stocks for different λ values during
+and Nifty Realty, respectively. In case of the Nifty Bank,      the recovery period with TN = 0 D, TS = 25 D and
+Nifty Financial and Nifty Realty, IMF6 is the dominant          φ = 0.9. When λ = 0.25 & 0.35 the stock price recovers
+IMF and for the Nifty IT, IMF5 is dominant. The es-             to its pre-COVID price showing Swoosh-shaped recovery.
+timated τ for Nifty IT, Nifty Bank, Nifty Financial and         However, for λ = 0.05 & 0.15 the recovery is very slow.
+Nifty Realty are 142 D, 244 D, 244 D and 241 D, respec-         With the decrease in λ value during recovery, the rate of
+tively. The obtained τ ’s are consistent with the real time     recovery also decreases.
+                                                                                                                                                     10
+
+              30000                                                                35000                                           5000
+                              (a)                          2000                                       (b)
+              25000                                                                30000
+                                                           1000
+
+          Price
+              20000                                        0        IMF5   Price   25000                                           0        IMF6
+                                                           -1000
+              15000                                                                20000
+                                                           -2000
+              10000                                                                15000                                           -5000
+                 Jan 20       Apr 20   Aug 20   Nov 20                                Jan 20         Apr 20    Aug 20   Nov 20
+
+                  16000                                     3000                           350                                      100
+                               (c)                          2000                                     (d)
+                  14000                                                                    300
+                                                            1000                                                                    50
+
+           Price  12000                                     0       IMF6           Price   250                                            IMF6
+                                                            -1000                                                                   0
+                  10000                                                                    200
+                                                            -2000
+                                                                                                                                    -50
+                   8000                                     -3000                          150
+                     Jan 20   Apr 20    Aug 20 Nov 20                                       Jan 20   Apr 20    Aug 20    Nov 20
+                                       Time (day)                                                             Time (day)
+
+FIG. 8. Plot (a), (b), (c) and (d) represent the original data (Solid line) and its dominant IMF (−− line) of the Nifty IT, Nifty
+Bank, Nifty Financials and Nifty Realty, respectively.
+
+
+   We have obtained U-shaped and Swoosh-shaped recov-                                2 A. Naimzada and M. Pireddu, “A financial market model with
+
+ery of stock price from the model simulation using the                                endogenous fundamental values through imitative behavior,”
+real normalized net fund-flow data (Ψt ). We have calcu-                              Chaos: An Interdisciplinary Journal of Nonlinear Science 25,
+                                                                                      073110 (2015).
+lated the φ for Bank, Financial, Realty and IT sectoral                             3 A. Naimzada and M. Pireddu, “Introducing a price variation
+indices. The Nifty Realty, Nifty Bank, Nifty Financial                                limiter mechanism into a behavioral financial market model,”
+show U-shaped recovery from our simulation result and                                 Chaos: An Interdisciplinary Journal of Nonlinear Science 25,
+Nifty IT shows a Swoosh-shaped recovery. We observe                                   083112 (2015).
+                                                                                    4 S. Barak and M. Modarres, “Developing an approach to evaluate
+that the model simulation results are consistent with the
+                                                                                      stocks by forecasting effective features with data mining meth-
+real stock price movement. Finally, we have estimated                                 ods,” Expert Systems with Applications 42, 1325–1339 (2015).
+the τ for the above indices and they are consistent with                            5 P. Ou and H. Wang, “Prediction of stock market index movement
+
+the real time taken by these indices to recover during                                by ten data mining techniques,” Modern Applied Science 3, 28–
+the COVID-19 pandemic. The identification of U- and                                   42 (2009).
+                                                                                    6 K. J. Oh and K.-j. Kim, “Analyzing stock market tick data using
+Swoosh-shaped stocks will help the investors plan their                               piecewise nonlinear model,” Expert Systems with Applications
+entry and exit positions during a crisis.                                             22, 249–255 (2002).
+                                                                                    7 W. Huang, Y. Nakamori, and S.-Y. Wang, “Forecasting stock
+
+                                                                                      market movement direction with support vector machine,” Com-
+ACKNOWLEDGMENT                                                                        puters & operations research 32, 2513–2522 (2005).
+                                                                                    8 K.-j. Kim, “Financial time series forecasting using support vector
+
+                                                                                      machines,” Neurocomputing 55, 307–319 (2003).
+                                                                                    9 Z. Ding, C. W. Granger, and R. F. Engle, “A long memory
+  We would like to thank Salam Rabindrajit Luwang,
+Sandeep Parajuli and Om Prakash for their valuable com-                               property of stock market returns and a new model,” Journal of
+                                                                                      empirical finance 1, 83–106 (1993).
+ments during the preparation of the manuscript. NIT                                10 T. A. Marsh and R. C. Merton, “Dividend behavior for the ag-
+Sikkim is appreciated for allocating doctoral research fel-                           gregate stock market,” Journal of Business 60, 1–40 (1987).
+lowships to A.R. and A.M.                                                          11 T. A. Marsh and R. C. Merton, “Dividend variability and vari-
+
+                                                                                      ance bounds tests for the rationality of stock market prices,” The
+                                                                                      American Economic Review 76, 483–498 (1986).
+                                                                                   12 A. Booth, E. Gerding, and F. McGroarty, “Automated trad-
+DATA AVAILABILITY
+                                                                                      ing with performance weighted random forests and seasonality,”
+                                                                                      Expert Systems with Applications 41, 3651–3661 (2014).
+                                                                                   13 R. N. Mantegna and H. E. Stanley, Introduction to econophysics:
+ The data used in this study are openly available in
+moneycontrol53 , NSDL56 , SEBI55 and NSE India60 .                                    correlations and complexity in finance (Cambridge university
+                                                                                      press, 1999).
+                                                                                   14 N. E. Huang, M.-L. Wu, W. Qu, S. R. Long, and S. S. Shen, “Ap-
+1 M. Ballings, D. Van den Poel, N. Hespeels,  and R. Gryp, “Eval-
+ uating multiple classifiers for stock price direction prediction,”                   plications of hilbert–huang transform to non-stationary financial
+ Expert Systems with Applications 42, 7046–7056 (2015).                               time series analysis,” Applied stochastic models in business and
+                                                                                                                                      11
+
+  industry 19, 245–268 (2003).                                          37 G.  Kling and L. Gao, “Chinese institutional investors’ senti-
+15 M. Nurujjaman and A. Mahata, “Time scales and characteristics           ment,” Journal of International Financial Markets, Institutions
+   of stock markets in different investment horizons,” Frontiers in        and Money 18, 374–387 (2008).
+   Physics 8, 498 (2020).                                               38 R. M. Edelen and J. B. Warner, “Aggregate price effects of in-
+16 D. Sornette and F. Cuypers, “Why stock markets crash: Critical          stitutional trading: a study of mutual fund flow and market re-
+   events in complex financial systems,” Physics Today 57, 78–79           turns,” Journal of Financial Economics 59, 195–220 (2001).
+   (2004).                                                              39 P. KP, “Dynamics of foreign portfolio investment and stock mar-
+17 A. Mahata, D. P. Bal, and M. Nurujjaman, “Identification of             ket returns during the covid-19 pandemic: Evidence from india,”
+   short-term and long-term time scales in stock markets and effect        Asian Economics Letters 1 (2020), 10.46557/001c.17658.
+   of structural break,” Physica A: Statistical Mechanics and its       40 R. M. Edelen, “Investor flows and the assessed performance of
+
+   Applications 545, 123612 (2020).                                        open-end mutual funds,” Journal of Financial Economics 53,
+18 A. Charles and O. Darné, “Large shocks in the volatility of the        439–466 (1999).
+   dow jones industrial average index: 1928–2013,” Journal of Bank-     41 V. A. Warther, “Aggregate mutual fund flows and security re-
+
+   ing & Finance 43, 188–199 (2014).                                       turns,” Journal of financial economics 39, 209–235 (1995).
+19 B. N. Ashraf, “Economic impact of government interventions dur-      42 S. Giglio, M. Maggiori, J. Stroebel, and S. Utkus, “The joint dy-
+
+   ing the covid-19 pandemic: International evidence from financial        namics of investor beliefs and trading during the covid-19 crash,”
+   markets,” Journal of Behavioral and Experimental Finance 27,            Proceedings of the National Academy of Sciences 118 (2021).
+   100371 (2020).                                                       43 T. Hanspal, A. Weber, and J. Wohlfart, “Exposure to the covid-
+20 M. Topcu and O. S. Gulal, “The impact of covid-19 on emerging           19 stock market crash and its effect on household expectations,”
+   stock markets,” Finance Research Letters 36, 101691 (2020).             Review of Economics and Statistics , 1–45 (2020).
+21 S. R. Baker, N. Bloom, S. J. Davis, K. Kost, M. Sammon,              44 C. Alexakis, K. Eleftheriou, and P. Patsoulis, “Covid-19 con-
+
+   and T. Viratyosin, “The unprecedented stock market reaction             tainment measures and stock market returns: An international
+   to covid-19,” The review of asset pricing studies 10, 742–758           spatial econometrics investigation,” Journal of Behavioral and
+   (2020).                                                                 Experimental Finance 29, 100428 (2021).
+22 D. Zhang, M. Hu, and Q. Ji, “Financial markets under the global      45 P. K. Narayan, D. H. B. Phan, and G. Liu, “Covid-19 lockdowns,
+
+   pandemic of covid-19,” Finance Research Letters 36, 101528              stimulus packages, travel bans, and stock returns,” Finance re-
+   (2020).                                                                 search letters 38, 101732 (2021).
+23 https://www.bbc.com/news/business-51796806 (2020).                   46 https://indianexpress.com/article/
+24 A. Rai, A. Mahata, M. Nurujjaman, and O. Prakash, “Statis-              explained/atmanirbhar-package-full-\
+   tical properties of the aftershocks of stock market crashes revis-      break-up-of-rs-20-lakh-crore-nirmala-\
+   ited: Analysis based on the 1987 crash, financial-crisis-2008 and       sitharaman-lockdown-6414044/ (2020).
+   covid-19 pandemic,” International Journal of Modern Physics C        47 https://home.kpmg/xx/en/home/insights/
+
+   , 2250019 (2021).                                                       2020/04/india-government-and-institution-\
+25 A. Mahata, A. Rai, M. Nurujjaman, O. Prakash,                 and       measures-in-response-to-covid.html (2021).
+   D. Prasad Bal, “Characteristics of 2020 stock market crash: The      48 J. Ghosh, “A critique of the indian government’s response to
+
+   covid-19 induced extreme event,” Chaos: An Interdisciplinary            the covid-19 pandemic,” Journal of Industrial and Business Eco-
+   Journal of Nonlinear Science 31, 053115 (2021).                         nomics 47, 519–530 (2020).
+26 M. Mazur, M. Dang, and M. Vega, “Covid-19 and the march              49 https://economictimes.indiatimes.com/news/economy/
+
+   2020 stock market crash. evidence from s&p1500,” Finance Re-            finance/latest-stimulus-package-among-largest-in-the-world/
+   search Letters 38, 101690 (2021).                                       articleshow/75701976.cms (2020).
+27 A. Mahata, A. Rai, M. Nurujjaman, and O. Prakash, “Model-            50 B. M. Barber, T. Odean, and N. Zhu, “Do retail trades move
+
+   ing and analysis of the effect of covid-19 on the stock price: V        markets?” The Review of Financial Studies 22, 151–186 (2008).
+   and l-shape recovery,” Physica A: Statistical Mechanics and its      51 K. Guo, Y. Sun, and X. Qian, “Can investor sentiment be used
+
+   Applications 574, 126008 (2021).                                        to predict the stock price? dynamic analysis based on china stock
+28 C. S. Asness, A. Frazzini, and L. H. Pedersen, “Quality minus           market,” Physica A: Statistical Mechanics and its Applications
+   junk,” Review of Accounting Studies 24, 34–112 (2019).                  469, 390–396 (2017).
+29 J.-P. Bouchaud, S. Ciliberti, A. Landier, G. Simon, and D. Thes-     52 M. Baker and J. Wurgler, “Investor sentiment and the cross-
+
+   mar, “The excess returns of” quality” stocks: a behavioral              section of stock returns,” The journal of Finance 61, 1645–1680
+   anomaly,” arXiv preprint arXiv:1601.04478 (2016).                       (2006).
+30 R. Novy-Marx, “The other side of value: The gross profitability      53 https://www.moneycontrol.com/ (2020).
+
+   premium,” Journal of Financial Economics 108, 1–28 (2013).           54 https://www.bseindia.com/ (2020).
+31 N. R. Castro and J. P. Chousa, “An integrated framework for          55 https://www.sebi.gov.in/ (2020).
+
+   the financial analysis of sustainability,” Business Strategy and     56 https://nsdl.co.in/ (2020).
+
+   the Environment 15, 322–333 (2006).                                  57 N. E. Huang, Z. Shen, S. R. Long, M. C. Wu, H. H. Shih,
+32 D. D. Lee and R. W. Faff, “Corporate sustainability performance         Q. Zheng, N.-C. Yen, C. C. Tung, and H. H. Liu, “The em-
+   and idiosyncratic risk: A global perspective,” Financial Review         pirical mode decomposition and the hilbert spectrum for nonlin-
+   44, 213–237 (2009).                                                     ear and non-stationary time series analysis,” Proceedings of the
+33 https://www.wsj.com/articles/investors-rush-into-quality\               Royal Society of London. Series A: mathematical, physical and
+   -stocks-11570413961 (2020).                                             engineering sciences 454, 903–995 (1998).
+34 C. Cao, E. C. Chang, and Y. Wang, “An empirical analysis of          58 Z. Wu and N. E. Huang, “A study of the characteristics of white
+
+   the dynamic relationship between mutual fund flow and market            noise using the empirical mode decomposition method,” Proceed-
+   return volatility,” Journal of Banking & Finance 32, 2111–2123          ings of the Royal Society of London. Series A: Mathematical,
+   (2008).                                                                 Physical and Engineering Sciences 460, 1597–1611 (2004).
+35 J. Coval and E. Stafford, “Asset fire sales (and purchases) in       59 Z. Wu and N. E. Huang, “Statistical significance test of intrinsic
+
+   equity markets,” Journal of Financial Economics 86, 479–512             mode functions,” in Hilbert-Huang Transform and its applica-
+   (2007).                                                                 tions (World Scientific, 2005) pp. 107–127.
+36 N. Ülkü and E. Weber, “Identifying the interaction between for-    60 https://www1.nseindia.com/ (2020).
+
+   eign investor flows and emerging stock market returns,” Review
+   of Finance 18, 1541–1581 (2014).
+
