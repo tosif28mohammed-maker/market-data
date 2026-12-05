@@ -1,14 +1,22 @@
 # Perfect Entry, Stoploss & Profit Booking Strategy | Trading System Hindi | Chart Seekhe
-स्रोत: transcript: Chart Seekhe · https://www.youtube.com/watch?v=6eaS2XGNsvQ · Gemini ने पढ़ा 2026-12-05 17:22 UTC
+स्रोत: transcript: Chart Seekhe [groq] · https://www.youtube.com/watch?v=6eaS2XGNsvQ · Gemini ने पढ़ा 2026-12-05 18:10 UTC
 
 ## Point-by-point
-- Trend Check Rule: Subse pehle trend check karein - uptrend me buy karein, downtrend me avoid ya short karein. Trend ke khilaf trade kabhi na lein.
-- Breakout Entry Zone Rule: Breakout ke baad retest hone par support level ke paas entry lein. Price agar 100 par breakout deta hai to 98 se 100 ke beech ki zone me hi entry lein, bhaagte hue price ka peechha na karein.
-- Stop-Loss Placement: Stop-loss ko hamesha key support level ke thoda neeche rakhein (jaise 100 entry aur 95 support par SL 94 rakhein) taaki risk fixed rahe.
-- Tiered Profit Booking & Trailing SL System: Target 1 par 30% profit book karein aur SL ko entry price par shift kar ke trade ko risk-free banayein. Target 2 par agla 30% profit book karein aur SL ko Target 1 par trailing SL banayein. Target 3 par bacha hua 40% profit book karein aur SL Target 2 par rakhein.
-- Averaging Rule: Average karne ke liye second entry hamesha choti quantity (small quantity) ke saath lein. Long positions me girte hue bazaar (falling market) me kabhi bhi average down na karein.
+- Video me trader ko trend ke hisaab se hi trade karna chahiye – uptrend me long, downtrend me short ya avoid.
+- Entry tabhi li jati hai jab price breakout kare aur us breakout ka retest ho, jise 'safe zone' kaha gaya (breakout level ke thode niche).
+- Entry price set karne ke baad usse kabhi change na kare – order lagane ke baad fixed rahe.
+- Long trade me stop‑loss hamesha support ke thode neeche set kare (example: support 2100 ho to SL 2080). Short me opposite.
+- Profit booking ke liye multiple targets use kare – T1 pe 30% profit book, SL ko entry (break‑even) par shift kare; T2 pe 30% aur SL ko T1 par; T3 pe 40% aur SL ko T2 par.
+- Averaging (average down) sirf tab kare jab overall trend abhi bhi favourable ho; falling market me averaging na kare.
+- Trend ke against koi bhi trade na kare – uptrend me short na kare, downtrend me long na kare.
+- Har trade ke liye fixed stop‑loss aur pre‑defined profit targets rakhe, emotions ko trade decisions se alag rakhe.
 
 ## Niyam
-- [twist/yes] Breakout zone (jaise 100 ke breakout par 98-100) me hi buy entry lein aur stop-loss support level se thoda neeche (jaise 95 support par 94 SL) rakhein. | entry: Breakout + retest ke baad 98%-100% of breakout level range me | exit: Predefined targets (T1, T2, T3) par | stop: Support level se 1 point neeche (jaise 95 support par 94)
-- [new/yes] Tiered Profit Booking System: Target 1 par 30% profit book karke SL entry price par shift karein; Target 2 par 30% book karke SL Target 1 par shift karein; Target 3 par baaki 40% profit book karein. | entry: Breakout retest entry zone par | exit: T1 par 30%, T2 par 30%, T3 par 40% | stop: Shuru me support ke neeche; T1 ke baad entry price par; T2 ke baad T1 price par
-- [new/yes] Averaging Position Rule: Second entry hamesha small quantity ke saath lein aur girte hue bazaar (downtrend/falling market) me long trade me kabhi average na karein. | entry: Trend ke sath second entry level par | exit: Overall SL/TP system ke mutabiq | stop: Support level ke neeche
+- [known/yes] Trade only in direction of identified trend; go long in uptrend and short/avoid in downtrend | entry:  | exit:  | stop: 
+- [known/yes] Enter only after breakout retest; place entry within the retest zone between breakout level and prior support/resistance (e.g., breakout at 100, entry between 98‑100) | entry: price in retest zone after breakout | exit:  | stop: 
+- [known/yes] Do not modify entry price after order is placed; keep original entry level | entry:  | exit:  | stop: 
+- [known/yes] For long positions set stop‑loss just below the nearest support (e.g., support 2100 → SL 2080) | entry:  | exit:  | stop: below support (≈1‑2% below entry)
+- [known/yes] Profit booking with multiple targets: T1 – book 30% profit, move SL to entry; T2 – book another 30%, move SL to T1; T3 – book remaining 40%, move SL to T2 | entry:  | exit: at predefined price targets (e.g., 10% above entry for T1) | stop: move to previous target after each booking
+- [known/partly] Average down only if overall trend remains favorable; avoid adding positions in a falling market | entry: small additional quantity when price retraces within uptrend | exit:  | stop: 
+- [known/yes] Never trade against the prevailing trend; do not short in uptrend nor long in downtrend | entry:  | exit:  | stop: 
+- [known/yes] Maintain fixed stop‑loss and pre‑planned profit targets; separate emotions from trade execution | entry:  | exit:  | stop: 

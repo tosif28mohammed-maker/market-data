@@ -1,13 +1,17 @@
 # How FII and DII Move the Market | Complete Guide for Beginners
-स्रोत: transcript: Vmax TradingConcepts · https://www.youtube.com/watch?v=-jRfImlzQJo · Gemini ने पढ़ा 2026-12-05 17:22 UTC
+स्रोत: transcript: Vmax TradingConcepts · https://www.youtube.com/watch?v=-jRfImlzQJo · Gemini ने पढ़ा 2026-12-05 18:10 UTC
 
 ## Point-by-point
-- FII (Foreign Institutional Investors) aur DII (Domestic Institutional Investors) Indian stock market ke do sabse bade trend-drivers hain.
-- Institutional activity market direction matrix: 1) FII Buy + DII Buy = Strong bullish rally (poora bazaar green). 2) FII Sell + DII Buy = Market Sideways/Rangebound (DII support deta hai taaki badi giraawat na aaye). 3) FII Buy + DII Sell = Short-term bullish rally. 4) FII Sell + DII Sell = Heavy market crash (sabse bura mahaul).
-- FII flows ko affect karne wale key macro factors: US interest rates, USD/INR rate movement, Crude oil prices, India GDP forecast, Election results, aur Global uncertainty.
-- Trader vs Investor Strategy Framework: Short-term traders ko FII net flow direction ko follow karna chahiye kyunki FII aggressive aur short-term return-driven hote hain; Long-term investors ko DII buying behavior ko follow karna chahiye kyunki DII long-term vision se capital deploy karte hain.
+- FII (Foreign Institutional Investors) thousands of crores ke funds (hedge funds, mutual funds, pension funds, sovereign wealth funds) manage karte hain; inki buying/selling se short-term market me sharp rally ya giravat aati hai.
+- DII (Domestic Institutional Investors) jaise Indian mutual funds, LIC, banks aur pension funds market me FII ke oppositely act karke market ko stability pradan karte hain.
+- FII + DII dono ki simultaneous buying se market me strong rally (green market) aati hai.
+- FII selling aur DII buying se market sideways rehta hai ya minor giravat aati hai.
+- FII buying aur DII selling se market short-term rally dikhata hai.
+- FII + DII dono ki simultaneous selling se market me heavy crash dekhne ko milta hai.
+- FII directional activity US interest rates, USD/INR movement, crude oil prices, GDP forecast, election results aur global risk sentiment par depend karti hai.
+- Short-term traders ko FII ke daily cash flow trend ko follow karna chahiye, jabki long-term investors ko DII ke accumulation behavior ko track karna chahiye.
 
 ## Niyam
-- [new/yes] Agar daily net institutional data me FII aur DII dono net buyers hon, to bazaar me strong rally aati hai - agle din Nifty/broad market me long trade lein. | entry: EOD FII net value > 0 aur DII net value > 0 aane par agle din market open par long position lein | exit: Jab FII ya DII me se koi net seller ban jaye (ya target hit ho) | stop: number nahi diya
-- [new/yes] Agar daily net institutional data me FII aur DII dono net sellers hon, to bazaar me heavy crash/giraawat aati hai - long positions exit karein ya short trade lein. | entry: EOD FII net value < 0 aur DII net value < 0 aane par short trade lein ya long positions exit karein | exit: Jab combined net institutional selling ruk jaye | stop: number nahi diya
-- [new/no] Logical: Short-term trading ke liye FII daily capital flows ke direction ko follow karein aur long-term investing ke liye DII accumulation pattern ko follow karein. | entry: Short-term trades FII net flow direction ke sath aur long-term investments DII buying trends ke sath align karein | exit: number nahi diya | stop: number nahi diya
+- [new/yes] Agar FII aur DII dono ek saath daily net buyers hon to market me strong bullish rally ki umeed karein; agar dono ek saath net sellers hon to heavy market crash/downside ki umeed karein. | entry: Long position lein jab FII aur DII dono net buyers hon; short position lein ya exit karein jab dono net sellers hon | exit: Jab FII ya DII me se koi ek net direction change kare (number nahi diya) | stop: number nahi diya
+- [new/yes] Agar FII net sellers hon lekin DII net buyers hon, to aggressive directional trade ke bajaye sideways market ya minor dip ki umeed karein. | entry: Range-bound/neutral strategy deploy karein ya directional aggressive buying se bchein | exit: number nahi diya | stop: number nahi diya
+- [new/partly] Short-term trading trades ko FII ke daily net cash flow direction ke saath align karein, jabki long-term portfolio accumulation DII ke net buying behavior ke hisab se karein. | entry: Short-term trades ke liye FII cash flow direction me trade lein; Long-term holdings ke liye DII consistent buying track karke enter karein | exit: number nahi diya | stop: number nahi diya
