@@ -1,44 +1,16 @@
 # छँटी हुई खबरें — 2026-12-06 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
 
-कुल headlines 1081, छँटी 530, काम की (ताकत ≥3, fact, एक कहानी एक बार) 232, अफ़वाह/राय/clickbait 82
+कुल headlines 1081, छँटी 30, काम की (ताकत ≥3, fact, एक कहानी एक बार) 12, अफ़वाह/राय/clickbait 5
 
-- [5/negative] Finance: RBI hikes repo rate by 50 basis points to 6% to tame inflation,raises GDP growth forecast 7.5 % in FY 27 - Asia Insurance Post
-- [5/negative] Finance: RBI announces jumbo 50-bps rate hike amid inflationary pressures, robust GDP growth - The Shillong Times
-- [5/negative] Finance: India surprises with 50-bp rate hike as inflation risks 'more entrenched' - TradingView
-- [5/negative] Finance: RBI hikes repo rate, revises GDP forecast: What it means for growth, inflation - Forbes India
-- [5/mixed] Finance: SEBI's revised closing-auction rules to reshape F&O trading from Dec 7 - ETCFO.com
-- [5/mixed] Finance: SEBI’s New CAS Rules: New Trading Timings, F&O Settlement Changes and What Traders Should Know From 7 December - Kotak Neo
-- [5/mixed] Finance: SEBI CAS 2.0 From Dec 7: New F&O Timings, 3:30 PM Expiry Cut-Off and Settlement Rules - NiftyTrader
-- [5/mixed] Finance: SEBI’s new CAS timings come into effect from Monday; Here’s what traders should know - Moneycontrol.com
-- [5/mixed] Finance: SEBI’s new closing auction starts December 7: What it means for mutual fund investors - Upstox
-- [5/mixed] Finance: SEBI shares details of revised market framework: CAS, F&O trading hours, expiry-day settlement; check start date - Livemint
-- [5/mixed] Finance: New SEBI F&O Trading Rules From Dec 7: CAS Cut To 10 Minutes, Derivatives Settlement Method Revised - Free Press Journal
-- [5/mixed] banking,auto,realty: Indian Stock Market: RBI’s 50 bps Rate Hike to 6% Changes Market Outlook; Banking, Auto and Realty Stocks in Focus - theopenpress.in
-- [5/positive] Oil & Gas: Brent Crude Oil Price Jumps After Attack on Iran’s South Pars Field - EnergyNow.com
-- [5/positive] Oil & Gas: Iran's Revolutionary Guards say they hit 5 tankers in Strait of Hormuz - DW.com
-- [5/positive] Oil & Gas: Oil prices rise more than 4% as renewed West Asia conflict risks prolonged Strait of Hormuz closure - DD News
-- [4/positive] Indices: Sensex Rises 430 Points, Nifty Ends at 25,699 - HDFC Sky
-- [4/positive] Defence: Sensex Today Ends 430 Points Higher | Nifty Above 25,650 | Paras Defence and Space Technologies Up 7% - Equitymaster
-- [4/positive] Rates: Taking Stock: Market welcomes RBI's 50 bps rate hike; Nifty rises to 25,700, Sensex jumps 430 pts - Moneycontrol.com
-- [4/positive] Rates: Markets Stage Sharp Recovery After RBI’s 50 Bps Hike; Sensex, Nifty End Higher - TradingView
-- [4/negative] Finance: EMIs to Rise Further? RBI Repo Rate at 6% May Not Be the Peak, Expert Sees Another 25 bps Hike - NiftyTrader
-- [4/negative] Finance: RBI Monetary Policy Review December 2026 - Drishti IAS
-- [4/negative] Finance: RBI Monetary Policy December 2026: Repo Rate Raised to 6% and Key Regulatory Measures - TaxGuru
-- [4/negative] Finance: RBI Repo Rate Hike: 6 Sectors Likely to Be Hit - HDFC Sky
-- [4/negative] Finance: RBI raises repo rate by 50 bps to 6%; retains calibrated tightening stance - SCC Online
-- [4/negative] Finance: RBI'S AGGRESSIVE RATE HIKE SIGNALS INFLATION CONCERNS | The Business Guardian - newspaper - Magzter
-- [4/positive] Finance: Indian stocks rise, bonds fall as RBI intensifies inflation fight with jumbo hike - Reuters
-- [4/negative] Finance: RBI raises repo rate to 6%, liberalises foreign investment to deepen India’s debt market - ET Government
-- [4/mixed] Finance: 'Aggressive' But Growth-Backed: Industry Reacts To RBI's 50 Bps Repo Rate Hike - TradingView
-- [4/positive] FIBE: Fibe IPO: SEBI Nod for Fresh Issue of ₹750 Crore; Know Issue Size, Financials, Objectives and Other Details - Kotak Neo
-- [4/negative] Regulation: SEBI launches criminal proceedings against Avadhut Sathe Trading Academy, founder - ETLegalWorld.com
-- [4/positive] IREDA: IREDA Board Approves Up to ₹2,994 Crore QIP With 3.76% Dilution Cap: What It Means for PSU Shares - Kotak Neo
-- [4/mixed] Finance: RBI's 50 Bps Repo Rate Hike to 6% May Raise Home Loan EMIs Faster Than Fixed Deposit Interest Rates - Kotak Neo
-- [4/negative] Technology: Oracle's Five-Year CDS Widens to a Record High of 384.87 bps as 2031 Bond Yield Hits 8.47% on OpenAI Concerns - Kotak Neo
-- [4/negative] Finance: Alexander Stamps and Coin Limited (BSE:511463) Posts Q2 FY27 Results as Auditors Issue a Disclaimer of Conclusion - Kalkine India
-- [4/positive] Currency: Outsized RBI rate hike helps Indian rupee hold ground in face of firmer dollar - Reuters
-- [4/negative] Real Estate: ‘Naive policy’: Investor exodus strips 82,000 rentals from market following tax reforms - Real Estate
-- [4/mixed] Budget: Budget 2027 Will Focus On Growth And Reforms, Says Sitharaman. But Inflation Is Still On Her Mind - NDTV Profit
-- [4/positive] Tax: LTCG, STT tax relief on 2027 Budget radar; govt examining industry suggestions, says FM Sitharaman - The Economic Times
-- [4/positive] Tax: Finance Minister Weighs LTCG and STT Changes for Union Budget 2027 - Asianet Newsable
-- [4/negative] Apparel: Indian apparel could face higher US duties than 52 rival economies even with a trade deal - Apparel Views
+- [5/positive] rates: Taking Stock: Market welcomes RBI's 50 bps rate hike; Nifty rises to 25,700, Sensex jumps 430 pts - Moneycontrol.com
+- [5/positive] rates: Markets Stage Sharp Recovery After RBI’s 50 Bps Hike; Sensex, Nifty End Higher - TradingView
+- [4/positive] indices: Sensex Rises 430 Points, Nifty Ends at 25,699 - HDFC Sky
+- [4/positive] indices: Closing Bell, 4 December 2026: Sensex and Nifty Snap Losing Streak; Close on a High - Kotak Neo
+- [4/negative] indices: Sensex, Nifty fall nearly 2 percent amid US–Iran war - DD News
+- [4/positive] defence: Sensex Today Ends 430 Points Higher | Nifty Above 25,650 | Paras Defence and Space Technologies Up 7% - Equitymaster
+- [4/positive] rates: Sensex, Nifty end in green as RBI rate hike lifts financials: 5 factors that drove D-Street - CNBC TV18
+- [4/mixed] flows: FII DII Data: FIIs Net Sell ₹1,552 Crore in Two Days; 6-Week Buying Streak Holds - NiftyTrader
+- [3/mixed] indices: Sensex, Nifty end volatile week with marginal gains - Awaz The Voice
+- [3/positive] indices: Stock market weekly recap: Sensex, Nifty post modest gains as profit-booking caps rally - The Times of India
+- [3/negative] indices: Sensex, Nifty post notable losses over global tensions - DD News
+- [3/positive] flows: Weekly FII-DII data (30 Nov-4 Dec): FIIs buy for 6th week as DIIs buy - scanx.trade
