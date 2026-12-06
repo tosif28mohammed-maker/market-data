@@ -1,44 +1,44 @@
 # छँटी हुई खबरें — 2026-12-06 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
 
-कुल headlines 1081, छँटी 543, काम की (ताकत ≥3, fact, एक कहानी एक बार) 159, अफ़वाह/राय/clickbait 105
+कुल headlines 1081, छँटी 530, काम की (ताकत ≥3, fact, एक कहानी एक बार) 232, अफ़वाह/राय/clickbait 82
 
-- [5/negative] rates: RBI's 50 Bps Repo Rate Hike to 6% May Raise Home Loan EMIs Faster Than Fixed Deposit Interest Rates - Kotak Neo
-- [5/positive] Overall: लगातार तीसरे दिन तेजी के साथ हरे निशान में बंद हुआ शेयर बाजार, सेंसेक्स 633 अंक उछला - DD News
-- [5/negative] Overall: वैश्विक तनाव के बीच शेयर बाजार में गिरावट, सेंसेक्स 2,500 अंक टूटा - DD News
-- [5/positive] PARAS: Paras Defence shares rise 14.45% after Airbus UAS agreement - Multibagg AI
-- [5/positive] PARAS: Paras Defence Rallies Over 7% on Airbus Drone Deal After 98% Annual Gain: Can Defence Tenders Justify 111x Earnings? - Dalal Street Investment Journal
+- [5/negative] Finance: RBI hikes repo rate by 50 basis points to 6% to tame inflation,raises GDP growth forecast 7.5 % in FY 27 - Asia Insurance Post
+- [5/negative] Finance: RBI announces jumbo 50-bps rate hike amid inflationary pressures, robust GDP growth - The Shillong Times
+- [5/negative] Finance: India surprises with 50-bp rate hike as inflation risks 'more entrenched' - TradingView
+- [5/negative] Finance: RBI hikes repo rate, revises GDP forecast: What it means for growth, inflation - Forbes India
+- [5/mixed] Finance: SEBI's revised closing-auction rules to reshape F&O trading from Dec 7 - ETCFO.com
+- [5/mixed] Finance: SEBI’s New CAS Rules: New Trading Timings, F&O Settlement Changes and What Traders Should Know From 7 December - Kotak Neo
+- [5/mixed] Finance: SEBI CAS 2.0 From Dec 7: New F&O Timings, 3:30 PM Expiry Cut-Off and Settlement Rules - NiftyTrader
+- [5/mixed] Finance: SEBI’s new CAS timings come into effect from Monday; Here’s what traders should know - Moneycontrol.com
+- [5/mixed] Finance: SEBI’s new closing auction starts December 7: What it means for mutual fund investors - Upstox
+- [5/mixed] Finance: SEBI shares details of revised market framework: CAS, F&O trading hours, expiry-day settlement; check start date - Livemint
+- [5/mixed] Finance: New SEBI F&O Trading Rules From Dec 7: CAS Cut To 10 Minutes, Derivatives Settlement Method Revised - Free Press Journal
+- [5/mixed] banking,auto,realty: Indian Stock Market: RBI’s 50 bps Rate Hike to 6% Changes Market Outlook; Banking, Auto and Realty Stocks in Focus - theopenpress.in
+- [5/positive] Oil & Gas: Brent Crude Oil Price Jumps After Attack on Iran’s South Pars Field - EnergyNow.com
+- [5/positive] Oil & Gas: Iran's Revolutionary Guards say they hit 5 tankers in Strait of Hormuz - DW.com
+- [5/positive] Oil & Gas: Oil prices rise more than 4% as renewed West Asia conflict risks prolonged Strait of Hormuz closure - DD News
 - [4/positive] Indices: Sensex Rises 430 Points, Nifty Ends at 25,699 - HDFC Sky
 - [4/positive] Defence: Sensex Today Ends 430 Points Higher | Nifty Above 25,650 | Paras Defence and Space Technologies Up 7% - Equitymaster
-- [4/positive] Rates/Financials: Taking Stock: Market welcomes RBI's 50 bps rate hike; Nifty rises to 25,700, Sensex jumps 430 pts - Moneycontrol.com
-- [4/positive] Rates/Financials: Markets Stage Sharp Recovery After RBI’s 50 Bps Hike; Sensex, Nifty End Higher - TradingView
-- [4/negative] rates: RBI Monetary Policy December 2026: Repo Rate Raised to 6% and Key Regulatory Measures - TaxGuru
-- [4/negative] rates: RBI hikes repo rate by 50 bps to 6%: What it means for your loans, EMIs and savings | Explained - The Hindu
-- [4/positive] equities: Indian stocks rise, bonds fall as RBI intensifies inflation fight with jumbo hike - Reuters
-- [4/mixed] rates: RBI raises repo rate to 6%, liberalises foreign investment to deepen India’s debt market - ET Government
-- [4/negative] rates: RBI Raises Repo Rate to 6% as Inflation Broadens Despite Strong Growth - The Policy Edge
-- [4/negative] rates: India’s central bank raises rates by 50 basis points as inflation broadens - The Real Economy Blog
-- [4/negative] Macro: India surprises with 50-bp rate hike as inflation risks 'more entrenched' - TradingView
-- [4/mixed] derivatives: SEBI’s revised closing-auction rules to reshape F&O trading from Dec 7 - DT Next
-- [4/mixed] manufacturing: Alexander Stamps and Coin Limited (BSE:511463) Posts Q2 FY27 Results as Auditors Issue a Disclaimer of Conclusion - Kalkine India
-- [4/positive] rates: Outsized RBI rate hike helps Indian rupee hold ground in face of firmer dollar - Reuters
-- [4/positive] Equity: LTCG, STT tax relief on 2027 Budget radar; govt examining industry suggestions, says FM Sitharaman - The Economic Times
-- [4/positive] Rates,IT,Banking: रेपो रेट 0.50% बढ़ने से शेयर बाजार चढ़ा: सेंसेक्स 430 अंक चढ़कर 83,797 पर बंद, निफ्टी 50 अंक ऊपर; IT-बैंकिंग श... - Dainik Bhaskar
-- [4/positive] Banking: 3 दिनों की गिरावट के बाद बाज़ार ने मारी पलटी, बैंकिंग शेयरों में तेज़ी के बीच 430 अंक उछला सेंसेक्स - Inshorts
-- [4/positive] Commodities (Copper): Copper hits record $14,533/tonne as mine supply falls 1.1% in H1 - scanx.trade
-- [4/negative] Metals: Gold Falls ₹3,500, Silver Crashes Nearly ₹9,500 as RBI Rate Hike and Strong Dollar Hit Bullion - https://ascendants.in/
-- [4/positive] BEL,L&T,HAL: CLSA Picks BEL, L&T And HAL As Top Defence Stocks - TradingView
-- [4/positive] Banking: Bank stocks steer market gains after RBI hikes repo rate by 50 bps - Business Standard
-- [4/positive] SAIL: SAIL Q1FY27 EBITDA surges 50% to ₹4,356 cr on better realizations - scanx.trade
-- [4/negative] SAIL: Steel Authority of India Ltd. Faces Bearish Momentum Amid Technical Downgrade - MarketsMojo
-- [4/negative] MCL: Metal Coatings (India) Ltd is Rated Strong Sell - MarketsMojo
-- [4/positive] AUROPHARMA: Aurobindo Pharma's Auroactive Pharma Facility Receives USFDA EIR After 2 Observations - Medical Dialogues
-- [4/positive] DRREDDY: Dr. Reddy's gets US FDA nod for first direct-to-market biosimilars - scanx.trade
-- [4/negative] Nutraceutical: ​Maharashtra FDA Raids 242 Establishments, Seizes ₹108 Crore Nutraceutical Stock - The 420.in
-- [4/negative] Pharma: Over-priced medicines: Maharashtra FDA orders pharmacy to stop drug purchase and sale - ETPharma
-- [4/positive] DRREDDY: Dr. Reddy's FDA Approval Denosumab Biosimilars SYBDENSI FIDONCY - Kalkine India
-- [4/negative] BOI: Bank of India Raises RBLR to 8.85% With Immediate Effect After RBI Repo Rate Hike - EquityBulls
-- [4/positive] MAHINDRA: Mahindra XUV 7XO Crosses 1 Lakh Sales in 11 Months - autoX
-- [4/none] Infrastructure: ADB approves $525 mn loans for rural roads, higher education projects in Karnataka - ET Infra
-- [4/positive] SEIT: Sustainable Energy Infra Trust accepts Rs 2,190 crore solar offer - Multibagg AI
-- [4/positive] IREDA: IREDA board approves ₹2,994 crore fund raise via QIP; Shares trade 2.1% higher - Upstox
-- [4/positive] ZETWERK: Zetwerk to acquire OGO India to strengthen presence across the battery value chain - ET EnergyWorld
+- [4/positive] Rates: Taking Stock: Market welcomes RBI's 50 bps rate hike; Nifty rises to 25,700, Sensex jumps 430 pts - Moneycontrol.com
+- [4/positive] Rates: Markets Stage Sharp Recovery After RBI’s 50 Bps Hike; Sensex, Nifty End Higher - TradingView
+- [4/negative] Finance: EMIs to Rise Further? RBI Repo Rate at 6% May Not Be the Peak, Expert Sees Another 25 bps Hike - NiftyTrader
+- [4/negative] Finance: RBI Monetary Policy Review December 2026 - Drishti IAS
+- [4/negative] Finance: RBI Monetary Policy December 2026: Repo Rate Raised to 6% and Key Regulatory Measures - TaxGuru
+- [4/negative] Finance: RBI Repo Rate Hike: 6 Sectors Likely to Be Hit - HDFC Sky
+- [4/negative] Finance: RBI raises repo rate by 50 bps to 6%; retains calibrated tightening stance - SCC Online
+- [4/negative] Finance: RBI'S AGGRESSIVE RATE HIKE SIGNALS INFLATION CONCERNS | The Business Guardian - newspaper - Magzter
+- [4/positive] Finance: Indian stocks rise, bonds fall as RBI intensifies inflation fight with jumbo hike - Reuters
+- [4/negative] Finance: RBI raises repo rate to 6%, liberalises foreign investment to deepen India’s debt market - ET Government
+- [4/mixed] Finance: 'Aggressive' But Growth-Backed: Industry Reacts To RBI's 50 Bps Repo Rate Hike - TradingView
+- [4/positive] FIBE: Fibe IPO: SEBI Nod for Fresh Issue of ₹750 Crore; Know Issue Size, Financials, Objectives and Other Details - Kotak Neo
+- [4/negative] Regulation: SEBI launches criminal proceedings against Avadhut Sathe Trading Academy, founder - ETLegalWorld.com
+- [4/positive] IREDA: IREDA Board Approves Up to ₹2,994 Crore QIP With 3.76% Dilution Cap: What It Means for PSU Shares - Kotak Neo
+- [4/mixed] Finance: RBI's 50 Bps Repo Rate Hike to 6% May Raise Home Loan EMIs Faster Than Fixed Deposit Interest Rates - Kotak Neo
+- [4/negative] Technology: Oracle's Five-Year CDS Widens to a Record High of 384.87 bps as 2031 Bond Yield Hits 8.47% on OpenAI Concerns - Kotak Neo
+- [4/negative] Finance: Alexander Stamps and Coin Limited (BSE:511463) Posts Q2 FY27 Results as Auditors Issue a Disclaimer of Conclusion - Kalkine India
+- [4/positive] Currency: Outsized RBI rate hike helps Indian rupee hold ground in face of firmer dollar - Reuters
+- [4/negative] Real Estate: ‘Naive policy’: Investor exodus strips 82,000 rentals from market following tax reforms - Real Estate
+- [4/mixed] Budget: Budget 2027 Will Focus On Growth And Reforms, Says Sitharaman. But Inflation Is Still On Her Mind - NDTV Profit
+- [4/positive] Tax: LTCG, STT tax relief on 2027 Budget radar; govt examining industry suggestions, says FM Sitharaman - The Economic Times
+- [4/positive] Tax: Finance Minister Weighs LTCG and STT Changes for Union Budget 2027 - Asianet Newsable
+- [4/negative] Apparel: Indian apparel could face higher US duties than 52 rival economies even with a trade deal - Apparel Views
