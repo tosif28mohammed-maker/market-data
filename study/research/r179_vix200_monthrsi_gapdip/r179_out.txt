@@ -1,0 +1,27 @@
+## A VIX vs 200DMA: P(20d maxDD<=-7%), P(<=-10%), mean f20
+  2008-12 VIXbelow200=False n306 P7=19.0% P10=5.2% f20=+2.65
+  2008-12 VIXbelow200=True n671 P7=16.7% P10=5.8% f20=+1.37
+  2013-20 VIXbelow200=False n791 P7=9.1% P10=3.9% f20=+1.31
+  2013-20 VIXbelow200=True n1168 P7=5.1% P10=1.7% f20=+0.82
+  2021-26 VIXbelow200=False n497 P7=11.7% P10=1.8% f20=+1.13
+  2021-26 VIXbelow200=True n945 P7=0.8% P10=0.2% f20=+0.74
+  ALL below=False n1594 P7=11.8% P10=3.5%
+  ALL below=True n2784 P7=6.4% P10=2.2%
+  crash-start days (dd<=-10) with VIX<200DMA: 52.1% of 117 (base 63.6%)
+  today VIX 15.31 200DMA 15.47
+
+## B Nifty monthly RSI14 (data since 2007-09, RSI from 2008-11)
+  RSI<40 n1 f1 +14.68 f3 +19.82 (100% up) f6 +30.82 months: ['2020-03']
+  40-60 n75 f1 +1.64 f3 +5.04 (73% up) f6 +8.62 months: 
+  >=60 n142 f1 +0.83 f3 +2.50 (60% up) f6 +5.87 months: 
+  latest monthly RSI 57.6
+
+## C gap-down<=-0.6% buy at open; exit close day k
+  k=1 FIRST-after-rally n13 mean-0.17 win46% | other gapdowns n279 +0.06 win52% | any day -0.10
+     by era first: {'2008-12': (3, np.float64(-0.55)), '2013-20': (3, np.float64(-0.04)), '2021-26': (7, np.float64(-0.06))}
+  k=5 FIRST-after-rally n13 mean+0.13 win62% | other gapdowns n279 +0.22 win56% | any day +0.08
+     by era first: {'2008-12': (3, np.float64(1.39)), '2013-20': (3, np.float64(-0.16)), '2021-26': (7, np.float64(-0.29))}
+  k=10 FIRST-after-rally n13 mean+1.30 win69% | other gapdowns n279 +0.38 win60% | any day +0.30
+     by era first: {'2008-12': (3, np.float64(3.03)), '2013-20': (3, np.float64(0.96)), '2021-26': (7, np.float64(0.7))}
+  events: ['2011-04-11', '2012-01-30', '2012-09-20', '2013-09-23', '2014-03-14', '2016-06-13', '2021-08-20', '2021-09-20', '2022-11-03', '2023-07-21', '2023-09-20', '2025-04-01', '2025-05-07']
+  robustness r15>=3 k5 n20 -0.09 win55%

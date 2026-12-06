@@ -1,5 +1,5 @@
 # Source study — todo (कुछ भी भूलना नहीं)
-Updated: 2026-12-05 21:40
+Updated: 2026-12-06 21:40
 
 ## Robot (GitHub) — दिया हुआ
 - [x] 22 Nov 22:15 Tosif: **पहले किताबें, YouTube बाद में.** gemini_reader अब: Tosif links → books (हर run 8 हिस्से तक) → YouTube queue सिर्फ़ सारी किताबें ख़त्म होने के बाद. World scan reader के बाद.
@@ -358,3 +358,9 @@ Updated: 2026-12-05 21:40
 - [ ] AI-0E92B9 weekly box breakout (r176 analysis): forward watch — har Shanivaar naye weekly close breakouts (8w box<=15%, risk<8%) list karke 2R/stop-mid dekhna; survivorship-free (F&O 2011-26 list) par dohraana
 - [ ] AI-C4CDB1 GSR>=100 forward: GSR 82.8 (4 Dec 2026) — 100 paar ho to silver-vs-gold 63/126/252 din
 - [ ] test_queue intraday (AI-79FF3B/8AE956/8F350D/E9EC60/FCC247/1F95F0/CA1D9C/BEE5B9) — m5 data 6+ mahine hone par
+
+## 6 Dec 21:11 run
+- [x] r179 (VIX200 analysis; monthly RSI<40, gap-dip, RSI60-65 बेकार). test_queue 560 waiting — har run ~20 judge
+- [ ] VIX200 aage: daily_strategy me risk flag ke roop me (VIX>200DMA = position chhota?) — position-size sim test karna
+- [ ] test_queue: Nifty futures discount (25-30 pt) -> bearish — nse_hist fo/ se test
+- [ ] test_queue: Monthly 20EMA two-step exit (close<20EMA + low break) vs simple close exit — u500 monthly sim

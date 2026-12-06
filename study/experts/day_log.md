@@ -422,3 +422,8 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - Robot: collector 78 sources, 0 fail (102 new/72 kept); YouTube transcript GitHub se RequestBlocked (laptop robot de raha). Reader: 30 transcripts + 8 book hisse, 172 rules (Gemini videos 0 — quota), transcripts_left 1346, books_left 48.
 - test_queue 36 judge: 4 test, 10 blocked (fundamentals/PCR/LBMA), 6 backtest-method (sim me pehle se), 16 known/generic.
 - Test r176: (A) AI-6938B1 stairstep +0.88%/trade, win 21% (placebo +0.50) → **बेकार**; (B) AI-0E92B9 weekly box breakout stop-mid 2R: target 42%, +1.56 vs random +1.10, har daur aage → **अभी analysis में**; (C) AI-C4CDB1 GSR≥100: 2 daur, dono silver +43% 6m → analysis (GSR 82.8); r176c AI-8C5362 silver Sep-Oct seasonal −0.25 → **बेकार**.
+
+## 6 Dec 21:11 run
+- Robot: collector 78 sources, 0 fail (101 new/80 kept); YouTube transcripts GitHub se RequestBlocked (14) — laptop robot de raha. Aaj pehle wale session ne r177/r178 kiye.
+- test_queue 20 judge: 4 test, 8 blocked (PCR/participant F&O/block deal/capacity), 8 exchange-info/ek-share level → done. 560 waiting.
+- Test r179: A VIX<200DMA crash risk kam (2021-26 0.8% vs 11.7%) → **अभी analysis में**; B monthly RSI<40 (n1) बेकार; C rally ke baad pehla gap-down buy बेकार; D monthly RSI 60-65 breakout बेकार.
