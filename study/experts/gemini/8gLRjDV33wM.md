@@ -1,0 +1,13 @@
+# Multibagger Penny Stock कैसे चुने ⚫ How to Find Multibagger Penny Stock ⚫ Stock Market For Beginners
+स्रोत: transcript: STOCK MARKET CLASSES · https://www.youtube.com/watch?v=8gLRjDV33wM · Gemini ने पढ़ा 2026-12-06 17:20 UTC
+
+## Point-by-point
+- Retail investors aksar galat penny stocks chunte hain: wo aise shares khareedte hain jo pehle ₹400-800 ke the aur crash hokar ₹1-2 par aa chuke hain, is umeed me ki wo wapas ₹800 jayenge ('Plane Crash Pattern'). Aise crashed stocks me recovery ki umeed lagbhag zero hoti hai.
+- Multibagger banne wale penny stocks ka chart pattern 'Take-off Plane' jaisa hota hai: wo upar se crash hokar nahi aate, balki ek flat/consolidation base banate hain (jaise Rakesh Jhunjhunwala ka Titan 2002-2003 me ₹3 par tha bina kisi pichhle crash ke, Trident ₹3 par flat base me tha, Bajaj Finance 2002-2008 tak ₹4 par saalon flat raha).
+- Penny stock multibagger banne me lamba waqt (5 se 15-18 saal) lag sakta hai. Example: Titan ko 18 saal (2002-2020) hold kiya gaya, Bajaj Finance 8 saal tak move nahi kiya.
+- Penny stocks me allocation niyam: Sirf 'raddi' ka paisa (disposable pocket change jiske doobne par koi asar na pade) hi penny stocks me lagana chahiye; core portfolio ko bechkar ya badi capital penny stocks me lagana tabahi ka raasta hai.
+
+## Niyam
+- [new/yes] Penny stock selection filter: Aise penny stocks (<₹10-20) bilkul mat chuno jo apne historical high se 90-99% crash hokar aaye hon (e.g., ₹800 se girkar ₹1-2); sirf wahi penny stock chuno jinka multi-year chart flat consolidation/takeoff base me ho aur pehle koi massive structural crash na hua ho | entry: Penny stock me tab entry lein jab price multi-year horizontal base me sustain kar raha ho aur historical crash pattern na ho | exit: Agar base todkar breakdown kare ya business model khatam ho jaye | stop: Capital loss capacity ke hisaab se (ya base breakdown par)
+- [new/no] Penny stock capital allocation limit: Penny stocks me sirf disposable/scrap money ('raddi ka paisa') allocate karein; core portfolio ka capital bechkar ya significant percentage penny stocks me allocate karna strictly prohibited hai | entry: Sirf utna paisa deploy karein jiske 100% zero ho jane par financial health par koi farq na pade | exit: N/A | stop: N/A
+- [new/no] Multibagger holding horizon logic: Penny stocks ko multibagger banne me multi-year runway (5 se 15-18 saal) lagta hai; short-term (din/mahine) me exit karne wale kabhi compounding ka fayda nahi utha sakte (e.g., Rakesh Jhunjhunwala held Titan from 2002-2003 at ₹3 for 18+ years; Bajaj Finance stayed flat at ₹4 for 8 years before breakout) | entry: Long-term base consolidation level par | exit: Hold indefinitely jab tak business grow karta rahe | stop: N/A

@@ -1,0 +1,26 @@
+# Vijay Kedia & Kunal Analysis on Smallcaps, Capex, Renewable Energy & FOMO Traps
+स्रोत: transcript: ET Now · https://www.youtube.com/watch?v=3e2DhHY52Xo · Gemini ने पढ़ा 2026-12-06 17:20 UTC
+
+## Point-by-point
+- Vijay Kedia highlights that economy, company performance, and investing are three distinct chapters; index movements are driven by a few large-caps, while high alpha lies in mid and small-cap stocks.
+- Avoid commodity stocks during temporary cyclical turnarounds; use liquidity in commodity rallies to exit and rotate into emerging themes (AI applications, digital) and mid/small caps.
+- FOMO crowd typically rushes into underperforming stocks hoping for catch-up rallies, whereas actual market recovery is driven by leading stocks that move 20-30% first.
+- Defense sector theme: Stocks down 30% to 60% from 2024 highs present value opportunities (priced at 2022-23 levels), though a 3-month consolidation phase is expected before trend resumption.
+- Railway PSUs (e.g., IRCTC, IRFC, RVNL) corrected 60% to 70% from top levels, making them high-beta candidates for capital rotation once market liquidity returns.
+- Vertical Growth vs Horizontal Growth: Investors create wealth when companies grow vertically (top-line multiplication via capacity expansion), whereas horizontal expansion mostly benefits management perks.
+- Capex Funding Filter: Avoid companies undertaking heavy capex entirely through debt (e.g. 100% borrowed funds); capex must be significantly supported by internal accruals to prevent financial distress during delays.
+- Demand Absorption Filter: Invest in capex expansion only if industry demand exceeds supply capacity, ensuring the market absorbs expanded capacity completely.
+- Renewable Energy Selection Filter: Prefer fully integrated solar/renewable companies (manufacturing modules, cells, and wafers with backward integration to eliminate China dependence) over simple power generators; select candidates after 40-60% price corrections.
+- BESS (Battery Energy Storage System) Filter: Avoid treating BESS as a high-moat technology unless the company possesses proprietary tech that competitors cannot easily copy.
+- Capital Discipline: Never rely on stock market trading/investing income for daily living expenses or fixed family financial targets; deploy only surplus income derived from business or employment.
+- Beginner Entry Pathway: Beginners should avoid direct stock investing for the first 4-5 years and participate only via mutual funds while building market experience.
+
+## Niyam
+- [new/yes] Avoid buying underperforming lagger stocks during initial market rebounds; enter sector leaders that lead the rally up 20-30% first rather than chasing hope-based underperformers. | entry: Buy identified sector leadership stocks making initial strong moves after market bottoms. | exit: number nahi diya | stop: number nahi diya
+- [new/yes] Consider buying defense basket stocks when price is corrected 30% to 60% from peak levels (trading near 2022-23 price levels) and allow up to 3 months of consolidation before expecting major breakout. | entry: Build basket when stock price is 30% to 60% down from 52-week high after ~3 months of sideways consolidation. | exit: number nahi diya | stop: number nahi diya
+- [new/yes] Look for high-beta Railway PSU stocks (e.g. IRFC, RVNL, IRCTC) when price drops 60% to 70% from 52-week peak as high-conviction value reversal targets. | entry: Accumulate upon 60% to 70% drawdown from all-time highs when broad market liquidity turns positive. | exit: number nahi diya | stop: number nahi diya
+- [twist/yes] Capex Internal Accrual Twist: Avoid manufacturing companies funding major expansion (e.g. Rs 5000 Cr capex) entirely via 100% debt borrowing; prioritize companies using internal accruals for capex. | entry: Screen for top-line expansion capex announced with substantial internal accrual backing. | exit: number nahi diya | stop: number nahi diya
+- [new/yes] In renewable energy sector, prefer integrated manufacturing companies (making modules, cells, and wafers with backward integration) over pure power generator utilities, entering after 40% to 60% price drop from top. | entry: Buy backward-integrated renewable manufacturers when price corrects 40% to 60% from high and valuation reaches single-digit PE. | exit: number nahi diya | stop: number nahi diya
+- [new/no] Exit commodity stocks during cyclical price bounces and reallocate proceeds into high-growth mid/small caps or digital AI-adopting businesses. | entry: Sell commodity stocks on cyclical liquidity rallies. | exit: Switch capital to mid/small cap growth names. | stop: number nahi diya
+- [new/no] Logical: Do not invest primary family living capital or short-term emergency funds into equity markets; deploy only non-dependent surplus capital. | entry: Deploy capital only if source is independent of household daily expenses. | exit: number nahi diya | stop: number nahi diya
+- [new/no] Logical: New retail investors should avoid direct stock selection for the first 4-5 years and invest exclusively through mutual funds while learning market dynamics. | entry: Allocate capital to equity mutual funds for first 4-5 years. | exit: number nahi diya | stop: number nahi diya
