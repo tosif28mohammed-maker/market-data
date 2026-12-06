@@ -1,0 +1,62 @@
+Data A: trades 37003 TOP5 3599 big share in TOP5 17.9 % ; fo share 6.6
+
+## TOP5 p1 split by n500
+   n500 False n 2955 mean+0.993 win40.3% W+4.55 L-1.41 | H1 1.011 H2 0.977
+   n500 True n  644 mean+0.186 win32.5% W+4.12 L-1.70 | H1 0.297 H2 0.043
+   perm BIG-SMALL (np.float64(-0.807), 0.0)
+
+## TOP5 p1 split by fo
+   fo False n 3363 mean+0.898 win39.2% W+4.54 L-1.45 | H1 0.911 H2 0.885
+   fo True n  236 mean+0.151 win35.6% W+3.71 L-1.82 | H1 0.373 H2 -0.237
+   perm BIG-SMALL (np.float64(-0.747), 0.0038)
+## ALL trades p1 by n500
+   False n27973 mean+0.757 win50.9% W+3.12 L-1.69 | H1 0.954 H2 0.517
+   True n 9030 mean+0.217 win45.8% W+2.51 L-1.73 | H1 0.376 H2 -0.009
+   perm (np.float64(-0.541), 0.0)
+
+## TOP5 p2 split by n500
+   n500 False n 2955 mean+0.370 win43.6% W+2.57 L-1.34 | H1 0.275 H2 0.459
+   n500 True n  644 mean+0.242 win46.4% W+2.12 L-1.39 | H1 0.351 H2 0.1
+   perm BIG-SMALL (np.float64(-0.128), 0.2854)
+
+## TOP5 p2 split by fo
+   fo False n 3363 mean+0.375 win44.2% W+2.53 L-1.33 | H1 0.302 H2 0.445
+   fo True n  236 mean-0.055 win43.2% W+1.89 L-1.53 | H1 0.161 H2 -0.43
+   perm BIG-SMALL (np.float64(-0.429), 0.017)
+## ALL trades p2 by n500
+   False n27973 mean+0.003 win43.3% W+1.82 L-1.39 | H1 0.055 H2 -0.06
+   True n 9030 mean-0.154 win41.4% W+1.50 L-1.32 | H1 -0.088 H2 -0.248
+   perm (np.float64(-0.157), 0.0)
+
+## Scenarios TOP5 p2: BIG vs SMALL
+  Ngap<=-0.3      BIG n   96 mean+0.281 win42.7% W+1.93 L-0.95  || SMALL n  458 mean+0.377 win43.0% W+2.77 L-1.43
+  Ngap flat       BIG n  387 mean+0.063 win45.2% W+1.99 L-1.53  || SMALL n 1843 mean+0.395 win44.5% W+2.52 L-1.31
+  Ngap>=0.3       BIG n  161 mean+0.650 win51.6% W+2.50 L-1.32  || SMALL n  654 mean+0.293 win41.6% W+2.60 L-1.35
+  N>200           BIG n  444 mean+0.248 win45.5% W+2.15 L-1.34  || SMALL n 1919 mean+0.394 win44.7% W+2.44 L-1.26
+  N<200           BIG n  200 mean+0.229 win48.5% W+2.07 L-1.50  || SMALL n 1036 mean+0.324 win41.6% W+2.85 L-1.47
+  breadth few     BIG n  435 mean+0.084 win44.4% W+2.07 L-1.50  || SMALL n 2109 mean+0.429 win44.4% W+2.58 L-1.29
+  breadth mid     BIG n  178 mean+0.698 win51.7% W+2.33 L-1.05  || SMALL n  732 mean+0.281 win42.8% W+2.53 L-1.40
+  breadth many    BIG n   31 mean-0.159 win45.2% W+1.48 L-1.51  || SMALL n  114 mean-0.153 win35.1% W+2.67 L-1.68
+  gap 2-5         BIG n  240 mean+0.136 win40.0% W+1.98 L-1.10  || SMALL n 1467 mean+0.341 win38.6% W+2.43 L-0.97
+  gap 5-10        BIG n  337 mean+0.394 win53.1% W+2.20 L-1.66  || SMALL n 1236 mean+0.396 win49.6% W+2.63 L-1.80
+  gap 10+         BIG n   67 mean-0.141 win35.8% W+2.08 L-1.38  || SMALL n  252 mean+0.405 win43.7% W+3.04 L-1.64
+  r20>10          BIG n  178 mean+0.249 win44.9% W+2.12 L-1.28  || SMALL n  962 mean+0.181 win37.0% W+2.79 L-1.35
+  r20<0           BIG n  260 mean+0.386 win47.7% W+2.21 L-1.27  || SMALL n 1182 mean+0.430 win45.5% W+2.58 L-1.37
+  peer OWN        BIG n  505 mean+0.142 win45.3% W+2.04 L-1.43  || SMALL n0
+  peer MIX/SECTOR BIG n  128 mean+0.607 win50.8% W+2.45 L-1.30  || SMALL n0
+
+## Replacement sim: per day take 5 largest gaps among SMALL only vs current TOP5
+  p1: TOP5 day-avg +0.845  SMALL5 day-avg +0.994  diff +0.149 (days 722, diff>0 34%) | H1 0.158 H2 0.141
+     sign-flip p 0.0
+     by year {2023: 0.18, 2024: 0.145, 2025: 0.142, 2026: 0.159}
+  p2: TOP5 day-avg +0.344  SMALL5 day-avg +0.368  diff +0.023 (days 722, diff>0 32%) | H1 0.015 H2 0.031
+     sign-flip p 0.315
+     by year {2023: -0.019, 2024: 0.004, 2025: 0.032, 2026: 0.042}
+
+## Data B journal (actual 5-min engine) 405
+   big False n  331 mean+0.443 win45.3% W+3.24 L-1.88 stop% 37.2 Rs 146291 | replay 0.639 live -0.099
+   big True n   74 mean+0.199 win37.8% W+3.32 L-1.70 stop% 51.4 Rs 14720 | replay -0.13 live 0.528
+   perm (np.float64(-0.244), 0.5754)
+   fo False n  390 mean+0.398 win43.8% W+3.28 L-1.85 stop% 39.5 Rs 155035 | replay 0.579 live -0.035
+   fo True n   15 mean+0.396 win46.7% W+2.56 L-1.49 stop% 46.7 Rs 5976 | replay -1.782 live 1.485
+   perm (np.float64(-0.002), 0.9976)

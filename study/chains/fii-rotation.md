@@ -12,3 +12,10 @@ Status of each link: [पक्का] = source/data seen, [एक source], [अ
 
 Sources: https://tapetide.com/insight/reports/fii-dii-flows/2026-11 , https://www.theweek.in/wire-updates/business/2026/11/15/fpis-pump-rs-84-290-cr-into-equities-in-first-fortnight-of-nov.html ,
 https://www.kotakneo.com/news/market-news/fiis-buy-it-and-telecom-stocks-as-financials-and-fmcg-see-outflows/ , https://www.multibagg.ai/market-pulse/articles/fpi-indian-equity-buying-november-cmwi79lp200op2rpblhzyy2c3
+
+## 6 Dec 2026 — Dec ठंडा पड़ा + passive (index fund) कड़ी
+- Dec MTD (1-3 Dec): NSE provisional FII +340 cr (1 Dec +604, 2 Dec +1,288, 3 Dec −1,096); NSDL FPI +2,587 cr. रिकॉर्ड Nov (+1.12 लाख cr, 19 सत्र लगातार ख़रीद तक 27 Nov) के बाद रफ़्तार लगभग रुकी. [compoundingai, एक source; NSE vs NSDL फ़र्क]
+- DII Dec MTD +2,910 (NSE); MF +2,966, banks −999, insurance −626 (NSDL type split).
+- कड़ी: index rejig → passive funds (Sensex ETF/index funds) effective दिन (18 Dec close) पर SHRIRAMFIN ख़रीद / TRENT बिक्री. r178 (Nifty50, n10/12): निकले शेयर बाद 20 दिन +4.4% excess (p0.13), जुड़े ~0. Live: Shriram ख़बर पर +4.2% फिर 5 दिन −9.7% vs Nifty (pop उलटा, पर 27 Nov financials/IT गिरावट भी मिली हुई).
+- UNVERIFIED: Sensex-tracking passive AUM (₹ cr) — कितना flow 18 Dec को? (data_gaps में जोड़ना).
+Sources: https://compoundingai.in/fii-dii-data/2026-12 ; https://www.kotakneo.com/news/market-news/bse-sensex-reshuffle-shriram-finance-replaces-trent-21-december/ ; study/research/r178_index_rejig
