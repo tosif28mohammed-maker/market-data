@@ -22,3 +22,9 @@ Sources: r042; https://www.kotakneo.com/news/market-news/closing-bell-20-novembe
 - UNVERIFIED कड़ी: tanker freight rate (Baltic dirty tanker index) → GESHIP कमाई; freight data नहीं (data_gaps).
 - 5d Brent अभी +7.0% (30 Nov) — r042 paints/forward का ≥+8% signal नहीं बना.
 Sources: https://www.businesstoday.in/markets/stocks/story/sensex-nifty-5-reasons-why-stock-market-is-falling-today-570690-2026-12-02 ; https://insights.dsij.in/dsijarticledetail/sensex-crashes-1166-points-nifty-50-falls-323-points-as-oil-prices-surge-60734
+
+## 7 Dec 2026 — r181: Brent 1-दिन ≥+3% झटका (161 घटनाएँ 2007-26, u1000 data 26 Nov तक)
+- असर उसी दिन (d0 = अगला NSE दिन) पक्का: OMC (BPCL/IOC/HPCL) −0.82% vs Nifty (71% दिन नीचे), upstream (ONGC/OIL) +0.73%, paints −0.43%, IndiGo −0.81%, tyres −0.29% — सब p<0.01, तीनों दौर में दिशा वही (OMC 2007-12 −1.46, 2013-19 −0.80, 2020-26 −0.43 — असर घटता जा रहा).
+- d0 के अंदर: OMC open→close −0.54% (2020-26 सिर्फ़ −0.13, लागत के बाद ~0) — intraday धार ख़त्म हो रही.
+- d0 close के बाद: 1/5/10 दिन कोई भरोसेमंद चाल नहीं (OMC 5d +0.72 p0.34). अगर Brent 5 दिन में पलटे (29% बार) तो OMC +1.6/5d, IndiGo +4.1/10d — पर पलटना पहले से नहीं दिखता (Brent का पिछला trend, झटके का आकार, Nifty 200DMA, Brent 200DMA से दूरी — सब 26-32%, बराबर).
+- नतीजा: input-cost कड़ी बाज़ार उसी दिन दाम में डाल देता है; ख़बर के अगले दिन OMC short / ONGC long का पीछा बेकार. Source: study/research/r181_brent_spike_day.
