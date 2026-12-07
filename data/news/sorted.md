@@ -1,16 +1,44 @@
-# छँटी हुई खबरें — 2026-12-06 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
+# छँटी हुई खबरें — 2026-12-07 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
 
-कुल headlines 1081, छँटी 30, काम की (ताकत ≥3, fact, एक कहानी एक बार) 12, अफ़वाह/राय/clickbait 5
+कुल headlines 1038, छँटी 598, काम की (ताकत ≥3, fact, एक कहानी एक बार) 226, अफ़वाह/राय/clickbait 118
 
-- [5/positive] rates: Taking Stock: Market welcomes RBI's 50 bps rate hike; Nifty rises to 25,700, Sensex jumps 430 pts - Moneycontrol.com
-- [5/positive] rates: Markets Stage Sharp Recovery After RBI’s 50 Bps Hike; Sensex, Nifty End Higher - TradingView
-- [4/positive] indices: Sensex Rises 430 Points, Nifty Ends at 25,699 - HDFC Sky
-- [4/positive] indices: Closing Bell, 4 December 2026: Sensex and Nifty Snap Losing Streak; Close on a High - Kotak Neo
-- [4/negative] indices: Sensex, Nifty fall nearly 2 percent amid US–Iran war - DD News
-- [4/positive] defence: Sensex Today Ends 430 Points Higher | Nifty Above 25,650 | Paras Defence and Space Technologies Up 7% - Equitymaster
-- [4/positive] rates: Sensex, Nifty end in green as RBI rate hike lifts financials: 5 factors that drove D-Street - CNBC TV18
-- [4/mixed] flows: FII DII Data: FIIs Net Sell ₹1,552 Crore in Two Days; 6-Week Buying Streak Holds - NiftyTrader
-- [3/mixed] indices: Sensex, Nifty end volatile week with marginal gains - Awaz The Voice
-- [3/positive] indices: Stock market weekly recap: Sensex, Nifty post modest gains as profit-booking caps rally - The Times of India
-- [3/negative] indices: Sensex, Nifty post notable losses over global tensions - DD News
-- [3/positive] flows: Weekly FII-DII data (30 Nov-4 Dec): FIIs buy for 6th week as DIIs buy - scanx.trade
+- [5/negative] BRK.B: Warren Buffett Dies at 96; Berkshire Hathaway Chairman Left a Mixed Aviation Record Including NetJets and FlightSafety - Avi-Go
+- [5/negative] BRK.B: With Warren Buffett Gone, Berkshire Braces for Activists Who Could Target Its $357 Billion Cash Pile - Yahoo Finance
+- [5/negative] Financials: Interest Rate Forecast: December Fed Hike Likely Despite Weak Jobs - FXEmpire
+- [5/negative] Financials: US Federal Reserve, Bank of Canada to kick off year-end round of rate hikes - The Business Times
+- [5/negative] Financials: Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos
+- [5/negative] Financials: A Federal Reserve rate hike this week is all but certain, with more than 40% of economists even urging an aggressive 50-basis-point increase. - 富途牛牛
+- [5/negative] Financials: Investors expect the Fed to pencil in about 2 hikes for 2027 — more would be ‘a hawkish signal,’ a top economist says - Yahoo Finance
+- [5/positive] Energy: Trump-Xi Talks Could Mean $6 Billion of US Gas for China - EnergyNow.com
+- [5/negative] Tariffs: Trump unveils new tariffs over excess industrial capacity, undeterred by midterms defeat - 朝日新聞
+- [5/negative] Defense: US military strikes tanker trying to evade its blockade of Iranian ports - Business Standard
+- [5/negative] Defense: US Bombs Iran for Ninth Day as Standoff Over Hormuz Deepens - EnergyNow.com
+- [5/positive] Commodity: Gold prices rebound strongly, market awaits signals from the Fed. - Vietnam.vn
+- [4/negative] rates: RBI Repo Rate Hike: Inflation, Oil Shocks and the 50-bps Policy Decision - Vajiram & Ravi
+- [4/negative] rates: RBI raises repo rate by 50 basis points to 6% to contain rising inflation - News On AIR
+- [4/negative] rates: RBI Hikes Repo Rate to 6.00% as India Battles Broad-Based Inflation Pressures - FF News
+- [4/negative] rates: Reserve Bank of India raises repo rate by 50 bps to 6% - Multibagg AI
+- [4/positive] rates: RBI Cuts Repo Rate For Fourth Time This Year, EMIs Set To Get Lower - NDTV Profit
+- [4/positive] TCS,INFY: हरे निशान पर खुला शेयर बाजार, सेंसेक्स 270 अंक तो निफ्टी 86 अंक चढ़ा; TCS-Infosys में जोरदार तेजी - India TV Hindi
+- [4/positive] market: भारतीय शेयर बाजार में लौटी तेजी, सेंसेक्स 483 अंक उछला, निफ्टी 22,750 के पार - DD News
+- [4/positive] IT: Share Market​​​​​​​: शेयर बाजार में तेजी से शुरुआत, सेंसेक्स 84 हजार पार, IT शेयरों में जोरदार उछाल - swadesh news
+- [4/negative] gold,silver: Gold falls 30%, silver crashes 61%: Is the precious metals rally over? What should investors do now? - The Economic Times
+- [4/positive] gold: Gold surges to Rs401,936 per tola as international prices rally - ARYnews.tv
+- [4/positive] Quantum/Technology: IonQ stock rallies on India quantum deal and NSA security push - Crypto Briefing
+- [4/positive] APOLLO: Apollo Micro Wins ₹439.77 Cr Orders; Shares Rise 0.55% - HDFC Sky
+- [4/positive] APOLLO: Apollo Micro Systems Ltd receives defence orders worth Rs 439.77 crore - Multibagg AI
+- [4/positive] APOLLO: Apollo Micro Systems (NSE:APOLLO): What Drove the Rs 4,397.69 Mn Order Win? - Kalkine India
+- [4/positive] BEML: BEML secures INR 320 crore order from Coal India for 190-tonne mining dumpers - PropNewsTime
+- [4/negative] SPICEJET: SpiceJet shares tank 5% post FY26 results, auditor concerns over survival - Business Standard
+- [4/positive] index: Sensex surges 1,534 points, Nifty reclaims 23,000 as falling oil prices boost sentiment - DD News
+- [4/negative] penny stocks: kalind - Empower India among 4 penny stocks that crashed up to 71% in six months - The Economic Times
+- [4/positive] DRREDDY,LAURUS,AUROPHARMA,DIVISLAB: Nifty Pharma up 33% YTD; Dr Reddy's, Laurus, Aurobindo, Divi's at new highs - Business Standard
+- [4/positive] DRREDDY: Dr. Reddy's Laboratories wins U.S. FDA approval for rituximab biosimilar - scanx.trade
+- [4/positive] ANUPAM: Anupam Rasayan to acquire up to 74.20% in Bliss GVS for ₹2,198 crore - scanx.trade
+- [4/positive] Data Center, Semiconductor: Power equipment, data centre and chip testing firms best placed to gain from India's AI boom, says Goldman Sachs - tele.net.in
+- [4/positive] Semiconductor: Semiconductor Firms Among the Top Beneficiaries of India’s AI Boom: Goldman Sachs - Electronics For You BUSINESS
+- [4/positive] HCLTECH: HCLTech exploring $500 million fund to expand AI, deeptech investments - ET Enterprise AI
+- [4/positive] Data Center, Semiconductor: Mixing Station Equipment Market To 2035: Data Center Liquid Cooling and Semiconductor Demand Support 6–8% CAGR - News and Statistics - IndexBox
+- [4/positive] JSWENERGY: JSW Energy Adds 1,858 MW Power Generation Capacity to Reach 15.3 GW; Shares Trade Flat - HDFC Sky
+- [4/positive] ONGC: SENSEX jumps over 140 pts, NIFTY trades above 25,750; ONGC, Dr. Reddy’s, AEL among buzzing stocks - Upstox
+- [4/positive] JSWENERGY: JSW Energy adds 1,858 MW capacity in FY27, installed base crosses 15 GW - ET EnergyWorld
