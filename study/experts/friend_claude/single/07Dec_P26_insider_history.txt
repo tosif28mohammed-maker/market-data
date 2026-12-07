@@ -1,0 +1,9 @@
+===== Prompt 07Dec_P26 — insider (PIT) + bulk/block history for an event study =====
+CHAT RULE: Do NOT write the answer in the chat. Create the downloadable file(s) named below. In chat write only: "File ready". Use the connected Tickertape tool (in_deals_read). Never invent numbers. No buy/sell advice. Do not ask what to do — start now.
+PURPOSE: We want to test "when 3+ insiders/promoters sell within 5 days, what happens to the stock in the next 20-60 days" (and the same for buying). We need raw history.
+KNOWN TOOL QUIRKS (from last run): endDate/startDate/categories/multi-symbol filters return 0 rows -> pull without those filters (index filter or single symbol), sorted newest first, page by 5,000, then filter yourself.
+TASK:
+1. INSIDER/PIT rows (categories like Promoter, Promoter Group, Director, KMP, Designated Person, Employee, Immediate Relative) for all current members of Nifty 100 (.NIFTY100), Nifty Midcap 150 (.NIMI150) and Nifty Smallcap 250 (if the index code exists), from 1-Jan-2019 to today. Go back as far as pages allow; say where you stopped.
+2. Bulk/block rows for Nifty Smallcap 250 members from 1-Jan-2025 (Nifty 100 + Midcap 150 we already have).
+3. Remove exact duplicate rows (same symbol, date, client, side, qty, price) and say how many were removed.
+OUTPUT FILES: 07Dec_P26_insider.csv columns: symbol,date,person,category,buy_sell,qty,avg_price,value_cr,pct_equity,mode(market/off-market/ESOP/pledge if shown),source ; 07Dec_P26_smallcap_deals.csv columns: symbol,date,deal_type,client,buy_sell,qty,avg_price,value_cr,pct_equity,source ; 07Dec_P26_answer.md (coverage per index, date reached, rows, duplicates removed, data gaps).
