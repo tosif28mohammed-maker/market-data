@@ -427,3 +427,9 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - Robot: collector 78 sources, 0 fail (101 new/80 kept); YouTube transcripts GitHub se RequestBlocked (14) — laptop robot de raha. Aaj pehle wale session ne r177/r178 kiye.
 - test_queue 20 judge: 4 test, 8 blocked (PCR/participant F&O/block deal/capacity), 8 exchange-info/ek-share level → done. 560 waiting.
 - Test r179: A VIX<200DMA crash risk kam (2021-26 0.8% vs 11.7%) → **अभी analysis में**; B monthly RSI<40 (n1) बेकार; C rally ke baad pehla gap-down buy बेकार; D monthly RSI 60-65 breakout बेकार.
+
+## 7 Dec 21:11 run
+- Robot: collector 78 sources, 0 fail (303 new/239 kept); reader: Gemini quota khatam, Groq 11 transcripts (3 fail), 37 rules; transcripts_left 1581, books_left 48.
+- test_queue 45 judge: 3 test (9 claims), 11 options blocked, 8 Supertrend parivar (known), 9 one-off/generic, 6 data blocked.
+- r184 AI-2377F9 pre-budget fertilizer+tillers: T-20→T-1 +3.23pp, 69% up, teeno daur +; bina-budget same window control nahi (+0.5/−4.1); post-budget 20d −6.9 (26/29) → **अभी analysis में**, forward 1 Feb 2027.
+- r185 3-touch zone + volume breakout: koi edge nahi (tgt 33%) → **बेकार**. r186 FII turn → financials agla mahina 44% up → **बेकार**.

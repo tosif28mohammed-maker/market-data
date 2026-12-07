@@ -1,0 +1,57 @@
+Agricultural Inputs                T-20..T-1  n29 ex +2.01 up  72% | placebo -0.10 up  44% | eras <13 +2.47 13-20 +2.78 21+ +0.14 | net +1.76
+Agricultural Inputs                T-15..T-1  n29 ex +1.29 up  72% | placebo -0.08 up  45% | eras <13 +1.34 13-20 +1.47 21+ +0.94 | net +1.04
+Agricultural Inputs                T-1..T+20  n29 ex -2.87 up  17% | placebo -0.10 up  44% | eras <13 -5.00 13-20 -1.12 21+ -1.71 | net -3.12
+Farm & Heavy Construction Machinery T-20..T-1  n29 ex +0.05 up  55% | placebo +0.04 up  43% | eras <13 -0.27 13-20 +0.98 21+ -0.73 | net -0.20
+Farm & Heavy Construction Machinery T-15..T-1  n29 ex +0.15 up  55% | placebo -0.02 up  43% | eras <13 -0.10 13-20 +0.90 21+ -0.50 | net -0.10
+Farm & Heavy Construction Machinery T-1..T+20  n29 ex -0.11 up  45% | placebo +0.14 up  46% | eras <13 +0.12 13-20 +0.31 21+ -1.12 | net -0.36
+Railroads                          T-20..T-1  n22 ex -0.45 up  50% | placebo +0.35 up  48% | eras <13 -3.41 13-20 -2.77 21+ +5.00 | net -0.70
+Railroads                          T-15..T-1  n22 ex -1.44 up  36% | placebo +0.10 up  45% | eras <13 -2.15 13-20 -5.08 21+ +4.26 | net -1.69
+Railroads                          T-1..T+20  n22 ex -6.92 up  14% | placebo +0.31 up  47% | eras <13 -3.38 13-20 -6.12 21+ -10.61 | net -7.17
+Aerospace & Defense                T-20..T-1  n11 ex +1.21 up  45% | placebo +3.16 up  65% | eras <13 +nan 13-20 -1.07 21+ +2.52 | net +0.96
+Aerospace & Defense                T-15..T-1  n11 ex +1.44 up  55% | placebo +2.45 up  61% | eras <13 +nan 13-20 -0.84 21+ +2.75 | net +1.19
+Aerospace & Defense                T-1..T+20  n11 ex -2.50 up  45% | placebo +3.48 up  62% | eras <13 +nan 13-20 -0.35 21+ -3.72 | net -2.75
+Engineering & Construction         T-20..T-1  n29 ex +0.01 up  45% | placebo +0.71 up  47% | eras <13 +0.39 13-20 -1.26 21+ +1.19 | net -0.24
+Engineering & Construction         T-15..T-1  n29 ex +0.42 up  41% | placebo +0.29 up  49% | eras <13 +0.82 13-20 -0.78 21+ +1.46 | net +0.17
+Engineering & Construction         T-1..T+20  n29 ex +0.61 up  34% | placebo +0.42 up  48% | eras <13 +2.92 13-20 -1.01 21+ -1.06 | net +0.36
+Infrastructure Operations          T-20..T-1  n 1 ex -6.19 up   0% | placebo -2.42 up  25% | eras <13 +nan 13-20 +nan 21+ -6.19 | net -6.44
+Infrastructure Operations          T-15..T-1  n 1 ex -3.33 up   0% | placebo -2.12 up  25% | eras <13 +nan 13-20 +nan 21+ -3.33 | net -3.58
+Infrastructure Operations          T-1..T+20  n 1 ex +4.53 up 100% | placebo -2.67 up  12% | eras <13 +nan 13-20 +nan 21+ +4.53 | net +4.28
+Insurance - Life                   T-20..T-1  n11 ex -0.98 up  36% | placebo -1.02 up  40% | eras <13 +nan 13-20 -3.13 21+ +0.25 | net -1.23
+Insurance - Life                   T-15..T-1  n11 ex -1.41 up  36% | placebo -0.66 up  45% | eras <13 +nan 13-20 -2.44 21+ -0.82 | net -1.66
+Insurance - Life                   T-1..T+20  n11 ex +5.58 up  82% | placebo -1.26 up  39% | eras <13 +nan 13-20 +11.38 21+ +2.26 | net +5.33
+/home/claude/market-data/study/research/r184_prebudget_sector/r184.py:31: RuntimeWarning: Mean of empty slice
+  out[nm]=(len(E),E.ex.mean(),(E.ex>0).mean()*100,np.nanmean(pl),(pl>0).mean()*100,
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+Insurance - Property & Casualty    T-20..T-1  n 0 ex  +nan up nan% | placebo  +nan up nan% | eras <13 +nan 13-20 +nan 21+ +nan | net +nan
+Insurance - Property & Casualty    T-15..T-1  n 0 ex  +nan up nan% | placebo  +nan up nan% | eras <13 +nan 13-20 +nan 21+ +nan | net +nan
+Insurance - Property & Casualty    T-1..T+20  n 0 ex  +nan up nan% | placebo  +nan up nan% | eras <13 +nan 13-20 +nan 21+ +nan | net +nan
+Auto Manufacturers                 T-20..T-1  n29 ex +1.65 up  62% | placebo -0.04 up  48% | eras <13 +2.04 13-20 +0.58 21+ +2.49 | net +1.40
+Auto Manufacturers                 T-15..T-1  n29 ex +1.59 up  66% | placebo -0.20 up  48% | eras <13 +1.89 13-20 +0.76 21+ +2.28 | net +1.34
+Auto Manufacturers                 T-1..T+20  n29 ex +1.93 up  62% | placebo -0.29 up  47% | eras <13 +3.16 13-20 +0.60 21+ +1.70 | net +1.68
+Claim basket (fert+tillers)        T-20..T-1  n29 ex +3.23 up  69% | placebo -0.15 up  41% | eras <13 +4.13 13-20 +3.03 21+ +1.98 | net +2.98
+Claim basket (fert+tillers)        T-15..T-1  n29 ex +2.06 up  66% | placebo -0.02 up  40% | eras <13 +2.49 13-20 +1.53 21+ +2.10 | net +1.81
+Claim basket (fert+tillers)        T-1..T+20  n29 ex -6.94 up  10% | placebo +0.05 up  41% | eras <13 -9.25 13-20 -6.24 21+ -3.98 | net -7.19
+
+ALL industries >=6 stocks, T-20..T-1:
+                             ind  stocks  n   ex    up    pl  plup   e1    e2    e3  net  beat  all3
+   Education & Training Services       6  4 4.04 75.00 -2.09 25.00  NaN   NaN  4.04 3.79  6.13 False
+            Real Estate Services       6 13 3.80 46.15  0.65 46.81  NaN -0.22  7.24 3.55  3.15 False
+           Utilities - Renewable       8 10 2.96 50.00  1.06 47.10  NaN -0.21  4.32 2.71  1.90 False
+             Tools & Accessories       8 29 2.60 48.28  0.00 47.24 7.51  0.77 -3.19 2.35  2.60 False
+                 Credit Services      43 29 2.51 79.31  3.55 50.25 3.45  1.50  2.33 2.26 -1.04  True
+   Household & Personal Products      13 29 2.32 75.86 -0.90 39.10 3.00  2.18  1.37 2.07  3.22  True
+  Utilities - Regulated Electric       6 29 2.13 68.97  0.19 39.20 2.70  1.89  1.47 1.88  1.93  True
+         Medical Care Facilities      15 19 2.12 63.16  0.70 47.48 6.75  3.15 -0.67 1.87  1.42 False
+             Agricultural Inputs      29 29 2.01 72.41 -0.10 44.22 2.47  2.78  0.14 1.76  2.12  True
+     Specialty Business Services      10 11 1.79 63.64  1.53 57.75  NaN -1.13  3.46 1.54  0.26 False
+Other Industrial Metals & Mining       8 29 1.68 55.17 10.14 45.86 4.46 -1.00  0.75 1.43 -8.45 False
+              Auto Manufacturers      15 29 1.65 62.07 -0.04 47.87 2.04  0.58  2.49 1.40  1.68  True
+...
+                  ind  stocks  n    ex    up    pl  plup    e1    e2    e3   net  beat  all3
+       Apparel Retail       8  9 -2.92 33.33 -0.35 49.22   NaN -4.50 -2.46 -3.17 -2.57 False
+        Entertainment       8 29 -3.60 24.14  0.65 41.96 -5.81 -2.90 -0.83 -3.85 -4.25 False
+          Restaurants       8  8 -3.63 25.00 -1.75 37.10   NaN  2.15 -4.46 -3.88 -1.89 False
+Electronic Components       7  5 -4.17 20.00  2.32 60.87   NaN   NaN -4.17 -4.42 -6.50 False
+      Internet Retail       6  6 -5.62  0.00 -0.76 34.44   NaN   NaN -5.62 -5.87 -4.85 False
+industries 62, ex>placebo+1pp: 16, all 3 eras +: 9, up>=70%: 5

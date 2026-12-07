@@ -364,3 +364,10 @@ Updated: 2026-12-06 21:40
 - [ ] VIX200 aage: daily_strategy me risk flag ke roop me (VIX>200DMA = position chhota?) — position-size sim test karna
 - [ ] test_queue: Nifty futures discount (25-30 pt) -> bearish — nse_hist fo/ se test
 - [ ] test_queue: Monthly 20EMA two-step exit (close<20EMA + low break) vs simple close exit — u500 monthly sim
+
+## 7 Dec 21:11 run
+- [x] r184 pre-budget fertilizer/agri (analysis), r185 3-touch zone breakout (बेकार), r186 FII turn → financials (बेकार); test_queue 45 judge (576 waiting)
+- [ ] r184 forward: Budget 1 Feb 2027 — claim basket entry ~1 Jan 2027 close, exit 29 Jan; phir 20 din post-budget girawat dekhna (paper watch only)
+- [ ] r184 aage: survivorship-free basket (2003-10 ki fertilizer list, delisted bhi) + Interim/July budget dates confirm karna (dates yaad se likhi)
+- [ ] Gemini quota 429 roz; Groq 11 transcripts/run, transcripts_left 1581 — Groq batch badhana sochna (free limit dekh kar)
+- [ ] data_gaps: monthly auto sales history (SIAM/company releases) — 2 claims (AI-5ED81A/2901EC) ruke
