@@ -1,0 +1,13 @@
+# NIFTY Expiry & BANK NIFTY Analysis for Tomorrow | Stock Market Outlook | 08 December 2026, Tuesday
+स्रोत: transcript: Zerodha · https://www.youtube.com/watch?v=2zzH0FOdQY8 · Gemini ने पढ़ा 2026-12-07 22:01 UTC
+
+## Point-by-point
+- Expiry se theek ek din pehle (expiry eve) agar bahut heavy put writing ho aur PCR > 1.2 ho jaye, toh ise blind bullish signal nahi maanna chahiye. Aise 'last-day theta capture' ke liye likhe gaye fresh puts aksar trap/backfire ho jate hain aur unwinding par bada fall la sakte hain.
+- Major high-impact macro event (jaise US FOMC/Fed Interest Rate decision) ke theek pehle expiry session me directional trading avoid karni chahiye, kyunki market event uncertainty ke chalte decisive directional breakout dene me fail ho jata hai.
+- Nifty agar 25,800 ke upar sustain karta hai toh testable target 26,000 (wedge top resistance) aur uske baad 26,300 (3-year channel ceiling/triple top) banta hai; par 3-year structural channel resistance ke paas aakhri 300-400 points ke liye breakout chase karne ke bajaye weakness confirm hone par short side trade dekhna zyada sensible risk-reward deta hai.
+- Bank Nifty divergence filter: Jab Nifty higher levels test kar raha ho par Bank Nifty apni falling trendline resistance ke niche atka ho (sectoral support na ho), toh Nifty me aggressive fresh longs add karne se bachein.
+
+## Niyam
+- [new/yes] Expiry ke theek 1 din pehle agar sudden heavy fresh Put writing dikhe aur PCR 1.2+ spike kare, toh use pure bullish na maanein; last-day theta capture wale aggressive puts sudden reversal me backfire/trap ho jate hain. | entry: Fresh puts aggressive likhne ya pure call buying se parhez karein; put unwinding trigger hone par breakdown short scalp dekhein | exit: Agar market gap down ya breakdown de toh puts unwinding hone par immediate exit karein | stop: Immediate support ya previous swing low
+- [twist/yes] Weekly index expiry trade karne se baithein/avoid karein (sit out) agar agle trading session me major US Fed interest rate decision (FOMC) scheduled ho, kyunki market directional conviction nahi banata. | entry: No trade / sit out on expiry day before FOMC rate decision | exit: N/A | stop: N/A
+- [new/yes] Jab index multi-year (e.g. 3-year) structural channel ceiling ya triple-top resistance (26,000-26,300) ke kareeb ho, toh aakhri 300-400 points ke breakout chase me fresh aggressive longs na lein; balki price action par confirmed weakness dikhne ke baad hi short karein (anticipatory shorting na karein). | entry: Resistance zone ke paas lower-high ya breakdown rejection candle close confirm hone par short entry | exit: Next major lower support (e.g., 25,700-25,800 zone) | stop: Resistance zone swing high ke upar close

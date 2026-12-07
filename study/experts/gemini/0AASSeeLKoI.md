@@ -1,0 +1,15 @@
+# Change In OI बघून Call किंवा Put मध्ये कसे ENTRY करायचे? | Nifty BankNifty | Trading With RK
+स्रोत: transcript: RK VLOGGER MH13 · https://www.youtube.com/watch?v=0AASSeeLKoI · Gemini ने पढ़ा 2026-12-07 22:01 UTC
+
+## Point-by-point
+- Video me Option Chain ke 'Change in Open Interest' (Change in OI) data ke zariye Nifty aur Bank Nifty me Support aur Resistance identify karne aur Call/Put entry lene ki technique batai gayi hai.
+- Put side par agar Change in OI me bada positive expansion hai (jaise Bank Nifty me +24,496 contracts), toh wo level ek Strong Support ki tarah kaam karta hai kyunki Put Writers active hain. Yahan se Call (Long) entry banti hai.
+- Call side par agar Change in OI me bada positive expansion hai (jaise Bank Nifty me +15,000 contracts), toh wo level ek Strong Resistance ki tarah kaam karta hai. Yahan se Put (Short) entry banti hai.
+- Agar Change in OI negative (minus) show kar raha hai (jaise Nifty me -52,400 contracts), toh iska matlab hai ki wahan se option sellers exit/unwind kar rahe hain, jisse wo support/resistance weak ho jata hai aur price us direction me nikal sakti hai.
+- Option Chain Change in OI data ko humesha Price Action chart patterns (candlesticks/levels) ke saath combine karke hi final trading entry leni chahiye.
+- Data analysis weekly expiry ke ATM / near OTM strike prices par karna chahiye.
+
+## Niyam
+- [twist/yes] Nifty/BankNifty me Put Change in OI addition se Support Identify karke Call Entry: Weekly option chain par jis strike par Put side Change in OI me bada positive buildup ho (e.g., +24,496 contracts) aur Call side kam ho, us level ko strong support maanein aur chart par bullish reversal par Call buy karein. | entry: Jab price strong Put Change in OI wale strike/support level par aaye aur chart pattern bullish confirmation de, tab Call option buy karein / Long entry lein. | exit: Next major Call Change in OI resistance level ke paas (number nahi diya). | stop: number nahi diya (support level ke niche).
+- [twist/yes] Nifty/BankNifty me Call Change in OI addition se Resistance Identify karke Put Entry: Weekly option chain par jis strike par Call side Change in OI me bada positive buildup ho (e.g., +15,000 contracts) aur Put side kam ho, us level ko strong resistance maanein aur chart par bearish reversal par Put buy karein. | entry: Jab price strong Call Change in OI wale strike/resistance level par pahuche aur bearish candlestick/chart pattern bane, tab Put option buy karein / Short entry lein. | exit: Next major Put Change in OI support level ke paas (number nahi diya). | stop: number nahi diya (resistance level ke upar).
+- [new/yes] Negative Change in OI Unwinding Filter: Option chain me jab kisi strike par Change in OI negative show ho (jaise -52,400 contracts), toh use unwinding/liquidation maanein aur samjhein ki wo support/resistance break hokar price momentum us direction me aayega. | entry: Negative Change in OI wale level ke breakout/breakdown ki direction me trade lein. | exit: number nahi diya | stop: number nahi diya

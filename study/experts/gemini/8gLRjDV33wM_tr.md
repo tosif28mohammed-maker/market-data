@@ -1,0 +1,13 @@
+# Multibagger Penny Stock कैसे चुने ⚫ How to Find Multibagger Penny Stock ⚫ Stock Market For Beginners
+स्रोत: transcript: STOCK MARKET CLASSES · https://www.youtube.com/watch?v=8gLRjDV33wM · Gemini ने पढ़ा 2026-12-07 22:48 UTC
+
+## Point-by-point
+- Retail investors aksar penny stocks me galat selection karte hain: wo aisi companies khareedte hain jo pehle ₹400-₹800 ya ₹1000 par trade karti thi aur crash hokar ₹1-₹2 par aa chuki hain ('Crashed Plane'). Ye sochna ki ₹1 ka share wapas ₹800 chala jayega sabse badi galti hai kyunki business destroy ho chuka hota hai.
+- Penny stock selection rule ('Take-off Plane' vs 'Crashed Plane'): Aise penny stocks ko bilkul reject karein jinka chart massive downtrend/crash show kare. Sirf wahi low-priced stocks consider karein jinka chart pattern multi-year flat base consolidation bana raha ho (jaise Titan 2002-03 me ₹3 par tha par crash hokar nahi aaya tha; Bajaj Finance ₹4 par 6-8 saal flat tha) aur wahan se gradual upward lift lene ki koshish kar raha ho.
+- Pedigree aur promoter backing filter: Jab Rakesh Jhunjhunwala ne Titan ₹3 par khareeda tha, wo koi unknown shell company nahi balki Tata Group ka venture tha. Penny stock pick karte waqt backing/pedigree check karein.
+- Time horizon for compounding: Real multibagger penny stocks ko base se breakout aur revenue unlock karne me 8 se 15 saal tak ka lamba samay lag sakta hai; 4 din ya 4 mahine me multibagger ki expectation galat hai.
+- Position sizing ('Raddi' Capital Rule): Penny stocks me sirf disposable ya scrap capital ('ghar ki raddi bechne se mila paisa') lagayein jiska 100% loss ho jane par bhi core financial life par zero asar pade. Kabhi bhi core portfolio ka liquid cash ya quality holdings bechkar penny stocks me daalne ki galti na karein.
+
+## Niyam
+- [new/yes] Penny stock selection mein 'Crashed Plane' stocks (jo ₹400-₹800+ se crash hokar ₹1-₹5 par aaye hain) ko completely avoid karein; sirf wahi low-priced stocks consider karein jinka historical chart flat base bana raha ho aur crash na hua ho. | entry: Jab stock ka multi-year chart flat consolidation range me ho (bina kisi massive high se 90-99% collapse hue) aur price base level se gradual upturn / take-off pattern dikhaye | exit: Agar business execute na kare ya base breakdown ho jaye; target multi-year holding | stop: Capital allocated strictly treated as total risk (100% loss tolerance)
+- [new/no] Penny stock capital allocation mein strictly 'Scrap/Raddi Capital' principle lagayein: core portfolio capital ka 0% aur sirf non-essential scrap money allocate karein jiske 100% wipe-out hone par portfolio par farq na pade. | entry: Sirf tab allocate karein jab surplus throwaway capital ho | exit: Portfolio balance rebalance ya zero | stop: 100% loss of allocated scrap capital
