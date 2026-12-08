@@ -433,3 +433,8 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - test_queue 45 judge: 3 test (9 claims), 11 options blocked, 8 Supertrend parivar (known), 9 one-off/generic, 6 data blocked.
 - r184 AI-2377F9 pre-budget fertilizer+tillers: T-20→T-1 +3.23pp, 69% up, teeno daur +; bina-budget same window control nahi (+0.5/−4.1); post-budget 20d −6.9 (26/29) → **अभी analysis में**, forward 1 Feb 2027.
 - r185 3-touch zone + volume breakout: koi edge nahi (tgt 33%) → **बेकार**. r186 FII turn → financials agla mahina 44% up → **बेकार**.
+
+## 8 Dec 21:11 run
+- Robot: collector 78 sources, 0 fail (228 new/166 kept); YouTube transcripts GitHub se RequestBlocked (11). Reader: Gemini quota khatam, Groq 3 transcripts (3 fail), 17 rules; transcripts_left 1707, books_left 45. Aaj pehle wale session ne r187-r189 kiye.
+- test_queue 52 judge: 3 test, 43 blocked (options/OI/PCR/VWAP intraday, central-bank gold, fundamentals), 6 ek-share/ek-level tip.
+- Test r190: A Nifty/Sensex/S&P lagatar 4-8 down weeks -> agla hafta: N ke saath ulta-seedha, N>=7 n 3-4 → **बेकार**; B 4 down + 3% day (u500 n36k) 20d −0.27 vs baaki 3% din +0.24 → **बेकार**; C 52wH high-vol + kam-volume pullback: 20d +0.87 (placebo +0.25) par 2021-26 me gaayab, 2R target 36.6% (last 6m 28%) → **बेकार**.

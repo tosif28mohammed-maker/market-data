@@ -1,5 +1,5 @@
 # Source study — todo (कुछ भी भूलना नहीं)
-Updated: 2026-12-06 21:40
+Updated: 2026-12-08 21:40
 
 ## Robot (GitHub) — दिया हुआ
 - [x] 22 Nov 22:15 Tosif: **पहले किताबें, YouTube बाद में.** gemini_reader अब: Tosif links → books (हर run 8 हिस्से तक) → YouTube queue सिर्फ़ सारी किताबें ख़त्म होने के बाद. World scan reader के बाद.
@@ -371,3 +371,8 @@ Updated: 2026-12-06 21:40
 - [ ] r184 aage: survivorship-free basket (2003-10 ki fertilizer list, delisted bhi) + Interim/July budget dates confirm karna (dates yaad se likhi)
 - [ ] Gemini quota 429 roz; Groq 11 transcripts/run, transcripts_left 1581 — Groq batch badhana sochna (free limit dekh kar)
 - [ ] data_gaps: monthly auto sales history (SIAM/company releases) — 2 claims (AI-5ED81A/2901EC) ruke
+
+## 8 Dec 21:11 run
+- [x] r190 (AI-40EDC5 down-week streak, AI-6D6ADB 4down+3% day, AI-C0C820 52wH low-vol pullback) → teeno बेकार
+- [ ] test_queue 732 waiting (ज़्यादातर fundamentals/options blocked parivar) — har run 40-50 judge
+- [ ] Gemini quota roz khatam (videos_ok 0) — transcripts_left 1707; Groq fallback chal raha
