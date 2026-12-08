@@ -1,5 +1,5 @@
 # Dost ke Claude ke packet (robot ne banaye)
-Updated 2026-12-08 03:54 UTC. Pending: 69
+Updated 2026-12-08 07:28 UTC. Pending: 71
 
 Kaise: link dabao -> file download -> dost ke Claude me NAYI chat -> file attach -> sirf likho "file padho aur kaam karo" -> jo file wo de, wapas yahan Claude ko de do.
 
@@ -72,3 +72,5 @@ Kaise: link dabao -> file download -> dost ke Claude me NAYI chat -> file attach
 - [Packet_2026-12-08_03.txt](https://raw.githubusercontent.com/tosif28mohammed-maker/market-data/main/study/experts/friend_claude/auto/Packet_2026-12-08_03.txt)
 - [Packet_2026-12-08_04.txt](https://raw.githubusercontent.com/tosif28mohammed-maker/market-data/main/study/experts/friend_claude/auto/Packet_2026-12-08_04.txt)
 - [Packet_2026-12-08_05.txt](https://raw.githubusercontent.com/tosif28mohammed-maker/market-data/main/study/experts/friend_claude/auto/Packet_2026-12-08_05.txt)
+- [Packet_2026-12-08_06.txt](https://raw.githubusercontent.com/tosif28mohammed-maker/market-data/main/study/experts/friend_claude/auto/Packet_2026-12-08_06.txt)
+- [Packet_2026-12-08_07.txt](https://raw.githubusercontent.com/tosif28mohammed-maker/market-data/main/study/experts/friend_claude/auto/Packet_2026-12-08_07.txt)
