@@ -1,44 +1,44 @@
-# छँटी हुई खबरें — 2026-12-07 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
+# छँटी हुई खबरें — 2026-12-08 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
 
-कुल headlines 1038, छँटी 543, काम की (ताकत ≥3, fact, एक कहानी एक बार) 260, अफ़वाह/राय/clickbait 77
+कुल headlines 1158, छँटी 440, काम की (ताकत ≥3, fact, एक कहानी एक बार) 180, अफ़वाह/राय/clickbait 93
 
-- [5/negative] monetary policy: RBI Repo Rate Hike: Inflation, Oil Shocks and the 50-bps Policy Decision - Vajiram & Ravi
-- [5/negative] monetary policy: RBI raises repo rate by 50 basis points to 6% to contain rising inflation - News On AIR
-- [5/negative] monetary policy: RBI Hikes Repo Rate to 6.00% as India Battles Broad-Based Inflation Pressures - FF News
-- [5/negative] monetary policy: Reserve Bank of India raises repo rate by 50 bps to 6% - Multibagg AI
-- [5/positive] monetary policy: RBI Cuts Repo Rate For Fourth Time This Year, EMIs Set To Get Lower - NDTV Profit
+- [5/positive] Energy: Sensex rises 900 pts from day's low, Nifty reclaims 26,100: Decline in crude oil prices among key... - Moneycontrol.com
 - [5/positive] Currency: Rupee rises to 92.89 against dollar as RBI's unexpected rate hike lifts market sentiment - The Times of India
-- [5/none] Shipping,Energy: Iran says oil tanker exploded after hitting naval mine east of Strait of Hormuz - Anadolu Ajansı
-- [5/none] Shipping,Energy: Iran's Revolutionary Guards say they hit 5 tankers in Strait of Hormuz - DW.com
-- [5/none] Shipping,Energy: Five oil tankers catch fire in Strait of Hormuz, Iran says - Al Jazeera
-- [5/none] Shipping,Energy: Iran claims 5 oil tankers exploded trying to cross Hormuz, as Araghchi meets Saudi FM - The Times of Israel
-- [5/positive] RELIANCE: Reliance Industries share price can rise 32% led by O2C, Jio, Goldman Sachs projects - CNBC TV18
-- [5/positive] RELIANCE: Reliance Industries stock rating: Goldman eyes 32% rally as O2C, Jio earnings growth offset retail... - Moneycontrol.com
-- [5/negative] JET: CBI files chargesheet against Jet Airways, Naresh Goyal, and former CFO in ₹4,085 crore bank fraud case - ETCFO.com
-- [4/negative] overall: Sensex falls 300 pts from day's high, Nifty near 25,700: 5 key reasons behind market paring gains - Moneycontrol.com
-- [4/positive] INFY: Sensex opens 150 points higher, NIfty above 25,700; Infosys up 2% - India Today
-- [4/negative] monetary policy: Economists see India's repo rate reaching 6.5% after RBI's jumbo hike - Business Standard
-- [4/negative] banking: Banks raise repo linked lending rates by 50 bps after RBI's December rate hike - bfsi.economictimes.indiatimes.com
-- [4/negative] mortgage: Home loan interest rates rise after RBI repo rate hike: HDFC Bank, PNB, Canara Bank and 3 other banks revi - The Economic Times
-- [4/negative] monetary policy: 50-bps repo rate hike may not be the last: ICRA spells out condition for another increase in 2027 - Upstox
-- [4/negative] banking: Bank of Maharashtra hikes FD interest rates by up to 125 bps; super senior citizens to get 7.6% - Livemint
-- [4/negative] mortgage: RBI rate hike: Why home loan borrowers may face higher EMIs before FD investors benefit from higher interest rates - Livemint
-- [4/negative] mortgage: RBI raises repo rate to 6%: How will the latest hike affect your home loan EMI? - The Economic Times
-- [4/positive] Economy: 7.5% Growth Forecast Despite El Nino: What's Powering RBI's Back-To-Back GDP Upgrades? - NDTV Profit
-- [4/positive] Economy: OECD raises India's FY27 growth forecast to 7.5% - Rediff.com
-- [4/positive] Economy: India to remain fastest-growing major economy, OECD raises growth forecast to 7.5% - The Tribune
-- [4/mixed] Tax: Video | LTCG Relief On Cards? 'Lot Of Inputs Have Come, Looking At All,' Says Sitharaman - NDTV Profit
-- [4/positive] GST: India’s Growth Momentum Intact, GST Collections Maintain Upward Trend: FM Sitharaman - A2Z Taxcorp LLP
-- [4/positive] Corporate: Nirmala Sitharaman Says Centre Will Push Companies For Salary Hikes After 2019 Corporate Tax Cuts - Oneindia
-- [4/mixed] Budget: Budget 2027 Will Focus On Growth And Reforms, Says Sitharaman. But Inflation Is Still On Her Mind - NDTV Profit
-- [4/positive] Corporate: FM Sitharaman nudges India Inc on wages as investment, FDI cycle gathers pace - The Economic Times
-- [4/positive] Trade: Customs duty relief for green energy inputs likely - The Financial Express
-- [4/positive] Budget: Centre eyes 20-25% hike in gender budget for 2027-28 | India News - Hindustan Times
-- [4/positive] Tax: LTCG, STT tax relief on 2027 Budget radar; govt examining industry suggestions, says FM Sitharaman - The Economic Times
-- [4/mixed] Budget: Budget 2027: Should the ₹45 Lakh Affordable Housing Limit Increase? CREDAI Seeks ₹90 Lakh Cap - theopenpress.in
-- [4/mixed] Tax: Finance Minister Weighs LTCG and STT Changes for Union Budget 2027 - Asianet Newsable
-- [4/positive] : Share Market Rally: 4 वजह से Sensex मजबूत, एक सेक्टर की रौनक में Nifty पहुंचा 25750 के पार - Moneycontrol Hindi
-- [4/positive] IT: Opening Bell: हरे निशान में खुला बाजार, Sensex 144 अंक चढ़ा, Nifty 25727 के पार, IT स्टॉक्स में बंपर तेजी - Money9live
-- [4/positive] IT: Share Market​​​​​​​: शेयर बाजार में तेजी से शुरुआत, सेंसेक्स 84 हजार पार, IT शेयरों में जोरदार उछाल - swadesh news
-- [4/positive] : Gold surges to Rs401,936 per tola as international prices rally - ARYnews.tv
-- [4/negative] : Gold, Silver and Copper Plunge; Rebound Outlook Hinges on Supply, Rates - 매일경제
+- [5/positive] Indices: Share Market Closing Bell: सेंसेक्स में 467 अंकों की तेजी, निफ्टी 25920 के पार बंद हुआ - दैनिक भास्कर हिन्दी
+- [5/positive] Banking: स्टॉक मार्केट में तेजी! सेंसेक्स 467 अंक चढ़ा, निफ्टी 25921 के पार क्लोज; बैंक निफ्टी भी हरे निशान में बंद - ETV Bharat
+- [5/positive] Indices: Share Market Rally: Sensex में 866 अंकों की रिकवरी, 5 वजहों से Nifty फिर पहुंचा 26100 के पार - Moneycontrol Hindi
+- [5/negative] Commodities: Gold falls 30%, silver crashes 61%: Is the precious metals rally over? What should investors do now? - The Economic Times
+- [5/positive] APOLLO: Apollo Micro Systems Secures ₹439.77 Crore Defence Orders; Shares Rise 0.55% - HDFC Sky
+- [5/positive] CENTUM: Centum Electronics shares zoom 13% on announcing defence JV with Israel's Rafael - The Economic Times
+- [4/negative] Overall: Stock Market Update 8 December 2026: Sensex Down by Over 100 Pts; Nifty 50 Close to 25,900 at the Opening Bell - Kotak Neo
+- [4/positive] Overall: Stock Market Today: Sensex Rises 684 Points, Nifty Nears 25,950 - HDFC Sky
+- [4/positive] Overall: FIIs make record return to Indian stocks with $17.3 bn inflows in November - Business Standard
+- [4/negative] rates: RBI raises repo rate by 50 basis points to 6% amid rising inflation - DD News
+- [4/negative] rates: RBI MPC hikes repo rate by 50 bps to 6% in Dec policy, maintains calibrated tightening stance - bfsi.economictimes.indiatimes.com
+- [4/negative] banking: RBI rate hike triggers immediate spike in bank lending rates - Rediff.com
+- [4/positive] banking: RBI going for Rs 1 lakh crore injection in banking system via VRR auction tomorrow - tennews.in
+- [4/positive] banking: RBI to conduct ₹1 trillion 14-day VRR auction on Tuesday to boost liquidity - Business Standard
+- [4/negative] rates: India Surprises with a Supersized Rate Hike - https://www.tabla.com.sg/
+- [4/negative] rates: RBI raises repo rate to 6%, economists debate future tightening cycle and inflation forecasts - The Economic Times
+- [4/negative] SPICEIND: SEBI issues interim order against Spice Islands Industries, 43 entities over stock manipulation - ETCFO.com
+- [4/negative] UPL: UPL Calls Off Plan To Merge Indian, Overseas Crop Protection Businesses - NDTV Profit
+- [4/positive] Pharma: AstraZeneca Pharma India gets CDSCO nod for breast cancer drug Datverzo - CNBC TV18
+- [4/positive] KPIT: KPIT Technologies shares jump 7% despite 57% fall in a year | Buy or sell? Brokerages' views, target price - Livemint
+- [4/negative] STAR: Star Cement Q2 profit falls 44% despite 2% sales growth - Multibagg AI
+- [4/positive] BHARATFORGE: Bharat Forge, BEML, Data Patterns Win Race to Build India's First Stealth Fighter Jet: Report - NDTV Profit
+- [4/positive] Currency: Indian Rupee rises as RBI retains policy tightening approach - FXStreet
+- [4/positive] Tax: Budget 2027: LTCG cut to 10%, avoid major tax changes, ensure policy continuity, says HSBC's Pranjul Bhandari - ET Now
+- [4/mixed] Indices: सेंसेक्स 100 अंक गिरकर 700 अंक उछला, निफ्टी ने पार किया 26,000; IT में तूफान, Realty में बिकवाली - ETV Bharat
+- [4/positive] IT: बड़े बदलावों के साथ खुला शेयर बाजार, सेंसेक्स ने लगाई छलांग, IT स्टॉक्स का गदर - AajTak
+- [4/positive] Indices: द बोनस मार्केट अपडेट: हरे निशान पर खुले बाजार, सेंसेक्स 220+ अंक उछला; निफ्टी में भी तेजी; रुपये का हाल क्या? - Amar Ujala
+- [4/positive] Indices: Sensex 681, Nifty 222 अंक उछलकर बंद, आखिरी 30 मिनट में क्यों रॉकेट बना बाजार? - Times Now Navbharat
+- [4/positive] Indices: शेयर बाजार: सेंसेक्स आज 681 अंक चढ़कर हुआ बंद, निफ्टी भी 222 अंक उछला - NewsBytes
+- [4/positive] IT: Indian IT stocks rally over 4% as Nvidia concerns trigger global fund rotation - The Economic Times
+- [4/mixed] Commodities: Silver prices crash Rs 25,000 in one month, but analysts are bullish on recovery and outlook. Here’s why - The Economic Times
+- [4/positive] RRK,POLYCAB,KEI: Cable Stocks Surged Up To 8%: Why RR Kabel, Polycab and KEI shares rallied - Zee Business
+- [4/positive] Commodities: Gold Price Jumps $398 in 12 Days. Could AI Encryption Fears Push It to $5,000 Next Quarter? - FXEmpire
+- [4/positive] INFY: Infosys Share Price: IT major gains 2%, Reasons Explained - India Infoline
+- [4/positive] HCLTECH,COFORGE: HCLTech, Coforge among preferred IT bets as AI spending drives growth outlook: Mayuresh Joshi - CNBC TV18
+- [4/positive] HR: ManpowerGroup Survey Ranks India First of 42 Countries for Q1 2027 Hiring at +62% - Metaintro
+- [4/positive] ADANIGROUP: Adani Group plans Rs 1 lakh crore Telangana data centre investment - ET Datacenters
+- [4/positive] HCLTECH,TCS: Nifty IT Surges Over 4 Per Cent As HCL Tech, TCS And Other IT Stocks Gain: Is The Sector Recovery Gaining Strength - Outlook Money
