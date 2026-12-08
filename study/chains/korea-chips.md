@@ -14,3 +14,10 @@ chips +331% to $16.6bn = 49.7% of exports; to China +148%, to US +164%. Korea cr
 ## Testable next
 - Korea first-20-days exports y/y (monthly, ~21st) → KOSPI/TAIEX vs Nifty next 20d; and KAYNES/CGPOWER/DIXON excess (history CSV from Korea Customs needed — data_gaps)
 - r008/r012 rotation: Korea/Taiwan boom = FII money leaves India? (rotation spread already tracked)
+
+## 8 Dec 2026 update (r187 chain step)
+- Trigger: WSJ 3 Dec — OpenAI annualized revenue ~$50bn, ~20% below internal Q4 target (OpenAI commented, no denial) → Kospi −5.0% (4 Dec; Samsung/SK Hynix −4%+), TAIEX −5.1% (7 Dec). Sources: businesstoday.com.my 5 Dec, stockanalysis.com 4 Dec.
+- Tested (u1000/u2000, Kospi/TAIEX ≤−4% days 2002-2026): Indian EMS/semis-linked (DIXON, KAYNES, SYRMA, AMBER, CGPOWER, AVALON, MOSCHIP, HBLENGINE, DATAPATTNS) fall with Asia that day: −0.46% vs market (2023+: −0.60); next 20d +1.6..+2.2% excess but skewed by few names (UNVERIFIED as rule).
+- Indian IT is the "hedge" on those days: d0 +0.3 (2023+: +1.08) vs market; 20d ≈ 0 (r183: chasing it fails).
+- Index: Sensex next-day bounce only if India also fell ≥0.5% (r187); Kospi rebounds more than India over 20d (rotation story FAIL).
+- Next: Korea first-20-days chip exports (21 Dec) → EMS names 20d (i180, needs Korea customs history CSV).
