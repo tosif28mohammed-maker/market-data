@@ -2,36 +2,36 @@
 
 Asli paisa nahi. Stocks kharcha 0.1%, options Rs 60/leg + 0.5 pt. Option bhaav andaza (BS + VIX).
 
-## LIVE (asli din, robot ne us din chalaya): 16 din
+## LIVE (asli din, robot ne us din chalaya): 17 din
 ```
-           trades  win_pct  total_rs   avg_rs  avg_R
-strat                                               
-GAPBOUNCE      14       57    5817.0   415.50   0.79
-GAPFADE         5       40   -1039.0  -207.80  -0.17
-TRENDDAY        4       75    2296.0   574.00   0.66
-USNIGHT         7       43    8446.0  1206.57  -0.03
-KUL            30       53   15520.0   517.33   0.42
+           trades  win_pct  total_rs  avg_rs  avg_R
+strat                                              
+GAPBOUNCE      15       53    4786.0  319.07   0.67
+GAPFADE         5       40   -1039.0 -207.80  -0.17
+TRENDDAY        4       75    2296.0  574.00   0.66
+USNIGHT         8       38    5944.0  743.00  -0.15
+KUL            32       50   11987.0  374.59   0.33
 ```
 Galtiyon ki ginti:
 ```
 lesson
 Nifty ulti disha mein chala                                      6
 din bhar kuch nahi hua = setup kamzor                            5
+disha sahi thi par option ka time decay/IV kha gaya              2
 target ke 75% tak gaya phir palta = trailing stop chahiye tha    1
 stop 15 min mein = entry jaldi/galat jagah                       1
-disha sahi thi par option ka time decay/IV kha gaya              1
 ```
 Discipline niyam ki jaanch (base vs har niyam; jo base se behtar ho wahi rakhenge):
 ```
                                                  trades  total_rs  win_pct  sabse_bura
 niyam                                                                                 
-Bina niyam (base)                                    30   15520.0     53.0     -3670.0
-D1 din mein 2 haar ya -Rs2,000 -> band (akela)       30   15520.0     53.0     -3670.0
-D2 R:R >= 1.5 warna skip (akela)                     25   18271.0     60.0     -3670.0
-D3 +1R ke baad stop entry par (akela)                30   13524.0     50.0     -3670.0
-D4 Nifty ki disha ke khilaaf entry nahi (akela)      28   15720.0     57.0     -3670.0
-D5 din +Rs3,000 -> band (lalach nahi) (akela)        30   15520.0     53.0     -3670.0
-SAB niyam ek saath                                   23   16475.0     61.0     -3670.0
+Bina niyam (base)                                    32   11987.0     50.0     -3670.0
+D1 din mein 2 haar ya -Rs2,000 -> band (akela)       32   11987.0     50.0     -3670.0
+D2 R:R >= 1.5 warna skip (akela)                     27   14738.0     56.0     -3670.0
+D3 +1R ke baad stop entry par (akela)                32    9991.0     47.0     -3670.0
+D4 Nifty ki disha ke khilaaf entry nahi (akela)      30   12187.0     53.0     -3670.0
+D5 din +Rs3,000 -> band (lalach nahi) (akela)        32   11987.0     50.0     -3670.0
+SAB niyam ek saath                                   25   12942.0     56.0     -3670.0
 ```
 ## REPLAY (pichhle data par wahi niyam — shuruaati andaza): 59 din
 ```
@@ -63,7 +63,7 @@ D4 Nifty ki disha ke khilaaf entry nahi (akela)      91   26856.0     57.0     -
 D5 din +Rs3,000 -> band (lalach nahi) (akela)       110   27756.0     55.0     -3229.0
 SAB niyam ek saath                                   60   21633.0     48.0     -3229.0
 ```
-## Aakhri din 2026-12-07
+## Aakhri din 2026-12-08
 
-- GAPBOUNCE MOREPENLAB 09:30->09:30 TARGET: Rs +487 (+2.00R). gap -3.4%, pehle 15 min hara, Nifty gap +0.11%. 
-- USNIGHT NIFTY 25700CE 08Dec 10:20->15:10 TIME: Rs +4,201 (+0.64R). S&P raat -1.5% -> 10:15 ke baad Nifty sambhalta (f54). 
+- GAPBOUNCE ANTHEM 09:30->14:50 STOP: Rs -1,031 (-1.00R). gap -7.9%, pehle 15 min hara, Nifty gap +0.15%. 
+- USNIGHT NIFTY 26050CE 08Dec 10:20->15:10 TIME: Rs -2,502 (-1.00R). S&P raat -1.0% -> 10:15 ke baad Nifty sambhalta (f54). Seekh: disha sahi thi par option ka time decay/IV kha gaya
