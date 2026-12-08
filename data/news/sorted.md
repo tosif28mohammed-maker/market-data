@@ -1,44 +1,44 @@
 # छँटी हुई खबरें — 2026-12-07 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
 
-कुल headlines 1038, छँटी 598, काम की (ताकत ≥3, fact, एक कहानी एक बार) 226, अफ़वाह/राय/clickbait 118
+कुल headlines 1038, छँटी 543, काम की (ताकत ≥3, fact, एक कहानी एक बार) 260, अफ़वाह/राय/clickbait 77
 
-- [5/negative] BRK.B: Warren Buffett Dies at 96; Berkshire Hathaway Chairman Left a Mixed Aviation Record Including NetJets and FlightSafety - Avi-Go
-- [5/negative] BRK.B: With Warren Buffett Gone, Berkshire Braces for Activists Who Could Target Its $357 Billion Cash Pile - Yahoo Finance
-- [5/negative] Financials: Interest Rate Forecast: December Fed Hike Likely Despite Weak Jobs - FXEmpire
-- [5/negative] Financials: US Federal Reserve, Bank of Canada to kick off year-end round of rate hikes - The Business Times
-- [5/negative] Financials: Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos
-- [5/negative] Financials: A Federal Reserve rate hike this week is all but certain, with more than 40% of economists even urging an aggressive 50-basis-point increase. - 富途牛牛
-- [5/negative] Financials: Investors expect the Fed to pencil in about 2 hikes for 2027 — more would be ‘a hawkish signal,’ a top economist says - Yahoo Finance
-- [5/positive] Energy: Trump-Xi Talks Could Mean $6 Billion of US Gas for China - EnergyNow.com
-- [5/negative] Tariffs: Trump unveils new tariffs over excess industrial capacity, undeterred by midterms defeat - 朝日新聞
-- [5/negative] Defense: US military strikes tanker trying to evade its blockade of Iranian ports - Business Standard
-- [5/negative] Defense: US Bombs Iran for Ninth Day as Standoff Over Hormuz Deepens - EnergyNow.com
-- [5/positive] Commodity: Gold prices rebound strongly, market awaits signals from the Fed. - Vietnam.vn
-- [4/negative] rates: RBI Repo Rate Hike: Inflation, Oil Shocks and the 50-bps Policy Decision - Vajiram & Ravi
-- [4/negative] rates: RBI raises repo rate by 50 basis points to 6% to contain rising inflation - News On AIR
-- [4/negative] rates: RBI Hikes Repo Rate to 6.00% as India Battles Broad-Based Inflation Pressures - FF News
-- [4/negative] rates: Reserve Bank of India raises repo rate by 50 bps to 6% - Multibagg AI
-- [4/positive] rates: RBI Cuts Repo Rate For Fourth Time This Year, EMIs Set To Get Lower - NDTV Profit
-- [4/positive] TCS,INFY: हरे निशान पर खुला शेयर बाजार, सेंसेक्स 270 अंक तो निफ्टी 86 अंक चढ़ा; TCS-Infosys में जोरदार तेजी - India TV Hindi
-- [4/positive] market: भारतीय शेयर बाजार में लौटी तेजी, सेंसेक्स 483 अंक उछला, निफ्टी 22,750 के पार - DD News
+- [5/negative] monetary policy: RBI Repo Rate Hike: Inflation, Oil Shocks and the 50-bps Policy Decision - Vajiram & Ravi
+- [5/negative] monetary policy: RBI raises repo rate by 50 basis points to 6% to contain rising inflation - News On AIR
+- [5/negative] monetary policy: RBI Hikes Repo Rate to 6.00% as India Battles Broad-Based Inflation Pressures - FF News
+- [5/negative] monetary policy: Reserve Bank of India raises repo rate by 50 bps to 6% - Multibagg AI
+- [5/positive] monetary policy: RBI Cuts Repo Rate For Fourth Time This Year, EMIs Set To Get Lower - NDTV Profit
+- [5/positive] Currency: Rupee rises to 92.89 against dollar as RBI's unexpected rate hike lifts market sentiment - The Times of India
+- [5/none] Shipping,Energy: Iran says oil tanker exploded after hitting naval mine east of Strait of Hormuz - Anadolu Ajansı
+- [5/none] Shipping,Energy: Iran's Revolutionary Guards say they hit 5 tankers in Strait of Hormuz - DW.com
+- [5/none] Shipping,Energy: Five oil tankers catch fire in Strait of Hormuz, Iran says - Al Jazeera
+- [5/none] Shipping,Energy: Iran claims 5 oil tankers exploded trying to cross Hormuz, as Araghchi meets Saudi FM - The Times of Israel
+- [5/positive] RELIANCE: Reliance Industries share price can rise 32% led by O2C, Jio, Goldman Sachs projects - CNBC TV18
+- [5/positive] RELIANCE: Reliance Industries stock rating: Goldman eyes 32% rally as O2C, Jio earnings growth offset retail... - Moneycontrol.com
+- [5/negative] JET: CBI files chargesheet against Jet Airways, Naresh Goyal, and former CFO in ₹4,085 crore bank fraud case - ETCFO.com
+- [4/negative] overall: Sensex falls 300 pts from day's high, Nifty near 25,700: 5 key reasons behind market paring gains - Moneycontrol.com
+- [4/positive] INFY: Sensex opens 150 points higher, NIfty above 25,700; Infosys up 2% - India Today
+- [4/negative] monetary policy: Economists see India's repo rate reaching 6.5% after RBI's jumbo hike - Business Standard
+- [4/negative] banking: Banks raise repo linked lending rates by 50 bps after RBI's December rate hike - bfsi.economictimes.indiatimes.com
+- [4/negative] mortgage: Home loan interest rates rise after RBI repo rate hike: HDFC Bank, PNB, Canara Bank and 3 other banks revi - The Economic Times
+- [4/negative] monetary policy: 50-bps repo rate hike may not be the last: ICRA spells out condition for another increase in 2027 - Upstox
+- [4/negative] banking: Bank of Maharashtra hikes FD interest rates by up to 125 bps; super senior citizens to get 7.6% - Livemint
+- [4/negative] mortgage: RBI rate hike: Why home loan borrowers may face higher EMIs before FD investors benefit from higher interest rates - Livemint
+- [4/negative] mortgage: RBI raises repo rate to 6%: How will the latest hike affect your home loan EMI? - The Economic Times
+- [4/positive] Economy: 7.5% Growth Forecast Despite El Nino: What's Powering RBI's Back-To-Back GDP Upgrades? - NDTV Profit
+- [4/positive] Economy: OECD raises India's FY27 growth forecast to 7.5% - Rediff.com
+- [4/positive] Economy: India to remain fastest-growing major economy, OECD raises growth forecast to 7.5% - The Tribune
+- [4/mixed] Tax: Video | LTCG Relief On Cards? 'Lot Of Inputs Have Come, Looking At All,' Says Sitharaman - NDTV Profit
+- [4/positive] GST: India’s Growth Momentum Intact, GST Collections Maintain Upward Trend: FM Sitharaman - A2Z Taxcorp LLP
+- [4/positive] Corporate: Nirmala Sitharaman Says Centre Will Push Companies For Salary Hikes After 2019 Corporate Tax Cuts - Oneindia
+- [4/mixed] Budget: Budget 2027 Will Focus On Growth And Reforms, Says Sitharaman. But Inflation Is Still On Her Mind - NDTV Profit
+- [4/positive] Corporate: FM Sitharaman nudges India Inc on wages as investment, FDI cycle gathers pace - The Economic Times
+- [4/positive] Trade: Customs duty relief for green energy inputs likely - The Financial Express
+- [4/positive] Budget: Centre eyes 20-25% hike in gender budget for 2027-28 | India News - Hindustan Times
+- [4/positive] Tax: LTCG, STT tax relief on 2027 Budget radar; govt examining industry suggestions, says FM Sitharaman - The Economic Times
+- [4/mixed] Budget: Budget 2027: Should the ₹45 Lakh Affordable Housing Limit Increase? CREDAI Seeks ₹90 Lakh Cap - theopenpress.in
+- [4/mixed] Tax: Finance Minister Weighs LTCG and STT Changes for Union Budget 2027 - Asianet Newsable
+- [4/positive] : Share Market Rally: 4 वजह से Sensex मजबूत, एक सेक्टर की रौनक में Nifty पहुंचा 25750 के पार - Moneycontrol Hindi
+- [4/positive] IT: Opening Bell: हरे निशान में खुला बाजार, Sensex 144 अंक चढ़ा, Nifty 25727 के पार, IT स्टॉक्स में बंपर तेजी - Money9live
 - [4/positive] IT: Share Market​​​​​​​: शेयर बाजार में तेजी से शुरुआत, सेंसेक्स 84 हजार पार, IT शेयरों में जोरदार उछाल - swadesh news
-- [4/negative] gold,silver: Gold falls 30%, silver crashes 61%: Is the precious metals rally over? What should investors do now? - The Economic Times
-- [4/positive] gold: Gold surges to Rs401,936 per tola as international prices rally - ARYnews.tv
-- [4/positive] Quantum/Technology: IonQ stock rallies on India quantum deal and NSA security push - Crypto Briefing
-- [4/positive] APOLLO: Apollo Micro Wins ₹439.77 Cr Orders; Shares Rise 0.55% - HDFC Sky
-- [4/positive] APOLLO: Apollo Micro Systems Ltd receives defence orders worth Rs 439.77 crore - Multibagg AI
-- [4/positive] APOLLO: Apollo Micro Systems (NSE:APOLLO): What Drove the Rs 4,397.69 Mn Order Win? - Kalkine India
-- [4/positive] BEML: BEML secures INR 320 crore order from Coal India for 190-tonne mining dumpers - PropNewsTime
-- [4/negative] SPICEJET: SpiceJet shares tank 5% post FY26 results, auditor concerns over survival - Business Standard
-- [4/positive] index: Sensex surges 1,534 points, Nifty reclaims 23,000 as falling oil prices boost sentiment - DD News
-- [4/negative] penny stocks: kalind - Empower India among 4 penny stocks that crashed up to 71% in six months - The Economic Times
-- [4/positive] DRREDDY,LAURUS,AUROPHARMA,DIVISLAB: Nifty Pharma up 33% YTD; Dr Reddy's, Laurus, Aurobindo, Divi's at new highs - Business Standard
-- [4/positive] DRREDDY: Dr. Reddy's Laboratories wins U.S. FDA approval for rituximab biosimilar - scanx.trade
-- [4/positive] ANUPAM: Anupam Rasayan to acquire up to 74.20% in Bliss GVS for ₹2,198 crore - scanx.trade
-- [4/positive] Data Center, Semiconductor: Power equipment, data centre and chip testing firms best placed to gain from India's AI boom, says Goldman Sachs - tele.net.in
-- [4/positive] Semiconductor: Semiconductor Firms Among the Top Beneficiaries of India’s AI Boom: Goldman Sachs - Electronics For You BUSINESS
-- [4/positive] HCLTECH: HCLTech exploring $500 million fund to expand AI, deeptech investments - ET Enterprise AI
-- [4/positive] Data Center, Semiconductor: Mixing Station Equipment Market To 2035: Data Center Liquid Cooling and Semiconductor Demand Support 6–8% CAGR - News and Statistics - IndexBox
-- [4/positive] JSWENERGY: JSW Energy Adds 1,858 MW Power Generation Capacity to Reach 15.3 GW; Shares Trade Flat - HDFC Sky
-- [4/positive] ONGC: SENSEX jumps over 140 pts, NIFTY trades above 25,750; ONGC, Dr. Reddy’s, AEL among buzzing stocks - Upstox
-- [4/positive] JSWENERGY: JSW Energy adds 1,858 MW capacity in FY27, installed base crosses 15 GW - ET EnergyWorld
+- [4/positive] : Gold surges to Rs401,936 per tola as international prices rally - ARYnews.tv
+- [4/negative] : Gold, Silver and Copper Plunge; Rebound Outlook Hinges on Supply, Rates - 매일경제
