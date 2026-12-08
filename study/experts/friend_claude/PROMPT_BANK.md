@@ -20,6 +20,7 @@ Har run (research / source-study): jo kaam Claude usage bachaane ke liye bahar h
 - P14 2027 THEMES: 8-10 themes (defence, T&D, renewables/storage, data centre, railways, capital markets, EMS, CDMO, hospitals, housing, shipbuilding...), value chain layers, 2-4 NSE companies per layer (theme revenue %, order book/revenue, PE vs 5y, liquidity, flags), priced-in vs under-noticed, monthly lead signals, failed-theme lessons.
 - P15 RESULTS SEASON Q3 FY27: India PEAD evidence, pre-result run-up, beat/miss, guidance, result-day gap continuation/fade, timing; result dates (heavyweights + holdings AJANTPHARM, GCSL, KARURVYSYA, MAHABANK, NAVINFLUOR, SANSERA, SHYAMMETL, WELCORP; HERO, MCX); 6-10 codeable rules; holders ke risk niyam (high PE >60x).
 
+- DONE 8 Dec 16:30: P21c (POWERGRID tak, screener se), 16 packets. P26 FAIL (dost ke chat me Tickertape connector nahi tha) -> dobara, connector jod kar. Naya: P21d (POWERINDIA se).
 - DIYE 7 Dec 10:25: zip Dost_sab_7Dec.zip = P21c + P26 (insider history) + 55 packets (12-03_10..12-07_05).
 - DONE 3 Dec 17:10: P21b (EICHERMOT tak), P25 (deals 3,757 + insider 178) -> data/deals/. DIYE: P21c (ENRIN se).
 - DONE 3 Dec 16:50: P21 (18 co. tak, BRITANNIA), P22, P23, P24 aaye. DIYE: P21b (BSE se aage), P25 (deals export).
