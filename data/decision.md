@@ -1,9 +1,9 @@
 # फ़ैसला — Tue 08 Dec के लिए (डेटा 2026-12-07)
 
-Mode:  😐 शांत | Nifty 25,699 (200 DMA ऊपर: पूरा size) | VIX 15.1 | breadth 2%
+Mode:  😐 शांत | Nifty 25,921 (200 DMA ऊपर: पूरा size) | VIX 15.0 | breadth 2%
 
 ## आपकी holdings
-- **NAVINFLUOR** 1 @8730.62 → 10699.00 (+22.5%): 🟡 HOLD (तेज़ी trade, fixed target नहीं) — stop 9500 close पर; 20 दिन पर review; 21 दिन हुए — review
+- **NAVINFLUOR** 1 @8730.62 → 10699.00 (+22.5%): 🟡 HOLD (तेज़ी trade, fixed target नहीं) — stop 9500 close पर; 20 दिन पर review; 21 दिन हुए — review | ⚠️ नतीजे 11 Dec
 - **SHYAMMETL** 8 @1252.96 → 1344.40 (+7.3%): 🟡 HOLD (तेज़ी trade, fixed target नहीं) — stop 1165 close पर; 20 दिन पर review; 21 दिन हुए — review
 - **SANSERA** 2 @4277.04 → 5100.10 (+19.2%): 🟡 HOLD (तेज़ी trade, fixed target नहीं) — stop 4400 close पर; 20 दिन पर review; 21 दिन हुए — review
 - **WELCORP** 13 @2182.62 → 2335.00 (+7.0%): 🟡 HOLD — LIMIT SELL 13 @2434.0 (day order, TPIN), stop 2090 close पर
