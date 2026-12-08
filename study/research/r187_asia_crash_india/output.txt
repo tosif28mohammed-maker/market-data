@@ -1,0 +1,65 @@
+events 93
+         set   n    f1  base1     p1    f5  base5     p5   f20  base20    p20  up20%  rot20  tgt%  stop%  tr_avg
+0        ALL  93  0.58   0.05  0.000  0.92   0.27  0.026  1.11    1.11  0.505     55  -0.79    37     53    0.60
+1  1998-2012  71  0.57   0.05  0.001  1.00   0.27  0.025  0.88    1.11  0.611     51  -0.86    38     58    0.41
+2    2013-26  22  0.59   0.05  0.033  0.64   0.27  0.296  1.83    1.11  0.304     68  -0.59    32     36    1.24
+3    2023-26  14  0.59   0.05  0.072  1.03   0.27  0.184  2.55    1.11  0.205     79  -0.48    29     29    1.49
+
+SCENARIOS (India same-day reaction)
+          n    f5   f20   up20    tgt    tr
+scen                                       
+big_dn   33  0.75  1.80  54.55  33.33  0.09
+mild_dn  26  0.97  2.21  57.69  38.46  0.73
+flat_up  34  1.04 -0.41  52.94  38.24  1.01
+
+ above200
+           n   f20   up20   tgt    tr
+above200                             
+False     60  1.94  55.00  40.0  1.04
+True      33 -0.41  54.55  30.3 -0.20
+
+ vix_hi
+         n   f20   up20    tgt    tr
+vix_hi                              
+False   16  0.72  62.50  37.50  1.34
+True    21  2.29  57.14  28.57  0.46
+
+ us_prev<=-1.5
+        n   f20   up20    tr
+us_dn                       
+False  61  2.23  63.93  1.30
+True   32 -1.03  37.50 -0.73
+98-12 {'size': {'big_dn': 27, 'mild_dn': 17, 'flat_up': 27}, 'mean': {'big_dn': 1.96, 'mild_dn': 2.82, 'flat_up': -1.42}}
+13-26 {'size': {'big_dn': 6, 'mild_dn': 9, 'flat_up': 7}, 'mean': {'big_dn': 1.05, 'mild_dn': 1.07, 'flat_up': 3.46}}
+              kr   tw    d0  us_prev    f1    f5    f20  rot20  above200 vix_hi        tr   how     scen  us_dn
+2025-04-07  -5.6 -9.7 -2.95    -5.97  1.49  5.34   8.64  -2.06     False  False  5.750000   tgt   big_dn   True
+2026-02-02  -5.3 -1.4 -0.73    -0.43  2.54  2.94  -1.75 -27.90     False   True -3.250000  stop  mild_dn  False
+2026-03-04 -12.1 -4.4 -1.40    -0.94  1.14 -2.85  -6.33 -13.34     False   True -3.250000  stop  mild_dn  False
+2026-03-23  -6.5 -2.4 -2.46    -1.51  1.89  0.60   5.46 -14.33     False   True  5.750000   tgt   big_dn   True
+2026-05-15  -6.1 -1.4 -0.21     0.77  0.10  0.24   1.36 -12.69     False   True  1.114119  time  flat_up  False
+2026-06-05  -5.5 -1.3 -0.16     0.41 -0.97  1.73   5.44   6.78     False   True  5.193891  time  flat_up  False
+2026-06-23 -10.0 -1.3 -1.16    -0.37  1.04  0.95   0.73  17.87     False  False  0.477510  time  mild_dn  False
+2026-07-08  -5.3  0.6 -2.15    -0.45  0.31  0.89   2.72  11.66     False   True  2.465426  time   big_dn  False
+2026-07-24  -5.7 -2.7 -0.43    -1.21  1.02  2.68   1.95  -1.38     False  False  1.697225  time  flat_up  False
+2026-08-19  -5.8 -1.3 -0.42    -0.69  0.82  0.73  -3.37  -7.15     False  False -3.250000  stop  flat_up  False
+2026-10-13  -5.5 -1.9  1.54    -0.06 -0.34  0.93  12.15  23.63     False  False  5.750000   tgt  flat_up  False
+2026-11-05  -5.3 -3.2  2.60     1.58  2.17  2.88   6.52   9.49      True   True  5.750000   tgt  flat_up  False
+
+--- CONTROL: India days with same-day move matched, no Asia crash
+big_dn event f1 1.09 win 73 | control f1 -0.04 win 53 n 342
+mild_dn event f1 0.6 win 77 | control f1 -0.06 win 48 n 1539
+flat_up event f1 0.06 win 50 | control f1 0.09 win 54 n 5064
+f1 win% all events 66  median 0.38
+above200 check, last sx/dma 84406.9375 77114.63515449999 2026-12-08 00:00:00
+by year-half f1: {'size': {1995: 19, 2000: 31, 2005: 17, 2010: 4, 2015: 3, 2020: 7, 2025: 12}, 'mean': {1995: 0.3, 2000: 0.45, 2005: 1.29, 2010: -0.18, 2015: 0.98, 2020: -0.16, 2025: 0.93}}
+
+--- KEY: event & India d0<=-0.5 -> next day, vs control (India d0<=-0.5, no Asia crash), shuffle
+n 59 f1 0.87 win 75 ctrl -0.05 p 0.0
+98-12 44 0.94 win 73 f5 1.0
+13-26 15 0.69 win 80 f5 0.4
+23-26 7 0.81 win 86 f5 0.9
+       size  mean  <lambda_0>
+us_dn                        
+False    36  0.92       72.22
+True     23  0.80       78.26
+avg win 1.65 avg loss -1.39
