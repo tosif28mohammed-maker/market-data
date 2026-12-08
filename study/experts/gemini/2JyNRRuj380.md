@@ -1,0 +1,17 @@
+# The Only VWAP Scalping Strategy You Need for High Accuracy Entries
+स्रोत: transcript: adib noorani · https://www.youtube.com/watch?v=2JyNRRuj380 · Gemini ने पढ़ा 2026-12-08 20:41 UTC
+
+## Point-by-point
+- Indicator Setup: 3-minute timeframe par VWAP (Session VWAP, Source = HLC/3, Bands turned off) ke saath 13 EMA (Fast) aur 21 EMA (Slow) Source = Close use karte hain.
+- Trend Strength Filter: 13 EMA aur 21 EMA ke beech jitna zyada gap hoga, trend utna strong mana jaayega. Agar 13 aur 21 EMA ek doosre ke bilkul paas aa kar criss-cross karne lagein, toh trend thak chuka (exhaust) hai.
+- Bullish Condition: Long trade ke liye Price > 13 EMA > 21 EMA ki alignment honi chahiye. Jab price VWAP ko upar ki taraf cross kare ya VWAP ko test/retest karke bullish candle banaye, tab buy set up banta hai.
+- Bearish Condition: Short trade ke liye Price < 13 EMA < 21 EMA ki alignment honi chahiye. Jab price VWAP ko neeche ki taraf cross kare ya neeche se VWAP ko retest karke bearish candle banaye, tab sell set up banta hai.
+- Entry & Buffer: Buy entry signal candle ke high ke upar 0.03 buffer rakh kar hoti hai. Sell entry signal candle ke low ke neeche 0.03 buffer rakh kar hoti hai.
+- Stop Loss: Long trade me signal candle ke low ke neeche (ya 2 candle neeche) SL hota hai. Short trade me signal candle ke high ke upar SL hota hai.
+- Filters: (1) Agar signal candle bahut badi (huge candle) ho toh trade skip karein kyunki SL bada ho jaata hai. (2) Din ke aakhiri mins me (jaise 3:18 PM ke baad) intraday trade nahi lena hai.
+- Risk & Trade Management (Duality Principle): Minimum 2 lots se trade karein. 1st lot ko 1:1 Risk-Reward par profit book karein. 1st lot book hote hi 2nd lot ka SL Cost-to-Cost (Breakeven) par le aayein aur 1:2, 1:3 ya trailing profit ke liye hold karein.
+
+## Niyam
+- [new/yes] 3-minute chart par jab Price > 13 EMA > 21 EMA ho aur price VWAP (HLC/3) ko cross/retest kare, toh candle high + 0.03 buffer par Buy karein; SL candle low par rakhein aur 1:1 par 50% position book karke baki breakeven par trail karein. | entry: Price > 13 EMA > 21 EMA filter active hone par jab price VWAP (HLC/3) ko upar cross kare ya touch/retest karke bounce kare, toh signal candle ke High + 0.03 buffer par Buy entry lein | exit: 1:1 Risk-Reward par 50% (1 lot) book karein, baaki position ka SL cost-to-cost (breakeven) move karein aur 1:2 ya 1:3 target tak trail karein | stop: Signal candle ke low ke neeche (ya 2 candle low ke neeche)
+- [new/yes] 3-minute chart par jab Price < 13 EMA < 21 EMA ho aur price VWAP (HLC/3) ko neeche cross/retest kare, toh candle low - 0.03 buffer par Short Sell karein; SL candle high par rakhein aur 1:1 par 50% book karke baki breakeven par trail karein. | entry: Price < 13 EMA < 21 EMA filter active hone par jab price VWAP (HLC/3) ko neeche cross kare ya neeche se retest karke girne lage, toh signal candle ke Low - 0.03 buffer par Short Sell lein | exit: 1:1 Risk-Reward par 50% (1 lot) profit book karein, baaki lot ka SL breakeven par layein aur 1:2 ya 1:3 target ke liye hold/trail karein | stop: Signal candle ke high ke upar (ya 2 candle high ke upar)
+- [new/yes] Intraday 3-min scalping setups me agar signal candle unusually badi (huge candle) ho ya timing 3:18 PM ke baad ki ho, toh trade me entry bilkul na lein. | entry: Trade skip karein agar signal candle abnormal badi ho (jisse SL ka risk size bada ho jaye) YA timing market close ke paas (3:18 PM ke baad) ho | exit: N/A | stop: N/A

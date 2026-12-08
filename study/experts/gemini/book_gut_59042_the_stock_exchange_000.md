@@ -1,0 +1,15 @@
+# The Stock Exchange (Charles Duguid, 1913) - Trading & Investment Rules
+स्रोत: book: gut_59042_the_stock_exchange.txt · gut_59042_the_stock_exchange.txt · Gemini ने पढ़ा 2026-12-08 20:41 UTC
+
+## Point-by-point
+- Kitaab 1913 ke London Stock Exchange (LSE) ke dhancha, jobber-broker system, settlement, options aur stock categories ko detail me samjhati hai.
+- Trustee Stocks Filter: Trustee-grade safety ke liye company ko kam se kam 10 saal tak ordinary stock par 3% se 5% dividend ka continuous track record dikhana zaruri hai.
+- Stagging Effect (IPO Flipping): Enormously oversubscribed issues me Stags dwara listing ke baad ki jaane wali heavy selling ke karan price 1-3 mahino me issue price se neeche gir jata hai.
+- Option Pricing Principle: Call aur Put option ke premiums same strike/spot par barabar hote hain kyunki current market price market consensus ko reflect karti hai; volatility ke hisab se premium 0.5% (low vol) se 5% (high vol) hota hai.
+- Promoter/Vendor Share Restriction: Public allotment ke kam se kam 6 mahine baad hi vendor/promoter shares me settlement allow honi chahiye taaki insider dumping se bacha ja sake.
+
+## Niyam
+- [new/yes] Trustee Quality Investment Filter: Fixed income ya preference stocks me invest karne se pehle confirm karein ki company ne pichhle kam se kam 10 saal tak continuous minimum 3% (railways/infrastructure) ya 5% (utilities/water) dividend pay kiya ho. | entry: Jab company 10-year continuous dividend track record (>=3% p.a.) complete kare aur preference/debenture stock fair valuation par mile. | exit: Agar 10-year track record break ho ya dividend 3% se neeche gir jaaye. | stop: number nahi diya
+- [known/yes] Oversubscribed Issue Post-Listing Stag Dumping Protection: 30x se zyadah oversubscribed IPOs/loans me listing ke turant baad open market se khareedne se bachein, kyunki Stags ki profit-booking se price 1-3 mahine me listing price/issue price ke neeche aane ki sambhavna rehti hai. | entry: Listing ke 1-3 mahine baad jab Stag dumping absorb ho jaaye aur price stabilize hone lage. | exit: Target/Exit point original issue parameters par nirbhar. | stop: number nahi diya
+- [new/yes] Long Call Synthetic Profit Locking (Operating Against Option): Jab Long Call Option me stock target price tak pahunch jaaye par option expiry me samay baaki ho, to underlying spot/futures ko sell karke profit lock karein aur intermediate settlement carry over karein. | entry: Long Call position lene ke baad jab underlying stock me bada move aaye (jaise 5-10% rise) to equivalent quantity Underlying spot/future short/sell karein. | exit: Option Expiry day par dono leg close karein (Call exercise karke delivery match karein ya net payout book karein). | stop: Max risk limited to initial call option premium paid.
+- [new/yes] Promoter/Vendor Share Lock-in Governance Filter: Micro-cap ya nayi listed companies me jahan vendor/promoter ko shares issue hue hon, kam se kam 6 mahine tak underlying stock me long position na banayein jab tak promoter shares lock-in period me hon. | entry: 6-month vendor lock-in expiry aur market absorption ke baad. | exit: number nahi diya | stop: number nahi diya

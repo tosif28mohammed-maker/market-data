@@ -1,0 +1,13 @@
+# Nifty 25000 or 26000 First? Is Crossing 26,000 Now Tough? Anil Singhvi Explains
+स्रोत: transcript: Zee Business · https://www.youtube.com/watch?v=AQRVZkP9iY0 · Gemini ने पढ़ा 2026-12-08 20:41 UTC
+
+## Point-by-point
+- Nifty Resistance Zone: 25,900 se 26,375 ek multi-attempt resistance zone hai. Jab tak Nifty 26,000 aur uske baad 26,400 ke upar decisive breakout na de, tab tak broader index range-bound rahega aur market sector/stock-specific chalega.
+- Macro Breakout Prerequisites: Nifty ko 26,000 ke upar sustain karne ke liye do macro conditions zaroori hain: (1) Crude oil $88-$90 per barrel ke niche trade kare, aur (2) FIIs cash market me ₹4,000-₹5,000 crore ki net buying lagataar 2-4 din karein.
+- Midcap/Smallcap vs Nifty Breakdown Threshold: Consolidation phase mein Midcap aur Smallcap stocks large-cap index se behtar perform karte hain jab tak Nifty do critical supports—pehle 25,350 aur uske baad 25,000—ko na tode. Agar Nifty 25,350 ke upar bana rehta hai, to broader market long bias safe rehta hai.
+- Policy Day Market Transmission Hierarchy: Policy/RBI event days par Bank Nifty pehle move karta hai; Bank Nifty Nifty ko drive karta hai, aur Nifty stabilize/rally hone par hi Midcap aur Smallcap me aggressive buying aati hai.
+
+## Niyam
+- [twist/yes] Nifty major resistance (26,000) breakout tab tak attempt na karein jab tak Crude oil $88-$90 ke niche na aaye aur FII cash segment me lagataar 2-4 din ₹4,000-₹5,000 crore ki net buying na karein; tab tak market 25,900-26,400 zone me range-bound rahega. | entry: 26,000 / 26,400 breakout par long tabhi lein jab Crude < $88-$90 ho aur FII net buying >= ₹4,000-₹5,000 cr ho | exit: Resistance zone 25,900-26,375 ke paas rejection par profit booking | stop: Breakout candle ka low ya previous day low
+- [new/yes] Midcap aur Smallcap long positions tab tak hold rakhein jab tak Nifty 25,350 (aur ultimate 25,000) ka support break na kare; Nifty consolidation ke dauran Mid/Small caps outperform karte hain. | entry: Midcap/Smallcap breakout stocks me long entry jab Nifty > 25,350 consolidate kar raha ho | exit: Midcap/Smallcap long positions cut karein agar Nifty 25,350 ke niche close de | stop: Nifty close below 25,350 (trailing hard exit below 25,000)
+- [new/partly] RBI Policy / Interest rate event days par trading transmission flow follow karein: Bank Nifty breakout pehle Nifty ko lead karega, fir Nifty ka confirmation Midcap/Smallcap rally trigger karega. | entry: Bank Nifty me policy outcome ke baad directional breakout aane par Nifty aur selective high-beta stocks me follow-through entry lein | exit: Day close ya trailing pivot level | stop: Bank Nifty pre-policy range ka opposite extreme
