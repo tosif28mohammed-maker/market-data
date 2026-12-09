@@ -1,0 +1,57 @@
+{
+ "video_id": "ThPwDqT4cXA",
+ "url": "https://www.youtube.com/watch?v=ThPwDqT4cXA",
+ "title": "Why Option Sellers Still Lose Money (Even With a Good Strategy)",
+ "channel": "The Trading Scholar",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-09 19:32",
+ "result": {
+  "strategy": "Diversified Single Trade with Adjustments",
+  "initial_capital": 500000,
+  "example_trade": {
+   "entry_price": 42000,
+   "target_price": 6850,
+   "stop_loss_percentage": 16,
+   "stop_loss_amount": 8000,
+   "lot_size": 100000,
+   "max_loss": 8000,
+   "profit": 20000
+  },
+  "risk_management": {
+   "max_loss_per_trade": 10,
+   "max_loss_percentage": 10,
+   "recovery_percentage": 3,
+   "example_recovery": {
+    "initial_capital": 400000,
+    "max_loss": 38000,
+    "profit": 6200
+   },
+   "example_diversification": {
+    "capital": 500000,
+    "lots": 20,
+    "entry_price": 7000,
+    "stop_loss_percentage": 7,
+    "stop_loss_amount": 14000,
+    "recovery_percentage": 3
+   }
+  },
+  "adjustment_strategy": {
+   "average_profit_target": 1,
+   "average_stop_loss": -1,
+   "example_adjustment": {
+    "initial_stop_loss": 16000,
+    "adjusted_stop_loss": 14000,
+    "profit": 2000
+   }
+  },
+  "option_trading": {
+   "weekly_average_profit": 1,
+   "example_option_trade": {
+    "entry_price": 10,
+    "stop_loss": 1,
+    "profit": 7
+   }
+  }
+ }
+}
