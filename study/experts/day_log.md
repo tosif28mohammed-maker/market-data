@@ -462,3 +462,4 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - Test r203 (test_queue: monthly 20EMA two-step exit बनाम simple close exit, u500 4104 सौदे): two-step median −7.1 बनाम −5.9, excess −3.6 बनाम −3.1, सिर्फ़ 34% सौदों में बेहतर → **बेकार**.
 - Test r204 (AI-B83F09 Nifty futures discount ≥25 pts = bearish, nse_hist 2010-26): अगले दिन O→C +0.17 (आम −0.06), 20d +1.7; non-overlap 5d +1.09 → **बेकार** (उल्टा हल्का bullish). test_queue AI-B91870 (r203) भी done.
 - Test r205 (test_queue के 9 index-intraday नियम, Kaggle 1-min 2015-26): 60-min ORB breakout→15:15 +4.5 pts (t 2.6, ratio 1.16) **अभी analysis में** (trend-day परिवार); 30m retest, 5m reversal, BankNifty 2:20, PDH-short, 60m Donchian (B&H से आधा), SMMA 11/21, 200EMA engulfing → **बेकार**. test_queue में 9 done.
+- r200e coin-flip control: zone breakout दिशा +5.5 pts बनाम उल्टी −0.8, random +1.3 → दिशा में असली जानकारी (analysis-मज़बूत पक्का).
