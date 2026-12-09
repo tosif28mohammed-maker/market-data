@@ -19,7 +19,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 E = os.path.join(ROOT, 'study', 'experts'); OUT = os.path.join(E, 'auto_test')
 SPECS, RES, SUM = (os.path.join(OUT, f) for f in ('specs.jsonl', 'results.csv', 'summary.md'))
 COLS = ['rule_id', 'key', 'category', 'target', 'side', 'entry', 'entry_at', 'hold', 'exit', 'stop', 'tgt', 'verdict', 'trades',
-        'avg_net', 'win', 'edge', 't', 'edge_h1', 'edge_h2', 'robust', 'utc', 'note']
+        'avg_net', 'win', 'edge', 'med_edge', 't', 'edge_h1', 'edge_h2', 'robust', 'utc', 'note']
 COST = {'NIFTY': 0.05, 'BANKNIFTY': 0.05, 'STOCKS': 0.25}
 BAD = re.compile(r'__|\b(import|lambda|exec|eval|open\s*\(|getattr|globals|locals)\b|\.[A-Za-z_]')
 MAX_TESTS = int(os.environ.get('MAX_TESTS', '150'))
@@ -113,6 +113,13 @@ def simulate(D, ns, sp):
                 hit = alive & sh(X.astype(float), k).astype(bool) & np.isfinite(cr); R[hit] = cr[hit]; alive &= ~hit
             if k == hold:
                 R[alive] = cr[alive]
+    if C.shape[1] > 1:                                                          # STOCKS: split/bonus galti wale trade hatao
+        with np.errstate(invalid='ignore', divide='ignore'):
+            d1 = np.abs(np.vstack([np.full((1, C.shape[1]), np.nan), C[1:] / C[:-1] - 1]))
+        big = np.nan_to_num(d1, nan=0) > 0.35
+        cnt = np.cumsum(big, axis=0)
+        win = cnt - np.vstack([cnt[hold:], np.full((hold, C.shape[1]), cnt[-1])])   # (t, t+hold] me koi bada jhatka?
+        R[win != 0] = np.nan
     return R, hold
 
 
@@ -134,7 +141,7 @@ def stats(D, ns, sp, target):
     def t_of(x): return float(np.mean(x) / (np.std(x, ddof=1) / np.sqrt(len(x)))) if len(x) > 2 and np.std(x) > 0 else 0.0
     h = len(diff) // 2
     return dict(trades=len(take), avg_net=float(np.mean(val) - cost), win=float(np.mean(val - cost > 0) * 100),
-                edge=float(np.mean(diff)), t=t_of(diff), edge_h1=float(np.mean(diff[:h])), edge_h2=float(np.mean(diff[h:])))
+                edge=float(np.mean(diff)), med_edge=float(np.median(diff)), t=t_of(diff), edge_h1=float(np.mean(diff[:h])), edge_h2=float(np.mean(diff[h:])))
 
 
 NUM = re.compile(r'(?<![\w.])\d+(?:\.\d+)?')
@@ -168,7 +175,7 @@ def test(sp):
             pass
     m['robust'] = ok / n if n else 0.0
     good = m['edge'] > 0 and m['avg_net'] > 0
-    if good and m['t'] >= 2 and m['edge_h1'] > 0 and m['edge_h2'] > 0 and m['robust'] >= 0.6: m['verdict'] = 'PASS'
+    if good and m['t'] >= 2 and m['med_edge'] > 0 and m['edge_h1'] > 0 and m['edge_h2'] > 0 and m['robust'] >= 0.6: m['verdict'] = 'PASS'
     elif m['edge'] > 0 and m['t'] >= 1.5: m['verdict'] = 'WEAK'
     else: m['verdict'] = 'FAIL'
     return target, m, f'{n} variants'
@@ -180,7 +187,8 @@ def norm(sp): return json.dumps({k: sp.get(k) for k in ('target', 'side', 'entry
 def main():
     specs = [json.loads(l) for l in open(SPECS, encoding='utf-8') if l.strip()] if os.path.exists(SPECS) else []
     old = list(csv.DictReader(open(RES, encoding='utf-8'))) if os.path.exists(RES) else []
-    did = {r['rule_id'] for r in old}
+    re_ids = set(os.environ.get('RETEST', '').split(','))
+    did = {r['rule_id'] for r in old} - re_ids
     by_key = {(r['key'] or '').lower() + '|' + (r['target'] or ''): r for r in old if r['verdict'] in ('PASS', 'WEAK', 'FAIL', 'KAM DATA') and r['key']}
     by_spec = {}
     new = []; tested = 0
@@ -216,7 +224,9 @@ def main():
         w = not os.path.exists(RES)
         with open(RES, 'a', newline='', encoding='utf-8') as f:
             wr = csv.DictWriter(f, COLS); w and wr.writeheader(); wr.writerows(new)
-    allr = old + new
+    last = {}
+    for r in old + new: last[r['rule_id']] = r
+    allr = list(last.values())
     from collections import Counter
     cnt = Counter(r['verdict'] for r in allr)
     q = list(csv.DictReader(open(os.path.join(E, 'test_queue.csv'), encoding='utf-8')))
