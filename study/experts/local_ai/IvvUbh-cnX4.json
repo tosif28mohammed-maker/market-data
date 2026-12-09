@@ -1,0 +1,76 @@
+{
+ "video_id": "IvvUbh-cnX4",
+ "url": "https://www.youtube.com/watch?v=IvvUbh-cnX4",
+ "title": "Stock Trading: Moving Averages",
+ "channel": "Charles Schwab",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-09 12:10",
+ "result": {
+  "title": "Stock Trading: Moving Averages",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Speaker kehta hai 20-day moving average ka use short-term uptrends, downtrends, and sideways trends ke identification mein kar sakte hain.",
+   "50-day moving average ka use intermediate-term trends ke identification mein kar sakte hain.",
+   "200-day moving average ka use long-term trends ke identification mein kar sakte hain."
+  ],
+  "rules": [
+   {
+    "rule": "20-day moving average ke upar ho to agle din high ke upar entry, stop pichhle 10 din ka low, target 2x risk",
+    "type": "swing",
+    "market": "stocks",
+    "timeframe": "daily",
+    "entry": "agle din high ke upar",
+    "exit": "target 2x risk",
+    "stop": "10 din ka low",
+    "conditions": "20-day moving average ke upar ho",
+    "testable": "partly",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "numerical",
+    "group": "buy_sell",
+    "verified": ""
+   },
+   {
+    "rule": "50-day moving average ke upar ho to agle din high ke upar entry, stop pichhle 10 din ka low, target 2x risk",
+    "type": "swing",
+    "market": "stocks",
+    "timeframe": "daily",
+    "entry": "agle din high ke upar",
+    "exit": "target 2x risk",
+    "stop": "10 din ka low",
+    "conditions": "50-day moving average ke upar ho",
+    "testable": "partly",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "numerical",
+    "group": "buy_sell",
+    "verified": ""
+   },
+   {
+    "rule": "200-day moving average ke upar ho to agle din high ke upar entry, stop pichhle 10 din ka low, target 2x risk",
+    "type": "swing",
+    "market": "stocks",
+    "timeframe": "daily",
+    "entry": "agle din high ke upar",
+    "exit": "target 2x risk",
+    "stop": "10 din ka low",
+    "conditions": "200-day moving average ke upar ho",
+    "testable": "partly",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "numerical",
+    "group": "buy_sell",
+    "verified": ""
+   }
+  ],
+  "type": "swing"
+ }
+}
