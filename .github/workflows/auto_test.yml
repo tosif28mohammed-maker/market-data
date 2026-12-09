@@ -33,7 +33,7 @@ jobs:
         run: git clone -q --depth 1 --filter=blob:none --sparse --branch universe500 "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" /home/runner/u500 && (cd /home/runner/u500 && git sparse-checkout set u1000/daily u2000/daily) || echo "u500 clone failed"
       - name: test (sirf code)
         timeout-minutes: 50
-        env: { U500: '/home/runner/u500', NI_CACHE: '/home/runner/ni_panel.pkl', MAX_TESTS: '200', RETEST: ${{ github.event.inputs.retest }} }
+        env: { U500: '/home/runner/u500', NI_CACHE: '/home/runner/ni_panel.pkl', MAX_TESTS: '200', RETEST: '${{ github.event.inputs.retest }}' }
         run: python scripts/auto_tester.py
       - run: |
           git config user.name "market-data-bot"
