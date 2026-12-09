@@ -496,3 +496,4 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - r219b: WCS list के अंदर P/E सस्ता आधा (3y 7/11, 5y 4/9), RoE, पिछला CAGR — कोई टिकाऊ split नहीं → **बेकार**.
 - Test r220 (test_queue technical 5, u500): 3-दिन breakout (AI-CB62F0), breakout retest (AI-80F496) + weekly HH (AI-BE4742), downtrend 1% breakout (AI-8F0675) → **बेकार**; 'entry के पास resistance हो तो मत लो' (AI-A7FEFA) **उल्टा** निकला (high के ≤3% पास वाले 20d +0.30 बनाम ≥10% दूर −0.97) → बेकार.
 - Test r221 (AI-4AC22A short-unwinding में F&O शेयर आगे?): 14 दौर 2010-26, 60d F&O − non-F&O (same turnover bucket) −2.16pp, सिर्फ़ 29% में आगे (control −0.56) → **बेकार** (उल्टा).
+- Test r222 (WCS30 R4 mid-cap band, survivorship-free F&O panel, OI-value size proxy): 5y CAGR top 10.0 / mid 10.7 / bottom 10.1, mid>top 6/11; 3y 8/13 → **बेकार** (4x वाले छोटे हिस्से में ज़्यादा, पर औसत बराबर).
