@@ -26,3 +26,7 @@ live (29 Oct–8 Dec) में Nifty दिन में ऊपर (open→clos
 ## फ़ैसला
 **काम का (प्रस्ताव, paper only)**: GAPFADE stop = entry+2% (5m-high+0.5% की जगह), कोई target/आधा बेचना नहीं, exit 15:15. बार: जीत 42% (≥40), ratio 2.06, avg +0.50% cost के बाद; 3 साल h1 पर भी पक्का. Engine बदलना daily_strategy run / Tosif OK से.
 सीमा: survivorship (आज के symbols), 5m सिर्फ़ 83 दिन, h1 entry open (9:20 नहीं), slippage 0.12% में मान लिया.
+
+## r196e — बाज़ार filter (h1 3 साल, stop 2%, पिछले दिन की जानकारी)
+- Nifty gap-up >0.3% दिन: 0.78 / 0.79 (H1/H2) — **बुरा नहीं**, skip filter बेकार (5m live का −0.09 छोटा sample था).
+- पिछले दिन Nifty 20DMA के नीचे: 0.96/0.83 बनाम ऊपर 0.62/0.55; 5-दिन Nifty −2% से ज़्यादा गिरा: 1.05/0.94 बनाम +2%+ ऊपर 0.63/0.58. दोनों halves में एक जैसा → तेज़ी के बाज़ार में fade कमज़ोर (पर फिर भी +). Filter से skip नहीं, ज़्यादा-से-ज़्यादा size छोटा (Nifty>20DMA पर) — paper में अलग line से जाँचना.
