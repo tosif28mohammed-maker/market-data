@@ -198,3 +198,502 @@
 {"rule_id": "AI-745ECE", "category": "not_testable", "key": "intraday max two entries per day single stock", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:20"}
 {"rule_id": "AI-1D0BA2", "category": "not_testable", "key": "negative rumors solid fundamentals buy strategy", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:20"}
 {"rule_id": "AI-1F1C8D", "category": "options", "key": "expiry day short otm strangle index strategy", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:20"}
+{"rule_id": "AI-01E624", "category": "intraday", "key": "dual supertrend alignment short option", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-09 13:27"}
+{"rule_id": "AI-15F2E6", "category": "intraday", "key": "gap up supertrend pullback short option", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-09 13:27"}
+{"rule_id": "AI-D594C9", "category": "options", "key": "monthly premium cushion weekly strangle sell", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-09 13:27"}
+{"rule_id": "AI-DC9C1F", "category": "options", "key": "intraday option selling target ten points", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-09 13:27"}
+{"rule_id": "AI-3485CF", "category": "daily_price", "key": "post earnings swing entry above 180", "spec": {"target": "NIFTY", "side": "long", "entry": "(close > 180)", "entry_at": "close", "hold_days": 10, "exit": "(close <= 160) | (close >= 220)", "stop_pct": null, "target_pct": null}, "model": "openai/gpt-oss-120b", "utc": "2026-12-09 13:27"}
+{"rule_id": "AI-9B3ACF", "category": "fundamentals", "key": "index returns follow EPS growth", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-09 13:27"}
+{"rule_id": "AI-44CD57", "category": "fundamentals", "key": "banking stocks RoA valuation filter", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-09 13:27"}
+{"rule_id": "AI-74E75E", "category": "fundamentals", "key": "high PE stocks require earnings doubling", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-09 13:27"}
+{"rule_id": "AI-18F519", "category": "fundamentals", "key": "prefer improving RoE trajectory", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-09 13:27"}
+{"rule_id": "AI-72F812", "category": "fundamentals", "key": "FCF to PAT >100% long filter", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-09 13:27"}
+{"rule_id": "AI-5834AB", "category": "macro_cross", "key": "10yr bond yield rise contracts forward PE", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-013224", "category": "fundamentals", "key": "high dividend yield defensive downside protection", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-A900AF", "category": "not_testable", "key": "broad market ETF SIP long term allocation", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-7656A5", "category": "not_testable", "key": "avoid severe sector underweight versus benchmark", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-354B00", "category": "macro_cross", "key": "overweight capital goods financials digital after capex", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-EC9243", "category": "not_testable", "key": "select stocks with long term upward chart trend", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-9FB770", "category": "fundamentals", "key": "promoter pledged shares less than or equal 25", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-CC5A13", "category": "fundamentals", "key": "total debt decreasing year over year or zero", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-864381", "category": "not_testable", "key": "initial six month strategy test at 10 percent size", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-9BFB96", "category": "fundamentals", "key": "revenue doubles year over year consecutive years", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-110B45", "category": "not_testable", "key": "early catalyst screen for small caps", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-75BAEC", "category": "not_testable", "key": "high growth sector filter for multibaggers", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-5FD5E6", "category": "not_testable", "key": "5-year sales profit growth with ROE", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-6AE1AB", "category": "not_testable", "key": "30-year index compounding beats inflation", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-1EEC90", "category": "not_testable", "key": "prefer low-cost index funds over active", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-F95E46", "category": "not_testable", "key": "insurance float capital underwriting discipline screen", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-0AA4D0", "category": "intraday", "key": "intraday long short on dual timeframe strong rating", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-0CE504", "category": "not_testable", "key": "swing entry when daily weekly monthly strong buy", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-A26F12", "category": "not_testable", "key": "short setup when five timeframes strong sell", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-693114", "category": "not_testable", "key": "quality compounder 11-filter fundamental screen", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-64B0B9", "category": "not_testable", "key": "SLBM yield 4-6% per annum", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-F503FE", "category": "intraday", "key": "50 EMA crosses above 100 EMA and 50 EMA above VWAP", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-F0D533", "category": "intraday", "key": "15-min turnover >20 Cr, pullback red candle high, entry at 5-min close", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-3A015D", "category": "intraday", "key": "use turnover for breakout filter", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-08DE88", "category": "intraday", "key": "mark first hour high/low", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-707919", "category": "intraday", "key": "liquidity-sweep candle after first", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-CF6A79", "category": "intraday", "key": "enter opposite of sweep at close", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-F8964E", "category": "intraday", "key": "SL at sweep extreme capped 0.5% NIFTY", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-B6F8F7", "category": "intraday", "key": "1:2 risk-reward target", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-A3F99C", "category": "intraday", "key": "short after support break, SL high, target 40-50 points", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-880A5F", "category": "intraday", "key": "scalp long pullback candle", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-E442B9", "category": "intraday", "key": "Bank Nifty long above support zone", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-8236FD", "category": "intraday", "key": "trade only if candle closes in desired direction", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-CE2FFB", "category": "options", "key": "Nifty options entries 09:45-11:00 AM", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-BE02DD", "category": "options", "key": "avoid option buying 11:00-13:00 AM", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-AA1706", "category": "options", "key": "secondary option setup 13:00-14:00 PM", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-6C682F", "category": "intraday", "key": "ignore new trend 14:00-14:45 PM", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-5E55FA", "category": "options", "key": "avoid option entry 14:45-15:30 PM", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-7E254B", "category": "intraday", "key": "avoid trade 09:15-09:45 AM Monday", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-49B81F", "category": "options", "key": "trend-following option trades Wed Thu", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-BDAB05", "category": "intraday", "key": "Friday afternoon trend entries", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-48E5D7", "category": "not_testable", "key": "Pre-entry stop-loss placement required", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-AB349D", "category": "not_testable", "key": "Limit to 2-3 trades per day", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-116F5C", "category": "options", "key": "Nifty 8 DTE 1:3:2 Call Ratio Spread", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-EBF782", "category": "options", "key": "Max credit <=0.6% OTM shift filter", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-0322FA", "category": "not_testable", "key": "Low VIX high debit no-trade rule", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-CC707A", "category": "options", "key": "Black Swan gap-up liquidity delay exit", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-CC73A3", "category": "intraday", "key": "Long entry after EMA touch bullish candles", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-B34185", "category": "intraday", "key": "Short entry after EMA touch bearish candles", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-530CF7", "category": "intraday", "key": "4-hour trend determines 15-min trade direction", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-69C1B0", "category": "intraday", "key": "bearish fair value gap 15m short", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-BCE754", "category": "intraday", "key": "stop loss above recent swing high or fvg", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-3438C1", "category": "intraday", "key": "target short trade recent swing low", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-9226FF", "category": "not_testable", "key": "minimum risk to reward ratio filter", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-6C3DBA", "category": "intraday", "key": "higher timeframe multi timeframe alignment", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-408753", "category": "intraday", "key": "liquidity sweep and fair value gap entry", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-E7095C", "category": "intraday", "key": "retest of breakout level entry", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-EC161E", "category": "intraday", "key": "failed breakout opposite trade watchlist", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-5A7CB0", "category": "intraday", "key": "avoid breakout in high intraday volatility", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-59C0B5", "category": "intraday", "key": "avoid breakout near 52 week extremes without momentum", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-F60BB8", "category": "intraday", "key": "three consecutive higher highs increasing volume intraday breakout", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-8698CD", "category": "intraday", "key": "exhaustion breakout reversal short intraday confirmation", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-43B35C", "category": "not_testable", "key": "hidden order block breakout depth of market", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-29D1E1", "category": "intraday", "key": "vwap vs days open intraday direction filter", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-07EF09", "category": "intraday", "key": "days open vwap distance mean reversion intraday", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-04A5C5", "category": "macro_cross", "key": "gold silver ratio high long silver macro", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-65974B", "category": "macro_cross", "key": "silver breakout us 10y yield drop macro", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-009790", "category": "options", "key": "short silver otm put high implied volatility", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-D4E7A1", "category": "not_testable", "key": "dollar cost average scale in high volatility commodities", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-73BA6A", "category": "macro_cross", "key": "avoid precious metals long high yield dollar index", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:28"}
+{"rule_id": "AI-85DE70", "category": "not_testable", "key": "split capital backup reserve active capital management", "spec": null, "model": "gemini-3.8-flash", "utc": "2026-12-09 13:29"}
+{"rule_id": "AI-468E72", "category": "not_testable", "key": "max risk per trade active capital cap", "spec": null, "model": "gemini-3.8-flash", "utc": "2026-12-09 13:29"}
+{"rule_id": "AI-970F5E", "category": "not_testable", "key": "position sizing formula risk divided by sl distance", "spec": null, "model": "gemini-3.8-flash", "utc": "2026-12-09 13:29"}
+{"rule_id": "AI-617C9C", "category": "intraday", "key": "hourly bullish fair value gap pullback long", "spec": null, "model": "gemini-3.8-flash", "utc": "2026-12-09 13:29"}
+{"rule_id": "AI-D8E7E0", "category": "intraday", "key": "fifteen min candle breakout on three min chart", "spec": null, "model": "gemini-3.8-flash", "utc": "2026-12-09 13:29"}
+{"rule_id": "AI-C73554", "category": "intraday", "key": "twenty sma trend filter for intraday breakout", "spec": null, "model": "gemini-3.8-flash", "utc": "2026-12-09 13:29"}
+{"rule_id": "AI-E3B807", "category": "not_testable", "key": "pre open location vs previous day structure bias", "spec": null, "model": "gemini-3.8-flash", "utc": "2026-12-09 13:29"}
+{"rule_id": "AI-739387", "category": "options", "key": "bull call spread with otm short put hedge", "spec": null, "model": "gemini-3.8-flash", "utc": "2026-12-09 13:29"}
+{"rule_id": "AI-5595C9", "category": "options", "key": "square off short put leg on premium decay", "spec": null, "model": "gemini-3.8-flash", "utc": "2026-12-09 13:29"}
+{"rule_id": "AI-D2A582", "category": "options", "key": "exit option position at max profit threshold", "spec": null, "model": "gemini-3.8-flash", "utc": "2026-12-09 13:29"}
+{"rule_id": "AI-2E0705", "category": "options", "key": "nifty monthly double calendar option strategy", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:30"}
+{"rule_id": "AI-8DAEF3", "category": "options", "key": "nifty 14 dtd double calendar strategy", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:30"}
+{"rule_id": "AI-C8CBDD", "category": "options", "key": "avoid weekly option selling expiry day hold", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:30"}
+{"rule_id": "AI-0A9241", "category": "intraday", "key": "intraday stock option vwap retest put buy", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:30"}
+{"rule_id": "AI-B0823C", "category": "options", "key": "stock option monthly expiry cutoff shift", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:30"}
+{"rule_id": "AI-FDD5FF", "category": "not_testable", "key": "option buying portfolio sizing capital cap", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:30"}
+{"rule_id": "AI-3F6E4C", "category": "not_testable", "key": "stock option intraday basket daily pnl stop", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:30"}
+{"rule_id": "AI-C109B1", "category": "not_testable", "key": "index sector demand zone confluence long", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:30"}
+{"rule_id": "AI-776792", "category": "not_testable", "key": "sector rotation portfolio allocation rule", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:30"}
+{"rule_id": "AI-02D646", "category": "not_testable", "key": "sector index ath constituent lagger demand zone buy", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:30"}
+{"rule_id": "AI-5EA038", "category": "not_testable", "key": "pattern failure demand zone ema support long buy", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:30"}
+{"rule_id": "AI-53D31C", "category": "fundamentals", "key": "api cdmo high margin segment revenue mix buy", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:30"}
+{"rule_id": "AI-0F1FC7", "category": "fundamentals", "key": "net debt ebitda covenants breach exit", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:30"}
+{"rule_id": "AI-2323EB", "category": "fundamentals", "key": "fixed asset turn ebitda margin compression exit", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:30"}
+{"rule_id": "AI-CCD5A6", "category": "not_testable", "key": "nifty pharma index base breakout ratio reversal buy", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:30"}
+{"rule_id": "AI-C9C9E0", "category": "fundamentals", "key": "domestic branded generics revenue mix priority buy", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:30"}
+{"rule_id": "AI-8F26EE", "category": "not_testable", "key": "relative strength breakout during nifty consolidation buy", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:30"}
+{"rule_id": "AI-D8C5D0", "category": "daily_price", "key": "relative strength stock holding during nifty correction buy", "spec": {"target": "STOCKS", "side": "long", "entry": "((prev(nifty, 10) - prev(nifty, 60)) / prev(nifty, 60) <= -0.15) & ((nifty - prev(nifty, 10)) / prev(nifty, 10) >= 0.10) & (ret(60) >= 0)", "entry_at": "close", "hold_days": 10, "exit": "", "stop_pct": null, "target_pct": null}, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:30"}
+{"rule_id": "AI-9214B8", "category": "intraday", "key": "ict smc multi timeframe intraday entry", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:30"}
+{"rule_id": "AI-EE4486", "category": "intraday", "key": "poi invalidation extreme order block entry", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:30"}
+{"rule_id": "AI-CBFFE1", "category": "not_testable", "key": "trade nifty options avoid bank nifty options", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:30"}
+{"rule_id": "AI-E1AF7A", "category": "options", "key": "pcr oi intraday vwap retest buy entry", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:30"}
+{"rule_id": "AI-2A495B", "category": "options", "key": "intraday change in oi pcr market regime", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:30"}
+{"rule_id": "AI-18259B", "category": "intraday", "key": "avoid option trades before 11 am", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:30"}
+{"rule_id": "AI-80271B", "category": "options", "key": "implied volatility regime option buying selling", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:30"}
+{"rule_id": "AI-A965F6", "category": "macro_cross", "key": "gold dxy inverse correlation strategy", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:30"}
+{"rule_id": "AI-218495", "category": "macro_cross", "key": "bond yield fed rate gold pressure filter", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:30"}
+{"rule_id": "AI-532D45", "category": "macro_cross", "key": "central bank gold buying etf selling rangebound", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:30"}
+{"rule_id": "AI-2C9A8B", "category": "macro_cross", "key": "bond yield up dxy down gold silver breakout", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:30"}
+{"rule_id": "AI-AFD9E2", "category": "not_testable", "key": "investingpro propicks ai portfolio rebalance", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:30"}
+{"rule_id": "AI-DB4D06", "category": "not_testable", "key": "investingpro ai small cap gems portfolio rebalance", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:30"}
+{"rule_id": "AI-4ABAA8", "category": "options", "key": "930 am option chain otm oi support resistance", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:30"}
+{"rule_id": "AI-F44CB7", "category": "options", "key": "option chain otm oi bullish put credit spread", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:30"}
+{"rule_id": "AI-45EDE7", "category": "options", "key": "option chain otm oi bearish call credit spread", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:30"}
+{"rule_id": "AI-DD7A38", "category": "options", "key": "equal call put otm oi range bound market filter", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:30"}
+{"rule_id": "AI-3CA80B", "category": "macro_cross", "key": "silver industrial vs physical demand divergence volatility filter", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:30"}
+{"rule_id": "AI-BE4742", "category": "not_testable", "key": "weekly primary trend pullback to gap support retest", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:30"}
+{"rule_id": "AI-38DAF3", "category": "fundamentals", "key": "high roce growth stock forward pe buy zone", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:30"}
+{"rule_id": "AI-B7988D", "category": "macro_cross", "key": "rbi interest rate hike surprise overbought short trigger", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:30"}
+{"rule_id": "AI-210BF2", "category": "macro_cross", "key": "brent crude above 90 liquidity sweep nifty bearish", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:30"}
+{"rule_id": "AI-16158A", "category": "intraday", "key": "monday first 1 hour candle fvg breakout breakdown", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:31"}
+{"rule_id": "AI-F71D6B", "category": "intraday", "key": "bank nifty 1 hour structural support level 61800", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:31"}
+{"rule_id": "AI-606D09", "category": "not_testable", "key": "daily time correction end via 26000 breakout daily fvg", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:31"}
+{"rule_id": "AI-EABE77", "category": "not_testable", "key": "monthly liquidity sweep ath expansion bullish fvg", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:31"}
+{"rule_id": "AI-0A3932", "category": "fundamentals", "key": "stock universe filter delivery value market cap free float", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:31"}
+{"rule_id": "AI-A6A87F", "category": "not_testable", "key": "52 week high cumulative average positive reversal 10 days", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:31"}
+{"rule_id": "AI-28ADEC", "category": "daily_price", "key": "triple dma alignment 200 dma distance filter", "spec": {"target": "STOCKS", "side": "long", "entry": "(close > sma(close,30)) & (close > sma(close,50)) & (close > sma(close,200)) & ((close - sma(close,200)) / sma(close,200) <= 0.10)", "entry_at": "close", "hold_days": 10, "exit": "", "stop_pct": null, "target_pct": null}, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:31"}
+{"rule_id": "AI-CE7A8B", "category": "not_testable", "key": "one stock per day entry exit rotation rule", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:31"}
+{"rule_id": "AI-96F480", "category": "options", "key": "30 second option breakout 915 am atm call put", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:31"}
+{"rule_id": "AI-97B175", "category": "macro_cross", "key": "gold bull market mid cycle consolidation floor", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-09 13:31"}
+{"rule_id": "AI-B0926D", "category": "macro_cross", "key": "interest rate and stock growth filter for gold", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:32"}
+{"rule_id": "AI-AA1746", "category": "macro_cross", "key": "forward inflation expectation gold trading strategy", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:32"}
+{"rule_id": "AI-E1A8C0", "category": "fundamentals", "key": "gold miner aisc gross margin screening", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:32"}
+{"rule_id": "AI-60EFD7", "category": "macro_cross", "key": "silver risk free equilibrium price valuation", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:32"}
+{"rule_id": "AI-ACAE31", "category": "macro_cross", "key": "industrial thrifting and substitution commodity sell signal", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:32"}
+{"rule_id": "AI-458E34", "category": "intraday", "key": "downtrend ema rejection short scalp entry", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:32"}
+{"rule_id": "AI-9FCBEA", "category": "not_testable", "key": "scale in large position size in tranches", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:32"}
+{"rule_id": "AI-AFB2B8", "category": "not_testable", "key": "december low liquidity avoid aggressive breakouts", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:32"}
+{"rule_id": "AI-003A8B", "category": "intraday", "key": "channel breakout 15 min candle close entry", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:32"}
+{"rule_id": "AI-B85EF1", "category": "intraday", "key": "1 minute 100 ma pullback trendline breakout", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:32"}
+{"rule_id": "AI-36EEDA", "category": "intraday", "key": "5-minute close above 20 sma long", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:33"}
+{"rule_id": "AI-CA3390", "category": "daily_price", "key": "close above 20 sma buy", "spec": {"target": "STOCKS", "side": "long", "entry": "(close > sma(close, 20))", "entry_at": "close", "hold_days": 60, "exit": "(close < sma(close, 20))", "stop_pct": null, "target_pct": null}, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:33"}
+{"rule_id": "AI-E64416", "category": "macro_cross", "key": "global rates and gold equities dual allocation", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:33"}
+{"rule_id": "AI-53B109", "category": "macro_cross", "key": "crude oil price ceiling range macro", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:33"}
+{"rule_id": "AI-F0467C", "category": "fundamentals", "key": "legacy auto oem avoid ev panic sell", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:33"}
+{"rule_id": "AI-50E537", "category": "fundamentals", "key": "pharma accumulate on us fda panic", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:33"}
+{"rule_id": "AI-2B0E59", "category": "not_testable", "key": "equities versus debt long term allocation", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:33"}
+{"rule_id": "AI-5372CD", "category": "fundamentals", "key": "dcf discount rate bond yield plus spread", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:33"}
+{"rule_id": "AI-AD5A38", "category": "fundamentals", "key": "dcf exit multiple historical median pfcf", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:33"}
+{"rule_id": "AI-A83175", "category": "fundamentals", "key": "large cap compounding growth ceiling fcf", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:33"}
+{"rule_id": "AI-08D584", "category": "options", "key": "nifty monthly put ratio spread hedge", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:34"}
+{"rule_id": "AI-6C8322", "category": "intraday", "key": "banknifty 2.5 days consolidation breakout", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:34"}
+{"rule_id": "AI-9BF40E", "category": "daily_price", "key": "banknifty 5 days consolidation breakout trade", "spec": {"target": "BANKNIFTY", "side": "long", "entry": "(dom > 5) & (close > hh(5))", "entry_at": "next_open", "hold_days": 10, "exit": "", "stop_pct": null, "target_pct": 2.0}, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:34"}
+{"rule_id": "AI-707E65", "category": "not_testable", "key": "support resistance mean reversion short", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:34"}
+{"rule_id": "AI-A1D6E9", "category": "macro_cross", "key": "silver short at resistance zone", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:34"}
+{"rule_id": "AI-B91F7D", "category": "macro_cross", "key": "avoid silver when real interest rates high", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:34"}
+{"rule_id": "AI-DBC35A", "category": "options", "key": "atm call buy otm call sell zero cost", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:34"}
+{"rule_id": "AI-F5EEBA", "category": "options", "key": "choose next expiry for hedging", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:34"}
+{"rule_id": "AI-63326F", "category": "options", "key": "calculate max loss spread option trade", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:34"}
+{"rule_id": "AI-0E3405", "category": "options", "key": "calculate breakeven point option spread", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:34"}
+{"rule_id": "AI-384863", "category": "not_testable", "key": "hedged position margin benefit due to net exposure", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-FC6627", "category": "daily_price", "key": "50 ema cross above 200 ema buy", "spec": {"target": "STOCKS", "side": "long", "entry": "crossup(ema(close,50), ema(close,200))", "entry_at": "next_open", "hold_days": 60, "exit": "crossdown(ema(close,50), ema(close,200))", "stop_pct": null, "target_pct": null}, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-E7E7BD", "category": "daily_price", "key": "50 ema cross below 200 ema sell", "spec": {"target": "STOCKS", "side": "short", "entry": "crossdown(ema(close,50), ema(close,200))", "entry_at": "next_open", "hold_days": 60, "exit": "crossup(ema(close,50), ema(close,200))", "stop_pct": null, "target_pct": null}, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-22455F", "category": "daily_price", "key": "ema crossover wait for retest entry", "spec": {"target": "STOCKS", "side": "long", "entry": "crossup(ema(close,50), ema(close,200))", "entry_at": "next_open", "hold_days": 60, "exit": "", "stop_pct": null, "target_pct": null}, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-B69CB1", "category": "not_testable", "key": "set 50 ema and 200 ema on chart", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-97A6AE", "category": "daily_price", "key": "stop loss at retest candle extreme", "spec": {"target": "STOCKS", "side": "long", "entry": "crossup(ema(close,50), ema(close,200))", "entry_at": "next_open", "hold_days": 60, "exit": "", "stop_pct": null, "target_pct": null}, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-3AF399", "category": "daily_price", "key": "hold position until opposite crossover exit", "spec": {"target": "STOCKS", "side": "long", "entry": "crossup(ema(close,50), ema(close,200))", "entry_at": "next_open", "hold_days": 60, "exit": "crossdown(ema(close,50), ema(close,200))", "stop_pct": null, "target_pct": null}, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-A50F02", "category": "macro_cross", "key": "fii inflow monthly exceeds one lakh crore", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-665A9E", "category": "options", "key": "pre opening price as option chain center strike", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-4BC762", "category": "options", "key": "select strikes atm plus minus days to expiry", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-B2E247", "category": "options", "key": "atm call put oi imbalance direction trade", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-74C729", "category": "options", "key": "aggregate strike oi net direction trade", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-A82785", "category": "options", "key": "change in oi confirmation signal strength", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-166A3F", "category": "options", "key": "ignore otm strikes outside atm range", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-EF0E41", "category": "options", "key": "monitor option chain continuous intraday exit", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-77AD0E", "category": "fundamentals", "key": "allocate capital to four screened stocks", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-A2F092", "category": "fundamentals", "key": "hold core positions five years unless fundamentals deteriorate", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-00CFD0", "category": "fundamentals", "key": "screen out negative operating cash flow working capital", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-05C5BB", "category": "fundamentals", "key": "prioritise cash flow over pnl metrics", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-398902", "category": "fundamentals", "key": "market cap 500 cr total assets 1000 cr", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-933FC5", "category": "fundamentals", "key": "debt to equity ratio less than 2.5", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-16505E", "category": "fundamentals", "key": "current ratio greater than 1", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-707CB8", "category": "fundamentals", "key": "price to earnings ratio is low", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-E8AF55", "category": "fundamentals", "key": "price to book ratio is low", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-323A28", "category": "fundamentals", "key": "five year compound annual growth rate high", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-20468B", "category": "fundamentals", "key": "market cap to total assets ratio low", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-D806C8", "category": "options", "key": "sell put and buy otm put spread", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-5B078A", "category": "options", "key": "sell call and buy otm call spread", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-7ED033", "category": "options", "key": "break even level for credit spreads", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-3A0F11", "category": "options", "key": "max loss for credit spread trades", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-720607", "category": "not_testable", "key": "risk per trade 2 percent capital", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-0CA9AC", "category": "not_testable", "key": "portfolio risk limited to percent capital", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-0D2995", "category": "options", "key": "prefer strikes with delta 025 to 030", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-68F53E", "category": "options", "key": "iv rank greater than 50 credit spreads", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-E3DEA1", "category": "options", "key": "hedge strike placement based on net credit", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-CED266", "category": "not_testable", "key": "use credit spreads to reduce margin", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-3195FB", "category": "options", "key": "diversify by holding put and call spreads", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-297ABB", "category": "intraday", "key": "wait for trend reversal on 15 minute chart", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-5E3810", "category": "fundamentals", "key": "outperformed industry for consecutive quarters", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-D29642", "category": "fundamentals", "key": "prioritize auto ancillary high ebitda margin", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-167723", "category": "fundamentals", "key": "speciality film high revenue margin debt", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-EE3E7D", "category": "fundamentals", "key": "capacity expansion roadmap reasonable valuation", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-9D8B03", "category": "intraday", "key": "confirmation candle breakout high low trade", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-F32293", "category": "intraday", "key": "breakout candle higher volume required", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-88DB8C", "category": "intraday", "key": "wait for price retest after breakout", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-1D0D2E", "category": "intraday", "key": "trend line breakout retest confirmation entry", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-589DB2", "category": "intraday", "key": "trend line swing break high volume reversal", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-1585B9", "category": "options", "key": "sell otm put and call strangle", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-AB30AA", "category": "not_testable", "key": "set a stop loss before trade", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-ABC415", "category": "not_testable", "key": "place stop loss ten percent below entry", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-EB9406", "category": "not_testable", "key": "use stop loss to protect capital", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-C12B04", "category": "options", "key": "high oi strike intraday support resistance", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-98E48C", "category": "options", "key": "delta estimates underlying movement option change", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-FDFC9B", "category": "intraday", "key": "bank nifty renko supertrend ao buy", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-AB2186", "category": "intraday", "key": "bank nifty renko supertrend ao sell", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-FBC467", "category": "intraday", "key": "nifty renko supertrend ao intraday trade", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-398F8A", "category": "intraday", "key": "filter sideways market using ao and supertrend", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-4CB822", "category": "not_testable", "key": "trade renko only on high momentum assets", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-F7DE40", "category": "macro_cross", "key": "crude oil below 90 positive sentiment", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-CD8667", "category": "daily_price", "key": "nifty bearish engulfing resistance low volume short", "spec": {"target": "NIFTY", "side": "short", "entry": "((close < open) & (prev(close, 1) > prev(open, 1)) & (close <= prev(open, 1)) & (open >= prev(close, 1)) & (volume < avgvol(20)))", "entry_at": "close", "hold_days": 10, "exit": "", "stop_pct": null, "target_pct": null}, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:35"}
+{"rule_id": "AI-E3CED2", "category": "not_testable", "key": "bank nifty horizontal support bounce at 56000", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:36"}
+{"rule_id": "AI-98FF00", "category": "not_testable", "key": "nifty realty bounce from 200 dma support", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:36"}
+{"rule_id": "AI-883B87", "category": "not_testable", "key": "growth stock accumulation at fixed support level", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:36"}
+{"rule_id": "AI-BAF0E4", "category": "options", "key": "monthly options straddle and strangle execution", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:36"}
+{"rule_id": "AI-0A6719", "category": "options", "key": "buy otm ce and pe hedge options", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:36"}
+{"rule_id": "AI-50B68B", "category": "options", "key": "buy back short put option for risk management", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:36"}
+{"rule_id": "AI-A5B393", "category": "fundamentals", "key": "equity allocation cap for short time horizon", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:36"}
+{"rule_id": "AI-79EA26", "category": "fundamentals", "key": "seven year investment asset allocation strategy", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:36"}
+{"rule_id": "AI-B31DB2", "category": "fundamentals", "key": "equal weight multi cap portfolio rule", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:36"}
+{"rule_id": "AI-C8A85B", "category": "daily_price", "key": "deploy cash when nifty corrects from peak", "spec": {"target": "NIFTY", "side": "long", "entry": "(close < (0.8 * hh(250)))", "entry_at": "close", "hold_days": 60, "exit": "", "stop_pct": null, "target_pct": null}, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:36"}
+{"rule_id": "AI-E9BFBB", "category": "macro_cross", "key": "6 to 8 year market crash cycle", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:36"}
+{"rule_id": "AI-44DC50", "category": "fundamentals", "key": "sip monthly execution date indifference", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:36"}
+{"rule_id": "AI-9AF013", "category": "macro_cross", "key": "gold allocation drawdown stabilizer", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:36"}
+{"rule_id": "AI-0C0B30", "category": "fundamentals", "key": "fire retirement corpus calculation formula", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:36"}
+{"rule_id": "AI-9CB6B1", "category": "macro_cross", "key": "historical annual peak drawdown expectancy", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:36"}
+{"rule_id": "AI-74DE01", "category": "macro_cross", "key": "gold to silver ratio tactical long", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:36"}
+{"rule_id": "AI-C18007", "category": "macro_cross", "key": "silver cyclical crash mean reversion long", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:36"}
+{"rule_id": "AI-0160FD", "category": "macro_cross", "key": "silver annual deficit trajectory filter", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:36"}
+{"rule_id": "AI-5A9946", "category": "macro_cross", "key": "industrial price elasticity ceiling rule", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:36"}
+{"rule_id": "AI-F9E155", "category": "macro_cross", "key": "cpm group gold elasticity rule", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:36"}
+{"rule_id": "AI-19DCCD", "category": "not_testable", "key": "emerging market fx and gold allocation filter", "spec": null, "model": "gemini-3.1-flash-lite", "utc": "2026-12-09 13:36"}
+{"rule_id": "AI-AADDA5", "category": "not_testable", "key": "central bank gold purchase yoy increase", "spec": null, "model": "gemini-3.1-flash-lite", "utc": "2026-12-09 13:36"}
+{"rule_id": "AI-04CEF2", "category": "not_testable", "key": "sovereign investor gold holdings increase", "spec": null, "model": "gemini-3.1-flash-lite", "utc": "2026-12-09 13:36"}
+{"rule_id": "AI-D58D6A", "category": "daily_price", "key": "buy gold after 20 percent weekly drop", "spec": {"target": "STOCKS", "side": "long", "entry": "(ret(5) < -0.20) & (close > prev(close, 1)) & (prev(close, 1) > prev(close, 2))", "entry_at": "close", "hold_days": 10, "exit": "", "stop_pct": null, "target_pct": null}, "model": "gemini-3.1-flash-lite", "utc": "2026-12-09 13:36"}
+{"rule_id": "AI-4AF8F1", "category": "not_testable", "key": "central bank buying exceeds retail selloff", "spec": null, "model": "gemini-3.1-flash-lite", "utc": "2026-12-09 13:36"}
+{"rule_id": "AI-15BF02", "category": "intraday", "key": "9:25 am candle close above vwap long", "spec": null, "model": "gemini-3.1-flash-lite", "utc": "2026-12-09 13:36"}
+{"rule_id": "AI-36E806", "category": "intraday", "key": "9:25 am candle close below vwap short", "spec": null, "model": "gemini-3.1-flash-lite", "utc": "2026-12-09 13:36"}
+{"rule_id": "AI-209CCA", "category": "intraday", "key": "long after vwap crossover post 9:25 am", "spec": null, "model": "gemini-3.1-flash-lite", "utc": "2026-12-09 13:36"}
+{"rule_id": "AI-C46688", "category": "intraday", "key": "short after vwap crossover post 9:25 am", "spec": null, "model": "gemini-3.1-flash-lite", "utc": "2026-12-09 13:36"}
+{"rule_id": "AI-8C511D", "category": "intraday", "key": "flat all positions at 15:15 pm", "spec": null, "model": "gemini-3.1-flash-lite", "utc": "2026-12-09 13:36"}
+{"rule_id": "AI-B838DF", "category": "intraday", "key": "vwap crossover intraday exit", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:36"}
+{"rule_id": "AI-4C54C5", "category": "intraday", "key": "ignore opening vwap signal intraday", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:36"}
+{"rule_id": "AI-7290A3", "category": "daily_price", "key": "buy dip below recent swing high", "spec": {"target": "STOCKS", "side": "long", "entry": "(close < ll(20))", "entry_at": "close", "hold_days": 10, "exit": "", "stop_pct": null, "target_pct": null}, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:36"}
+{"rule_id": "AI-205A2D", "category": "fundamentals", "key": "annualised return target based on market valuation", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:36"}
+{"rule_id": "AI-2789E2", "category": "daily_price", "key": "higher timeframe trend confirmation filter", "spec": {"target": "STOCKS", "side": "long", "entry": "(close > sma(close,200))", "entry_at": "close", "hold_days": 60, "exit": "", "stop_pct": null, "target_pct": null}, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:36"}
+{"rule_id": "AI-CFD1AC", "category": "not_testable", "key": "trade support and resistance levels", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:36"}
+{"rule_id": "AI-E68CF3", "category": "not_testable", "key": "price action around liquidity zones", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:36"}
+{"rule_id": "AI-6BCDCF", "category": "not_testable", "key": "fibonacci retracement support resistance areas", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:36"}
+{"rule_id": "AI-D31AF3", "category": "macro_cross", "key": "capital goods imports and bank credit growth", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:36"}
+{"rule_id": "AI-0C7A86", "category": "fundamentals", "key": "accumulate leading sectors valuation compression", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:36"}
+{"rule_id": "AI-8A8C0A", "category": "options", "key": "reverse iron fly buy atm sell otm options", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:37"}
+{"rule_id": "AI-739F38", "category": "intraday", "key": "exit when market price reaches significant level", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:37"}
+{"rule_id": "AI-B5AB7D", "category": "not_testable", "key": "do not buy callable bonds at premium", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:37"}
+{"rule_id": "AI-C90286", "category": "fundamentals", "key": "avoid shares with large uncalled capital liabilities", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:37"}
+{"rule_id": "AI-536BCB", "category": "not_testable", "key": "cap lending exposure at two thirds asset valuation", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:37"}
+{"rule_id": "AI-3AAA45", "category": "fundamentals", "key": "exclude mining companies from long term portfolio", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:37"}
+{"rule_id": "AI-12F0A4", "category": "intraday", "key": "smma crossover long with htf moving average filter", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:37"}
+{"rule_id": "AI-FAD2BD", "category": "intraday", "key": "smma crossover short with htf moving average filter", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:37"}
+{"rule_id": "AI-F347D8", "category": "intraday", "key": "ignore signals before 9 30 and after 2 30", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:37"}
+{"rule_id": "AI-5B7885", "category": "intraday", "key": "swing trading setup with 15min and 1hour smma", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:37"}
+{"rule_id": "AI-EAA9FF", "category": "not_testable", "key": "generate directional signals on underlying index", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:37"}
+{"rule_id": "AI-6E27DF", "category": "macro_cross", "key": "fii and dii net buyers bullish rally", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:37"}
+{"rule_id": "AI-B2CBFA", "category": "macro_cross", "key": "fii sellers dii buyers sideways market", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:37"}
+{"rule_id": "AI-CEB73B", "category": "macro_cross", "key": "align short term trades with fii flow", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:37"}
+{"rule_id": "AI-DA30EC", "category": "intraday", "key": "trade breakout after pullback and swing cross", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:37"}
+{"rule_id": "AI-8CE9B6", "category": "not_testable", "key": "trade breakouts only in dominant trend direction", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:37"}
+{"rule_id": "AI-F49D7E", "category": "intraday", "key": "support breakdown followed by gap up long", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:37"}
+{"rule_id": "AI-29AFFD", "category": "intraday", "key": "resistance open bearish candle short squeeze long", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:37"}
+{"rule_id": "AI-52F508", "category": "intraday", "key": "top gainers losers shallow retracement breakout", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:37"}
+{"rule_id": "AI-6E8614", "category": "not_testable", "key": "nifty infrastructure break above fixed resistance", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:37"}
+{"rule_id": "AI-F67D46", "category": "daily_price", "key": "inverse head and shoulders neckline breakout buy", "spec": {"target": "STOCKS", "side": "long", "entry": "(close > hh(20))", "entry_at": "close", "hold_days": 10, "exit": "", "stop_pct": null, "target_pct": null}, "model": "gemini-flash-lite-latest", "utc": "2026-12-09 13:37"}
+{"rule_id": "AI-69E688", "category": "not_testable", "key": "reversal from 15 year low buy report", "spec": null, "model": "gemini-flash-lite-latest", "utc": "2026-12-09 13:37"}
+{"rule_id": "AI-ED892D", "category": "options", "key": "options premium gap down continuation trade", "spec": null, "model": "gemini-flash-lite-latest", "utc": "2026-12-09 13:37"}
+{"rule_id": "AI-0E48F9", "category": "options", "key": "options premium gap up pull back trade", "spec": null, "model": "gemini-flash-lite-latest", "utc": "2026-12-09 13:37"}
+{"rule_id": "AI-CFDD1B", "category": "options", "key": "intraday options buy call at fixed premium", "spec": null, "model": "gemini-flash-lite-latest", "utc": "2026-12-09 13:37"}
+{"rule_id": "AI-3C8273", "category": "options", "key": "intraday options call buy at premium", "spec": null, "model": "gemini-flash-lite-latest", "utc": "2026-12-09 13:37"}
+{"rule_id": "AI-B3ECB4", "category": "options", "key": "options put buy in downtrend moving average", "spec": null, "model": "gemini-flash-lite-latest", "utc": "2026-12-09 13:37"}
+{"rule_id": "AI-308EC1", "category": "macro_cross", "key": "buy silver hold until target price", "spec": null, "model": "gemini-flash-lite-latest", "utc": "2026-12-09 13:37"}
+{"rule_id": "AI-512952", "category": "daily_price", "key": "silver breakout above long term support level", "spec": {"target": "STOCKS", "side": "long", "entry": "(close > hh(180))", "entry_at": "close", "hold_days": 60, "exit": "", "stop_pct": null, "target_pct": null}, "model": "gemini-flash-lite-latest", "utc": "2026-12-09 13:37"}
+{"rule_id": "AI-73B203", "category": "macro_cross", "key": "rbi rate hike bank positional bullish exposure", "spec": null, "model": "gemini-flash-lite-latest", "utc": "2026-12-09 13:37"}
+{"rule_id": "AI-97A79B", "category": "macro_cross", "key": "interest rate hike rate sensitive sectors avoid long", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-901893", "category": "fundamentals", "key": "avoid tech ipo low cash runway negative ebitda", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-AB2596", "category": "fundamentals", "key": "avoid unlisted pre ipo without audited ebitda", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-A3DD74", "category": "fundamentals", "key": "prioritize dominant incumbents in consolidated commodity sectors", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-B80AD0", "category": "fundamentals", "key": "quick commerce valuation require high ebitda margin", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-04A981", "category": "fundamentals", "key": "avoid debt funded capex low roce manufacturing", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-57B57B", "category": "not_testable", "key": "pledge high liquidity index etf for margin", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-6B8D4A", "category": "not_testable", "key": "diversify etf selection avoid chasing past returns", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-7A53BA", "category": "daily_price", "key": "five sessions higher high higher low long entry", "spec": {"target": "STOCKS", "side": "long", "entry": "((close > prev(close,1)) & (high > prev(high,1)) & (low > prev(low,1)) & (prev(close,1) > prev(close,2)) & (prev(high,1) > prev(high,2)) & (prev(low,1) > prev(low,2)) & (prev(close,2) > prev(close,3)) & (prev(high,2) > prev(high,3)) & (prev(low,2) > prev(low,3)) & (prev(close,3) > prev(close,4)) & (prev(high,3) > prev(high,4)) & (prev(low,3) > prev(low,4)) & (prev(close,4) > prev(close,5)) & (prev(high,4) > prev(high,5)) & (prev(low,4) > prev(low,5)))", "entry_at": "close", "hold_days": 10, "exit": "", "stop_pct": null, "target_pct": null}, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-8F0675", "category": "not_testable", "key": "downtrending stock falling trendline breakout long trade", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-511FCF", "category": "options", "key": "massive gap up open book profit call options", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-37B5B9", "category": "macro_cross", "key": "avoid counter trend short scalp during fii buying", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-532C15", "category": "options", "key": "hedge overnight long position with otm put", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-314852", "category": "fundamentals", "key": "bank nifty pe below 14 avoid short", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-9C0DE7", "category": "not_testable", "key": "nifty spot resistance breakout fixed levels", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-902330", "category": "not_testable", "key": "nifty spot breakdown support fixed levels", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-31B2ED", "category": "macro_cross", "key": "avoid gold long when dxy above 105", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-940F30", "category": "intraday", "key": "fifteen min volume surge bullish candle long", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-A7FEFA", "category": "daily_price", "key": "avoid trade if daily resistance too close", "spec": {"target": "STOCKS", "side": "long", "entry": "(close > prev(high, 1))", "entry_at": "next_open", "hold_days": 10, "exit": "", "stop_pct": null, "target_pct": null}, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-0C87BC", "category": "daily_price", "key": "india vix spike avoid aggressive long trades", "spec": {"target": "NIFTY", "side": "short", "entry": "crossup(vix, 14)", "entry_at": "next_open", "hold_days": 10, "exit": "", "stop_pct": null, "target_pct": null}, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-2955BD", "category": "daily_price", "key": "nifty close below 22550 short", "spec": {"target": "NIFTY", "side": "short", "entry": "(close < 22550)", "entry_at": "close", "hold_days": 10, "exit": "", "stop_pct": null, "target_pct": null}, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-62F68A", "category": "daily_price", "key": "banknifty close below 54150 short", "spec": {"target": "BANKNIFTY", "side": "short", "entry": "(close < 54150)", "entry_at": "close", "hold_days": 10, "exit": "", "stop_pct": null, "target_pct": null}, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-558923", "category": "macro_cross", "key": "crude surge to 100 short equity", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-37B6BD", "category": "not_testable", "key": "midcap select breakout above 14350", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-388C25", "category": "not_testable", "key": "smallcap 100 breakout above 19400", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-C69711", "category": "macro_cross", "key": "crude above 95 hold fresh equity", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-5F21DA", "category": "options", "key": "nifty call open interest resistance avoid long", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-68BAF0", "category": "daily_price", "key": "etf swing strategy 5 percent target", "spec": {"target": "STOCKS", "side": "long", "entry": "(close > 0)", "entry_at": "close", "hold_days": 60, "exit": "", "stop_pct": null, "target_pct": 5}, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-1E8F89", "category": "daily_price", "key": "etf step averaging minus 5 percent drop", "spec": {"target": "STOCKS", "side": "long", "entry": "(ret(1) <= -5)", "entry_at": "close", "hold_days": 60, "exit": "", "stop_pct": null, "target_pct": null}, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-05696F", "category": "daily_price", "key": "etf fast rotation minus 2 percent drop", "spec": {"target": "STOCKS", "side": "long", "entry": "(ret(1) <= -2)", "entry_at": "close", "hold_days": 30, "exit": "", "stop_pct": null, "target_pct": null}, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-6B5442", "category": "not_testable", "key": "multi etf backup capital rotation strategy", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-2E42ED", "category": "not_testable", "key": "avoid fno breakout trade reversal preference", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-4E8E2A", "category": "intraday", "key": "bullish injection candle long lower wick", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-92978C", "category": "intraday", "key": "three injection candles at support level", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-7421B5", "category": "intraday", "key": "four flag alternate color whale pattern", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-0EF5B9", "category": "intraday", "key": "nifty whale trap fixed target points", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-F31705", "category": "macro_cross", "key": "gold double stop loss hunt setup", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-06C048", "category": "daily_price", "key": "ema 20 crosses 50 above sma 200", "spec": {"target": "STOCKS", "side": "long", "entry": "crossup(ema(close,20), ema(close,50)) & (close > ema(close,200)) & (volume > 100000)", "entry_at": "next_open", "hold_days": 60, "exit": "", "stop_pct": null, "target_pct": null}, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-B5F864", "category": "not_testable", "key": "swing position size based on portfolio risk", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-BFD8AF", "category": "options", "key": "pcr extreme levels overbought oversold trade", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-C05656", "category": "daily_price", "key": "williamr 280 below minus 50 buy", "spec": {"target": "STOCKS", "side": "long", "entry": "(((-100 * (hh(280) - close)) / (hh(280) - ll(280))) < -50)", "entry_at": "close", "hold_days": 10, "exit": "", "stop_pct": null, "target_pct": null}, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-E1AB7F", "category": "daily_price", "key": "sma 20 above sma 50 long", "spec": {"target": "STOCKS", "side": "long", "entry": "(sma(close, 20) > sma(close, 50))", "entry_at": "close", "hold_days": 10, "exit": "", "stop_pct": null, "target_pct": null}, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-5B2A3A", "category": "intraday", "key": "nifty swing trade 2 percent target", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-3BE373", "category": "options", "key": "nifty futures swing trade sell otm options", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-A43BB0", "category": "not_testable", "key": "increase position size on multiple confirmations", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-55F051", "category": "intraday", "key": "avoid trades before rbi policy announcement", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-563375", "category": "options", "key": "avoid longs near resistance call oi cap", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-6A9E5C", "category": "macro_cross", "key": "avoid long when crude high and usdinr weak", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-46B987", "category": "macro_cross", "key": "avoid bank nifty long when crude elevated", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-B83F09", "category": "options", "key": "short when nifty futures trade at discount", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-3FDD68", "category": "macro_cross", "key": "copper correction short wire and cable stocks", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-52BAB2", "category": "macro_cross", "key": "gold breakdown avoid gold loan nbfcs long", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-C28F5A", "category": "intraday", "key": "anchored vwap pullback retest strategy", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-4ADEE8", "category": "intraday", "key": "weekly open anchored vwap intraday trade", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-5FA569", "category": "intraday", "key": "high volume event candle anchored vwap retest", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-B91870", "category": "not_testable", "key": "monthly 20 ema two step exit confirmation", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-E5A8BE", "category": "not_testable", "key": "monthly momentum portfolio allocation risk limits", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-F02822", "category": "intraday", "key": "expiry day closing minutes volume liquidity indicator", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-319288", "category": "intraday", "key": "nifty early high break reversal trade", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-308DC0", "category": "options", "key": "expiry day put call premium gap short", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-D64197", "category": "options", "key": "derivatives net position positive high weight buying bullish", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-09646B", "category": "options", "key": "derivatives net position negative high weight selling bearish", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-4EE1A7", "category": "options", "key": "combined cash and derivative net position bias", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-B578D2", "category": "fundamentals", "key": "capacity expansion guidance top line double", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-0681CF", "category": "macro_cross", "key": "silver dovish fed breakout resistance long", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-025BB0", "category": "macro_cross", "key": "silver hawkish fed hot cpi breakdown short", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-7846C7", "category": "macro_cross", "key": "silver 21 day moving average pivot", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-1B5880", "category": "macro_cross", "key": "gdp growth rate exceeds cpi inflation bull", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-660181", "category": "macro_cross", "key": "repo rate hike cycle defensive tilt ceiling", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-D88392", "category": "macro_cross", "key": "rising interest rate avoid consumer durables auto", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-B271C5", "category": "macro_cross", "key": "macro rate hike defensive sectors relative strength", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-5F5339", "category": "not_testable", "key": "nifty range breakout 26000 support 25400", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-8EBF5B", "category": "macro_cross", "key": "cme silver margin increase selling pressure", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-B1093A", "category": "macro_cross", "key": "silver etf net inflows negative price decline", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-9AAF93", "category": "macro_cross", "key": "gold silver ratio deviation reversal move", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-973E6C", "category": "not_testable", "key": "silver potential support zone 20 to 29", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-BBD75A", "category": "not_testable", "key": "cash market trading till 3 30 pm", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-54BA72", "category": "not_testable", "key": "fo trading till 3 45 pm", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-F0F64C", "category": "fundamentals", "key": "nifty pe ratio attractive valuation zone long", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-82E1BC", "category": "macro_cross", "key": "fpi sectoral flow rotation long", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-71888C", "category": "options", "key": "bank nifty pcr over 1.20 long", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-122A2C", "category": "options", "key": "gap up resistance short and support long", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-680273", "category": "options", "key": "put change in oi support call buy", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-D2BFFD", "category": "options", "key": "call change in oi resistance put buy", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-E71128", "category": "options", "key": "negative change in oi unwinding filter", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-965356", "category": "macro_cross", "key": "crude drop and macro improve long", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-A491C4", "category": "macro_cross", "key": "global bond yields and repo rate hike", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-E13B6E", "category": "fundamentals", "key": "ipo surge overvaluation shift to largecap", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-B71448", "category": "macro_cross", "key": "tech market cap surge corrective phase", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-2CF1B1", "category": "not_testable", "key": "support zone and moving average confluence buy", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-6C50C3", "category": "daily_price", "key": "50 sma consolidation breakout buy", "spec": {"target": "STOCKS", "side": "long", "entry": "(close > hh(8)) & (close > ema(close,50)) & (prev(close,50) < prev(sma(close,50),50) | true)", "entry_at": "next_open", "hold_days": 10, "exit": "", "stop_pct": 4.0, "target_pct": null}, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-6BACB1", "category": "macro_cross", "key": "geopolitical freight rate jump shipping buy", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-E01025", "category": "daily_price", "key": "resistance neckline breakout close buy", "spec": {"target": "STOCKS", "side": "long", "entry": "crossup(close, 5610)", "entry_at": "close", "hold_days": 10, "exit": "", "stop_pct": null, "target_pct": null}, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-4067D1", "category": "options", "key": "consolidation breakdown below 50 sma short", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-FE0D44", "category": "options", "key": "gold flash drop put option buy", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-6577D0", "category": "options", "key": "nifty consecutive decline call option averaging", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-3BBDEB", "category": "daily_price", "key": "index close below support level reversal", "spec": {"target": "STOCKS", "side": "long", "entry": "(close > 29350) & (close < 29000)", "entry_at": "close", "hold_days": 60, "exit": "", "stop_pct": null, "target_pct": null}, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-738620", "category": "fundamentals", "key": "zero debt high roce correction accumulation", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-CAE6E4", "category": "fundamentals", "key": "order book to revenue ratio filter", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-9DFD69", "category": "fundamentals", "key": "water epc revenue to prior year order book", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-87867F", "category": "fundamentals", "key": "water epc cfo to pat greater than 1", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-086A55", "category": "fundamentals", "key": "water epc cash ratio greater than 1", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-D76AA3", "category": "fundamentals", "key": "water epc om recurring revenue share filter", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-BB7FA8", "category": "macro_cross", "key": "government capex cyclical macro filter water epc", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-FB710B", "category": "fundamentals", "key": "desalination sector scalability economics filter", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-09E42F", "category": "fundamentals", "key": "avoid microcap high related party transactions", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-56919D", "category": "fundamentals", "key": "verify manufacturing revenue with electricity bill footprint", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-942B29", "category": "fundamentals", "key": "verify disproportionately high turnover against fixed asset base", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-B58E3A", "category": "fundamentals", "key": "sme microcap asymmetric risk reward framework", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:38"}
+{"rule_id": "AI-335942", "category": "not_testable", "key": "it index support band reversal buy", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-3B01BE", "category": "daily_price", "key": "do not short above 200 sma", "spec": {"target": "STOCKS", "side": "short", "entry": "(close < sma(close, 200))", "entry_at": "close", "hold_days": 10, "exit": "", "stop_pct": null, "target_pct": null}, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-336ECF", "category": "options", "key": "hourly rolling atm straddle sell", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-525624", "category": "options", "key": "sensex multi slot options strangle straddle sell", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-E5E1A2", "category": "fundamentals", "key": "choose nifty 500 over nifty 50", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-B7FECC", "category": "fundamentals", "key": "avoid sectoral funds prefer thematic funds", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-EDC3DD", "category": "fundamentals", "key": "prefer building materials over commodity producers", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-B05BB4", "category": "fundamentals", "key": "automated core long term portfolio allocation", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-2415D7", "category": "fundamentals", "key": "use 5 year rolling returns filter", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-E79F67", "category": "options", "key": "expiry pcr spike avoid bullish trap", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-077E88", "category": "macro_cross", "key": "avoid weekly expiry on fomc day", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-193B75", "category": "daily_price", "key": "short near multi year resistance weakness", "spec": {"target": "NIFTY", "side": "short", "entry": "(close > 26000) & (close < 26300) & (close < prev(close, 1))", "entry_at": "close", "hold_days": 10, "exit": "", "stop_pct": null, "target_pct": null}, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-45C5AA", "category": "fundamentals", "key": "stalwarts target 30 to 50 percent gain", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-DB325C", "category": "fundamentals", "key": "buy cyclical stocks on collapsed earnings pe", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-EAE8A7", "category": "fundamentals", "key": "turnaround stocks zero debt troubled companies", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-3EC64F", "category": "fundamentals", "key": "small cap low institutional ownership growth", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-236C83", "category": "fundamentals", "key": "peg ratio less than 1 buy", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-39026C", "category": "fundamentals", "key": "debt to equity ratio filter less 0.5", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-0D561F", "category": "fundamentals", "key": "re evaluate fast growing companies annual earnings", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-4AC20E", "category": "not_testable", "key": "portfolio diversification stock count and sizing", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-613C3B", "category": "not_testable", "key": "trim portfolio weight when single stock >30%", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-87B637", "category": "not_testable", "key": "max daily trades limit two to three", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-0828D0", "category": "not_testable", "key": "withdraw excess profit and maintain base capital", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-C61C86", "category": "not_testable", "key": "low win rate high rr risk management", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-6FF755", "category": "not_testable", "key": "stop trading when daily max loss hit", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-C056A6", "category": "options", "key": "bank nifty options atm itm chart follow", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-4FB3B2", "category": "intraday", "key": "bank nifty two twenty p m breakout buy", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-55AD8C", "category": "intraday", "key": "two twenty p m strategy consolidation range filter", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-3CDA18", "category": "intraday", "key": "two twenty p m trend based position sizing", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-403B57", "category": "intraday", "key": "morning profit risk limit for afternoon trade", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-25D342", "category": "macro_cross", "key": "emerging markets index breakout upside rally", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-A56525", "category": "fundamentals", "key": "select companies earnings growth 2x gdp", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-FB42EC", "category": "fundamentals", "key": "overweight top tier psu banks recapitalization", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-91F49D", "category": "fundamentals", "key": "avoid stocks auditor resignation net worth impairment", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-0583AA", "category": "not_testable", "key": "defense consortium contract wins price catalyst", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-CB2950", "category": "macro_cross", "key": "irdai regulatory changes gold etf inflows", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-F7C73D", "category": "not_testable", "key": "long term sip compounding financial example", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-FEBC46", "category": "macro_cross", "key": "brent crude bullish momentum above 96", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-FC5419", "category": "not_testable", "key": "nifty close below fixed support level", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-D5ED78", "category": "intraday", "key": "nifty hourly chart breakdown below level", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-1243AB", "category": "intraday", "key": "nifty 1 hour bullish fvg long", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-CC6EB3", "category": "options", "key": "expiry day vwap closing price behavior", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-4E56C1", "category": "fundamentals", "key": "consumer product revenue impact check", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-B1BB34", "category": "fundamentals", "key": "turnaround stock cash reserves verify", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-40AFEE", "category": "not_testable", "key": "avoid over diversification portfolio concentration", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-A8CFA9", "category": "macro_cross", "key": "nifty positional macro credit growth target", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-015969", "category": "macro_cross", "key": "bank credit growth and fii flow buy trigger", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-912676", "category": "fundamentals", "key": "it sector headwind valuation filter", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-7F0885", "category": "macro_cross", "key": "domestic cyclicals crude oil gold macro trigger", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-0C3B3B", "category": "fundamentals", "key": "corporate profit to gdp mean reversion buy", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-DCF9CE", "category": "fundamentals", "key": "psu bank relative outperformance price to book", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-51A1E3", "category": "fundamentals", "key": "steel sector valuation normalized ebitda margin", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-C28D62", "category": "macro_cross", "key": "mortgage rate below gsec yield reduce exposure", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-3B4081", "category": "daily_price", "key": "first day of monthly series long bias", "spec": {"target": "NIFTY", "side": "long", "entry": "(dom == 1)", "entry_at": "close", "hold_days": 1, "exit": "", "stop_pct": null, "target_pct": null}, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-1B37C6", "category": "macro_cross", "key": "crude oil sharp fall rate sensitive long", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-9C84F4", "category": "macro_cross", "key": "copper surge avoid cable manufacturers long", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-739416", "category": "macro_cross", "key": "gold bull run prefer gold loan nbfc", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-4E4CC8", "category": "intraday", "key": "expiry day last thirty minutes avoid short options", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-CFB14F", "category": "fundamentals", "key": "defensive sector correction with volume growth buy", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-74C124", "category": "daily_price", "key": "symmetrical triangle breakout high delivery volume buy", "spec": {"target": "STOCKS", "side": "long", "entry": "(close > hh(5)) & (volume > avgvol(20))", "entry_at": "next_open", "hold_days": 10, "exit": "", "stop_pct": null, "target_pct": null}, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-C63129", "category": "daily_price", "key": "higher low and reclaim 200 dma buy", "spec": {"target": "STOCKS", "side": "long", "entry": "((low > prev(low, 1)) | (low > prev(low, 2))) & crossup(close, sma(close, 200))", "entry_at": "close", "hold_days": 60, "exit": "", "stop_pct": null, "target_pct": null}, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-80F496", "category": "daily_price", "key": "breakout neckline retest reversal buy", "spec": {"target": "STOCKS", "side": "long", "entry": "(close > hh(10)) & (low <= prev(hh(10), 2)) & (close > open)", "entry_at": "next_open", "hold_days": 10, "exit": "", "stop_pct": null, "target_pct": null}, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-CB62F0", "category": "daily_price", "key": "breakout above 3 day support base buy", "spec": {"target": "STOCKS", "side": "long", "entry": "crossup(close, hh(3))", "entry_at": "next_open", "hold_days": 10, "exit": "", "stop_pct": null, "target_pct": null}, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-990525", "category": "macro_cross", "key": "us fed rate hike gold sell trigger ignore", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-817C1F", "category": "fundamentals", "key": "specialty chemical sector cyclical turnaround accumulation", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-7EAC67", "category": "fundamentals", "key": "china cyclical materials peak margin exit", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-36A2CC", "category": "fundamentals", "key": "legacy manufacturing roe roce filter avoid laggards", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-A6BB26", "category": "fundamentals", "key": "high capex clean tech china cost disadvantage filter", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-0A9788", "category": "fundamentals", "key": "storage solar epc high debt ppa check", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-E97888", "category": "macro_cross", "key": "market trailing pe interest rate divergence stop buying", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-ADD794", "category": "fundamentals", "key": "add capital to multibagger on higher prices", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-55DA0A", "category": "fundamentals", "key": "pharma sector moat selection chronic therapeutics", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-F5D3BB", "category": "fundamentals", "key": "retail sector selection highest gmroi benchmark", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-7BF6EF", "category": "fundamentals", "key": "avoid negative operating cash flow high growth", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-6EDB0C", "category": "fundamentals", "key": "commodity to premium consumer margin rerating", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-242BB3", "category": "fundamentals", "key": "avoid specialty chemicals on agri feedstock spike", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-10A9B6", "category": "fundamentals", "key": "backward integrated high margin chemical moat", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-FAB5E0", "category": "fundamentals", "key": "accumulate chemical companies low utilization cycle", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-2D6E56", "category": "fundamentals", "key": "overweight domestic medical devices on price cap", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-448067", "category": "intraday", "key": "intraday breakout high relative volume buy", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-2B24DD", "category": "intraday", "key": "first 5 minute gap up volume breakout entry", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-1C881B", "category": "intraday", "key": "avoid rvolume breakout in fno stocks", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-21BC9C", "category": "fundamentals", "key": "avoid crashed plane penny stocks filter", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-27D6DF", "category": "fundamentals", "key": "target 15 to 24 percent roe", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-00D91E", "category": "not_testable", "key": "scale winners not losers pyramid rule", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-F0ED7F", "category": "options", "key": "nifty monthly iron condor delta 30 15", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-3608DF", "category": "options", "key": "iron condor adjustment trigger at hedge strike", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-5B036D", "category": "options", "key": "iron condor downside crash adjustment roll down", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-1211BC", "category": "options", "key": "iron condor upside breakout shift to iron fly", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
+{"rule_id": "AI-A3C5F4", "category": "options", "key": "extreme gap black swan iron condor hard exit", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-09 13:39"}
