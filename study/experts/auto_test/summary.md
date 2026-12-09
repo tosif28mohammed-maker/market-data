@@ -1,19 +1,19 @@
-# Auto test — saar (2026-12-09 14:27 UTC)
+# Auto test — saar (2026-12-09 14:32 UTC)
 
-test_queue me waiting: 1055 | AI ne chhaante (specs): 1045 | is run me naye: 349 (test 27)
+test_queue me waiting: 1055 | AI ne chhaante (specs): 1055 | is run me naye: 14 (test 5)
 
 | nateeja | ginti |
 |---|---|
-| DATA: fundamentals | 311 |
-| TEST NAHI HO SAKTA | 228 |
+| DATA: fundamentals | 319 |
+| TEST NAHI HO SAKTA | 239 |
 | DATA: intraday | 169 |
 | DATA: options | 138 |
 | DATA: macro_cross | 129 |
-| FAIL | 48 |
+| FAIL | 45 |
 | KAM DATA | 6 |
-| WEAK | 6 |
-| PASS | 5 |
+| WEAK | 3 |
 | DATA: daily_price | 3 |
+| PASS | 2 |
 | ERROR | 2 |
 
 PASS = sirf umeedwar: Claude jaanch -> forward/paper. WEAK = kuch ishara, pakka nahi. dohraav = pehle jaancha hua niyam dobara aaya.
@@ -22,11 +22,8 @@ PASS = sirf umeedwar: Claude jaanch -> forward/paper. WEAK = kuch ishara, pakka 
 
 | rule | target | entry | hold | trades | net% | win% | edge% | t | robust | nateeja |
 |---|---|---|---|---|---|---|---|---|---|---|
-| AI-A0B521 | STOCKS long | `(close > 2330)` | 1 | 5346 | -0.308 | 0.0 | 0.063 | 12.989 | 1.0 | WEAK |
+| AI-7A53BA | STOCKS long | `((close > prev(close,1)) & (high > prev(high,1)) & (low > prev(low,1))` | 10 | 550 | 3.903 | 57.273 | 2.968 | 5.491 | 1.0 | PASS |
 | AI-37AF12 | STOCKS short | `(ret(5) > 0.3) & (close < prev(close, 1))` | 10 | 606 | -0.609 | 34.818 | 0.201 | 4.952 | 1.0 | WEAK |
 | AI-8C6A46 | STOCKS long | `(close > hh(260))` | 10 | 505 | 2.035 | 65.347 | 1.004 | 3.126 | 1.0 | PASS |
-| AI-B45B7D | STOCKS long | `(close <= 1930)` | 10 | 607 | 0.648 | 66.722 | 0.027 | 2.961 | 1.0 | PASS |
-| AI-068BF9 | STOCKS long | `(close <= 1570)` | 10 | 607 | 0.959 | 62.768 | 0.068 | 2.622 | 1.0 | PASS |
-| AI-DEC2D6 | STOCKS long | `(gap!=0)` | 10 | 606 | 0.649 | 58.086 | 0.018 | 2.397 | 0.5 | WEAK |
-| AI-22E2E8 | STOCKS long | `(close >= 770) & (close <= 830)` | 10 | 551 | 0.339 | 50.091 | 0.454 | 2.184 | 0.5 | WEAK |
-| AI-79C49C | STOCKS long | `((close > ema(close, 50)) & (close > prev(close, 1)))` | 10 | 599 | 0.987 | 61.436 | 0.121 | 1.668 | 0.25 | WEAK |
+| AI-E7E7BD | STOCKS short | `crossdown(ema(close,50), ema(close,200))` | 60 | 95 | -3.491 | 38.947 | 3.853 | 2.623 | 0.6 | WEAK |
+| AI-512952 | STOCKS long | `(close > hh(180))` | 60 | 91 | 11.697 | 68.132 | 4.404 | 2.237 | 0.667 | WEAK |

@@ -1047,3 +1047,17 @@ AI-53E073,nifty 10 day cnn price channel,daily_price,NIFTY,long,(ret(1) > 0),nex
 AI-EEE3A6,add to long only on profit,daily_price,STOCKS,long,"(close > prev(close, 1))",close,10,,,,FAIL,605,0.835,59.174,-0.02,0.0,-0.547,-0.103,0.063,0.0,2026-12-09 14:27,2 variants 6s
 AI-D0B434,hold winning positions through setbacks,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-09 14:27,
 AI-E6589B,avoid stocks not acting to form,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-09 14:27,
+AI-E7E7BD,50 ema cross below 200 ema sell,daily_price,STOCKS,short,"crossdown(ema(close,50), ema(close,200))",next_open,60,"crossup(ema(close,50), ema(close,200))",,,WEAK,95,-3.491,38.947,3.853,4.435,2.623,2.476,5.2,0.6,2026-12-09 14:30,5 variants 93s
+AI-512952,silver breakout above long term support level,daily_price,STOCKS,long,(close > hh(180)),close,60,,,,WEAK,91,11.697,68.132,4.404,1.417,2.237,-1.11,9.799,0.667,2026-12-09 14:32,3 variants 25s
+AI-7A53BA,five sessions higher high higher low long entry,daily_price,STOCKS,long,"((close > prev(close,1)) & (high > prev(high,1)) & (low > prev(low,1)) & (prev(close,1) > prev(close,2)) & (prev(high,1) > prev(high,2)) & (prev(low,1) > prev(low,2)) & (prev(close,2) > prev(close,3)) & (prev(high,2) > prev(high,3)) & (prev(low,2) > prev(low,3)) & (prev(close,3) > prev(close,4)) & (prev(high,3) > prev(high,4)) & (prev(low,3) > prev(low,4)) & (prev(close,4) > prev(close,5)) & (prev(high,4) > prev(high,5)) & (prev(low,4) > prev(low,5)))",close,10,,,,PASS,550,3.903,57.273,2.968,0.473,5.491,1.462,4.474,1.0,2026-12-09 14:32,2 variants 6s
+AI-8C6A46,stocks making new 52‑week highs,daily_price,STOCKS,long,(close > hh(260)),close,10,,,,PASS,505,2.035,65.347,1.004,0.826,3.126,0.469,1.537,1.0,2026-12-09 14:32,4 variants 9s
+AI-CAAEDC,3-year profit growth > 20% CAGR,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-09 14:32,
+AI-8296CE,Return on Equity > 18%,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-09 14:32,
+AI-6A8DE4,5-year average operating profit margin > 10%,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-09 14:32,
+AI-C3BF4C,Interest coverage ratio > 4,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-09 14:32,
+AI-089A15,Return on Assets > 10%,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-09 14:32,
+AI-8DF002,Promoter holding > 40%,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-09 14:32,
+AI-7B59E8,Earnings per share > 0,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-09 14:32,
+AI-DDF465,Public holding < 30%,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-09 14:32,
+AI-159529,Buy at open after 1.5% prior close drop,daily_price,STOCKS,long,"(prev(close,1) <= prev(close,2) * 0.985)",next_open,10,,,,FAIL,604,0.542,57.285,-0.031,-0.08,-0.542,-0.103,0.041,0.5,2026-12-09 14:32,4 variants 10s
+AI-B0AE2C,Allocate 8% capital per trade,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-09 14:32,
