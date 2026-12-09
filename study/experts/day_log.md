@@ -473,3 +473,4 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - Test r210 (intra paper GAPBOUNCE): 5m 83 दिन आज का नियम −0.36%/सौदा (t −2.3), h1 3 साल −0.49% — हर exit रूप घाटे में; 9:15 open पर ख़रीद का +0.89 सिर्फ़ liquidity B के नकली open भाव से (A में 0.00) → **बेकार**; GAPBOUNCE बंद करने का प्रस्ताव (TOSIF_LIST A11 में जोड़ा).
 - Test r211 (intra paper TRENDDAY, h1 3 साल 71 दिन): −0.17%/सौदा, हर stop/चुनाव रूप − (long −0.47) → **बेकार**; बंद करने का प्रस्ताव.
 - Test r212 (intra paper USNIGHT underlying, 1-min 2015-26): short हिस्सा +0.01%, long +0.10 (2021-26 +0.04) — ATM option theta से छोटा → **बेकार**; बंद का प्रस्ताव (US-रात edge r197 BankNifty USFADE में).
+- Test r213 (paper EQ_DIP exits, 86 शेयर 2006-26): आज का नियम excess −0.33%/सौदा, हर दौर − (replay −25k इसी से); कोई exit 2:1 नहीं देता (no-stop +0.32 पर ratio 0.65) → **बेकार**; बंद का प्रस्ताव.
