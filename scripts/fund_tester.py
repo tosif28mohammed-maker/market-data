@@ -163,8 +163,9 @@ def main():
     pm = pm.loc['2021-06-30':]
     F, P, has = metrics(pm.index, pm)
     print('fund panel', P.shape, 'stocks with data/month', int(has.sum(axis=1).median()), flush=True)
-    rows = []
+    rows = []; fo = open(at.RES, 'a', newline='', encoding='utf-8'); wr = csv.DictWriter(fo, at.COLS); t_end = time.time() + float(os.environ.get('FUND_SECONDS', '1500'))
     for i in todo:
+        if time.time() > t_end: print('samay khatam - baaki agle run'); break
         it = specs[i]; sp = it.get('spec'); row = dict.fromkeys(at.COLS, '')
         row.update(rule_id=i, key=last[i].get('key', ''), category='fundamentals', target='FUND', utc=time.strftime('%Y-%m-%d %H:%M', time.gmtime()))
         if not isinstance(sp, dict) or not sp.get('entry'):
@@ -178,9 +179,8 @@ def main():
             except Exception as e:
                 row['verdict'] = 'ERROR'; row['note'] = str(e)[:150]
         print(i, row['verdict'], row.get('trades'), row.get('edge'), row.get('t'), row['entry'][:70], flush=True)
-        rows.append(row)
-    with open(at.RES, 'a', newline='', encoding='utf-8') as f:
-        csv.DictWriter(f, at.COLS).writerows(rows)
+        rows.append(row); wr.writerow(row); fo.flush()                      # har row turant (timeout par bhi bachega)
+    fo.close()
 
 
 if __name__ == '__main__':
