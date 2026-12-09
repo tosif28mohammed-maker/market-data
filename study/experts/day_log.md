@@ -481,3 +481,4 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
   - **नया (analysis-मज़बूत):** ZONE_BO — Nifty/BankNifty/FinNifty में कल के R1+PDH / S1+PDL से बाहर 5-min close → 15:15 तक, target नहीं (r200: +5.5 pts, t 3.1, 12/12 index-दौर +, coin-flip control से साफ़ बेहतर); Camarilla H4/L4 breakout उसी परिवार का (r202).
   - test_queue: 17 नियम निपटे (r201, r203-r205, r209); r176 box breakout survivorship-free में बेकार (r206), r168 5x volume बेकार (r168c), VIX200 size बेकार (r207).
   - सब प्रस्ताव TOSIF_LIST A11 में (Tosif की हाँ चाहिए; engine नहीं छुआ).
+- r214 (paper arXiv 2610.21846 'backtest vs live' पढ़ा): 6 defect वर्ग; हमारे data में समय/feed ठीक; liquidity B का open print नकली उछाल → open-entry नतीजे सिर्फ़ A पर मानो → **काम का (process)**; robot parity जाँच todo में.
