@@ -484,3 +484,4 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - r214 (paper arXiv 2610.21846 'backtest vs live' पढ़ा): 6 defect वर्ग; हमारे data में समय/feed ठीक; liquidity B का open print नकली उछाल → open-entry नतीजे सिर्फ़ A पर मानो → **काम का (process)**; robot parity जाँच todo में.
 - arXiv 2603.19380 (Smallcap250 survivorship) पढ़ा: survivors-only backtest +4.94pp/साल (26.2 बनाम 21.2%) — हमारे r151 (~4pp) से मेल; नया कुछ नहीं, haircut नियम पक्का.
 - arXiv 2608.05373 (BankNifty expiry manipulation detection) पढ़ा: trading नियम नहीं (जानकारी: expiry दिन तेज़ pump→crash = manipulation जैसा पैटर्न) → बेकार (हमारे लिए).
+- Test r215 (test_queue technical 9 IDs, u500): triple-DMA≤10%, 20SMA cross, 50/200 EMA retest, RSI-30 sideways → **बेकार**; December में 52wH breakout 20 दिन कमज़ोर (−0.69 बनाम +0.38; 60d नहीं, 2021-26 नहीं) → **अभी analysis में**.
