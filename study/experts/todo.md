@@ -384,3 +384,4 @@ Updated: 2026-12-08 21:40
 - [ ] Haarne wale paper band karne ka prastav (OPT_BUY_EXP, OPT_SELL, HEDGE_IC, FUT_EXP, IDX_USFADE_OPT, FUT_DIP) — Tosif OK ke baad
 - [ ] Asli holdings: thrust (52w tez trend) basket +27-31%, tip/value (AJANT, KARUR, HFCL) haar -> bucket-wise niyam + size cap (~Rs15k/share)
 - 2026-12-09 08:44 Tosif: "1.6 wala follow karo ya usse best mile to wo" -> aaj raat: chunav ka paimana = kharche ke baad har sauda ka ausat (jeet% x jeet - haar% x haar) + replay aur live dono me tikna; 2:1 lakshya rahe par 1.5-2 bhi chalega agar ausat aur tikaav pakka. 6 haarne wale paper band karne ki haan (paper only).
+- 9 Dec: article_fetcher.py (source_collector.yml me) - blog/govt/news ka poora text transcripts/art_*.txt; PC Ollama + Gemini reader apne aap padhte. Check: articles_done.txt me ok/short/fail ginti; GitHub IP par kaun si site block hoti hai.
