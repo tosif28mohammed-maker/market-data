@@ -149,7 +149,10 @@ def main():
         try:
             d = json.load(open(jf, encoding='utf-8')); vid = d['video_id']; js = d.get('result') or {}
             if vid in trd or not isinstance(js, dict): continue
-            if isinstance(js.get('rules'), list): js['rules'] = [r for r in js['rules'] if isinstance(r, dict)]
+            if isinstance(js.get('rules'), list):     # chhote model ka kachra hatao: sirf type-shabd, 'Pass:/Fail:' copy, bahut chhota
+                js['rules'] = [r for r in js['rules'] if isinstance(r, dict) and len((r.get('rule') or '').split()) >= 6
+                               and (r.get('rule') or '').strip().lower() not in ('swing', 'intraday', 'options', 'positional', 'investing', 'macro', 'other')
+                               and not re.match(r'^(pass|fail)\s*:', (r.get('rule') or '').strip(), re.I)]
             src = 'transcript: ' + (d.get('channel') or 'Tosif laptop') + f" [local {d.get('model', '')}]"
             note_id = vid + '_tr' if os.path.exists(os.path.join(G, vid + '.md')) else vid
             write_note(note_id, src, d.get('url', ''), d.get('title', ''), js)

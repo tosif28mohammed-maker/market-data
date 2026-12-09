@@ -114,6 +114,12 @@ def one_round(token, model):
     done = set(get(RAW + "study/experts/gemini/transcripts_done.txt").split())
     mine = set(open(DONE_LOCAL).read().split()) if os.path.exists(DONE_LOCAL) else set()
     known = get(RAW + "study/ai/known_rules.txt")[:2500]
+    known = "\n".join("- " + l.split(":", 1)[-1].strip() for l in known.splitlines() if l.strip() and not l.startswith("#"))[:2000]
+    try:
+        prompt = get(RAW + "study/ai/local_prompt.txt")    # 9 Dec: prompt GitHub se - aage sudhaar ke liye PC par file badalni nahi padegi
+        prompt.format(known="", text="")
+    except Exception:
+        prompt = PROMPT
     todo = [r for r in pr if int(r["rank"]) > START_RANK and r["video_id"] not in done and r["video_id"] not in mine]
     print(f"[{time.strftime('%H:%M')}] baaki (rank {START_RANK}+ se): {len(todo)} | model {model}", flush=True)
     n = 0
@@ -131,7 +137,7 @@ def one_round(token, model):
         head = dict(l.split(": ", 1) for l in body.splitlines()[:3] if ": " in l)
         t0 = time.time()
         try:
-            txt = ask(model, PROMPT.format(known=known, text=dense(body)))
+            txt = ask(model, prompt.format(known=known, text=dense(body)))
             js = json.loads(txt)
         except urllib.error.URLError as e:
             print("Ollama nahi chal raha? (taskbar me Ollama icon dekhiye)", str(e)[:80]); time.sleep(120); continue
