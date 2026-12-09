@@ -1,0 +1,41 @@
+{
+ "video_id": "IbQrxkF0ftg",
+ "url": "https://www.youtube.com/watch?v=IbQrxkF0ftg",
+ "title": "Biggest Breakout on Expiry | Nifty Expiry | Options Strategy",
+ "channel": "Gomathi Shankar (CPR BY KGS)",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-09 11:46",
+ "result": {
+  "title": "Biggest Breakout on Expiry | Nifty Expiry | Options Strategy",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Speaker mentions trading on expiry days due to premium decay, focusing on Nifty and Sensex.",
+   "200 SMA is used as a key indicator to determine whether to sell calls or puts.",
+   "Trades are typically taken after 11:00 AM, with a focus on selling calls when prices are below 200 SMA.",
+   "Positions are usually exited by 3:00 PM, with a stop-loss around 15-20 rupees for options below 10 rupees."
+  ],
+  "rules": [
+   {
+    "rule": "Trade on expiry days when Nifty or Sensex is trading below 200 SMA, sell calls, and exit by 3:00 PM with a stop-loss around 15-20 rupees for options below 10 rupees.",
+    "type": "options",
+    "market": "indices",
+    "timeframe": "intraday",
+    "entry": "after 11:00 AM, when prices are below 200 SMA",
+    "exit": "by 3:00 PM",
+    "stop": "15-20 rupees for options below 10 rupees",
+    "conditions": "Nifty or Sensex trading below 200 SMA",
+    "testable": "partly",
+    "data_needed": "5-minute chart, 200 SMA, option premiums",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "numerical",
+    "group": "options",
+    "verified": ""
+   }
+  ],
+  "type": "options"
+ }
+}
