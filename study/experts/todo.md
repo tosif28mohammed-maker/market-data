@@ -411,4 +411,4 @@ Updated: 2026-12-10 00:15 (9 Dec raat Wednesday deep study r196-r219)
 - [ ] r214 parity: robot में हफ़्ते में 1 live सौदा replay से मिलाना (entry/exit भाव); open-entry backtest सिर्फ़ liquidity A
 - [ ] GAPFADE: liquidity A only बनाम A+B paper तुलना (r196: 9:20 A 0.56 / B 0.42)
 - [x] r218 test_queue batch 3 (5 daily नियम) बेकार; [ ] AI-12FF95 P/B≤2 हिस्सा fundamentals इतिहास पर
-- [ ] r219 आगे: WCS list + P/E (Appendix EPS / 31-Mar close) सस्ता आधा बनाम महँगा आधा — 5y forward
+- [x] (r219b बेकार) r219 आगे: WCS list + P/E (Appendix EPS / 31-Mar close) सस्ता आधा बनाम महँगा आधा — 5y forward
