@@ -1,5 +1,5 @@
 # Source study — todo (कुछ भी भूलना नहीं)
-Updated: 2026-12-10 00:30 (9 Dec raat Wednesday deep study r196-r217)
+Updated: 2026-12-09 23:55 (9 Dec raat Wednesday deep study r196-r218)
 
 ## Robot (GitHub) — दिया हुआ
 - [x] 22 Nov 22:15 Tosif: **पहले किताबें, YouTube बाद में.** gemini_reader अब: Tosif links → books (हर run 8 हिस्से तक) → YouTube queue सिर्फ़ सारी किताबें ख़त्म होने के बाद. World scan reader के बाद.
@@ -410,3 +410,4 @@ Updated: 2026-12-10 00:30 (9 Dec raat Wednesday deep study r196-r217)
 - [~] ZONE_BO (r200/r202): scripts/zone_bo_watch.py बना (forward watch, OOS Sep-Dec +); [ ] daily workflow में जोड़ना (workflow edit = Tosif अनुमति) ; paper line Tosif OK के बाद — Nifty fut 1 lot, R1+PDH/S1+PDL 5-min close breakout, stop zone दूसरी तरफ़, 15:15; Camarilla H4/L4 overlap गिनना
 - [ ] r214 parity: robot में हफ़्ते में 1 live सौदा replay से मिलाना (entry/exit भाव); open-entry backtest सिर्फ़ liquidity A
 - [ ] GAPFADE: liquidity A only बनाम A+B paper तुलना (r196: 9:20 A 0.56 / B 0.42)
+- [x] r218 test_queue batch 3 (5 daily नियम) बेकार; [ ] AI-12FF95 P/B≤2 हिस्सा fundamentals इतिहास पर
