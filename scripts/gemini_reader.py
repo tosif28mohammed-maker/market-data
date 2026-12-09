@@ -152,7 +152,7 @@ def main():
             if isinstance(js.get('rules'), list):     # chhote model ka kachra hatao: sirf type-shabd, 'Pass:/Fail:' copy, bahut chhota
                 js['rules'] = [r for r in js['rules'] if isinstance(r, dict) and len((r.get('rule') or '').split()) >= 6
                                and (r.get('rule') or '').strip().lower() not in ('swing', 'intraday', 'options', 'positional', 'investing', 'macro', 'other')
-                               and not re.match(r'^(pass|fail)\s*:', (r.get('rule') or '').strip(), re.I)]
+                               and not re.match(r'^(pass|fail)\s*:|^\(udaharan\)', (r.get('rule') or '').strip(), re.I)]
             src = 'transcript: ' + (d.get('channel') or 'Tosif laptop') + f" [local {d.get('model', '')}]"
             note_id = vid + '_tr' if os.path.exists(os.path.join(G, vid + '.md')) else vid
             write_note(note_id, src, d.get('url', ''), d.get('title', ''), js)
