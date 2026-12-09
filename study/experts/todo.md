@@ -378,7 +378,7 @@ Updated: 2026-12-09 21:40
 - [ ] Gemini quota roz khatam (videos_ok 0) — transcripts_left 1707; Groq fallback chal raha
 
 ## 2026-12-09 (Tosif: "loss ho raha he, analysis behtar karo") — aaj raat (Budhvaar) karna
-- [~] Kisi bhi paper strategy ka avg jeet/haar 2:1 nahi -> exit test: [x] GAPFADE r196 (stop e+2% ratio 2.06 काम का) [x] USFADE r197 [x] ORB r198 (बेकार) [ ] FOCUS (1.09) baaki
+- [~] Kisi bhi paper strategy ka avg jeet/haar 2:1 nahi -> exit test: [x] GAPFADE r196 (stop e+2% ratio 2.06 काम का) [x] USFADE r197 [x] ORB r198 (बेकार) [x] FOCUS r199 (exit mat badlo). [ ] Tosif OK: GAPFADE stop e+2%, Nifty USFADE + ORB band/control
 - [x] GAPFADE: replay vs live kaaran + exit test -> r196 (stop entry+2% best, ratio 2.06; live = tezi bazaar). [ ] engine me stop badalna Tosif OK ke baad; Nifty gap-up>0.3% filter h1 3 saal par jaanchna
 - [x] USFADE lambi history -> r197 (BankNifty chhota lagataar edge analysis; Nifty line बेकार -> hatane ka prastav Tosif ko)
 - [ ] Haarne wale paper band karne ka prastav (OPT_BUY_EXP, OPT_SELL, HEDGE_IC, FUT_EXP, IDX_USFADE_OPT, FUT_DIP) — Tosif OK ke baad
