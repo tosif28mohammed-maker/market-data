@@ -471,3 +471,4 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - r197b (USFADE intraday exits, 1-min 2015-26): BankNifty 15:15 तक रुकना सबसे अच्छा (+0.13%); जल्दी exit/target बुरे; 'BE after +0.5%' से ratio 2.37 (जीत 37%, avg +0.11) — 2:1 चाहिए तो यह विकल्प. Nifty सब रूप ~0.
 - r168c (250dH + 5x volume, −10/+20, circuit-दिन हटाकर, u500): +2.73 (hit 42%) बनाम rv 1-2 control +3.16 (43%) → **बेकार** (r168b analysis हटाया).
 - Test r210 (intra paper GAPBOUNCE): 5m 83 दिन आज का नियम −0.36%/सौदा (t −2.3), h1 3 साल −0.49% — हर exit रूप घाटे में; 9:15 open पर ख़रीद का +0.89 सिर्फ़ liquidity B के नकली open भाव से (A में 0.00) → **बेकार**; GAPBOUNCE बंद करने का प्रस्ताव (TOSIF_LIST A11 में जोड़ा).
+- Test r211 (intra paper TRENDDAY, h1 3 साल 71 दिन): −0.17%/सौदा, हर stop/चुनाव रूप − (long −0.47) → **बेकार**; बंद करने का प्रस्ताव.
