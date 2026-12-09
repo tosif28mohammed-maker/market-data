@@ -37,3 +37,10 @@ Updated: 2026-12-03 13:30 Kuwait. Tosif poochhein "kya pending hai" -> ye list (
 
 ## F. Ho gaya (yaad ke liye)
 - 27 Nov: laptop YouTube robot bana, 23 scripts GitHub par; Gemini ab transcripts padhta hai; data_hunter robot; US-fade + jackpot walk-forward.
+
+## 9 Dec 2026 — transcripts zyada padhne ke liye (Tosif se chahiye, sab muft)
+- [ ] Mistral key theek karo: keytest me 402/403 (Experiment plan active nahi). console.mistral.ai -> Experiment (free) plan choose + phone verify -> nayi key -> GitHub Secret MISTRAL_API_KEY. Ye chala to sabse bada fayda (free plan ka token quota bahut bada).
+- [ ] (optional) Cerebras free key (cloud.cerebras.ai) -> Secret CEREBRAS_API_KEY; Claude code jod dega.
+- [ ] (optional) OpenRouter free key -> Secret OPENROUTER_API_KEY (":free" models).
+- [ ] (optional) Laptop/office PC robot par Ollama + chhota model (qwen/llama 7-8B): raat bhar transcripts padhe, koi quota nahi. Claude script likh dega.
+- Claude ne khud kiya (9 Dec): reader me model rotation (Gemini lite/gemma + Groq 5 models, quota per-model), Groq ko transcript ka "ghana" hissa, Groq cap 15->40/run, priority order.

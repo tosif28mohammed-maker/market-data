@@ -26,7 +26,7 @@ RULES, TQ, LINKS = os.path.join(E, 'rules_ai.csv'), os.path.join(E, 'test_queue.
 MAX_VIDEOS = int(os.environ.get('MAX_VIDEOS', '12'))
 MAX_BOOK_CHUNKS = int(os.environ.get('MAX_BOOK_CHUNKS', '1'))
 MAX_TRANSCRIPTS = int(os.environ.get('MAX_TRANSCRIPTS', '8'))
-GROQ_TR_MAX = int(os.environ.get('GROQ_TR_MAX', '15'))   # 3 Dec: Gemini quota khatam hone par Groq se itne transcripts
+GROQ_TR_MAX = int(os.environ.get('GROQ_TR_MAX', '40'))   # 9 Dec: 15 -> 40 (model rotation ke baad)   # 3 Dec: Gemini quota khatam hone par Groq se itne transcripts
 TR_DONE = os.path.join(G, 'transcripts_done.txt')
 CHUNK = 150_000
 RCOLS = ['rule_id', 'date', 'source', 'link', 'title', 'rule', 'type', 'market', 'timeframe', 'entry', 'exit', 'stop',
@@ -94,6 +94,20 @@ def write_note(item_id, src, link, title, js):
         lines.append(f"- [{r.get('new_or_known','')}/{r.get('testable','')}] {r.get('rule','')} | entry: {r.get('entry','')} | exit: {r.get('exit','')} | stop: {r.get('stop','')}")
     open(os.path.join(G, f'{item_id}.md'), 'w', encoding='utf-8').write('\n'.join(lines) + '\n')
 
+def dense(body, n):
+    """9 Dec: Groq ka TPM chhota - transcript ke sabse kaam ke hisse bhejo: shuru ka 1/3 + numbers/rule wale vaakya.
+    Kuch delete nahi hota, sirf AI ko bheja hissa chhota/ghana."""
+    if len(body) <= n: return body
+    head = body[:n // 3]
+    rest = re.split(r'(?<=[.?!।])\s+|\n', body[n // 3:])
+    key = re.compile(r'(\d|%|stop|target|rsi|dma|ema|sma|fii|dii|backtest|win|loss|entry|exit|breakout|volume|support|resistance|gap|expiry|crore|lakh)', re.I)
+    picked, size = [], len(head)
+    for snt in rest:
+        if key.search(snt) and size + len(snt) < n:
+            picked.append(snt.strip()); size += len(snt) + 1
+    return head + '\n...\n' + ' '.join(picked)
+
+
 def yt_id(url):
     m = re.search(r'(?:v=|youtu\.be/|shorts/|live/)([\w-]{11})', url); return m.group(1) if m else None
 
@@ -142,7 +156,7 @@ def main():
         gq = bool(stat['stopped'])                 # 3 Dec: Gemini khatam -> Groq-only mode (1000+ transcripts ruke the)
         if time.time() - T0 > BUDGET: break
         if not gq and stat['transcripts_ok'] >= MAX_TRANSCRIPTS: break
-        if gq and (not os.environ.get('GROQ_API_KEY') or stat.get('transcripts_groq', 0) >= GROQ_TR_MAX or stat.get('groq_fail', 0) >= 3): break
+        if gq and (not os.environ.get('GROQ_API_KEY') or stat.get('transcripts_groq', 0) >= GROQ_TR_MAX or stat.get('groq_fail', 0) >= 6): break   # 9 Dec: 3 -> 6 (model rotation)
         vid = os.path.basename(f)[:-4]; body = open(f, encoding='utf-8', errors='ignore').read()
         head = dict(l.split(': ', 1) for l in body.splitlines()[:3] if ': ' in l)
         url = head.get('video', f'https://www.youtube.com/watch?v={vid}'); title = head.get('title', '')
@@ -152,7 +166,7 @@ def main():
             trd.add(vid); open(TR_DONE, 'a').write(vid + '\n'); stat['transcripts_short'] = stat.get('transcripts_short', 0) + 1; continue
         if gq:
             txt, info = ai_client.groq(PROMPT.format(kind='YouTube video transcript ka pehla hissa (auto-caption)', known=known[-3000:])
-                                       + '\n\n---- TRANSCRIPT ----\n' + body[:10000], json_out=True, max_tokens=2500)
+                                       + '\n\n---- TRANSCRIPT ----\n' + dense(body, 10000), json_out=True, max_tokens=2500)
             js = parse_json(txt) if txt else None
             if isinstance(js, list): js = {'rules': [r for r in js if isinstance(r, dict)]}
             if not js:

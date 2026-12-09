@@ -5,10 +5,13 @@ import json, os, time, datetime, urllib.request, urllib.error, csv, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 USAGE = os.path.join(ROOT, 'study', 'ai', 'usage.csv')
-GEMINI_MODELS = ['gemini-3.6-flash', 'gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.5-flash', 'gemini-flash-latest', 'gemini-2.5-flash']
-GROQ_MODELS = ['openai/gpt-oss-120b', 'openai/gpt-oss-20b', 'llama-3.1-8b-instant']   # 3 Dec: llama-3.3-70b HTTP 404 (hata)
+GEMINI_MODELS = ['gemini-3.6-flash', 'gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.5-flash', 'gemini-flash-latest', 'gemini-2.5-flash',
+                 # 9 Dec: free quota har model ka alag -> flash khatam ho to lite/gemma (keytest me OK) par chalte raho
+                 'gemini-3.5-flash-lite', 'gemini-3.1-flash-lite', 'gemini-flash-lite-latest', 'gemini-2.5-flash-lite', 'gemma-4-31b-it', 'gemma-4-26b-a4b-it']
+GROQ_MODELS = ['openai/gpt-oss-120b', 'openai/gpt-oss-20b', 'qwen/qwen3-32b', 'meta-llama/llama-4-scout-17b-16e-instruct', 'llama-3.1-8b-instant']  # 9 Dec: alag-alag model = alag free quota   # 3 Dec: llama-3.3-70b HTTP 404 (hata)
 MISTRAL_MODELS = ['mistral-large-latest', 'mistral-medium-latest', 'mistral-small-latest']   # free 'Experiment' plan (3 Dec 2026) = backup
 _dead = set()   # providers out of quota in this run
+_dead_models = set()   # 9 Dec: (provider, model) jinka quota is run me khatam - baaki models chalte rahen
 
 def _post(url, body, headers, timeout):
     req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={'Content-Type': 'application/json', **headers})
@@ -24,10 +27,15 @@ def _log(provider, model, ok, note=''):
         w.writerow([datetime.datetime.utcnow().strftime('%Y-%m-%d %H:%M'), provider, model, int(ok), note[:120]])
 
 def _call(provider, models, fn, tries=2):
-    """fn(model) -> text. Tries every model, each `tries` times. Returns (text, model) or (None, error)."""
+    """fn(model) -> text. Tries every model, each `tries` times. Returns (text, model) or (None, error).
+    9 Dec: 429 ab sirf us MODEL ko is run ke liye band karta hai (free quota per-model hota hai);
+    provider tab band jab uske saare models band ho jaayein."""
     if provider in _dead: return None, 'quota used up this run'
-    last, n429 = '', 0
-    for m in models:
+    last = ''
+    live = [m for m in models if (provider, m) not in _dead_models]
+    if not live: _dead.add(provider); return None, 'quota used up this run'
+    for m in live:
+        n429 = 0
         for a in range(tries):
             t0 = time.time()
             try:
@@ -40,15 +48,20 @@ def _call(provider, models, fn, tries=2):
                 last = f'HTTP {e.code}'
                 if e.code == 429:
                     n429 += 1
-                    if n429 >= 4: _dead.add(provider); _log(provider, m, False, 'quota 429 x4 -> stop'); return None, last
+                    if n429 >= 2: _dead_models.add((provider, m)); _log(provider, m, False, 'model quota 429 x2 -> next model'); break
                 if e.code in (401, 402, 403): _dead.add(provider); _log(provider, m, False, f'HTTP {e.code} -> stop'); return None, last   # no plan/card -> skip fast
-                if e.code in (400, 404): break          # model not available / bad input -> next model
+                if e.code == 404: _dead_models.add((provider, m)); break   # model hai hi nahi -> is run me dobara nahi
+                if e.code == 400: break                 # is input ke liye nahi (jaise gemma + video) -> next model
+                if e.code == 413: break                 # input bada is model ke liye -> next model (chhote/bade TPM)
             except Exception as e:
                 last = str(e)[:120]
             print(f'  [{provider} {m}] fail {time.time()-t0:.0f}s: {last}', flush=True)
             time.sleep(4 * (a + 1))
-        _log(provider, m, False, last)
-    return None, last
+        else:
+            _log(provider, m, False, last); continue
+        if last != 'HTTP 429': _log(provider, m, False, last)
+    if all((provider, m) in _dead_models for m in models): _dead.add(provider)
+    return None, ('quota used up this run' if provider in _dead else last)
 
 def gemini(prompt, video_url=None, json_out=False, models=None, timeout=300, search=False):
     key = os.environ.get('GEMINI_API_KEY', '')
