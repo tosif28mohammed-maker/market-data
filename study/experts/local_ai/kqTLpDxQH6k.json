@@ -1,0 +1,42 @@
+{
+ "video_id": "kqTLpDxQH6k",
+ "url": "https://www.youtube.com/watch?v=kqTLpDxQH6k",
+ "title": "FII DII के साथ TRADING करे| FII DII TRADING STRATEGY| FII DII DATA ANALYSIS KAISE KARE| FII DII DATA",
+ "channel": "Equity2Commodity",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-09 12:46",
+ "result": {
+  "title": "FII DII के साथ TRADING करे| FII DII TRADING STRATEGY| FII DII DATA ANALYSIS KAISE KARE| FII DII DATA",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "FII और DII के डाटा डिकोड करने से ट्रेडिंग की योजना बनाएं।",
+   "एफआईआई इंडेक्स लॉन्ग पोजीशन का अनुसरण करें।",
+   "एफआईआई इंडेक्स लॉन्ग पोजीशन 20% से ऊपर जाने पर एंट्री करें।",
+   "एफआईआई इंडेक्स लॉन्ग पोजीशन 70% से ऊपर जाने पर बेटा करें।"
+  ],
+  "rules": [
+   {
+    "rule": "एफआईआई इंडेक्स लॉन्ग पोजीशन 20% से ऊपर जाने पर एंट्री करें। यदि लॉन्ग पोजीशन 70% से ऊपर जाता है तो बेटा करें।",
+    "type": "swing",
+    "market": "stocks",
+    "timeframe": "daily",
+    "entry": "एफआईआई इंडेक्स लॉन्ग पोजीशन 20% से ऊपर जाने पर",
+    "exit": "70% से ऊपर जाने पर बेटा करें",
+    "stop": "number nahi diya",
+    "target": "number nahi diya",
+    "conditions": "एफआईआई इंडेक्स लॉन्ग पोजीशन 20% से ऊपर जाने पर",
+    "testable": "partly",
+    "data_needed": "daily FII DII data",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "numerical",
+    "group": "buy_sell",
+    "verified": ""
+   }
+  ],
+  "type": "swing"
+ }
+}
