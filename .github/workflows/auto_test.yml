@@ -24,7 +24,7 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
-          MAX_RULES: '200'
+          MAX_RULES: '500'
         run: python scripts/rule_spec.py || echo "spec step failed - next run"
       - name: stock data (universe500 branch)
         continue-on-error: true
