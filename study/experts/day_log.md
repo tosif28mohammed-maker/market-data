@@ -465,3 +465,4 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - r200e coin-flip control: zone breakout दिशा +5.5 pts बनाम उल्टी −0.8, random +1.3 → दिशा में असली जानकारी (analysis-मज़बूत पक्का).
 - Test r206 (r176 weekly box breakout survivorship-free, F&O 2010-26 delisted सहित, 6372): +0.41% बनाम random-दिन control +0.82%, तीनों दौर पीछे → **बेकार** (r176 analysis से नीचे; forward watch बंद).
 - Test r207 (VIX>200DMA पर Nifty size आधा, 2009-26): DD −38→−22 पर Sharpe वही (0.45), CAGR −1.5pp; 2021-26 में Sharpe 0.40→0.17 → size नियम **बेकार** (r179 सिर्फ़ जानकारी).
+- Test r208 (AI-4E4CC8 monthly expiry आख़िरी 30 मिनट, Nifty 1-min 2015-26): 15:00→close ≥50 pts वाले दिन 16.9% बनाम आम 6.5%, avg 27 बनाम 19 pts → **काम का (risk-सावधानी)**: monthly expiry पर 15:00 से पहले naked short बंद (paper प्रस्ताव). '50-75 pts हमेशा' बढ़ा-चढ़ा (median 19).
