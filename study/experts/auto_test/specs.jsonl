@@ -1053,3 +1053,11 @@
 {"rule_id": "AI-DDF465", "category": "fundamentals", "key": "Public holding < 30%", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-09 14:30"}
 {"rule_id": "AI-159529", "category": "daily_price", "key": "Buy at open after 1.5% prior close drop", "spec": {"target": "STOCKS", "side": "long", "entry": "(prev(close,1) <= prev(close,2) * 0.985)", "entry_at": "next_open", "hold_days": 10, "exit": "", "stop_pct": null, "target_pct": null}, "model": "openai/gpt-oss-120b", "utc": "2026-12-09 14:30"}
 {"rule_id": "AI-B0AE2C", "category": "not_testable", "key": "Allocate 8% capital per trade", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-09 14:30"}
+{"rule_id": "FC-9F09A7", "category": "intraday", "key": "VWAP and Chaikin zero cross after 10am", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-09 20:01"}
+{"rule_id": "FC-21ADA4", "category": "daily_price", "key": "Nifty short only below 10-day EMA", "spec": {"target": "NIFTY", "side": "short", "entry": "(close < ema(close,10))", "entry_at": "next_open", "hold_days": 60, "exit": "", "stop_pct": null, "target_pct": null}, "model": "openai/gpt-oss-120b", "utc": "2026-12-09 20:01"}
+{"rule_id": "FC-A71912", "category": "options", "key": "Short below max put OI strike and EMA10", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-09 20:01"}
+{"rule_id": "FC-4EAFA9", "category": "intraday", "key": "Intraday futures entry only after 9:20", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-09 20:01"}
+{"rule_id": "FC-7E055F", "category": "not_testable", "key": "Avoid stocks on block‑deal day", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-09 20:01"}
+{"rule_id": "FC-3EE6B5", "category": "not_testable", "key": "Buy when stock and sector SMA50 above SMA200", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-09 20:01"}
+{"rule_id": "FC-15B059", "category": "options", "key": "Sell weekly Nifty strangle targeting margin profit", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-09 20:01"}
+{"rule_id": "FC-6EB66B", "category": "options", "key": "No option scalping early or late on expiry day", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-09 20:01"}
