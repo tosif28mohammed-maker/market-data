@@ -447,3 +447,6 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - r193: auto_test PASS AI-7A53BA (5-din HH/HL) jaancha — poora edge circuit-jaise dinon (close~high, close par khareed asli nahi) se; hatane par 10d excess -0.68/-1.11, sab daur manfi → **बेकार**. scripts/auto_tester.py me filter joda (STOCKS close-entry: long me close>=high*0.998 wale din hate). Retest: 2 PASS + 2 WEAK → FAIL, 1 WEAK bacha (death-cross short). Ab robot ka PASS zyada bharosemand.
 - r194: Groww 'Nifty +15% saal ke baad bhi der nahi' — agla saal +6.0% (73% up) vs normal +18.4% → timing niyam nahi → **बेकार** (sirf ummeed kam).
 - queue 45 top items padhe (RBI 50bps hike, Fed, CAS, broker 2027 targets): RH-02b, CAS-01, BRK-27 forward.
+
+## 9 Dec रात — Wednesday deep study (22:40 Kuwait से; Tosif "loss ho raha he" वाला काम)
+- Test r196 (GAPFADE exits, 5m 83 दिन + h1 3 साल 3599 सौदे): गड़बड़ी **तंग stop** (5m high+0.5%) में — stop entry+2% से avg 0.37→0.50%, जीत 42%, avg जीत/हार 1.77→**2.06**; 3 साल h1 पर 0.72%/39%/2.8, 13/13 तिमाही +. Target (1R/2R), आधा बेचना, trailing — सब **बुरे** (fade पूरे दिन चलता है). 10:15 तक रुककर entry सिर्फ़ 0.25 → देर मत करो. Live कमज़ोरी = तेज़ी बाज़ार (Nifty दिन में +0.32%, रोज़ 62 gap-up), 3 साल में ऐसी तिमाहियाँ पहले भी → **काम का (प्रस्ताव: GAPFADE stop = entry+2%, paper; engine बदलना Tosif OK/daily_strategy से)**.
