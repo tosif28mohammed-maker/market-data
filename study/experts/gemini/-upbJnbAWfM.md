@@ -1,0 +1,17 @@
+# NIFTY & BANK NIFTY Analysis for Tomorrow | Stock Market Outlook | 09 December 2026
+स्रोत: transcript: Zerodha · https://www.youtube.com/watch?v=-upbJnbAWfM · Gemini ने पढ़ा 2026-12-09 03:52 UTC
+
+## Point-by-point
+- Nifty mein 26,100 ke pas trendline aur broken wedge pattern ke retest level ka intersection hai, jahan se price ko sharp rejection mila hai.
+- Bank Nifty apne ascending channel ke top resistance ko touch karke breakout karne mein fail hua aur wahan se rejection candle (shooting star) banayi.
+- Nifty (cash close 25,932) aur Bank Nifty dono ke daily charts par Shooting Star / Rejection candle structure bana hai.
+- FII data mein 10,000 crore ki heavy equity selling dikh rahi hai jo primarily Adani Power ke bulk deal transaction ki wajah se aayi hai.
+- Inter-market Analysis: US 10-year Treasury Bond yields mein giravat (TLT/EDV ETFs mein tezi) aur Gold prices mein firmness yeh ishara kar rahi hai ki FOMC meeting hawkish surprise (50 bps hike) nahi degi balki dovish/mild (25 bps) rahegi.
+- High-impact Macro Event (FOMC) Playbook: Event day ke morning session mein trading avoid karein. Agar 2nd half (dopehar) mein directional breakout ya heavy sell-off aata hai, to wahi move FOMC outcome ka lead indicator hota hai, usi direction mein position lein.
+- Event risk ke samay neutral Short Straddle sell na karein kyunki event ke baad aane wala bada move straddle mein heavy loss de sakta hai; risk-defined Option Spreads ko prefer karein.
+
+## Niyam
+- [new/partly] Pre-FOMC Event Playbook: Major central bank policy (FOMC) event day ke pehle session (morning) mein trade na karein; 2nd half mein aane wali directional move ki taraf position lein. | entry: Pre-FOMC day ke 2nd half (afternoon session) mein jab clear directional move ya breakout/breakdown trigger ho, tab trading entry lein. | exit: FOMC event outcome aane ke agle din target milne par exit karein; exact target number nahi diya. | stop: 1st half session ka high/low; exact stop loss number nahi diya.
+- [new/yes] Channel Top Retest Shooting Star Short Setup: Resistance zone par daily chart par Shooting Star rejection candle banne par rejection confirm hone par hi short trade lein. | entry: Jab Index channel top resistance (~26,100-26,300 Nifty) ya broken pattern retest par Daily Shooting Star banaye aur intraday rejection confirm ho tab Short (Put buy / Bearish Spread) karein. | exit: Nearest support level (e.g. 25,800 Nifty); exact target number nahi diya. | stop: Shooting star candle ka high / resistance level ke upar; exact stop loss number nahi diya.
+- [new/yes] Inter-Market Gold & US Bond Yield Dovish Rate-Hike Filter: Event se pehle Gold aur US Treasury Bonds mein tezi (Yields mein giravat) hawkish policy surprise ke risk ko kam karti hai. | entry: Agar Gold prices hold karein aur US Bond Yields drop ho rahe hon, to FOMC se aggressive market crash ka darr mat rakhein aur dovish stance anticipate karein. | exit: FOMC outcome release hone par position review karein. | stop: number nahi diya
+- [new/yes] Event-Risk Straddle Avoidance & Defined Spread Rule: High-volatility macro event ke dauran Short Straddles sell na karein; Directional Spreads hi deploy karein. | entry: Major event se pehle Delta neutral Short Straddle avoid karein. Trade lena ho to vertical debit/credit spreads use karein. | exit: Event day completion par ya target reach hone par. | stop: Spread ka predefined maximum risk / stop level.

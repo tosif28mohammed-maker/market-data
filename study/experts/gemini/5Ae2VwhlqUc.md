@@ -1,0 +1,22 @@
+# Options Trading में Profit कैसे? Nitin Murarka Podcast | 5 Golden Rules, Stock Market, PCR
+स्रोत: transcript: The Arvindams · https://www.youtube.com/watch?v=5Ae2VwhlqUc · Gemini ने पढ़ा 2026-12-09 03:52 UTC
+
+## Point-by-point
+- 93% retail traders option trading me loss karte hain kyunki unke paas data tools nahi hote, 9:15 AM par emotional trade karte hain, stop-loss nahi lagate, over-leveraging karte hain aur overnight naked positions carry karte hain.
+- Option buying pure timing aur direction prediction ka game hai. Time decay (theta decay) se bachne ke liye entry hamesha VWAP (Volume Weighted Average Price) ke paas hi leni chahiye.
+- Intraday me 9:15 AM se 10:30-11:00 AM tak bazaar ko sirf observe karna chahiye kyunki open market par US/Dow/Nasdaq/news flows ka emotional impact hota hai. 11:00 AM ke baad institutional data stabilize hota hai.
+- Price Action check: 11:00 AM par current Nifty price agar subah 9:15 AM ke opening price ke upar chal raha hai to market directionally Positive (Bullish) hai, agar neeche hai to Negative (Bearish) hai.
+- Data Check (PCR Change in OI): NSE Option Chain par ATM (At-The-Money) strike ka Change in Open Interest dekhein. Formula: Put Change in OI / Call Change in OI. Agar PCR > 1.0 ho aur 1.1, 1.2, 1.3 ki taraf badh raha ho, to market me tezi aayegi aur Call option buy karna chahiye.
+- Agar Call OI aur Put OI mein zyada difference na ho (jaise 50k Put vs 41k Call), to bazaar balanced/sideways rahega; aise me Call aur Put dono khareedna avoid karein ya option selling (short straddle/strangle) karein. Buying ke liye bada imbalance (jaise 100k Put vs 40k Call) zaroori hai.
+- Entry Filter: Call/Put tabhi khareedein jab 10-minute chart par price VWAP line ke paas (fair value) par aaye. VWAP se door khareedne par theta decay aur sharp pullback se bada loss hota hai.
+- Strike Selection & Target/SL: Hamesha strictly ATM (At-The-Money) strike buy karein, OTM (Out-of-the-money) mat khareedein. Target: ATM option premium par 30-35 points. Stop-loss: ATM option premium par 15-20 points (Risk-Reward 1:1.5 se 1:2).
+- Position Sizing: ₹1 Lakh capital par Nifty ke maximum 2 lots hi trade karein. Har trade mein maximum capital risk 2.0%-2.5% (₹2000-₹2500) hona chahiye. ₹10,000 jaisi chhoti capital se option trading bilkul mat karein.
+- Overnight Risk Filter: Weekly expiry contracts mein naked (unhedged) Call ya Put overnight carry karna bilkul mana hai. Overnight carry karna ho to sirf hedged vertical spreads (Bull Call Spread / Bear Put Spread) le jayein.
+- Index Preference: Option buying ke liye Nifty 50, Bank Nifty se behtar hai kyunki Nifty mein 50 stocks hone ki wajah se sthirta (stability) aur smoothness zyada hoti hai, jabki Bank Nifty mein sirf 14 stocks hote hain jisse single-stock manipulation/volatility ka risk rehta hai.
+
+## Niyam
+- [new/yes] Nitin Murarka 11:00 AM 10-min VWAP + PCR Change-in-OI Nifty ATM Option Buying Setup | entry: 11:00 AM ke baad jab Nifty spot price 9:15 AM opening price ke upar ho AUR nearest ATM strike par Change in Put OI / Change in Call OI (PCR) > 1.0 ho (aur continuously 1.1, 1.2 badh raha ho), tab 10-min chart par Nifty price ke VWAP line par pullback aane par ATM Call option buy karein. (Bearish setup me: price < 9:15 open, PCR < 1.0 aur gir raha ho, tab VWAP pullback par ATM Put buy karein). | exit: ATM option premium par 30 se 35 points ka target profit hit hone par full exit. | stop: ATM option premium par 15 se 20 points ka stop-loss hit hone par exit.
+- [new/yes] 1 Lakh Capital Par Maximum 2 Lot Nifty Option & 2.5% Risk Management Rule | entry: N/A | exit: N/A | stop: Single trade / per day maximum risk total trading capital ka 2.0% se 2.5% (₹1 Lakh par max ₹2000-₹2500 loss limit).
+- [new/yes] Weekly Option Overnight Unhedged Carry Avoidance Filter | entry: N/A | exit: Intraday naked single-leg options (Call/Put) ko 3:30 PM market close hone se pehle squar-off karein. | stop: N/A
+- [new/yes] Index Option Buying ke Liye Bank Nifty ke Muqable Nifty Preference Filter | entry: Data-driven directional option buying strategies ke liye Bank Nifty ke bajaye Nifty 50 options contracts ko prefer karein. | exit: N/A | stop: N/A
+- [new/yes] Balanced Put-Call Change-in-OI Avoidance Filter for Directional Option Buying | entry: 11:00 AM ke baad agar ATM strike par Put Change-in-OI aur Call Change-in-OI ka difference bohot kam ho (jaise 50,000 Put OI vs 41,000 Call OI, PCR ~1.2 par static), to directional Call/Put buying AVOID karein. | exit: N/A | stop: N/A
