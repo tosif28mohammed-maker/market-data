@@ -464,3 +464,4 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - Test r205 (test_queue के 9 index-intraday नियम, Kaggle 1-min 2015-26): 60-min ORB breakout→15:15 +4.5 pts (t 2.6, ratio 1.16) **अभी analysis में** (trend-day परिवार); 30m retest, 5m reversal, BankNifty 2:20, PDH-short, 60m Donchian (B&H से आधा), SMMA 11/21, 200EMA engulfing → **बेकार**. test_queue में 9 done.
 - r200e coin-flip control: zone breakout दिशा +5.5 pts बनाम उल्टी −0.8, random +1.3 → दिशा में असली जानकारी (analysis-मज़बूत पक्का).
 - Test r206 (r176 weekly box breakout survivorship-free, F&O 2010-26 delisted सहित, 6372): +0.41% बनाम random-दिन control +0.82%, तीनों दौर पीछे → **बेकार** (r176 analysis से नीचे; forward watch बंद).
+- Test r207 (VIX>200DMA पर Nifty size आधा, 2009-26): DD −38→−22 पर Sharpe वही (0.45), CAGR −1.5pp; 2021-26 में Sharpe 0.40→0.17 → size नियम **बेकार** (r179 सिर्फ़ जानकारी).
