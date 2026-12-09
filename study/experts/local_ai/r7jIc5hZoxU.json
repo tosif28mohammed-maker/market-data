@@ -1,0 +1,36 @@
+{
+ "video_id": "r7jIc5hZoxU",
+ "url": "https://www.youtube.com/watch?v=r7jIc5hZoxU",
+ "title": "Best Moving Average Crossover Trading Strategy Explained 🔥 Moving Average Indicator (20 & 50 MA)",
+ "channel": "Trading Data",
+ "model": "qwen2.5:3b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-09 10:42",
+ "result": {
+  "title": "Best Moving Average Crossover Trading Strategy Explained",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "The video explains the moving average crossover strategy, focusing on how to avoid false signals and catch strong moves. It emphasizes the importance of using just two moving averages (20 and 50), trading on higher time frames, and only taking the next crossover if the last two were both successful. It also mentions the use of a 200 period moving average to stay with the trend and treating moving averages as dynamic support and resistance."
+  ],
+  "rules": [
+   {
+    "rule": "Use just two moving averages (20 and 50)",
+    "type": "investing",
+    "market": "Equities",
+    "timeframe": "15-minute, 1-hour, 4-hour",
+    "entry": "Buy when the 20-period moving average crosses above the 50-period moving average, and sell when the 20-period moving average crosses below the 50-period moving average",
+    "exit": "Set a stop loss just below the recent swing low and set a target that's twice the size of the stop",
+    "stop": "Place a stop loss just below the recent swing low",
+    "conditions": "Only take the next crossover if the last two were both successful",
+    "testable": "yes",
+    "data_needed": "Daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high",
+    "kind": "numerical",
+    "group": "long_term"
+   }
+  ]
+ }
+}
