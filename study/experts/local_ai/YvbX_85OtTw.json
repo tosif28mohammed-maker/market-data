@@ -1,0 +1,37 @@
+{
+ "video_id": "YvbX_85OtTw",
+ "url": "https://www.youtube.com/watch?v=YvbX_85OtTw",
+ "title": "This 1 Strategy Made Me Profitable",
+ "channel": "Trading with Groww",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-09 13:24",
+ "result": {
+  "title": "This 1 Strategy Made Me Profitable",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Nifty multi-time frame super trend positional trend following strategy",
+   "Entry: Nifty in one-day chart enters sell mode, one-hour chart close of the day",
+   "Stop: Super trend upper band",
+   "Target: Super trend flips into buy mode in the one-hour chart"
+  ],
+  "rules": [
+   {
+    "rule": "Nifty in one-day chart enters sell mode, one-hour chart close of the day, enter short trade, initial stop loss super trend upper band, exit if stop loss hit or trade moves into profit, exit when super trend flips into buy mode in the one-hour chart",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "multi-time frame",
+    "entry": "Nifty in one-day chart enters sell mode, one-hour chart close of the day",
+    "exit": "super trend flips into buy mode in the one-hour chart",
+    "stop": "super trend upper band",
+    "conditions": "Nifty multi-time frame super trend",
+    "testable": "yes",
+    "data_needed": "daily OHLC, one-hour OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high"
+   }
+  ]
+ }
+}
