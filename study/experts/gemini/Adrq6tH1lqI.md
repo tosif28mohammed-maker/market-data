@@ -1,0 +1,12 @@
+# LOW RISK Directional NIFTY Option Selling Strategy? | Profit Big?, Lose Small!
+स्रोत: transcript: THE OPTION SCHOOL · https://www.youtube.com/watch?v=Adrq6tH1lqI · Gemini ने पढ़ा 2026-12-09 00:15 UTC
+
+## Point-by-point
+- Strategy structure: Monthly expiry Nifty options par mildly bearish view ke liye sirf Put options use karke Asymmetric Put Condor / Double Put Spread banaya jata hai.
+- Strike Selection Formula: Spot se thoda neeche OTM Put Buy karein (e.g., spot 26,188 par 26,000 PE Buy), 200 points neeche Put Sell karein (25,800 PE Sell), fir aur 200 points neeche Put Sell karein (25,600 PE Sell), aur 150 points further OTM Put Buy karein (25,450 PE Buy).
+- Capital and Risk Metrics: ₹80,000 margin per lot set require hota hai. Max loss upside market shootout par strictly ₹1,900 (~2.4% on margin) capped hota hai. Downside crash par koi downside risk nahi hota.
+- Exit and Target Management: Strategy ko monthly expiry tak hold nahi karna chahiye. Deployed capital par 2.0% se 3.0% (~₹1,600 - ₹2,500 per lot) profit milne par (aamtaur par 9 se 15 din ke andar) trade se exit kar lena chahiye.
+- Scaling out technique: Multiple lots hone par (e.g. 10 lots), 50% lots par 2.4% profit book karke balance 50% ko deeper profit ke liye hold kiya ja sakta hai.
+
+## Niyam
+- [new/yes] Nifty Monthly Asymmetric Double Put Spread (Put Condor): Monthly expiry start par mildly bearish expectation par Long 1 lot OTM PE (~150-200 pts OTM), Short 1 lot PE (-200 pts), Short 1 lot PE (-200 pts further), Long 1 lot PE (-150 pts further) deploy karein; 2% se 3% profit aane par expiry se pehle exit karein. | entry: Mahine ke shuruat (e.g. 1st day of monthly series, 9:30 AM) mein jab Nifty resistance/all-time high ke paas ho aur mildly bearish view ho: 1) Spot se ~180-200 pts OTM Put Buy karein (e.g. 26,000 PE), 2) 200 pts lower Put Sell karein (25,800 PE), 3) 200 pts further lower Put Sell karein (25,600 PE), 4) 150 pts deeper Put Buy karein (25,450 PE). | exit: Jab deployed margin (~₹80,000 per lot set) par 2.0% se 3.0% return (~₹1,600 - ₹2,500) mil jaye (aamtaur par 9-15 din me), to poori position square off karein; trade ko expiry tak hold na karein kyunki bounce-back profit wipe out kar sakta hai. 50% quantity 2.4% profit par book karein aur baaki 50% hold karein. | stop: Max theoretical risk market ke extreme upside shootout par ₹1,900 (~2.37% of margin) capped hai, koi additional hard stop ki zarurat nahi.

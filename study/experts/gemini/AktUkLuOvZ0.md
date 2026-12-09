@@ -1,0 +1,14 @@
+# Silver Crash Explained: Silver Breaks 1,80,000 (50$ Internationally) Level | What's next?
+स्रोत: transcript: DeepakWadhwa.Official · https://www.youtube.com/watch?v=AktUkLuOvZ0 · Gemini ने पढ़ा 2026-12-09 00:15 UTC
+
+## Point-by-point
+- Silver ki price run-up 1.5L se 4L tak jane ke baad 2L/1.8L tak crash hui, jisme retail investors euphoric narrative (solar demand, EV battery, China deficit) sunkar top (3L-3.5L) par phans gaye.
+- Paper Silver vs Physical Silver Disparity: Paper/digital silver trading volume aur outstanding contracts physical bullion supply se kai guna zyada hain. Issuers/institutions physical delivery liability se bachne ke liye paper market me aggressive selling press build karte hain.
+- Weekly chart par 10 EMA aur 20 EMA crossover strategy: 10 EMA ko green aur 20 EMA ko red traffic light ki tarah use karein. Jab 10 EMA 20 EMA ke neeche cross ho jaye to strict sell/exit signal banta hai (~2,56,000 level par trigger hua).
+- Silver Support Levels: Weekly chart par 1,80,000 support break hone ke baad agle major structural support levels 1,69,000 aur 1,54,000 par hain.
+- Silver Cycle Duration: Silver ki market cycles multi-year hoti hain (jaise 2020 high ke baad 2022 tak girawat). Jab silver top se ~50% correct hoti hai, to turant V-shape recovery nahi aati, lambe time tak rulakar base banati hai.
+
+## Niyam
+- [new/yes] Silver weekly chart par 10 EMA aur 20 EMA crossover use karein: Jab 10 EMA 20 EMA ke neeche close hokar bearish crossover de, to saari long positions exit karein ya short karein, aur fresh long tabhi karein jab 10 EMA wapas 20 EMA ke upar cross kare. | entry: Fresh buy tab karein jab weekly candle par 10 EMA 20 EMA ke upar cross kare; short/exit tab jab 10 EMA 20 EMA ke neeche cross kare. | exit: Opposite EMA crossover banne par exit karein. | stop: Recent weekly swing high/low ya opposite EMA cross.
+- [new/no] Silver Multi-Year Post-Crash Cycle Rule: Major parabolic rally ke baad jab Silver ~50% correction zone me enter karti hai, to turant bottom fishing se bachein kyunki historic cycles me Silver ka base formulation 1-2 saal tak lamba aur painful rehta hai. | entry: Euphoric top crash ke baad turant har dip par add na karein; minimum 1-2 saal consolidation ya technical trend reversal confirmation ka wait karein. | exit: number nahi diya | stop: number nahi diya
+- [new/no] Paper Silver vs Physical Bullion Disparity Arbitrage Risk: Bull market ke peak par paper contracts physical backing se exponentially zyada hone par large institutions delivery obligations avoid karne ke liye paper market me aggressive selling pressure trigger karte hain, jisse fundamental demand ke bawjood sharp drop aata hai. | entry: Retail euphoria aur high paper-to-physical open interest disparity ke dauran paper assets me over-leveraged longs se bachein. | exit: number nahi diya | stop: number nahi diya

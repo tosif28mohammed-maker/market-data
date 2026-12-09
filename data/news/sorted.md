@@ -1,44 +1,44 @@
 # छँटी हुई खबरें — 2026-12-08 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
 
-कुल headlines 1158, छँटी 440, काम की (ताकत ≥3, fact, एक कहानी एक बार) 180, अफ़वाह/राय/clickbait 93
+कुल headlines 1158, छँटी 1077, काम की (ताकत ≥3, fact, एक कहानी एक बार) 446, अफ़वाह/राय/clickbait 145
 
-- [5/positive] Energy: Sensex rises 900 pts from day's low, Nifty reclaims 26,100: Decline in crude oil prices among key... - Moneycontrol.com
-- [5/positive] Currency: Rupee rises to 92.89 against dollar as RBI's unexpected rate hike lifts market sentiment - The Times of India
 - [5/positive] Indices: Share Market Closing Bell: सेंसेक्स में 467 अंकों की तेजी, निफ्टी 25920 के पार बंद हुआ - दैनिक भास्कर हिन्दी
-- [5/positive] Banking: स्टॉक मार्केट में तेजी! सेंसेक्स 467 अंक चढ़ा, निफ्टी 25921 के पार क्लोज; बैंक निफ्टी भी हरे निशान में बंद - ETV Bharat
 - [5/positive] Indices: Share Market Rally: Sensex में 866 अंकों की रिकवरी, 5 वजहों से Nifty फिर पहुंचा 26100 के पार - Moneycontrol Hindi
-- [5/negative] Commodities: Gold falls 30%, silver crashes 61%: Is the precious metals rally over? What should investors do now? - The Economic Times
 - [5/positive] APOLLO: Apollo Micro Systems Secures ₹439.77 Crore Defence Orders; Shares Rise 0.55% - HDFC Sky
-- [5/positive] CENTUM: Centum Electronics shares zoom 13% on announcing defence JV with Israel's Rafael - The Economic Times
-- [4/negative] Overall: Stock Market Update 8 December 2026: Sensex Down by Over 100 Pts; Nifty 50 Close to 25,900 at the Opening Bell - Kotak Neo
-- [4/positive] Overall: Stock Market Today: Sensex Rises 684 Points, Nifty Nears 25,950 - HDFC Sky
-- [4/positive] Overall: FIIs make record return to Indian stocks with $17.3 bn inflows in November - Business Standard
+- [5/positive] Defence: Centum Electronics shares zoom 13% on announcing defence JV with Israel's Rafael - The Economic Times
+- [5/negative] Financials: Fed expected to raise rates while Trump insists on lowering them - EL PAÍS English
+- [5/negative] Financials: United States Dollar Index trades steadily near 104.50 as anticipated Fed rate hike approaches - www.tmgm.com
+- [5/negative] Financials: How will Fed rate hikes impact markets? - UBS
+- [5/negative] Financials: Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting - Al Jazeera
+- [5/negative] Financials: The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers - CNBC
+- [5/negative] Financials: The Fed is set to raise rates this week. Its next move is less clear. - Yahoo Finance
+- [5/negative] Financials: The Federal Reserve's interest rate decision is imminent! A December rate hike is all but certain, with market focus shifting to how long elevated rates will be
+- [5/negative] Financials: Bond investors brace for Fed hike, but some wonder if it's warranted - Reuters
+- [5/negative] Financials: Trump warns Fed of 'unhappy' response if it raises interest rates - The Economic Times
+- [5/negative] Financials: US President Donald Trump: If Fed hikes rates, I would respond unhappily - www.tmgm.com
+- [5/negative] Financials: The Reserve Bank of Australia holds rates steady after five consecutive hikes! A rate hike by the Federal Reserve this week is all but certain; will it provide 
+- [5/negative] Financials: Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed - WSJ
+- [5/positive] LT: L&T shares gain after unit bags 'significant' orders worth up to ₹2,500 crore in Mumbai - CNBC TV18
+- [5/positive] BFL: Bharat Forge Group Wins $1.8 Billion AMCA Deal to Build India's First Fifth-Gen Fighter Prototypes - BigGo Finance
+- [5/positive] BFL: Bharat Forge Consortium Wins AMCA Fighter Jet Project, Shares Soar - Rediff MoneyWiz
+- [5/negative] TATASTEEL.NS: Tata Steel Scraps ₹28,000 Crore APL Apollo Asset Sale and Trims Stake Buy after Shareholder Backlash - Moneylife
+- [4/positive] overall: Sensex rises 900 pts from day's low, Nifty reclaims 26,100: Decline in crude oil prices among key... - Moneycontrol.com
 - [4/negative] rates: RBI raises repo rate by 50 basis points to 6% amid rising inflation - DD News
 - [4/negative] rates: RBI MPC hikes repo rate by 50 bps to 6% in Dec policy, maintains calibrated tightening stance - bfsi.economictimes.indiatimes.com
 - [4/negative] banking: RBI rate hike triggers immediate spike in bank lending rates - Rediff.com
-- [4/positive] banking: RBI going for Rs 1 lakh crore injection in banking system via VRR auction tomorrow - tennews.in
-- [4/positive] banking: RBI to conduct ₹1 trillion 14-day VRR auction on Tuesday to boost liquidity - Business Standard
-- [4/negative] rates: India Surprises with a Supersized Rate Hike - https://www.tabla.com.sg/
+- [4/positive] liquidity: RBI going for Rs 1 lakh crore injection in banking system via VRR auction tomorrow - tennews.in
+- [4/positive] liquidity: RBI to conduct ₹1 trillion 14-day VRR auction on Tuesday to boost liquidity - Business Standard
+- [4/positive] macro: RBI raises India's GDP growth forecast to 7.5% despite El Niño pressure: What's powering the economy? - شبكة تواصل الإخبارية
 - [4/negative] rates: RBI raises repo rate to 6%, economists debate future tightening cycle and inflation forecasts - The Economic Times
-- [4/negative] SPICEIND: SEBI issues interim order against Spice Islands Industries, 43 entities over stock manipulation - ETCFO.com
+- [4/negative] regulation: SEBI issues interim order against Spice Islands Industries, 43 entities over stock manipulation - ETCFO.com
+- [4/positive] Indices/Rate: Pre-Market 07 December 2026: GIFT Nifty Hints at a Positive Start After RBI Rate Hike As Investors Track Fed Policy - Kotak Neo
+- [4/none] Market Infrastructure: NSE, BSE timings change from today: New closing auction rules, extended trading hours; what investors must... - Moneycontrol.com
+- [4/mixed] Regulation: Sensex, Nifty reactions as SEBI's new CAS rules come into effect on Day 1 - FlipItMoney
 - [4/negative] UPL: UPL Calls Off Plan To Merge Indian, Overseas Crop Protection Businesses - NDTV Profit
 - [4/positive] Pharma: AstraZeneca Pharma India gets CDSCO nod for breast cancer drug Datverzo - CNBC TV18
-- [4/positive] KPIT: KPIT Technologies shares jump 7% despite 57% fall in a year | Buy or sell? Brokerages' views, target price - Livemint
-- [4/negative] STAR: Star Cement Q2 profit falls 44% despite 2% sales growth - Multibagg AI
-- [4/positive] BHARATFORGE: Bharat Forge, BEML, Data Patterns Win Race to Build India's First Stealth Fighter Jet: Report - NDTV Profit
-- [4/positive] Currency: Indian Rupee rises as RBI retains policy tightening approach - FXStreet
+- [4/negative] Cement: Star Cement Q2 profit falls 44% despite 2% sales growth - Multibagg AI
+- [4/positive] Currency: USD to INR Today: Rupee Gains 31 Paise to Close at 92.72 After RBI Rate Hike Ahead of US Fed Meeting - Kotak Neo
+- [4/positive] Currency: Rupee rises to 92.89 against dollar as RBI's unexpected rate hike lifts market sentiment - The Times of India
 - [4/positive] Tax: Budget 2027: LTCG cut to 10%, avoid major tax changes, ensure policy continuity, says HSBC's Pranjul Bhandari - ET Now
-- [4/mixed] Indices: सेंसेक्स 100 अंक गिरकर 700 अंक उछला, निफ्टी ने पार किया 26,000; IT में तूफान, Realty में बिकवाली - ETV Bharat
-- [4/positive] IT: बड़े बदलावों के साथ खुला शेयर बाजार, सेंसेक्स ने लगाई छलांग, IT स्टॉक्स का गदर - AajTak
-- [4/positive] Indices: द बोनस मार्केट अपडेट: हरे निशान पर खुले बाजार, सेंसेक्स 220+ अंक उछला; निफ्टी में भी तेजी; रुपये का हाल क्या? - Amar Ujala
-- [4/positive] Indices: Sensex 681, Nifty 222 अंक उछलकर बंद, आखिरी 30 मिनट में क्यों रॉकेट बना बाजार? - Times Now Navbharat
-- [4/positive] Indices: शेयर बाजार: सेंसेक्स आज 681 अंक चढ़कर हुआ बंद, निफ्टी भी 222 अंक उछला - NewsBytes
-- [4/positive] IT: Indian IT stocks rally over 4% as Nvidia concerns trigger global fund rotation - The Economic Times
-- [4/mixed] Commodities: Silver prices crash Rs 25,000 in one month, but analysts are bullish on recovery and outlook. Here’s why - The Economic Times
-- [4/positive] RRK,POLYCAB,KEI: Cable Stocks Surged Up To 8%: Why RR Kabel, Polycab and KEI shares rallied - Zee Business
-- [4/positive] Commodities: Gold Price Jumps $398 in 12 Days. Could AI Encryption Fears Push It to $5,000 Next Quarter? - FXEmpire
-- [4/positive] INFY: Infosys Share Price: IT major gains 2%, Reasons Explained - India Infoline
-- [4/positive] HCLTECH,COFORGE: HCLTech, Coforge among preferred IT bets as AI spending drives growth outlook: Mayuresh Joshi - CNBC TV18
-- [4/positive] HR: ManpowerGroup Survey Ranks India First of 42 Countries for Q1 2027 Hiring at +62% - Metaintro
-- [4/positive] ADANIGROUP: Adani Group plans Rs 1 lakh crore Telangana data centre investment - ET Datacenters
-- [4/positive] HCLTECH,TCS: Nifty IT Surges Over 4 Per Cent As HCL Tech, TCS And Other IT Stocks Gain: Is The Sector Recovery Gaining Strength - Outlook Money
+- [4/positive] Defence: India working to become global defence manufacturing hub, says Rajnath Singh; urges investors to leverage reforms - thekashmirimages.com
+- [4/positive] Trade: India-US trade deal in final stages, to be concluded in coming days: Piyush Goyal - The New Indian Express

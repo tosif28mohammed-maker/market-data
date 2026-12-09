@@ -1,0 +1,17 @@
+# Crazy Silver Price Warning! Most People Have No Idea What's Coming for Silver, MASSIVE Move Ahead!!
+स्रोत: transcript: Hot Commodities  · https://www.youtube.com/watch?v=AWKHQ79UIMc · Gemini ने पढ़ा 2026-12-09 00:15 UTC
+
+## Point-by-point
+- Sona aur chandi trading asset ki jagah long-term wealth preservation aur fiat currency devaluation ke khilaf hedge hain.
+- Bazaar me jab leverage / margin calls ka pressure aata hai, toh investors dollar liquidity ke liye sabse liquid assets (Gold, Silver, Bitcoin) ko majboori me bechte hain, jis se temporary crash aata hai.
+- Central Banks (jaise China ka PBOC) pichhle 23 mahino se lagatar har mahine ~23 ton sona khareed rahe hain, jo paper currencies ke avamulyan ka sanket hai.
+- Sovereign debt crisis ($40 Trillion US debt) aur 5%+ interest rate ke dauran system high yields ka bojh nahi utha sakta; akhirkar central banks ko Quantitative Tightening (QT) chhodkar Quantitative Easing (QE / money printing) par aana padega.
+- Jab monetary policy Tightening se Easing / Rate cuts par shift hoti hai (jaise 2018-19 aur 2022-24 me hua), tab precious metals me zabardast multi-year bull rally shuru hoti hai.
+- Gold to S&P 500 ratio historical peak par 1.6 tak gaya tha; filhal yeh ~0.57 ke extreme low level par hai, jo paper assets ke mukable physical metals ki bhari undervaluation dikhata hai.
+- Yield Curve Control aur Central Bank balance sheet expansion se physical silver aur gold ki vaulted supply kam ho rahi hai, jisse derivative paper pricing mechanism crash ke baad real physical scarcity me convert ho jayega.
+
+## Niyam
+- [new/yes] Gold vs S&P 500 Ratio Macro Revaluation Filter: Jab Gold to S&P 500 ratio 0.57 ke paas (extreme low zone <=0.60) ho, to paper equities ke mukable Gold/Silver ko severely undervalued maankar physical metals me long-term position banayein. | entry: Jab Gold / S&P 500 ratio <= 0.60 ke historic trough zone me pahunch jaye | exit: Jab ratio normalise hokar historical mean ya high zone (>1.0) par pahunche | stop: number nahi diya
+- [new/partly] Monetary Policy Shift Catalyst (QT to QE Pivot Trigger): Central bank dwara Quantitative Tightening / High interest rates se Quantitative Easing / Rate cuts aur balance sheet expansion me switch hote hi Gold aur Silver me aggressive positional long/accumulation shuru karein. | entry: Fed/Central bank ke pehle rate cut ya QE resumption signal par | exit: Jab tak dovish monetary cycle chalta rahe ya aggressive rate hike cycle dobara shuru na ho | stop: number nahi diya
+- [new/partly] Central Bank Accumulation Smart-Money Validation Filter: Agar koi bada central bank (jaise PBOC) lagatar 20+ mahino tak har mahine gold reserve badhata rahe (e.g. 23 tons/month), to spot price ki short-term giravat/volatility ki parwah kiye bina dips par Gold/Silver buy karein. | entry: Central Bank monthly buying report confirm hone ke baad har major price correction dip par | exit: Long-term hold; jab central banks net gold sellers ban jayein tab exit | stop: number nahi diya
+- [new/partly] Broad Market Liquidity Washout Buy Dip Filter: Jab market-wide margin calls / leverage unwinding ki wajah se Gold aur Silver me tezi se panic selling aaye, to stop-loss hit hone par panic na karein balki physical assets ke discount zone me fresh dip khareedari karein. | entry: Broad equity crash ke dauran jab Dollar Index spike ho aur Gold/Silver margin call forced liquidation me 3-5%+ girein | exit: Jab broader market liquidity normalise ho aur precious metals pre-washout levels recover karein | stop: number nahi diya
