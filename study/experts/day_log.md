@@ -524,3 +524,7 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - Test r239: crash cycle (Sensex 4 बड़े crash, अंतर 2.5–12 साल, अनियमित) और RBI 50bp hike → short (n7, BankNifty 20d +1.9) → **बेकार**.
 - Test r240: hike cycle में durables/auto से बचो, pharma/hospital आगे, Fed hike में IT से बचो → **बेकार**; तेज़ विजेताओं (10y CAGR≥25%, n147) में भी max गिरावट median −73% और 3.2 साल बिना नया high → **काम का (जानकारी)**: multibagger रखने के लिए भारी गिरावट सहनी पड़ती.
 - Test r241 (Nifty intraday 6 IDs): 15m opening sweep reversal, 30m 0.5-Fib bias (+2.9 pts t1.9 कमज़ोर), 5m 9/21 EMA re-entry (−1.4 t−5.9), weekday filter (in-sample best day OOS में 3rd) → **बेकार**.
+- **सार भाग 3 (r232–r241):** Nifty/BankNifty intraday ~30 नियम + rate-cycle/sector + allocation.
+  - **अभी analysis में:** 1h EMA30>50>100 + BOS (r234, +0.15R, दिशा-control पास), 15m Supertrend flips (r232, +6.7 pts), 9:45 candle breakout (r236, कमज़ोर — random दिशा भी +2.5), 52wH + ADX>30 (r233, 60d +0.82). सबकी 2025-26 कमज़ोरी → r235: 2025 में दिन की range सबसे कम + 2026 में सुबह की चाल दोपहर में पलटती.
+  - **काम का (जानकारी):** 3x leveraged ETF लंबा रखना = −97% DD (r233); 5y में equity>bonds 86% (r233); तेज़ विजेताओं में भी median −73% गिरावट और 3.2 साल सपाट (r240).
+  - **बेकार:** UT Bot, sweep reversals, 20SMA cross, weekday filter (OOS में नहीं टिकता), ETF step-averaging (lump आगे), RBI/Fed hike-cycle sector rotation (सब उल्टे/0), crash-cycle timing, RBI 50bp short.
