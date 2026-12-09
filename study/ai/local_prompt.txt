@@ -9,17 +9,17 @@ Agar video me koi testable niyam hai hi nahi (sirf khabar/raay), to "rules": [] 
 Ye niyam hum pehle hi jaanch chuke hain - inhe dobara mat likho (sirf naya twist ho to likho):
 {known}
 
-Jawab SIRF is JSON me do. Neeche ek UDAHARAN hai (iski copy mat karo, apne video ka likho):
+Jawab SIRF is JSON me do. Neeche sirf FORMAT dikhane ke liye ek UDAHARAN hai - iske shabd, numbers, entry/stop/target BILKUL mat utaro; har niyam sirf isi video me jo bola gaya wahi ho. Video me stop/target nahi bola to "number nahi diya" likho:
 {{"title": "video ka naam",
  "useful": true,
  "why_not_useful": "",
- "detailed_notes": ["Speaker kehta hai Nifty 200 DMA ke upar ho tabhi swing trade karo", "Gold me central bank kharid 2026 me 1000 ton ke paar"],
+ "detailed_notes": ["(udaharan) Gold/silver ratio 90 ke upar gaya to silver sasta maana", "(udaharan) Copper ka bhaav 3 mahine me 15% chadha"],
  "rules": [
-  {{"rule": "Nifty 200 DMA ke upar ho aur share 52-week high ke 5% andar ho to agle din high ke upar entry, stop pichhle 10 din ka low, target 2x risk",
-    "type": "swing", "market": "stocks", "timeframe": "daily", "entry": "agle din high ke upar", "exit": "target 2x risk",
-    "stop": "10 din ka low", "conditions": "Nifty > 200 DMA; 52wH se 5% andar", "testable": "yes",
+  {{"rule": "(udaharan) Gold/silver ratio 90 ke upar band ho to SILVERBEES kharido, ratio 70 aane par becho, stop number nahi diya",
+    "type": "positional", "market": "silver ETF", "timeframe": "weekly", "entry": "ratio > 90 close", "exit": "ratio 70",
+    "stop": "number nahi diya", "conditions": "gold/silver ratio", "testable": "yes",
     "data_needed": "daily OHLC", "new_or_known": "new", "duplicate_of": "", "confidence": "medium",
-    "kind": "numerical", "group": "buy_sell", "verified": ""}}
+    "kind": "numerical", "group": "gold", "verified": ""}}
  ]}}
 "type" sirf inme se ek: swing, intraday, options, positional, investing, macro, other. "testable": yes / partly / no.
 
