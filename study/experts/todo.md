@@ -376,3 +376,10 @@ Updated: 2026-12-08 21:40
 - [x] r190 (AI-40EDC5 down-week streak, AI-6D6ADB 4down+3% day, AI-C0C820 52wH low-vol pullback) → teeno बेकार
 - [ ] test_queue 732 waiting (ज़्यादातर fundamentals/options blocked parivar) — har run 40-50 judge
 - [ ] Gemini quota roz khatam (videos_ok 0) — transcripts_left 1707; Groq fallback chal raha
+
+## 2026-12-09 (Tosif: "loss ho raha he, analysis behtar karo") — aaj raat (Budhvaar) karna
+- [ ] Kisi bhi paper strategy ka avg jeet/haar 2:1 nahi (USFADE 1.6, ORB 1.25, GAPFADE 1.44, FOCUS 1.09) -> exit test: trailing stop / aadha target pe bechna / time-exit, replay+live dono par, robot me run
+- [ ] GAPFADE: replay +1.5 lakh (280) par live 135 trade sirf +3k -> kaaran dhoondho (cost 0.12%, gap size, din ka filter)
+- [ ] USFADE: live +83k par replay 90 trade sirf +5k, max DD -72k -> lambi history (US index daily 2013+) par jaanch
+- [ ] Haarne wale paper band karne ka prastav (OPT_BUY_EXP, OPT_SELL, HEDGE_IC, FUT_EXP, IDX_USFADE_OPT, FUT_DIP) — Tosif OK ke baad
+- [ ] Asli holdings: thrust (52w tez trend) basket +27-31%, tip/value (AJANT, KARUR, HFCL) haar -> bucket-wise niyam + size cap (~Rs15k/share)
