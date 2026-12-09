@@ -1,0 +1,39 @@
+{
+ "video_id": "f1aFSxHkZOY",
+ "url": "https://www.youtube.com/watch?v=f1aFSxHkZOY",
+ "title": "എപ്പോൾ വാങ്ങണം, എപ്പോൾ വിൽക്കണം എന്ന് എളുപ്പത്തിൽ കണ്ടുപിടിക്കാം! EMA Explained.",
+ "channel": "FinTalks by Silby",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-09 12:01",
+ "result": {
+  "title": "EMA Explained",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Speaker mentions the 50-day EMA as a key tool for swing traders, emphasizing its importance in identifying trends and entry/exit points.",
+   "Volume is highlighted as crucial for confirming trades, especially after retracing to the EMA line."
+  ],
+  "rules": [
+   {
+    "rule": "Use the 50-day Exponential Moving Average (EMA) for swing trading. Enter when the stock price retraces to the EMA after an upward move, and exit once the price reaches a target of 20-25% profit.",
+    "type": "swing",
+    "market": "stocks",
+    "timeframe": "daily",
+    "entry": "retrace to the EMA after an upward move",
+    "exit": "target 20-25% profit",
+    "stop": "below the 50-day EMA",
+    "conditions": "50-day EMA, volume confirmation",
+    "testable": "partly",
+    "data_needed": "daily OHLC, volume",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "numerical",
+    "group": "buy_sell",
+    "verified": ""
+   }
+  ],
+  "type": "swing"
+ }
+}
