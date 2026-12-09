@@ -1,0 +1,13 @@
+O={'HDFC':'HDFC','H D F C':'HDFC','SBI':'SBIN','Tata Motors':'TATAMOTORS','Vedanta':'VEDL','HEG':'HEG','IDFC':'IDFC','Bosch':'BOSCHLTD','Motherson Sumi':'MOTHERSON',
+'Aditya Bir.la Nuvo':'ABIRLANUVO','Aditya Birla Nuvo':'ABIRLANUVO','Allahabad Bank':'ALBK','Alstom T&D India':'GVT&D','Amara Raja Batt.':'ARE&M','Amara Raja Batteries':'ARE&M',
+'Akzo Nobel':'AKZOINDIA','Alfa Laval (I)':'ALFALAVAL','Bharat Financial':'BHARATFIN','Bharti Infratel':'INDUSTOWER','Bhushan Steel':'BHUSANSTL','Bombay Burmah':'BBTC',
+'BOC India':'LINDEINDIA','CG Power & Ind':'CGPOWER','Cadila Healthcare':'ZYDUSLIFE','Cairn India':'CAIRN','Chambal Fertilisers':'CHAMBLFERT','Chola. Investment':'CHOLAFIN',
+'Cholamdalam Inv.':'CHOLAFIN','Cholaman.Inv.&Fn':'CHOLAFIN','Container Corpn':'CONCOR','Dewan Housing':'DHFL','Edelweiss Finance':'EDELWEISS','GMDC':'GMDCLTD','GRUH Finance':'GRUH',
+'GSK Consumer':'GSKCONS','GlaxoSmith C H L':'GSKCONS','GlaxoSmithkline Cons':'GSKCONS','GlaxoSmithkline Cons.':'GSKCONS','GSK Pharma':'GLAXO','Gitanjali Gems':'GITANJALI',
+'Guj Gas Company':'GUJGASLTD','Gujarat Gas':'GUJGASLTD','Guj. State Petronet':'GSPL','H P C L':'HINDPETRO','HPCL':'HINDPETRO','I O C L':'IOC','IOCL':'IOC','Hexaware Tech':'HEXAWARE',
+'IIFL Holdings':'IIFL','ING Vysya Bank':'INGVYSYABK','IRB Infra':'IRB','Idea Cellular':'IDEA','Indiabulls Housing':'SAMMAANCAP','Indiabulls Ventures':'DHANI','Indian Hotels':'INDHOTEL',
+'J B Chem & Pharma':'JBCHEPHARM','J B Chemicals':'JBCHEPHARM','Jubilant Life':'JUBLPHARMA','L&T Infotech':'LTIM','LTIMindtree':'LTIM','Mindtree':'MINDTREE','M & M Financial':'M&MFIN',
+'Mahindra Finance':'M&MFIN','Minda Industries':'UNOMINDA','Natl. Aluminium':'NATIONALUM','Neyveli Lignite':'NLCINDIA','Oracle Fin.Serv.':'OFSS','Oracle Fin.Services':'OFSS',
+'Oracle Financials':'OFSS','P & G Hygiene':'PGHH','P&G Hygiene':'PGHH','Piramal Enterprises':'PEL','Ruchi Soya':'RUCHISOYA','Ruchi Soya Inds.':'RUCHISOYA','Rural Elec. Corpn.':'RECLTD',
+'Sesa Goa':'VEDL','Shriram City Union':'SHRIRAMCIT','Shriram Transport':'SHRIRAMFIN','Strides Arcolab':'STAR','Tata Global':'TATACONSUM','Tata Tele. (Mah.)':'TTML','Titan Inds':'TITAN',
+'WABCO India':'ZFCVINDIA','Welspun India':'WELSPUNLIV','Adani Transmission':'ADANIENSOL','Bharat Financial':'BHARATFIN'}
