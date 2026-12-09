@@ -355,7 +355,7 @@ Updated: 2026-12-09 21:40
 - [ ] G-NEWSHIST: NSE announcements archive robot (r173/r174 को 3 साल पर)
 
 ## 5 Dec 21:11 run se
-- [ ] AI-0E92B9 weekly box breakout (r176 analysis): forward watch — har Shanivaar naye weekly close breakouts (8w box<=15%, risk<8%) list karke 2R/stop-mid dekhna; survivorship-free (F&O 2011-26 list) par dohraana
+- [x] AI-0E92B9 weekly box breakout — r206 survivorship-free बेकार (forward watch बंद)
 - [ ] AI-C4CDB1 GSR>=100 forward: GSR 82.8 (4 Dec 2026) — 100 paar ho to silver-vs-gold 63/126/252 din
 - [ ] test_queue intraday (AI-79FF3B/8AE956/8F350D/E9EC60/FCC247/1F95F0/CA1D9C/BEE5B9) — m5 data 6+ mahine hone par
 
