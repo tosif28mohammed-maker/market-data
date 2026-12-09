@@ -1,0 +1,11 @@
+A GSR>=85 episodes: ['2018-09-06', '2019-03-13', '2019-09-13', '2022-05-09', '2023-02-07', '2023-10-02', '2024-04-16', '2024-10-17', '2025-10-10', '2026-11-20']
+A silver/gold rel 63d ev +5.7 (up 30%, n10) vs all +0.3 | 126d ev +0.4 (up 60%, n10) vs all +0.6 | 252d ev +1.7 (up 60%, n10) vs all +1.3
+A any day GSR>=85 rel 63d ev +5.2 (up 64%, n871) vs all +0.3 | 126d ev +11.2 (up 74%, n871) vs all +0.6 | 252d ev +18.3 (up 72%, n871) vs all +1.3
+B DXY 22m high days 134 episodes 16 | with US10y>=4.5 days 10
+B gold after DXY 22m high (episodes) 63d ev +4.6 (up 62%, n16) vs all +2.8 | 126d ev +8.6 (up 56%, n16) vs all +5.9 | 252d ev +13.1 (up 62%, n16) vs all +12.6
+B gold DXY22mH & US10y>=4.5 (days) 63d ev +17.1 (up 90%, n10) vs all +2.8 | 126d ev +31.1 (up 90%, n10) vs all +5.9 | 252d ev +56.2 (up 90%, n10) vs all +12.6
+  x=pd.concat([gi.rename('g'),cp.rename('c')],axis=1).dropna()
+C gold INR 5y rolling: n236 real CAGR avg 6.0% min -9.3% | real<0 in 25% | corr(gold CAGR, CPI CAGR) 0.36
+C gold INR 10y rolling: n176 real CAGR avg 4.6% min -2.3% | real<0 in 13% | corr(gold CAGR, CPI CAGR) 0.42
+D silver lump vs 6m DCA (2y value): lump better 53% of starts, avg diff +1.7%, worst -33% best 37%
+E Sensex 5y windows n320: maxDD median -34% (>=33% in 57%), max rise from bottom median 135% (>=50% in 100%)
