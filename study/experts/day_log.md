@@ -528,3 +528,4 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
   - **अभी analysis में:** 1h EMA30>50>100 + BOS (r234, +0.15R, दिशा-control पास), 15m Supertrend flips (r232, +6.7 pts), 9:45 candle breakout (r236, कमज़ोर — random दिशा भी +2.5), 52wH + ADX>30 (r233, 60d +0.82). सबकी 2025-26 कमज़ोरी → r235: 2025 में दिन की range सबसे कम + 2026 में सुबह की चाल दोपहर में पलटती.
   - **काम का (जानकारी):** 3x leveraged ETF लंबा रखना = −97% DD (r233); 5y में equity>bonds 86% (r233); तेज़ विजेताओं में भी median −73% गिरावट और 3.2 साल सपाट (r240).
   - **बेकार:** UT Bot, sweep reversals, 20SMA cross, weekday filter (OOS में नहीं टिकता), ETF step-averaging (lump आगे), RBI/Fed hike-cycle sector rotation (सब उल्टे/0), crash-cycle timing, RBI 50bp short.
+- test_queue safai (10 Dec 00:25): 487 waiting → blocked (fundamentals 285, options/OI 156, stock intraday 23, news 10, FII 8, crypto 5) — data aane par 'blocked' se wapas uthana. Ab waiting 414.
