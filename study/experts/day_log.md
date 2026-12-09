@@ -523,3 +523,4 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - Test r238: RBI hike दौर में rate-sensitive से बचो (उल्टा, +0.26%/माह), F&O में reversal > breakout (दोनों ~0), sector 200DMA panic-pullback → **बेकार**.
 - Test r239: crash cycle (Sensex 4 बड़े crash, अंतर 2.5–12 साल, अनियमित) और RBI 50bp hike → short (n7, BankNifty 20d +1.9) → **बेकार**.
 - Test r240: hike cycle में durables/auto से बचो, pharma/hospital आगे, Fed hike में IT से बचो → **बेकार**; तेज़ विजेताओं (10y CAGR≥25%, n147) में भी max गिरावट median −73% और 3.2 साल बिना नया high → **काम का (जानकारी)**: multibagger रखने के लिए भारी गिरावट सहनी पड़ती.
+- Test r241 (Nifty intraday 6 IDs): 15m opening sweep reversal, 30m 0.5-Fib bias (+2.9 pts t1.9 कमज़ोर), 5m 9/21 EMA re-entry (−1.4 t−5.9), weekday filter (in-sample best day OOS में 3rd) → **बेकार**.
