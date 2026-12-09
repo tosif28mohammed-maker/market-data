@@ -1,5 +1,5 @@
 # Source study — todo (कुछ भी भूलना नहीं)
-Updated: 2026-12-08 21:40
+Updated: 2026-12-09 21:40
 
 ## Robot (GitHub) — दिया हुआ
 - [x] 22 Nov 22:15 Tosif: **पहले किताबें, YouTube बाद में.** gemini_reader अब: Tosif links → books (हर run 8 हिस्से तक) → YouTube queue सिर्फ़ सारी किताबें ख़त्म होने के बाद. World scan reader के बाद.
@@ -386,3 +386,13 @@ Updated: 2026-12-08 21:40
 - 2026-12-09 08:44 Tosif: "1.6 wala follow karo ya usse best mile to wo" -> aaj raat: chunav ka paimana = kharche ke baad har sauda ka ausat (jeet% x jeet - haar% x haar) + replay aur live dono me tikna; 2:1 lakshya rahe par 1.5-2 bhi chalega agar ausat aur tikaav pakka. 6 haarne wale paper band karne ki haan (paper only).
 - 9 Dec: article_fetcher.py (source_collector.yml me) - blog/govt/news ka poora text transcripts/art_*.txt; PC Ollama + Gemini reader apne aap padhte. Check: articles_done.txt me ok/short/fail ginti; GitHub IP par kaun si site block hoti hai.
 - 9 Dec: AUTO TEST robot (auto_test.yml 2x/din): rule_spec.py (Groq/Gemini niyam->spec, dohraav key) + auto_tester.py (NIFTY/BANKNIFTY/STOCKS, non-overlap, same-date edge, halves, +-25% variants). Nateeja study/experts/auto_test/summary.md. PASS -> Claude jaanch -> forward/paper. Agla: #2 data robot (DATA: intraday/options/fundamentals/macro ginti dekh kar), #3 paper scoreboard.
+
+## 9 Dec 21:11 run
+- [x] r193 auto_test PASS jaanch (circuit-din artifact) + auto_tester filter; r194 GRW-15Y बेकार; queue 45 padhe
+- [ ] auto_tester aage: purane FAIL/PASS rows naye circuit filter ke saath RETEST (sirf PASS/WEAK par asar) — agla robot run; next_open default sochna
+- [ ] CAS-01/PC-01: closing auction 7 Dec 2026 se lagu — Feb 2027 me close vs 3:20 bhaav farq (m5) naapna, GAPFADE/ET-02 close entry par asar
+- [ ] RH-02b: RBI repo change tareekhein (2000+) robot se data/macro/rbi_repo.csv -> hike din bade vs chhote bank 1/5/20 din
+- [ ] BRK-27 forward (Goldman 28,500 / Nomura 28,000 / Macquarie 29,000) Dec 2027 — JPM-27 ke saath
+- [ ] Fed funds rate itihaas (FRED DFF) macro_history me jodna -> Fed hike din gold/Nifty claims
+- [ ] collector 1 fail (9 Dec 11:55) — kaun sa feed, agle run me
+- [ ] 9 Dec Tosif wale paper exit/loss items (upar section) — daily_strategy run ka kaam; yahan sirf yaad

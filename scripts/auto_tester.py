@@ -125,6 +125,10 @@ def simulate(D, ns, sp):
 
 def stats(D, ns, sp, target):
     S = ev(sp['entry'], ns, D['c']).values
+    if target == 'STOCKS' and sp.get('entry_at') != 'next_open':               # r193 (9 Dec): circuit-jaisa din (close~high) par close me
+        Cv, Hv, Lv = D['c'].values, D['h'].values, D['l'].values               # khareed asli nahi -> 5-din HH/HL ka 'PASS' isi se tha
+        with np.errstate(invalid='ignore'):
+            S = S & ~((Cv >= Hv * 0.998) if sp.get('side') != 'short' else (Cv <= Lv * 1.002))
     R, hold = simulate(D, ns, sp)
     S = S & np.isfinite(R)
     allm = np.nanmean(R, axis=1)                                               # same trade, any stock / any day

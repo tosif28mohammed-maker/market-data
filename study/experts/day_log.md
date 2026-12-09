@@ -441,3 +441,9 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 
 ## 9 Dec (Tosif chat)
 - Tosif: koi band nahi, sirf kaam ke transcripts pehle. scripts/transcript_priority.py jodा (Tosif ke link +100, testable numbers/backtest, FII/gold/sector topic, channel ka purana record, motivation/Buffett/option-selling repeat neeche); gemini_reader isi kram me padhta hai. Order: study/experts/gemini/transcript_priority.csv. Kuch skip/delete nahi.
+
+## 9 Dec 21:11 run
+- Robot: collector 78 sources, 1 fail (322 new/252 kept); reader 30 transcripts + 8 book hisse, 97 rules, transcripts_left 1719, books_left 33 (Gemini videos 0 — quota). auto_test robot: 1055 specs, 2 PASS / 3 WEAK.
+- r193: auto_test PASS AI-7A53BA (5-din HH/HL) jaancha — poora edge circuit-jaise dinon (close~high, close par khareed asli nahi) se; hatane par 10d excess -0.68/-1.11, sab daur manfi → **बेकार**. scripts/auto_tester.py me filter joda (STOCKS close-entry: long me close>=high*0.998 wale din hate). Retest: 2 PASS + 2 WEAK → FAIL, 1 WEAK bacha (death-cross short). Ab robot ka PASS zyada bharosemand.
+- r194: Groww 'Nifty +15% saal ke baad bhi der nahi' — agla saal +6.0% (73% up) vs normal +18.4% → timing niyam nahi → **बेकार** (sirf ummeed kam).
+- queue 45 top items padhe (RBI 50bps hike, Fed, CAS, broker 2027 targets): RH-02b, CAS-01, BRK-27 forward.
