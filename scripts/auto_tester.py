@@ -10,7 +10,7 @@ Test, per rule:
 Verdict: PASS (edge>0, t>=2, net>0, both halves +, >=60% variants ok) / WEAK / FAIL / KAM DATA (<20 trades).
 PASS = only a candidate: Claude judges it, then forward/paper. Rules needing other data are counted (DATA: intraday ...)
 so the data robot knows what to fetch. Repeats (same key or same spec) are not tested twice.
-Out: study/experts/auto_test/results.csv (append), summary.md. test_queue.csv is not edited (other robots append to it)."""
+Out: study/experts/auto_test/results.csv (append), summary.md. test_queue.csv is not edited (other robots append to it). FUND rows come from fund_tester.py (same results.csv)."""
 import os, sys, re, csv, json, time
 import numpy as np, pandas as pd, warnings
 warnings.filterwarnings("ignore")

@@ -31,6 +31,17 @@ jobs:
       - name: stock data (universe500 branch)
         continue-on-error: true
         run: git clone -q --depth 1 --filter=blob:none --sparse --branch universe500 "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" /home/runner/u500 && (cd /home/runner/u500 && git sparse-checkout set u1000/daily u2000/daily) || echo "u500 clone failed"
+      - name: fundamentals test (Yahoo FY2022-26, monthly basket vs sab share)
+        continue-on-error: true
+        timeout-minutes: 30
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          U500: '/home/runner/u500'
+          NI_CACHE: '/home/runner/ni_panel.pkl'
+          MAX_FUND: '200'
+        run: python scripts/fund_tester.py || echo "fund test failed - next run"
       - name: test (sirf code)
         timeout-minutes: 50
         env: { U500: '/home/runner/u500', NI_CACHE: '/home/runner/ni_panel.pkl', MAX_TESTS: '200', RETEST: '${{ github.event.inputs.retest }}' }
