@@ -474,3 +474,10 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - Test r211 (intra paper TRENDDAY, h1 3 साल 71 दिन): −0.17%/सौदा, हर stop/चुनाव रूप − (long −0.47) → **बेकार**; बंद करने का प्रस्ताव.
 - Test r212 (intra paper USNIGHT underlying, 1-min 2015-26): short हिस्सा +0.01%, long +0.10 (2021-26 +0.04) — ATM option theta से छोटा → **बेकार**; बंद का प्रस्ताव (US-रात edge r197 BankNifty USFADE में).
 - Test r213 (paper EQ_DIP exits, 86 शेयर 2006-26): आज का नियम excess −0.33%/सौदा, हर दौर − (replay −25k इसी से); कोई exit 2:1 नहीं देता (no-stop +0.32 पर ratio 0.65) → **बेकार**; बंद का प्रस्ताव.
+- **रात का सार (9 Dec Wednesday deep study, 22:42 से; r196-r213, 18 parts):** Tosif का "loss ho raha he" काम पूरा — हर paper strategy का लंबा इतिहास:
+  - **बदलो (काम का):** GAPFADE stop = entry+2% (r196: ratio 1.77→2.06, जीत 42%, 3 साल 13/13 तिमाही +); monthly expiry पर 15:00 से पहले naked short बंद (r208).
+  - **रखो (analysis):** USFADE BankNifty (r197, छोटा edge, 2:1 चाहिए तो BE after +0.5%), FOCUS exit जैसा है (r199), FUT_EXP सिर्फ़ monthly expiry (r209A: series day-1 +0.29%, weekly कुछ नहीं).
+  - **बंद करो (बेकार):** ORB (r198, 11 साल ~0), Nifty USFADE line, GAPBOUNCE (r210, 3 साल −0.49%), TRENDDAY (r211), USNIGHT (r212), EQ_DIP (r213).
+  - **नया (analysis-मज़बूत):** ZONE_BO — Nifty/BankNifty/FinNifty में कल के R1+PDH / S1+PDL से बाहर 5-min close → 15:15 तक, target नहीं (r200: +5.5 pts, t 3.1, 12/12 index-दौर +, coin-flip control से साफ़ बेहतर); Camarilla H4/L4 breakout उसी परिवार का (r202).
+  - test_queue: 17 नियम निपटे (r201, r203-r205, r209); r176 box breakout survivorship-free में बेकार (r206), r168 5x volume बेकार (r168c), VIX200 size बेकार (r207).
+  - सब प्रस्ताव TOSIF_LIST A11 में (Tosif की हाँ चाहिए; engine नहीं छुआ).
