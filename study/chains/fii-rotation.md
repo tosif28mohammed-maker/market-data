@@ -19,3 +19,8 @@ https://www.kotakneo.com/news/market-news/fiis-buy-it-and-telecom-stocks-as-fina
 - कड़ी: index rejig → passive funds (Sensex ETF/index funds) effective दिन (18 Dec close) पर SHRIRAMFIN ख़रीद / TRENT बिक्री. r178 (Nifty50, n10/12): निकले शेयर बाद 20 दिन +4.4% excess (p0.13), जुड़े ~0. Live: Shriram ख़बर पर +4.2% फिर 5 दिन −9.7% vs Nifty (pop उलटा, पर 27 Nov financials/IT गिरावट भी मिली हुई).
 - UNVERIFIED: Sensex-tracking passive AUM (₹ cr) — कितना flow 18 Dec को? (data_gaps में जोड़ना).
 Sources: https://compoundingai.in/fii-dii-data/2026-12 ; https://www.kotakneo.com/news/market-news/bse-sensex-reshuffle-shriram-finance-replaces-trent-21-december/ ; study/research/r178_index_rejig
+
+## 9 Dec 2026 — विदेशी बड़े holder का exit → घरेलू ख़रीदार (block chain)
+- 8 Dec: FII −10,230 cr, DII +14,879 cr (tapetide, पक्का); Nifty सपाट. बड़ा हिस्सा GQG → Adani Power 2.91% (~₹10,153 cr) block (REPORTED, airnews) = FII दिन-आँकड़ा एक सौदे से बिगड़ा, आम बिकवाली नहीं.
+- कड़ी: विदेशी exit → block में MF/insurance (DII) ख़रीदार → शेयर पर दबाव कितने दिन? r192 (2003-26, top-300, n 4664): ≥5x volume वाली गिरावट के बाद 5d −0.41% excess (सब दौर), 20d chance जितना, weekly 12w −1.6 (2013-26 −2.7). यानी block के बाद "सब बिक गया, अब उछलेगा" नहीं; कुछ दिन/हफ़्ते भारी.
+- UNVERIFIED: FII दिन-आँकड़े से block हटाकर "असली" flow — NSE block/bulk deal इतिहास चाहिए (data_gaps G-BLOCK).
