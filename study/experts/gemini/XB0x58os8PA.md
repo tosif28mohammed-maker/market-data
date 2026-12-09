@@ -1,0 +1,23 @@
+# 5 Stocks that could be the Next Multibaggers? | How to find these?
+स्रोत: transcript: Angel One for Investors (English)  · https://www.youtube.com/watch?v=XB0x58os8PA · Gemini ने पढ़ा 2026-12-09 07:19 UTC
+
+## Point-by-point
+- Capitalmind study analysis over a 15-year period (2010 onwards) covering 613 NSE-listed companies with a minimum market cap of Rs 500 crore, out of which only 62 stocks delivered >20x returns (superheroes).
+- Trait 1 (Small Market Cap): 0% of future superheroes came from the top 10% market cap bracket. 57% of winners came from the three smallest market cap buckets. Median market cap of future superheroes at the start was ~Rs 1,200 crore (compared to market median of Rs 2,300 crore).
+- Trait 2 (Fair Initial Valuation): Future superheroes traded at a median P/E of 14.2x (vs market median 18.4x) and Price-to-Book of 2.57 (vs market 3.19) at the start.
+- Component of Multibagger Returns: 15% came from actual earnings growth, and 11% came from market re-rating (multiple expansion).
+- Trait 3 (Low Shareholder Dilution): Superheroes diluted shareholders by only 14% over 15 years, compared to 35% for the rest of the market, as they generated enough internal cash for growth.
+- Patience & Drawdown Reality: The median superhero stock spent 39% of its 15-year run in a drawdown of 20% or worse, with a median single underwater stretch of 3.4 years.
+- Flat Stretch Reality: Median superhero's longest flat stretch was 3.7 years, and every single one of the 62 superheroes went through at least one full year where a basic savings account beat them.
+- Path of Superheroes: Only 6 out of 62 superheroes were smooth compounders (Solar Industries, PI Industries, Torrent Pharma, Titan, Sundaram Finance, Abbott India); the other 56 had messy, unpredictable journeys.
+- Stock 1 (MV Photovoltaic): Solar module and cell manufacturer. FY26 revenue doubled, ROCE 38%, ROE 51%. Module capacity 10.3 GW and cell capacity 2.94 GW, scaling to 16.3 and 8.9 GW by FY28. Net debt-to-equity -0.06x (net cash positive).
+- Stock 2 (CPCL - Chennai Petroleum Corporation Limited): Refiner. FY26 highest ever crude throughput 11.7 million metric tons at 112% utilization. Gross refining margin $9.2/barrel. Investing Rs 1,600 crore in lubricant base oils. Gross debt-to-equity 0.18x, net debt below Rs 1,000 crore. Paid Rs 62 per share dividend in FY26.
+- Stock 3 (LT Foods): Branded food (Daawat, Royal rice). Moving from commodity exporter to global branded food company. Q4 FY26 revenue Rs 2,938 crore. Net debt-to-EBITDA 0.6x, working capital days improved from 196 to 176.
+- Stock 4 (BLS International): Visa processing, passport, consular, and citizen services across 46 governments and 80+ countries. Processes upfront (negative working capital). FY26 operating cash flow Rs 903 crore, net cash Rs 1,434 crore. FY22-26 revenue CAGR 37%, EBITDA CAGR 66%. Won Rs 2,055 crore UIDAI order.
+- Stock 5 (Sharda Cropchem): Asset-light agrochemical model outsourcing production, focusing on registrations, market access, and distribution. Holds 3,011 product registrations across 80+ countries with 1,004 applications in process. Completely debt-free with Rs 702 crore in cash and liquid investments. FY26 revenue grew 22%, EBITDA jumped 69%, PAT surged 124%.
+
+## Niyam
+- [known/yes] Target companies in the lower market cap segment (around Rs 1,200 crore median start) rather than the top 10% large caps for multibagger potential | entry: Buy small-cap companies with market cap around Rs 1,200 crore (avoiding top 10% giant caps) | exit: Hold through multi-year cycles and flat phases | stop: number nahi diya
+- [new/yes] Filter for undervalued stocks trading below market median P/E (approx 14.2x) and P/B (approx 2.57) at initial selection | entry: Buy stocks when P/E is near or below 14.2x and Price-to-Book is around 2.57 | exit: Hold until re-rating completes and multiple expands significantly | stop: number nahi diya
+- [new/yes] Avoid companies with high shareholder dilution: select businesses that limit equity dilution (historical superhero median dilution was only 14% over 15 years) | entry: Screen for companies generating sufficient internal cash flow without repeated equity dilution | exit: Exit if frequent equity dilution or capital raising impairs per-share value | stop: number nahi diya
+- [new/yes] Maintain multi-year holding horizon (10-15 years) and endure drawdowns up to 40% and flat stretches lasting 3 to 4 years | entry: Accumulate fundamentally sound small-cap candidates | exit: Hold through drawdowns and flat periods lasting up to 3.7 years | stop: number nahi diya
