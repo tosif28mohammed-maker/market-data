@@ -43,3 +43,4 @@ Updated: 2026-12-03 13:30 Kuwait. Tosif poochhein "kya pending hai" -> ye list (
 - [ ] (optional) OpenRouter free key -> Secret OPENROUTER_API_KEY (":free" models, 50/din) — abhi tak try nahi hua.
 - [ ] (optional) Laptop/office PC robot par Ollama + chhota model (qwen/llama 7-8B): raat bhar transcripts padhe, koi quota nahi. Claude script likh dega.
 - Claude ne khud kiya (9 Dec): reader me model rotation (Gemini lite/gemma + Groq 5 models, quota per-model), Groq ko transcript ka "ghana" hissa, Groq cap 15->40/run, priority order.
+- [ ] (9 Dec) PC par AI padhne wala robot: Ollama install + ai_reader_robot.zip (YouTube robot wale folder me) + AI_PADHNE_WALA.bat. WiFi par (2-5 GB model download). Office PC behtar.
