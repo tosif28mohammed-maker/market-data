@@ -143,8 +143,23 @@ def main():
     do_videos(todo_user, MAX_VIDEOS)
     # 1b) Tosif's laptop transcripts (full text, nothing summarised) - before books (user material first)
     trd = set(open(TR_DONE).read().split()) if os.path.exists(TR_DONE) else set()
+    # 9 Dec: Tosif ke PC ka Ollama robot (tools/laptop/local_reader.py) jo padh chuka - uske niyam yahan jodo
+    stat['local_ingested'] = 0
+    for jf in sorted(glob.glob(os.path.join(E, 'local_ai', '*.json'))):
+        try:
+            d = json.load(open(jf, encoding='utf-8')); vid = d['video_id']; js = d.get('result') or {}
+            if vid in trd or not isinstance(js, dict): continue
+            if isinstance(js.get('rules'), list): js['rules'] = [r for r in js['rules'] if isinstance(r, dict)]
+            src = 'transcript: ' + (d.get('channel') or 'Tosif laptop') + f" [local {d.get('model', '')}]"
+            note_id = vid + '_tr' if os.path.exists(os.path.join(G, vid + '.md')) else vid
+            write_note(note_id, src, d.get('url', ''), d.get('title', ''), js)
+            stat['rules_added'] += len(save_rules(src, d.get('url', ''), js.get('title') or d.get('title', ''), js, done))
+            trd.add(vid); open(TR_DONE, 'a').write(vid + '\n'); done.add(vid); stat['local_ingested'] += 1
+        except Exception as e:
+            print('local_ai ingest fail', jf, e, flush=True)
+    claimed = {os.path.basename(c)[:-4] for c in glob.glob(os.path.join(E, 'local_ai', 'claims', '*.txt'))}
     trs = [f for f in sorted(glob.glob(os.path.join(E, 'transcripts', '*.txt'))) if not f.endswith('.desc.txt')
-           and os.path.basename(f)[:-4] not in trd]
+           and os.path.basename(f)[:-4] not in trd and os.path.basename(f)[:-4] not in claimed]
     try:                                           # 9 Dec (Tosif): kuch band nahi, sirf kaam ke transcripts pehle
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
         import transcript_priority
