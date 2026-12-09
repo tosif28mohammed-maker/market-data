@@ -80,7 +80,7 @@ Updated: 2026-12-09 21:40
 - [x] ARX-02 असली Midcap150/Smallcap250 index (data/indices/index_valuation.csv 2016-26) + cash 6% (r152): DD आधा, CAGR 2-5pp कम → analysis
 - [ ] factor indices (Nifty500 Momentum 50, Low Vol, Quality, EW) का 2016-23 gap भरना (niftyindices static historical files, robot) → real momentum premium जाँच
 - [ ] MO-18 forward: FY2026 cohort (30 Jun 2026 → 30 Jun 2027) PE बकेट जाँचना
-- [ ] DHAN-15 RSI divergence 2-min scalping — intraday_hist (Nifty/Sensex 1-min) पर divergence detector + test
+- [x] DHAN-15 RSI divergence 2-min — r201 बेकार (Kaggle Nifty 2-min)
 - [ ] MC-01 forward: VIX≥20 के बाद ≥10% 1-दिन गिरावट आए तो 5/20 दिन देखना
 - [ ] MO-10 forward: large vs mid/small (1 Dec 2025 से) हर महीने
 - [x] DHAN-10 BankNifty 1-min 200EMA pullback — r200 बेकार (Kaggle 1-min)
