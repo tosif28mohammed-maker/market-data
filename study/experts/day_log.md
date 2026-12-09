@@ -519,3 +519,4 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - Test r236 (Nifty/BankNifty intraday 5): **9:45 strategy (9:30–9:45 candle breakout → 15:15)** Nifty +3.48 pts (t 2.5), चारों दौर + (2025-26 +2.7) → **अभी analysis में** (ZONE_BO परिवार; paper forward line का प्रस्ताव TOSIF_LIST में जोड़ सकते); 20SMA filter, 5m 20SMA cross, time filter, 'opening direction 70% fail' (असल 48%) → **बेकार**.
 - r236b दिशा control: 9:45 breakout असली +3.48 / उल्टा +0.28 / random +2.54 → दिशा-जानकारी सिर्फ़ ~1.6 pts; **कमज़ोर analysis** (ZONE_BO ज़्यादा साफ़).
 - r234b दिशा control: 1h EMA+BOS असली +0.146R / उल्टा −0.095R / random +0.042R → दिशा-जानकारी असली (control पास), analysis में बना रहा.
+- Test r237 (ETF step-averaging −5%/−2% बनाम lump-sum, Nifty 2007-26): औसत में lump आगे (2y 1.280 बनाम 1.244/1.260), step सिर्फ़ worst-case हल्का (0.96/0.89 बनाम 0.81) → **बेकार** (return के लिए).
