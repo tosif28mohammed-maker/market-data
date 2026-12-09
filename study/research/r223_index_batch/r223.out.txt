@@ -1,0 +1,31 @@
+A after <=-1.5%: next open->close      n  356 avg -0.015 up 50% t -0.14
+A all days open->close                 n 4714 avg -0.048 up 48% t -2.82
+A after <=-1.5%: next open->5d close   n  356 avg +0.303 up 55% t 1.22
+A all days open->5d                    n 4710 avg +0.130 up 54% t 3.14
+  A 2007-2013 o->c                     n  207 avg -0.072 up 49% t -0.44
+  A 2014-2020 o->c                     n   86 avg +0.004 up 44% t 0.02
+  A 2021-2026 o->c                     n   63 avg +0.147 up 59% t 1.27
+B Mar-Jun only CAGR 9.80% vs B&H 9.74% (price, no div)
+B/C avg monthly %: Mar-Jun 1.58 Jul-Feb 0.55 Sep-Oct 0.78 others 0.91
+C Sep-Oct up% 57 n 40 | by era {'2007-2013': np.float64(1.72), '2014-2020': np.float64(0.49), '2021-2026': np.float64(0.09)}
+D first10d <=-3% -> rest to expiry     n   26 avg -1.299 up 38% t -1.01
+D other series rest                    n  204 avg +0.219 up 57% t 0.85
+E first5d >=+3% -> rest (long view)    n   36 avg +0.260 up 56% t 0.27
+E other series rest                    n  194 avg +0.089 up 53% t 0.24
+F consolidation      n47 mid-large -0.12 (pos 51%)  small-large -0.14 (pos 45%)
+F all (every 20d)    n234 mid-large +0.17 (pos 48%)  small-large +0.41 (pos 48%)
+G events 20
+        large   mid  small
+win                       
+0-20     3.25  4.16   5.06
+20-60    2.05  2.51   3.15
+60-120   4.72  5.40   5.89
+lead    large  mid  small
+win                      
+0-20        6    3     11
+20-60       6    3     11
+60-120      8    4      8
+B era: Mar-Jun vs Jul-Feb avg monthly
+2007 2013 1.72 0.11
+2014 2020 1.68 0.79
+2021 2026 1.33 0.75
