@@ -383,3 +383,4 @@ Updated: 2026-12-08 21:40
 - [ ] USFADE: live +83k par replay 90 trade sirf +5k, max DD -72k -> lambi history (US index daily 2013+) par jaanch
 - [ ] Haarne wale paper band karne ka prastav (OPT_BUY_EXP, OPT_SELL, HEDGE_IC, FUT_EXP, IDX_USFADE_OPT, FUT_DIP) — Tosif OK ke baad
 - [ ] Asli holdings: thrust (52w tez trend) basket +27-31%, tip/value (AJANT, KARUR, HFCL) haar -> bucket-wise niyam + size cap (~Rs15k/share)
+- 2026-12-09 08:44 Tosif: "1.6 wala follow karo ya usse best mile to wo" -> aaj raat: chunav ka paimana = kharche ke baad har sauda ka ausat (jeet% x jeet - haar% x haar) + replay aur live dono me tikna; 2:1 lakshya rahe par 1.5-2 bhi chalega agar ausat aur tikaav pakka. 6 haarne wale paper band karne ki haan (paper only).
