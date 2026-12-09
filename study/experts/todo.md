@@ -329,7 +329,7 @@ Updated: 2026-12-09 21:40
 
 ## 3 Dec 2026 (P21b, P25)
 - [x] data/fundamentals_nifty100.csv (P19+P21+P21b jode). Baaki P21c (ENRIN se).
-- [ ] data/deals/tickertape_deals_2023_2026.csv (3,757 rows; 331 duplicate — dedupe pehle) + insider 8 holdings. Test: bade promoter/director sell ke baad 20/60 din return vs normal (event study).
+- [x] deals event study — r217 (big sale -> 20d ~+2.5% net, analysis); [ ] insider 8 holdings (5 din me 3+ sell) baaki
 - [ ] P25 andaza seekh: KARUR peak 17-Nov se theek pehle 11-17 Nov me director B Ramesh Babu 30k + promoter group (Jeevarekha 30k, Usha, Mani, Nageswari) cluster selling = early signal tha. Niyam test: '5 din me 3+ insider sell' -> agle 20 din.
 - [ ] AJANTPHARM: promoter Ravi Agrawal Trust 9-Jun-2026 34.5 lakh share (~Rs1,024 cr) beche + ab pledge top-up. GCSL: promoter group Talent Investment Jan-2026 ~5.6 lakh beche.
 - [ ] (3 Dec, r165) forward 2026-12-02-it-decouple: ~31 Dec को IT EW vs Nifty (2 Dec close से 20 दिन) भरना
