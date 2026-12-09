@@ -1,0 +1,41 @@
+name: auto_test
+# Tosif 9 Dec 2026: niyam apne aap test. rule_spec.py (free Groq/Gemini: niyam -> spec) + auto_tester.py (sirf code, 18+ saal data).
+on:
+  schedule:
+    - cron: '50 15 * * *'   # 6:50 PM Kuwait
+    - cron: '50 3 * * *'    # 6:50 AM Kuwait
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency: { group: auto_test, cancel-in-progress: false }
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: pip install -q pandas numpy
+      - name: niyam -> spec (free AI)
+        continue-on-error: true
+        timeout-minutes: 30
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          MAX_RULES: '200'
+        run: python scripts/rule_spec.py || echo "spec step failed - next run"
+      - name: stock data (universe500 branch)
+        continue-on-error: true
+        run: git clone -q --depth 1 --filter=blob:none --sparse --branch universe500 "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" /home/runner/u500 && (cd /home/runner/u500 && git sparse-checkout set u1000/daily u2000/daily) || echo "u500 clone failed"
+      - name: test (sirf code)
+        timeout-minutes: 50
+        env: { U500: '/home/runner/u500', NI_CACHE: '/home/runner/ni_panel.pkl', MAX_TESTS: '200' }
+        run: python scripts/auto_tester.py
+      - run: |
+          git config user.name "market-data-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add study/experts/auto_test
+          git commit -m "auto test $(date -u +%Y-%m-%d_%H%M)" || echo "no change"
+          for i in 1 2 3; do git pull --rebase --autostash && git push && break; sleep 5; done
