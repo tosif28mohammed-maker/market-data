@@ -512,3 +512,4 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
   - **बेकार:** WCS 100-list ख़रीदना (r219, 5y में Nifty से टिकाऊ आगे नहीं; list के अंदर P/E/RoE split भी नहीं), mid-cap band (r222), IPO fade, bruised blue chips, dry powder, +1% TP (ratio 0.14), exit modules (excess नहीं बदलता), crude-Nifty नियम, F&O बनाम non-F&O आदि.
   - सबक पक्का (r225–r227): **exit से सिर्फ़ जीत%/ratio की शक्ल बदलती है, excess नहीं — edge entry में चाहिए; exit तुलना excess में करो.**
 - test_queue safai: 25 ek-share/option tips (8 Dec batch; reco bhaav Oct–Nov ke, tareekh pata nahi) → done 'testable niyam nahi'. Note: u500 data 26 Nov par ruka (universe1000 robot dispatch dekhna).
+- Test r232 (Nifty intraday 7 IDs): 1h liquidity-sweep reversal 2R (5 IDs, +0.3 pts t0.3), Supertrend flat-filter, 5m UT Bot (−1.5 pts t−7) → **बेकार**; सादा 15m Supertrend flip +6.7 pts (t 2.9) पर 2025-26 −3.4 → **अभी analysis में** (trend-day परिवार).
