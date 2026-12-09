@@ -362,7 +362,7 @@ Updated: 2026-12-09 21:40
 ## 6 Dec 21:11 run
 - [x] r179 (VIX200 analysis; monthly RSI<40, gap-dip, RSI60-65 बेकार). test_queue 560 waiting — har run ~20 judge
 - [ ] VIX200 aage: daily_strategy me risk flag ke roop me (VIX>200DMA = position chhota?) — position-size sim test karna
-- [ ] test_queue: Nifty futures discount (25-30 pt) -> bearish — nse_hist fo/ se test
+- [x] test_queue: Nifty futures discount -> bearish — r204 बेकार
 - [x] test_queue: Monthly 20EMA two-step exit — r203 बेकार
 
 ## 7 Dec 21:11 run

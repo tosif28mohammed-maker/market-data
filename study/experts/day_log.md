@@ -460,3 +460,4 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - Test r202 (Camarilla, Nifty 5-min 2015-26): H3/L3 reversal **बेकार**; H4/L4 breakout + 15:15 +7.4 pts (t 2.7, जीत 44%, ratio 1.6, 4/4 दौर +) → **अभी analysis में** — r200 zone breakout का ही परिवार (कल के दायरे से बाहर निकलो, target मत लगाओ, 15:15 तक रुको).
 - r200d (cross-index): zone breakout + 15:15 BankNifty/FinNifty पर भी + (t 2.8/4.1, ~0.2R, 12/12 दौर-index +) → **analysis-मज़बूत**; Camarilla breakout 2025-26 में BankNifty/FinNifty हल्का −.
 - Test r203 (test_queue: monthly 20EMA two-step exit बनाम simple close exit, u500 4104 सौदे): two-step median −7.1 बनाम −5.9, excess −3.6 बनाम −3.1, सिर्फ़ 34% सौदों में बेहतर → **बेकार**.
+- Test r204 (AI-B83F09 Nifty futures discount ≥25 pts = bearish, nse_hist 2010-26): अगले दिन O→C +0.17 (आम −0.06), 20d +1.7; non-overlap 5d +1.09 → **बेकार** (उल्टा हल्का bullish). test_queue AI-B91870 (r203) भी done.
