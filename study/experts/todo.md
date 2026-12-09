@@ -380,7 +380,7 @@ Updated: 2026-12-09 21:40
 ## 2026-12-09 (Tosif: "loss ho raha he, analysis behtar karo") — aaj raat (Budhvaar) karna
 - [ ] Kisi bhi paper strategy ka avg jeet/haar 2:1 nahi (USFADE 1.6, ORB 1.25, GAPFADE 1.44, FOCUS 1.09) -> exit test: trailing stop / aadha target pe bechna / time-exit, replay+live dono par, robot me run
 - [x] GAPFADE: replay vs live kaaran + exit test -> r196 (stop entry+2% best, ratio 2.06; live = tezi bazaar). [ ] engine me stop badalna Tosif OK ke baad; Nifty gap-up>0.3% filter h1 3 saal par jaanchna
-- [ ] USFADE: live +83k par replay 90 trade sirf +5k, max DD -72k -> lambi history (US index daily 2013+) par jaanch
+- [x] USFADE lambi history -> r197 (BankNifty chhota lagataar edge analysis; Nifty line बेकार -> hatane ka prastav Tosif ko)
 - [ ] Haarne wale paper band karne ka prastav (OPT_BUY_EXP, OPT_SELL, HEDGE_IC, FUT_EXP, IDX_USFADE_OPT, FUT_DIP) — Tosif OK ke baad
 - [ ] Asli holdings: thrust (52w tez trend) basket +27-31%, tip/value (AJANT, KARUR, HFCL) haar -> bucket-wise niyam + size cap (~Rs15k/share)
 - 2026-12-09 08:44 Tosif: "1.6 wala follow karo ya usse best mile to wo" -> aaj raat: chunav ka paimana = kharche ke baad har sauda ka ausat (jeet% x jeet - haar% x haar) + replay aur live dono me tikna; 2:1 lakshya rahe par 1.5-2 bhi chalega agar ausat aur tikaav pakka. 6 haarne wale paper band karne ki haan (paper only).
