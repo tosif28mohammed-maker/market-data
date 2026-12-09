@@ -413,3 +413,4 @@ Updated: 2026-12-10 00:15 (9 Dec raat Wednesday deep study r196-r219)
 - [x] r218 test_queue batch 3 (5 daily नियम) बेकार; [ ] AI-12FF95 P/B≤2 हिस्सा fundamentals इतिहास पर
 - [x] (r219b बेकार) r219 आगे: WCS list + P/E (Appendix EPS / 31-Mar close) सस्ता आधा बनाम महँगा आधा — 5y forward
 - [ ] (r229/r230/r228 forward) AI-FE0D44 अगला gold −1.5% दिन (rally के बाद) → Muthoot/Manappuram अगले दिन; AI-5AAE2A अगली बार S&P<200DMA+VIX>23 → gold 20d; GSR≥85 दौर silver/gold 126d
+- [ ] r235 मासिक: Nifty/BankNifty दिन की range % और सुबह→बाकी दिन continuation (r235.py) — ZONE_BO/15m ST paper से मिलाना (m5 data से जब Kaggle 1-min May 2026 के बाद नहीं)
