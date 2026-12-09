@@ -1,0 +1,43 @@
+{
+ "video_id": "uvut8SRcFGY",
+ "url": "https://www.youtube.com/watch?v=uvut8SRcFGY",
+ "title": "Simple 9:30 AM Nifty Option Buying Strategy for Beginners and Busy Professionals",
+ "channel": "A&A Trading Blog",
+ "model": "qwen2.5:3b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-09 10:33",
+ "result": {
+  "title": "Simple 9:30 AM Nifty Option Buying Strategy for Beginners and Busy Professionals",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "The strategy is designed for traders who have limited time in the market. It focuses on the Nifty option chain data and uses the premium chart to identify entry points.",
+   "The strategy is executed at 9:30 AM and aims to close the trade by 10:00 AM.",
+   "The key rule is to observe the Nifty option chain data at 9:25 AM and look for strike prices trading close to 180 rupees.",
+   "The entry is taken when either a call or put option strike price breaks 180 rupees and starts sustaining at that level.",
+   "The stop loss is set at 20 points from the entry price (180 rupees), and the target is set at 220 rupees.",
+   "The strategy aims for a risk-reward ratio of 1:2, with a minimum target of 220 rupees.",
+   "The strategy is designed to be executed within 15 minutes, with the option to exit early if the market does not reach the target or if the stop loss is triggered.",
+   "The strategy is suitable for beginners and busy professionals who have limited time in the market."
+  ],
+  "rules": [
+   {
+    "rule": "Open Nifty's current expiry option chain data at 9:25 AM",
+    "type": "other",
+    "market": "Nifty",
+    "timeframe": "Intraday",
+    "entry": "Observe strike prices trading close to 180 rupees",
+    "exit": "Take entry when a strike price breaks 180 rupees and starts sustaining",
+    "stop": "Set stop loss at 20 points from the entry price",
+    "conditions": "Nifty option chain data, premium chart",
+    "testable": "yes",
+    "data_needed": "Daily OHLC",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "high",
+    "kind": "numerical",
+    "group": "intraday"
+   }
+  ]
+ }
+}
