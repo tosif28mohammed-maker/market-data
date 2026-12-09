@@ -1,0 +1,41 @@
+{
+ "video_id": "QbIhJskA3W8",
+ "url": "https://www.youtube.com/watch?v=QbIhJskA3W8",
+ "title": "Fake Breakout ya Real? Breakout Trading Strategy with Volume in Hindi",
+ "channel": "Derivative Trader Sameer ",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-09 12:30",
+ "result": {
+  "title": "Fake Breakout ya Real? Breakout Trading Strategy with Volume in Hindi",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Speaker mentions that a breakout should occur with a large volume, especially at the resistance level. A breakout candle closing above the resistance level with heavy volume is more likely to be real.",
+   "Volume dry-up after a breakout is a sign of a fake breakout. If the price retests the resistance level with low volume, it is a fake breakout.",
+   "A follow-through after a breakout is important. If the price does not follow through, it is a fake breakout.",
+   "Speaker mentions that breakouts with heavy volume and follow-through have a 61% success rate after 15 days, while breakouts with heavy volume but no follow-through have only a 23% success rate."
+  ],
+  "rules": [
+   {
+    "rule": "A breakout should occur with heavy volume, especially at the resistance level. If the price retests the resistance level with low volume, it is a fake breakout.",
+    "type": "swing",
+    "market": "stocks",
+    "timeframe": "daily",
+    "entry": "above resistance with heavy volume",
+    "exit": "follow-through or retest with low volume",
+    "stop": "previous support level",
+    "conditions": "volume dry-up after breakout",
+    "testable": "yes",
+    "data_needed": "daily OHLC, volume data",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high",
+    "kind": "numerical",
+    "group": "buy_sell",
+    "verified": ""
+   }
+  ],
+  "type": "swing"
+ }
+}
