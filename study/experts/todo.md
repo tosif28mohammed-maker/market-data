@@ -407,6 +407,6 @@ Updated: 2026-12-09 21:40
 
 ## 9 Dec रात (Wednesday deep study r196-r214) से
 - [ ] Tosif OK (TOSIF_LIST A11): GAPFADE stop e+2%; Nifty USFADE, ORB, GAPBOUNCE, TRENDDAY, USNIGHT, EQ_DIP बंद; FUT_EXP सिर्फ़ monthly; ZONE_BO नई paper line; monthly expiry 15:00 से पहले naked short बंद
-- [ ] ZONE_BO (r200/r202): paper script बनाना (Tosif OK के बाद) — Nifty fut 1 lot, R1+PDH/S1+PDL 5-min close breakout, stop zone दूसरी तरफ़, 15:15; Camarilla H4/L4 overlap गिनना
+- [~] ZONE_BO (r200/r202): scripts/zone_bo_watch.py बना (forward watch, OOS Sep-Dec +); [ ] daily workflow में जोड़ना (workflow edit = Tosif अनुमति) ; paper line Tosif OK के बाद — Nifty fut 1 lot, R1+PDH/S1+PDL 5-min close breakout, stop zone दूसरी तरफ़, 15:15; Camarilla H4/L4 overlap गिनना
 - [ ] r214 parity: robot में हफ़्ते में 1 live सौदा replay से मिलाना (entry/exit भाव); open-entry backtest सिर्फ़ liquidity A
 - [ ] GAPFADE: liquidity A only बनाम A+B paper तुलना (r196: 9:20 A 0.56 / B 0.42)

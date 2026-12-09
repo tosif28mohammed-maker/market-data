@@ -28,3 +28,6 @@ Random-time placebo पर भरोसा नहीं (दिशा बाद 
 
 ## r200e — coin-flip control (वही समय, वही stop दूरी, दिशा random / उल्टी)
 नियम +5.5 pts (t 3.1, जीत 38%) | उल्टी दिशा −0.8 (t −0.4) | coin +1.3 (t 0.7) → breakout की दिशा में असली जानकारी (~4-6 pts/सौदा), सिर्फ़ stop/hold ढाँचे का असर नहीं.
+
+## r200f — out-of-sample (Kaggle के बाद): data/intraday 5-min 4 Sep – 9 Dec 2026 (scripts/zone_bo_watch.py)
+Nifty n41: avg +0.056%/सौदा (backtest +0.040), जीत 46%, avg R +0.23 | BankNifty n39: +0.125%, जीत 44%, R +0.64. दोनों +, backtest जैसे या बेहतर (3 महीने, ज़्यादातर तेज़ी का दौर — long ज़्यादा).

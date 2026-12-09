@@ -485,3 +485,4 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - arXiv 2603.19380 (Smallcap250 survivorship) पढ़ा: survivors-only backtest +4.94pp/साल (26.2 बनाम 21.2%) — हमारे r151 (~4pp) से मेल; नया कुछ नहीं, haircut नियम पक्का.
 - arXiv 2608.05373 (BankNifty expiry manipulation detection) पढ़ा: trading नियम नहीं (जानकारी: expiry दिन तेज़ pump→crash = manipulation जैसा पैटर्न) → बेकार (हमारे लिए).
 - Test r215 (test_queue technical 9 IDs, u500): triple-DMA≤10%, 20SMA cross, 50/200 EMA retest, RSI-30 sideways → **बेकार**; December में 52wH breakout 20 दिन कमज़ोर (−0.69 बनाम +0.38; 60d नहीं, 2021-26 नहीं) → **अभी analysis में**.
+- r200f (ZONE_BO out-of-sample, 5-min 4 Sep–9 Dec 2026, scripts/zone_bo_watch.py → data/zone_bo_watch.md): Nifty 41 सौदे +0.056%/सौदा (जीत 46%), BankNifty 39 सौदे +0.125% (44%) — backtest से मेल/बेहतर. Paper-watch script तैयार (workflow में जोड़ना बाकी).
