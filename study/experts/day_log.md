@@ -469,3 +469,4 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - Test r209 (test_queue daily 5): **AI-3B4081** monthly series का पहला दिन Nifty 61% ऊपर +0.29% (आम +0.04), तीनों दौर → **अभी analysis में**; weekly expiry के अगले दिन कुछ नहीं (+0.04) → paper FUT_EXP (हर हफ़्ते) इसीलिए हार रहा — प्रस्ताव: सिर्फ़ monthly. Silver weekly 10/20EMA, Nifty EMA10 short-filter, 15% गिरावट में टिके शेयर, Fib 0.618 pullback → चारों **बेकार**.
 - r209A जाँच: series day-1 असर turn-of-month से अलग (non-TOM day-1 +0.26% / 63% बनाम आम +0.01%).
 - r197b (USFADE intraday exits, 1-min 2015-26): BankNifty 15:15 तक रुकना सबसे अच्छा (+0.13%); जल्दी exit/target बुरे; 'BE after +0.5%' से ratio 2.37 (जीत 37%, avg +0.11) — 2:1 चाहिए तो यह विकल्प. Nifty सब रूप ~0.
+- r168c (250dH + 5x volume, −10/+20, circuit-दिन हटाकर, u500): +2.73 (hit 42%) बनाम rv 1-2 control +3.16 (43%) → **बेकार** (r168b analysis हटाया).
