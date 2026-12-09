@@ -396,3 +396,11 @@ Updated: 2026-12-09 21:40
 - [ ] Fed funds rate itihaas (FRED DFF) macro_history me jodna -> Fed hike din gold/Nifty claims
 - [ ] collector 1 fail (9 Dec 11:55) — kaun sa feed, agle run me
 - [ ] 9 Dec Tosif wale paper exit/loss items (upar section) — daily_strategy run ka kaam; yahan sirf yaad
+
+## 9 Dec raat (Tosif: bachi usage poori lagao)
+- [x] fund_tester.py bana (319 fundamentals niyam): 190 test - FAIL 89, WEAK 2, test-nahi 92; baaki 129 agle run. Seema: FY22-26 sirf 4 saal, survivor list. 2022-26 me small-cap bahut aage (avoid mcap<500 = -3%/mahina) -> quality filter (ROE>15 & kam karz) peeche.
+- [x] r195 52w-high PASS galat (circuit din) - bekaar. [x] r196 RBI repo CUT din chhote/PSU bank Nifty se -0.55% din0, -1.55% agle 5 din (87-91% baar, t -3.6/-4.8) PASS(research). [x] r197 Fed din - kuch pakka nahi (gold cut ke baad UNCLEAR).
+- [x] macro_history: FRED 6 series fail thi (UA/HTTP2) -> theek; Fed funds daily + badlaav; RBI repo daily + changes (BIS).
+- [x] Dost packet 2026-12-08_15 aur _16 Claude ne khud padhe (8 niyam queue me). Baaki 41 packet: robot (Ollama/Gemini) wahi video padh rahe hain - dost ko dena zaroori nahi, sirf khaas.
+- [ ] fund_tester: baaki 129 spec + lambi history ka data (Screener export - Tosif, G4)
+- [ ] r196 forward: agla RBI cut din chhote bank (KARURVYSYA holding) par nazar; BIS data ~2 mahine late - RBI site se tareekh robot
