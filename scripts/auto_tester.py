@@ -174,11 +174,20 @@ def test(sp):
         except Exception:
             pass
     m['robust'] = ok / n if n else 0.0
-    good = m['edge'] > 0 and m['avg_net'] > 0
-    if good and m['t'] >= 2 and m['med_edge'] > 0 and m['edge_h1'] > 0 and m['edge_h2'] > 0 and m['robust'] >= 0.6: m['verdict'] = 'PASS'
-    elif m['edge'] > 0 and m['t'] >= 1.5: m['verdict'] = 'WEAK'
-    else: m['verdict'] = 'FAIL'
+    m['verdict'] = verdict(m)
     return target, m, f'{n} variants'
+
+
+MIN_EDGE = 0.3      # % per trade: isse chhota fayda kharche/slippage me khatam (10 Dec: 0.03% wale 'PASS' hataye)
+def verdict(m):
+    f = lambda k: float(m.get(k) or 0)
+    if f('edge') >= MIN_EDGE and f('avg_net') > 0 and f('t') >= 2 and f('med_edge') > 0 and f('edge_h1') > 0 and f('edge_h2') > 0 and f('robust') >= 0.6:
+        return 'PASS'
+    if f('edge') >= MIN_EDGE / 2 and f('t') >= 1.5: return 'WEAK'
+    return 'FAIL'
+
+
+FIXED = re.compile(r'\b(close|open|high|low)\s*[<>]=?\s*\d{3,}|\d{3,}\s*[<>]=?\s*(close|open|high|low)\b')
 
 
 def norm(sp): return json.dumps({k: sp.get(k) for k in ('target', 'side', 'entry', 'entry_at', 'hold_days', 'exit', 'stop_pct', 'target_pct')}, sort_keys=True).replace(' ', '').lower()
@@ -199,7 +208,9 @@ def main():
         row = dict.fromkeys(COLS, ''); row.update(rule_id=rid, key=key, category=cat, utc=time.strftime('%Y-%m-%d %H:%M', time.gmtime()))
         if cat != 'daily_price' or not isinstance(sp, dict) or not sp.get('entry'):
             row['verdict'] = 'DATA: ' + cat if cat != 'not_testable' else 'TEST NAHI HO SAKTA'
-        elif key.lower() + '|' + str(sp.get('target')) in by_key or norm(sp) in by_spec:
+        elif FIXED.search(sp.get('entry', '')):
+            row['verdict'] = 'TEST NAHI HO SAKTA'; row['note'] = 'fixed price level (ek share ka bhaav) - har share par lagu nahi'
+        elif rid not in re_ids and key.lower() + '|' + str(sp.get('target')) in by_key or norm(sp) in by_spec:
             src = by_key.get(key.lower() + '|' + str(sp.get('target'))) or by_spec[norm(sp)]
             row.update({k: src.get(k, '') for k in COLS if k not in ('rule_id', 'utc', 'note', 'category')}); row['note'] = 'dohraav: ' + src['rule_id']
         elif tested >= MAX_TESTS:
@@ -227,6 +238,9 @@ def main():
     last = {}
     for r in old + new: last[r['rule_id']] = r
     allr = list(last.values())
+    for r in allr:                                                              # purane rows par bhi naya niyam
+        if r['verdict'] in ('PASS', 'WEAK', 'FAIL') and r.get('edge') not in (None, ''):
+            r['verdict'] = 'TEST NAHI HO SAKTA' if FIXED.search(r.get('entry') or '') else verdict(r)
     from collections import Counter
     cnt = Counter(r['verdict'] for r in allr)
     q = list(csv.DictReader(open(os.path.join(E, 'test_queue.csv'), encoding='utf-8')))
