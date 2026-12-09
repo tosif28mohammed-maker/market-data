@@ -46,7 +46,7 @@ def ram_gb():
 
 def model_name():
     if len(sys.argv) > 1 and sys.argv[-1].startswith("model="): return sys.argv[-1][6:]
-    return "qwen2.5:7b" if ram_gb() >= 15 else "qwen2.5:3b"
+    return "qwen2.5:7b" if ram_gb() >= 11 else "qwen2.5:3b"   # 9 Dec: 3b ki quality patli -> 12 GB wale PC par bhi 7b (dheema, par behtar)
 
 
 def get(url, token="", binary=False):
@@ -83,7 +83,8 @@ def dense(body, n=9000):
 
 
 PROMPT = """Tum share-market research assistant ho. Neeche ek YouTube video ki transcript (auto-caption) hai. Ise dhyan se padho.
-Sirf wahi niyam nikalo jo computer purane data par TEST kar sake: setup, samay, entry, exit, stop-loss, target, share/index, filters (volume, DMA, RSI, VIX, FII), numbers ke saath.
+Video me jitne ALAG niyam/setup hain SAB nikalo (aksar 2-6). Har niyam POORA likho - setup, samay, entry, exit, stop-loss, target, share/index, filters (volume, DMA, RSI, VIX, FII) - numbers ke saath, ek hi line me poori baat.
+Sirf wahi niyam jo computer purane data par TEST kar sake ya trading me seedhe kaam aaye.
 MAT LIKHO: bolne wale ki life story, kamaai, course/telegram prachar, aam salah (discipline, emotions, 1:2 risk-reward, diversify, long term).
 Number nahi diya to 'number nahi diya' likho, andaza mat lagao. Koi khaas soch (logical) ho jo test na ho sake to kind='logical', testable='no'.
 Pehle se jaanche niyam (dobara mat likho):
@@ -120,7 +121,9 @@ def one_round(token, model):
         vid = r["video_id"]
         if exists(f"study/experts/local_ai/{vid}.json", token): mine.add(vid); continue
         if not put(f"study/experts/local_ai/claims/{vid}.txt", f"{PC} {time.strftime('%Y-%m-%d %H:%M')}\n", token, f"claim {vid} ({PC})"):
-            continue                              # kisi aur PC ne le liya
+            try: owner = get(RAW + f"study/experts/local_ai/claims/{vid}.txt").split()[0]
+            except Exception: owner = ""
+            if owner != PC: continue              # kisi aur PC ne le liya; apna adhoora (band karne se) dobara padho
         try:
             body = get(RAW + f"study/experts/transcripts/{vid}.txt")
         except Exception as e:
