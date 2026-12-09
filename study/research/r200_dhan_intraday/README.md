@@ -17,3 +17,11 @@ Random-time placebo पर भरोसा नहीं (दिशा बाद 
 ## फ़ैसला
 - DHAN-10: **बेकार**. Rejection: **बेकार**.
 - DHAN-06 zone breakout + 15:15 exit (target नहीं): **अभी analysis में** — 11 साल, चारों दौर +, जीत 38% (≥35), ratio 2.0, पर छोटा (+0.14R). ORB (r198, ~0) से बेहतर. अगला: paper forward line (ORB की जगह?), Nifty futures basis/slippage असली.
+
+## r200d — दूसरे index पर (cost 0.01%, 15:15 exit)
+| index | zone breakout avg % / R / जीत / t | Camarilla H4/L4 |
+|---|---|---|
+| Nifty | 0.040 / 0.20 / 38% / 3.1 (4/4 दौर +) | 0.062 / 0.20 / 45% / 3.2 (4/4) |
+| BankNifty | 0.052 / 0.20 / 36% / 2.8 (4/4) | 0.078 / 0.17 / 43% / 2.9 (2025-26 −0.05) |
+| FinNifty | 0.073 / 0.20 / 38% / 4.1 (4/4) | 0.056 / 0.18 / 42% / 2.4 (2025-26 −0.02) |
+→ zone breakout तीनों index, चारों दौर + = **analysis-मज़बूत** (छोटा edge ~0.2R; जीत 36-38% बार के किनारे).
