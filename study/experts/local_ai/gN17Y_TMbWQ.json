@@ -1,0 +1,49 @@
+{
+ "video_id": "gN17Y_TMbWQ",
+ "url": "https://www.youtube.com/watch?v=gN17Y_TMbWQ",
+ "title": "Stop Trading Options, Use This Strategy | Ft. IT Jegan",
+ "channel": "Upsurge Club",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-09 13:29",
+ "result": {
+  "title": "Stop Trading Options, Use This Strategy | Ft. IT Jegan",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [],
+  "rules": [
+   {
+    "rule": "Short straddle is preferred for intraday trading with a 70% stop loss, target 600 rupees, entry at 9:16, 9:20, or 9:30, Nifty 1 rupee slippage 150 rupees, profit 600-1000 rupees, margin 1.5L, stop loss 20% on both call and put, no specific share/index, filters: NIFTY 1 rupee, time frame: intraday, testable: yes",
+    "type": "intraday",
+    "market": "Nifty options",
+    "timeframe": "intraday",
+    "entry": "9:16, 9:20, 9:30",
+    "exit": "N/A",
+    "stop": "20% on both call and put",
+    "target": "600-1000 rupees",
+    "conditions": "NIFTY 1 rupee slippage 150 rupees, margin 1.5L",
+    "testable": "yes",
+    "data_needed": "NIFTY 1 rupee slippage, margin 1.5L",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high"
+   },
+   {
+    "rule": "Short strangle is preferred for intraday trading with a 20% stop loss, target 250 rupees, entry at 9:16, 9:20, or 9:30, Nifty 10 rupees slippage 125 rupees, profit 250-300 rupees, margin 3L, stop loss 120, no specific share/index, filters: NIFTY 10 rupees, time frame: intraday, testable: yes",
+    "type": "intraday",
+    "market": "Nifty options",
+    "timeframe": "intraday",
+    "entry": "9:16, 9:20, 9:30",
+    "exit": "N/A",
+    "stop": "120",
+    "target": "250-300 rupees",
+    "conditions": "NIFTY 10 rupees slippage 125 rupees, margin 3L",
+    "testable": "yes",
+    "data_needed": "NIFTY 10 rupees slippage, margin 3L",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high"
+   }
+  ]
+ }
+}
