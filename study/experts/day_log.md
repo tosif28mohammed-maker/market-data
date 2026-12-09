@@ -438,3 +438,6 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - Robot: collector 78 sources, 0 fail (228 new/166 kept); YouTube transcripts GitHub se RequestBlocked (11). Reader: Gemini quota khatam, Groq 3 transcripts (3 fail), 17 rules; transcripts_left 1707, books_left 45. Aaj pehle wale session ne r187-r189 kiye.
 - test_queue 52 judge: 3 test, 43 blocked (options/OI/PCR/VWAP intraday, central-bank gold, fundamentals), 6 ek-share/ek-level tip.
 - Test r190: A Nifty/Sensex/S&P lagatar 4-8 down weeks -> agla hafta: N ke saath ulta-seedha, N>=7 n 3-4 → **बेकार**; B 4 down + 3% day (u500 n36k) 20d −0.27 vs baaki 3% din +0.24 → **बेकार**; C 52wH high-vol + kam-volume pullback: 20d +0.87 (placebo +0.25) par 2021-26 me gaayab, 2R target 36.6% (last 6m 28%) → **बेकार**.
+
+## 9 Dec (Tosif chat)
+- Tosif: koi band nahi, sirf kaam ke transcripts pehle. scripts/transcript_priority.py jodा (Tosif ke link +100, testable numbers/backtest, FII/gold/sector topic, channel ka purana record, motivation/Buffett/option-selling repeat neeche); gemini_reader isi kram me padhta hai. Order: study/experts/gemini/transcript_priority.csv. Kuch skip/delete nahi.

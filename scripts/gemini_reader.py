@@ -131,6 +131,12 @@ def main():
     trd = set(open(TR_DONE).read().split()) if os.path.exists(TR_DONE) else set()
     trs = [f for f in sorted(glob.glob(os.path.join(E, 'transcripts', '*.txt'))) if not f.endswith('.desc.txt')
            and os.path.basename(f)[:-4] not in trd]
+    try:                                           # 9 Dec (Tosif): kuch band nahi, sirf kaam ke transcripts pehle
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import transcript_priority
+        trs = transcript_priority.order(trs)
+    except Exception as e:
+        print('priority order failed, alphabetical:', e, flush=True)
     stat['transcripts_ok'] = 0
     for f in trs:
         gq = bool(stat['stopped'])                 # 3 Dec: Gemini khatam -> Groq-only mode (1000+ transcripts ruke the)
