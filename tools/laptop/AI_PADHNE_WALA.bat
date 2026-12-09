@@ -6,6 +6,7 @@ set PY=python
 %PY% --version >nul 2>&1 || set PY=py
 %PY% --version >nul 2>&1 || (echo Python nahi mila. YouTube robot wala Python chahiye. & pause & exit /b)
 %PY% -c "import truststore" 2>nul || %PY% -m pip install --quiet --user truststore certifi
+if exist "%LOCALAPPDATA%\Programs\Ollama\ollama.exe" set "PATH=%LOCALAPPDATA%\Programs\Ollama;%PATH%"
 where ollama >nul 2>&1 || (
   echo.
   echo Ollama install nahi hai. Ye link kholiye, OllamaSetup.exe download karke install kijiye, phir ye file dobara chalaiye:
