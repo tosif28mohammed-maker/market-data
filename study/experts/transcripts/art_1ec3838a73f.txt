@@ -1,0 +1,26 @@
+video: https://tradingqna.com/t/sources-for-historical-nse-equity-data-past-constituents-and-bid-ask-depth/199882
+title: Sources for historical NSE equity data, past constituents and bid/ask depth?
+channel: TradingQnA (article)
+
+Trading Q&A by Zerodha - All your queries on trading and markets answered Sources for historical NSE equity data, past constituents and bid/ask depth?
+Suvigya December 5, 2026, 5:58am 1 I am validating a personal NSE equity backtesting project and would appreciate guidance on data sources.
+I can obtain some historical candles, but I still need historical stock eligibility (including renamed and delisted securities), corporate action and adjustment rules, candle availability times, and an explanation of daily volume relative to minute volume. For intraday execution tests, I also need historical bid/ask prices with displayed quantity, or sufficiently complete order and trade records.
+Which public NSE reports would you use for historical security masters, index constituent changes, corporate actions, the trading calendar, and daily benchmark data? For intraday quotes or order/trade history, is there a legitimate research or evaluation route with a small sample covering several complete sessions?
+Source links, field documentation, coverage details, and permitted research-use terms would be especially helpful.
+Most of this is in NSE’s public files, but it is spread across several of them. For daily data:
+Security master: the current equity list only shows what is listed today, so build the history yourself. Keep every day’s bhavcopy, and use NSE’s symbol-change and name-change lists plus the “Change in ISIN” circulars to link old and new identifiers. Delisted names simply stop appearing in the bhavcopy, so the last appearance is the end date.
+Corporate actions: the corporate actions export on NSE’s site (ex-date and purpose), checked against the circulars for splits, bonuses and demergers. NSE does not publish an adjusted price series, so you compute the adjustment factors yourself.
+Index constituents: Nifty Indices puts out press releases for each reconstitution (the half-yearly reviews and ad-hoc replacements). The constituent CSVs show only today’s list, so past membership has to be rebuilt from those releases.
+Trading calendar: NSE’s yearly holiday circular plus its later amendments (for example, 15 Jan 2026 was added only in January). Mark special sessions like Muhurat separately.
+Daily benchmark: the full bhavcopy with delivery data, and the daily index close file.
+Daily vs minute volume: daily volume includes trades that minute candles usually leave out: the pre-open call auction, the block-deal windows and the post-close session. So minute candles summed up usually come out below the bhavcopy number.
+Bid/ask with quantity, or full order and trade records, are not free. NSE sells historical tick and order-book data through its data arm. For a personal project, recording live snapshots from now on is usually the realistic option.
+Three things I ran into building the same kind of history from NSE files, on top of the list above.
+Corporate actions and results dates: I took them from NSE’s daily press-release zips (PRddmmyy.zip). Check coverage year by year. The board-meeting files for March to November 2022 are empty on NSE’s side, so that stretch needs another source.
+Daily vs intraday: my 15-minute candles and the daily prices disagreed on a small share of stock-days, around demergers. I dropped those stock-days, about 0.2% of the total, instead of guessing which price was right.
+Delisted names: my own test data still has none. That gap flatters small, cheap stocks the most. A backtest on them looks better than it should.
+I haven’t found a free route to historical bid and ask with quantity either.
+Hey, I have the data you looking for, CASH And FnO data with bid/ask. Reached out to me on yj712432@gmail.com
+For the daily side, the NSE archives cover most of what you listed. The equity bhavcopy gives daily prices and volume for every stock that traded that day, including ones later renamed or delisted. Index changes come out as NSE Indices notices with effective dates, so you can rebuild old constituent lists from them. Corporate actions with ex dates are in the NSE corporate filings, and the yearly holiday list gives you the calendar.
+Two things that caught me out. The prevclose in the bhavcopy is not adjusted on ex dates, so build your own adjustment factors. And the daily volume will not match the sum of minute candles from most vendors, because block deals and the closing session are counted in the day total.
+For past bid and ask depth, the proper route is the paid NSE historical order and trade files. Their data arm has given evaluation samples before if you write to them with your use case. Broker feeds only give depth live, so the other option is to start recording it yourself from now.

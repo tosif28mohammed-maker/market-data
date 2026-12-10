@@ -1,0 +1,28 @@
+video: https://tradingqna.com/t/i-built-a-free-tool-that-shows-the-true-net-p-l-of-adjusted-f-o-strategies-from-your-zerodha-tradebook-please-try-to-break-it/199913
+title: I built a free tool that shows the true net P&L of adjusted F&O strategies from your Zerodha tradebook. Please try to break it
+channel: TradingQnA (article)
+
+Trading Q&A by Zerodha - All your queries on trading and markets answered I built a free tool that shows the true net P&L of adjusted F&O strategies from your Zerodha tradebook. Please try to break it
+Shyaam_PA December 6, 2026, 4:55pm 1 If you trade adjusted strangles or condors, Console’s P&L makes it hard to see what each strategy actually made after rolls and adjustments. So I built a small tool:
+Reads your Console tradebook CSV (Reports → Tradebook → F&O → CSV)
+Groups legs, rolls and adjustments into strategies, with each one’s own net P&L
+Calculates every charge (brokerage, STT, exchange fees, SEBI fee, stamp duty, GST) at current rates
+Shows your costliest habit in rupees, e.g. overtrading days
+Has a Reconcile box where you type your contract-note totals to check whether it matches
+Privacy: it runs entirely in your browser. Your file is never uploaded, and there’s no login. It only counts anonymous events (like “a file was analysed”); details are on the Privacy page.
+Known limits: Zerodha only for now. Trades before 1 Apr 2026 use older STT rates and are marked “estimated”. Expired legs need you to enter the settlement price.
+What I’d love from you: if the net P&L or charges don’t match your contract note , tell me by how much (the Reconcile box gives you the figure). No need to share your file. And if it groups a strategy wrongly, say how you’d have grouped it.
+Nice tool. I tried it. Useful for those who trade strategies you mentioned. For me, it doesn’t understand well. It says i had some 90+ strategies when in real it wasn’t so.
+Also if you are planning to keep tool offline, you can go mobile by creating it as a capacitor app. Good luck.
+Thank you for actually trying it, this is exactly the feedback I needed. 90+ strategies is clearly wrong, so I want to fix the grouping for the way you trade.
+Could you tell me a few things (no file needed)?
+Roughly how many strategies would you say it really was?
+What do you mostly trade: intraday option buying, positional option selling, or both?
+Do you build a position over several days (adding or adjusting legs on the same expiry), or open and close the same day?
+Was it mostly one index (e.g. Nifty) or several?
+I’m thinking of adding a simple switch: “treat all trades in the same index + expiry as one strategy”. Would that match how you see it?
+And thanks for the Capacitor tip, I’ll keep it in mind for a mobile version.
+Update: fixed, thanks to your feedback. The tool no longer splits frequent re-entries into dozens of “strategies”. Files like yours now open grouped by index + expiry automatically, and you can switch back to the old grouping anytime. Your totals were always correct and stay exactly the same in both views.
+If you get a minute, could you try your file again and tap the new “Did this match your contract note?” button? It only sends yes/no, nothing from your file.
+Hey, I am sorry to say i wont be able to discuss much on this. Perhaps your tool is just not for me. May be someone who trades options strategy as you mentioned may be able to help you out. I wish you goodluck.
+No problem at all, thanks a lot for trying it and for the honest feedback. Your file helped me find and fix a real bug that’s already helping other users. Good luck with your trading!
