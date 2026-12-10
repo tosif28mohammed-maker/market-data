@@ -1,0 +1,65 @@
+{
+ "video_id": "SeqVUNanFeY",
+ "url": "https://www.youtube.com/watch?v=SeqVUNanFeY",
+ "title": "Master VWAP Trading Strategy In Under 10 Minutes",
+ "channel": "Tom Crown",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-10 12:31",
+ "result": {
+  "title": "Master VWAP Trading Strategy In Under 10 Minutes",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "VWAP indicator is used for trend confirmation and trading strategy.",
+   "VWAP is calculated by multiplying typical price by volume and dividing by total volume."
+  ],
+  "rules": [
+   {
+    "rule": "Price above vwap line indicates bullish market, below indicates bearish market, entry when price crosses above vwap, exit when price crosses below vwap, stop number nahi diya, target resistance levels above vwap",
+    "type": "positional",
+    "market": "any asset",
+    "timeframe": "intraday",
+    "entry": "price crosses above vwap",
+    "exit": "price crosses below vwap",
+    "stop": "number nahi diya",
+    "conditions": "price/vwap crossover",
+    "testable": "yes",
+    "data_needed": "intraday OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high"
+   },
+   {
+    "rule": "Use vwap as additional tool for confluence, not by itself, entry when price returns to broken support/resistance level, stop below vwap, target resistance levels above vwap",
+    "type": "positional",
+    "market": "any asset",
+    "timeframe": "intraday",
+    "entry": "price returns to broken support/resistance level",
+    "exit": "number nahi diya",
+    "stop": "below vwap",
+    "conditions": "support/resistance level broken and price retraces",
+    "testable": "yes",
+    "data_needed": "intraday OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high"
+   },
+   {
+    "rule": "Use anchor period to experiment with different time frames, higher time frame levels are more significant, entry when price retests swing low, stop above high, target levels lower",
+    "type": "positional",
+    "market": "any asset",
+    "timeframe": "intraday",
+    "entry": "price retests swing low",
+    "exit": "number nahi diya",
+    "stop": "above high",
+    "conditions": "anchor period set, price retests swing low",
+    "testable": "yes",
+    "data_needed": "intraday OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high"
+   }
+  ]
+ }
+}
