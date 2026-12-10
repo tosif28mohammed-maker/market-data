@@ -24,7 +24,9 @@ def _post(url, body, headers, timeout):
         raw = r.read().decode('utf-8', 'ignore')
     try:
         return json.loads(raw)
-    except ValueError:   # 10 Dec: GitHub Models ne JSON nahi diya -> kya aaya dikhao
+    except ValueError:   # 10 Dec: GitHub Models kabhi seedha text deta (JSON nahi) -> wahi jawab maano
+        if 'models.github.ai' in url and raw.strip() and not raw.lstrip().startswith('<'):
+            return {'choices': [{'message': {'content': raw.strip()}}]}
         raise RuntimeError(f'non-JSON reply: {raw[:150]!r}')
 
 def _log(provider, model, ok, note=''):

@@ -11,4 +11,12 @@ for name, fn, models in (('ollama_cloud', A.ollama_cloud, A.OLLAMA_MODELS), ('nv
         except Exception as e:
             t, mm = None, str(e)[:80]
         out.append(f"{name:14s} {m:40s} {'OK' if t else 'FAIL'} {(t or mm or '')[:60]!r}")
+import urllib.request, json
+for nm, url, env in (('nvidia', 'https://integrate.api.nvidia.com/v1/models', 'NVIDIA_KEY'), ('ollama', 'https://ollama.com/v1/models', 'OLLAMA_API_KEY')):
+    try:
+        req = urllib.request.Request(url, headers={'Authorization': 'Bearer ' + os.environ.get(env, '').strip(), 'User-Agent': 'market-data-bot'})
+        d = json.load(urllib.request.urlopen(req, timeout=60)); ids = [x.get('id') for x in d.get('data', [])]
+        out.append(f"{nm} models ({len(ids)}): " + ', '.join(ids[:200]))
+    except Exception as e:
+        out.append(f"{nm} models list fail: {str(e)[:100]}")
 open('study/ai/keytest.txt', 'w').write('\n'.join(out) + '\n'); print('\n'.join(out))
