@@ -1,11 +1,10 @@
 # India Has the Trade Deals, But Are Businesses Making Use of Them?
-स्रोत: transcript: TradingQnA (article) · https://tradingqna.com/t/india-has-the-trade-deals-but-are-businesses-making-use-of-them/199751 · Gemini ने पढ़ा 2026-12-10 07:37 UTC
+स्रोत: transcript: TradingQnA (article) · https://tradingqna.com/t/india-has-the-trade-deals-but-are-businesses-making-use-of-them/199751 · Gemini ने पढ़ा 2026-12-10 08:53 UTC
 
 ## Point-by-point
-- RBI Governor Sanjay Malhotra noted that Indian firms utilize only 20%-30% of Free Trade Agreement (FTA) benefits, whereas trade partner countries utilize 60%-70%.
-- MSME sector in India has an AI adoption rate of around 14%, lagging behind competitors like China.
-- Proposed and active trade agreements involve countries like the UK, Oman, New Zealand, and the potential EU trade agreement.
+- RBI Governor Sanjay Malhotra ke anusaar, Indian companies Free Trade Agreements (FTAs) ke tahat uplabdh benefits ka keval 20% se 30% hi upyog kar rahi hain, jabki partner countries ki companies 60% se 70% upyog karti hain.
+- India ke MSME sector me AI adoption rate keval 14% ke aas-paas hai, jo ki China jaise desho ke mukable kafi peeche hai.
+- India UK, Oman, New Zealand aur proposed EU trade agreements ke zariye naye trade opportunities khol raha hai.
 
 ## Niyam
-- [new/no] Track Indian firms' FTA utilization rate (20-30%) versus partner countries (60-70%) as a macro indicator for export sector competitiveness and policy bottlenecks. | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
-- [new/partly] Screen export-oriented MSMEs or manufacturing companies for technology adoption metrics (such as AI adoption rate > 14%) before considering long-term investments. | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+- [new/partly] Track Free Trade Agreement (FTA) utilization rates and target export-oriented large enterprises over MSMEs where utilization gaps exist | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya

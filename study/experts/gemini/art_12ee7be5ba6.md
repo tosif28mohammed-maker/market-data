@@ -1,25 +1,16 @@
 # I'm finding it difficult to distinguish genuine breakouts from false breakouts. Which factors should I consider?
-स्रोत: transcript: TradingQnA (article) · https://tradingqna.com/t/im-finding-it-difficult-to-distinguish-genuine-breakouts-from-false-breakouts-which-factors-should-i-consider/199722 · Gemini ने पढ़ा 2026-12-10 07:37 UTC
+स्रोत: transcript: TradingQnA (article) · https://tradingqna.com/t/im-finding-it-difficult-to-distinguish-genuine-breakouts-from-false-breakouts-which-factors-should-i-consider/199722 · Gemini ने पढ़ा 2026-12-10 08:53 UTC
 
 ## Point-by-point
-- Breakouts ka success rate kam hota hai aur zyadatar breakouts fail hote hain, isliye strategy ka risk-reward bada hona chahiye.
-- Trend alignment: Upside breakout tabhi kaam karta hai jab stock already higher highs-lows bana raha ho aur rising 50 EMA ke upar ho.
-- Quality of the base: Lambi aur tight consolidation jisme multiple touches hon, aur price contract ho rahi ho (chhoti candles), behtar hoti hai.
-- Ascending triangle shape (higher lows into resistance) buyers ke aane ka sanket deti hai.
-- Wick par nahi, candle ke close par dhyan dein (jaise swing trades ke liye daily close) jo level ke bahar ho.
-- Wide-range candle jo apne high ke paas close ho, woh chhoti candle ya long upper wick wali candle se zyada majboot hoti hai.
-- Volume relative to the base: Breakout volume ko pichle din ke volume se nahi balki consolidation ke dauran ke average volume se compare karein (volume spike after drying up).
-- Follow-through: Agar agli 1-3 candles wapas range ke andar close ho jayein, toh breakout fail maana jayega.
-- Retest setup: Breakout ke baad price purane resistance ko test karne wapas aaye aur hold kare (ya retest candle ka high toote), toh entry lein.
-- Market open ke time, badi news/results ke dauran, ya illiquid stocks me breakouts par zyada satark rahein.
-- Index trend ke opposite direction me hone wale breakouts zyada fail hote hain.
-- Failure point pehle se define karein: Range ke andar wapas close hona ya breakout candle ke low ke niche close hona, aur position size is distance se tay karein.
-- Failed breakout khud ek setup hota hai: Jab price breakout dekar wapas range me aati hai, toh range ke dusre sire ki taraf tezi se move hota hai.
-- Double resistance filter: Daily charts par breakout ke baad jo pehla swing high face ho, uske bhi upar ek level ke tutne ka ya doji clear hone ka wait karein.
+- Breakouts standard market behavior me majority fail hote hain (win rate low hota hai), isliye breakout trading me risk-reward ratio aur strict failure filters sabse zaroori hote hain.
+- Genuine breakout confirmation filters: 1) Trend alignment (rising 50 EMA ke upar higher highs & higher lows), 2) Base quality (tight consolidation, narrowing candle range, ascending triangle pattern jahan resistance par higher lows banein), 3) Wick nahi balki daily candle CLOSE resistance ke upar honi chahiye (wide-range candle closing near high).
+- Volume Filter: Volume spike ko pichle din ke volume se nahi balki consolidation base ke average volume se compare karein; base ke andar volume dry-up hone ke baad breakout par volume surge hona chahiye.
+- Failure Filter & Retest Entry: Genuine breakout ke agle 1-3 candles back inside the range close nahi hone chahiye. Agar 1-3 candles me price level ke niche close ho jaye toh breakout fail ho chuka hai. Direct entry ke bajaye level retest ka wait karke retest candle ke high break par entry lene se stop loss chhota hota hai.
+- Failed Breakout Trap Trade: Jab koi stock resistance break karke buyers ko trap karta hai aur dobara range ke andar close ho jata hai, tab range ke doosre side (support) ki taraf ek sharp fast move aata hai, jise counter trade kiya ja sakta hai.
+- Level-Plus-One & Doji Clearance Logic: Swing high breakout ke baad price agle resistance level par pahunch kar doji (indecision) banata hai. Jab price us doji candle ke high ko clear kar le, tabhi confirm breakout trade lein.
 
 ## Niyam
-- [new/yes] Stock ko rising 50 EMA ke upar aur higher highs/lows trend me hona chahiye breakout ke liye | entry: Resistance break hone par | exit: Range ke andar wapas close hone par | stop: Breakout candle ke low ke niche ya range ke andar close
-- [new/yes] Breakout volume consolidation period ke average volume se zyada hona chahiye (volume spike after dry-up) | entry: High volume breakout candle close | exit: 1-3 candles me range ke andar close hone par | stop: Breakout candle low
-- [new/yes] Retest entry setup: Breakout ke baad price ke wapas level ko test karke hold karne par entry ya retest candle ke high par entry | entry: Retest hold hone ke baad ya retest candle ke high ke upar | exit: Range ke andar wapas close hone par | stop: Retest candle ka low
-- [new/yes] Double resistance filter: Swing high resistance ke upar ek aur level ke break hone ya doji candle ke clear hone ka wait karein | entry: Swing high ke upar wale level ya doji ke clear hone par | exit: Previous range me wapas price aane par | stop: Resistance level ke niche
-- [new/yes] Failed breakout reversal trade: Jab breakout ke baad price wapas range ke andar close ho jaye, toh range ke opposite end ke liye short/long trade lein | entry: Price ke false breakout ke baad wapas range me close hone par | exit: Range ka dusra sira (opposite end) | stop: False breakout ka extreme high/low
+- [new/yes] Rising 50 EMA ke saath trend alignment aur base volume dry-up ke baad breakout candle close par entry setup | entry: Resistance level ke upar daily candle close hone par, jab candle wide-range ho aur apne high ke paas close ho | exit: Agle 1-3 candles me agar close dobara resistance level ke niche aa jaye toh exit karein; target ke liye higher lows ko trail karein (number nahi diya) | stop: Breakout candle ke low ke niche ya range ke andar daily close hone par
+- [new/yes] Breakout retest hold hone par ya retest candle ke high breakout par low-risk entry setup | entry: Price jab purane resistance level ko retest karke hold kare ya retest candle ke high ko break/clear kare | exit: Trailing stop loss under higher lows (number nahi diya) | stop: Retest candle ke low ke niche ya broken resistance level ke niche close hone par
+- [new/yes] Failed breakout trap reversal strategy - Breakout fail hokar range ke andar close hote hi opposite side range target ke liye short trade | entry: Jab price upside resistance breakout ke baad 1-3 candles me wapas range ke andar close ho jaye, toh short/sell trade enter karein | exit: Trading range ke opposite side (bottom support level) par target hit hone par | stop: Failed breakout candle ke high ke upar
+- [new/yes] Resistance level par banne wale Doji candle ke high ko break karne ke baad hi breakout entry confirm karein | entry: Previous swing high ke upar wale resistance level par banne waali Doji candle ke high ko price dwara break aur clear karne par entry lein | exit: Swing high / support level ke niche price reversal par (number nahi diya) | stop: Doji candle ke low ke niche ya resistance zone ke niche close par

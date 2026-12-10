@@ -1,5 +1,5 @@
 # Iron Condor Explained: Credit, Capped Risk and the Win Rate You Need (NIFTY Example)
-स्रोत: transcript: Tradetron [local qwen2.5:7b] · https://www.youtube.com/watch?v=JPjpE01Vmbc · Gemini ने पढ़ा 2026-12-10 07:37 UTC
+स्रोत: transcript: Tradetron [local qwen2.5:7b] · https://www.youtube.com/watch?v=JPjpE01Vmbc · Gemini ने पढ़ा 2026-12-10 08:53 UTC
 
 ## Point-by-point
 

@@ -1,20 +1,20 @@
-# The 4D Portfolio
-स्रोत: transcript: ValuePickr forum (article) · https://forum.valuepickr.com/t/the-4d-portfolio/226363 · Gemini ने पढ़ा 2026-12-10 07:37 UTC
+# The 4D Portfolio - ValuePickr Forum
+स्रोत: transcript: ValuePickr forum (article) · https://forum.valuepickr.com/t/the-4d-portfolio/226363 · Gemini ने पढ़ा 2026-12-10 08:53 UTC
 
 ## Point-by-point
-- Growth Quality Evaluation: Ensure that revenue is converting into operating cashflows and ROCE exceeds WACC.
-- Portfolio Allocation Limit: Maximum starting cap allocation for any new stock is set at 3%.
-- Portfolio Rebalancing Strategy: Never re-balance winners downward; allow winners to run and let the market concentrate the portfolio organically.
-- Cash Position Management: Maintain zero cash in the portfolio, remaining 100% invested at all times, routing any fresh income/salary savings strictly into Fixed Deposits.
-- Scalability Formula: Assess business scalability through the equation - Large TAM + Operating Leverage + Asset-Light Model + Competitive Advantage + High Incremental ROIC + Tech Adoption.
-- Financial Scalability Filter: Verify strong unit economics where the Customer Lifetime Value (LTV) to Customer Acquisition Cost (CAC) ratio is between 3x and 5x+.
-- Business Performance Review Cycle: Review individual business performance strictly every 2 years.
-- Portfolio Performance Benchmark: Evaluate portfolio performance on a rolling 3 to 5-year timeframe against the Nifty 500 index.
-- Annual Portfolio Churn Constraint: Maintain a low portfolio annual churn rate of 10-15% to sustain a long-term holding period.
-- Track Record Scepticism Rule: Avoid extrapolating past financial track records blindly; cross-verify whether the company's competitive moat is weakening due to new entrants, regulatory changes, or temporary tailwinds.
+- 4D Growth Framework: Evaluates Growth Rate (% relative to peers), Growth Predictability (recurring/subscription revenues), Growth Durability (large TAM, long runway), and Growth Quality (ROCE > WACC, OCF conversion, organic growth).
+- Portfolio Risk & Allocation: Initial allocation capped at 3% max weight per new stock at cost; maintain 0% cash in portfolio while saving fresh income into fixed deposits to isolate living expenses from stock fluctuations.
+- No Rebalancing Strategy: Allow portfolio winners to run uninterrupted, turning a broad multi-stock entry structure into a concentrated winner-led portfolio over time.
+- Exclusion Filters: Strictly avoid SME stocks and new IPOs without a proven operational track record; avoid special situations if behavioral finance edge is lacking.
+- Scalability & Unit Economics Filter: Seek businesses where profit growth outpaces revenue growth (PAT > Revenue growth) without requiring proportional growth in fixed assets, working capital, or headcount. Target LTV/CAC ratio of 3x to 5x+.
+- Capital Efficiency vs Re-investment Rate Matrix: Best multibagger candidates possess both high ROCE and high reinvestment rates (Buffett's incremental returns on capital).
+- Auto Ancillary Margin Moat: Prefer aesthetic/component auto suppliers (low cost to OEM, high pricing power) yielding >2x margins over heavy capital/CWIP intensive auto component manufacturers.
+- Exit & Review Triggers: Evaluate core business performance on a 2-year horizon; exit/sell when core competitive advantage weakens or operational metrics fail expectations, ignoring valuation as the primary criteria.
 
 ## Niyam
-- [new/yes] Maintain zero cash allocation in equity portfolio and deploy 100% of savings from active income solely into Fixed Deposits | entry: Allocate 100% capital into equity stocks with zero cash reserves | exit: Do not time markets or take cash calls | stop: number nahi diya
-- [new/yes] Cap initial position sizing for any newly added stock at a maximum of 3% of total portfolio cost | entry: Initiate new stock position at or below 3% of total cost | exit: number nahi diya | stop: number nahi diya
-- [new/partly] Evaluate business scalability using the 10x Revenue Test where revenue growth must not require a proportional 10x increase in fixed assets, physical workspace, and headcount | entry: Screen for asset-light, high operating leverage business models before investing | exit: number nahi diya | stop: number nahi diya
-- [new/yes] Perform structured business reviews every 2 years and evaluate rolling portfolio returns against Nifty 500 every 3 to 5 years | entry: number nahi diya | exit: Exit stock if business performance underperforms expectations or competitive advantage weakens | stop: number nahi diya
+- [new/partly] 4D Growth Stock Selection Framework: Screen stocks evaluating Growth Rate (peer relative %), Predictability (recurring/subscription revenue), Durability (large TAM/runway), and Quality (ROCE > WACC, strong OCF conversion, organic growth without heavy discounting). | entry: Buy stocks satisfying all 4 dimensions of growth with proven operational track record. | exit: Exit when core growth durability or competitive advantage/moat weakens. | stop: number nahi diya
+- [new/yes] 0% Cash & Max 3% Position Sizing Rule: Limit new position allocation to maximum 3% portfolio weight at cost; stay 100% invested with zero cash call, directing all new income savings to FDs. | entry: Enter new position with max 3% allocation weight at cost. | exit: Do not sell solely for rebalancing; let winners grow naturally in percentage weight. | stop: number nahi diya
+- [new/partly] Financial Scalability Filter: Filter for scalable business models where PAT growth significantly exceeds Revenue growth, operating leverage is present, and LTV/CAC ratio ranges between 3x and 5x+. | entry: Buy after confirming product-market fit, proven unit economics, and scalable operating leverage. | exit: Exit or avoid when scaling requires linear proportional increases in PPE, working capital, and headcount. | stop: number nahi diya
+- [new/yes] SME and Track-Record Exclusion Filter: Exclude all SME stocks and fresh IPO listings lacking proven multi-year operating track records. | entry: Only invest in mainboard stocks with established past operating track record. | exit: number nahi diya | stop: number nahi diya
+- [new/partly] High ROCE & High Reinvestment Compounding Filter: Prioritize businesses combining high ROCE (>WACC) with high reinvestment rates into expanding addressable markets for long-term compounding. | entry: Buy when high ROCE business retains earnings and reinvests at high incremental returns. | exit: Exit if ROCE deteriorates or reinvestment opportunities dry up. | stop: number nahi diya
+- [new/no] 2-Year Business Review and Competitive Advantage Exit Rule: Review fundamental thesis every 2 years and exit positions immediately if the core competitive advantage/moat weakens or business underperforms expectations. | entry: number nahi diya | exit: Exit immediately upon identification of moat weakening or 2-year underperformance vs expectation. | stop: number nahi diya
