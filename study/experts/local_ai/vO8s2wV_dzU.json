@@ -1,0 +1,37 @@
+{
+ "video_id": "vO8s2wV_dzU",
+ "url": "https://www.youtube.com/watch?v=vO8s2wV_dzU",
+ "title": "NIFTY & BANK NIFTY Analysis for Tomorrow | Stock Market Outlook | 10 December 2026, Thursday",
+ "channel": "Zerodha",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-10 06:46",
+ "result": {
+  "title": "NIFTY & BANK NIFTY Analysis for Tomorrow | Stock Market Outlook | 10 December 2026, Thursday",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "FOMC related clues are discussed, including gold and silver charts, TLT, and EDV performance."
+  ],
+  "rules": [
+   {
+    "rule": "Nifty is in a grind zone between 26100 and 25600, with a close above 26100 indicating bullishness. If 26150 closes below, the trend line is broken, and a bearish phase may begin. Stop number nahi diya, target 26350.",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "intraday",
+    "entry": "close above 26100",
+    "exit": "close below 26150",
+    "stop": "number nahi diya",
+    "conditions": "candle close",
+    "testable": "partly",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "Nifty",
+    "verified": ""
+   }
+  ]
+ }
+}
