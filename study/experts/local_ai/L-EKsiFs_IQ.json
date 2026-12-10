@@ -1,0 +1,36 @@
+{
+ "video_id": "L-EKsiFs_IQ",
+ "url": "https://www.youtube.com/watch?v=L-EKsiFs_IQ",
+ "title": "1 Rs Option went to 100 Rs, 1 lakh turned to 1 Cr, how to catch such moves (Option buying series)",
+ "channel": "Pivot Call",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-10 05:31",
+ "result": {
+  "title": "1 Rs Option went to 100 Rs, 1 lakh turned to 1 Cr, how to catch such moves (Option buying series)",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Nifty trading at 22000, 22100 call option trading at 25-26, breakout from 20 MA, option price went up to 300-320 within few minutes",
+   "Strategy only applicable on expiry days, late afternoon (after 2:00 PM), ATM or OTM options, option premium trading at single digit (less than 10 Rupees)"
+  ],
+  "rules": [
+   {
+    "rule": "Nifty trading at 22000, 22100 call option trading at 25-26, breakout from 20 MA, option price went up to 300-320 within few minutes",
+    "type": "positional",
+    "market": "Nifty options",
+    "timeframe": "expiry day, late afternoon",
+    "entry": "22100 call option trading at 25-26, breakout from 20 MA",
+    "exit": "N/A",
+    "stop": "N/A",
+    "target": "300-320",
+    "conditions": "Nifty trading at 22000, 22100 call option trading at 25-26, breakout from 20 MA",
+    "testable": "yes",
+    "data_needed": "Nifty OHLC, option chain",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high"
+   }
+  ]
+ }
+}
