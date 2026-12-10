@@ -12,8 +12,8 @@ GROQ_MODELS = ['openai/gpt-oss-120b', 'openai/gpt-oss-20b', 'qwen/qwen3-32b', 'm
 MISTRAL_MODELS = ['mistral-small-latest', 'mistral-medium-latest', 'mistral-large-latest']  # 10 Dec: small pehle (large 403, medium 402)
 # Cerebras: payment method maangta (3 Dec + 10 Dec) -> key nahi; code bina key ke kuch nahi karta
 CEREBRAS_MODELS = ['gpt-oss-120b', 'llama-3.3-70b', 'qwen-3-32b', 'llama3.1-8b']  # 10 Dec: free tier (secret CEREBRAS_KEY)
-NVIDIA_MODELS = ['meta/llama-3.3-70b-instruct', 'openai/gpt-oss-120b', 'qwen/qwen3-next-80b-a3b-instruct']  # 10 Dec: build.nvidia.com free (secret NVIDIA_KEY)
-OLLAMA_MODELS = ['gpt-oss:120b', 'deepseek-v4-pro', 'qwen3-coder:480b', 'gpt-oss:20b']  # 10 Dec: Ollama Cloud free (secret OLLAMA -> env OLLAMA_API_KEY)
+NVIDIA_MODELS = ['z-ai/glm-5.3-flash', 'nvidia/nemotron-3.5-super-vl-120b-a12b', 'minimaxai/minimax-m3.1-flash', 'nvidia/nemotron-3.5-lightning-30b-a3b']  # 10 Dec: build.nvidia.com free (secret NVIDIA_KEY)
+OLLAMA_MODELS = ['glm-5.3-flash', 'deepseek-v4.1-flash', 'minimax-m3.1-flash', 'gpt-oss:20b']  # 10 Dec: Ollama Cloud free (secret OLLAMA -> env OLLAMA_API_KEY)
 GHM_MODELS = ['openai/gpt-4.1-mini', 'meta/Llama-3.3-70B-Instruct', 'openai/gpt-4.1-nano']  # 10 Dec: GitHub Models free (GITHUB_TOKEN + permissions models: read)   # free 'Experiment' plan (3 Dec 2026) = backup
 _dead = set()   # providers out of quota in this run
 _dead_models = set()   # 9 Dec: (provider, model) jinka quota is run me khatam - baaki models chalte rahen
