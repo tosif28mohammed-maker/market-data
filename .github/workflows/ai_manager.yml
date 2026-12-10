@@ -16,6 +16,7 @@ on:
       what: { description: 'reader / news / world / scoreboard / datahunt / all', default: 'all' }
 permissions:
   contents: write
+  models: read   # 10 Dec 2026 (Tosif): GitHub Models free backup via GITHUB_TOKEN
 concurrency: { group: ai_manager, cancel-in-progress: false }
 jobs:
   run:
@@ -25,6 +26,7 @@ jobs:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
       MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       WHAT: ${{ github.event.inputs.what || '' }}
       CRON: ${{ github.event.schedule || '' }}
       EVENT: ${{ github.event_name }}

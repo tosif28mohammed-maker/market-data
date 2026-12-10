@@ -9,7 +9,8 @@ GEMINI_MODELS = ['gemini-3.6-flash', 'gemini-3.8-flash', 'gemini-3.7-flash', 'ge
                  # 9 Dec: free quota har model ka alag -> flash khatam ho to lite/gemma (keytest me OK) par chalte raho
                  'gemini-3.5-flash-lite', 'gemini-3.1-flash-lite', 'gemini-flash-lite-latest', 'gemini-2.5-flash-lite', 'gemma-4-31b-it', 'gemma-4-26b-a4b-it']
 GROQ_MODELS = ['openai/gpt-oss-120b', 'openai/gpt-oss-20b', 'qwen/qwen3-32b', 'meta-llama/llama-4-scout-17b-16e-instruct', 'llama-3.1-8b-instant']  # 9 Dec: alag-alag model = alag free quota   # 3 Dec: llama-3.3-70b HTTP 404 (hata)
-MISTRAL_MODELS = ['mistral-large-latest', 'mistral-medium-latest', 'mistral-small-latest']   # free 'Experiment' plan (3 Dec 2026) = backup
+MISTRAL_MODELS = ['mistral-small-latest', 'mistral-medium-latest', 'mistral-large-latest']  # 10 Dec: small pehle (large 403, medium 402)
+GHM_MODELS = ['openai/gpt-4.1-mini', 'meta/Llama-3.3-70B-Instruct', 'openai/gpt-4.1-nano']  # 10 Dec: GitHub Models free (GITHUB_TOKEN + permissions models: read)   # free 'Experiment' plan (3 Dec 2026) = backup
 _dead = set()   # providers out of quota in this run
 _dead_models = set()   # 9 Dec: (provider, model) jinka quota is run me khatam - baaki models chalte rahen
 
@@ -90,10 +91,25 @@ def groq(prompt, json_out=False, models=None, timeout=120, max_tokens=4000):
                   {'Authorization': f'Bearer {key}', 'User-Agent': 'market-data-bot'}, timeout)
         return r['choices'][0]['message']['content']
     t, m = _call('groq', models or GROQ_MODELS, fn)
+    if t is None and os.environ.get('GITHUB_TOKEN'):
+        print('  groq fail -> GitHub Models backup', flush=True)
+        t, m = github_models(prompt, json_out=json_out, max_tokens=max_tokens)
     if t is None and os.environ.get('MISTRAL_API_KEY'):
         print('  groq fail -> mistral backup', flush=True)
         return mistral(prompt, json_out=json_out, max_tokens=max_tokens)
     return t, m
+
+def github_models(prompt, json_out=False, models=None, timeout=180, max_tokens=4000):
+    """Free backup: GitHub Models (Actions GITHUB_TOKEN, workflow permission models: read). Text only."""
+    key = os.environ.get('GITHUB_TOKEN', '')
+    if not key: return None, 'no GITHUB_TOKEN'
+    def fn(m):
+        body = {'model': m, 'messages': [{'role': 'user', 'content': prompt}], 'temperature': 0.1, 'max_tokens': max_tokens}
+        if json_out: body['response_format'] = {'type': 'json_object'}
+        r = _post('https://models.github.ai/inference/chat/completions', body,
+                  {'Authorization': f'Bearer {key}', 'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json'}, timeout)
+        return r['choices'][0]['message']['content']
+    return _call('ghmodels', models or GHM_MODELS, fn)
 
 def mistral(prompt, json_out=False, models=None, timeout=180, max_tokens=4000):
     """Free backup (Mistral La Plateforme, Experiment plan). Text only - no video."""
