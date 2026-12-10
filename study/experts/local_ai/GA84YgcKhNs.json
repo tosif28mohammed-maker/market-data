@@ -1,0 +1,35 @@
+{
+ "video_id": "GA84YgcKhNs",
+ "url": "https://www.youtube.com/watch?v=GA84YgcKhNs",
+ "title": "FII Data Analysis | FII sector wise data | Fortnightly Sector-wise FPI Investment Data Analysis",
+ "channel": "Stocks Rin",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-10 10:05",
+ "result": {
+  "title": "FII Data Analysis | FII sector wise data | Fortnightly Sector-wise FPI Investment Data Analysis",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Website provides FII investment data sector-wise for the last 15 days, useful for identifying sectors with strong performance and potential trades.",
+   "Data is available for specific sectors where FII has invested or withdrawn money in the last 15 days."
+  ],
+  "rules": [
+   {
+    "rule": "If FII has invested in a particular sector in the last 15 days, consider trading that sector, entry number nahi diya, exit number nahi diya, stop number nahi diya, conditions: FII investment data, timeframe: 15 days, testable: no",
+    "type": "positional",
+    "market": "specific sectors",
+    "timeframe": "15 days",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "FII investment data",
+    "testable": "no",
+    "data_needed": "FII investment data for the last 15 days",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "low"
+   }
+  ]
+ }
+}
