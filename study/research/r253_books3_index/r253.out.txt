@@ -1,0 +1,42 @@
+=== PSY-02 rolling 24m (500d) Nifty high/low
+share of 24m windows with high/low>=1.3: 83%, >=1.5: 42%
+range timing 2009-26 CAGR 2.4% (entries 3) vs buy&hold 12.7% ; maxDD timing -27% vs B&H -38%
+
+=== PSY-03 Sensex >=25% below peak & >=6m since peak -> forward (first day each episode)
+              6m   12m   24m
+date                        
+1998-02-03 -11.5  -1.2  73.9
+1999-04-15  50.6  61.7  -3.1
+2000-08-11   4.1 -21.6 -27.9
+2008-07-08 -30.2  14.1  34.8
+2009-08-06   3.4  16.5  10.4
+2011-11-25   3.3  23.3  35.9
+all days: {'6m': np.float64(6.9), '12m': np.float64(14.5), '24m': np.float64(31.3)}
+
+=== PSY-04 Sensex 20% swings: bear loss as % of prior bull gain
+bull 1998-01-28->1998-04-21 +33%, bear to 1998-10-20 -35% = gave back 142% of the rise
+bull 1998-10-20->2000-02-11 +115%, bear to 2000-05-22 -34% = gave back 64% of the rise
+bull 2000-05-22->2000-07-12 +27%, bear to 2000-10-18 -28% = gave back 131% of the rise
+bull 2000-10-18->2001-02-15 +23%, bear to 2001-09-21 -41% = gave back 218% of the rise
+bull 2001-09-21->2002-02-26 +43%, bear to 2002-10-28 -24% = gave back 79% of the rise
+bull 2002-10-28->2004-01-14 +119%, bear to 2004-05-17 -27% = gave back 50% of the rise
+bull 2004-05-17->2006-05-10 +180%, bear to 2006-06-14 -29% = gave back 45% of the rise
+bull 2006-06-14->2008-01-08 +134%, bear to 2008-07-16 -40% = gave back 69% of the rise
+bull 2008-07-16->2008-08-11 +23%, bear to 2008-10-27 -45% = gave back 239% of the rise
+bull 2008-10-27->2008-11-04 +25%, bear to 2008-11-20 -21% = gave back 103% of the rise
+bull 2008-11-20->2009-01-06 +22%, bear to 2009-03-09 -21% = gave back 115% of the rise
+bull 2009-03-09->2010-11-09 +157%, bear to 2011-12-20 -28% = gave back 45% of the rise
+bull 2011-12-20->2015-01-29 +96%, bear to 2016-02-11 -23% = gave back 46% of the rise
+bull 2016-02-11->2020-01-14 +83%, bear to 2020-03-23 -38% = gave back 84% of the rise
+
+=== PSY-01 junk leadership
+junk beats leaders by >=3pp in 20d (Nifty>200DMA): n49 Nifty 60d +2.72 (up 73%) 120d +4.87 | uptrend base 60d +2.35 120d +4.82
+junk beats leaders by >=5pp in 20d (Nifty>200DMA): n26 Nifty 60d +5.36 (up 85%) 120d +7.20 | uptrend base 60d +2.35 120d +4.82
+
+=== TSE-05 Nifty futures premium over carry
+premium top10%     n 444 Nifty 10d -0.20 20d +0.00 (up 48%)
+premium bottom10%  n 444 Nifty 10d +0.11 20d +0.78 (up 64%)
+all                n4437 Nifty 10d +0.36 20d +0.71 (up 59%)
+
+=== TSE-08 Nifty morning vs afternoon (1-min 2015-26)
+morning 9:15-13:00 mean -0.063% sd 0.632 up 44% | afternoon 13:00-close mean -0.006% sd 0.479 up 52%
