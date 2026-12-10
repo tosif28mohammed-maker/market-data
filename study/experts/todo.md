@@ -228,7 +228,7 @@ Updated: 2026-12-10 (9/10 Dec raat Wednesday deep study r196-r239)
 ## 28 Nov 18:11 run
 - [x] P12 agla test: 12-1 momentum top-500 + 52wH + low-vol + crash filter -> r089 (analysis mein; survivorship bias)
 - [~] G-SURV: F&O हिस्सा हुआ (r150, nse_hist fo/ futures भाव 2010-26: MOM12-1 +4.6pp/साल survivorship-free). [ ] non-F&O mid/small के लिए delisted सहित भाव source अभी नहीं (NSE scraping नियम)
-- [ ] SEBI RSS + BusinessLine RSS lagataar fail (cloud IP?) — alternate URL / Google News site: query se badalna
+- [x] (10 Dec) cloud transcripts band kiye, office PC hi source. [ ] SEBI RSS + BusinessLine RSS lagataar fail (cloud IP?) — alternate URL / Google News site: query se badalna
 
 - [x] r093 आगे: Brent sector split -> r096 बेकार; refiner हिस्सा analysis में
 - [ ] r096 refiner: crack spread (Singapore GRM) data source -> data_gaps; non-overlap दोहराना

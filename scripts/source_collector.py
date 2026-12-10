@@ -11,7 +11,7 @@ E = os.path.join(ROOT, 'study', 'experts'); TR = os.path.join(E, 'transcripts');
 SRC, Q, SEEN, STATS = (os.path.join(E, f) for f in ('sources.csv', 'queue.csv', 'seen.txt', 'source_stats.csv'))
 UA = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) market-data source collector'}
 QCOLS = ['added_utc', 'source', 'type', 'item_id', 'title', 'link', 'published', 'score', 'status', 'transcript_file', 'summary']
-MAX_TR = int(os.environ.get('MAX_TRANSCRIPTS', '25'))
+MAX_TR = int(os.environ.get('MAX_TRANSCRIPTS', '0'))  # 10 Dec 2026 Tosif: cloud transcripts band (YouTube RequestBlocked); office-PC robot hi transcripts laata hai. Video list (RSS) jaari.
 
 KEEP = r'(\d+%|\d+ ?(?:dma|ema|sma|rsi|day|din|मिनट|minute|candle)|setup|strategy|stop ?loss|target|entry|exit|breakout|backtest|rule|nifty|bank ?nifty|sensex|' \
        r'rbi|sebi|circular|repo|rate|inflation|cpi|gdp|tariff|export|import|policy|budget|tax|gst|fii|dii|delivery|volume|oi|option|expiry|' \
