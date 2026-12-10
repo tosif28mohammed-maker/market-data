@@ -529,3 +529,6 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
   - **काम का (जानकारी):** 3x leveraged ETF लंबा रखना = −97% DD (r233); 5y में equity>bonds 86% (r233); तेज़ विजेताओं में भी median −73% गिरावट और 3.2 साल सपाट (r240).
   - **बेकार:** UT Bot, sweep reversals, 20SMA cross, weekday filter (OOS में नहीं टिकता), ETF step-averaging (lump आगे), RBI/Fed hike-cycle sector rotation (सब उल्टे/0), crash-cycle timing, RBI 50bp short.
 - test_queue safai (10 Dec 00:25): 487 waiting → blocked (fundamentals 285, options/OI 156, stock intraday 23, news 10, FII 8, crypto 5) — data aane par 'blocked' se wapas uthana. Ab waiting 414.
+
+## 10 Dec 2026 (Thursday सुबह — Wednesday-night deep study का बचा हिस्सा, 08:55 Kuwait से)
+- Test r242 (test_queue 4): penny <₹10 मत लो (u500 survivors में penny 250d +27.6pp आगे — dead penny data में नहीं, saboot नहीं), CPI>7% पर risk घटाओ (उल्टा: CPI>7 के बाद Sensex 12m +18.2 बनाम +15.0) → **बेकार**; 4% nikasi (+हर साल CPI) 100% Sensex पर 15y 153/153 और 20y 93/93 बची, Sensex real CAGR 20y median 6.1% (min 2.7) → **काम का (जानकारी)**.
