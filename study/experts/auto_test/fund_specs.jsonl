@@ -317,3 +317,41 @@
 {"rule_id": "AI-8DF002", "spec": null, "partial": "Promoter holding is not in the variable list.", "model": "gemini-3.5-flash-lite"}
 {"rule_id": "AI-7B59E8", "spec": {"entry": "(loss == 0)", "side": "long", "hold_months": 12}, "partial": "EPS > 0 tested using loss == 0 (net income >= 0).", "model": "gemini-3.5-flash-lite"}
 {"rule_id": "AI-DDF465", "spec": null, "partial": "Public holding is not in the variable list.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "AI-6C8E65", "spec": null, "partial": "requires Gazette notification and buyer/ramp-up data not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-80DD7B", "spec": null, "partial": "requires decaying penalty structure data not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-A820D9", "spec": null, "partial": "requires plant utilization and regional ban data not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-533CFC", "spec": {"entry": "(pe < 15)", "side": "long", "hold_months": 12}, "partial": "requires C&D waste plant exposure data not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-765CFB", "spec": null, "partial": "requires recycling capacity and regional enforcement data not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-AF3896", "spec": {"entry": "(rev_g > 15) & (np_g > 20) & (opm_chg > 0) & (rev_cagr > 12) & (np_cagr > 15) & (pe < 100)", "side": "long", "hold_months": 12}, "partial": "quarterly metrics approximated with annual equivalents", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-21E6D5", "spec": {"entry": "(opm >= 12) & ((opm >= 18) | (opm_chg > 0))", "side": "long", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-E2732C", "spec": null, "partial": "requires cumulative OCF and market cap to sales ratio data not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-5E9737", "spec": null, "partial": "requires analyst coverage and ownership data not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-2407F8", "spec": null, "partial": "requires sector-level company count and growth distribution data not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-DB9357", "spec": null, "partial": "requires fixed asset turnover ratio, not available in provided variables", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-FA5AC1", "spec": null, "partial": "requires licensed brand revenue share, not available in provided variables", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-29843C", "spec": null, "partial": "requires capacity utilization by region, not available in provided variables", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-C9FBAA", "spec": null, "partial": "requires qualitative assessment of management and balance‑sheet strength beyond available numeric variables", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-D477C9", "spec": {"entry": "(rev_cagr >= 15) & (np_cagr >= 15) & (roe >= 15) & (de < 0.5) & (mcap >= 50000)", "side": "long", "hold_months": 12}, "partial": "using 3‑year CAGR as proxy for the requested 5‑year growth metrics", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-9A41ED", "spec": null, "partial": "requires Gross NPA and Capital Adequacy Ratio, not available in provided variables", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-01C2FD", "spec": null, "partial": "requires aggregate sector sales growth, not available in provided variables", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-A34943", "spec": null, "partial": "requires raw‑material‑to‑sales ratio, not available in provided variables", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-CB7FB3", "spec": null, "partial": "requires Interest Coverage Ratio, not available in provided variables", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-3773CD", "spec": null, "partial": "qualitative momentum criteria without numeric thresholds, not testable with given variables", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-F42FCF", "spec": {"entry": "(rev_g > 0) & (opm_chg > 0)", "side": "long", "hold_months": 12}, "partial": "loan/deposit growth and policy‑rate data not available; using revenue growth and operating‑margin change as proxy", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-7F1D3D", "spec": null, "partial": "sector classification and CapEx intensity not present in the variable list", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-1C379D", "spec": {"entry": "(pb < 1.5) & (mcap_rank > 100)", "side": "long", "hold_months": 12}, "partial": "credit‑growth rate, NPA levels and relative large‑cap recovery cannot be measured; using low P/B and mid/small‑cap market‑cap rank as proxy", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-2355A7", "spec": null, "partial": "requires sector‑peer performance comparison which is not in the dataset", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-CCD535", "spec": null, "partial": "insider/promoter transaction data and market‑trend indicator are missing", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-1571CB", "spec": null, "partial": "customer concentration, repeat‑customer revenue share and approval‑timeline variables are not provided", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-8D6F3F", "spec": null, "partial": "distribution vs manufacturing phase margins and domestic‑share metrics are unavailable", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-286563", "spec": {"entry": "(rec_g > 2 * rev_g) & (ocf_np < 0.35)", "side": "avoid", "hold_months": 12}, "partial": "OCF‑to‑EBITDA ratio approximated with OCF‑to‑Net‑Profit; exact EBITDA data missing", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-2302D8", "spec": {"entry": "(opm >= 30) & (opm <= 32)", "side": "long", "hold_months": 12}, "partial": "cannot filter out one‑off inventory gains; using operating margin as proxy for run‑rate EBITDA margin", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-E9E85D", "spec": null, "partial": "IPO offer‑for‑sale proportion and post‑issue capex coverage data are not in the variable set", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-3CE5DF", "spec": null, "partial": "requires monthly EV retail sales share of total vehicle sales and consecutive record‑breaking volume data, which are not among the provided fundamentals", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-699655", "spec": null, "partial": "needs domestic capacity utilization and YoY crude steel production growth, not available in the variable list", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-0A444E", "spec": null, "partial": "requires MSME credit growth versus overall bank credit growth data, which is not provided", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-002C46", "spec": null, "partial": "depends on raw‑material cost pressure, price‑hike timing and margin recovery specifics not captured by the listed fundamentals", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-E7F179", "spec": null, "partial": "needs QIP floor/issue price premium and funding size information, absent from the available variables", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-BA271D", "spec": null, "partial": "involves promoter‑related share‑swap and preferential issue details not represented in the fundamental dataset", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-02DC7E", "spec": {"entry": "(mcap>1000)&(roce>15)&(roe>15)&(de<0.5)&(rev_cagr>15)&(np_cagr>15)&(fcf>0)&(cr>1)", "side": "long", "hold_months": 12}, "partial": "missing 3‑yr average ROCE, 5‑yr average OPM, DII holding %, public holding %, and explicit EPS>0 check; those criteria cannot be evaluated with the given data", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-36B62A", "spec": null, "partial": "the lease‑back subsidiary share creation mechanism cannot be expressed with the provided financial metrics", "model": "openai/gpt-oss-120b"}
