@@ -1,0 +1,37 @@
+{
+ "video_id": "Ede_9y6H-So",
+ "url": "https://www.youtube.com/watch?v=Ede_9y6H-So",
+ "title": "Stop Chasing Breakouts - Use This Low Risk High Reward Swing Trading Strategy Instead",
+ "channel": "Breakout with Motilal Oswal",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-10 08:55",
+ "result": {
+  "title": "Stop Chasing Breakouts - Use This Low Risk High Reward Swing Trading Strategy Instead",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "20-day Moving Average (MA) is used as a support level, and if the stock crosses above it, a position can be initiated with a 5% stop loss.",
+   "If the stock bounces off the 20-day MA, a cheat entry can be taken with a 5% stop loss."
+  ],
+  "rules": [
+   {
+    "rule": "If the stock crosses above the 20-day MA, initiate a position with a 5% stop loss.",
+    "type": "positional",
+    "market": "any stock",
+    "timeframe": "swing",
+    "entry": "stock crosses above 20-day MA",
+    "exit": "N/A",
+    "stop": "5%",
+    "conditions": "20-day MA, volume, fundamentals",
+    "testable": "partly",
+    "data_needed": "daily OHLC, volume profile",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "risk-reward ratio",
+    "notes": "The risk-reward ratio is 1:2, with a maximum risk of 5% and a maximum gain of 10%."
+   }
+  ]
+ }
+}
