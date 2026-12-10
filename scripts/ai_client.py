@@ -113,6 +113,8 @@ def github_models(prompt, json_out=False, models=None, timeout=180, max_tokens=4
 
 def mistral(prompt, json_out=False, models=None, timeout=180, max_tokens=4000):
     """Free backup (Mistral La Plateforme, Experiment plan). Text only - no video."""
+    if os.environ.get('MISTRAL_ON') != '1':   # 10 Dec 2026 Tosif: Mistral band (3 Dec se har baar 403/402); wapas chalu = env MISTRAL_ON=1
+        return None, 'mistral off'
     key = os.environ.get('MISTRAL_API_KEY', '')
     if not key: return None, 'no MISTRAL_API_KEY'
     def fn(m):
