@@ -1,0 +1,50 @@
+P/E rows 3638 2012-02-21 2026-12-09 gaps: daily-ness 0.99
+
+=== MS-01/03 P/E band -> Nifty next-250d (our data, overlapping)
+            n  mean  loss_pct  years
+band                                
+(0, 18]   265  26.2       1.1      4
+(18, 20]  363  18.7       1.7      8
+(20, 22]  794  13.6      17.3      9
+(22, 24]  849   7.5      27.6      9
+(24, 26]  293  12.1       5.8     10
+(26, 40]  773  10.5      25.2      5
+pre-Apr2021 (standalone EPS) pe median 23.1 range 15.2 42.0
+Apr2021+ (consolidated) pe median 22.3 range 18.9 33.6
+
+=== MS-04/05/06 Nifty 2007-26 baselines
+up days 53.0% ; sum+/sum|-| 1.11 ; 1y fwd positive 77% median 10.1%
+  3y CAGR min -5.2 median 11.5 (<0 in 2%)
+  5y CAGR min -2.7 median 11.9 (<0 in 1%)
+  7y CAGR min +3.3 median 11.5 (<0 in 0%)
+  10y CAGR min +3.9 median 11.7 (<0 in 0%)
+
+=== EF-01/02 monthly autocorrelation (u500 EW by monthly turnover rank; liquid only)
+large(top100)      n286 SE 0.059 | lag1 +0.103 lag2 -0.023 lag3 +0.021 lag11 -0.141 lag12 -0.118 lag13 +0.015 lag14 -0.060
+      2003-2014: lag1 +0.135 (SE 0.084) lag12 -0.085
+      2015-2026: lag1 +0.010 (SE 0.084) lag12 -0.202
+mid(101-300)       n286 SE 0.059 | lag1 +0.163 lag2 -0.042 lag3 +0.046 lag11 -0.103 lag12 -0.037 lag13 +0.045 lag14 -0.122
+      2003-2014: lag1 +0.226 (SE 0.084) lag12 +0.015
+      2015-2026: lag1 -0.018 (SE 0.084) lag12 -0.164
+small(301+ liquid) n160 SE 0.079 | lag1 +0.044 lag2 -0.001 lag3 -0.022 lag11 +0.049 lag12 -0.095 lag13 +0.129 lag14 -0.106
+      2003-2014: lag1 +0.350 (SE 0.243) lag12 -0.392
+      2015-2026: lag1 +0.003 (SE 0.084) lag12 -0.096
+Nifty              n230 SE 0.066 | lag1 -0.012 lag2 -0.043 lag3 +0.022 lag11 -0.182 lag12 -0.128 lag13 +0.024 lag14 -0.115
+      2003-2014: lag1 +0.022 (SE 0.107) lag12 -0.071
+      2015-2026: lag1 -0.056 (SE 0.084) lag12 -0.198
+rule: hold small-minus-large next month if small beat large last month: avg +0.25%/m t +0.88
+small up last month -> small-large next +0.91%/m vs small down last +0.04
+
+=== EF2-01/02 daily sign continuation
+Nifty     2010-04..2019-03: same-sign 53.0% vs expected 50.1% | lag1 ACF +0.070 | follow-yesterday +13.4%/yr gross, net +6.3%/yr
+Nifty     2019-04..2026-12: same-sign 54.0% vs expected 50.3% | lag1 ACF -0.057 | follow-yesterday +10.1%/yr gross, net +3.2%/yr
+Nifty     2007..2026: same-sign 53.1% vs expected 50.2% | lag1 ACF +0.036 | follow-yesterday +13.5%/yr gross, net +6.5%/yr
+BankNifty 2010-04..2019-03: same-sign 53.0% vs expected 50.2% | lag1 ACF +0.088 | follow-yesterday +25.9%/yr gross, net +18.8%/yr
+BankNifty 2019-04..2026-12: same-sign 51.7% vs expected 50.2% | lag1 ACF +0.009 | follow-yesterday +14.4%/yr gross, net +7.2%/yr
+BankNifty 2007..2026: same-sign 52.6% vs expected 50.1% | lag1 ACF +0.088 | follow-yesterday +27.5%/yr gross, net +20.4%/yr
+
+=== SP-02 falsification: next-day direction accuracy of simple rules on 70 big stocks (top turnover 2021), 2010-21
+yesterday sign       accuracy 49.6%
+opposite yesterday   accuracy 49.9%
+5d momentum          accuracy 49.4%
+always up            accuracy 50.6%

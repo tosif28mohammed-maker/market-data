@@ -419,3 +419,4 @@ Updated: 2026-12-10 (9/10 Dec raat Wednesday deep study r196-r239)
 - [ ] (10 Dec, r248) PREEX: G-RECORDDATE robot (BSE corporate actions: record/ex date + ghoshna tareekh) -> asli ghoshna-din se dobara test + paper forward line (Tosif A12)
 - [ ] (10 Dec, r246) Gibson/Selden ke 22 baaki niyam test_queue me (GIB-01/02/08/09/10/12-macro, SEL-05/06/19 results dates, SEL-18 stock futures OI) — data aate hi
 - [ ] (10 Dec, r244) ZONE_BO/9:45 forward watch me 'pichhle 30 min noisy (top 20% range)' tag jodna (r244: aise breakout -7 pts)
+- [ ] (10 Dec, r249) Nifty P/E ab data/indices/index_valuation.csv me 2012-26 hai (S&P CNX Nifty/CNX Nifty/Nifty 50) -> PE wale ruke niyam AI-D1EDA5/AI-7292D2/AI-CB739F (G-sec bhi chahiye) test karo
