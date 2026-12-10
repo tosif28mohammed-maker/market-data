@@ -415,3 +415,7 @@ Updated: 2026-12-10 (9/10 Dec raat Wednesday deep study r196-r239)
 - [ ] (r229/r230/r228 forward) AI-FE0D44 अगला gold −1.5% दिन (rally के बाद) → Muthoot/Manappuram अगले दिन; AI-5AAE2A अगली बार S&P<200DMA+VIX>23 → gold 20d; GSR≥85 दौर silver/gold 126d
 - [ ] r235 मासिक: Nifty/BankNifty दिन की range % और सुबह→बाकी दिन continuation (r235.py) — ZONE_BO/15m ST paper से मिलाना (m5 data से जब Kaggle 1-min May 2026 के बाद नहीं)
 - [ ] (कम priority, r236b कमज़ोर) r236 forward: Nifty 9:45 candle breakout (AI-D8E7E0) — scripts/zone_bo_watch.py जैसा forward watch (m5 data पर) बनाना; ZONE_BO से overlap कितना
+
+- [ ] (10 Dec, r248) PREEX: G-RECORDDATE robot (BSE corporate actions: record/ex date + ghoshna tareekh) -> asli ghoshna-din se dobara test + paper forward line (Tosif A12)
+- [ ] (10 Dec, r246) Gibson/Selden ke 22 baaki niyam test_queue me (GIB-01/02/08/09/10/12-macro, SEL-05/06/19 results dates, SEL-18 stock futures OI) — data aate hi
+- [ ] (10 Dec, r244) ZONE_BO/9:45 forward watch me 'pichhle 30 min noisy (top 20% range)' tag jodna (r244: aise breakout -7 pts)
