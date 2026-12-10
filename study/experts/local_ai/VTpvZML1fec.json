@@ -1,0 +1,39 @@
+{
+ "video_id": "VTpvZML1fec",
+ "url": "https://www.youtube.com/watch?v=VTpvZML1fec",
+ "title": "This Swing Trading Strategy has 93% Win Rate",
+ "channel": "Mayank Trades",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-10 10:26",
+ "result": {
+  "title": "This Swing Trading Strategy has 93% Win Rate",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions that the RSI strategy works well in the 70-80 range, but does not provide specific numbers for entry and exit points.",
+   "The video suggests that the RSI strategy works better in the 4-hour timeframe, with a win rate of 92.86% and a profit of 5200 points."
+  ],
+  "rules": [
+   {
+    "rule": "RSI 70-80 range, entry when RSI crosses 70, exit when RSI crosses 80, no specific stop-loss or target mentioned",
+    "type": "positional",
+    "market": "Nifty 50",
+    "timeframe": "4-hour",
+    "entry": "RSI 70 close",
+    "exit": "RSI 80 close",
+    "stop": "number nahi diya",
+    "target": "N/A",
+    "conditions": "RSI 70-80 range",
+    "testable": "partly",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "swing",
+    "verified": ""
+   }
+  ]
+ }
+}
