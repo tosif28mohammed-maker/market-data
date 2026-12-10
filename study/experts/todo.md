@@ -420,5 +420,5 @@ Updated: 2026-12-10 (9/10 Dec raat Wednesday deep study r196-r239)
 - [ ] (10 Dec, r246) Gibson/Selden ke 22 baaki niyam test_queue me (GIB-01/02/08/09/10/12-macro, SEL-05/06/19 results dates, SEL-18 stock futures OI) — data aate hi
 - [ ] (10 Dec, r244) ZONE_BO/9:45 forward watch me 'pichhle 30 min noisy (top 20% range)' tag jodna (r244: aise breakout -7 pts)
 - [x] (10 Dec, r249) Nifty P/E 2012-26 data/indices/index_valuation.csv me hai; AI-D1EDA5/7292D2/CB739F pehle hi r067 me (2015-26) — 2012-14 jodkar dobara kam priority
-- [ ] (10 Dec) P30 dost-Claude prompt (record dates) Tosif ko dena jab maange; jawab aaye to PREEX r248 dobara (announcement-date entry)
+- [x] (10 Dec) P30 jawab aaya (data/events_friend/dividends_P30.csv, 61 rows; hamari ex-date pehchaan 57/57 sahi) -> r248c split. [ ] Robot: scripts/fetch_record_dates.py (BSE AnnSubCategoryGetData + BSE.actions) -> data/events/dividend_actions.csv 2015-26; phir PREEX entry = ghoshna ke agle din (khaas kar 13-Dec-2024 ke baad, 3-din notice)
 - [ ] (10 Dec, r253) TSE-05 futures premium: nse_hist fo 6 Nov ke baad ruka — data aane par forward dekhna
