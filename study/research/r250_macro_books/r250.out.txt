@@ -1,0 +1,27 @@
+=== GIB-01 lead/lag: corr(Sensex 12m return at t, IIP YoY at t+k)
+k-12:-0.18 k-6:+0.09 k-3:+0.25 k+0:+0.41 k+3:+0.44 k+6:+0.31 k+9:+0.28 k+12:+0.16 k+18:+0.06
+ (k>0 = Sensex leads IIP by k months)
+  window 2007-06..2008-12: Sensex peak 2007-12-31, IIP-YoY peak 2007-06-30
+  window 2010-06..2012-06: Sensex peak 2010-12-31, IIP-YoY peak 2010-03-31
+  window 2017-06..2020-03: Sensex peak 2019-12-31, IIP-YoY peak 2018-01-31
+
+=== GIB-09 IIP all-time high & YoY at 3y high -> Sensex next 12m
+signal months 11 -> 12m +23.7% (up 91%) vs all +14.2% ; years [2003, 2004, 2006, 2007, 2014, 2016]
+
+=== GIB-10 10y G-sec 3m change -> Nifty next 3/6m (monthly, 2012-26)
+yield fell >=0.25pp  n 34 Nifty next 3m +3.69 next 6m +7.49
+yield flat           n101 Nifty next 3m +2.84 next 6m +5.40
+yield rose >=0.25pp  n 37 Nifty next 3m +2.67 next 6m +6.42
+corr(d3, f6) -0.01
+
+=== GIB-18 / SEL-14 election results day T (Sensex)
+    result  3m before  T-20..T-1  T-1..T+20
+2004-05-13       -9.7       -7.4       -7.7
+2009-05-16       33.9        7.9       22.2
+2014-05-16       17.3        5.6        5.5
+2019-05-23        9.0        1.2        0.2
+2024-06-04        4.6        3.5        4.6
+all 3m windows mean +3.3% up 62%
+
+=== SEL-14 budget days (full budgets): Nifty T-20..T-1 vs T-1..T+20
+n19 pre-20d -0.81 (up 32%) post-20d -0.21 (up 37%) | all 20d +0.87
