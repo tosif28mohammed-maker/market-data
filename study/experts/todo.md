@@ -424,3 +424,4 @@ Updated: 2026-12-10 (9/10 Dec raat Wednesday deep study r196-r239)
 - [ ] (10 Dec, r253) TSE-05 futures premium: nse_hist fo 6 Nov ke baad ruka — data aane par forward dekhna
 - [ ] (10 Dec) DIV_RUNUP (PREEX) paper naye niyam (ex 2-7, yield>=1.5%) — 30 saude ya 31 Mar 2027 par live vs r248 backtest milao; corp_actions robot NSE source hai (NSE niyam: BSE se replacement ke saath)
 - [ ] (10 Dec) dost-Claude packets 12-04_07/12-04_14/12-05_01 ke 133 FC niyam test_queue me — pehle unke Top 10 (V27 gap-down after no-2-red streak, VWAP+EMA5/13+RSI, 10/20 EMA marubozu, cash deploy at -15/20% ATH); VWAP wale ke liye Nifty futures volume chahiye (index me volume nahi)
+- [ ] (10 Dec) friend_packet.yml me naye packet ke baad 'python scripts/friend_bundle.py 3' jodna (workflow edit) — tab tak Claude har run me chalaye
