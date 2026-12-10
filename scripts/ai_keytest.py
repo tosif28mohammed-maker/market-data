@@ -26,3 +26,4 @@ for nm, url, env in (('nvidia', 'https://integrate.api.nvidia.com/v1/models', 'N
         out.append(f"{nm} models list fail: {str(e)[:100]}")
 open('study/ai/keytest.txt', 'w').write('\n'.join(out) + '\n'); print('\n'.join(out))
 # run 1239
+# zai1 1405
