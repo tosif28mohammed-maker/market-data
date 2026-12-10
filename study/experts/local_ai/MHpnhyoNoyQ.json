@@ -1,0 +1,92 @@
+{
+ "video_id": "MHpnhyoNoyQ",
+ "url": "https://www.youtube.com/watch?v=MHpnhyoNoyQ",
+ "title": "Multibagger Stocks - Screener Masterclass | Simple Strategy by Umesh Tripathi",
+ "channel": "Stock 4 Retail : Stock Market Education by Umesh",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-10 13:51",
+ "result": {
+  "title": "Multibagger Stocks - Screener Masterclass | Simple Strategy by Umesh Tripathi",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "(udaharan) Gold/silver ratio 90 ke upar gaya to silver sasta maana",
+   "(udaharan) Copper ka bhaav 3 mahine me 15% chadha"
+  ],
+  "rules": [
+   {
+    "rule": "Gold/silver ratio 90 ke upar band ho to SILVERBEES kharido, ratio 70 aane par becho, stop number nahi diya",
+    "type": "positional",
+    "market": "silver ETF",
+    "timeframe": "weekly",
+    "entry": "ratio > 90 close",
+    "exit": "ratio 70",
+    "stop": "number nahi diya",
+    "conditions": "gold/silver ratio",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "numerical",
+    "group": "gold",
+    "verified": ""
+   },
+   {
+    "rule": "Nifty+sona 50/50 aur 10-mahine SMA, kam delivery par chadhaai = bacho, kamzor industry = bacho, value chain auto/power",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "short-term",
+    "entry": "Nifty+50/50 and 10-month SMA",
+    "exit": "kam delivery par chadhaai, kamzor industry",
+    "stop": "number nahi diya",
+    "conditions": "value chain auto/power",
+    "testable": "yes",
+    "data_needed": "Nifty index, delivery data, industry performance",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "technical",
+    "group": "value chain",
+    "verified": ""
+   },
+   {
+    "rule": "Piyas ka prakaash 1572 kum karna, 1124 kum karna, stop number nahi diya",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "short-term",
+    "entry": "Piyas ka prakaash 1572 kum karna, 1124 kum karna",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "Piyas ka prakaash",
+    "testable": "yes",
+    "data_needed": "Nifty index",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "technical",
+    "group": "piyas ka prakaash",
+    "verified": ""
+   },
+   {
+    "rule": "Marekt capitalization greater than 1000 crore, stop number nahi diya",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "long-term",
+    "entry": "Marekt capitalization greater than 1000 crore",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "Marekt capitalization",
+    "testable": "yes",
+    "data_needed": "Marekt capitalization data",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "fundamental",
+    "group": "market capitalization",
+    "verified": ""
+   }
+  ]
+ }
+}
