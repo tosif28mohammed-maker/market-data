@@ -1,0 +1,76 @@
+{
+ "video_id": "TZtSgswAssQ",
+ "url": "https://www.youtube.com/watch?v=TZtSgswAssQ",
+ "title": "Pre Market Report & Analysis 28 Aug: Expiry Day Outlook! Nifty Prediction, FII/DII,  & US Tariff ",
+ "channel": "Market Talks with Vikram ",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-10 08:29",
+ "result": {
+  "title": "Pre Market Report & Analysis 28 Aug: Expiry Day Outlook! Nifty Prediction, FII/DII, & US Tariff",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Nifty 50 and Bank Nifty's important support and resistance levels are discussed. 24635 is an important base. If broken, it could drop to 24535, and further to 24470. The first hard level is 24,900, followed by 24,970, and then 25,330.",
+   "If the market crosses 24,838 but closes below, shorting opportunities may arise. Targets for the downside are 24,770 and then 24,700. If the market falls below 24,690, lower levels may open up, starting with 24,630, then 24,535, and finally 24,470.",
+   "If the market crosses 54,720 but closes below, shorting opportunities may arise. Targets for the downside are 54,550 and then 54,000. If the market closes below 54,395, a bearish mode may turn on. The first stop is 54,270, followed by 53,900, and then 53,880.",
+   "If the market bounces back above 54,395, a bullish momentum may be activated. Targets are 54,900, then 55,100, and finally 55,260."
+  ],
+  "rules": [
+   {
+    "rule": "If Nifty crosses 24,838 but closes below, shorting opportunities may arise. Targets for the downside are 24,770 and then 24,700. If the market falls below 24,690, lower levels may open up, starting with 24,630, then 24,535, and finally 24,470.",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "intraday",
+    "entry": "Nifty crosses 24,838 but closes below",
+    "exit": "N/A",
+    "stop": "number nahi diya",
+    "conditions": "Nifty levels",
+    "testable": "partly",
+    "data_needed": "Nifty OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "Nifty",
+    "verified": ""
+   },
+   {
+    "rule": "If Nifty crosses 54,720 but closes below, shorting opportunities may arise. Targets for the downside are 54,550 and then 54,000. If the market closes below 54,395, a bearish mode may turn on. The first stop is 54,270, followed by 53,900, and then 53,880.",
+    "type": "positional",
+    "market": "Bank Nifty",
+    "timeframe": "intraday",
+    "entry": "Nifty crosses 54,720 but closes below",
+    "exit": "N/A",
+    "stop": "54,270, 53,900, 53,880",
+    "conditions": "Nifty levels",
+    "testable": "partly",
+    "data_needed": "Nifty OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "Nifty",
+    "verified": ""
+   },
+   {
+    "rule": "If Nifty bounces back above 54,395, a bullish momentum may be activated. Targets are 54,900, then 55,100, and finally 55,260.",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "intraday",
+    "entry": "Nifty bounces back above 54,395",
+    "exit": "N/A",
+    "stop": "number nahi diya",
+    "conditions": "Nifty levels",
+    "testable": "partly",
+    "data_needed": "Nifty OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "Nifty",
+    "verified": ""
+   }
+  ]
+ }
+}
