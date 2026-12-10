@@ -8,13 +8,19 @@ A = os.path.join(ROOT, 'study', 'experts', 'friend_claude', 'auto'); B = os.path
 RAW = 'https://raw.githubusercontent.com/tosif28mohammed-maker/market-data/main/study/experts/friend_claude/auto/bundles/'
 N = int(sys.argv[1]) if len(sys.argv) > 1 else 3
 done = {l.split(',')[0] for l in open(os.path.join(A, 'answers.csv'), encoding='utf-8')}
+# jis bundle me koi packet ho chuka, use hatao (baaki packet dobara naye bundle me)
+idx = [0]
+for f in glob.glob(os.path.join(B, 'Bundle_*.txt')):
+    idx.append(int(os.path.basename(f)[-6:-4]))
+    pk = [l.split(': ')[1].strip() for l in open(f, encoding='utf-8') if l.startswith('##### PACKET START: ')]
+    if any(p in done for p in pk): os.remove(f)
 inb = set()
 for f in glob.glob(os.path.join(B, 'Bundle_*.txt')):
     for l in open(f, encoding='utf-8'):
         if l.startswith('##### PACKET START: '): inb.add(l.split(': ')[1].strip())
 pend = [os.path.basename(p)[:-4] for p in sorted(glob.glob(os.path.join(A, 'Packet_*.txt')))]
 pend = [p for p in pend if p not in done and p not in inb]
-today = datetime.date.today().isoformat(); k = len(glob.glob(os.path.join(B, f'Bundle_{today}_*.txt')))
+today = datetime.date.today().isoformat(); k = max(idx)
 for i in range(0, len(pend), N):
     grp = pend[i:i + N]; k += 1; name = f'Bundle_{today}_{k:02d}'
     head = f"""===== BUNDLE INSTRUCTIONS (read first, follow exactly) — {name} =====
