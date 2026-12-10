@@ -1,0 +1,75 @@
+{
+ "video_id": "EGa8e13TZ4U",
+ "url": "https://www.youtube.com/watch?v=EGa8e13TZ4U",
+ "title": "FII vs DII - Who Moves the Indian Stock Market in 2026",
+ "channel": "Angel One for Investors",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-10 13:15",
+ "result": {
+  "title": "FII vs DII - Who Moves the Indian Stock Market in 2026",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "FII and DII flows significantly impact the Indian stock market.",
+   "FII flows have been volatile, with major outflows in 2025 and 2022, while DII flows have been supportive."
+  ],
+  "rules": [
+   {
+    "rule": "FII outflows (e.g., 300 billion INR in 2025) can trigger market sell-offs, especially if DII flows are not supportive.",
+    "type": "positional",
+    "market": "Indian equity market",
+    "timeframe": "short-term",
+    "entry": "FII outflows",
+    "exit": "DII support",
+    "stop": "number nahi diya",
+    "conditions": "FII and DII flows",
+    "testable": "partly",
+    "data_needed": "FII and DII flow data, market indices",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "numerical",
+    "group": "market dynamics",
+    "verified": ""
+   },
+   {
+    "rule": "DII inflows (e.g., 300 billion INR monthly) can provide support to the market, especially during FII outflows.",
+    "type": "positional",
+    "market": "Indian equity market",
+    "timeframe": "short-term",
+    "entry": "DII inflows",
+    "exit": "FII outflows",
+    "stop": "number nahi diya",
+    "conditions": "FII and DII flows",
+    "testable": "partly",
+    "data_needed": "FII and DII flow data, market indices",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "numerical",
+    "group": "market dynamics",
+    "verified": ""
+   },
+   {
+    "rule": "FII flows are more confident when Nifty company profits grow in the 15-20% range, especially if the Rupee depreciates less than 4% annually.",
+    "type": "positional",
+    "market": "Indian equity market",
+    "timeframe": "long-term",
+    "entry": "Nifty company profits 15-20% growth",
+    "exit": "Rupee depreciation > 4% annually",
+    "stop": "number nahi diya",
+    "conditions": "Rupee depreciation, Nifty company profits growth",
+    "testable": "partly",
+    "data_needed": "Nifty company profits data, Rupee depreciation data",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "numerical",
+    "group": "market dynamics",
+    "verified": ""
+   }
+  ],
+  "type": "other"
+ }
+}
