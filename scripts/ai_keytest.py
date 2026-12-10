@@ -4,7 +4,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ai_client as A
 P = 'Reply with exactly: OK'
 out = [f"keytest {datetime.datetime.now(datetime.timezone.utc):%Y-%m-%d %H:%M} UTC"]
-for name, fn, models in (('ollama_cloud', A.ollama_cloud, A.OLLAMA_MODELS), ('nvidia', A.nvidia, A.NVIDIA_MODELS), ('github_models', A.github_models, A.GHM_MODELS)):
+for name, fn, models in (('zai', A.zai, A.ZAI_MODELS), ('nvidia', A.nvidia, A.NVIDIA_MODELS), ('github_models', A.github_models, A.GHM_MODELS)):
     for m in models:
         try:
             A._dead.clear(); A._dead_models.clear(); t, mm = fn(P, models=[m], max_tokens=20)
@@ -12,7 +12,7 @@ for name, fn, models in (('ollama_cloud', A.ollama_cloud, A.OLLAMA_MODELS), ('nv
             t, mm = None, str(e)[:80]
         out.append(f"{name:14s} {m:40s} {'OK' if t else 'FAIL'} {(t or mm or '')[:60]!r}")
 import urllib.request, json
-for nm, url, env in (('nvidia', 'https://integrate.api.nvidia.com/v1/models', 'NVIDIA_KEY'), ('ollama', 'https://ollama.com/v1/models', 'OLLAMA_API_KEY')):
+for nm, url, env in (('nvidia', 'https://integrate.api.nvidia.com/v1/models', 'NVIDIA_KEY'), ('zai', 'https://api.z.ai/api/paas/v4/models', 'ZAI_KEY')):
     try:
         req = urllib.request.Request(url, headers={'Authorization': 'Bearer ' + os.environ.get(env, '').strip(), 'User-Agent': 'market-data-bot'})
         d = json.load(urllib.request.urlopen(req, timeout=60)); ids = [x.get('id') for x in d.get('data', [])]

@@ -179,7 +179,7 @@ def main():
         bk = None
         if groq_done:   # 10 Dec (Tosif OK): Groq ke baad NVIDIA / GitHub Models (muft), wahi prompt, alag cap
             if stat.get('transcripts_backup', 0) >= BACKUP_TR_MAX or stat.get('backup_fail', 0) >= 6: break
-            bk = [(n, f) for n, f, e in (('nvidia', ai_client.nvidia, 'NVIDIA_KEY'), ('ghm', ai_client.github_models, 'GITHUB_TOKEN')) if os.environ.get(e)]
+            bk = [(n, f) for n, f, e in (('nvidia', ai_client.nvidia, 'NVIDIA_KEY'), ('ghm', ai_client.github_models, 'GITHUB_TOKEN'), ('zai', ai_client.zai, 'ZAI_KEY')) if os.environ.get(e)]
             if not bk: break
         vid = os.path.basename(f)[:-4]; body = open(f, encoding='utf-8', errors='ignore').read()
         head = dict(l.split(': ', 1) for l in body.splitlines()[:3] if ': ' in l)
