@@ -1,0 +1,58 @@
+{
+ "video_id": "rf_EQvubKlk",
+ "url": "https://www.youtube.com/watch?v=rf_EQvubKlk",
+ "title": "BEST MACD Trading Strategy [86% Win Rate]",
+ "channel": "TradingLab",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-10 13:08",
+ "result": {
+  "title": "BEST MACD Trading Strategy [86% Win Rate]",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "MACD indicator is used with a 200-day moving average to filter trades.",
+   "Support and resistance levels are used to identify potential entry points."
+  ],
+  "rules": [
+   {
+    "rule": "MACD lines cross below the zero line and price is above the 200-day moving average, enter a long trade. Stop loss is set below the 200-day moving average, target is 1.5 times the stop loss.",
+    "type": "positional",
+    "market": "any market",
+    "timeframe": "intraday",
+    "entry": "MACD lines cross below the zero line and price is above the 200-day moving average",
+    "exit": "number nahi diya",
+    "stop": "below the 200-day moving average",
+    "target": "1.5 times the stop loss",
+    "conditions": "MACD lines cross below the zero line and price is above the 200-day moving average",
+    "testable": "yes",
+    "data_needed": "daily OHLC, 200-day moving average",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high",
+    "kind": "positional",
+    "group": "MACD",
+    "verified": ""
+   },
+   {
+    "rule": "Identify key support or resistance levels, wait for price to hit the same level again, then enter a trade when MACD lines cross below the zero line and price is above the 200-day moving average.",
+    "type": "positional",
+    "market": "any market",
+    "timeframe": "intraday",
+    "entry": "price hits the same key level again, MACD lines cross below the zero line and price is above the 200-day moving average",
+    "exit": "number nahi diya",
+    "stop": "below the 200-day moving average",
+    "target": "1.5 times the stop loss",
+    "conditions": "price hits the same key level again, MACD lines cross below the zero line and price is above the 200-day moving average",
+    "testable": "yes",
+    "data_needed": "daily OHLC, 200-day moving average, support and resistance levels",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high",
+    "kind": "positional",
+    "group": "MACD",
+    "verified": ""
+   }
+  ]
+ }
+}
