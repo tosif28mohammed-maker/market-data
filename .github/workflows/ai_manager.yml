@@ -21,7 +21,7 @@ concurrency: { group: ai_manager, cancel-in-progress: false }
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 100
+    timeout-minutes: 130
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
@@ -36,6 +36,8 @@ jobs:
       MAX_VIDEOS: '25'
       MAX_BOOK_CHUNKS: '8'
       MAX_TRANSCRIPTS: '30'
+      TIME_BUDGET_MIN: '70'   # 10 Dec: Groq ~43 min + NVIDIA/GitHub Models backup ~25 min
+      BACKUP_TR_MAX: '40'
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 2 }

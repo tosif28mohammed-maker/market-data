@@ -26,6 +26,7 @@ RULES, TQ, LINKS = os.path.join(E, 'rules_ai.csv'), os.path.join(E, 'test_queue.
 MAX_VIDEOS = int(os.environ.get('MAX_VIDEOS', '12'))
 MAX_BOOK_CHUNKS = int(os.environ.get('MAX_BOOK_CHUNKS', '1'))
 MAX_TRANSCRIPTS = int(os.environ.get('MAX_TRANSCRIPTS', '8'))
+BACKUP_TR_MAX = int(os.environ.get('BACKUP_TR_MAX', '40'))   # 10 Dec: NVIDIA/GitHub Models se har run itne (quality check ke baad badhana)
 GROQ_TR_MAX = int(os.environ.get('GROQ_TR_MAX', '40'))   # 9 Dec: 15 -> 40 (model rotation ke baad)   # 3 Dec: Gemini quota khatam hone par Groq se itne transcripts
 TR_DONE = os.path.join(G, 'transcripts_done.txt')
 CHUNK = 150_000
@@ -174,7 +175,12 @@ def main():
         gq = bool(stat['stopped'])                 # 3 Dec: Gemini khatam -> Groq-only mode (1000+ transcripts ruke the)
         if time.time() - T0 > BUDGET: break
         if not gq and stat['transcripts_ok'] >= MAX_TRANSCRIPTS: break
-        if gq and (not os.environ.get('GROQ_API_KEY') or stat.get('transcripts_groq', 0) >= GROQ_TR_MAX or stat.get('groq_fail', 0) >= 6): break   # 9 Dec: 3 -> 6 (model rotation)
+        groq_done = gq and (not os.environ.get('GROQ_API_KEY') or stat.get('transcripts_groq', 0) >= GROQ_TR_MAX or stat.get('groq_fail', 0) >= 6)   # 9 Dec: 3 -> 6 (model rotation)
+        bk = None
+        if groq_done:   # 10 Dec (Tosif OK): Groq ke baad NVIDIA / GitHub Models (muft), wahi prompt, alag cap
+            if stat.get('transcripts_backup', 0) >= BACKUP_TR_MAX or stat.get('backup_fail', 0) >= 6: break
+            bk = [(n, f) for n, f, e in (('nvidia', ai_client.nvidia, 'NVIDIA_KEY'), ('ghm', ai_client.github_models, 'GITHUB_TOKEN')) if os.environ.get(e)]
+            if not bk: break
         vid = os.path.basename(f)[:-4]; body = open(f, encoding='utf-8', errors='ignore').read()
         head = dict(l.split(': ', 1) for l in body.splitlines()[:3] if ': ' in l)
         url = head.get('video', f'https://www.youtube.com/watch?v={vid}'); title = head.get('title', '')
@@ -182,6 +188,24 @@ def main():
         print(f'transcript {vid}: {title[:70]}', flush=True)
         if len(body) < 1500:                       # 29 Nov: bahut chhoti script (shorts/khaali) - AI quota bachao
             trd.add(vid); open(TR_DONE, 'a').write(vid + '\n'); stat['transcripts_short'] = stat.get('transcripts_short', 0) + 1; continue
+        if bk:
+            prompt = (PROMPT.format(kind='YouTube video transcript ka pehla hissa (auto-caption)', known=known[-3000:])
+                      + '\n\n---- TRANSCRIPT ----\n' + dense(body, 10000))
+            txt = js = None; used = ''
+            for n, fnb in bk:
+                txt, info = fnb(prompt, json_out=True, max_tokens=2500)
+                js = parse_json(txt) if txt else None
+                if isinstance(js, list): js = {'rules': [r for r in js if isinstance(r, dict)]}
+                if js: used = n; break
+            if not js:
+                stat['backup_fail'] = stat.get('backup_fail', 0) + 1; stat['videos_fail'].append(f'transcript {vid} [backup]: {info if not txt else "bad json"}')
+                time.sleep(10); continue
+            note_id = vid + '_tr' if os.path.exists(os.path.join(G, vid + '.md')) else vid
+            write_note(note_id, src + f' [{used}]', url, title, js); stat['rules_added'] += len(save_rules(src + f' [{used}]', url, js.get('title') or title, js, done))
+            stat['transcripts_backup'] = stat.get('transcripts_backup', 0) + 1; stat[f'tr_{used}'] = stat.get(f'tr_{used}', 0) + 1
+            trd.add(vid); open(TR_DONE, 'a').write(vid + '\n'); done.add(vid)
+            time.sleep(5)
+            continue
         if gq:
             txt, info = ai_client.groq(PROMPT.format(kind='YouTube video transcript ka pehla hissa (auto-caption)', known=known[-3000:])
                                        + '\n\n---- TRANSCRIPT ----\n' + dense(body, 10000), json_out=True, max_tokens=2500)
