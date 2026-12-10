@@ -1,0 +1,37 @@
+{
+ "video_id": "3yQu1sGcH2E",
+ "url": "https://www.youtube.com/watch?v=3yQu1sGcH2E",
+ "title": "He SOLVED Option Buying | ft. DD Nifty",
+ "channel": "Upsurge Club",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-10 06:40",
+ "result": {
+  "title": "He SOLVED Option Buying | ft. DD Nifty",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Bollinger Band settings: 20, 3.5",
+   "RSI above 70",
+   "Above R1 pivot point"
+  ],
+  "rules": [
+   {
+    "rule": "Bollinger Band 20, 3.5, RSI > 70, Above R1 pivot point, Entry when all conditions met, Exit when candle close below super trend",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "intraday",
+    "entry": "Bollinger Band 20, 3.5, RSI > 70, Above R1 pivot point",
+    "exit": "candle close below super trend",
+    "stop": "number nahi diya",
+    "target": "number nahi diya",
+    "conditions": "Bollinger Band 20, 3.5, RSI > 70, Above R1 pivot point",
+    "testable": "yes",
+    "data_needed": "Bollinger Band 20, 3.5, RSI, Super trend",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high"
+   }
+  ]
+ }
+}
