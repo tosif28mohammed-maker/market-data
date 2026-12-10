@@ -426,3 +426,8 @@ Updated: 2026-12-10 (9/10 Dec raat Wednesday deep study r196-r239)
 - [ ] (10 Dec) dost-Claude packets 12-04_07/12-04_14/12-05_01 ke 133 FC niyam test_queue me — pehle unke Top 10 (V27 gap-down after no-2-red streak, VWAP+EMA5/13+RSI, 10/20 EMA marubozu, cash deploy at -15/20% ATH); VWAP wale ke liye Nifty futures volume chahiye (index me volume nahi)
 - [ ] (10 Dec) friend_packet.yml me naye packet ke baad 'python scripts/friend_bundle.py 3' jodna (workflow edit) — tab tak Claude har run me chalaye
 - [ ] (10 Dec) NVIDIA/GitHub Models transcript reader (gemini_reader backup phase, BACKUP_TR_MAX 40/run): 2-3 din baad QUALITY check — [nvidia]/[ghm] notes ke niyam/video vs [groq] average + 5 note padhkar; theek ho to BACKUP_TR_MAX 40 -> 80; kharab ho to band (Tosif: quality par farak na ho)
+
+## 10 Dec 21:11 run
+- [x] r257 (FC flat-year analysis, −18% dd jaankari, FII streak + oversold बेकार); test_queue 24 nipte (1404 waiting)
+- [ ] r257 forward: Sensex 2027 kalendar saal (2026 phika, 10 Dec close 83,968, YTD −1.5%) — Jan 2028 me bharna; Midcap/Smallcap par dohrana
+- [ ] auto_tester: price-level filter (`close>X`) jaise bekaar spec ko PASS na de — rule_spec me 'sirf bhaav-star' spec reject
