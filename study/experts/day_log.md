@@ -564,3 +564,4 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - Tosif (10 Dec): Mistral band karo → ai_client.mistral() ab turant 'mistral off' (MISTRAL_ON=1 se wapas); fallback chain: Groq -> GitHub Models.
 - (10 Dec) ai_client: Cerebras (CEREBRAS_KEY) + NVIDIA NIM (NVIDIA_KEY) backup tayyar; chain Groq -> Cerebras -> NVIDIA -> GitHub Models. Secret aate hi apne aap chalega. Tosif ko step-by-step bataya.
 - Galti (10 Dec): Cerebras phir suggest kiya jabki A9 me 3 Dec se likha tha 'card maangta, dobara nahi maangna' — Tosif ne screenshot se dikhaya. CLAUDE.md me 'AI tools jo nahi chalte' section joda taaki aage na ho.
+- (10 Dec) Tosif ne Ollama Cloud key secret 'OLLAMA' me daali → ai_client.ollama_cloud() (https://ollama.com/v1, gpt-oss:120b, deepseek-v4-pro...), chain Groq -> Ollama Cloud -> NVIDIA -> GitHub Models; ai_keytest.py ab Ollama/NVIDIA/GitHub Models jaanchta (study/ai/keytest.txt).
