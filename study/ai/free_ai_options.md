@@ -2,8 +2,8 @@
 Source: github.com/open-free-llm-api/awesome-freellm-apis (updated 2026-12-08, third-party; khud provider site par pakka nahi kiya) + developers.cloudflare.com (official).
 Sabak: aggregator ne Mistral ko bhi "no card" likha tha, par hamare liye fail hua. Isliye har naya: key banao -> pehle hi screen par "payment/billing" maange to CHHODO.
 
-Chal rahe: Groq, Gemini (quota), GitHub Models, NVIDIA NIM (key 10 Dec), Ollama (office PC), dost-Claude.
-Nahi chalte (dobara nahi): Cerebras (card), Mistral (403/402), SambaNova (card), OpenRouter (50/din, $10 top-up se 1000).
+Keytest 10 Dec: GitHub Models OK (3 model), NVIDIA OK (minimax-m3.1-flash). Chal rahe: Groq, Gemini (quota), GitHub Models, NVIDIA NIM (key 10 Dec), Ollama (office PC), dost-Claude.
+Nahi chalte (dobara nahi): Ollama Cloud API (10 Dec: HTTP 402), Cerebras (card), Mistral (403/402), SambaNova (card), OpenRouter (50/din, $10 top-up se 1000).
 
 Aazmaane laayak (bharose ke kram me):
 1. Ollama Cloud — ollama.com account (office PC wala Ollama hi), free "session/weekly" limit, bade model (deepseek-v4-pro) -> local_reader me cloud model. Card: no (listed).

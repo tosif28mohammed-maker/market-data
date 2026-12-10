@@ -12,7 +12,7 @@ GROQ_MODELS = ['openai/gpt-oss-120b', 'openai/gpt-oss-20b', 'qwen/qwen3-32b', 'm
 MISTRAL_MODELS = ['mistral-small-latest', 'mistral-medium-latest', 'mistral-large-latest']  # 10 Dec: small pehle (large 403, medium 402)
 # Cerebras: payment method maangta (3 Dec + 10 Dec) -> key nahi; code bina key ke kuch nahi karta
 CEREBRAS_MODELS = ['gpt-oss-120b', 'llama-3.3-70b', 'qwen-3-32b', 'llama3.1-8b']  # 10 Dec: free tier (secret CEREBRAS_KEY)
-NVIDIA_MODELS = ['z-ai/glm-5.3-flash', 'nvidia/nemotron-3.5-super-vl-120b-a12b', 'minimaxai/minimax-m3.1-flash', 'nvidia/nemotron-3.5-lightning-30b-a3b']  # 10 Dec: build.nvidia.com free (secret NVIDIA_KEY)
+NVIDIA_MODELS = ['minimaxai/minimax-m3.1-flash', 'z-ai/glm-5.3-flash', 'moonshotai/kimi-k3.1-pro']  # 10 Dec keytest: minimax OK; nemotron khaali jawab  # 10 Dec: build.nvidia.com free (secret NVIDIA_KEY)
 OLLAMA_MODELS = ['glm-5.3-flash', 'deepseek-v4.1-flash', 'minimax-m3.1-flash', 'gpt-oss:20b']  # 10 Dec: Ollama Cloud free (secret OLLAMA -> env OLLAMA_API_KEY)
 GHM_MODELS = ['openai/gpt-4.1-mini', 'meta/Llama-3.3-70B-Instruct', 'openai/gpt-4.1-nano']  # 10 Dec: GitHub Models free (GITHUB_TOKEN + permissions models: read)   # free 'Experiment' plan (3 Dec 2026) = backup
 _dead = set()   # providers out of quota in this run
@@ -101,7 +101,7 @@ def groq(prompt, json_out=False, models=None, timeout=120, max_tokens=4000):
                   {'Authorization': f'Bearer {key}', 'User-Agent': 'market-data-bot'}, timeout)
         return r['choices'][0]['message']['content']
     t, m = _call('groq', models or GROQ_MODELS, fn)
-    for name, fnb, env in (('Ollama Cloud', ollama_cloud, 'OLLAMA_API_KEY'), ('Cerebras', cerebras, 'CEREBRAS_KEY'), ('NVIDIA', nvidia, 'NVIDIA_KEY')):
+    for name, fnb, env in (('Cerebras', cerebras, 'CEREBRAS_KEY'), ('NVIDIA', nvidia, 'NVIDIA_KEY')):
         if t is None and os.environ.get(env):
             print(f'  groq fail -> {name} backup', flush=True)
             t, m = fnb(prompt, json_out=json_out, max_tokens=max_tokens)
@@ -126,6 +126,7 @@ def cerebras(prompt, json_out=False, models=None, timeout=180, max_tokens=4000):
     if not key: return None, 'no CEREBRAS_KEY'
     return _oai('cerebras', 'https://api.cerebras.ai/v1/chat/completions', key, models or CEREBRAS_MODELS, prompt, json_out, max_tokens, timeout)
 
+# Ollama Cloud API: 10 Dec keytest me har model HTTP 402 (payment) -> chain se bahar
 def ollama_cloud(prompt, json_out=False, models=None, timeout=240, max_tokens=4000):
     key = os.environ.get('OLLAMA_API_KEY', '').strip()
     if not key: return None, 'no OLLAMA_API_KEY'
