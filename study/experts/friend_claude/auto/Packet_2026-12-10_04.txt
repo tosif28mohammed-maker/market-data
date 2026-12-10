@@ -1,0 +1,435 @@
+===== INSTRUCTIONS (follow exactly) — Packet_2026-12-10_04, 29 videos =====
+ROLE: You are a meticulous trading-research analyst for an Indian retail trader. Quality over speed. Read EVERYTHING in this file.
+
+CHAT RULE: Do NOT write the answer in the chat. Create ONE downloadable file named Packet_2026-12-10_04_answer.md containing the whole output below. In the chat write only one line: "File ready". (Write more in chat only if something is truly blocking.)
+
+INPUT: Below are 29 stock-market YouTube videos (mostly Indian: Nifty, BankNifty, stocks, options, futures, gold, mutual funds; some global). Each comes in one of two types:
+- GEMINI NOTES: another AI already summarised the video. Check it critically: rewrite the rules into exact testable form, fix vague ones, mark anything that looks wrong or illogical.
+- FILTERED TRANSCRIPT: a robot kept only the transcript lines with numbers/methods ("..." = lines removed). Auto-captions can be wrong: if a number looks wrong, write it as heard + "(transcript may be wrong)".
+
+DO NOT INCLUDE: speaker's life story, money made/lost, portfolio, followers; course/app/Telegram/broker promotion; generic advice everyone repeats (discipline, emotions, 1:2 risk-reward, diversify, long term, don't over-trade) unless it has an unusual specific number or condition.
+
+DO INCLUDE (every number given): setups and how to identify them; timing (time of day, weekday, expiry, month, season, events); entry, stop-loss, target/exit, trailing, position size, option strike/expiry; filters (MAs, indicators, volume, OI, VIX, gap); instruments; speaker's claimed statistics (as CLAIM to test); stock-selection criteria (ROE, debt, growth, promoter, valuation) and themes; logical/qualitative investing principles; forecasts with time frame. If a number is not given write "number not given" — never guess.
+
+OUTPUT (inside the file):
+For each video:
+### Video N: <title> | <channel> | <video_id>
+Useful: YES / PARTLY / NO (if NO: one line why, next video)
+A. Key points (numbered, short, complete)
+B. Rules — Rule / Type (intraday, swing, positional, options, futures, investing, macro, other) / Market / Timeframe / Entry / Stop / Exit / Conditions / Data needed / Testable (yes, partly, no) / Claim / Clarity (high, medium, low)
+C. Forecasts to track (with date)
+D. Your comment (max 3 lines): what is new or unusual, and any weakness in the logic.
+
+At the end:
+1. Top 10 most promising rules across all videos, one line why each.
+2. One CSV block (```csv ... ```), one row per rule, columns exactly:
+packet,video_id,title,rule,type,market,timeframe,entry,stop,exit,conditions,data_needed,testable,claim,clarity
+(packet = Packet_2026-12-10_04; quote any text containing commas.)
+3. Last line: "ALL VIDEOS DONE: 29"
+
+Check yourself before finishing: every video covered? any rule with numbers left out? Do not ask what to do — start now.
+===== END INSTRUCTIONS — VIDEOS START BELOW =====
+
+
+===== VIDEO 1 of 29 =====
+video: https://forum.valuepickr.com/t/prasol-chemicals-ltd-acetone-and-phosphorus-specialty-chemicals/225747
+title: Prasol Chemicals Ltd – Acetone and phosphorus specialty chemicals
+channel: ValuePickr forum (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Prasol Chemicals specialty chemical domain mein acetone derivatives (isophorone, DAA, hexylene glycol) aur phosphorus derivatives (P2S5, ZDDP, dithiophosphates) par focus karti hai.
+- Customer stickiness ke liye product approval cycles 1-4 saal (lube additives ke liye 2-2.5 saal) hoti hain, jisme tolerance limit +/- 0.05% hoti hai (industry norm +/- 0.2%). Repeat customer ratio 93% hai.
+- Company ki strategy 'Distribute first, manufacture later' hai: 5-7 saal tak product import aur sell karke >50% market share banati hai (5-6% EBITDA margin), phir in-house manufacturing shuru karti hai (15% EBITDA margin). Distribution share ko 18% se ghata kar 10% karne ka target hai.
+- Value chain mein upar shift hone (Acetone -> DAA -> Isophorone; Yellow Phosphorus -> P2S5 -> ZDDP) se per kg realization badhta hai, jisse single-digit volume growth par bhi 30-35% top-line revenue growth achieve ho sakti hai.
+- Working capital aur Cash flow red flags: Sales growth 22% par receivables 41% badhe (receivable days 71 se 83 hue). FY25-26 mein total EBITDA Rs 287 cr tha par operating cash flow sirf Rs 187 cr (~65% uncollected), jo year-end sales pushing risk ko darshata hai.
+- ESG aur regulatory risk: 3 saal mein 4 deaths, MD par 6 criminal cases, pollution board dwara plant ~55 din band, aur MIDC lease cancellation notice badha risk darshate hain.
+- IPO structure quality: Total Rs 500 cr issue mein se 84% (Rs 420 cr) OFS promoter selling thi aur sirf Rs 80 cr fresh capital tha, jabki aage ka capex Rs 500-600 cr post-IPO net worth ke barabar hai.
+## Niyam
+- [new/yes] Specialty Chemical Sticky Customer & Monopolistic Moat Filter: Un specialty chemical companies ko screen karein jahan repeat customer revenue >90% ho, largest customer concentration <10% ho, aur customer approval timeline 1-4 saal lagti ho (badi switching cost barrier). | entry: Jab stock fair valuation par mile aur 90%+ repeat revenue order pipeline visible ho. | exit: Agar customer concentration single client >15% ho jaye ya repeat revenue <85% girt ho. | stop: number nahi diya
+- [new/partly] Distribute-First to Manufacturing Margin Expansion Setup: Un chemical companies ko identify karein jo kisi niche chemical me 5-7 saal tak distribution (5-6% EBITDA margin) karke >50% domestic share banati hain, aur phir manufacturing (15% EBITDA margin) me shift hoti hain. | entry: Jab distribution revenue share total sales ka 15-20% ho aur management next 3-5 saal me distribution mix ko <10% karke in-house capacity add kar rahi ho. | exit: Jab EBITDA margins target 15-16% achieve ho jayein ya capacity commercialization delay ho. | stop: number nahi diya
+- [new/yes] Working Capital & Aggressive Revenue Push Red Flag Screener: Agar YoY Receivables growth rate revenue growth rate se double ho (e.g. Receivables +41% vs Revenue +22%) aur OCF-to-EBITDA ratio <35-40% ho, toh aggressive year-end sales pushing ke karan stock ko red-flag karein. | entry: N/A (Filter to avoid or exit position) | exit: Jab 2 consecutive quarters tak OCF/EBITDA conversion ratio <40% bana rahe aur working capital days badhte rahein. | stop: number nahi diya
+- [new/yes] Specialty Chemical Raw Material Windfall Profit Filter: Commodity raw material price spike/drop se hone wale one-off inventory gains/losses (jaise Q1 me Rs 25 cr inventory gain) ko exclude karke run-rate EBITDA margin (30-32% gross margin norm) par fundamental valuation karein. | entry: One-off inventory gain surge par aggressive buy na karein; core normalized EBITDA run-rate par exit P/E evaluate karein. | exit: number nahi diya | stop: number nahi diya
+- [new/yes] Severe Operational Safety & ESG Risk Filter: Avoid or heavy discount apply karein un chemical manufacturers par jinme 3 saal me multi-fatalities (>3 deaths), promoters/MD par Multiple criminal safety cases, aur pollution board plant closures (>50 din shut) ka track record ho. | entry: N/A (Exclusion filter) | exit: Exit position immediately if a fatal industrial accident leads to government shutdown or criminal charges against key managing directors. | stop: number nahi diya
+- [new/yes] OFS Heavy IPO Allocation Quality Screener: Agar IPO issue size ka >80% Offer For Sale (OFS) ho jisse promoters/selling shareholders profit cash out kar rahe hon, aur fresh issue proceeds planned capex ka <20% hi cover kar payein, toh stock me listing ke waqt aggressive buying avoid karein. | entry: N/A (Avoid IPO subscription or initial listing buy) | exit: N/A | stop: number nahi diya
+
+===== VIDEO 2 of 29 =====
+video: https://tradingqna.com/t/sources-for-historical-nse-equity-data-past-constituents-and-bid-ask-depth/199882
+title: Sources for historical NSE equity data, past constituents and bid/ask depth?
+channel: TradingQnA (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** Yeh video/article sirf historical data sources, NSE bhavcopy, corporate actions aur backtesting data challenges ke baare me hai. Isme koi bhi trading setup, entry, exit, stop-loss ya testable market strategy nahi di gayi hai.
+## Point-by-point
+- Security master data ko build karne ke liye roz ki bhavcopy save karein aur symbol-change, name-change, aur ISIN change circulars ka use karein.
+- Delisted stocks ka end date wohi hota hai jab woh aakhri baar bhavcopy me appear hote hain.
+- Corporate actions (splits, bonuses, demergers) ke liye NSE ke corporate actions export aur circulars ka use karein; adjusted price series khud compute karni padti hai kyunki NSE pre-adjusted price nahi deta.
+- Index constituents (jaise Nifty) ke past membership ko half-yearly reviews aur ad-hoc replacements ki press releases se rebuild karna padta hai.
+- Daily bhavcopy ka total volume minute candles ke sum se match nahi hota kyunki daily volume me pre-open call auction, block deals, aur post-close session shamil hote hain.
+- Historical bid/ask depth ya tick/order-book data free me available nahi hai; ise NSE ke data arm se khareedna padta hai ya live record karna padta hai.
+## Niyam
+
+===== VIDEO 3 of 29 =====
+video: https://thedailybrief.zerodha.com/p/weekly-tidbits-15
+title: Weekly Tidbits #15
+channel: Zerodha Daily Brief (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- US government has proposed import duties of up to 25% on goods from India and 13 other economies, impacting sectors like textiles, machinery, and chemicals.
+- Copper prices bounced more than 4% on November 27 above $12,300 a tonne (approx ₹11.7 lakh) after hitting an 11-month low, influenced by tech stock recovery and supply tightness in China.
+- Huawei has announced plans for High-Bandwidth Memory (HBM) chips for AI systems to challenge South Korean giants Samsung and SK Hynix, with plans to present in February.
+- India's Finance Ministry mandates departments to explain cost increases exceeding 10% on capital projects worth over ₹5 crore before seeking additional funds.
+- SEBI has proposed removing extra disclosure rules for foreign funds holding large or concentrated stakes in Indian companies.
+- RBI shifted 60 tonnes of gold from overseas vaults back to India between April and September 2026, bringing total domestic storage to 84%.
+- NSE received RBI approval to launch futures contracts linked to corporate bonds, following SEBI's October clearance.
+- Power Ministry draft rules propose state regulators charging rooftop solar users for sending power to the grid and requiring larger systems (>10 kW default threshold) to include batteries by April 2028.
+- PNGRB proposed new pipeline tariff rules using a 14% post-tax return on equity invested in eligible project costs.
+- Hetero started shipping generic lenacapavir (HIV prevention injection) to Zambia, Uganda, and Zimbabwe, with plans to expand to 10 more countries and India upon approval.
+- NSEL released ₹1,950 crore funded by 63 Moons Technologies to settle a 13-year-old payment default crisis with about 5,700 investors.
+- Adani Enterprises and Adani Power are planning public bond issues to raise at least ₹2,000 crore.
+## Niyam
+- [new/no] Government infrastructure projects exceeding 10% cost overruns on projects worth over ₹5 crore require formal justification before capital allocation, signaling tighter budget tracking for execution agencies. | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+- [new/no] Gas pipeline tariff calculation methodology uses a 14% post-tax return on equity invested in eligible project costs, serving as a baseline metric for regulated utility infrastructure returns. | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+- [new/no] Rooftop solar systems above 10 kilowatts may be mandated to include storage batteries by April 2028 under proposed Power Ministry draft rules, altering installation cost structures. | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+
+===== VIDEO 4 of 29 =====
+video: https://aftermarketreport.zerodha.com/p/financials-lead-the-way-as-nifty
+title: Financials lead the way as Nifty ends in green near 25,700 despite steep RBI rate hike
+channel: Zerodha Aftermarket Report (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** Yeh ek daily post-market recap aur news summary hai jisme us din ke Nifty price action, sectoral movements, corporate announcements, macro statistics (jaise RBI 50 bps rate hike), aur general backtesting concepts ka zikr hai. Isme koi bhi specific testable trading setup, entry/exit rule ya concrete investment strategy nahi di gayi hai.
+## Point-by-point
+- RBI Monetary Policy Committee ne repo rate 50 bps badhakar 6% kiya, jiske turant baad Nifty me 25,460 tak sharp dip aaya aur fir 25,800 tak recovery hui.
+- Derivatives setup: Expected weekly expiry move approx 276 points price in kiya gaya tha (range 25,492 - 26,045 futures basis par), max call OI 27,000 par aur max put OI 25,000 par sthit tha, PCR 0.89 se badhkar 0.99 hua.
+- Fear & Greed Index me Nifty 500 ka 125-DMA ke upar hona aur FIIs ki index futures me net long positioning greed indicators ke roop me track kiye jaate hain.
+- Strategy backtesting evaluation me total points ke bajaye slippage, transaction costs, month-wise/year-wise consistency, out-of-sample data aur max drawdowns ko dekhna zaroori hota hai.
+## Niyam
+
+===== VIDEO 5 of 29 =====
+video: https://forum.valuepickr.com/t/dcf-based-investment-strategies/225982
+title: DCF based investment strategies
+channel: ValuePickr forum (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Sustainable Growth Rate formula: Average ROIC multiplied by Average Retention.
+- Incremental ROIC formula: Change in NOPAT divided by Change in (Debt + Equity - Cash).
+- Incremental ROIC Growth formula: Incremental ROIC multiplied by Retention Ratio.
+- Observed Growth: Maximum selected historical growth rate.
+- Terminal Value calculated using Gordon Growth and discounted to present value to arrive at intrinsic value per share.
+- Beta estimation: Unlevering peer betas and relevering peer median using target capital structure.
+- Waaree Renewable bounce setup: After falling nearly 15% over 10 trading sessions, stock surged ~19% to ₹818 after hitting a 20% upper circuit, following a fresh 120 MWp solar EPC order.
+- Waaree Renewable cooling-off: Witnessed profit-booking down roughly 4% to ₹792 after the sudden jump, representing a natural cooling-off.
+- Fundamental tracking metrics: Unexecuted order book over ₹5,500 crore (including >₹3,300 crore from solar EPC and BESS projects), management expecting margins to remain above 15%.
+## Niyam
+- [new/yes] Waaree Renewable 10-day 15% drop followed by 20% upper circuit and 19% surge setup on fresh order announcement | entry: After 20% upper circuit / strong surge following a 15% 10-day correction and fresh order announcement | exit: Trailing or profit-booking upon reaching natural cooling-off levels / resistance | stop: Below recent correction swing low (transcript galat ho sakti hai)
+
+===== VIDEO 6 of 29 =====
+video: https://www.rbi.org.in/scripts/BS_SpeechesView.aspx?id=1593
+title: MSMEs as Catalysts for Building a Resilient and Inclusive Economy – Address by Shri Sanjay Malhotra, Governor at the SME Finance & Investment Summit o
+channel: RBI speeches (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- RBI Governor highlighted that MSME bank credit grew at a compound annual rate of about 19% from September 2021 to September 2026, increasing from Rs 17.97 lakh crore to Rs 42.89 lakh crore.
+- Bank credit to MSMEs grew by 27% year-on-year in the 12-month period ending September 2026, compared to 19.4% for overall bank credit.
+- Effective April 1, 2026, the collateral-free loan limit for micro and small enterprises was raised from Rs 10 lakh to Rs 20 lakh (and up to Rs 25 lakh for units with a good track record).
+- The Account Aggregator framework facilitated loans of about Rs 3.5 lakh crore in FY2025-26.
+- Union Budget 2026-27 announced a Rs 10,000 crore SME Growth Fund for equity support.
+- The guarantee ceiling for loans extended under the Credit Guarantee Scheme (CGS) was enhanced from Rs 5 crore to Rs 10 crore.
+## Niyam
+- [new/yes] Track MSME credit growth outperforming overall bank credit year-on-year (>25% YoY credit growth) as a sectoral momentum indicator for manufacturing and lending themes. | entry: Invest in fundamentally strong listed MSME and ancillary manufacturing leaders when sector credit growth exceeds 25% YoY. | exit: Exit or reduce exposure if MSME credit growth decelerates below overall systemic credit growth. | stop: Stop-loss based on individual stock technical support or 8-10% trailing drawdown.
+
+===== VIDEO 7 of 29 =====
+video: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64094
+title: Sources of Variation in India’s Foreign Exchange Reserves during April-September 2026
+channel: RBI press releases (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- RBI released BoP data for Q2 July-September 2026 detailing sources of variation in foreign exchange reserves.
+- Foreign exchange reserves on a BoP basis (excluding valuation effects) increased by US$ 66.8 billion during April-September 2026 compared to a depletion of US$ 6.4 billion during April-September 2025.
+- Foreign exchange reserves in nominal terms (including valuation effects) increased by US$ 46.7 billion during April-September 2026 compared to an accretion of US$ 31.8 billion in April-September 2025.
+- Valuation loss during April-September 2026 amounted to US$ 20.1 billion, primarily reflecting higher bond yields and lower gold prices, compared to a valuation gain of US$ 38.2 billion during April-September 2025.
+## Niyam
+- [new/yes] Track half-yearly RBI Balance of Payments (BoP) data to monitor changes in foreign exchange reserves excluding valuation effects versus nominal terms for macroeconomic reserve accumulation trends. | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+
+===== VIDEO 8 of 29 =====
+video: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64095
+title: Developments in India’s Balance of Payments during the Second Quarter (July-September) of 2026-27
+channel: RBI press releases (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- India's current account deficit for Q2:2026-27 stood at US$ 19.2 billion or 2.0 per cent of GDP, compared to US$ 18.8 billion or 2.1 per cent of GDP in Q2:2025-26.
+- Merchandise trade deficit for Q2:2026-27 was registered at US$ 88.6 billion.
+- Net services receipts increased to US$ 53.9 billion in Q2:2026-27, driven by computer services, transportation, and other business services.
+- Net FDI inflows reached US$ 6.1 billion in Q2:2026-27, up from US$ 2.5 billion in the previous year.
+- FPI recorded a net inflow of US$ 0.3 billion in Q2:2026-27 compared to a net outflow of US$ 5.7 billion previously.
+- Foreign exchange reserves increased by US$ 74.9 billion on a BoP basis during Q2:2026-27.
+## Niyam
+- [new/yes] Monitor quarterly Current Account Deficit (CAD) as a percentage of GDP; maintain macroeconomic caution or adjust equity exposure if CAD exceeds 2.5% to 3.0% of GDP. | entry: na | exit: na | stop: na
+
+===== VIDEO 9 of 29 =====
+video: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64049
+title: Result: First Conversion/Switch Auction of State Government Securities
+channel: RBI press releases (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** Yeh video ya press release RBI ki State Development Loans (SDL) ki conversion/switch auction ke results ke baare mein hai, jisme koi bhi trading strategy, technical/fundamental setup, ya computer program par test karne yogya niyam nahi diya gaya hai.
+## Point-by-point
+- RBI dwara pehli State Government Securities (SDL) ki conversion/switch auction ke results prakashit kiye gaye hain.
+- Isme Madhya Pradesh, Punjab, Rajasthan, Tamil Nadu, aur Uttar Pradesh ke alag-alag maturity wale SDLs aur SGS ki list di gayi hai.
+- Auction ke antargat source securities aur destination securities ke face value amounts aur cut-off price/yield ki jankari shamil hai.
+- Is data mein kisi bhi stock, index, ya commodity ke liye entry, exit, stop-loss, ya trading rules ka koi zikr nahi hai.
+## Niyam
+
+===== VIDEO 10 of 29 =====
+video: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64055
+title: Government Stock - Auction Results: Cut-off
+channel: RBI press releases (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** Yeh video ya press release sirf RBI ke government securities (G-Sec) aur sovereign green bonds (SGrB) ke auction cut-off prices, yields, aur notified amounts ka data deti hai. Isme koi bhi trading niyam, setup, entry/exit strategy, ya testable program logic maujud nahi hai.
+## Point-by-point
+- RBI press release detailing Government Stock Auction Results dated Nov 27, 2026.
+- Contains auction details for 6.20% GS 2029, 6.57% GS 2033, 7.63% GS 2056, and 7.50% GOI SGrB 2056.
+- Provides notified amounts, cut-off prices, implicit yields, accepted amounts, and devolvement on primary dealers.
+- No actionable trading rules, technical indicators, or algorithmic setups can be derived from this informational press release.
+## Niyam
+
+===== VIDEO 11 of 29 =====
+video: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64040
+title: Treasury Bills: Full Auction Result
+channel: RBI press releases (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** Yeh video ya text ek official RBI press release hai jo 91-day, 182-day aur 364-day Treasury Bills ke auction results (notified amount, bids received, cut-off price/YTM, weighted average yield) ki data deti hai. Isme koi trading strategy, entry, exit, stop-loss, ya technical/fundamental trading niyam maujud nahi hai.
+## Point-by-point
+- RBI Treasury Bill auction results release dated Nov 25, 2026.
+- 91-Day T-Bill notified amount Rs 8,000 crore, cut-off YTM 5.8846%.
+- 182-Day T-Bill notified amount Rs 8,000 crore, cut-off YTM 6.5288%.
+- 364-Day T-Bill notified amount Rs 7,000 crore, cut-off YTM 6.6387%.
+## Niyam
+
+===== VIDEO 12 of 29 =====
+video: https://aftermarketreport.zerodha.com/p/fed-policy-jitters-cap-gains-as-nifty
+title: Fed policy jitters cap gains as Nifty fails to sustain above 26,100
+channel: Zerodha Aftermarket Report (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Nifty opened with a 36-point gap-down at 25,885, reclaimed 26,000 by 10:15 AM, reached an intraday high of 26,140 by 11:30 AM, faced selling pressure, and closed at 25,935.35.
+- Market breadth: 2,433 listed NSE stocks, 1,176 advanced and 1,218 declined; 87 rose >5% and 22 fell >5%. Average Nifty 500 stock rose 0.37% vs index 0.21%.
+- Cash-market turnover was ₹1.43 lakh crore (18% above 20-session median); delivery value was 26% above norm.
+- Sectoral performance: Consumer Durables (+2.19%), Realty (+2.03%), Chemicals (+1.80%), Auto (+1.02%) gained; Media (-0.98%), PSU Bank (-0.35%), Private Bank (-0.24%) declined.
+- Defence consortium (Bharat Forge, BEML, Data Patterns) lowest bidder for AMCA prototype. Data Patterns rose 9.61% on 7.1x volume (52w high), Bharat Forge +6.80% on 8.5x volume.
+- Adani Power fell 5.47% on 69x volume due to a large block deal by GQG Partners funds selling ~56 crore shares at ₹181.12 (~₹10,153 crore).
+- FII net sold ₹10,230 crore; DII net bought ₹14,879 crore (provisional cash data).
+- India VIX fell 3.54% to 14.43. Put-call ratio dropped from 1.19 to 0.95 with call open interest rising 39.6% vs 10.6% for puts. Heavy open interest: Puts at 25,000, Calls at 27,000; day's largest additions: Calls at 26,300, Puts at 26,000.
+- USD/INR: Rupee appreciated 18 paise to close at 92.54.
+- Joint venture: L&T Energy GreenTech (51%) and Torrent Power (49% with ₹129.72 crore investment) to develop green hydrogen/ammonia starting with 10,000-tonne facility at Panipat refinery.
+- EV retail sales (Jan-Nov): 32.1 lakh units (10.4% of total vehicle sales, up from 7.9% last year), with November hitting an all-time monthly high of 3.45 lakh units.
+- JSW Steel: November consolidated crude steel production +16% YoY to 24.40 lakh tonnes; Indian capacity utilization at 90%.
+- UPL withdrew its proposed restructuring scheme for consolidating domestic and international crop protection businesses.
+- WTI crude traded around $82/bbl; Gold traded near $3,780/oz.
+## Niyam
+- [new/yes] Defence consortium lead stock momentum entry: Buy stocks surging over 5-9% on multi-fold volume spikes (greater than 7x normal volume) following major national defence order announcements like the AMCA prototype program. | entry: Buy on high volume breakout exceeding 7x average volume when a consortium win is announced | exit: Trailing stop loss or momentum exhaustion | stop: Previous day's low or major swing support
+- [new/yes] High volume block deal exit filter: Exit or avoid long positions in a stock immediately when marquee institutional investors (such as GQG Partners) execute massive block sales resulting in volume spikes over 50x normal levels and sharp price drops (>5%). | entry: Number nahi diya | exit: Exit long positions immediately upon confirmation of large institutional block dump with massive volume expansion | stop: Number nahi diya
+- [new/yes] High-frequency EV adoption growth screen: Invest in automobile and component manufacturers participating in electric vehicle segments when monthly EV retail sales scale past 10% of total vehicle sales and record consecutive record-breaking monthly volumes. | entry: Allocate to leading EV pure-plays or legacy auto companies with high EV contribution when monthly EV penetration > 10% | exit: Number nahi diya | stop: Number nahi diya
+- [new/yes] Steel manufacturing capacity utilization threshold: Target primary steel producers whose domestic capacity utilization remains at or above 90% alongside double-digit YoY crude steel production growth. | entry: Buy stock when domestic capacity utilization reaches >= 90% and YoY production growth >= 15% | exit: Number nahi diya | stop: Number nahi diya
+- [new/partly] Green energy joint venture infrastructure filter: Invest in established power generation utilities undertaking strategic joint ventures for green hydrogen and green ammonia projects with initial capacity commitments (e.g., >= 10,000 tonnes annually). | entry: Buy equity in partner power companies committing capital (e.g., > 100 crore) toward green hydrogen/ammonia ventures | exit: Number nahi diya | stop: Number nahi diya
+
+===== VIDEO 13 of 29 =====
+video: https://aftermarketreport.zerodha.com/p/asia-rebounds-as-us-tariffs-look
+title: Asia rebounds as US tariffs look milder than feared; Nifty edges up to close at 25,884
+channel: Zerodha Aftermarket Report (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- FII index futures net selling along with net long position holding around 23.0% and retail/HNI clients at 66% long provides positioning context.
+- FII cash market net buying streak monitored (18th straight session of buying with provisional net figures like ₹5,843 crore).
+- High-volume breakout screen tracked via stocks like Prestige Estates Projects, Action Construction Equipment, and Jupiter Wagons trading at 10x to 22x their usual volume on 52-week highs.
+- Promoter/Parent block deal execution tracked: Schaeffler Schweinfurt Beteiligungs GmbH sold a 6.5% stake via block deals at a 3% discount to previous close, accompanied by volume surge in the stock.
+- Sectoral rotation tracking: IT and realty leading over specific sessions, while consumer durables, FMCG, and auto lagged.
+## Niyam
+- [known/yes] FII index futures positions me long percentage 20% se upar hone par bullish trend aur sentiment ko track karein | entry: FII index-futures long holding >= 23% | exit: Sentiment shift or reversal in FII net positions | stop: number nahi diya
+- [new/yes] High-volume breakout setup: Stock trading at 10x or more of its usual average volume hitting a 52-week high | entry: Buy when daily volume >= 10 times average volume and price reaches 52-week high | exit: number nahi diya | stop: number nahi diya
+- [new/yes] Block deal parent stake sale momentum setup: Buy stocks where foreign parent executes large block sale at a minor discount (approx 3%) accompanied by high volume surge and mutual fund buying participation | entry: Buy on day of block deal when stock records multiple times its usual volume (e.g. 4x volume) despite promoter stake reduction | exit: number nahi diya | stop: number nahi diya
+
+===== VIDEO 14 of 29 =====
+video: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64060
+title: Auction of State Government Securities
+channel: RBI press releases (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- State Government Securities (SGS) aggregate auction amount announced is Rs 21,200 Crore.
+- Auction date is scheduled for December 01, 2026 (Tuesday) on the RBI E-Kuber system.
+- Non-competitive bidding window for individuals and eligible institutions is between 10:30 A.M. and 11:00 A.M. on the auction date.
+- Competitive bidding window is between 10:30 A.M. and 11:30 A.M. on the auction date.
+- Individual investors can participate via the non-competitive scheme through the RBI Retail Direct portal.
+- Up to 10 percent of the notified amount of each stock is reserved for non-competitive bidding, with a single bid limit of up to 1 percent of the notified amount per stock.
+- Minimum nominal investment amount for State Government Stocks is Rs 10,000 and in multiples of Rs 10,000 thereafter.
+- Auction results are announced on December 01, 2026, and payment by successful bidders must be made on December 02, 2026.
+- Investment in State Government Securities qualifies as eligible investment for banks to maintain Statutory Liquidity Ratio (SLR) under Section 24 of the Banking Regulation Act, 1949, and qualifies for the ready forward facility.
+## Niyam
+- [new/yes] State Government Securities (SGS) non-competitive bidding me participate karne ke liye RBI Retail Direct portal par December 01, 2026 ko subah 10:30 se 11:00 AM ke beech bid submit karein. | entry: Submit non-competitive bid on RBI Retail Direct portal between 10:30 AM and 11:00 AM | exit: Hold till maturity or trade via ready forward facility / secondary market | stop: number nahi diya
+- [new/yes] State Government Securities (SGS) competitive auction me yield ya price ko do decimal points tak express karte hue E-Kuber system par December 01, 2026 ko 10:30 AM se 11:30 AM ke beech bid karein. | entry: Submit competitive bid on RBI E-Kuber system between 10:30 AM and 11:30 AM | exit: Hold till maturity or secondary market exit | stop: number nahi diya
+- [new/yes] State Government Securities me invest karke banks apne Statutory Liquidity Ratio (SLR) requirements ko fulfill kar sakte hain kyunki ye securities SLR ke liye eligible investment maani jaati hain. | entry: Allocate capital to State Government Securities during primary auctions | exit: Maturity or liquidation via ready forward facility | stop: number nahi diya
+
+===== VIDEO 15 of 29 =====
+video: https://aftermarketreport.zerodha.com/p/cooling-oil-prices-keep-niftys-winning
+title: Cooling oil prices keep Nifty's winning momentum alive; Index closes above 25,250
+channel: Zerodha Aftermarket Report (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Fertilisers and Chemicals sector stocks mein jab aam taur par hone wale volume se lagbhag 30 guna zyada volume ho aur price me tezi ho toh ise momentum ke roop me dekha ja sakta hai.
+- MTAR Technologies jaisi companies me jab delivery percentage aam taur par hone wale 20% se badhkar 60% ho jaye, toh ise delivery spike ke roop me track kiya ja sakta hai.
+## Niyam
+- [new/yes] Fertilisers aur Chemicals sector ke stocks me agar aam volume se 30 guna zyada volume aur tezi ho toh khareedne par vichar karein | entry: Volume 30x hone par aur price gain par | exit: momentum kam hone par | stop: pichle din ka low
+- [new/yes] Agar kisi stock me delivery percentage aam 20% se badhkar 60% ya usse upar ho jaye toh ise delivery spike maankar track karein | entry: delivery spike dekhne ke baad | exit: trend badalne par | stop: support ke niche
+
+===== VIDEO 16 of 29 =====
+video: https://www.youtube.com/watch?v=gtw0hTvgFY8
+title: Gold & Silver Are Crashing. Here's What Nobody Wants to Admit
+channel: brand me
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Precious metals can experience massive historical corrections, such as gold dropping 34% to 49% and silver crashing up to 58% or more from peak levels during historical market cycles.
+- Rapid price expansion driven by retail FOMO and heavy margin leverage often leads to violent unwinding when exchanges raise margin requirements.
+- Opportunity cost and time (waiting years or decades for a recovery) represent a significant cost in holding assets through prolonged cyclical drawdowns.
+- Macro factors such as rising interest rates, stronger local currency relative to USD, and industrial substitution away from high-priced commodities suppress metal demand.
+## Niyam
+- [new/yes] Avoid holding highly leveraged precious metal positions when exchange margin requirements increase significantly during speculative peaks | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+
+===== VIDEO 17 of 29 =====
+video: https://www.youtube.com/watch?v=hm32UxQF9ew
+title: 2027 Predictions से ₹1 करोड़ तक! Jai Madaan के साथ Anil Singhvi का धमाकेदार Rapid Fire
+channel: Zee Business
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+है। बहुत सारे सवाल हैं मेरे मन में। आपने कब सोचा कि मुझे एस्ट्रोलॉजी और ये सारी जो पूरी नॉलेज है ये लोगों तक पहुंचानी चाहिए, शुरू करना चाहिए। आपका इंटरेस्ट कब और कैसे आया और कैसे आपने शुरुआत की? इंटरेस्ट तो 8 साल की उम्र ... काफी लोग हैं चाहे वो एक कॉमन मैन हैं, चाहे सेलिब्रिटीज हैं जो आपकी एडवाइस लेते हैं उनको बड़ा बेनिफिट होता है, बड़ा फायदा होता है। ये समझाएं हमारे जो व्यूअर हैं ज्यादातर स्टॉक मार्केट के इन्वेस्टर्स हैं। चाहे वो गोल्ड, सिल्वर ... को फॉलो करेंगे, वाओ! बहुत अच्छा पॉइंट है। ये तो कई बार मैंने ऐसे लोगों को देखा है कि मेरी किस्मत में बहुत पैसा लिखा है और फिर काम करना बंद कर दें। तो आपको अपना कर्म तो करना ही पड़ेगा। का घर है नौवां घर, कर्म का घर है दसवां ... हमारी सोच, हमारी उम्मीदें, हमारे फेलियर्स, हमारी एक्सपेक्टेशंस, ये जो कलेक्टिव एनर्जी है, इसको चलाने वाले जो लोग हैं, उन पर असर होता है और जब उस दौर पर, उस अपॉर्चुनिटी पर, उन लोगों पर असर होता है तो जरूर तय बात है कि मार्केट पे भी असर हमारे स्टॉक मार्केट में कहते हैं कि अगर दो लोग एक ही समय एक ही शेयर खरीदें तो भी हो सकता है एक पैसा बनाए, एक नुकसान कर दें क्योंकि अगर पैनिक हो, स्टॉक नीचे आए और लॉस में बेच दें या फिर दोनों इन्वेस्टर एक जल्दी बेच ... चलता है? जब ट्विन्स एक जैसा नहीं कर सकते, एक थंब प्रिंट दूसरे से नहीं मिलता तो ये कैसे संभव है कि दो लोगों का डिसीजन और रिजल्ट एक जैसा होगा? स्टॉक मार्केट इज नॉट जस्ट अबाउट इन्वेस्टमेंट। ये सूझबूझ और सब्र दो चीजों का खेल ... लगता है क्या तेजी होगी अच्छा चलेगा या थोड़ा मामला इस दिवाली के बाद अपना काम समझा सकती हूं। मैं आपको यह बता सकती हूं कि सितारों की ग्रह क्या कह रही है और उससे आज तक के जो पैटर्न्स हैं उस निष्कर्ष को शेयर कर सकती हूं। 2027 को हम चार पैटर्न में डिवाइड करेंगे। यह तो साल खत्म। राइट। दिस इज ओवर। हम्म। पहला चरण जो होगा जनवरी से लेकर मार्च एंड तक का इसको मैं कहूंगी झूलना क्योंकि इस समय बहुत सारी चीजें होंगी। इस समय बेसिकली वक्री होंगे मंगल और गुरु ... करके बाद में अपने व्यूअर्स के लिए लगा दीजिएगा। आप उम्र के साथ-साथ अपना पासपोर्ट देखिए। आप सिग्नेचर बदलते हैं, आपका माइंडसेट बदलता है। [नाक से की जाने वाली आवाज़] सिग्नेचर कहां दिखता है? एक आपका बैंक को दिखता है, आपका प्रॉपर्टी ... रहोगे या नहीं रहोगे। तो जिसमें आपकी गारंटी नहीं है तो आप तो आप क्या लोगों को एश्योरेंस दोगे? पर वही बात है ना प्रारब्ध और अपने कर्म की बात है। क्योंकि उनके हिसाब से तो वो ठीक ही कर रहे होंगे तभी वो कर रहे हैं। मुझे लगा शायद ... कैसे सुधरेगा? प्रेडिक्शन एकदम सही है फिर अगर वो नहीं सुधरेंगे तो अगले एक साल मार्केट वोलेटाइल रहना ही है फिर कुछ नहीं हो सकता। 8:00 बजे मेरा शो शुरू करता हूं तो मैं ये चाहता हूं कि जब 8:00 बजे से जनरली 8:30 8:40 तक मेरा एनालिसिस ... पता चले? आप तो 9:00 बजे चेक कर ही लेते हैं कि आपका एनालिसिस तो ऐसा है कि रोज सुबह 8:00 बजे एग्जाम देना है, 3:30 बजे मार्केट बंद होता है रिजल्ट आ जाता है कि आज अनिल जी फेल हुए हैं पास। ऐसा नहीं है एक आप डिप्लोमेटिकली हमेशा ... भी है। तो इससे आपकी राशि का कोई लेना देना नहीं है। एक 1/12 पीपल तो एक राशि के होंगे ना और उसी में से कुछ लोग एक लग्न के भी होंगे तो कहीं ना कहीं एक राशि बहुत तरीके से आपको अफेक्ट करती है। लेकिन 12वां घर बताता है कि आप जो ... जब मैं आपको प्रॉपर्टी दिखाऊंगा। आप बोलोगे सही आदमी है पैसा लेके भागेगा नहीं इसको काम दे देते हैं। तो आपकी घड़ी जो 50 लाख की है वो सडनली आपकी इन्वेस्टमेंट बन गई क्योंकि इससे आदमी ने आप पर ज्यादा रिलायबली भरोसा किया। तो आपका ... दर्शकों के बीच में जाता हूं, मिलता हूं, बात करता हूं, कई लोगों से बात करता हूं। मेरे काफी दोस्त हैं जो आपको फॉलो करते हैं और आपकी एडवाइस को बहुत सीरियसली लेते हैं, समझते हैं और काफी फायदा भी हुआ है। इसी तरह से आप लोगों का
+
+===== VIDEO 18 of 29 =====
+video: https://www.youtube.com/watch?v=jfKzgbgUIlA
+title: 🔴Volume + PRICE ACTION Strategy 📊 ‼️Price action Mastery ‼️Pkr Trading
+channel: Pkr Trading
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+प्राइस एक्शन के साथ हम जिस टूल को कंबाइन करने वाले हैं, उसका नाम है वॉल्यूम। ... कौन से मूव के पीछे असली ताकत है, कौन सा ब्रेकआउट फेक है, कौन सा ब्रेकआउट रियल है और कहां पर मार्केट में मैनपुलेशन हो रही है, यह सब कुछ वॉल्यूम हमें बताता है। ... ट्रेंड, ब्रेकउट्स, मार्केट टॉप्स और बॉटम्स कैसे आइडेंटिफाई करने हैं और कैसे आप वॉल्यूम प्लस प्राइस एक्शन को यूज करके अपनी ट्रेडिंग एक्यूरेसी को बढ़ा सकते हैं। वीडियो बहुत ही इंपॉर्टेंट और एडवांस्ड होने वाली है क्योंकि वॉल्यूम एक ऐसा टूल है जो हर मार्केट में और सभी टाइम फ्रेम पर बेस्ट वर्क करता है। ... वॉल्यूम यह दिखाता है कि कितने लोग बाय या सेल कर रहे हैं। ... प्राइस एक्शन तभी वैलिड माना जाता है जब उसके पीछे वॉल्यूम का सपोर्ट हो। अगर प्राइस ऊपर जा रहा हो लेकिन वॉल्यूम कम हो तो मूव वीक या फेक ब्रेकआउट हो सकता है। जबकि अगर प्राइस ऊपर जा रहा हो और वॉल्यूम भी स्ट्रांग हो तो बायरर्स के एक्टिव होने और ट्रेंड में ताकत मौजूद होने की पुष्टि होती है। ... और यह सारे लॉस वॉल्यूम और प्राइस एक्शन के साथ फाइनेंसियल मार्केट्स में डीपली लिंक्ड हैं। ... इसलिए फ्यूचर में जब प्राइस इन ज़ों्स पर आता है तो एक्यूमुलेशन या डिस्ट्रीब्यूशन देखने को मिलता है। ... अब थर्ड लॉ एफर्ट वर्सेस रिजल्ट के अनुसार चार्ट पर प्राइस एक्शन को हमेशा नीचे दिख रहे वॉल्यूम के साथ मैच होना चाहिए। अगर वॉल्यूम स्ट्रांग है और प्राइस भी प्रोपोर्शनल मूव दिखा रहा है तो प्राइस एक्शन नॉर्मल और लॉजिकल है। ... इसलिए चार्ट पर दिखने वाला हर प्राइस मूवमेंट वॉल्यूम द्वारा सपोर्टेड होना जरूरी है और इसके वैलिडेशन का एनालिसिस कैंडल बाय कैंडल किया जाता है जो हर टाइम फ्रेम पर सेम रहता है। ... जनरली कैंडल पिछली कैंडल के क्लोज के पास ओपन होती है और ट्रेडिंग के दौरान प्राइस ऊपर नीचे होता रहता है। ... अगर बयरर्स स्ट्रांग होते हैं तो कैंडल ग्रीन क्लोज होती है। यानी कैंडल की क्लोजिंग उसके ओपन से ऊपर होती है और अगर सेलर स्ट्रांग होते हैं तो कैंडल रेड क्लोज होती है। यानी कैंडल की क्लोजिंग उसके ओपन से नीचे होती है। कैंडल में अपर और लोअर विक्स भी होती हैं। अपर विक बताती है कि बयरर्स ने प्राइस को ऊपर पुश किया लेकिन होल्ड नहीं कर पाए और लोअर वग बताती है कि सेलर्स ने प्राइस को नीचे पुश किया पर होल्ड नहीं कर पाए और यही दोनों विक्स सपोर्ट रेजिस्टेंस लेवल्स का इंडिकेशन भी देती हैं। यानी अगर किसी कैंडल में अपर वीक बनती है और उसके बाद प्राइस नीचे गिर जाता है तो यह अपर वीक रेजिस्टेंस बन जाती है। और इसी तरह अगर किसी कैंडल में लोअर वीक बनती है और उसके बाद प्राइस ऊपर उड़ जाता है तो यह लोअर वीक सपोर्ट बन जाती है। अगर किसी कैंडल का बॉडी छोटा होता है और विक्स दोनों तरफ ऑलमोस्ट इक्वल होती हैं तो इसका मतलब है कि मार्केट में कंफ्यूजन है और ऐसी कैंडल्स को अवॉइड करना चाहिए। अब अगर अगली कैंडल ओपन होकर पहले थोड़ा नीचे आकर लो बनाती है फिर ऊपर जाती है और प्रीवियस कैंडल के हाई के ऊपर क्लोज कर देती है तो प्राइस एक्शन सिग्नल देता है कि इस समय बुल्स के पास पावर है यानी डिमांड सप्लाई से अधिक है। ... अगर कैंडल स्ट्रांग बनी है और वॉल्यूम भी स्ट्रांग है तो मूव वैलिड होता है। ... साथ ही अगर प्राइस थोड़ा सा मूव करे लेकिन वॉल्यूम अनयूजुअली हाई हो तो इसका मतलब ट्रेंड वीक हो सकता है। ... इसे सिंपल वर्ड्स में समझें तो आपको हमेशा ध्यान देना है कि अगर प्राइस और वॉल्यूम दोनों मैच करें तो मूव जेन्युइन होता है। ... इसमें आपको देखना है कि अगर मार्केट स्ट्रांग अप ट्रेंड में है और कैंडल्स लगातार बड़ी होती जा रही हैं तो इस मूव को वैलिड प्रूफ करने के लिए वॉल्यूम भी स्टेप बाय स्टेप सीक्वेंशियल बढ़ना चाहिए। यानी कैंडल बड़ी होती जा रही है तो वॉल्यूम बार्स भी बड़े होने चाहिए। ... लेकिन अगर प्राइस की कैंडल्स तो बड़ी हो रही हैं पर वॉल्यूम उतना इनक्रीस नहीं हो रहा है तो यह मूव वैलिड नहीं माना जाता और इससे यह संकेत मिलता है कि मार्केट में मैनपुलेशन हो सकता है। ... जहां अगर मार्केट स्ट्रांग डाउन ट्रेंड में है और कैंडल्स लगातार बड़ी हो रही हैं तो रियल सेलिंग यानी ट्रू डिस्ट्रीब्यूशन तभी मानी जाएगी जब वॉल्यूम भी उसी हिसाब से बढ़ रहा हो। ... वॉल्यूम की एक और टेक्निक यह कहती है कि अगर प्राइस किसी सपोर्ट लेवल पर आता है और वहां ऐसी कैंडल्स बनती हैं जिनकी लोअर विक्स लंबी होती हैं तो इसका मतलब है कि उस समय मार्केट में बयरर्स एक्टिव हैं और प्राइस को ऊपर पुश करने की कोशिश कर रहे हैं। ... अगर वॉल्यूम भी स्ट्रांग बार्स के साथ बढ़ रहा है तो यह एक वैलिड रिजेक्शन माना जाता है और प्राइस यहां से बुलिश मूव कर सकता है। लेकिन अगर सपोर्ट लेवल पर बुलिश रिजेक्शन दिख तो रहा है पर वॉल्यूम बार्स छोटे-छोटे बन रहे हैं और स्ट्रांग नहीं है तो इसका मतलब है कि बाइंग प्रेशर फेक है और ऐसी जगह पर ट्रेड प्लान नहीं करना चाहिए क्योंकि ऐसे रिजेक्शन अक्सर फेल हो जाते हैं। अब चलिए समझते हैं कि वॉल्यूम को इस्तेमाल करके ब्रेकआउट्स को कैसे ट्रेड करना है। वॉल्यूम के बेसिस पर ब्रेकआउट को ट्रेड करने के लिए आपको देखना है कि जब भी प्राइस इस तरह से स्ट्रांग मूव के साथ किसी सपोर्ट या रेजिस्टेंस को ब्रेकआउट करता है और इस दौरान वॉल्यूम भी हाई हो तो आपको वेट करना है कि ब्रेकआउट के बाद जब प्राइस एक पुलबैक करें और इस पुलबैक के दौरान वॉल्यूम भी डिक्रीज होता हुआ दिखे तो आपको वेट करना है कि प्राइस इस सपोर्ट लेवल पर कोई बुलिश रिवर्सल का सिग्नल दिखाए। अगर इस सपोर्ट पर कोई बुलिश रिवर्सल कैंडल स्टिक्स का फॉर्मेशन देखने को मिलता है तो आप यहां से लॉन्ग ट्रेड में एंटर कर सकते हैं क्योंकि ऐसे में प्राइस के बुलिश मूव करने के चांस बहुत अधिक होते हैं। ... उसके बाद देखिए जब प्राइस ने एक पुलबक दिया है तो यहां पर एक रेजिस्टेंस लेवल बन गया है। अब पुलबैक के बाद देखिए जब प्राइस दोबारा से ऊपर गया हुआ है तो इस रेजिस्टेंस लेवल को स्ट्रांग वॉल्यूम के साथ ब्रेकआउट कर दिया है। ... अब देखिए ब्रेकआउट के बाद जब प्राइस एक रिट्रेसमेंट करने लगा है तो यहां पर वॉल्यूम भी डिक्रीज़ होता हुआ दिख रहा है। ... अब देखिए इस सपोर्ट लेवल पर हमें एक बुलिश पिन बार कैंडल का फॉर्मेशन भी देखने को मिल रहा है। ... इस सेटअप में एक रूल आपको याद रखना है कि अगर आप इस सेटअप को ट्रेंडिंग मार्केट के दौरान इस्तेमाल करेंगे तो इससे आपकी एक्यूरेसी और ज्यादा इंक्रीस हो जाती है। ... इस एपिसोड में हमने जो कुछ भी सीखा उसका कंप्लीट फ्री सिंपल नोट हमने पीकेआर ट्रेडिंग ऐप के अंदर फ्री मटेरियल वाले ऑप्शन में अपलोड कर दिया है। ... जहां पर स्मार्ट मनी माइंडसेट से सिंपल तरीके से चार्ट को समझकर कॉन्फिडेंस के साथ हाई प्रोबेबिलिटी एंट्री एग्जिट करना सिखाया जाता है ताकि आप मार्केट के हर मूव को समझकर स्मार्ट डिसीजन ले सकें बिना ओवर ट्रेडिंग किए।
+
+===== VIDEO 19 of 29 =====
+video: https://www.youtube.com/watch?v=kIEMA0BQ0iw
+title: NIFTY 50 EXPIRY DAY! நாளை BIG MOVE வரப்போகுதா? 😱 | முக்கிய SUPPORT & RESISTANCE LEVELS
+channel: Next Generation Traders
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+मंगलवार निफ्टी एक्सपायरी का दिन। एक्सपायरी डे। ... ठीक है, निफ्टी सुबह खुला, देखा कि हल्का गैप डाउन ओपनिंग है, पिछले क्लोज के आसपास । ... बीच में क्या हुआ कि एक बुलिश एनगल्फिंग पैटर्न था। ... फिर इस जगह पर बाजार ने एक रिवर्सल कैंडल दिया। ... प्रीमियम ने 1: 2 का लक्ष्य तो पूरा कर लिया था। ... हालाँकि, प्रीमियम में हमारा 70 पॉइंट्स का लक्ष्य हिट हो सकता था। ... दोपहर 2:30 बजे के बाद देखा तो बाजार मजबूती से ऊपर की ओर गया और आज दिन का समापन किया। इसमें 5 मिनट के चार्ट पर हमें बीच-बीच में पुष्टि मिल रही थी। ... तो हमारे लिए बात यह है कि ये जो स्तर एक के बाद एक सपोर्ट के रूप में काम कर रहे हैं, वे सब एक ही कैंडल स्ट्रक्चर बना रहे हैं। ... इसके आगे अगर हमें किसी और चीज़ पर ध्यान देना है, तो इसमें एक पैटर्न स्ट्रक्चर बनने की संभावना है। ... अगर सरल शब्दों में देखें तो, यह पैटर्न का स्ट्रक्चर है। ... उसके बाद क्या हुआ कि ऑल टाइम हाई पर, यानी इस साल के ऑल टाइम हाई पर, मार्केट ने बाइंग का अवसर बनाने के बजाय सेलिंग का अवसर बनाया और यहाँ से गैप-अप के साथ खुलकर लगातार बिकवाली हुई। तो अब यहाँ से मार्केट फिर से अप-ट्रेंड में जाता है, तो इसके ऊपर हमारे लिए बहुत महत्वपूर्ण स्तर 25,993 यानी 26,000 है, जो एक मनोवैज्ञानिक रेजिस्टेंस लेवल है, अगर यहाँ से फिर से सेलिंग होती है, तो यह लो पॉइंट को तोड़ देगा। ... तो कल एक्सपायरी के दिन हम इस तरह की मूवमेंट की उम्मीद कर सकते हैं। ... क्योंकि इस स्ट्रक्चर की सेलिंग को लेकर, लोग इसके नीचे आने पर ही एंट्री पर ध्यान केंद्रित करेंगे। ... अगला, अगर हम एक दिन के नजरिए की जांच करें, तो बाजार ने एक सामान्य न्यूट्रल कैंडल बनाई है जो हरी है और हमें अपट्रेंड की ओर धकेला है। ... कुल मिलाकर 222 अंक यानी आज 0.87%की सकारात्मक बढ़त के साथ बाजार बंद हुआ है। 15 मिनट के चार्ट पर मेरी ट्रेडिंग योजना क्या है, वह यह है, यह स्तर अब बेकार है। ... अगर यहाँ सपोर्ट लेता है, तो हमारा अगला ध्यान किस तरफ है, जैसा कि हमने उम्मीद की थी, हमें 860 तक जाना चाहिए। ... तो अगर 26,000 से बिकवाली आती है, तो क्या संभावना है, इस हाई के ऊपर उसे टिकना नहीं चाहिए। ... उसमें 15 मिनट की रिवर्सल कैंडल हो तो भी ठीक है। 5 मिनट की रिवर्सल कैंडल हो तो भी ठीक है। ... क्योंकि अगर गैप अप खुलता है, तो सामान्य बाजार के क्लोजिंग तक आकर सपोर्ट लेने की संभावना है। ... गैप अप खुलने के बाद 797 पर रिवर्सल कैंडल चाहिए। उस 797 के भीतर रिवर्सल कैंडल्स होनी चाहिए।
+
+===== VIDEO 20 of 29 =====
+video: https://www.youtube.com/watch?v=nURwsRerjiI
+title: IT Index 9 महीने के High पर, IT Stocks में तगड़ी खरीदारी क्यों?
+channel: Zee Business
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+अगर ओरेकल देख तो 9.5% AMD एनvीडिया ब्रॉडकॉम देखें तो 7 से लेके 8% Intel Micro Microsoft देखें तो 3 से लेके 6 7% की यहां पे गिरावट बनती हुई नजर आई। ... और रिपोर्ट के जरिए खबर यह भी निकल के आ रही है कि ओपन एआई के जो एनुअल रेवेन्यू है वो नवंबर में करीबन 50 बिलियन के पास का रहा था जो कि उनके खुद के इंटरनल टारगेट से 20% कम है। ... तो इस खबर की वजह से भी एनवीडीए में जो है करीबन 7.5% की गिरावट बनती हुई नजर आई है।
+
+===== VIDEO 21 of 29 =====
+video: https://www.youtube.com/watch?v=q6FXSUGjk8M
+title: Fed Meeting: Gold-Silver में भूचाल? Fed के फैसले से टूटेंगे भाव या आएगी तेजी | 25 bps Rate Hike
+channel: Zee Business
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+देखिए फेड की मीटिंग से पहले गोल्ड शिव में जो प्रॉफिट बुकिंग आ रही है उसका रीजन यह है कि लोग चाहते हैं कि फेड की मीटिंग से कोई बड़ी पोजीशन ना रखें और कहीं ना कहीं एक अनसर्टेनिटी का माहौल है तो ऐसा लगता है कि वो ये सोच रहे हैं कि आगे मार्केट किस मूव में जा सकता है तो उसके लिए वो पहले से ही प्रॉफिट बुक करके रखना चाहते हैं। ... तो उससे बेटर है कि अगर आप ज्यादा बड़ी पोजीशन कैरी ना करें और एक प्रॉफिट बुक करके चल तो आगे बेहतर स्टेप उठा सकते हैं। ... हालांकि टू बेसिस पॉइंट से इंटरेस्ट रेट बढ़ने की एक्सपेक्टेशन केवल 4% है और जिस तरीके से यूएस के डाटा आ रहे हैं तो लग नहीं रहा कि शायद टू बेसिस पॉइंट इंटरेस्ट रेट इंक्रीस होंगे। ... बट अगर वो दो भी स्टेटमेंट देते हैं कि आगे वो इंटरेस्ट रेट कट करेंगे या इंटरेस्ट रेट को नहीं बढ़ाएंगे तो फिर वो मार्केट के लिए सपोर्टिव होगा। ... तो सर एमसीएक्स गोल्ड एंड सिल्वर में इंपॉर्टेंट सपोर्ट लेवल्स रेजिस्टेंस लेवल आपके हिसाब से क्या कुछ होंगे? गोल्ड की अगर बात करें तो गोल्ड में यहां पर इंपॉर्टेंट सपोर्ट है $1,25,000 का या यूं बोले कि $3600ेंट सपोर्ट है। रेजिस्टेंस है $3,900 या यूं कहें कि $1,35,000ेंट रेजिस्टेंस है। सिमिलरली सिल्वर में इंपॉर्टेंट सपोर्ट है $1,520,000 रेजिस्टेंस है ऊपर में $1,65,000। ... डोमेस्टिक मार्केट में इंटरनेशनल मार्केट में इंपॉर्टेंट सपोर्ट है $2 का। रेजिस्टेंस है $50। ... क्योंकि बहुत से लोग अभी बीते एक महीने के अंदर या दिसंबर के स्टार्टिंग में और नवंबर के एंड में सोने या चांदी में इन्वेस्ट करने की सोच रहे थे।
+
+===== VIDEO 22 of 29 =====
+video: https://www.youtube.com/watch?v=rbgPU1ySRAY
+title: सुपरट्रेंड & EMA का अद्भुत सेटअप|This Supertrend+EMA Strategy Works Fantastic|Supertrend & EMA Combo
+channel: Analyse with Rajesh
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+दोस्तों, चाहे आप ऑप्शन बाइंग करना चाहें या इंट्राडे करना चाहें या स्विंग ट्रेडिंग करना चाहें, डायरेक्शन और मोमेंटम ये दोनों कंफर्म होना चाहिए। ... तो दोस्तों, यह हम लोग आ गए चार्ट के ऊपर में और अब इस चार्ट में यहां पे मोमेंटम बढ़िया है। ... जितना लोअर टाइम फ्रेम लीजिएगा थोड़ा विप ज्यादा रहेगा और बेटर ट्रेड के लिए बढ़िया है कि आप चार्ट को हायर टाइम फ्रेम में देखिए और उसके बाद फिर लोअर टाइम फ्रेम में ट्रेड कीजिए। ... प्राइस हायर हाई लोअर लो बना रहा है। ... आपको दो मूविंग एवरेज और एक सुपर ट्रेंड लगाना है। ... तो मूविंग एवरेज लेना है तो दो बार अपने क्लिक करेंगे और अगर ट्रेडिंग व्यू में ले रहे हैं तो कोई भी मल्टी ईएमए का इंडिकेटर आप यूज़ कर सकते हैं। ... 11 मूविंग एवरेजेस एक साथ में मिल जाते हैं। ... तो डेल्टा एक्सचेंज में या जो ब्रोकर टर्मिनल्स हैं वहां पे इंडिकेटर का कोई रेस्ट्रिक्शन नहीं है। ... तो यहां पे मैंने दो मूविंग एवरेजेस लगाया है और एक सुपर ट्रेंड। तो यह दो मूविंग एवरेजेस हैं और यह एक सुपर ट्रेंड है। ... इनपुट्स में जाने का है और यहां पर पीरियड को तीन कर देने का है और सोर्स को ओएचएलसी कर देने का है। ... उसके बाद दूसरा जो मूविंग एवरेज है इसमें भी केवल 12 का लेंथ ले लेने का है। ... सुपर ट्रेंड के हम लोग इनपुट में जाएंगे और यहां पे जो लेंथ है इसको वन कर देंगे और फैक्टर को भी वन कर देंगे। ... बाय सिग्नल देने के बाद 12 के मूविंग एवरेज के ऊपर गया। तो जब सुपर ट्रेंड बाय सिग्नल देने के बाद 12 के मूविंग एवरेज के ऊपर जाए और थ्री का मूविंग एवरेज इसके ऊपर हो तो वहां पे हमारी एंट्री बनेगी। ... हमारी एंट्री तब होगी जब सुपर ट्रेंड 12 के मूविंग एवरेज को क्रॉस करके नीचे जाएगा। ... तो जैसा कि हमने बताया कि सुपर ट्रेंड सेल सिग्नल दे के जब तक 12 के मूविंग एवरेज के नीचे नहीं जाएगा तब तक हमारा ट्रेड नहीं होगा। ... सेल सिग्नल दिया लेकिन 20 के मूविंग एवरेज के नीचे कहां गया? ... यह तीनों ही सिग्नल्स पर हमारी एंट्री नहीं होगी क्योंकि 12 का मूविंग एवरेज हमको प्रोटेक्ट कर रहा है। ... उदाहरण के लिए देखिए यहां पे सेल सिग्नल हुआ और सुपर ट्रेंड कन्वीनिएंटली विदाउट सिग्नल चेंज किए रेड लाइन के साथ ही 12 के मूविंग एवरेज के नीचे गया। ... जब तक ये तीन का मूविंग एवरेज सुपर ट्रेंड को क्रॉस नहीं कर जाता। ... इस कैंडल के फॉर्मेशन के समय ही आपको एंट्री मिल गई। ... नेक्स्ट कैंडल इसके नीचे जा रही है तो यहां पे हमारी एंट्री इकट्ठे हो सकती है। ... तो जब यहां पर क्रॉस ओवर हो गया तो हमारा ट्रेड जो है वहां पर एग्जिट हो जाएगा और साथ में आपका जो ट्रेलिंग एसएल है स्विंग लोस पे वो चलते रहेगा तो जैसे आया हुआ प्रॉफिट आपका जाएगा भी नहीं अगर कोई डिले सिग्नल होता है तो तो हायर टाइम फ्रेम अगर आप लेंगे जैसे कि बीटीसी में अगर आप 4 घंटे का टाइम फ्रेम लेते हैं तो ये सिग्नल बहुत ही आपको बेहतरीन काम करेंगे क्योंकि 4 घंटे की अगर तीन-चार कैंडलें आपके फेवर में मिल गई तो भले यहां पे मार्केट आपको चौपी लग रहा है लेकिन ये 4 5000 का मूवमेंट आपको दे देगा बहुत कम चांसेस चांसेस ऐसे होंगे जहां पर कि आपका बिना कुछ पाए ऐसे लिट हो जाएगा या आपका ट्रेड नेगेटिव में जाए। ... तीन का मूविंग एवरेज नीचे आ गया। ... यहां पे बुलिश हुआ और 12 के ऊपर चला गया और साथ में तीन का मूविंग एवरेज सुपर ट्रेंड के ऊपर है। ... कोई भी चीज 100% नहीं काम करती है। लेकिन क्या है कि इससे ट्रेड एक्यूरेसी काफी बढ़ेगी और आपको पता है एकदम फिक्स है आपका हिसाब किताब कि हमको एंट्री कब करने का है? ... अगर आप 1000 लॉट से बीटीसी ट्रेड कर रहे हैं और आपको 6 7000 पॉइंट का जो कि बहुत बड़ी बात नहीं है। ... यहां से राइडिंग और अभी तक आप कोई एग्जिट करने की जरूरत नहीं है क्योंकि कंडीशन वैसा नहीं बता रही है और सबसे बेहतरीन बात यह है कि इसको केवल क्रिप्टो में नहीं आप कहीं भी यूज़ कर सकते हैं। ... और अगर आपको बेनिफिशियल लगता है तो स्मॉलर लॉट से शुरू कीजिए और धीरे-धीरे ऐसा समय आएगा कि आप 1000 2000 लॉट तक भी पहुंच जाएंगे। लेकिन ये याद रखिएगा अपने रिस्क रिवार्ड को मेंटेन करके चलिए और एसएल ट्रेलिंग एसएल ये दो चीजें आपके लिए हथियार हैं जिनको कि नहीं भूलने का है।
+
+===== VIDEO 23 of 29 =====
+video: https://www.youtube.com/watch?v=tcag171Hi8M
+title: Is This the Right Time to Invest? Sunil Singhania on Market Cycles, Corrections & Long-Term Gains
+channel: ET Now
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Sunil Singhania notes that during major geopolitical conflicts or crises (like Russia-Ukraine, COVID, or energy price spikes), markets tend to bounce back fast once events settle, making adverse market conditions historically better entry points for outsized returns.
+- India's domestic-focused economy provides relative immunity, and once raw material availability, energy constraints, and supply chain issues normalize, corporate profit growth is expected to return to the 15-18% trajectory.
+- Crude oil price spikes ($10 rise in crude widens India's current account deficit by roughly $15 annually and stokes inflation) exert near-term pressure on interest-rate sensitive sectors like banks, infrastructure, and real estate, pushing yields up.
+- IT and pharma sectors act as defensives during high-inflation or crude shock environments, with potential 1-2% positive tailwinds from currency depreciation (rupee movements).
+- Longer-term thematic tailwinds include sectors benefiting from Middle East rebuilding, supply chain diversification away from the Strait of Hormuz (pipelines, infrastructure), and a heavy push toward renewables, particularly solar-oriented sectors.
+- Portfolio restructuring and exits from specific small-cap holdings are triggered by three primary reasons: valuations exceeding comfort levels, business performance not aligning with initial expectations, or reallocating finite capital into better opportunities.
+- Portfolio churn is maintained at 10-15% annually, ensuring an average holding period of 5 years or longer to compound long-term wealth.
+## Niyam
+- [new/partly] Invest in adverse market conditions or macro shocks (such as geopolitical conflicts or pandemics) when portfolios are in the red, as historical patterns show outsized returns are made during adversities rather than peak market times. | entry: Deploy capital during market corrections driven by macro or geopolitical shocks | exit: Hold through 3-5 year economic cycles as recovery materializes | stop: number nahi diya
+- [new/yes] Rotate capital into defensive sectors like IT and pharma during periods of high crude oil prices, rising bond yields, and macro inflationary pressures. | entry: Allocate to IT and pharmaceutical sectors when crude oil and inflation spike | exit: Exit or rebalance when macro energy shocks de-escalate | stop: number nahi diya
+- [new/no] Target long-term structural investments in renewable energy, specifically solar-oriented sectors and infrastructure plays benefiting from supply chain shifts away from the Strait of Hormuz. | entry: Buy solar and renewable energy component manufacturers on macro dips | exit: Hold for multi-year structural compounding | stop: number nahi diya
+- [new/yes] Maintain a low portfolio annual churn rate of 10-15% to allow an average holding period of 5 years or more for long-term wealth compounders. | entry: Select high-conviction businesses with multi-year holding horizons | exit: Exit only if valuations become significantly excessive, thesis fails, or a demonstrably better opportunity arises | stop: number nahi diya
+
+===== VIDEO 24 of 29 =====
+video: https://www.youtube.com/watch?v=uT5l2QDSOLs
+title: Gold-Silver Update: Gold Silver में बड़ी तेजी! Axis का नया Target, अब ₹1.32 लाख तक जाएगा सोना?
+channel: Zee Business
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+7 दिसंबर 2026 की एक्सिस सिक्योरिटीज की इस रिपोर्ट के मुताबिक एमसीएक्स गोल्ड ने पिछले हफ्ते करीब 3.8% की तेजी दर्ज की और ₹1359 प्रति 10 ग्राम पर यह जाकर बंद हुआ। वहीं चांदी की अगर हम बात करें तो उनमें 6.1% की बढ़त देखी गई और यह ₹162101 प्रति किलो पर जाकर बंद हुई। ... अब गोल्ड के लिए 13,31,000 का जो लेवल है वो बहुत इंपॉर्टेंट रेजिस्टेंस है। अगर कीमत इस लेवल के ऊपर वीकली क्लोजिंग देती है तो अगला टेक्निकल लेवल 13,35,000 के करीब हो सकता है। ... इसके लिए स्टॉप लॉस 13,25,000 के नीचे रखने को कहा गया है और 13,500 रखा गया है और 13,32000 के टारगेट दिए हैं। यानी कि 132 इस रिपोर्ट का ट्रेडिंग टारगेट है। ... तो एक्सिस सिक्योरिटीज के मुताबिक सिल्वर ने पिछले हफ्ते करीब 6.1% की तेजी के साथ ₹1,62,000 के करीब जो है पर केजी के हिसाब से वीकली क्लोजिंग दी थी। ... अब चांदी के सामने ₹169,000 का रेजिस्टेंस है। इसके ऊपर वीकली क्लोजिंग मिलने पर कीमत ₹1,79,000 के आसपास तक जा सकती है। ... इसमें ₹1,50,000 के नीचे स्टॉप लॉस और ₹1,6,20,000 और ₹1, 66,000 के टारगेट दिए गए हैं। ... तो एक और यहां पर बड़ा सवाल बनता है कि क्या गोल्ड 132 और सिल्वर 166 का जो टारगेट है वह हासिल कर पाएंगे और क्या मौजूदा तेजी में खरीदारी का मौका है?
+
+===== VIDEO 25 of 29 =====
+video: https://www.youtube.com/watch?v=w9x_nvsvOok
+title: Stocks In News : AU Small Finance, Fortis Healthcare, BEML समेत किन शेयरों में रहेगा Action?
+channel: Zee Business
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- IPO Subscription Tracking: Monitor IPO subscription figures on the final day, specifically tracking QIB portion subscription rates exceeding 100x and retail portion demand.
+- Corporate Actions - QIP Floor Price: Track Qualified Institutional Placement (QIP) issues where the floor price is set at a premium to the current market price.
+- Promoter Related-Party Transactions & Debt Reduction: Track companies acquiring major healthcare or business subsidiaries via share-swaps where promoters simultaneously infuse capital through preferential issues strictly earmarked for debt reduction.
+- Consortium Defense Orders: Monitor multi-thousand crore defense orders awarded to manufacturing consortiums involving public sector undertakings and defense contractors for fighter jets and heavy equipment.
+## Niyam
+- [new/partly] Agar kisi newly listed ya existing company ka QIP (Qualified Institutional Placement) floor price ya indicative issue price maujuda bazar bhav se premium par nikal kar aaye, toh usme institutional demand aur funding size (jaise 4000-6000 crore) ko track karein. | entry: QIP issue price ya premium evaluation ke baad | exit: Company growth ya target achievement par | stop: number nahi diya
+- [new/partly] Aise corporate restructurings ko track karein jahan promoter related-party transactions ke zariye subsidiary me badi hissedari (jaise ~99.2%) share-swap ke madhyam se kharidein aur sath hi preferential issue ke zariye company me fresh capital infuse karke sara karz (debt) ghatane ki yojana banayein. | entry: Deal announcement aur debt reduction confirmation ke baad | exit: Debt reduction aur promoter holding consolidation ke baad | stop: number nahi diya
+
+===== VIDEO 26 of 29 =====
+video: https://www.youtube.com/watch?v=wA3ML0_iY_w
+title: TRC New Rules: विदेशी निवेशकों को बड़ी राहत, क्या बढ़ेगा FIIs का भरोसा? | Feroze Azeez
+channel: Zee Business
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+हम्म। अह हमारे साथ फिरोज सर कार्यक्रम में शामिल हो रहे हैं। फिरोज सर गुड आफ्टरनून, बहुत-बहुत स्वागत है आपका। अह इम्पोर्टेन्ट चीज़ ये है कि आज फाइनेंस मिनिस्ट्री की तरफ से एक नियम आया है। 2017 के पहले अगर आपके कोई भी इन्वेस्टमेंट्स हैं, पुराने किए गए हैं तो उनमें एक तरह से इनडायरेक्ट टैक्स के नियमों में बदलाव नहीं होगा। जिस तरह से टाइगर ग्लोबल वाले केस में हुआ था या Flipkart वाली डील में 15,000 करोड़ की टैक्स लायबिलिटी आई थी और सुप्रीम कोर्ट में भी टाइगर ... कि आप समय के बाद गोल पोस्ट बदल देंगे, बैक डेट से अगर कोई नियम चेंज करेंगे तो कोई एफआई आकर 5 10 15 साल के लिए भारत में पैसा कैसे लगाएगी? तो अब इसको दो तरीके से मैं जानना चाहता हूं। 2017 तक के नियम जितने इन्वेस्टमेंट्स हैं ... हैं हमारे पास, स्टेबिलिटी हैज़ बीन अ यूएसपी। ये टैक्स की जो अड़चन थी, अह दैट्स अ डेट्रिमेंट पॉइंट वन। पॉइंट टू, देखिए अब अब इंडियन निवेशक को एक रेट्रोस्पेक्टिव टैक्स चेंज आया था। आईपीओ के माध्यम के जो इंडेक्सेशन थे वो बदला ... अगर 2017 के बाद के कोई इस तरह के बदलाव हुए भी हैं तो उसमें कहना ये है कि ज्यादा से ज्यादा ये कि अगर आप एक पर्टिकुलर फॉर्म भरके अपनी टैक्स एजेंसी से रिलेटेड नियमों को अगर आप सामने रख दें तो हो सकता है उसमें भी फिर आपको वो ... यस अनिल सर जब भी ऐसा एक नियम आता है कि दो वक्तों में, दौर में बांटा जाता है अ देखिए 2017 वाज अ क्रुशल ईयर बिकॉज 2018 में टैक्स चेंज हुआ था, एलटीसीजी लाई गई थी वापस। बट ये एक इंपोर्टेंट ये चीज है कि जब भी कोई ऐसा नियम बदलता ... उसी के ऊपर की डेरिवेटिव इंडिया में टैक्स नहीं लगेगी तो लोग क्या करते हैं अपनी कैश पोजीशन को डेरिवेटिव में कन्वर्ट करके दुबई में जाकर बैठ जाते हैं। डू यू अंडरस्टैंड व्हाट आई एम सेइंग? सो बहुत सारी नियम है अगर एक स्टॉक है उसके फ्यूचर्स आर नॉट टैक्स्ड इन इंडिया इफ बिकॉज़ द रजिस्टर्ड ऑफिस ऑफ दैट पर्सन इज नॉट इन इंडिया। अगर आप स्टॉक खरीदते हैं फॉर एग्जांपल एक टॉप स्टॉक ऑफ निफ्टी उसके स्टॉक्स खरीदते हैं तो इट इज टैक्स्ड इन इंडियन जूरिडिक्शन, उसके डेरिवेटिव ... डिटेल्स वगैरह वो आपसे मांगेंगे और आपने कह दिया कि भई आपके वहां पर टैक्स आप भर रहे हैं, वहां के आपने रिटर्न्स बता दिए, सब कुछ बता दिया, ओके आप एक्ज़म्प्ट हैं। अब कुछ लोग इसको ये समझ रहे हैं कि नहीं यार ये तो मामला कड़ा कर दिया ... वो बताए बगैर आप दोनों जगह कैसे छूट ले सकते हैं? सो अगर ये मांगा है तो अगर फाइनेंस मिनिस्ट्री ये कहती है कि आप सिर्फ अपने रेलीवेंट दस्तावेज दे दीजिए और टैक्स की छूट ले लीजिए तो इसमें गलत क्या है? ये नियम आसान हुआ या कड़ा हुआ? ... जाती है सर्टिफिकेट मिलना अपने कितने क्लाइंटों को इंडिविजुअल क्लाइंटों को मिल जाती है इंस्टीट्यूशन हैव अ बैटरी ऑफ पीपल हु कैन गेट दिस द लीस्ट व कंट्री विल एक्सपेक्ट एटलीस्ट एन एफआईआई विल एक्सपेक्ट इस भाई एक सर्टिफिकेट तो लोगे
+
+===== VIDEO 27 of 29 =====
+video: https://www.youtube.com/watch?v=wv38yP4NGtc
+title: Stock In Action : बाजार की सुस्ती में किन शेयरों में तगड़ा Action? Coforge, Wockhardt समेत 12 Stocks
+channel: Zee Business
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+अभी तक तो 2 जून से 2 दिसंबर देखो 50% से ज्यादा 54% दौड़ लगा चुका है। और सबसे बढ़िया बात यह है पूजा कि यह उस ज़माने में रिकमेंड किया था जब है ना आईटी शेयर का नाम लेते हैं ना लोग है ना बोलते थे इसको मतलब अगर किसी को आप आईटी ... महीने में मतलब आईटी शेयर का नाम लेना भी बुरा है मतलब कि मतलब सर्टिफिकेट है इसको कुछ नहीं आता बोला देखिए आज आईटी शेयर अगर आपके लिए आप 50% का रिटर्न बताइए कहां मिलता है छ महीने में 50% और स्टिल काउंटिंग अब तो पूरी दुनिया लेने आ रही है चारचार 5% ऊपर टीसीएस ले रहे हैं लोग अब आकर ले रहे हैं ठीक है ना सो यही है आपको हिम्मत करके कॉन्ट्रा कोल लेना होता है लोगों को लगता है कि एक एआई नहीं है तो कंपनियां बंद हो जाएगी ऐसा थोड़ी होता है ठीक है अब मतलब आईटी शेयर ऐसे वैल्यूएशन पे ट्रेड कर रहे हैं मतलब जो लाइफ टाइम लो वैल्यूएशंस पे मैं ये नहीं कहता गिर नहीं सकते नहीं हो सकता लेकिन हमने तो एक ही चुना उसमें को बढ़िया काम कर गया। दूसरा हमारा था बिरला सॉफ्ट। यह भी हमारे ओपनिंग के ... शेयर था। तो 276 से लेके अभी भी ये भी 9% ऊपर है। अब आई तीसरा स्टॉक है Tata। Tata Alexi शुक्रवार को भी हमने सुबह रिकमेंड किया था कि स्टॉक में बहुत गजब का एक्शन दिख रहा है। ओपनिंग का हीरो है। आज सुबह पूजा फिर ओपनिंग के हीरो ... 10% से ज्यादा दौड़ चुका है। बहुत बढ़िया एक्शन यहां पर आया है। ये तो तीन हो गए आपके स्टॉक इन एक्शन। फिर टैन प्लेटफार्म सुबह आज ओपनिंग के हीरो में बताया था स्टॉक 5 6% की मजबूती के साथ अभी भी ट्रेड करता हुआ दिखा। यह भी हमारे ... 26% नीचे है अभी भी आएगा। इसका भी समय आएगा कभी तो आएगा। परफॉर्मस तो ठीक आ रही है। बीच में पता अभी बायबैक भी किया था थोड़े समय पहले कंपनी ने। अब ठीक है। कभी-कभी कोई स्टॉक ज्यादा समय लगा देते हैं। लेकिन अच्छी बात क्या है? मुझे देखिए 25% नीचे है स्टॉक। ठीक है? लेकिन जो बढ़ने वाले स्टॉक होते हैं वो कहीं दो-दो चारचार पांच-प गुना भी हो जाते हैं। तो अगर आपकी कैपिटल लॉस भी हो रही है तो 25-50% होती है। लेकिन एप्रिसिएशन जो मिलता है वो 500% 1000% भी हो ... थी। यह भी हमने अभी-अभी गुरु स्टॉक के तौर पर रिकमेंड किया था। टीचर्स डे के एक दिन पहले 5 तारीख को तो छुट्टी थी। टीचर्स डे के दिन हमने 4 तारीख को रिकमेंड किया। 30% करीबन करीबन दौड़ लगा चुका है वहां से। और हमने तो कहा है कि इस पे हमारे टारगेट्स मिनिमम तो 5000 के है ही हैं। और वहां से भी आपको बेचना नहीं। वहां हम रिव्यु करेंगे। फार्मा शेयर में सबसे बड़ी खास बात तो यही है ना कि अर्निंग सरप्राइज़ जो आते हैं फार्मा में वो किसी और सेक्टर में नहीं ... आपके सामने लगातार लोअर सर्किट मारता हुआ spice जेट। बिलकुल। लगातार सतर्क रहने की राय आपको यहां पर दी थी और क्यूआईपी के समय भी आपको अलर्ट कर दिया था कि स्टॉक में थोड़ा संभलकर ट्रेड करें। 18 सितंबर 2024 को लगभग 2 साल पहले तब ... भी बताया था क्लोजिंग शो में। आई मीन शुक्रवार को भी पॉलिसी के बाद और आप देखिए टॉप लूज़र्स में शामिल है। ओपनिंग के ज़ीरो में भी था। हिताची एनर्जी में भी एआई शेयरों पे दबाव की स्ट्रेटजी कल शुक्रवार को भी थी। आज भी है। दोनों दिन आप देखिए ओपनिंग के ज़ीरो में शामिल था। इसके अलावा आज इंटरेस्टिंग एक थीम रही कैपिटल मार्केट से जुड़े शेयरों की जिसमें हमने साफ कहा था आज नहीं खरीदना है। हमने हमारे ऑल टाइम पांच शेयर इसमें से बताए भी थे। लेकिन उसमें सही कहा ... हमने इस आईपीओ में पैसा लगाने की राय भी नहीं दी थी। ओपनिंग के ज़ीरो में भी आज सुबह फर्स्ट क्राई बताया था। तो यह IPO वाला एक और स्टॉक जो स्वरा बेबी है उसकी प्रमोटर कंपनी फर्स्ट क्राइ पे भी आज नुकसान
+
+===== VIDEO 28 of 29 =====
+video: https://www.youtube.com/watch?v=yKT_bTG9XaI
+title: The ONLY VWAP Strategy You Need to Master Intraday (Full Blueprint)
+channel: Divya Biharini Das
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+जनवरी 2026 में डेट अभी फाइनल नहीं हुई। एक बार जब सभी मेंबर्स सेलेक्ट हो जाएंगे कि कौन-कौन इसको अटेंड करेगा उसके बाद हम उनको उनके साथ डेट्स और इसका एजेंडा शेयर करेंगे। ... टीम आपको कांटेक्ट करके आपको एक्सेस डेट और सभी चीजें आपको बता देगी कि वर्कशॉप कब होने वाली है। ... बहुत से लोग यह समझते हैं कि मूविंग एवरेज और वीवप एक सा ही है। ... फिर आपके चार्ट पे वो प्लॉट होता है। ... क्योंकि जब वॉल्यूम की कैलकुलेशन प्राइस के साथ मिल जाती है तो मतलब जिस प्राइस के ऊपर हायर वॉल्यूम ट्रेड हुआ है वीवप वहां पे प्लॉट होता है। ... Reliance ₹100 पे चल रहा है लेकिन वीवप की वैल्यू आपको बोल बोल रहा है 95 तो मतलब 95 Reliance का फेयर वैल्यू है जिस पे मेजॉरिटी ऑफ बड़े प्लेयर्स ने जिसको आप आजकल बिग प्लेयर्स या इंस्टीट्यूशनल प्लेयर्स के नाम से बुलाते हो उन लोगों ने अपनी ज्यादा क्वांटिटी हैवी क्वांटिटी उस प्राइस पे लगाई है ना कि करंट प्राइस पे। तो फेयर वैल्यू जब हमें चार्ट के ऊपर दिखनी शुरू हो जाती है तो हाई चांसेस होते हैं कि प्राइस इन केस दोबारा अगर उस फेयर वैल्यू पे टच करेगा तो प्लेयर फिर से इंटरेस्टेड होंगे क्योंकि वो उसी प्राइस के ऊपर पहले भी उनका वॉल्यूम आया था। तो हाई चांसेस है कि दोबारा जब प्राइस उस फेयर वैल्यू को टच करेगा तो वहां से फिर से हमें एक बड़ा वॉल्यूम देखने को मिल सकता है। ... वीवप थोड़े समय पहले तक सिर्फ और सिर्फ एक इंट्राडे डे ट्रेडिंग के लिए ऑप्शन था। लेकिन जब से एंकर्ड वीवप और इसके यह सब वेरिएबल्स आए हैं तो हम इसको स्विंग लॉन्ग टर्म इवन कि ऑप्शन सेलिंग में वीकली पोजीशनल ऑप्शन सेलिंग में भी हम वीवप को बहुत अच्छे से यूज़ कर सकते हैं। ... चीजें मिस कर दोगे और फिर आप बोलोगे कि कांसेप्ट काम नहीं करता। ... क्योंकि शॉर्ट फॉर्म और 10 मिनट की क्विक डिलीवरी ने आपका ऐसा नेचर बना दिया है कि आप टाइम नहीं देना चाहते। ... देखिए मैं जितना भी मैं रिसर्च कर पाया जो कि सोशली हैेज फंड प्लेयर्स या बिग प्लेयर्स प्रेजेंट है उनके किसी Twitter से उनके किसी जो उन्होंने चार्ट शेयर किए उनसे उनकी बातों से उनकी बुक्स से उनके इंटरव्यूज से एक चीज समझ में आई कि दो इंडिकेटर्स ऐसे हैं जो बहुत ही वाइडली यूज किए जाते हैं हैे हैे हैे हैे हैे हैे हैे हैे हैे हैे हैज फंड प्लेयर्स और बिग डे ट्रेडर्स के बीच में जिसमें से फर्स्ट है वीवप और सेकंड है एसएमिक यह बहुत ही ज्यादा यूज की जाती है इसीलिए बोल बोला जाता है कि वीवप जो चार्ट पे प्लॉट होता है वह फेयर वैल्यू को दिखाता है। क्योंकि जो वह चार्ट पे हमें प्राइस वीवप का दिख रहा है वो है कि वहां पे हाई वॉल्यूम ट्रेड किया गया है। ... यह उस प्राइस को मोर वेटेजेस देता है जिसके ऊपर हाईएस्ट वॉल्यूम ट्रेड किया गया है। ... एक हाई वॉल्यूम के साथ ट्रेड किया गया है और प्राइस अभी 108 106 के आसपास चल रहा है। तो वीवप ₹100 के जहां पे हाईएस्ट वॉल्यूम ट्रेड हुआ उसी प्राइस के आसपास ही वीवप रहेगा। ... जहां पर हाईएस्ट वॉल्यूम ट्रेड किया गया है। ... जाहिर सी बात है जो भी टाइम फ्रेम इसमें 5 मिनट 15 मिनट तो उसकी डायरेक्शन भी आपको देता है। ... इसको हम काइंड ऑफ एरिया मानते हैं कि इस एरिया के आसपास इस एरिया के आसपास हाईएस्ट वॉल्यूम ट्रेड किया गया है। तो यह हमें एक हाई वॉल्यूम एरिया भी वीवप देता है। ... लेकिन एंट्री प्लान करते टाइम मैं वीवप की एक कंफर्मेशन ले सकता हूं। ... लेकिन अगर आप थोड़ा सा प्राइस एक्शन थोड़ी सी जितनी भी समझ आपके पास है अगर सिर्फ आपके पास हायर हाई हायर लोअर हाई लोअर लो की समझ है उतनी समझ भी अगर आप इसमें लगाएंगे और फिर वीवप को यूज़ करेंगे तो आप देखोगे कि वीवप में आपकी पकड़ अच्छी बन चुकी है और आप एनालिसिस अच्छे कर रहे हो मार्केट की चाल को आप समझ पा रहे हो तो जो अभी हमने देखा कि ट्रेंड अगर प्राइस इसके नीचे है तो बियरिश है ऊपर है तो बुलिश है ठीक है ये है लेकिन इसको मैं एज ए कंफर्मेशन यूज़ करूंगा। ... यहां पे इंडिकेटर्स में जाएंगे और सीधा वीवप आप यहां पे सर्च करके यहां पे करेंगे तो चार्ट में प्लॉट हो जाएगा। ... आपको सिर्फ और सिर्फ वीवप की लाइन को ही चार्ट में प्लॉट करना है ताकि थोड़ा सा समझना आपके लिए इजी हो जाए। ... तो जो शुरू के चारप कैंडल्स बनेंगी अगर उसमें वीवप डायरेक्शनल नहीं है फ्लैट है तो मतलब आज ऑप्शन सेलिंग का डे है। ... क्योंकि मोमेंटम जब भी आने वाला होगा आप देखोगे कि वीवप डायरेक्शनल होगा कि इस इनफेयर वैल्यू पे हाई वॉल्यूम ट्रेड हुआ और प्राइस इससे दूर हुआ है थोड़ा सा प्राइस ऊपर गया है तो आप उसमें एक बेंड देखोगे एक एंगल देखोगे अगर वीवप के आसपास ही प्राइस घूमता चलता जा रहा है तो मतलब यही इसकी फेयर वैल्यू है और प्राइस इससे ज्यादा दूर जा नहीं पा रहा है और एक यह रेंज बाउंड है तो मतलब अगर अगर वीवप फ्लैट है तो उस दिन आपको ट्रेडिंग नहीं करनी। ... यह स्टार्टिंग का कुछ मोमेंटम आपसे मिस होगा क्योंकि शुरू की पांच छह कैंडल्स में आप देखोगे कि वीवप कैसा है। ... यहां पे आपने शुरू की दो-तीन कैंडल्स के बाद अगर आप देखोगे तो प्राइस वीवप के आसपास ही है और वीवप फ्लैट चलता हुआ चल रहा है। ... तो कंफ्यूज मत होइएगा कि कैसे एंट्री और क्या अभी एंट्री एग्जिट की बात नहीं की। मुझे मालूम है एज ए ट्रेडर एंट्री और एग्जिट के लिए ट्रेडर जल्दी भागता है। ... और सेकंड कंडीशन क्या है कि वीवप एक बार प्राइस वीवप को ब्रेक करे और ब्रेक करने के बाद उस पे रीिटेस्टिंग करें। जाहिर सी बात है अगर आपको थोड़ा सा भी प्राइस एक्शन आता है तो रीिटेस्टिंग का मतलब है कि वहां पे एक अच्छी कैंडल बनाएं। ... कोई स्ट्रांग कैंडल बनाए जिसकी क्लोजिंग उसके हाई या लो के पास हो जो भी उसका जो भी केस चले तो बहुत ही सिंपल रूल है। ... ब्रेक करने के बाद रीिटेस्टिंग कैंडल पे एंट्री होगी। जो रीिटेस्टिंग कैंडल का हाई होगा, वह हमारा एंट्री पॉइंट होगा और जो उसका लो होगा, वह स्टॉप लॉस होगा। ... तो अगर हम चार्ट पे देखें तो फर्स्ट कंडीशन क्या है कि वीवप डायरेक्शनल होना चाहिए और सेकंड कंडीशन क्या है? ... यहां पे आपका स्टॉप लॉस होगा और यहां पे एक आपको अच्छा खासा ट्रेंड दिखेगा। ... यहां पे आपकी एंट्री यहां पे स्टॉप लॉस होगा। ... क्योंकि अगर मैं इसमें प्राइस एक्शन का यूज करूं तो इसका विन रेशियो बहुत हाई हो जाता है। ... फॉर एग्जांपल अगर हम यहां पे देखना शुरू कर दें तो यहां पे मार्केट ने एक हाई लगाया। ... लोअर हाई हो गया। ... और जब यहां पे आपको एक रीिटेस्टिंग कैंडल मिल जाएगी तो एक कंफर्मेशन आ जाएगी। इसके लो पे हम एंट्री और इसके हाई पे हम स्टॉप लॉस प्लेस कर सकते हैं। सिमिलर वे में यहां पर अगर हम देखें तो यहां पे एक हमारा स्टॉप लॉस आता है क्योंकि इसने यहां पे ब्रेक किया। ... यहां पे ट्रेड ही एक्टिव नहीं होता क्योंकि यहां पे मुझे रीिटेस्टिंग कैंडल अच्छी चाहिए थी। ... नीचे आकर यहां पे इसने हमको एक रीिटेस्टिंग कैंडल दी। ... दोबारा उसने नीचे की तरफ ब्रेक करके यहां पे उसने मुझको एक रिटेस्टिंग कैंडल दी। तो इसके हाई इसके लो पे मेरी एंट्री और यहां पे मेरा स्टॉप लॉस होगा। ... किसी के लिए टारगेट ट्रेलिंग स्टॉप लॉस हो सकता है। ... मैं एंट्री और स्टॉप लॉस की बात करूंगा। अगर मुझसे पूछें तो मैं लेवल्स को अपना टारगेट रखता हूं और ट्रेलिंग स्टॉप लॉस को अपना एग्जिट पॉइंट रखता हूं। ... अच्छी यहां पे एक रिटेस्टिंग कैंडल मिली है। तो अगर आप जाना चाहो तो यहां पे इस स्विंग का जब हाई हो क्योंकि फर्स्ट अगर यहां पे ही मुझे यह रीिटेस्टिंग कैंडल मिलती तो मैं इसके हाई पे जाता। ... तो इस स्विंग के हाई ब्रेक होने पे एंट्री होगी और इस स्विंग के लो पे मेरा स्टॉप लॉस होगा जो कि ट्रिगर नहीं हुआ। ... एक स्टॉप लॉस ले लीजिए क्योंकि अगर आप इन केस आपने यहां पे बाय भी किया। ... मतलब मैक्स टू मैक्स इस सेटअप के ऊपर एक स्टॉप लॉस में आप समझ जाओगे कि आज मेरा दिन नहीं है। क्योंकि अभी तक आपने जितनी भी इसकी बैक टेस्टिंग देखी होगी एक एंट्री फर्स्ट एंट्री में ही यह मोस्ट ऑफ द टाइम बहुत अच्छा काम करता है और एक आपको डायरेक्शनल मूव देता है। अगर आपको एंट्री आपने प्लान कर भी दी और आपका स्टॉप लॉस जा रहा है तो उसके जाहिर सी बात है अगले 5 10 15 मिनट तक आपको रीएंट्री या सेकंड एंट्री मिलने नहीं वाली इस कांसेप्ट के ऊपर आपको समझ में आ जाएगा कि आज एक साइडवेज डे है। ... तो इस सेटअप के ऊपर मुझे इस दिन ट्रेड नहीं मिलेगा क्योंकि पूरा दिन इसने रीिटेस्टिंग नहीं की और अगर हम पीछे जाकर देखें मैं आपको बता रहा हूं बैक टेस्टिंग सिंपल लग रही है लेकिन अगर आप इसको लाइव में करोगे यह तब भी सिंपल ही आप इसको कीजिएगा कमेंट में मुझे बताइएगा अगर आप कम्युनिटी में हो डिस्कर्ड में हो तो डिस्कर्ड में आकर बताइएगा कि कैसा आपको लग रहा है और कैसा आपने ट्रेड करके देखा तो क्या एक्सपीरियंसेस हैं। ... और उसके बाद यहां पर अगर हम देखें तो एक बहुत ही अच्छी हैमर कैंडल के साथ हमारी रिटेस्टिंग हुई है। और यहां पर यह या यह स्विंग हाई जैसे ही क्रॉस होता है आप यहां पे एंट्री प्लान करोगे और यहां पे अगर हम देखें तो एक ये 25180 और 2512 506 पॉइंट का हमको वन साइडेड मोमेंटम मिला है। ... बहुत अच्छे से चला है और सेम सिमिलर वे में आप देखोगे यहां एकआध स्टॉप लॉस से पता चल जाएगा कि दिन नहीं है।
+
+===== VIDEO 29 of 29 =====
+video: https://www.youtube.com/watch?v=z3Qn3fBoe2I
+title: The Best Volume Profile Strategy (That Actually Works)
+channel: Jesse Rogers | Casper Trading
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+## Niyam
+- [known/partly] Point of control is the area where the most volume is traded, and it's important for entry and exit decisions. Low volume nodes indicate quick market movement and potential imbalance. High volume nodes (HVN) are areas of significant volume and should be monitored. If a P-shaped profile fails, the low volume area is very low in terms of resistance, indicating a potential for quick market movement. | entry: Point of control under control by bears, P-shaped profile failure | exit: Number nahi diya | stop: Number nahi diya
+
+===== END OF Packet_2026-12-10_04 - ALL 29 VIDEOS ABOVE =====
