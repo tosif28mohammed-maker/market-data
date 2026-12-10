@@ -136,7 +136,8 @@ def ollama_cloud(prompt, json_out=False, models=None, timeout=240, max_tokens=40
 def zai(prompt, json_out=False, models=None, timeout=240, max_tokens=4000):
     key = os.environ.get('ZAI_KEY', '').strip()
     if not key: return None, 'no ZAI_KEY'
-    return _oai('zai', 'https://api.z.ai/api/paas/v4/chat/completions', key, models or ZAI_MODELS, prompt, json_out, max_tokens, timeout)
+    url = os.environ.get('ZAI_URL', 'https://api.z.ai/api/paas/v4/chat/completions')   # China key ho to ZAI_URL = open.bigmodel.cn
+    return _oai('zai', url, key, models or ZAI_MODELS, prompt, json_out, max_tokens, timeout)
 
 def nvidia(prompt, json_out=False, models=None, timeout=180, max_tokens=4000):
     key = os.environ.get('NVIDIA_KEY', '').strip()
