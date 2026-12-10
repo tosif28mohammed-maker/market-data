@@ -1,0 +1,478 @@
+===== INSTRUCTIONS (follow exactly) — Packet_2026-12-10_06, 25 videos =====
+ROLE: You are a meticulous trading-research analyst for an Indian retail trader. Quality over speed. Read EVERYTHING in this file.
+
+CHAT RULE: Do NOT write the answer in the chat. Create ONE downloadable file named Packet_2026-12-10_06_answer.md containing the whole output below. In the chat write only one line: "File ready". (Write more in chat only if something is truly blocking.)
+
+INPUT: Below are 25 stock-market YouTube videos (mostly Indian: Nifty, BankNifty, stocks, options, futures, gold, mutual funds; some global). Each comes in one of two types:
+- GEMINI NOTES: another AI already summarised the video. Check it critically: rewrite the rules into exact testable form, fix vague ones, mark anything that looks wrong or illogical.
+- FILTERED TRANSCRIPT: a robot kept only the transcript lines with numbers/methods ("..." = lines removed). Auto-captions can be wrong: if a number looks wrong, write it as heard + "(transcript may be wrong)".
+
+DO NOT INCLUDE: speaker's life story, money made/lost, portfolio, followers; course/app/Telegram/broker promotion; generic advice everyone repeats (discipline, emotions, 1:2 risk-reward, diversify, long term, don't over-trade) unless it has an unusual specific number or condition.
+
+DO INCLUDE (every number given): setups and how to identify them; timing (time of day, weekday, expiry, month, season, events); entry, stop-loss, target/exit, trailing, position size, option strike/expiry; filters (MAs, indicators, volume, OI, VIX, gap); instruments; speaker's claimed statistics (as CLAIM to test); stock-selection criteria (ROE, debt, growth, promoter, valuation) and themes; logical/qualitative investing principles; forecasts with time frame. If a number is not given write "number not given" — never guess.
+
+OUTPUT (inside the file):
+For each video:
+### Video N: <title> | <channel> | <video_id>
+Useful: YES / PARTLY / NO (if NO: one line why, next video)
+A. Key points (numbered, short, complete)
+B. Rules — Rule / Type (intraday, swing, positional, options, futures, investing, macro, other) / Market / Timeframe / Entry / Stop / Exit / Conditions / Data needed / Testable (yes, partly, no) / Claim / Clarity (high, medium, low)
+C. Forecasts to track (with date)
+D. Your comment (max 3 lines): what is new or unusual, and any weakness in the logic.
+
+At the end:
+1. Top 10 most promising rules across all videos, one line why each.
+2. One CSV block (```csv ... ```), one row per rule, columns exactly:
+packet,video_id,title,rule,type,market,timeframe,entry,stop,exit,conditions,data_needed,testable,claim,clarity
+(packet = Packet_2026-12-10_06; quote any text containing commas.)
+3. Last line: "ALL VIDEOS DONE: 25"
+
+Check yourself before finishing: every video covered? any rule with numbers left out? Do not ask what to do — start now.
+===== END INSTRUCTIONS — VIDEOS START BELOW =====
+
+
+===== VIDEO 1 of 25 =====
+video: https://www.youtube.com/watch?v=6NWcKpupjJo
+title: 3 Momentum Strategies (Backtests & Trading Rules)
+channel: Quantified Strategies
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Strategy 1 (100-Day High/Low Momentum): Go long at the close when the close crosses above the 100-day high of the close; sell and exit long when the close crosses below the lowest close in the last 100 days.
+- Strategy 2 (25-Day High Momentum for Volatile Assets): Buy when an asset (e.g., Bitcoin) sets a new 25-day high of the close; sell when the close is lower than the previous period/close.
+- Strategy 3 (Multi-Asset Monthly Sector Rotation Momentum): Use four assets/ETFs (SPY, TLT, EFA, EEM). At the end of each month, rank all four assets based on performance over the prior 3 months, and buy the top-performing asset for the next month, repeating monthly.
+- General Momentum Horizon: Research indicates momentum strategies work best over a lookback and holding period of 3 to 12 months for stocks and general assets.
+## Niyam
+- [new/yes] 100-day high close breakout long entry and 100-day low close exit | entry: Go long at the close when the close crosses above the 100-day high of the close | exit: Sell at the close when the close crosses below the lowest close in the last 100 days | stop: number nahi diya
+- [new/yes] 25-day high close breakout for volatile assets (e.g., Bitcoin) | entry: Buy when the asset sets a new 25-day high of the close | exit: Sell when the close is lower | stop: number nahi diya
+- [new/yes] Monthly 4-asset momentum rotation strategy using SPY, TLT, EFA, and EEM | entry: At the end of the month, rank SPY, TLT, EFA, and EEM based on performance over the prior 3 months and buy the top-performing asset | exit: Rotate/switch to the new top-performing asset at the end of the next month | stop: number nahi diya
+
+===== VIDEO 2 of 25 =====
+video: https://www.youtube.com/watch?v=7hrpH-b_2es
+title: Backtesting the Williams Percent R trading strategy on the S&P 500
+channel: Quantified Strategies
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Williams %R indicator 0 se -100 ke beech oscillate karta hai, jahan 0 highest high aur -100 lookback period ka lowest low darshata hai.
+- Aamtaur par -20 ke upar overbought aur -80 ke niche oversold mana jata hai, lekin short-term mean-reversion ke liye 2-day lookback optimized paya gaya.
+- 2-day Williams %R strategy ke niyam: Jab 2-day Williams %R -90 ke niche jaye, tab S&P 500 me long entry li jati hai.
+- Exit niyam: Long position se exit tab karein jab 2-day Williams %R -30 ke upar chala jaye YA current day ka closing price pichle din ke high se upar band ho (Close > Yesterday's High).
+- Backtest results (1993 se S&P 500 par): 580 trades, 11.5% annual return, market me time exposure sirf 22%, aur maximum drawdown 17% raha (bina slippage aur commission ke).
+- Bear markets aur crash periods me behtar perform kiya: 2008 financial crisis me +98.9%, 2020 COVID crash me +43.3%, aur 2022 market fall me +15.7% return diya.
+## Niyam
+- [new/yes] 2-day Williams %R ke -90 se niche cross hone par long buy karein; jab Williams %R -30 ke upar jaye ya daily close pichle din ke high ke upar ho jaye toh exit karein. | entry: 2-day Williams %R indicator crosses below -90 | exit: 2-day Williams %R crosses above -30 YA current candle ka Close > previous candle ka High | stop: number nahi diya (exit condition par position close hoti hai)
+
+===== VIDEO 3 of 25 =====
+video: https://www.youtube.com/watch?v=AX8g8iy1CJE
+title: 5 Seasonal Trading Strategies (Backtest & Rules)
+channel: Quantified Strategies
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Video me S&P 500 aur Russell 2000 par 5 alag-alag backtested seasonal trading strategies aur unke exact entry/exit days bataye gaye hain.
+- Pehli strategy Santa Claus Rally hai: 14 December ke baad aane wale pehle Friday ko S&P 500 kharido aur naye saal ke 3rd trading day par becho (average gain 1.34%, 1960 se backtested).
+- Dusri strategy Russell 2000 Annual Rebalancing hai: June 23 ke baad pehle trading day par kharido aur July ke pehle trading day par exit karo (average gain 1.3%, 1987 se backtested).
+- Teesri strategy Easter Holiday setup hai: Good Friday se pehle wale Wednesday ke close par S&P 500 kharido aur Holy Thursday ke close par becho (24-hour holding, average gain 0.35%).
+- Chauthi strategy Thanksgiving Holiday setup hai: Thanksgiving se pehle Tuesday ko S&P 500 kharido aur Wednesday ko 24 hours baad exit karo (22 saal ka winning streak).
+- Paanchvi strategy Turn of the Month (TOTM) hai: Mahine ke aakhiri trading day se 5 trading days pehle S&P 500 kharido aur naye mahine ke 3rd trading day par becho (Buy & Hold se behtar performance, 33% exposure time).
+## Niyam
+- [new/yes] Santa Claus Rally Strategy: Buy S&P 500 on the first Friday after December 14th and sell on the 3rd trading day of January. | entry: First Friday after calendar day 14 in December | exit: 3rd trading day of the New Year (January) | stop: number nahi diya
+- [new/yes] Russell 2000 Annual Rebalancing Strategy: Buy Russell 2000 on the first trading day after June 23rd and exit on the first trading day of July. | entry: First trading day after June 23rd | exit: First trading day of July | stop: number nahi diya
+- [new/yes] Easter Holiday Strategy: Buy S&P 500 at market close on Wednesday before Good Friday and exit at close on Holy Thursday (24 hours holding). | entry: Close on the Wednesday before Good Friday | exit: Close on Holy Thursday (the day before Good Friday) | stop: number nahi diya
+- [new/yes] Thanksgiving Holiday Strategy: Buy S&P 500 on Tuesday before Thanksgiving and sell 24 hours later on Wednesday. | entry: Tuesday before Thanksgiving | exit: Wednesday before Thanksgiving (24 hours later) | stop: number nahi diya
+- [new/yes] Turn of the Month (TOTM) Strategy: Buy S&P 500 5 trading days before month-end and sell 3 trading days into the new month. | entry: 5 trading days before the end of the month | exit: 3 trading days into the new month | stop: number nahi diya
+
+===== VIDEO 4 of 25 =====
+video: https://www.youtube.com/watch?v=IF7-Ne2BV5k
+title: Bullish Reversal Trading Strategy – (Backtest and Rules)
+channel: Quantified Strategies
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Bullish Reversal Day Setup: Today's low is lower than yesterday's low, today's close is higher than yesterday's close, and the 5-day RSI must be lower than 35.
+- Bullish Reversal Exit Rule: Exit after a fixed holding period, with backtests showing optimal performance at up to 24 trading days (e.g., exit after 24 trading days for Gold GLD).
+- Bearish Reversal Day Setup: Today's high is higher than yesterday's high, today's close is lower than yesterday's close, and the 5-day RSI must be higher than 65.
+## Niyam
+- [new/yes] Bullish reversal day strategy using 5-day RSI < 35, today's low < yesterday's low, and today's close > yesterday's close with a time-based exit up to 24 days | entry: Buy when today's low is lower than yesterday's low, today's close is higher than yesterday's close, and 5-day RSI is below 35 | exit: Exit after a fixed number of trading days (backtest optimized up to 24 days) | stop: number nahi diya
+- [new/yes] Bearish reversal day strategy using 5-day RSI > 65, today's high > yesterday's high, and today's close < yesterday's close | entry: Short when today's high is higher than yesterday's high, today's close is lower than yesterday's close, and 5-day RSI is above 65 | exit: Exit after a fixed number of trading days | stop: number nahi diya
+
+===== VIDEO 5 of 25 =====
+video: https://www.youtube.com/watch?v=JI1LkCam8Ho
+title: Is RSI-2 Actually Profitable? I Backtested 500 Stocks to Find Out
+channel: Backtest Everything
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- 2-period RSI (RSI-2) strategy backtested on S&P 500 stocks from 2019 to 2024.
+- Buy entry rule triggered when RSI-2 drops below 10 (oversold condition).
+- Exit rule triggered when RSI-2 rises above 90 (overbought condition).
+- Results showed 84% of stocks (420 out of 500) were profitable with an average return of 31% over 5 years.
+## Niyam
+- [new/yes] RSI-2 oversold buy and overbought exit strategy on stocks | entry: Jab RSI(2) < 10 ho tab kharidein | exit: Jab RSI(2) > 90 ho tab bechein | stop: number nahi diya
+
+===== VIDEO 6 of 25 =====
+video: https://www.youtube.com/watch?v=NBOGY39woyA
+title: Averaging Down Trading Strategy (Backtest+Performance)
+channel: Quantified Strategies
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Strategy 1 (Base Mean Reversion): Enter long when 5-day RSI drops below 35. Exit when price rises above yesterday's highest price.
+- Strategy 2 (Averaging Down Strategy): Deploy 50% of capital when 5-day RSI drops below 50. Add remaining 50% capital when daily RSI drops at least 5 points further and remains below 50. Exit using the same trigger (price rises above yesterday's highest price).
+## Niyam
+- [new/yes] 5-day RSI drops below 35 par entry aur kal ke highest price ke upar nikalne par exit | entry: 5-day RSI < 35 | exit: Price > yesterday's highest price | stop: number nahi diya
+- [new/yes] Averaging down entry: 50% capital deploy karein jab 5-day RSI < 50 ho, aur baaki 50% capital tab add karein jab daily RSI kam se kam 5 points aur gir jaye par abhi bhi 50 se neeche ho | entry: Tranche 1: 5-day RSI < 50 (50% capital), Tranche 2: RSI drops additional >= 5 points and still < 50 (remaining 50% capital) | exit: Price > yesterday's highest price | stop: number nahi diya
+
+===== VIDEO 7 of 25 =====
+video: https://www.youtube.com/watch?v=NojfYk31_xI
+title: 7 Algo Trading Strategies (Backtests & Rules Included)
+channel: Quantified Strategies
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Scaling in (averaging down) mean-reversion strategy: SPY me initial buy signal par 50% capital lagayein aur remaining 50% tab deploy karein jab 5-day RSI pichle din ke mukable 5 percentage points se zyada gir jaye (jaise 33 se 26). Exit ke liye QS Exit (close > yesterday's high) ka upyog hota hai.
+- Sell the Rip / QS Exit Rule: Mean-reversion RSI setups me exit ke liye traditional RSI exit ki jagah position ko tab sell karein jab din ki closing pichle din ke high ke upar ho (QS Exit). Ise S&P 500 me test karne par drawdown kam hota hai aur stability badhti hai.
+- First Trading Day of the Month (FDOM) Strategy: S&P 500 (SPY) me mahine ke aakhiri trading day ki closing par long position lein aur naye mahine ke pehle trading day ki closing par sell karein.
+- Turn-of-the-Month (TOTM) Strategy: Stock market ke saare returns mahine ke aakhiri 5 trading days aur naye mahine ke pehle 3 trading days me hi aate hain; baaki din holding avoid kar sakte hain.
+- 200-Day Moving Average Pullback Strategy: Long-term uptrend ko confirm karne ke liye 200-day moving average ka filter lagayein; jab price 200 DMA ke upar ho tabhi short-term pullback/weakness par buy karein.
+- Fabian Timing Model: S&P 500, Dow Jones Industrial Average aur Utility sector indices ko weekly basis par monitor karein. Jab teeno indices apni 39-week moving average ke upar hon tab S&P 500 me long rahein. Jab kam se kam 2 indices 39-week MA ke neeche chale jayein tab sell/exit karein.
+- Meb Faber Multi-Asset Momentum Strategy: SPY (stocks), TLT (bonds), aur GLD (gold) ETFs me nivesh tabhi karein jab unka 3-month moving average unke 10-month moving average se upar ho (3M MA > 10M MA). Agar 3M MA <= 10M MA ho toh cash me rahein.
+- Quant Simplicity Principle: Algorithmic trading me jitna kam complex strategy hoga, long-term profitability aur robustness utni hi zyada hogi.
+## Niyam
+- [new/yes] SPY Mean Reversion Scaling-In Strategy: Enter 50% capital on RSI weakness; add remaining 50% when 5-day RSI drops >5 percentage points from previous day; exit at close when close > yesterday's high | entry: 50% capital on mean-reversion buy signal; 50% remaining capital tab add karein jab 5-day RSI pichle din se >5 points gire (e.g. 33 se 26) | exit: Exit at close when close > yesterday's high (QS Exit) | stop: number nahi diya
+- [new/yes] QS Exit / Sell the Rip Strategy: Buy RSI weakness in SPY and exit position at daily close whenever close is higher than yesterday's high | entry: Buy on RSI oversold/weakness | exit: Sell at close when daily close ends above yesterday's high (QS exit) | stop: number nahi diya
+- [new/yes] First Trading Day of Month (FDOM) SPY Long Strategy: Buy SPY at close of last trading day of month and sell at close of first trading day of new month | entry: Long at close of last trading day of the month | exit: Sell at close of first trading day of new month | stop: number nahi diya
+- [new/yes] Turn-of-the-Month (TOTM) Stock Holding Strategy: Hold S&P 500 stocks during the last 5 trading days of the month and first 3 trading days of the new month | entry: Buy/Hold at close of 6th last trading day of month (holding last 5 trading days) | exit: Sell at close of 3rd trading day of new month | stop: number nahi diya
+- [new/partly] 200 DMA Pullback Long Strategy: Buy short-term weakness/pullbacks in S&P 500 only when price is above its 200-day moving average | entry: Buy on short-term weakness when price > 200 DMA | exit: number nahi diya | stop: number nahi diya
+- [new/yes] Fabian Timing Model Market Timing: Go long S&P 500 at weekly close when S&P 500, Dow Jones, and Utility sector are all above their 39-week MAs; exit when at least 2 drop below | entry: Go long S&P 500 at end of week when S&P 500 > 39-week MA AND Dow Jones > 39-week MA AND Utilities Sector > 39-week MA | exit: Sell/exit long position when at least 2 of the 3 indices fall below their 39-week MA | stop: number nahi diya
+- [new/yes] Meb Faber Multi-Asset Momentum Strategy: Hold position in SPY, TLT, or GLD only when its 3-month moving average is above its 10-month moving average | entry: Invest in SPY/TLT/GLD when 3-month MA > 10-month MA | exit: Exit to cash when 3-month MA <= 10-month MA | stop: number nahi diya
+- [new/no] Quantitative Strategy Simplicity Rule: Prefer quantitative algorithmic strategies with fewer variables to prevent overfitting and ensure long-term profitability | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+
+===== VIDEO 8 of 25 =====
+video: https://www.youtube.com/watch?v=Q_1ZIqu-cB0
+title: I Backtested 1,000 Trading Strategies—Here’s What Actually Matters
+channel: Multi Strat Mark
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Backtesting optimization for 'beauty' (high win rate, low drawdown) often leads to curve-fitted strategies that fail in real-world execution.
+- A strategy must have high frequency to be statistically significant and trustworthy.
+- Real-world performance must account for slippage, fill quality, and commissions; theoretical backtests without these are unreliable.
+- A strategy's logic must be simple enough to explain clearly; if it's too complex, it's likely not robust.
+- Execution simplicity is critical; if a strategy requires constant monitoring or complex adjustments, it leads to trader burnout.
+- The strategy's 'ethos' must match the trader's behavior (e.g., don't use a scalping strategy if you are a patient, long-term thinker).
+- Hedging should be viewed as a value-add to the portfolio; if a hedge does not increase returns or protect capital effectively, it is an unnecessary cost.
+- The most durable strategies are often 'boring' and repeatable, focusing on consistent execution rather than high-reward, low-probability setups.
+## Niyam
+- [new/yes] Evaluate strategy durability by ensuring high trade frequency rather than high win rate alone. | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+- [new/yes] Include slippage, commission, and fill quality in all backtesting models. | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+
+===== VIDEO 9 of 25 =====
+video: https://www.youtube.com/watch?v=TZtSgswAssQ
+title: Pre Market Report & Analysis 28 Aug: Expiry Day Outlook! Nifty Prediction, FII/DII,  & US Tariff
+channel: Market Talks with Vikram
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Nifty closing down by 1% at 24,712 with high volatility and range between 24,690 and 24,915.
+- Bank Nifty closed down 1.25% at 54,450; Sensex dropped 1% to 80,786.
+- FII net sellers in cash market (-Rs 656 crore); DII net buyers (+Rs 760 crore).
+- US tariff on Indian exports doubled to 50%, impacting textiles, gems & jewellery, and furniture sectors.
+- Nifty support zones at 24,635, 24,535, 24,470; resistance at 24,900, 24,970, 25,033; no-trade zone between 24,690 and 24,838.
+- Bank Nifty support zones at 54,270, 53,900, 53,880; resistance at 54,900, 55,100, 55,260; no-trade zone between 54,395 and 54,720.
+- InterGlobe Aviation (Indigo): Rakesh Gangwal family to sell ~3.1% stake via block deal (~Rs 727 crore at floor price Rs 5,858).
+- SMS Pharmaceuticals: Received EIR from USFDA for Hyderabad central lab with 'No Action Indicated'.
+- Dr. Reddy's Laboratories: Telangana HC granted interim stay on IT reassessment proceedings regarding holding merger.
+- BSE: Subsidiary merger initiated with BSE Technologies.
+- Oil India & BPCL: Joint venture signed for City Gas Distribution network in Arunachal Pradesh.
+- Power Grid Corporation: Received LOI for inter-state transmission system in Karnataka under BOT model.
+- HFCL subsidiary HTL: Secured contract worth Rs 11.82 crore from Indian Army for tactical optical fiber cables.
+- RVNL: Signed JV with Texmaco Rail for railway and infrastructure projects (51:49 holding).
+- SONA BLW Precision Forging: Strategic Strategies Asia acquired 1.04 crore shares (1.68% stake) at Rs 454.51 per share.
+## Niyam
+- [new/yes] Nifty no-trade zone breakout above 24,838 continuation trade | entry: Price sustains above 24,838 after breaking the no-trade zone | exit: 24,900, 24,970, or 25,033 | stop: Below breakout level if price closes back inside the zone
+- [new/yes] Nifty fake breakout short trade setup | entry: Short when price breaks above 24,838 but closes back down inside the range | exit: 24,770 then 24,700 | stop: Above the fake breakout high
+- [new/yes] Nifty breakdown below 24,690 bearish trade | entry: Price closes below 24,690 | exit: 24,630, 24,535, or 24,470 | stop: Above 24,690
+- [new/yes] Bank Nifty breakout above 54,720 bullish trade | entry: Price sustains above 54,720 | exit: 54,900, 55,100, or 55,260 | stop: Below 54,720 if price re-enters range
+- [new/yes] Bank Nifty breakdown below 54,395 bearish trade | entry: Price closes below 54,395 | exit: 54,270, 53,900, or 53,880 | stop: Above 54,395
+
+===== VIDEO 10 of 25 =====
+video: https://www.youtube.com/watch?v=UURZzdzdxTQ
+title: 3 Index Trading Strategies (Backtest and Rules)
+channel: Quantified Strategies
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Commodities to Equity Ratio Rotation Strategy: Divide S&P Goldman Sachs Commodity Index by S&P 500 index to calculate the ratio. Use a short moving average (e.g., 21-day moving average mentioned or tested) to determine outperformance. Take long positions in the outperforming asset class (commodities vs equities).
+- Growth vs Value Index Rotation Strategy: Rotate between value and growth index ETFs (such as iusv for value and iusg for growth) using a moving average crossover system to capture factor outperformance dynamically.
+- Mean Reversion Index Trading Strategy for S&P 500 (SPY ETF): A simple mean-reversion rule set on SPY that stays invested only 35% of the time, achieving high historical returns with lower drawdown.
+## Niyam
+- [new/yes] Commodities to Equity Ratio Strategy: Calculate ratio of S&P GSCI (Commodity Index) to S&P 500, apply a short moving average (such as 21-day), and rotate capital into commodities when the ratio is rising or equities when falling. | entry: Enter long in commodities if commodity-to-equity ratio is above its short moving average; enter equities if below. | exit: Rotate upon moving average crossover of the ratio | stop: number nahi diya
+- [new/yes] Growth vs Value Index Rotation Strategy: Rotate between Value ETF (iusv) and Growth ETF (iusg) using a moving average crossover system. | entry: Enter the outperforming index ETF (Value or Growth) based on moving average crossover signals. | exit: Switch to the alternative ETF on crossover signal reversal | stop: number nahi diya
+
+===== VIDEO 11 of 25 =====
+video: https://www.youtube.com/watch?v=VTpvZML1fec
+title: This Swing Trading Strategy has 93% Win Rate
+channel: Mayank Trades
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Video mentions that the RSI strategy works well in the 70-80 range, but does not provide specific numbers for entry and exit points.
+- The video suggests that the RSI strategy works better in the 4-hour timeframe, with a win rate of 92.86% and a profit of 5200 points.
+## Niyam
+- [known/partly] RSI 70-80 range, entry when RSI crosses 70, exit when RSI crosses 80, no specific stop-loss or target mentioned | entry: RSI 70 close | exit: RSI 80 close | stop: number nahi diya
+
+===== VIDEO 12 of 25 =====
+video: https://www.youtube.com/watch?v=WjaPSFGesQg
+title: This ETF Momentum Strategy Feels Like Cheating (+39% CAGR Backtest)
+channel: Quantinuous
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Yeh video Quantinuous channel ka hai jisme 10 liquid sector aur asset-backed ETFs par आधारित ek monthly rebalanced momentum trading strategy batayi gayi hai.
+- Strategy ne Nov 2022 se Oct 2026 ke test period me 5 lakh ko 18.39 lakh banaya (39% CAGR for top 2 ETFs), jabki Nifty Bees ne sirf 7.5% CAGR diya.
+- Strategy Rules: Every month top 2 sector ETFs me 50-50% allocation (ya top 3 ETFs me 33.3% allocation) rebalance kiya jata hai.
+- ETF Scoring Formula: Score = (50% * 3-month return) + (30% * 6-month return) + (20% * 12-month return).
+- Macro Risk Filter: Mahine ke pehle trading day par check karein ki kya Nifty 50 index apne 200-day moving average (200 DMA) ke upar hai. Agar Nifty 200 DMA ke upar hai to full investment, agar Nifty 200 DMA ke neeche hai to saare ETFs bech kar 100% Cash ya Liquid Bees me shift ho jayein.
+- Drawdown and Win-rate: Top 2 portfolio ka max drawdown -29% tha aur win rate 52% tha, lekin winning trades ka avg profit +32% aur losing trades ka avg loss sirf -3% tha. Strategy 48 me se 14 mahine poori tarah cash me rahi.
+## Niyam
+- [new/yes] Monthly Sector ETF Momentum Strategy: Allocate capital into top 2 liquid sector ETFs (50% each) ranked by weighted returns (50% 3M + 30% 6M + 20% 12M) provided Nifty 50 is above 200 DMA; if Nifty < 200 DMA, move 100% to Cash/Liquid Bees. | entry: Har mahine ke pehle trading day par top 2 (ya top 3) highest scored ETFs me equal allocation (50% each for top 2, 33.3% each for top 3) karke khareedein. | exit: Agle mahine ke pehle trading day par rank change hone par out-of-top-ranked ETF se exit karein ya jab Nifty 50 apne 200 DMA ke neeche close ho jaye toh sabhi ETFs bech kar cash me shift ho jayein. | stop: Nifty 50 trading below 200 DMA on the 1st trading day of the month.
+
+===== VIDEO 13 of 25 =====
+video: https://www.youtube.com/watch?v=YGPvvX56agk
+title: FII vs DII vs Retail Holding: Who Owns Indian Stock Market in 2025? Complete analysis...
+channel: Investment knowledge
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- FIIs (Foreign Institutional Investors) short-term market movements ke sabse strong drivers hain; inki heavy buying se market me 20-30% tak ki rally aa sakti hai jabki outflow/selling se quick corrections ya consolidation hota hai.
+- FII ki buying/selling global triggers par depend karti hai jaise US Fed rate cuts/meetings, US Dollar index (DXY), INR/USD exchange rate, geopolitics, crude oil, aur crypto.
+- DIIs (Domestic Institutional Investors) market stabilizers ka kaam karte hain aur jab FIIs global turmoil ki wajah se selling karte hain, tab DIIs high conviction buying se market ko support karte hain.
+- DIIs ke paas paisa SIPs, LIC, aur NPS jaise pension funds ke madhyam se aata hai.
+- 2020 ke COVID crash ke baad se retail investors ka influence Indian market me bahut badh gaya hai, aur retail investors mid-cap, small-cap, aur earnings season me sabse zyada active hote hain.
+- 2020 me FIIs ne ~64,000 crore ki buying ki thi, jabki uske baad 2021 se lagataar FIIs net sellers rahe hain (2021 me ~92,000 cr, 2022 me ~2,78,000 cr, 2023 me ~16,000 cr, 2024 me ~3,00,000 cr aur 2025 tak ~72,000 cr ki selling).
+- DIIs ki buying 2021 se lagataar badhi hai (2021 me ~94,000 cr, 2022 me ~76,000 cr, 2023 me ~1,84,000 cr, 2024 me ~5,50,000 cr aur 2025 tak ~7,00,000 cr ki buying), jo FIIs ki selling ko poori tarah absorb kar rahi hai.
+- Market holding percentage data ke mutabiq, FII ki holding 2020-2021 me ~20-20.5% thi jo ghatakar 2025 me ~15.8% reh gayi hai, jabki DII ki holding 2020 me ~13% thi jo badhkar 2025 me ~17.6% ho gayi hai (2024 ke aaspaas dono ki holding ~16.5% par equal hui thi).
+- FIIs ki holding ka market me impact kam hota ja raha hai kyunki ab unki holding total market ka sirf ~15% bachi hai.
+- Retail investors ka monthly SIP inflow 2020 me ~8,000 crore tha jo 2024-2025 tak badhkar ~25,000 se ~29,500 crore prati mahina (October data) ho gaya hai.
+## Niyam
+- [new/yes] FII net selling ke dauran DIIs ki heavy buying aur retail SIP inflows (jaise >25,000 crore monthly) ke data ko track karke market stabilization aur mid-cap/small-cap me long-term bullish trend analyze karein | entry: Jab FII selling ke bawajood DIIs lagataar high monthly buying aur SIP inflows maintain karein | exit: Jab market trend ya DII/Retail inflow me bada negative shift aaye | stop: number nahi diya
+
+===== VIDEO 14 of 25 =====
+video: https://www.youtube.com/watch?v=ZVMTeDBmSrI
+title: I Re-Created A Quant Trading Strategy With Claude Code (Insanely Cool)
+channel: Lewis Jackson
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Market State Definition: Bull state = last 20 days return >= +5%; Bear state = last 20 days return <= -5%; Sideways = anything in between.
+- Markov Property: The probability of tomorrow's state depends solely on today's state, ignoring historical path.
+- Transition Matrix: A 3x3 grid calculating the probability of moving from State A (today) to State B (tomorrow) based on historical frequency of transitions.
+- Stickiness/Persistence: The diagonal of the 3x3 matrix (Bull-to-Bull, Bear-to-Bear, Sideways-to-Sideways) represents the probability of the current state continuing.
+- Matrix Squaring: To forecast states N-days into the future, raise the transition matrix to the power of N.
+- Signal Generation: Calculate (Probability of Bull tomorrow - Probability of Bear tomorrow). A positive result indicates a long bias, negative indicates a short bias. The magnitude of the result determines position sizing.
+- Hidden Markov Model (HMM): An unsupervised learning method that identifies market regimes (Bull/Bear/Sideways) by observing price patterns without pre-defined subjective labels.
+- Walk-Forward Backtesting: A method to prevent look-ahead bias by recalculating the transition matrix daily using only data available up to that specific day.
+## Niyam
+- [new/yes] Define market state based on 20-day rolling return: >=5% Bull, <=-5% Bear, else Sideways. | entry: N/A | exit: N/A | stop: N/A
+- [new/yes] Calculate transition matrix probabilities and trade based on (Bull_Prob - Bear_Prob) differential. | entry: Long if (Bull_Prob - Bear_Prob) > 0; Short if < 0 | exit: When signal flips or probability differential decreases | stop: Not specified
+
+===== VIDEO 15 of 25 =====
+video: https://www.youtube.com/watch?v=_XVib3RF9sU
+title: 4 Overnight Trading Strategies: Rules & Backtest
+channel: Quantified Strategies
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Overnight trading strategy 1: Buy at the close if today is the third consecutive lower close in a row, sell at the open the next day.
+- Overnight trading strategy 1 modification: Sell at the close of the next day instead of the open to nearly double the gains.
+- Overnight trading strategy 2 (Using RSI): If the 2-day RSI value drops below 10, buy at the close and sell at the open the next day.
+- Overnight trading strategy 2 modification: Extend the holding time and sell at the close the next day instead of the open to more than double the capital gains.
+## Niyam
+- [new/yes] Third consecutive lower close overnight buy setup | entry: Buy at the market close when today is the third lower close in a row | exit: Sell at the market open the next trading day | stop: number nahi diya
+- [new/yes] Third consecutive lower close holding until next day close | entry: Buy at the market close when today is the third lower close in a row | exit: Sell at the market close the next trading day | stop: number nahi diya
+- [new/yes] 2-day RSI oversold overnight buy setup | entry: Buy at the close when 2-day RSI drops below 10 | exit: Sell at the open the next day | stop: number nahi diya
+- [new/yes] 2-day RSI oversold holding until next day close | entry: Buy at the close when 2-day RSI drops below 10 | exit: Sell at the close the next day | stop: number nahi diya
+
+===== VIDEO 16 of 25 =====
+video: https://www.youtube.com/watch?v=a-D-qbFkOeQ
+title: 7 Systematic Algo Trading Strategies (Backtests And Rules)
+channel: Quantified Strategies
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Systematic trading ka matlab predefined, rule-based algorithmic trading hai jo human discretion aur emotion ko hata deti hai.
+- Strategy 1 (Scale-in Mean Reversion): SPY ETF par short-term weakness par 50% buy signal, aur agar 5-day RSI pichle din se 5 percentage points se zyada drop kare (jaise 33 se 26) toh remaining 50% scale-in add karein. QS exit (today's close > yesterday's high) par sell karein. Isse maximum drawdown 23% se ghat kar 17% ho jata hai.
+- Strategy 2 (Sell the Rip / QS Exit): Traditional RSI exit ke badle QS Exit (Today's Close > Yesterday's High) use karne par equity curve smooth hoti hai aur drawdowns chhote ho jate hain.
+- Strategy 3 (First Trading Day of the Month & Turn of the Month): FTDM strategy me mahine ke last trading day ke close par buy aur new month ke 1st trading day ke close par sell karein (avg gain 0.25% per trade). Related Turn of the Month (TOTM) strategy me mahine ke aakhri 5 trading days aur naye mahine ke pehle 3 trading days (total 8 days) hold karein.
+- Strategy 4 (Pullback Strategy with Trend Filter): 200-day moving average ko long-term trend filter ke roop me use karein. Price > 200 DMA hone par hi short-term pullbacks par buy karein. Isse time in market <30% rehta hai aur overall risk dramatically kam hota hai.
+- Strategy 5 (Fabian Timing Model): Richard Fabian ka 1960s ka intermarket trend model. Har hafte 3 indices (S&P 500, Dow Jones, Utilities Sector) ko unke 39-week moving average se compare karein. Agar teeno > 39-week MA hain toh S&P 500 hold karein; agar 2 ya zyada indices 39-week MA ke neeche chale jayein toh exit karein.
+- Strategy 6 (Meb Faber's Multi-Asset Momentum Strategy): SPY, TLT, GLD me allocation model. Har asset ko tabhi hold karein jab uska 3-month moving average uske 10-month moving average ke upar ho (3-month MA > 10-month MA). Qualifying assets me equal weight divide karein. Max drawdown sirf 18% aur historical avg return ~13.1% p.a.
+- Strategy 7 (QQQ Mean Reversion): NASDAQ 100 (QQQ) ETF par 2 entry parameters aur 1 exit parameter par aadharit strategy, jo sirf 13% time market me invested rah kar ~12.5% CAGR compounding deti hai.
+## Niyam
+- [new/yes] S&P 500 (SPY) me short-term weakness par 50% position buy karein, aur agar 5-day RSI pichle din se >5 percentage points gir jaye (jaise 33 se 26) toh bacha hua 50% scale-in add karein; today's close > yesterday's high hone par close par exit karein. | entry: Short-term weakness par 50% buy; agar 5-day RSI previous day ke RSI se >5 percentage points drop kare (e.g., 33 se 26) toh additional 50% buy karein | exit: Today's close > yesterday's high hone par daily close price par sell karein (QS Exit) | stop: number nahi diya
+- [new/yes] Mean reversion / buy-on-weakness strategies me RSI exit ke sthan par QS Exit upyog karein: Jab kisi din ka closing price pichle din ke high se upar ho (today's close > yesterday's high), tab daily close par poori position sell/exit karein. | entry: Short-term weakness / RSI dip par buy | exit: Today's close > yesterday's high hone par daily close par exit | stop: number nahi diya
+- [new/yes] Har mahine ke aakhri trading day ke close par SPY/Index buy karein aur naye mahine ke pehle trading day ke close par sell/exit karein (First Trading Day of the Month). | entry: Mahine ke last trading day ki closing candle (close price) par long entry | exit: Naye mahine ke first trading day ki closing candle (close price) par exit | stop: number nahi diya
+- [new/yes] Stock index / SPY me mahine ke aakhri 5 trading days se lekar naye mahine ke pehle 3 trading days tak position hold karein (Turn of the Month window - total 8 trading days), aur baaki dino cash me rahein. | entry: Mahine ke aakhri 5th trading day ke close price par buy | exit: Naye mahine ke 3rd trading day ke close price par sell | stop: number nahi diya
+- [twist/yes] S&P 500 / SPY me tabhi short-term pullback buy trades lein jab price 200-day moving average ke upar trade kar raha ho (bullish trend filter). | entry: 200 DMA ke upar price hone par short-term pullback/weakness candle par buy | exit: Short-term strength / rebound candle close par exit | stop: number nahi diya
+- [new/yes] Weekly chart par S&P 500, Dow Jones Industrial Average, aur Utility Sector index ko evaluate karein: Agar teeno indices apne 39-week moving average ke upar hain toh S&P 500 hold karein; agar 2 ya zyada indices 39-week MA ke neeche chale jayein toh sell kar cash me aayein (Fabian Timing Model). | entry: Weekly close par S&P 500, DJIA, aur Utilities Index teeno ka price unke respective 39-week MA ke upar hone par S&P 500 buy/hold | exit: Kam se kam 2 indices ke weekly close unke 39-week MA ke neeche jaane par exit | stop: number nahi diya
+- [new/yes] SPY (Stocks), TLT (Bonds), aur GLD (Gold) ETFs me capital divide karein: Jis asset ka 3-month moving average uske 10-month moving average ke upar ho (3-month MA > 10-month MA), usme equal weight se long positioning rakhein; varna cash me rahein (Meb Faber Momentum Model). | entry: Jab 3-month moving average 10-month moving average ke upar cross kare, tab equal capital allocate karke buy karein | exit: Jab 3-month MA 10-month MA ke neeche chala jaye, tab position sell kar cash hold karein | stop: number nahi diya
+- [new/partly] QQQ (NASDAQ 100 ETF) me 2-parameter entry condition se short-term mean reversion dip buy karein aur 1-parameter exit condition meet hone par close par exit karein. | entry: 2-parameter mean reversion entry signal trigger hone par buy | exit: 1-parameter exit condition trigger hone par exit | stop: number nahi diya
+
+===== VIDEO 17 of 25 =====
+video: https://tradingqna.com/t/feature-request-introduction-of-an-advanced-trading-chart-platform-in-zerodha-kite/199736
+title: Feature Request: Introduction of an Advanced Trading Chart Platform in Zerodha Kite
+channel: TradingQnA (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The transcript does not contain any trading/investing rules or specific trading strategies.
+## Point-by-point
+- No specific trading rules or strategies are mentioned in the transcript. The discussion is mainly about the feature request for an advanced charting platform and the current state of Zerodha's charting tools.
+- Numbers and specific trading setups are not discussed.
+## Niyam
+
+===== VIDEO 18 of 25 =====
+video: https://www.youtube.com/watch?v=gX8FjjKR7ec
+title: I Backtested 6 Larry Connors Strategies (Results Revealed)
+channel: Quantified Strategies
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Larry Connors Modified Double 5 Strategy: Buy when price/close is above the 200-day moving average and today's close is at a 5-day low. Sell when the close is at a 5-day high.
+- Larry Connors Multiple Days Up/Down Strategy: Buy when close is above 200-day moving average, close is below the 5-day moving average, and price has dropped for at least 4 out of the last 5 trading days. Sell when close is higher than yesterday's high.
+- Percent B Strategy (Bollinger Bands): Use 5-day lookback period and 2 standard deviations for Bollinger Bands. Buy when Percent B is lower than 0.2 for the 3rd consecutive day and close is above the 200-day moving average. Sell when close is higher than yesterday's high.
+- R3 Trading Strategy (2-day RSI): Buy when close is above the 200-day moving average, 2-day RSI has fallen for 3 days in a row, and today's 2-day RSI value is below 20. Sell when 2-day RSI rises above 70.
+- RSI 30 and RSI 50 Strategy: Buy when close is above the 200-day moving average and 5-day RSI is below 30. Sell when 5-day RSI crosses above 50.
+- 3-Day High-Low Strategy: Buy when close is above the 200-day moving average and both today's high and today's low are lower than yesterday's high and low for the 3rd consecutive day.
+- Portfolio Diversification Warning: Combining multiple similar mean-reversion strategies together into a single portfolio may not improve results because they do not complement each other well and have overlapping market exposure.
+## Niyam
+- [new/yes] Modified Double 5 mean-reversion buy setup above 200 DMA | entry: Buy when close is at a 5-day low | exit: Sell when close is at a 5-day high | stop: number nahi diya
+- [new/yes] Multiple days down pullback buy setup | entry: Buy when close is below 5-day MA and has dropped at least 4 days out of the last 5 trading days | exit: Sell when close is higher than yesterday's high | stop: number nahi diya
+- [new/yes] Percent B Bollinger Band oversold buy setup | entry: Buy when Percent B (5-day, 2 standard deviations) is lower than 0.2 for the 3rd consecutive day | exit: Sell when close is higher than yesterday's high | stop: number nahi diya
+- [new/yes] R3 Strategy 2-day RSI oversold buy setup | entry: Buy when 2-day RSI has fallen for 3 days in a row and today's value is below 20 | exit: Sell when 2-day RSI rises above 70 | stop: number nahi diya
+- [new/yes] RSI 30 and RSI 50 Strategy buy setup | entry: Buy when 5-day RSI is below 30 | exit: Sell when 5-day RSI crosses above 50 | stop: number nahi diya
+- [new/yes] 3-day consecutive lower high and lower low buy setup | entry: Buy when both today's high and low are lower than yesterday's high and low for the 3rd consecutive day | exit: number nahi diya | stop: number nahi diya
+
+===== VIDEO 19 of 25 =====
+video: https://www.youtube.com/watch?v=j1qjX0Zxpd0
+title: 3 Profitable Trading Strategies (Backtest & Rules)
+channel: Quantified Strategies
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Rubber Band Strategy: A mean reversion trading strategy where you buy on weakness and sell on strength, effective for stocks since about 1985.
+- Golden Cross Strategy: A trend-following strategy using the 50-day moving average and the 200-day moving average (Simple Moving Average, though performance improves with Exponential Moving Average) to avoid long and severe drawdowns.
+- Combined Strategy (Dual-Strategy Portfolio): Combines short-term mean reversion (Rubber Band Strategy) with trend following, specifically executing the mean reversion strategy only when the long-term 200-day moving average is above the shorter 50-day moving average (or trading short-term mean reversion in a bear market when S&P 500 is trading under its 200 DMA).
+## Niyam
+- [new/yes] Execute short-term mean reversion strategy (Rubber Band Strategy) only when the 200-day moving average is above the 50-day moving average (bear market condition for indices like S&P 500 / SPY or NASDAQ / QQQ) | entry: Buy on weakness/mean reversion setup only when 200 DMA is above 50 DMA | exit: Sell on strength per mean reversion rules | stop: number nahi diya
+
+===== VIDEO 20 of 25 =====
+video: https://www.youtube.com/watch?v=kh36Nv59H4Y
+title: Master VWAP & MACD Strategy – 191% Profit Backtest!
+channel: Quant Tactics
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Strategy runs on the 1-hour time frame using two indicators: Rolling VWAP (minimum window of 200 bars) and MACD.
+- Long Entry Setup: 1. Price closes above the 200-bar rolling VWAP. 2. MACD line crosses over the signal line.
+- Long Entry Execution: Enter on the next candle after both conditions line up.
+- Long Stop Loss: Set at 2.5 times the ATR below the low of the signal candle.
+- Long Take Profit: Set at a 3:1 reward-to-risk ratio.
+- Short Entry Setup: 1. Price closes below the 200-bar rolling VWAP. 2. MACD line crosses below the signal line.
+- Short Entry Execution: Enter on the next candle after both conditions line up.
+- Short Stop Loss & Target: Same risk structure (2.5x ATR stop loss, 3:1 risk-to-risk ratio/target).
+- Walk Forward Optimization: Uses in-sample data for hyperopt followed by one month of out-of-sample data, rolling the window forward to achieve 12 consecutive months of out-of-sample performance and reduce overfitting.
+## Niyam
+- [new/yes] Rolling VWAP (200 bars) and MACD crossover strategy on 1-hour timeframe with 2.5x ATR stop-loss and 3:1 reward-to-risk target | entry: Enter long when price closes above 200-bar rolling VWAP and MACD line crosses above the signal line | exit: Exit when take profit is hit at 3:1 reward-to-risk ratio | stop: 2.5 times the ATR below the low of the signal candle
+
+===== VIDEO 21 of 25 =====
+video: https://www.youtube.com/watch?v=r-0gpBTHAKo
+title: I Backtested an ATR Strategy on Bitcoin — Here’s What Happened
+channel: Trading Uncovered Official
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- ATR (Average True Range) length set to 14 periods on 1-hour chart to measure recent volatility.
+- Candle range trigger threshold set to 1.5 times the 14-period ATR to identify unusually large candles.
+- Long/Buy Entry Rule: When a candle's range is >= 1.5 * ATR and the candle closes higher than its open (green candle).
+- Short/Sell Entry Rule: When a candle's range is >= 1.5 * ATR and the candle closes lower than its open (red candle).
+- Stop-loss is placed at a distance of 1 ATR away from the entry price, dynamically adjusted based on current volatility.
+- Take-profit target is placed at a distance of 2 ATR away from the entry price, dynamically adjusted based on volatility.
+- Backtest parameters used: BTCUSD on 1-hour chart, starting capital $10,000, fixed position size 0.01 lots, tested from January 1 to September 1, 2026.
+## Niyam
+- [new/yes] 14-period ATR breakout strategy with 1.5x threshold, 1 ATR stop-loss, and 2 ATR target on 1-hour candles | entry: Buy if candle range >= 1.5 * 14-period ATR and close > open; Short if candle range >= 1.5 * 14-period ATR and close < open | exit: Exit when price reaches take-profit target at 2 ATR distance from entry | stop: Stop-loss set at 1 ATR distance from entry
+
+===== VIDEO 22 of 25 =====
+video: https://www.youtube.com/watch?v=rlSkRMmycWo
+title: 8 Quant Trading Strategies (Backtests & Rules Included)
+channel: Quantified Strategies
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Russell Rebalancing Strategy: Buy Russell 2000 on the first trading day after 23rd of June and sell on the first trading day of July.
+- Meb Faber Monthly Rotation Strategy: Buy SPY, GLD, or TLT if the 3-month moving average is above the 10-month moving average; otherwise stay away for one month, dividing equity equally among valid positions.
+- Weekly RSI Extreme Mean Reversion Strategy for Consumer Staples (XLP): Buy when weekly RSI is below 15 and sell when RSI is above 20, using a mean-reversion approach.
+- Turn of the Month Seasonal Strategy: Buy on the fifth trading day of the month and sell on the third trading day of the new month to capture major equity index gains.
+## Niyam
+- [new/yes] Russell Rebalancing seasonal trade: Buy Russell 2000 on the first trading day after June 23rd and sell on the first trading day of July | entry: First trading day after June 23rd | exit: First trading day of July | stop: number nahi diya
+- [new/yes] Meb Faber Monthly Asset Rotation Strategy: Buy SPY, GLD, or TLT if 3-month moving average is above 10-month moving average, else stay out for one month | entry: Buy when 3-month MA > 10-month MA at month end | exit: Sell/Exit when 3-month MA < 10-month MA at month end | stop: number nahi diya
+- [new/yes] Weekly RSI Mean Reversion for Consumer Staples (XLP): Buy when weekly RSI drops below 15 and sell when it rises above 20 | entry: Buy when weekly RSI < 15 | exit: Sell when weekly RSI > 20 | stop: number nahi diya
+- [twist/yes] Turn of the Month Seasonal Strategy: Buy index on the fifth trading day of the month and sell on the third trading day of the new month | entry: 5th trading day of the month | exit: 3rd trading day of the new month | stop: number nahi diya
+
+===== VIDEO 23 of 25 =====
+video: https://www.youtube.com/watch?v=tS98oOgyRLQ
+title: 🚨 FII की बड़ी बिकवाली! अब क्या होगा? | Nifty BankNifty Sensex Analysis 09 Dec | US Fed
+channel: Profit2day
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- FIIs ne 8 December ko ₹10,230 crore ki heavy cash selling ki hai, jo 8 October ke baad sabse badi selling hai, jabki DIIs ne ₹14,879 crore ki buying karke market ko sambhala hai.
+- US Fed ki FOMC meeting ke outcomes (jaise Dot Plot aur 25 bps rate hike expectations) ke basis par market reaction aur volatility decide hogi; agar 50 bps hike hua toh bada selling pressure aa sakta hai.
+- US FCC ka 17 December ko satellite communication aur Starlink se juda potential step aa sakta hai, jiska asar telecom sector (Airtel, Jio) par pad sakta hai.
+- Nifty ke liye 25,700 aur 25,518 ka zone demand/support zone hai jahan se buyers active ho sakte hain, aur 26,164 ke paas resistance hai.
+- Bank Nifty ke liye 63,205 - 63,350 aur 62,532 support/demand zone hain, jabki upar ki taraf 66,149 ke neeche resistance hai.
+- Sensex ke liye 83,728 aur 83,331 major support zones hain, jabki 85,277 - 85,466 ke paas resistance zone hai.
+- Crude Oil (WTI) me continuous selling pressure hai aur agar ye $80 ke neeche toota toh $75 tak ja sakta hai.
+- Option data ke anusaar FIIs aur Pros ki call writing (bearish positioning) zyada hai, jo down-side ki taraf ishara karti hai.
+## Niyam
+- [new/yes] Nifty me 25,518 ya 25,700 ke support/demand zone par aane par buyers ke active hone ki sambhavna par long ya pullback trade dekhein. | entry: 25,518 ya 25,700 support zone ke paas price stabilization par | exit: Upar ke resistance levels ya target par | stop: Support zone ke decisive breakdown ke neeche
+- [new/yes] Bank Nifty me 63,205 ya 62,532 ke demand/support zone ke paas aane par long/pullback trade execute karein. | entry: 63,205 - 63,350 ya 62,532 support level ke paas | exit: Upar ke target levels par | stop: Support level ke neeche close hone par
+- [new/yes] Sensex me 83,728 ya 83,331 ke support zone par price aane par rebound ke liye long trade dekhein. | entry: 83,728 ya 83,331 support level ke paas | exit: Resistance zones ke paas | stop: Support ke neeche breakdown par
+- [new/yes] Crude Oil (WTI) me $80 ke psychological level ke tootne par $75 target ke liye short trade consider karein. | entry: WTI crude ke $80 ke neeche sustainable trade karne par | exit: $75 target par | stop: $80 ke upar wapas sustain karne par
+
+===== VIDEO 24 of 25 =====
+video: https://www.youtube.com/watch?v=xEVEubP4iY4
+title: 90.36% Win Rate RSI Strategy: Proven & Backtested
+channel: Quantified Strategies
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Triple RSI strategy is a high win-rate swing trading strategy designed to catch short-term pullbacks in long-term rising equity trends (like S&P 500 / SPY).
+- Market philosophy: Stock markets generally trend upward in the long run driven by inflation and productivity gains; hence buying pullbacks in an uptrend offers a high probability edge.
+- Entry condition 1: Stock/ETF price must close above its 200-day moving average (200 DMA) to filter for long-term uptrend.
+- Entry condition 2: 5-day RSI (Relative Strength Index) must be below 30.
+- Entry condition 3: 5-day RSI must have declined for 3 consecutive days.
+- Entry condition 4: 5-day RSI value 3 days ago must have been below 60.
+- Exit condition: Sell/Exit position when the 5-day RSI crosses above 50.
+- Backtest results on SPY (1993 to present): 83 trades total, win rate of 90.36% (approx 90%), average profit per trade ~1.4%, average holding period ~5 days.
+- Stop-loss: Explicit stop-loss level is not provided in the video (number nahi diya).
+## Niyam
+- [new/yes] Triple RSI Pullback Strategy: Buy SPY/Index ETF when Close > 200 DMA, 5-day RSI < 30, 5-day RSI has fallen 3 days in a row, and 5-day RSI 3 days ago was < 60; exit when 5-day RSI crosses above 50. | entry: Enter long on market close (or next bar open) when Close > 200 DMA, 5-day RSI < 30, 5-day RSI declined for 3 consecutive sessions, and 5-day RSI 3 days ago was < 60. | exit: Sell position when 5-day RSI crosses above 50 (typical holding period ~5 days). | stop: number nahi diya
+- [new/no] Long-term trend alignment filter: Equity market strategies should focus on buying short-term pullbacks in the direction of the structural long-term uptrend (driven by productivity and inflation) rather than counter-trend shorting. | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+
+===== VIDEO 25 of 25 =====
+video: https://www.youtube.com/watch?v=yOvQBxyqX2E
+title: SECTOR ROTATION Trading Strategy (Backtest And Rules)
+channel: Quantified Strategies
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Strategy tracks a universe of 4 major asset class ETFs: SPY (S&P 500 US Equities), TLT (20+ Year Treasury Bond ETF), EFA (MSCI EAFE Developed Markets ETF), and EEM (MSCI Emerging Markets ETF).
+- Relative strength calculation: Measure the percentage price performance / return of each of the 4 ETFs over the past 1 month.
+- Portfolio construction: Select the single top-performing ETF based on the 1-month lookback period and invest capital into it.
+- Execution and holding period: Hold the selected ETF for 1 month, then re-evaluate relative performance at the end of each month to rotate into the new top-performing asset.
+## Niyam
+- [new/yes] Calculate 1-month relative price performance across SPY, TLT, EFA, and EEM; allocate 100% capital into the single highest-performing ETF for a 1-month holding period, rebalancing monthly. | entry: At the monthly rebalance date, calculate the 1-month return for SPY, TLT, EFA, and EEM. Buy the ETF with the highest return. | exit: Hold for 1 month, then sell/rotate if another ETF takes the top 1-month relative performance ranking. | stop: number nahi diya
+
+===== END OF Packet_2026-12-10_06 - ALL 25 VIDEOS ABOVE =====
