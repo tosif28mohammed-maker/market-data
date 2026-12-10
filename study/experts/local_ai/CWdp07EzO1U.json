@@ -1,0 +1,36 @@
+{
+ "video_id": "CWdp07EzO1U",
+ "url": "https://www.youtube.com/watch?v=CWdp07EzO1U",
+ "title": "",
+ "channel": "",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-10 11:10",
+ "result": {
+  "title": "Weekly Iron Condor Setup",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [],
+  "rules": [
+   {
+    "rule": "On 6th of May, sell 24,500 call of 19th May and sell 23,900 put of 19th May, buy 23,800 put of 12th May, and buy 24,700 call of 12th May. This is a short strangle with a break-even of 24,700 on the upside and a maximum loss of 2476. On the downside, the trade is protected with a maximum loss of 9,900.",
+    "type": "options",
+    "market": "Nifty",
+    "timeframe": "weekly",
+    "entry": "Sell 24,500 call of 19th May, sell 23,900 put of 19th May, buy 23,800 put of 12th May, and buy 24,700 call of 12th May",
+    "exit": "N/A",
+    "stop": "Number nahi diya",
+    "target": "N/A",
+    "conditions": "Break-even of 24,700 on the upside and a maximum loss of 2476, with a maximum profit of 10,000 rupees",
+    "testable": "partly",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high",
+    "kind": "options",
+    "group": "iron condor",
+    "verified": ""
+   }
+  ]
+ }
+}
