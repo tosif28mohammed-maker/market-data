@@ -114,9 +114,9 @@ def groq(prompt, json_out=False, models=None, timeout=120, max_tokens=4000):
         return mistral(prompt, json_out=json_out, max_tokens=max_tokens)
     return t, m
 
-def _oai(provider, url, key, models, prompt, json_out, max_tokens, timeout):
+def _oai(provider, url, key, models, prompt, json_out, max_tokens, timeout, extra=None):
     def fn(m):
-        body = {'model': m, 'messages': [{'role': 'user', 'content': prompt}], 'temperature': 0.1, 'max_tokens': max_tokens}
+        body = {'model': m, 'messages': [{'role': 'user', 'content': prompt}], 'temperature': 0.1, 'max_tokens': max_tokens, **(extra or {})}
         if json_out: body['response_format'] = {'type': 'json_object'}
         r = _post(url, body, {'Authorization': f'Bearer {key}', 'Content-Type': 'application/json', 'User-Agent': 'market-data-bot'}, timeout)
         return r['choices'][0]['message']['content']
@@ -133,11 +133,12 @@ def ollama_cloud(prompt, json_out=False, models=None, timeout=240, max_tokens=40
     if not key: return None, 'no OLLAMA_API_KEY'
     return _oai('ollama', 'https://ollama.com/v1/chat/completions', key, models or OLLAMA_MODELS, prompt, json_out, max_tokens, timeout)
 
-def zai(prompt, json_out=False, models=None, timeout=240, max_tokens=4000):
+def zai(prompt, json_out=False, models=None, timeout=120, max_tokens=4000):
     key = os.environ.get('ZAI_KEY', '').strip()
     if not key: return None, 'no ZAI_KEY'
     url = os.environ.get('ZAI_URL', 'https://api.z.ai/api/paas/v4/chat/completions')   # China key ho to ZAI_URL = open.bigmodel.cn
-    return _oai('zai', url, key, models or ZAI_MODELS, prompt, json_out, max_tokens, timeout)
+    # 10 Dec: GLM flash 'thinking' model - chhote max_tokens par khaali jawab -> thinking band
+    return _oai('zai', url, key, models or ZAI_MODELS, prompt, json_out, max(max_tokens, 1000), timeout, extra={'thinking': {'type': 'disabled'}})
 
 def nvidia(prompt, json_out=False, models=None, timeout=180, max_tokens=4000):
     key = os.environ.get('NVIDIA_KEY', '').strip()

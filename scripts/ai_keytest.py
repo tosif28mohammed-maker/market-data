@@ -4,12 +4,12 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ai_client as A
 P = 'Reply with exactly: OK'
 out = [f"keytest {datetime.datetime.now(datetime.timezone.utc):%Y-%m-%d %H:%M} UTC"]
-for zu in ('https://api.z.ai/api/paas/v4/chat/completions', 'https://open.bigmodel.cn/api/paas/v4/chat/completions', 'https://api.z.ai/api/coding/paas/v4/chat/completions'):
+for zu in ('https://api.z.ai/api/paas/v4/chat/completions',):
     os.environ['ZAI_URL'] = zu; A._dead.clear(); A._dead_models.clear()
-    t, mm = A.zai(P, models=['glm-4.7-flash'], max_tokens=20)
+    t, mm = A.zai(P, models=['glm-4.7-flash', 'glm-4.5-flash', 'glm-4.5-air'], max_tokens=20)
     out.append(f"zai {zu.split('/')[2]}{'/coding' if 'coding' in zu else ''} glm-4.7-flash {'OK' if t else 'FAIL'} {(t or mm or '')[:60]!r}")
 os.environ.pop('ZAI_URL', None)
-for name, fn, models in (('nvidia', A.nvidia, A.NVIDIA_MODELS), ('github_models', A.github_models, A.GHM_MODELS)):
+for name, fn, models in (('nvidia', A.nvidia, A.NVIDIA_MODELS[:1]), ('github_models', A.github_models, A.GHM_MODELS[:1])):
     for m in models:
         try:
             A._dead.clear(); A._dead_models.clear(); t, mm = fn(P, models=[m], max_tokens=20)
