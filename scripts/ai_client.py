@@ -21,7 +21,11 @@ _dead_models = set()   # 9 Dec: (provider, model) jinka quota is run me khatam -
 def _post(url, body, headers, timeout):
     req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={'Content-Type': 'application/json', **headers})
     with urllib.request.urlopen(req, timeout=timeout) as r:
-        return json.load(r)
+        raw = r.read().decode('utf-8', 'ignore')
+    try:
+        return json.loads(raw)
+    except ValueError:   # 10 Dec: GitHub Models ne JSON nahi diya -> kya aaya dikhao
+        raise RuntimeError(f'non-JSON reply: {raw[:150]!r}')
 
 def _log(provider, model, ok, note=''):
     os.makedirs(os.path.dirname(USAGE), exist_ok=True)
@@ -121,24 +125,24 @@ def cerebras(prompt, json_out=False, models=None, timeout=180, max_tokens=4000):
     return _oai('cerebras', 'https://api.cerebras.ai/v1/chat/completions', key, models or CEREBRAS_MODELS, prompt, json_out, max_tokens, timeout)
 
 def ollama_cloud(prompt, json_out=False, models=None, timeout=240, max_tokens=4000):
-    key = os.environ.get('OLLAMA_API_KEY', '')
+    key = os.environ.get('OLLAMA_API_KEY', '').strip()
     if not key: return None, 'no OLLAMA_API_KEY'
     return _oai('ollama', 'https://ollama.com/v1/chat/completions', key, models or OLLAMA_MODELS, prompt, json_out, max_tokens, timeout)
 
 def nvidia(prompt, json_out=False, models=None, timeout=180, max_tokens=4000):
-    key = os.environ.get('NVIDIA_KEY', '')
+    key = os.environ.get('NVIDIA_KEY', '').strip()
     if not key: return None, 'no NVIDIA_KEY'
     return _oai('nvidia', 'https://integrate.api.nvidia.com/v1/chat/completions', key, models or NVIDIA_MODELS, prompt, json_out, max_tokens, timeout)
 
 def github_models(prompt, json_out=False, models=None, timeout=180, max_tokens=4000):
     """Free backup: GitHub Models (Actions GITHUB_TOKEN, workflow permission models: read). Text only."""
-    key = os.environ.get('GITHUB_TOKEN', '')
+    key = os.environ.get('GITHUB_TOKEN', '').strip()
     if not key: return None, 'no GITHUB_TOKEN'
     def fn(m):
         body = {'model': m, 'messages': [{'role': 'user', 'content': prompt}], 'temperature': 0.1, 'max_tokens': max_tokens}
         if json_out: body['response_format'] = {'type': 'json_object'}
         r = _post('https://models.github.ai/inference/chat/completions', body,
-                  {'Authorization': f'Bearer {key}', 'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json'}, timeout)
+                  {'Authorization': f'Bearer {key}', 'Accept': 'application/json', 'Content-Type': 'application/json', 'X-GitHub-Api-Version': '2022-11-28'}, timeout)
         return r['choices'][0]['message']['content']
     return _call('ghmodels', models or GHM_MODELS, fn)
 
