@@ -1,0 +1,36 @@
+{
+ "video_id": "Ub_dil32xZY",
+ "url": "https://www.youtube.com/watch?v=Ub_dil32xZY",
+ "title": "The DARK Secret of ORB Trading (Nobody Tells You This)",
+ "channel": "Jesse Rogers | Casper Trading",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-10 09:09",
+ "result": {
+  "title": "The DARK Secret of ORB Trading (Nobody Tells You This)",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Volume profile on 5-minute chart is used to identify potential fakeouts.",
+   "Stop loss is placed beyond the high of the 5-minute candle that closes back inside the opening range.",
+   "Target is set to the low of the opening range."
+  ],
+  "rules": [
+   {
+    "rule": "On the 15-minute orb, if the 5-minute volume profile shows 70% of the volume traded inside the value area, avoid the breakout and place the stop loss beyond the high of the 5-minute candle that closes back inside the opening range. Target the low of the opening range.",
+    "type": "positional",
+    "market": "any",
+    "timeframe": "15-minute",
+    "entry": "5-minute volume profile 70% inside value area",
+    "exit": "N/A",
+    "stop": "beyond the high of the 5-minute candle that closes back inside the opening range",
+    "conditions": "volume profile, 5-minute chart",
+    "testable": "yes",
+    "data_needed": "5-minute OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high"
+   }
+  ]
+ }
+}
