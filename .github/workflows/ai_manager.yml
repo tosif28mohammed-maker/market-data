@@ -27,6 +27,8 @@ jobs:
       GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
       MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      CEREBRAS_KEY: ${{ secrets.CEREBRAS_KEY }}
+      NVIDIA_KEY: ${{ secrets.NVIDIA_KEY }}
       WHAT: ${{ github.event.inputs.what || '' }}
       CRON: ${{ github.event.schedule || '' }}
       EVENT: ${{ github.event_name }}
