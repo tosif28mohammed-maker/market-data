@@ -1,16 +1,16 @@
-# Scalping ME STOPLOSS AUR TARGET Ko Samajh ke Crodo ka Profit
-स्रोत: transcript: Super Trader Lakshya · https://www.youtube.com/watch?v=PS5kW7xUYlk · Gemini ने पढ़ा 2026-12-10 06:23 UTC
+# Scalping me STOPLOSS aur TARGET ko samajh ke karodo ka profit
+स्रोत: transcript: Super Trader Lakshya · https://www.youtube.com/watch?v=PS5kW7xUYlk · Gemini ने पढ़ा 2026-12-10 07:37 UTC
 
 ## Point-by-point
-- Morning ka momentum trade karne ke liye best samay hai, jisme gap aur morning high ko cross karne ke baad bullish direction me trade kiya ja sakta hai.
-- Option buying ke liye deep OTM (jaise Rs 20 wale) premium ya Rs 2-Rs 10 wale options me trade karne se bachein kyunki isse aadat kharab hoti hai aur capital khatam ho sakti hai.
-- Option buying hamesha ATM (At-The-Money) ya thoda behtar premiums me karni chahiye jahan percentage returns stable mil sakein.
-- Option selling ke liye kam se kam 1% ya usse zyada OTM (Out-of-the-Money) options ko sell karein taaki safety aur consistent income mil sake.
-- Option buying me risk-to-reward ratio minimum 1:1.5 rakhein, aur agar 20% ka stop-loss hai toh 50% se 70% target par nikal jayein.
-- Din bhar me overtrading se bachein; maximum 1 se 3 trades hi karein (jaise ek morning session me aur ek closing session me), ya din ki sirf ek trade karke system band kar dein.
+- Subah ke samay (morning momentum) me jab market khulne ke baad thoda gap up ya niche aakar fir upar jaye aur morning high ko kate, tab bull side me trade chase karke option buying me 5-10-15% nikal sakte hain.
+- Option buying me at-the-money (ATM) premium ko buy karna chahiye, saste ₹20 wale option ya lottery (jaise FinNifty me ₹2 ka ₹80 jana) wale trades se bachaana chahiye.
+- Option selling karte samay current index price se kam se kam 1% door ka Out-of-the-Money (OTM) option sell karna chahiye (jaise BankNifty 44,000 par ho toh 44,500 ka CE aur 43,500 ka PE bechein).
+- Option buying me risk-to-reward ratio minimum 1:1.5 rakha ja sakta hai, jisme agar stop loss 20-40% rakha jaye toh target 50-70% ya max 100% par nikal jana chahiye, zyada greed me 100% ka 200% ke liye wait karke profit nahi gawana chahiye.
+- Ek din me maximum 1 se 3 trades (jaise ek subah ke morning time me aur ek Europe/closing session me) tak hi limit rakhni chahiye, din me 4-5 se zyada overtrading nahi karni chahiye.
 
 ## Niyam
-- [new/yes] Morning session me market khulne ke baad jab price opening high ko kaate (break kare), tab bullish momentum me entry karein | entry: Morning high ke break hone par | exit: 5% to 15% ya fixed target aane par | stop: Pichhla swing low ya predefined risk limit
-- [new/yes] Option buying hamesha At-The-Money (ATM) ya behtar liquid strikes me karein, ₹2 ya ₹20 wale saste OTM options me trade na karein | entry: ATM premium selection | exit: Target 50% to 70% gain par | stop: Stop-loss 20% of premium
-- [new/yes] Option selling karte samay kam se kam 1% ya usse zyada Out-of-the-Money (OTM) call aur put option ko sell karein | entry: Spot price se at least 1% OTM strike sell karein | exit: End of day ya target profit par | stop: Defined options stop-loss
-- [new/yes] Din me maximum 1 se 3 trades hi execute karein aur overtrading se bachein | entry: Morning session ya closing session me selected setup par | exit: Din ki 1-3 trades complete hone ke baad | stop: Trade-level stop loss
+- [new/partly] Subah ke session me market khulne ke baad jab price morning high ko cross kare toh bull side me option buy karein aur 5-10-15% target milne par book karein | entry: morning high ke break par | exit: 5 to 15% profit target | stop: number nahi diya
+- [new/yes] Option buying hamesha at-the-money (ATM) premium me karein aur ₹20 ya bohot saste out-of-the-money options (lottery tickets) me trade karne se bachein | entry: ATM strike price option | exit: target ya stop loss par | stop: number nahi diya
+- [new/yes] Option selling karte samay current index price se kam se kam 1% door ka Out-of-the-Money (OTM) option (jaise CE aur PE) sell karein | entry: Current spot se 1% OTM strike | exit: day end ya target par | stop: number nahi diya
+- [new/yes] Option buying me agar 20% ya 35-40% ka stop loss rakhte hain, toh 50% se 70% (max 100%) target milne par position se exit kar jayein | entry: ATM option buy | exit: 50% to 70% profit target | stop: 20% to 40% of premium
+- [new/yes] Ek din me maximum 1 se 3 trades hi execute karein (jaise ek subah aur ek closing ke samay) aur overtrading se bachein | entry: Morning aur afternoon session | exit: 3 trades complete hone par | stop: number nahi diya

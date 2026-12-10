@@ -1,16 +1,20 @@
 # Stock Market Investing SECRETS from Expert Ramesh Damani | Kushal Lodha #219
-स्रोत: transcript: Kushal Lodha · https://www.youtube.com/watch?v=yZIytfWek3A · Gemini ने पढ़ा 2026-12-10 06:23 UTC
+स्रोत: transcript: Kushal Lodha · https://www.youtube.com/watch?v=yZIytfWek3A · Gemini ने पढ़ा 2026-12-10 07:37 UTC
 
 ## Point-by-point
-- Market cap ko sabse badi priority dein, yani company ka market cap aur enterprise value check karein ki kya woh intrinsic value se sasta mil raha hai ya nahi.
-- Aise businesses aur stocks ko chune jinke paas pricing power ho aur jo 15-20% ya usse zyada grow kar sakein.
-- Bull market ki shuruat mein market leadership ko pehchan kar us sector mein entry karein (jaise 2000 mein tech, baad mein PSU, aadi).
-- Portfolio level par target rakhein ki har 3 saal mein paisa double ho (lagbhag 23-24% CAGR).
-- Leverage (karza ya udhar) bilkul na lein kyunki yeh aam taur par nuksan aur tabahi ka rasta hota hai.
-- Jab market mein bada crash ya panic aaye (jaise bare market mein sabhi shares 30-50-70% girte hain), toh saste aur badiya businesses mein mauka dekh kar kharidari karein.
-- Agar kisi stock mein lamba nivesh (long-term investment) karna hai, toh uske winners ko chalne dein (jaise Infosys ko 10 saal ya usse zyada hold kiya) aur unhe sirf isliye na bech dein ki paisa double ho gaya hai.
+- Market cap is the primary filter (50% weightage): look for absolute market capitalization and enterprise value relative to intrinsic value, asset base, and Total Addressable Market (TAM) rather than short-term quarterly earnings.
+- Target long-term compounders that have durable moats, pricing power, and the ability to grow at 15-20% CAGR consistently over 3 to 10+ years.
+- Focus on cyclical market bottoms or economic corrections to buy fundamentally strong businesses at heavily discounted absolute valuations (margin of safety).
+- Strictly avoid leverage: trade and invest entirely using one's own capital to survive deep corrections and emotional panics without forced selling.
+- Portfolio asset allocation: keep maximum capital concentrated in equity and cash (waiting for major buying opportunities); avoid non-yielding asset classes like gold or real estate for primary wealth creation.
+- Evaluate management based on integrity, past track record, and respect for shareholder equity and employee welfare, rather than just official projections.
+- Portfolio construction strategy: aim to let winning multibagger stocks run (water the flowers, cut the weeds) and hold core holdings for long periods (e.g., 5-10+ years) to achieve portfolio doubling every 3 years (approx 24% CAGR).
+- Monitor market leadership shifts: identify emerging sectors leading a new bull market cycle (e.g., technology in 2000, public sector undertakings/PSUs in later cycles, rare earths/critical minerals) instead of relying solely on defensive or saturated index leaders.
+- Inactivity and patience are key: treat the stock market like a game where you wait for the loose ball outside the off-stump (distressed valuations during bear markets) and act decisively without needing to trade every day.
 
 ## Niyam
-- [new/partly] Market cap ko sabse pehle dekhein aur aisi companies chunein jinki valuation (market cap) intrinsic value se kam ho aur jinke paas pricing power ho. | entry: Jab market cap industry ki total addressable market (TAM) aur intrinsic value ke mukable behad sasta (discount par) mil raha ho. | exit: Jab valuation bohot mehengi ho jaye ya business thesis galat sabit ho. | stop: number nahi diya
-- [new/partly] Portfolio ka target rakhein ki har 3 saal mein poora paisa double ho jaye (approx 23-24% CAGR). | entry: Badiya quality ke stocks ya diversified portfolio mein nivesh karte samay 24% CAGR target dhyan mein rakhein. | exit: Jab portfolio ka target pura ho jaye ya market cycle top par ho. | stop: number nahi diya
-- [new/partly] Bare market ya crash ke dauran jab stocks 30% se 70% tak gir jayein, tab cash deploy karke saste damon par badiya businesses kharidein. | entry: Bare market ke dauran jab market cap aur valuations behad sasti ho jayein. | exit: Jab agla bull market euphoria ke peak par pahunch jaye. | stop: number nahi diya
+- [new/yes] Market cap ko primary metric maano: kisi bhi company me invest karne se pehle uske absolute market cap aur enterprise value ko uske TAM aur intrinsic value se compare karo | entry: Jab market cap intrinsic value aur TAM ke mukable bahut sasta ya discount par ho | exit: Jab valuation overstretched ya euphoric ho jaye | stop: number nahi diya
+- [known/no] Leverage (karz) ka istemal bilkul na karein aur sirf apne khud ke capital se invest karein | entry: Kewal apnay cash/capital ke saath position banayein | exit:  | stop: number nahi diya
+- [new/yes] Winning stocks ko jaldi mat becho (water your flowers, cut the weeds); multibagger stocks ko lambe samay (5-10 saal) tak hold karo | entry: Strong fundamentals aur pricing power wali company me entry ke baad position hold karein | exit: Jab business thesis ya long-term fundamentals kharab ho jayein | stop: number nahi diya
+- [known/partly] Bear market ya economic crash ke dauran jab market extreme valuation discount de, tab decisive ho kar cash deploy karein | entry: Market crash ya bear market ke dauran astonishing bargains par heavy allocation | exit: Market euphoria aur peak valuation par partial profit booking | stop: number nahi diya
+- [new/no] Asset allocation ko 100% equity aur cash tak hi simit rakhein, non-yielding asset classes (jaise gold ya real estate) se bachein | entry: Portfolio ka poora wealth allocation equity businesses aur cash me karein | exit: number nahi diya | stop: number nahi diya

@@ -1,5 +1,5 @@
 # Smallcap Multibagger Stocks कैसे Find करें? | Screener.in Tutorial 🔥
-स्रोत: transcript: Stocks Pathshala With Anshul  [local qwen2.5:7b] · https://www.youtube.com/watch?v=NB_iByzGPn8 · Gemini ने पढ़ा 2026-12-10 06:23 UTC
+स्रोत: transcript: Stocks Pathshala With Anshul  [local qwen2.5:7b] · https://www.youtube.com/watch?v=NB_iByzGPn8 · Gemini ने पढ़ा 2026-12-10 07:37 UTC
 
 ## Point-by-point
 - SME companies with market cap between 300 crore and 10,000 crore

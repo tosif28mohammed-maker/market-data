@@ -1,9 +1,9 @@
-# Berkshire Hathaway 2022 Annual Meeting
-स्रोत: transcript: The value investing channel · https://www.youtube.com/watch?v=MeXdRHyKONE · Gemini ने पढ़ा 2026-12-10 06:23 UTC
+# Berkshire Hathaway 2022 Annual Meeting - full HD
+स्रोत: transcript: The value investing channel [local qwen2.5:7b] · https://www.youtube.com/watch?v=MeXdRHyKONE · Gemini ने पढ़ा 2026-12-10 07:37 UTC
+
+**काम का नहीं:** The video is a discussion on the company's operations and does not contain any trading/investing rules.
 
 ## Point-by-point
-- Warren Buffett aur Charlie Munger ne bataya ki unki investment strategy market timing par nahi balki acche businesses ko khareedne par aadharit hoti hai.
-- Market me casino ki tarah short-term speculation aur options trading badh gayi hai, jisse log bina kisi fundamental knowledge ke trading karte hain.
-- Warren Buffett ne bataya ki unhone Occidental Petroleum aur Activision Blizzard me bade stakes khareede kyunki wo market me available the aur unka valuation unhe attractive laga.
+- No specific trading/investing rules were mentioned in the video. The discussion focused on the company's operations and history.
 
 ## Niyam

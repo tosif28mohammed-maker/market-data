@@ -1,5 +1,5 @@
 # How to Find Multibagger Stocks? | Easiest Way to Identify 10X Stocks in India
-स्रोत: transcript: Trade X Dhiman [local qwen2.5:7b] · https://www.youtube.com/watch?v=FVZI_X5y6D8 · Gemini ने पढ़ा 2026-12-10 06:23 UTC
+स्रोत: transcript: Trade X Dhiman [local qwen2.5:7b] · https://www.youtube.com/watch?v=FVZI_X5y6D8 · Gemini ने पढ़ा 2026-12-10 07:37 UTC
 
 ## Point-by-point
 - Gold/silver ratio 90 ke upar gaya to silver sasta maana
