@@ -1,4 +1,5 @@
 """PAPER: DIV_RUNUP — dividend run-up (user OK 5 Nov 2026 'Ha dal do'; study f64, study/ni_dividend.py). No real money.
+10 Dec 2026 (Tosif "kardo", TOSIF_LIST A12 PREEX, r248/r248c 23-saal test): entry window ex 2..7 trading days (pehle 2..6), min yield 1.5% (pehle 2%).
 Rules (fixed in advance, same as the backtest):
  - Source: data/corp/actions_all.csv (NSE corporate actions robot scripts/corp_actions.py). Only announced dividends.
  - Entry at that day's close (~2:15-3:25 PM): ex-date 2..6 trading days ahead (backtest entry = ex-6), dividend/close >= 2%,
@@ -10,7 +11,7 @@ import os, json, re, datetime as dt, pandas as pd, numpy as np
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); P = os.path.join(ROOT, 'paper')
 SF, JF = os.path.join(P, 'div_state.json'), os.path.join(P, 'div_journal.csv')
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30)); now = dt.datetime.now(IST)
-SIZE, SLOTS, COST, STOP, MINY = 50000.0, 10, 0.0025, 0.06, 2.0
+SIZE, SLOTS, COST, STOP, MINY = 50000.0, 10, 0.0025, 0.06, 1.5
 HOL = {dt.date(2026, 11, 10), dt.date(2026, 11, 24), dt.date(2026, 12, 25)}
 
 
@@ -64,7 +65,7 @@ else:
         A['close'] = A.symbol.map(px)
         A['yield_pct'] = A.div_rs / A.close * 100
         A['td'] = A.exd.apply(lambda d: tdays(today, d))
-        A = A[(A.td >= 2) & (A.td <= 6) & (A.yield_pct >= MINY) & ~A.symbol.isin(AV) & A.close.notna()].sort_values('yield_pct', ascending=False)
+        A = A[(A.td >= 2) & (A.td <= 7) & (A.yield_pct >= MINY) & ~A.symbol.isin(AV) & A.close.notna()].sort_values('yield_pct', ascending=False)
         for _, r in A.iterrows():
             key = f'{r.symbol}_{r.exd}'
             if key in state['pos'] or key in state['done'] or len(state['pos']) >= SLOTS or state['cash'] < SIZE: continue
@@ -85,7 +86,7 @@ rep = ['', '## Dividend run-up (DIV_RUNUP, f64) — paper',
        + (f", जीत {(J.ret_pct > 0).mean() * 100:.0f}%, औसत {J.ret_pct.mean():+.2f}%" if len(J) else '')] + lines
 rep += [f"- खुला {q['symbol']}: {q['entry']} → {float(px.get(q['symbol'], q['entry'])):.2f}, ex {q['ex_date']}" for q in state['pos'].values()]
 if not lines and not state['pos']:
-    rep.append('- आज कोई dividend नियम में नहीं (yield 2%+ और ex 2-6 दिन आगे वाला नहीं)')
+    rep.append('- आज कोई dividend नियम में नहीं (yield 1.5%+ और ex 2-7 दिन आगे वाला नहीं)')
 rf = os.path.join(P, 'reports', f'{now.date()}.md'); os.makedirs(os.path.dirname(rf), exist_ok=True)
 with open(rf, 'a') as fh: fh.write('\n'.join(rep) + '\n')
 print('\n'.join(rep))
