@@ -1,0 +1,19 @@
+# Henry Clews - Fifty Years in Wall Street (Chapters 35-40)
+स्रोत: book: gut_70377_fifty_years_in_wall_street.txt · gut_70377_fifty_years_in_wall_street.txt · Gemini ने पढ़ा 2026-12-10 04:27 UTC
+
+## Point-by-point
+- William H. Vanderbilt successfully managed the bankrupt Staten Island Railroad as receiver, paying its entire debt in two years and increasing the stock value from worthless to 175.
+- William H. Vanderbilt took over the Harlem Road management, double-tracked it, and sent the stock from 8 or 9 to above par.
+- During the railroad strike of 1877, William H. Vanderbilt distributed $100,000 to striking employees and promised a 10% wage restoration when business improved, successfully ending the strike peacefully for his lines.
+- William H. Vanderbilt sold 300,000 out of 400,000 shares of New York Central to a syndicate at 120-130 (10 points below market) to reduce concentrated control and satisfy public opinion regarding monopolies.
+- The Rothschild family structure relies on a single firm with five brothers sharing equal profits and holding annual headquarters meetings in Frankfort, combining capital across European financial centers.
+- Nathan Rothschild exploited the battle of Waterloo outcome by rushing back to London via boat and horse, spreading false panic about a British defeat, shorting the market to bottom, and then buying up assets to make $6 million.
+- Charles F. Woerishoffer led a bear campaign against high-flying or inflated railroad bubbles (like the Villard properties and Kansas Pacific bonds), shorting over-extended assets and executing strategic bond lockups with foreign holders to squeeze syndicates.
+
+## Niyam
+- [new/no] Buy bankrupt or distressed infrastructure/railroad assets appointed under receivership and restructure operations to clear debt and drive equity recovery | entry: When a company enters bankruptcy or receivership due to mismanagement | exit: After debt is cleared and equity appreciates significantly | stop: number nahi diya
+- [new/no] During labor strikes driven by wage cuts, offer immediate partial compensation and conditional wage restoration upon business improvement to secure workforce retention | entry: At the onset of labor strikes or operational shutdowns | exit: When workers return to the system | stop: number nahi diya
+- [new/no] Sell major controlling stakes of overextended corporate monopolies to syndicates at a discount below market price to diffuse public and legislative pressure | entry: When political and regulatory attacks against concentrated corporate ownership peak | exit: Block sale to institutional syndicate at 10 points below market price | stop: number nahi diya
+- [new/no] Spread engineered panic by propagating premature negative battlefield or economic news, sell short aggressively during the initial panic drop, and buy heavily at the absolute bottom before official news arrives | entry: Immediately upon receiving exclusive or faster intelligence on macro/geopolitical events before public dissemination | exit: When official positive news breaks and asset prices surge | stop: number nahi diya
+- [new/no] Target newly floated corporate bonds or expansion extensions by locking up majority supply with foreign institutional holders when corporate syndicates attempt to reprice contracts downward | entry: When issuing syndicates breach contracts or lower issue prices arbitrarily | exit: When syndicates are forced to settle at par or higher | stop: number nahi diya
+- [new/no] Short high-flying promotional bubble stocks launched by aggressive expansionists once public subscription mania peaks and fundamental earning capacity diverges from valuations | entry: When promotional bubbles reach peak public subscription ($20M+ syndication phase) | exit: After systemic collapse and panic selling in the underlying sector | stop: number nahi diya
