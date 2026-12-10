@@ -1,0 +1,62 @@
+{
+ "video_id": "Yg9Lj70DNHg",
+ "url": "https://www.youtube.com/watch?v=Yg9Lj70DNHg",
+ "title": "NIFTY: WHAT NEXT? | Indian Stock Market Outlook | 7–11 December 2026 | RBI, US Fed & FII #nifty50",
+ "channel": "IMMYSTIC",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-10 08:18",
+ "result": {
+  "title": "NIFTY: WHAT NEXT? | Indian Stock Market Outlook | 7–11 December 2026 | RBI, US Fed & FII #nifty50",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "RBI repo rate increased by 50 basis points, now at 6.0%.",
+   "India's Q2 GDP growth was 7.9%, compared to the global world economy's 6.1%.",
+   "Nifty futures net short positions are around 89,200 contracts.",
+   "US November CPI numbers will be released on 10th December, which will impact Indian markets on 11th December.",
+   "26000-26100 is an important resistance area.",
+   "26000-26150 is an important resistance area.",
+   "25450-25300 is an important support area.",
+   "25000 level will also be tested."
+  ],
+  "rules": [
+   {
+    "rule": "If Nifty breaks above 26100 with strong volumes and broader market participation, consider buying NIFTY50 ETFs. If it fails to sustain above 26100, consider selling NIFTY50 ETFs. No stop-loss mentioned.",
+    "type": "positional",
+    "market": "NIFTY50 ETF",
+    "timeframe": "intraday",
+    "entry": "Nifty > 26100",
+    "exit": "Nifty < 26100",
+    "stop": "number nahi diya",
+    "conditions": "volume, broader market participation",
+    "testable": "partly",
+    "data_needed": "intraday OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "low",
+    "kind": "positional",
+    "group": "nifty",
+    "verified": ""
+   },
+   {
+    "rule": "If Nifty breaks below 25300 with strong volumes, consider selling NIFTY50 ETFs. If it fails to sustain below 25300, consider buying NIFTY50 ETFs. No stop-loss mentioned.",
+    "type": "positional",
+    "market": "NIFTY50 ETF",
+    "timeframe": "intraday",
+    "entry": "Nifty < 25300",
+    "exit": "Nifty > 25300",
+    "stop": "number nahi diya",
+    "conditions": "volume",
+    "testable": "partly",
+    "data_needed": "intraday OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "low",
+    "kind": "positional",
+    "group": "nifty",
+    "verified": ""
+   }
+  ]
+ }
+}
