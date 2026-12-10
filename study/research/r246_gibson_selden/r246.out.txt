@@ -1,0 +1,96 @@
+=== GIB-04 half-year turn (Nifty 2008-26): 10 trading-day windows
+           mean  median  count  <lambda_0>
+win                                       
+early Jan  0.34    0.98     19       68.42
+early Jul  0.66    1.00     19       63.16
+late Dec   0.94    1.61     18       77.78
+late Jun   0.62    1.51     19       68.42 
+ all 10d windows mean 0.44 up 57%
+
+=== GIB-16 shock day (Nifty <=-3%): fwd 20/60d by 200DMA
+above 200DMA: n11 20d +4.55 (up 73%) 60d +9.43 | all days 20d +0.87 60d +2.44
+below 200DMA: n50 20d +1.32 (up 62%) 60d +7.59 | all days 20d +0.87 60d +2.44
+
+=== GIB-12 Nifty yearly (high-low)/avg and buy-at-year-average best gain
+            count  mean   std   min   25%   50%   75%   max
+rng%         20.0  30.0  18.5  14.6  18.0  24.5  30.2  86.6
+avg->high%   20.0  14.2   9.0   6.7   9.0  10.8  15.3  44.7
+
+=== SEL-01 Nifty 5% zigzag legs: %/day up vs down
+up legs n74 median 0.57%/day days 18 size 12.0% | down legs n74 median -0.60%/day days 16 size -10.1%
+
+=== SEL-10 false bottoms: Nifty drawdown>=20% episodes, first RSI14<30 then +5% bounce -> new low within 60d?
+episode_start bounce_day  new_low_60d  fwd60%
+   2008-01-22 2008-01-23         True    -3.5
+   2011-08-16 2011-08-30         True     1.0
+   2016-02-11 2016-03-02        False    11.5
+   2020-03-12 2020-03-20         True    17.9
+
+=== SEL-15 breadth (% liquid u500 above 50DMA) -> Nifty fwd (first day of each crossing, 20d gap)
+breadth >=90: n16 20d +0.42 (up 62%) 60d +6.86 (up 88%)
+breadth >=80: n53 20d +0.94 (up 62%) 60d +3.15 (up 64%)
+breadth <=10: n19 20d +1.45 (up 58%) 60d +2.59 (up 63%)
+breadth <=20: n38 20d +0.74 (up 71%) 60d +3.67 (up 66%)
+all days: 20d +0.87 60d +2.44
+                          study   h     era     n  excess  placebo_excess  vs_placebo  win_vs_mkt  t_dates
+          GIB-17 dull near 52wL  20     ALL   622   -1.20           -0.38       -0.82        38.7    -3.21
+          GIB-17 dull near 52wL  20 2003-12    13     NaN             NaN         NaN         NaN      NaN
+          GIB-17 dull near 52wL  20 2013-20   163   -1.04           -0.39       -0.65        44.8    -1.23
+          GIB-17 dull near 52wL  20 2021-26   446   -1.27           -0.52       -0.75        36.3    -3.48
+          GIB-17 dull near 52wL  60     ALL   604   -3.21           -1.88       -1.33        34.9    -4.35
+          GIB-17 dull near 52wL  60 2003-12    13     NaN             NaN         NaN         NaN      NaN
+          GIB-17 dull near 52wL  60 2013-20   163   -2.53           -1.95       -0.58        40.5    -1.82
+          GIB-17 dull near 52wL  60 2021-26   428   -3.98           -2.38       -1.60        32.0    -6.11
+          GIB-17 dull near 52wL 120     ALL   580   -5.36           -4.09       -1.27        33.4    -4.15
+          GIB-17 dull near 52wL 120 2003-12    13     NaN             NaN         NaN         NaN      NaN
+          GIB-17 dull near 52wL 120 2013-20   163   -5.78           -4.20       -1.58        35.0    -2.46
+          GIB-17 dull near 52wL 120 2021-26   404   -5.99           -4.89       -1.10        31.9    -4.47
+   SEL-07 dull (ATR&vol 1y low)  20     ALL  3424   -0.67           -0.42       -0.25        41.8    -4.33
+   SEL-07 dull (ATR&vol 1y low)  20 2003-12   239   -1.01           -0.59       -0.42        43.1    -0.94
+   SEL-07 dull (ATR&vol 1y low)  20 2013-20   792   -0.86           -0.51       -0.35        43.9    -1.90
+   SEL-07 dull (ATR&vol 1y low)  20 2021-26  2393   -0.57           -0.32       -0.25        40.9    -4.26
+   SEL-07 dull (ATR&vol 1y low)  60     ALL  3367   -1.58           -1.23       -0.35        40.3    -4.97
+   SEL-07 dull (ATR&vol 1y low)  60 2003-12   239   -0.47           -1.40        0.93        41.8     0.21
+   SEL-07 dull (ATR&vol 1y low)  60 2013-20   792   -2.38           -1.41       -0.97        40.2    -4.13
+   SEL-07 dull (ATR&vol 1y low)  60 2021-26  2336   -1.42           -1.07       -0.35        40.2    -4.41
+   SEL-07 dull (ATR&vol 1y low) 120     ALL  3269   -3.99           -2.52       -1.47        37.0    -7.11
+   SEL-07 dull (ATR&vol 1y low) 120 2003-12   239   -3.13           -2.62       -0.51        40.2    -0.73
+   SEL-07 dull (ATR&vol 1y low) 120 2013-20   792   -6.13           -3.24       -2.89        38.0    -5.42
+   SEL-07 dull (ATR&vol 1y low) 120 2021-26  2238   -3.33           -2.02       -1.31        36.4    -5.89
+SEL-02 up12>50% & upvol/dnvol<1  20     ALL 22427   -0.13           -0.10       -0.03        43.1    -1.18
+SEL-02 up12>50% & upvol/dnvol<1  20 2003-12  4572   -0.34           -0.47        0.13        45.0    -0.34
+SEL-02 up12>50% & upvol/dnvol<1  20 2013-20  5826   -0.20           -0.29        0.09        43.9    -0.89
+SEL-02 up12>50% & upvol/dnvol<1  20 2021-26 12029   -0.02            0.16       -0.18        42.1    -0.95
+SEL-02 up12>50% & upvol/dnvol<1  60     ALL 22188   -0.55           -0.11       -0.44        41.6    -2.12
+SEL-02 up12>50% & upvol/dnvol<1  60 2003-12  4568   -1.09           -0.53       -0.56        43.1    -0.59
+SEL-02 up12>50% & upvol/dnvol<1  60 2013-20  5826   -1.10           -0.33       -0.77        42.5    -3.66
+SEL-02 up12>50% & upvol/dnvol<1  60 2021-26 11794   -0.06            0.18       -0.24        40.5     0.79
+SEL-02 up12>50% & upvol/dnvol<1 120     ALL 21950   -1.06           -0.22       -0.84        40.1    -2.38
+SEL-02 up12>50% & upvol/dnvol<1 120 2003-12  4573   -2.26           -0.80       -1.46        42.1    -1.47
+SEL-02 up12>50% & upvol/dnvol<1 120 2013-20  5826   -2.08           -0.61       -1.47        39.9    -4.29
+SEL-02 up12>50% & upvol/dnvol<1 120 2021-26 11551   -0.06            0.25       -0.31        39.5     2.30
+        SEL-08 capitulation day  20     ALL  6372   -0.97           -0.41       -0.56        42.6    -6.74
+        SEL-08 capitulation day  20 2003-12   706   -0.67           -0.50       -0.17        45.0    -1.97
+        SEL-08 capitulation day  20 2013-20  2146   -0.79           -0.49       -0.30        45.0    -2.95
+        SEL-08 capitulation day  20 2021-26  3509   -1.15           -0.33       -0.82        40.6    -7.15
+        SEL-08 capitulation day  60     ALL  6211   -2.37           -1.21       -1.16        39.1    -7.90
+        SEL-08 capitulation day  60 2003-12   709   -2.01           -1.26       -0.75        43.3    -3.33
+        SEL-08 capitulation day  60 2013-20  2146   -1.98           -1.37       -0.61        42.4    -2.83
+        SEL-08 capitulation day  60 2021-26  3345   -2.70           -1.11       -1.59        36.1    -8.64
+        SEL-08 capitulation day 120     ALL  6043   -4.53           -2.56       -1.97        37.2    -9.03
+        SEL-08 capitulation day 120 2003-12   708   -3.74           -2.54       -1.20        41.5    -3.36
+        SEL-08 capitulation day 120 2013-20  2146   -4.50           -3.24       -1.26        38.9    -5.27
+        SEL-08 capitulation day 120 2021-26  3178   -4.74           -2.12       -2.62        35.1    -6.86
+SEL-11 up12>30% & 30d range<=8%  20     ALL  5479   -0.05           -0.16        0.11        45.6    -0.34
+SEL-11 up12>30% & 30d range<=8%  20 2003-12   993    0.07           -0.45        0.52        48.5    -0.59
+SEL-11 up12>30% & 30d range<=8%  20 2013-20  1934    0.10           -0.28        0.38        46.6     1.10
+SEL-11 up12>30% & 30d range<=8%  20 2021-26  2552   -0.22            0.02       -0.24        43.7    -1.37
+SEL-11 up12>30% & 30d range<=8%  60     ALL  5426   -0.15           -0.42        0.27        45.9    -0.58
+SEL-11 up12>30% & 30d range<=8%  60 2003-12   999   -0.11           -0.77        0.66        48.5    -0.66
+SEL-11 up12>30% & 30d range<=8%  60 2013-20  1934    0.60           -0.78        1.38        49.5     0.71
+SEL-11 up12>30% & 30d range<=8%  60 2021-26  2493   -0.75           -0.08       -0.67        42.1    -1.76
+SEL-11 up12>30% & 30d range<=8% 120     ALL  5368   -1.50           -0.90       -0.60        43.5    -2.95
+SEL-11 up12>30% & 30d range<=8% 120 2003-12  1000    0.23           -1.20        1.43        51.2     0.17
+SEL-11 up12>30% & 30d range<=8% 120 2013-20  1934   -0.67           -1.79        1.12        45.9    -1.21
+SEL-11 up12>30% & 30d range<=8% 120 2021-26  2434   -2.87           -0.26       -2.61        38.3    -4.80
+SEL-08 capitulation: 5d raw -0.05% (all-liquid +0.39); low taken out within 30d: 83% vs liquid random 85%
