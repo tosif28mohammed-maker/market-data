@@ -1,0 +1,50 @@
+{
+ "video_id": "pCmJ8wsAS_w",
+ "url": "https://www.youtube.com/watch?v=pCmJ8wsAS_w",
+ "title": "Bollinger Band + RSI Trading Strategy That Actually Works",
+ "channel": "TradingLab",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-10 10:47",
+ "result": {
+  "title": "Bollinger Band + RSI Trading Strategy That Actually Works",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Bollinger Bands setup: 30-length, 2 standard deviation, red lines, no background",
+   "RSI setup: 13-length, 70 upper band, 30 lower band"
+  ],
+  "rules": [
+   {
+    "rule": "Bollinger Bands setup: 30-length, 2 standard deviation, red lines, no background, RSI setup: 13-length, 70 upper band, 30 lower band, entry: price below bottom Bollinger band and RSI below 25, exit: price above top Bollinger band and RSI above 75, stop: number nahi diya, target: number nahi diya",
+    "type": "positional",
+    "market": "any",
+    "timeframe": "any",
+    "entry": "price below bottom Bollinger band and RSI below 25",
+    "exit": "price above top Bollinger band and RSI above 75",
+    "stop": "number nahi diya",
+    "conditions": "Bollinger Bands and RSI",
+    "testable": "yes",
+    "data_needed": "Bollinger Bands and RSI data",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high"
+   },
+   {
+    "rule": "Bollinger Bands setup: 30-length, 2 standard deviation, red lines, no background, RSI setup: 13-length, 70 upper band, 30 lower band, entry: price above top Bollinger band and RSI above 75, exit: price below bottom Bollinger band and RSI below 25, stop: number nahi diya, target: number nahi diya",
+    "type": "positional",
+    "market": "any",
+    "timeframe": "any",
+    "entry": "price above top Bollinger band and RSI above 75",
+    "exit": "price below bottom Bollinger band and RSI below 25",
+    "stop": "number nahi diya",
+    "conditions": "Bollinger Bands and RSI",
+    "testable": "yes",
+    "data_needed": "Bollinger Bands and RSI data",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high"
+   }
+  ]
+ }
+}
