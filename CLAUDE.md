@@ -15,6 +15,9 @@
 - study/ai/data_gaps.csv   — data ki kami + sources (data_hunter robot har Shanivaar)
 - study/experts/laptop_links_pending.txt — YouTube jo PC/laptop robot se nikalni baaki
 
+## AI tools jo nahi chalte (dobara suggest NAHI)
+- Cerebras (card/payment maangta), Mistral (403/402) — 3 Dec aur 10 Dec dono baar fail. Chalne wale: Groq, Gemini (quota), GitHub Models, NVIDIA NIM, Ollama (office PC), dost-Claude.
+
 ## Purane niyam (HANDOFF.md, notebook notes/n42) bhi lagu
 - Study kabhi andhe ek-angle par khatam nahi; parameters khud badlo, sab index/share par failao, Gemini/Groq se cross-check.
 - Numbers sirf code se. Model/andaze ko andaza likho. Galti pakdi to Tosif ko seedha batao (jaise 27 Nov jackpot option theta galti).

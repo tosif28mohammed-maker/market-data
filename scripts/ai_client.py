@@ -10,6 +10,7 @@ GEMINI_MODELS = ['gemini-3.6-flash', 'gemini-3.8-flash', 'gemini-3.7-flash', 'ge
                  'gemini-3.5-flash-lite', 'gemini-3.1-flash-lite', 'gemini-flash-lite-latest', 'gemini-2.5-flash-lite', 'gemma-4-31b-it', 'gemma-4-26b-a4b-it']
 GROQ_MODELS = ['openai/gpt-oss-120b', 'openai/gpt-oss-20b', 'qwen/qwen3-32b', 'meta-llama/llama-4-scout-17b-16e-instruct', 'llama-3.1-8b-instant']  # 9 Dec: alag-alag model = alag free quota   # 3 Dec: llama-3.3-70b HTTP 404 (hata)
 MISTRAL_MODELS = ['mistral-small-latest', 'mistral-medium-latest', 'mistral-large-latest']  # 10 Dec: small pehle (large 403, medium 402)
+# Cerebras: payment method maangta (3 Dec + 10 Dec) -> key nahi; code bina key ke kuch nahi karta
 CEREBRAS_MODELS = ['gpt-oss-120b', 'llama-3.3-70b', 'qwen-3-32b', 'llama3.1-8b']  # 10 Dec: free tier (secret CEREBRAS_KEY)
 NVIDIA_MODELS = ['meta/llama-3.3-70b-instruct', 'openai/gpt-oss-120b', 'qwen/qwen3-next-80b-a3b-instruct']  # 10 Dec: build.nvidia.com free (secret NVIDIA_KEY)
 GHM_MODELS = ['openai/gpt-4.1-mini', 'meta/Llama-3.3-70B-Instruct', 'openai/gpt-4.1-nano']  # 10 Dec: GitHub Models free (GITHUB_TOKEN + permissions models: read)   # free 'Experiment' plan (3 Dec 2026) = backup
