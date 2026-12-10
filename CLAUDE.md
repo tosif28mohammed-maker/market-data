@@ -16,7 +16,7 @@
 - study/experts/laptop_links_pending.txt — YouTube jo PC/laptop robot se nikalni baaki
 
 ## AI tools jo nahi chalte (dobara suggest NAHI)
-- Cerebras (card/payment maangta), Mistral (403/402) — 3 Dec aur 10 Dec dono baar fail; Ollama Cloud API (10 Dec: har model HTTP 402 payment). Chalne wale (10 Dec keytest pakka): Groq, Gemini (quota), GitHub Models (gpt-4.1-mini/Llama-3.3-70B), NVIDIA NIM (minimax-m3.1-flash), Ollama local (office PC), dost-Claude.
+- Cerebras (card/payment maangta), Mistral (403/402) — 3 Dec aur 10 Dec dono baar fail; Ollama Cloud API (10 Dec: har model HTTP 402 payment). Chalne wale (10 Dec keytest pakka): Groq, Gemini (quota), GitHub Models (gpt-4.1-mini/Llama-3.3-70B), NVIDIA NIM (minimax-m3.1-flash), Z.ai (glm-4.7-flash, secret ZAI_KEY1, poori key = ID.secret; 1 request ek saath), Ollama local (office PC), dost-Claude.
 
 ## Purane niyam (HANDOFF.md, notebook notes/n42) bhi lagu
 - Study kabhi andhe ek-angle par khatam nahi; parameters khud badlo, sab index/share par failao, Gemini/Groq se cross-check.

@@ -14,7 +14,7 @@ MISTRAL_MODELS = ['mistral-small-latest', 'mistral-medium-latest', 'mistral-larg
 CEREBRAS_MODELS = ['gpt-oss-120b', 'llama-3.3-70b', 'qwen-3-32b', 'llama3.1-8b']  # 10 Dec: free tier (secret CEREBRAS_KEY)
 NVIDIA_MODELS = ['minimaxai/minimax-m3.1-flash', 'z-ai/glm-5.3-flash', 'moonshotai/kimi-k3.1-pro']  # 10 Dec keytest: minimax OK; nemotron khaali jawab  # 10 Dec: build.nvidia.com free (secret NVIDIA_KEY)
 OLLAMA_MODELS = ['glm-5.3-flash', 'deepseek-v4.1-flash', 'minimax-m3.1-flash', 'gpt-oss:20b']  # 10 Dec: Ollama Cloud free (secret OLLAMA -> env OLLAMA_API_KEY)
-ZAI_MODELS = ['glm-4.7-flash', 'glm-4.5-flash']  # 10 Dec: Z.ai free Flash (secret ZAI_KEY), keytest se pakka karna
+ZAI_MODELS = ['glm-4.7-flash']  # 10 Dec: Z.ai free Flash (secret ZAI_KEY), keytest se pakka karna
 GHM_MODELS = ['openai/gpt-4.1-mini', 'meta/Llama-3.3-70B-Instruct']  # 10 Dec: nano hataya (quality)  # 10 Dec: GitHub Models free (GITHUB_TOKEN + permissions models: read)   # free 'Experiment' plan (3 Dec 2026) = backup
 _dead = set()   # providers out of quota in this run
 _dead_models = set()   # 9 Dec: (provider, model) jinka quota is run me khatam - baaki models chalte rahen
