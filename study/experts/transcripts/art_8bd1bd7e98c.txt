@@ -1,0 +1,34 @@
+video: https://forum.valuepickr.com/t/defactoring-methodology-of-nifty-factor-indices-momentum-alpha-beta-quality-value-low-volatility/226445
+title: Defactoring Methodology of Nifty Factor Indices: Momentum, Alpha, Beta, Quality, Value, Low Volatility
+channel: ValuePickr forum (article)
+
+ValuePickr Forum Defactoring Methodology of Nifty Factor Indices: Momentum, Alpha, Beta, Quality, Value, Low Volatility
+HstSethi November 30, 2026, 8:31am 1 Factor indices also known as strategy or smart beta indices.
+This article is based on methodology described in this official NSE document .
+I won’t be just sharing random charts comparing returns of factor indices with free float one(such as Nifty 50). I will be defactoring their methodology.
+Because the index returns are never equal to returns of the index fund tracking it . Because of tracking error, expense ratio, impact cost, premium to iNAV in ETFs. And most of those index funds don’t have much trading history back to look back to.
+Basic to intermediate statistics knowledge is required to fully understand this post. Especially descriptive statistics and regression. Along with financial jargon knowledge as well. A LaTeX browser extension is recommended to properly render the formulas.
+Even though it claims to be purely a momentum index, the methodology states:
+The weight of each stock is based on the factor tilt methodology – the weight is derived by multiplying the free float market cap with the Normalized Momentum Score of that stock.
+Which basically calculates the return per rate of risk. The same way Sharpe ratio does.
+This kind of penalizes highly volatile stocks, as they get less weightage.
+The weights are assigned based on normalized Z-score.
+However the standard deviation and mean used to calculate Z-score of momentum score is calculated from the sample of the eligible stock from the parent index, instead of broad market(population).
+However momentum is a short term game. Looking this much back, even skipping current month, and re-balancing biannually doesn’t make much sense.
+We can see that Kotak Nifty 200 Momentum 30 Index Fund has in general, except a one-time fluke, BSE 500 TRI. This one was chosen as it has lowest expense ratio: 2026-11-16_kotak-mom-vs-bse-500 1594×519 67.8 KB
+Unlike the Momentum index, Alpha index is rebalanced quarterly. This one is based on Jensen Alpha not simple alpha which is calculated as:
+$$Simple alpha = Stock returns - Index Returns$$
+It assigns more weight to stocks that climb independently instead of solely riding the wave of index. It does so based on intercept(Alpha) in a regression model.
+Intercept tells us the returns of the stock when index returns are set to 0(or at a risk free return rate).
+As we can see from table below, the Alpha index has outperformed momentum index every time .
+Unlike Alpha index, beta index gives more weight to stock that amplify the index returns.
+So if an index returns 1%, a stock with beta of 1.5 is expected to give 1.5%. This is good in bull markets, but the same is true for in bear markets, where loses are amplified as well .
+It judges based on past six year financial results , and one year of trading.
+Many younger stocks are automatically disqualified. If they don’t have pre-IPO data, didn’t exist five years back, are de-merged.
+For example companies like Jio Platforms, Jio Financial Services, Paytm, Eternal.
+Instead of screening for specific number such as $PE < 50$, it calculates Z-score based on following factors:
+Earnings to Price ratio (E/P), Book Value to Price ratio (B/P), Sales to Price ratio (S/P) and Dividend Yield.
+However there is * no mechanism to avoid value traps . It misses many important metrics like operating profit margin, Debt to Equity, promoter pledge etc.
+Just low standard deviation of returns. It doesn’t inherently mean lower returns. Good for very risk-fearing(not risk averse) investors.
+Do not confuse it with low-beta. As beta is calculated using correlation with the index. A stock can have low beta, but still have high std deviation of it’s own returns.
+I personally do not invest in any of the factor index funds. While free-float weightage is not the best method, but it works. Perhaps due to a self fulfilling prophecy, as it gets the most investments, and low cost for maintaining it.
