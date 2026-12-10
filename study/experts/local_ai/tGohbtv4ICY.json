@@ -1,0 +1,32 @@
+{
+ "video_id": "tGohbtv4ICY",
+ "url": "https://www.youtube.com/watch?v=tGohbtv4ICY",
+ "title": "EMA + SUPERTREND Intraday Strategy 🔥 | Entry, Exit & Stop Loss Explained",
+ "channel": "CA Akshatha Udupa",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-10 17:53",
+ "result": {
+  "title": "EMA + SUPERTREND Intraday Strategy 🔥 | Entry, Exit & Stop Loss Explained",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [],
+  "rules": [
+   {
+    "rule": "10 EMA crosses 20 EMA from below, Supertrend line is green, enter on 10 EMA, stop loss on 10 EMA, exit when Supertrend line turns red",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "15 minutes",
+    "entry": "10 EMA crosses 20 EMA from below",
+    "exit": "Supertrend line turns red",
+    "stop": "10 EMA",
+    "conditions": "EMA and Supertrend line should not cross",
+    "testable": "yes",
+    "data_needed": "15-minute OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high"
+   }
+  ]
+ }
+}
