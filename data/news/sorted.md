@@ -1,48 +1,46 @@
-# छँटी हुई खबरें — 2026-12-09 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
+# छँटी हुई खबरें — 2026-12-10 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
 
-कुल headlines 1174, छँटी 327, काम की (ताकत ≥3, fact, एक कहानी एक बार) 117, अफ़वाह/राय/clickbait 88
+कुल headlines 1188, छँटी 1156, काम की (ताकत ≥3, fact, एक कहानी एक बार) 354, अफ़वाह/राय/clickbait 243
 
-- [4/positive] : Eternal jumps 6.7% as Sensex, Nifty hold small gains before Fed decision - BusinessLine
-- [4/positive] QUICKHEAL: Sensex Today Ends 105 Points Higher | Nifty Above 25,950 | Quick Heal Technologies Up 15% - Equitymaster
-- [4/positive] : FIIs make record return to Indian stocks with $17.3 bn inflows in November - Business Standard
-- [4/negative] Rates: RBI MPC hikes repo rate by 50 bps to 6% in Dec policy, maintains calibrated tightening stance - bfsi.economictimes.indiatimes.com
-- [4/negative] PNB: PNB Raises Repo Linked Lending Rate By 50 BPS to 8.85% After RBI Hike - BW Businessworld
+- [5/negative] RELIANCE,JSWSTEEL,HCLTECH: Stock Market Highlights: Sensex Tanks 672 Points, Nifty Ends Below 25,800; Reliance, JSW Steel, HCL Tech Top Losers - NDTV Profit
+- [5/positive] Rates: RBI Hikes Repo Rate by 50 Bps to 6% in December 2026 Amid Rising Inflation - SCC Online
+- [5/negative] RELIANCE: Markets end in red as US Fed rate hike sparks broad market sell-off, RIL down 3% - India Today
+- [5/positive] Pharmaceuticals: Fosun Pharma Unit's Production Line Passes US FDA Inspection - marketscreener.com
+- [5/positive] GLANDPHARMA: Gland Pharma Secures USFDA Approval For Pashamylaram Facility Expansion And Levetiracetam Bags - Sahi
+- [5/negative] Finance: US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera
+- [5/negative] Finance: Fed raises rates, sees more hikes coming; Warsh says inflation is too high - Reuters
+- [5/negative] Finance: Federal Reserve ignores Trump’s demands, votes unanimously to raise interest rates - NBC News
+- [5/negative] Finance: Federal Reserve hikes US interest rate and signals further rises likely in 2027 - BBC
+- [5/negative] Finance: Fed Raises Rates Again and Plans for More - The New York Times
+- [5/negative] Finance: How the Federal Reserve’s rate hike will affect your borrowing, from credit cards to mortgages - The Conversation
+- [5/negative] Finance: Why US Fed Hiked Interest Rates And What It Means For India, World Economy - NDTV
+- [5/negative] Finance: Fed votes to raise interest rates for second time this year in bid to curb inflation - The Guardian
+- [5/negative] Finance: US Fed Meeting Updates: 5 Key Things to Watch After the Federal Reserve Raises Interest Rates by 25 Basis Points - Kotak Neo
+- [5/negative] Finance: Fed Raises Interest Rates Despite Trump’s Call for a Cut - Time Magazine
+- [5/negative] Finance: What is happening with US interest rates and the economy? - BBC
+- [5/none] Trade: China’s Trade Surplus Hits Record $1.16 Trillion as AI Demand Powers Exports - ASHARQ AL-AWSAT English
+- [5/negative] Defense/Geopolitical: Iran’s Revolutionary Guard says it shot down or captured 91 US drones - Anadolu Ajansı
+- [4/negative] overall: Sensex down 670 points, Nifty near 25700 - ChiniMandi
+- [4/negative] overall: Fed’s hawkish stance rattles markets; Sensex sheds 673 points, Nifty IT tumbles 2% - The Hindu
+- [4/negative] overall: Taking Stock: Sensex slips 673 pts, Nifty below 25,750; Fed's hawkish outlook weighs - Moneycontrol.com
 - [4/positive] regulation: SEBI's AI surveillance tool boosts enforcement productivity by 40%, flags over 2.15 lakh misleading posts: C.. - cfo.economictimes.indiatimes.com
-- [4/negative] SPICE: SEBI issues interim order against Spice Islands Industries, 43 entities over stock manipulation - ETCFO.com
-- [4/positive] auto, realty: Sensex rallies over 650 pts, Nifty above 26,100; auto and realty stocks lead gains - The Economic Times
-- [4/positive] Banking: RBI going for Rs 1 lakh crore injection in banking system via VRR auction tomorrow - The Hans India
-- [4/negative] consumer_goods: Delhi Cabinet approves stricter excise policy; over 75 liquor shops to shut, excise duty to rise by 20-25% - https://www.indiagazette.com/
-- [4/positive] TCS: शेयर बाजार में आज रौनक, सेंसेक्स 345 अंक उछला तो निफ्टी 26,000 के करीब पहुंचा; TCS और Airtel के शेयर चमके - India TV Hindi
-- [4/positive] indices: Stock Market Rally: फेड के फैसले से पहले शेयर बाजार बमबम, Nifty 26000 के पार, इन 10 स्टॉक ने दिखाया दम - AajTak
-- [4/mixed] IT, realty: सेंसेक्स 100 अंक गिरकर 700 अंक उछला, निफ्टी ने पार किया 26,000; IT में तूफान, Realty में बिकवाली - ETV Bharat
-- [4/positive] POLYCAB, KEI, RRK: Polycab, KEI, RR Kabel shares rally up to 9%; Copper price rebound spurs wires and cable stocks - CNBC TV18
-- [4/positive] Technology: Samsung to acquire data center cooling system firm Modexus in largest deal - The Korea Times
-- [4/positive] ADANIGROUP: Adani Group plans Rs 1 lakh crore Telangana data centre investment - ET Datacenters  
-  जाँच: *   Task: Verify a specific news headline using Google Search.     *   Headline: "Adani Group plans Rs 1 lakh crore Telangana data centre investment - ET Datacenters".     *   Current Date: 2026-12-10 (User mentioned 2026-12-09 as the target date for the news).     *   Required Format: One line.    
-- [4/positive] BFSL,BEML,DTP: Defence Stocks Are Up Today: Shares of Bharat Forge, BEML and Data Patterns Rally Up to 12.5% After ₹15,000 Crore AMCA Project Win - Kotak Neo  
-  जाँच: *   Task: Verify a specific news headline using Google Search.     *   Headline: "Defence Stocks Are Up Today: Shares of Bharat Forge, BEML and Data Patterns Rally Up to 12.5% After ₹15,000 Crore AMCA Project Win - Kotak Neo".     *   Date of news/check: 2026-12-09 (Current date in prompt is 2026-12
-- [4/positive] DTP,BEML,BFSL: Data Patterns, BEML, Bharat Forge Share Price: Defence Stocks Rally Up to 13% on ₹15,000-Crore AMCA Programme Bid - India Infoline  
-  जाँच: *   Task: Verify a specific news headline using Google Search.     *   Headline: "Data Patterns, BEML, Bharat Forge Share Price: Defence Stocks Rally Up to 13% on ₹15,000-Crore AMCA Programme Bid - India Infoline".     *   Current Date: 2026-12-10 (User says today is 2026-12-09, but system time is 2
-- [4/positive] BFSL,BEML,DTP: Bharat Forge, BEML, Data Patterns win Rs 15,000 cr AMCA bid — Where CLSA sees value now - The Financial Express  
-  जाँच: *   Task: Verify a specific news headline using Google Search.     *   Headline: "Bharat Forge, BEML, Data Patterns win Rs 15,000 cr AMCA bid — Where CLSA sees value now - The Financial Express".     *   Current Date: 2026-12-10 (User says "aaj 2026-12-09", but system time is 2026-12-10).     *   Re
-- [4/positive] DTP,BFSL,BEML: Data Patterns hits 10% upper circuit, Bharat Forge, BEML rally on Rs 15,000-crore fighter aircraft project... - Moneycontrol.com
-- [4/positive] BFSL,BEML,DTP: Bharat Forge-led trio wins AMCA prototype mandate as CLSA flags production upside - machinetools.economictimes.indiatimes.com
-- [4/positive] ICICIBANK,BOI,MAHABANK: Bank stocks shine: ICICI Bank hits new peak; BoI, Maha Bank at 52-wk highs - Business Standard
-- [4/positive] TRIDENT,KITEX,GOKALDAS,KPR: Textile stocks: Trident, Kitex, Gokaldas, KPR rally up to 8%; here's why - Business Standard
-- [4/positive] Large Cap: India's large-cap stocks comeback may gather pace after RBI rate hike - Business Standard
-- [4/negative] RELIANCE: BNP Paribas India cuts RIL stock target price to Rs 1,800; maintains outperform - Business Standard
-- [4/positive] FORTIS,ELARA: Fortis Health shares gain 5% on Gleneagles deal; Elara raises target price - Business Standard
-- [4/positive] APLAPOLLO: APL Apollo Tubes jumps 4% after Tata Steel announces open offer schedule - Business Standard
-- [4/positive] JSWSTEEL: JSW Steel Reports 16% Rise in November Crude Steel Production; Shares Rise 0.24% - HDFC Sky
-- [4/positive] Pharma: Alvotech Stock Gains 19.3% on Three FDA Biosimilar Approvals - Nasdaq
-- [4/positive] ZYDUS: Zydus acquires Amgen’s blockbuster platelet booster Nplate biosimilar - ETPharma
-- [4/negative] RDY: Novartis India terminates Dr. Reddy's distribution pact to regain exclusivity - scanx.trade
-- [4/positive] RDY: Dr. Reddy’s Shares Gain 3.5% on US FDA Approval for Prolia and Xgeva Biosimilars SYBDENSI and FIDONCY: Key Investor Takeaways - Dalal Street Investment Journal
-- [4/positive] TVSMOTOR: Electric two wheeler sales jump 79% in November 2026, TVS retains lead - Industry Odisha
-- [4/positive] TATAMOTORS: Tata Motors Leads November 2026 Electric Four-Wheeler Sales With 39.7% Share - FlipItMoney
-- [4/positive] HEROMOTOCO: Two-Wheeler Retail Sales Surge 28% In November; Hero MotoCorp Leads Market - ACKO Drive
-- [3/positive] Oil: Why is the Stock Market Up Today? Fall in Oil Prices and FII Buying Among Others are Driving Today’s Market Rally - Kotak Neo
-- [3/positive] IT: Stock Market Today: Sensex Rises 106 Points, Nifty Ends Flat at 25,964; IT Stocks Lead Gains - APAC Media
-- [3/positive] IT, PSU Banks: Sensex, Nifty End Higher as IT, PSU Banks Rally - HDFC Sky
-- [3/positive] IT: Sensex, Nifty post notable gains in early trade led by IT stocks - DD News
-- [3/positive] : Stock markets climb in early trade led by foreign fund inflows, lower crude oil prices - DD News
+- [4/negative] Currency: INDIA RUPEE-Rupee pinched by large state-run bank's heavy dollar bids, forwards dip - marketscreener.com
+- [4/positive] FDI/Policy: Cabinet approves changes in FDI rules for investments from countries sharing land border with India - DD News
+- [4/negative] RELIANCE: Stock Market Crash: US से एक साथ आईं दो खबरें, फिर अचानक बिखरा शेयर बाजार, RIL में भूचाल - AajTak  
+  जाँच: "Stock Market Crash: US से एक साथ आईं दो खबरें, फिर अचानक बिखरा शेयर बाजार, RIL में भूचाल - AajTak" December 10, 2026. One line: [SACH / AFWAH / PURANI / PATA NAHI] + [short reason] + [source name]. "Don't guess" (Andaza mat lagao). Use Google Search.      *   *Query:* "Stock Market Crash: US से एक 
+- [4/negative] Market: Share Market Crash: दिन के हाई से 965 अंक गिरा सेंसेक्स, 3 वजहों से Nifty टूटकर 25720 से नीचे - Moneycontrol Hindi
+- [4/positive] Gold: Gold may gain 10-20% in 2027 if economic conditions worsen: World Gold Council - The Economic Times
+- [4/positive] PTC: Defence Stock PTC Industries In Focus After IAF Nod To Develop 1,000 Kg Aerial Bomb - NDTV Profit
+- [4/positive] BEL: Bharat Electronics secures additional order worth ₹755 crore; everything investors should know - Upstox
+- [4/positive] HAL: HAL shares jump over 4% to 29-month high after Rs 650 crore defence order - TradingView
+- [4/positive] HAL: HAL Share Price Hits 52-Week High on Rs 650 Crore Contract - Univest
+- [4/positive] BEL: BEL Adds ₹755 Crore in Defence Orders, Signs Rail Technology Pact with RVNL - Equitypandit
+- [4/positive] BHARATFORGE: Bharat Forge-led trio wins AMCA prototype mandate as CLSA flags production upside - machinetools.economictimes.indiatimes.com
+- [4/positive] BEL: BEL Shares Gain After Securing ₹755 Crore in Additional Defence Orders Across Major Equipment Segments - Kotak Neo
+- [4/positive] Banking: PSU Bank Stocks Rally After RBI Hike: Bank of India Up 12.8% - Univest
+- [4/mixed] SYNS: Can Synopsys sustain its rally after strong FY27 guidance? - The Economic Times  
+  जाँच: *   Task: Verify a specific news headline using Google Search.     *   Headline: "Can Synopsys sustain its rally after strong FY27 guidance? - The Economic Times".     *   Current Date: 2026-12-10.     *   Required Format: One line.     *   Format components: [SACH / AFWAH / PURANI / PATA NAHI] + [s
+- [4/negative] SAIL: SAIL Share Price Falls 4% on OFS: Floor Price Rs 148 Explained - Univest
+- [4/positive] APL: APL Apollo Tubes jumps 4% after Tata Steel announces open offer schedule - Business Standard
+- [4/positive] HINDZINC: Vedanta to invest ₹80,000 cr in Rajasthan for Hindustan Zinc expansion - Business Standard
+- [4/negative] GLANDPHARMA: Gland Pharma Recalls Two Batches Of Vitamin K Injection Over Shattering Ampuls - RTTNews
