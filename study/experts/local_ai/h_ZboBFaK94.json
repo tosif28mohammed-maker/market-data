@@ -1,0 +1,35 @@
+{
+ "video_id": "h_ZboBFaK94",
+ "url": "https://www.youtube.com/watch?v=h_ZboBFaK94",
+ "title": "Trade with VWAP + OI Strategy! Intraday Options Strategy for Beginners! | marketfeed",
+ "channel": "marketfeed",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-10 23:20",
+ "result": {
+  "title": "Trade with VWAP + OI Strategy! Intraday Options Strategy for Beginners!",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Nifty trading setup at 10:30 AM, entry based on VWAP, stop-loss not mentioned, target not mentioned",
+   "OI change on call and put side, entry based on higher OI on call side, stop-loss not mentioned, target not mentioned"
+  ],
+  "rules": [
+   {
+    "rule": "Nifty trading setup at 10:30 AM, entry based on VWAP, stop number nahi diya, target number nahi diya",
+    "type": "intraday",
+    "market": "Nifty options",
+    "timeframe": "intraday",
+    "entry": "VWAP",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "change in OI on call and put side",
+    "testable": "partly",
+    "data_needed": "OI data, VWAP data",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "low"
+   }
+  ]
+ }
+}
