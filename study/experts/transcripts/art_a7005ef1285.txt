@@ -1,0 +1,46 @@
+video: https://forum.valuepickr.com/t/free-float-on-listing-day-a-more-factual-metric-for-ipo-gains/225952
+title: Free Float on Listing Day: A More Factual Metric for IPO Gains?
+channel: ValuePickr forum (article)
+
+ValuePickr Forum Free Float on Listing Day: A More Factual Metric for IPO Gains?
+HstSethi November 5, 2026, 7:23am 1 Problem with GMP and Over subscription rate
+Many retail traders just look at the Gray Market Premium(GMP) of an IPO, and jump the bandwagon. GMP is a bogus, unregulated and easily manipulated metric.
+Despite this, some studies have shown Spearman correlation between GMP as much as 0.886 . Perhaps it’s a self fulfilling prophecy, momentum traders etc.
+Another metric is oversubscription rate, particularly of Qualified Institutional Bidders(QIB).
+Since QIBs know that allotment will be done in pro-rata basis, they deliberately overbid to secure a meaningful allocation.
+However this metric can’t be standardized rule of thumb. As it isn’t comparable among different IPOs due to difference in issue size.
+There are multiple methods to calculate Free Float on Listing Day(FFOLD). However I will use number of shares as a variable for calculation. As other variables like percentage or absolute Rupee amount can be vague and difficult to work with.
+Disclaimer : As the name implies, it only calculates FF on listing day. It gets “old” after 30 days(when 50% of anchor lock-in is removed). After 30 days, you will have to subtract 50% of anchor from FFOLD.
+A naive method to calculate free float(FF) might be just:
+$$100 - Promoter Holding %$$. However this doesn’t work for IPOs.
+$$FFOLD = Total Outstanding Post-IPO Shares - (Pre-IPO Promoters + Pre-Ipo Public + Anchor)$$
+Since all of the pre-IPO shares are locked away, there is a shortcut method.
+$$FFOLD = Number of shares issued - Anchor$$
+From that the FFOLD % can be easily calculated using standard formula.
+$$FFOLD % = \frac{FFOLD}{Total Outstanding} * 100$$
+I plan to put this metric to test via correlation and regression analysis. Such as between listing day gains and FFOLD. However a problem arises because free float % can mean different things.
+For a small company, 2.5% free float would be too small. However for a blue chip IPO like of Jio Platforms, this was a sweet spot that lead to 21.5% listing day gains .
+So we will need to use absolute Rupee amount. But using that with data more than 5 year old might skew results due to Rupee depreciation. For that we might need to deflate it using CPI or ignore.
+Another caveat is that this data isn’t easily available in a machine readable format.
+Example 1: JIO Platforms FFOLD Calculation
+We can calculate JIO Platforms FFOLD. Plugging the data from Chittogarh . We get FFOLD % as 2.14%, which is expectedly lower than media reports that range from 2.5 - 3%.
+$$FFOLD = 27,00,00,000 - 7,24,74,066 = 19,75,25,934$$
+$$FFOLD % = \frac{19,75,25,934}{9,20,90,30,830} \times 100 = 2.144 %$$
+PS: This forum does not support LaTex. I will update the post to include these formulas rendered as images.
+The explanation was absolutely great. Can you please deep dive in explaining FFOLD more on detail with examples that will be helpful.
+Thank you. I have updated it to include Jio Platforms calculation example. And also added a disclaimer.
+If you have any specific doubt then feel free to ask.
+Hello, Thanks for providing me the insight. Just wsnted to know whats the use of calculation free float, how can we guage the gains from it?
+It’s impossible to predict anything, let alone IPO gains.
+We know fundamental analysis does not work for IPO gains.
+Else IPOs like BLS polymers, EAAA, Carver Roboweld(SME), Bombay Coated Special Steels would not have given gains.
+It’s just another objective metric that exists. We can try correlating it with % gains, but as I said in post as well.
+For a small company, 2.5% free float would be too small. However for a blue chip IPO like of Jio Platforms, this was a sweet spot that lead to 21.5% listing day gains.
+So the best way to use this is to apply your own judgement than a formula.
+May I know your thesis on carver. Why would you call it fundamentally weak
+Firstly because it’s an SME stock. That inherently makes it less liquid and voltaile.
+Secondly, it operates in a pure commodity business, both it’s raw materials and welding products. Can you list any reasons why is it better than it’s listed, unlisted competitors?
+Perhaphs because it rents “robots” but renting comes with it’s own risks. Especially in industry like this with extreme risks of wear and tear. And they don’t manufacture them themselves, so their competitors too can purchase and rent them. But they don’t perhaphs they know something we do not.
+Negative operating, free, and net cash flow. How that can be excused away that company is investing in growth.
+Both it’s ROE, ROCE have shrunk to around 8% in previous quarter. Then suddenly they applied for IPO.
+The company is struggling to pay it’s creditors, clear it’s inventory.

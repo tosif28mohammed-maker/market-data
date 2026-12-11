@@ -1,0 +1,274 @@
+video: https://forum.valuepickr.com/t/can-a-rule-based-strategy-reduce-drawdowns/225726
+title: Can a Rule-Based Strategy Reduce Drawdowns?
+channel: ValuePickr forum (article)
+
+ValuePickr Forum Can a Rule-Based Strategy Reduce Drawdowns?
+abhiraj_algat October 26, 2026, 4:50pm 1 Can Growth, Valuation and Momentum Together Help Reduce Portfolio Drawdowns?
+My 5-Year Backtest Reveals Some Interesting Findings.
+Whenever we look at companies for investing, we generally pay attention to their business growth, profitability, valuations and future opportunities.
+But one thing I have been thinking about is whether identifying a good business is enough.
+Because even if a company is growing well, that doesn’t necessarily mean its stock price will continue performing well. We have seen several cases where fundamentally strong companies experience significant price corrections.
+So I wanted to test something slightly different.
+What if we combine business growth, reasonable valuation and price momentum, while also having certain rules to exit stocks when their price behaviour starts changing? Would such a strategy perform differently during market corrections? More importantly, would it help reduce portfolio drawdowns?
+To understand this, I ran a historical backtest covering approximately five years, from January 2021 to May 2026.
+My intention was not simply to find a combination that generated attractive returns. I was particularly interested in understanding the drawdown side. Because I feel generating returns is one part of investing, but protecting those returns during difficult market conditions is equally important.
+How I selected companies from growing industries
+If an industry is growing, companies operating within that industry may have opportunities to expand their businesses.
+Sector annual revenue growth: Greater than 0%.
+Industry annual revenue growth: Greater than 3%.
+But sometimes the market has already priced in several years of expected growth. Even if the business continues performing well, the stock may not deliver similar returns because its valuation is already expensive.
+This is where I wanted to add another condition.
+For valuation, I used a P/E-based valuation score , with the minimum qualifying rating set to “Buy”.
+Instead of buying stocks only because they appear fundamentally attractive, I wanted to see what happens when we also require some evidence of price strength.
+For entry, I selected the following conditions:
+Price proximity: Within 30% of the 52-week high.
+Trend: Closing price above the 5-month simple moving average.
+Additional exclusion: Price changed more than 50%, as defined in the backtest setting.
+After defining the selection criteria, the next step was to understand how this basket of stocks would have behaved historically.
+One thing I want to highlight is that the portfolio was not necessarily holding 15 stocks throughout the period. The setting allowed up to 15 stocks, but actual holdings could be fewer depending on how many companies qualified.
+Buying a stock is one decision. Continuing to hold or exit it is another.
+I feel having a proper process for holding and exiting stocks is equally important as selecting them.
+For continuing to hold a stock, the strategy checked whether:
+The stock remained above its 10-month SMA.
+It continued to qualify under the selected P/E-based valuation rating.
+For exiting a stock, I included the following conditions. Any one of these could trigger an exit.
+One of the first things that caught my attention was the difference in maximum drawdowns between the strategy and the benchmark.
+That’s a difference of approximately 6.81 percentage points .
+Because when we look at portfolio performance, we generally focus a lot on returns. But the extent to which a portfolio falls from its previous high also affects the investor’s experience.
+For example, a portfolio that falls 40% requires a gain of approximately 67% just to recover its previous value. Whereas a portfolio that falls 20% requires only a 25% gain to recover.
+So the size of the drawdown makes a considerable difference.
+However, there was another interesting observation. Although the strategy recorded a lower maximum drawdown, its annualised volatility was actually higher.
+So the strategy was not necessarily less volatile. It simply experienced a smaller maximum decline from its previous peak based on the monthly observations.
+What happened during negative market months?
+Another observation was how the strategy behaved during months when the benchmark declined.
+The backtest contained 23 months in which the Nifty 500 delivered negative returns.
+16 months: The strategy performed better than the benchmark.
+7 months: The strategy performed worse than the benchmark.
+So in approximately 70% of the benchmark’s negative months, the strategy delivered relatively better performance.
+This doesn’t mean the strategy generated positive returns in all those months. It simply means the strategy performed better relative to the benchmark, even if both were negative.
+Another important observation: the portfolio was not always invested
+While studying the results, there was another aspect that caught my attention.
+The strategy held no equities during six of the 64 monthly return intervals, including October 2024 and January to May 2025.
+Interestingly, some of these months overlapped with the benchmark’s larger correction.
+This could have contributed meaningfully to the difference in drawdowns.
+So sitting in cash is also part of a strategy.
+When market conditions don’t support the selected rules, the process may keep the portfolio away from equities rather than forcing it to remain invested.
+At the same time, the lower drawdown cannot be attributed entirely to momentum exit rules, since reduced equity exposure and the assumed cash return may also have contributed.
+The biggest learning for me from this exercise is the importance of having a process-driven investment approach.
+When we select stocks individually, we usually focus on whether a particular company looks attractive. But when we build a basket of 15 stocks, the picture becomes different.
+We also need to understand how those stocks behave together, what happens when some lose momentum, when positions need to be replaced and how the overall portfolio responds during market corrections.
+A strategy is not only about which stocks to buy. It is also about when to enter, how long to hold, when to exit and when not to invest at all.
+In this particular test, the combination of growth, valuation, momentum and exit rules produced a lower reported maximum drawdown than the benchmark. Though it doesn’t prove that any single rule was responsible, it gives an interesting perspective on how the complete process worked.
+Before putting capital into a strategy, understanding how that strategy behaved in the past, especially during difficult periods, helps us make more informed decisions and understand the risks involved.
+I would love to hear your views on this approach and any suggestions on how I can further improve this strategy.
+what was the CAGR of this strategy vs benchmark ???
+October 27, 2026, 6:26pm 3 Here are the backtest stats of the above strategy.
+Seems a good strategy. I never thought about monthly sma. 5 month, 10 months and is not too long? I use daily moving averages. Will try your strategy. Which app or screener do you use?
+monthly logics works better than weekly or daily. daily/weekly creates more noise, that’s what I have understood by testing more and more strategies. you can run your own logics as well using BossInvestor’s Backtester, you can search it on google.
+November 2, 2026, 2:06pm 6 What Did the Winning and Losing Trades Teach Me About This Strategy?
+Continuing from my earlier post, I wanted to share another interesting observation from the same Value Leaders backtest, particularly about the winning and losing trades within the portfolio.
+While going through the results, one thing caught my attention - How many trades actually turned out to be profitable, and how much did the winning and losing trades contribute?
+Over the five-year backtest, the strategy recorded a total of 200 closed trades , out of which:
+Screenshot 2026-10-26 191613 1017×544 71.6 KB
+So, almost 4 out of every 10 trades ended in losses.
+But here’s where things become interesting.
+The average winning trade generated a return of around 36.84% , whereas the average losing trade was around 10.45% .
+This means the average winning trade was almost 3.5 times bigger than the average losing trade .
+And I feel this is something important to understand.
+Because when we evaluate a strategy, we generally tend to focus on how many trades were profitable. But having a higher winning percentage doesn’t necessarily mean the strategy will perform better.
+What also matters is how much we make when we are right and how much we lose when we are wrong.
+In this particular backtest, even though 42% of the closed trades were loss-making, the average gains on winning trades were considerably higher than the average losses.
+Of course, these are historical averages and don’t mean every losing trade was limited to a 10.45% loss.
+Another thing I feel is important here is the ability to follow the process even when some trades are not working.
+Because when we look at the final backtest results, we can see all 200 trades together. But in actual investing, we don’t know in advance which trade will turn out to be profitable.
+And that’s where having a proper process for entry, holding and exit becomes important.
+At the same time, these trade-level numbers don’t directly explain the overall portfolio returns. Position sizes, holding periods and cash allocation also matter. The results are based on closed trades, and trading costs and taxes were excluded.
+For me, the biggest learning is that a strategy doesn’t necessarily need to get every trade right to produce a good overall result.
+It’s equally important to understand the relationship between winning and losing trades, rather than focusing only on the winning percentage.
+And I think this is another reason why backtesting becomes useful. It gives us a better understanding of how individual trades behave within a portfolio and what we can expect when following a particular set of rules.
+One thing I would still like to understand is whether the overall gains were spread across several stocks or whether a few large winners contributed most of the returns.
+Because ultimately, it’s not just about how many stocks perform well, but how those winning and losing positions collectively affect the portfolio.
+Would love to hear your thoughts on this observation and how you evaluate winning and losing trades while testing a strategy.
+Nice breakdown of the trade metrics. Agree that focusing on payoff ratio over win rate is the right way to look at it. That said, 5 years is a very short sample window to build real conviction to me in any strategy.
+Market Regimes: The last 5 years have mostly been a liquidity-driven, post-COVID bull run. We haven’t seen how this ruleset behaves in prolonged, painful sideways markets (like 2018–20) or deep structural bear phases where everything gets hit together.
+Clustered Data: 200 trades sound like a lot, but over just 5 years, most of those trades were probably riding the exact same macro tailwinds. Real testing needs to span multiple macro and interest rate cycles.
+Have you tried running this over a 15–20 year horizon, or checking for start-date sensitivity? Would be keen to see how the drawdowns look across full market cycles.
+November 4, 2026, 8:02am 8 Hello @PaulsonT ,
+First of all, thanks for taking the time to go through the post and sharing such detailed observations.
+I completely agree with your first point that five years is a very short period to build real conviction in any strategy. Even I usually prefer testing strategies over at least 10 years to understand how they behave across different market conditions.
+The tool I am currently using has historical data from 2015 till date, so roughly 11 years.
+Now, the reason I chose only five years for this particular strategy is because I had included a valuation factor in the entry rules. (I have attached a screenshot below.)
+That particular factor has only five years of historical data available in the backtester. If I remove that factor, I can test the same strategy from 2015 onwards.
+Coming to your point about market regimes, I completely agree that we need to see how the strategy would have behaved during difficult periods from 2018 to 2020 COVID crash times.
+So, what I am thinking is to remove the valuation factor completely and instead use the available P/E & PEG parameters under the Profitability & Ratios Factor.
+In the original strategy, I had used a valuation condition for entry. Now, we can replace that with something like PEG below 1 or 1.5, along with P/E below 30x, 40x or even 50x , depending on what makes more sense.
+I have attached a screenshot of the available parameters below. Would like to know your thoughts on which one we should consider . This way, we can extend the backtest to 11 years and see how the results change
+Now, coming to your second point about the 200 trades.
+One important thing I would like to mention here is that price momentum is also a part of this strategy, particularly in the exit rules.
+Whenever the defined momentum conditions are triggered, the strategy exits those stocks. Because of this, there is continuous churning in the portfolio, which is one of the reasons why we are seeing around 200 closed trades over five years.
+And I feel this is also an important part of the strategy because momentum is not just being used to identify stocks that could generate returns, but also to manage downside risk by exiting stocks when their momentum weakens.
+This could be one of the reasons why the strategy has shown relatively lower drawdowns.
+Now, another thing we can test is the rebalancing frequency.
+Currently, the strategy follows monthly rebalancing . But I can also run it on a quarterly basis , which would reduce the frequency of portfolio changes and potentially the number of trades.
+So, would you prefer that I test it with monthly or quarterly rebalancing over the 11-year period?
+I have personally tested multiple strategies during periods like 2018 and 2020, and one thing I observed was that during such weak market conditions, the number of stocks qualifying under momentum-based rules was quite low. So, I am also interested in seeing how this particular strategy behaves during those periods.
+Unfortunately, 15 to 20 years of data is not available in the tool right now, but we can certainly extend this test to around 11 years .
+Once we decide on the valuation-related parameters and rebalancing frequency, I will rerun the strategy and share the updated results, including CAGR, maximum drawdown, trade metrics and how the strategy behaved across different market conditions .
+I think this could lead to a really good discussion, especially when we compare the five-year results with the longer backtest.
+Would like to know your @PaulsonT suggestions on the P/E or PEG threshold and whether we should go with monthly or quarterly rebalancing.
+Thanks again for going through the post and sharing your observations.
+Sorry for the delay, and thanks for the detailed response. I think extending the backtest to 2015 is definitely a good next step.
+If possible please test a few valuation combinations: PEG alone, P/E alone or a combination of both.
+- PEG below 1, 1.5 and 2. - P/E below 30, 40 and 50.
+PEG below 1.5 and P/E below 40 as one of the test cases, if a combination can be selectd.
+I prefer quarterly rebalancing but this being a test, we can do both I guess.
+One other metric worth examining is how much of the overall return came from the top few winning stocks
+November 16, 2026, 2:59pm 10 Value Leaders Strategy: What Changed When I Extended the Backtest From 5 Years to 11 Years?
+Hi @PaulsonT , thanks for getting back and sharing your suggestions.
+So, as we discussed earlier, I have now extended the Value Leaders backtest from 2015 to July 2026, covering almost 11.5 years of historical data.
+For this particular test, I went ahead with your suggested combination of PEG below 1.5 and P/E below 40 , along with quarterly rebalancing.
+In the original strategy, I had used a P/E-based valuation score, which had historical data available only from 2021. So I replaced that factor with the available P/E and PEG parameters to extend the backtest.
+The other strategy conditions were kept the same.
+Now, there are a few interesting observations, particularly when we compare this with the earlier five-year results.
+The biggest difference I noticed was in the drawdowns. Earlier, the strategy had recorded a maximum drawdown of around 11%, but in this longer backtest, the maximum drawdown increased to almost 40%.
+So I wanted to share the complete results, including returns, drawdowns, individual trades, portfolio behaviour and a few observations from different market periods.
+The strategy was tested from January 2015 to July 2026, with an initial capital of ₹10 lakh, a maximum of 15 stocks and quarterly rebalancing.
+Annual return reported by the engine: 25.19%
+₹10 lakh grew to: ₹1.18 crore approximately
+Now, the return numbers look interesting, but the drawdown is considerably higher than what we saw in the original five-year backtest.
+And I feel this is exactly why extending the historical period becomes important.
+A strategy can show a relatively smaller drawdown over one period, but when we include different market conditions, the overall picture can change significantly.
+How the Portfolio Value Changed Over Time
+This chart shows how the portfolio value moved from January 2015 to July 2026.
+The strategy started with an NAV of 100 and reached around 1,184, compared with approximately 327 for the benchmark.
+One thing that caught my attention was the movement during 2020.
+The portfolio experienced a significant correction, followed by a strong recovery during 2020 and 2021. But unlike the earlier five-year backtest, the longer period also shows how much the portfolio value could decline before eventually recovering.
+Another observation is that even after generating substantial returns over the full period, the portfolio experienced corrections again during 2025 and 2026. So the NAV chart gives a better understanding of the actual journey rather than just looking at the ending value.
+Also, the portfolio was completely in cash for only two months, April and May 2020. The backtester assumed a 0.5% monthly return on unused cash.
+Over this period, the strategy recorded 337 closed trades.
+Now, this is another interesting difference from the earlier backtest.
+Previously, the winning percentage was around 58%. In this longer test, it reduced to 45.4%.
+So more than half of the closed trades ended in losses.
+However, the average winning trade was still considerably larger than the average losing trade, approximately 3.2 times in percentage terms.
+I feel this is an important part of understanding any strategy.
+Because a strategy can have a lower winning percentage and still generate attractive overall returns if the winning trades are sufficiently larger than the losing trades. Of course, these averages don’t mean that every losing trade was limited to 15.63%, as we will see later in the individual trade results.
+Now, coming to the year-wise performance.
+The strategy performed better than the benchmark in 8 out of the 12 calendar years shown, including the partial year 2026.
+But there were also periods when the strategy struggled.
+For example, during 2018, the strategy declined around 9.6%, and during 2020, it ended with a negative return of around 2.4%, while the benchmark gained approximately 16.7%.
+The biggest relative underperformance came in 2025.
+The strategy declined around 18.2%, whereas the benchmark generated a positive return of around 6.6%.
+So even though the strategy outperformed over the complete backtest, there were individual years when it significantly underperformed. I think this is worth paying attention to because a good long-term backtest does not necessarily mean the strategy will perform better every year.
+Recent Returns Tell a Slightly Different Story
+Here, I looked at the returns over different periods ending in July 2026.
+The strategy’s reported annualised returns from the month-end series were:
+But over the most recent one-year period, the strategy had declined by 3.22%, compared with a 0.43% decline for the benchmark.
+Even over the latest three months, the strategy returned around 4.86%, whereas the benchmark gained 14.29%.
+So depending on which period we look at, the conclusion can be quite different.
+The longer-term returns were higher than the benchmark’s, but the recent performance was relatively weak. And I think this is one reason why simply looking at the overall CAGR may not give us the complete picture.
+This chart shows the three-year rolling returns across the historical period.
+Rather than measuring returns only from one fixed starting date, rolling returns help us understand how the strategy performed across different three-year windows.
+Average three-year annualised rolling return: 27.36%
+Better than the benchmark: 89 out of 103 windows
+Some three-year periods generated very high returns, while others produced slightly negative annualised returns.
+So even after holding the strategy for three years, there were historical periods where an investor could have experienced disappointing results.
+Also, rolling periods overlap, so these are not 103 completely independent observations. Still, I feel this gives a much better understanding of how sensitive the strategy’s performance was to the starting period.
+Month-Wise Returns Across Different Market Conditions
+The month-wise return table gives us a clearer picture of how the strategy behaved during different market conditions.
+For example, during 2018, the strategy experienced multiple negative months, particularly March, May and September.
+During March 2020, the portfolio declined by approximately 29.45% in a single month. And more recently, January and February 2025 were also difficult, with returns of around -11% and -18.8%, respectively.
+But there were also months with strong positive returns, including July 2015, May 2021 and several periods during 2023 and 2024. So the actual journey was quite different from what the final compounded return alone might suggest.
+This chart shows how the monthly returns were distributed.
+Most months were concentrated within relatively moderate positive or negative return ranges. But there were also some months with unusually large gains and losses.
+I feel this is another useful observation because when we look only at the average monthly return, we might miss the variation between individual months.
+Two strategies can have similar average returns but very different monthly return distributions.
+In this case, there were positive months that contributed substantially to the overall growth, but there were also periods of sharp losses.
+Now Coming to the Most Important Part: Drawdowns
+This is where the longer backtest really changes the earlier discussion.
+In the original five-year backtest, the strategy had reported a maximum drawdown of approximately 11.19%, compared with 18% for the benchmark.
+But after extending the period to 2015, changing the valuation conditions and shifting to quarterly rebalancing, the results were:
+So the strategy experienced a drawdown almost 10 percentage points deeper than the benchmark.
+Earlier, the main observation was that the strategy had managed to keep drawdowns relatively low.
+But the longer backtest shows that the same broader approach, with modified valuation conditions and quarterly rebalancing, experienced much deeper corrections.
+One important thing to understand is that we changed three aspects of the test: the historical period, valuation conditions and rebalancing frequency. So we cannot say that quarterly rebalancing or the P/E and PEG conditions alone caused the higher drawdown.
+But it does show that the original five-year result was not enough to understand how this strategy might behave across different market environments.
+How Long Did the Portfolio Take to Recover?
+Looking at the worst drawdown periods gives an even better understanding.
+The largest drawdown started around June 2019 and reached its bottom in March 2020.
+The portfolio declined by 39.95% during that period and returned to its previous high by May 2021.
+So although the portfolio eventually recovered, it remained below its previous high for approximately two years.
+There was another major correction beginning around October 2024.
+By February 2025, the strategy had experienced a drawdown of around 31.78%.
+And according to the backtest, it had still not recovered its previous high by July 2026.
+The strategy also experienced a decline of around 31.70% between December 2015 and February 2016, before recovering by October 2016.
+I think these periods are particularly important. Because even if a strategy eventually delivers attractive compounded returns, investors still need to experience those difficult periods while continuing to follow the process. & that’s something a final CAGR number cannot explain.
+How Did It Behave When the Benchmark Was Rising or Falling?
+Another observation was how frequently the strategy performed better than the benchmark.
+Strategy performed better in: 53 months, around 63%
+Strategy performed better in: 32 months, around 59%
+Overall, the strategy performed relatively better in 85 out of 138 months.
+What caught my attention was the difference compared with the earlier five-year backtest.
+Previously, the strategy performed better in around 70% of the benchmark’s negative months.
+In this longer test, that percentage reduced to approximately 59%.
+So the strategy still performed relatively better in more than half of the benchmark’s falling months, but the advantage was smaller. & again, performing better does not necessarily mean generating positive returns. It can also mean losing less than the benchmark.
+Coming to the detailed risk and return numbers.
+Based on the displayed monthly portfolio values, the strategy recorded an average monthly return of around 2.09%, compared with 0.98% for the benchmark.
+But the compounded monthly return was lower, at approximately 1.81%.
+This difference is important because returns compound over time, and large negative months can have a significant effect on the final result.
+The annualised volatility was considerably higher than the benchmark’s. So although the strategy produced higher returns over the complete period, investors would also have experienced larger fluctuations in portfolio value.
+The risk statistics also show higher downside volatility than the benchmark.
+This is something I would keep in mind while evaluating the strategy, particularly because the original objective was to study drawdown behaviour.
+Risk-Adjusted Returns and Market Sensitivity
+Now, looking at some of the other risk-related metrics.
+The Sharpe ratio was higher than the benchmark’s 0.34, suggesting better historical excess returns relative to the volatility measured by the backtester. However, the beta was 1.10, meaning the portfolio showed somewhat higher sensitivity to benchmark movements based on the historical calculation.
+The correlation of 0.71 suggests that the portfolio did not move exactly in line with the benchmark. And I think this helps explain why the strategy could outperform over the complete period while still experiencing significant corrections and individual years of underperformance.
+The strategy also reported an annualised tracking error of 18.46%, which shows that its performance could differ considerably from the benchmark.
+This section looks specifically at the more difficult months.
+The historical 5% Value at Risk was around -9.65% for the strategy, compared with -6.35% for the benchmark.
+The average return during the worst 5% of months was approximately:
+For me, this is another important observation. Even though the strategy delivered better compounded returns over the complete backtest, its worst monthly outcomes were more severe than those of the benchmark.
+This also connects with the higher volatility and maximum drawdown we observed earlier.
+So higher returns came with meaningful downside risk during certain periods.
+How the Portfolio Holdings Changed Over Time
+This chart shows the number of stocks held, bought and sold at different points during the backtest.
+The strategy was configured to hold a maximum of 15 stocks, and for much of the period, the portfolio remained close to that number.
+But there were also periods when fewer stocks qualified.
+The most noticeable period was during April and May 2020, when the strategy held no equities.
+The portfolio also experienced regular buying and selling as the defined conditions were reviewed. One thing I wanted to understand through this test was how monthly rebalancing compared with quarterly rebalancing.
+Here, I have used quarterly rebalancing, but the portfolio history still shows changes in holdings throughout the period.
+The test recorded 337 closed trades over approximately 11.5 years.
+In the earlier five-year strategy, there were 200 closed trades with monthly rebalancing.
+These counts are not directly comparable because the testing periods and valuation conditions also changed. However, they give some perspective on the level of portfolio activity generated by the different configurations.
+Did a Few Winning Stocks Contribute Most of the Returns?
+Now, coming to the point you @PaulsonT specifically raised about whether a few winning stocks contributed most of the returns.
+I found this section particularly interesting.
+The backtester shows the contribution of individual trades to the portfolio.
+Some of the largest positive contributors included:
+On the other hand, some of the largest negative contributors included DALMIASUG, TATAMOTORS, PNCINFRA and SANGAMIND.
+What I find interesting is that the contribution was not equally distributed across all trades.
+A few trades had a much larger impact on the portfolio compared with many others. So while the overall strategy contained hundreds of trades, some individual positions contributed considerably more to the final outcome.
+However, the contribution figures are measured in portfolio percentage points and cannot simply be added together to calculate a share of the final compounded return.
+To understand exactly how concentrated the total gains were, we would need to examine the complete trade-level contribution data. Still, this screenshot provides a useful starting point for the question you raised.
+How Long Were the Winning and Losing Trades Held?
+This is another observation, the backtester grouped closed trades by how long they remained in the portfolio.
+The results show that trades held for six months or less were mostly loss-making.
+But for trades held seven months or longer:
+So the longer-held trades had a much higher winning percentage.
+Now, this doesn’t necessarily mean that holding every stock for a longer period will improve the results. Some positions may have remained in the portfolio longer precisely because they continued performing well and satisfied the holding conditions.
+But I feel this gives us an interesting perspective on the relationship between momentum, exit rules and holding periods. It also shows that many losing trades were exited relatively early, whereas several profitable positions remained invested for longer.
+The individual trade history gives some more context.
+Some positions generated substantial returns within a few months, while others remained in the portfolio for considerably longer periods.
+This is also reflected in the average winning trade of approximately 50.54%.
+One thing I noticed is that the holding periods were quite different, even among the biggest winners.
+So the strategy did not depend on one fixed holding period for every stock. Instead, the holding duration varied depending on how the selected conditions behaved over time.
+This is important because the strategy had predefined exit rules, including a condition based on a monthly price decline greater than 12%.
+But that clearly did not mean every losing trade was limited to 12%.
+Several positions experienced much larger losses.
+And I think this is something we need to understand while interpreting rule-based exit conditions.
+The strategy was reviewed at scheduled intervals, so a significant price fall between reviews could result in a much larger realised loss. This was particularly visible during the 2020 market correction, where some of the largest losing trades were exited in March 2020.
+So having exit rules does not mean the strategy can avoid every large loss.
+Understanding the Strategy After Extending the Backtest
+Looking at the overall results, we can see how much a strategy’s performance can change across different market conditions. Earlier, the maximum drawdown was around 11%, but in this longer backtest, it increased to almost 40%, although the valuation conditions and rebalancing frequency were also changed. Despite generating higher returns than the benchmark, the strategy experienced higher volatility, deeper drawdowns and several losing trades. This shows why backtesting is not just about finding a good CAGR, but also about understanding how the overall portfolio behaves, where it struggles and what kind of risks are involved in following the strategy.
+Would also love to hear the views of other members who have tested similar rule-based or momentum-based strategies across longer market periods.
+I think this discussion has become more interesting after extending the backtest, particularly because the results are not as straightforward as the earlier five-year numbers suggested.
+What do you think could be improved in this strategy?

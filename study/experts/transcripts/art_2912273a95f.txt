@@ -1,0 +1,33 @@
+video: https://tradingqna.com/t/what-is-your-intraday-strategies-for-nifty/199731
+title: What is your Intraday strategies for NIFTY?
+channel: TradingQnA (article)
+
+Trading Q&A by Zerodha - All your queries on trading and markets answered What is your Intraday strategies for NIFTY?
+Dailytrader November 26, 2026, 11:26am 1 What Is Your Most Reliable NIFTY Intraday Trading Strategy?
+No single setup is reliable on its own; what makes one usable is a clear definition plus fixed risk rules. One framework many Nifty intraday traders start with, and how I’d structure it:
+Previous day high/low/close, the overnight gap, and one or two obvious swing levels from the 15-min/daily chart.
+Note whether the day opens inside or outside the previous day’s range. Gaps outside the range trend more often; opens inside the range chop more.
+2. Opening range (first 15 or 30 minutes)
+Let the first 15-30 min form a high and low. Don’t trade inside it.
+A long is considered only on a 5-min close above the range high (short on a close below the low), ideally in the direction of the higher-timeframe trend and with price on the right side of VWAP.
+Stop goes on the other side of the breakout candle or the middle of the range. If the range is too wide for your risk, skip the day.
+3. Filters that remove a lot of bad trades
+No trade if the opening range is unusually wide (big gap days) or extremely narrow with no volume.
+Skip the trade if price is sitting right under previous day high / above previous day low, those levels often reject first.
+Event days (RBI policy, big global data, expiry afternoons) behave differently; trade smaller or not at all.
+Fix the rupee risk per trade first (say 0.5-1% of capital) and size lots from the stop distance, not the other way round.
+Book part at 1R or the next level, trail the rest under 5-min swing lows or VWAP.
+Daily stop: two losing trades or a fixed amount and you’re done for the day. Most intraday accounts die from day 3 of revenge trading, not from the setup.
+5. Test before trusting it Backtest or paper trade 50+ occurrences, and log entry, stop, exit, R-multiple and charges. Brokerage, STT and slippage matter a lot at intraday frequency, so judge it on net R, not win rate. If the numbers aren’t positive after costs, change one rule at a time.
+The edge usually ends up being in what you skip and how small you keep losses, more than in the entry trigger itself.
+I personally prefer combining Market Profile with Order Flow rather than relying only on traditional indicators. I first use Market Profile to understand the overall market structure, identify important levels such as POC, VAH, VAL, and previous session levels, and see where the market is spending most of its time.
+Once I have identified an important area, I use Order Flow, especially Footprint Charts and Delta, to observe how buyers and sellers are behaving around that level. For example, if NIFTY approaches a key support area and I notice selling activity increasing but price is not moving lower, I pay attention to whether buyers are absorbing that selling pressure.
+I don’t take a trade based on a single signal. I prefer waiting for price behavior and Order Flow to provide additional confirmation before considering an entry.
+This approach has helped me focus more on market behavior instead of relying on too many indicators. Of course, no strategy works in every market condition, so risk management remains equally important.
+There is no such thing as a single intraday setup that is “reliable”. A setup is considered “usable” if it is rule based and can be backtested. E.g. consider a setup based on a breakout of the first 15 minute range. Before you even start backtesting, determine your rules for entry, exit, stop and position sizing. You then backtest this for a year or two on historical NIFTY data. Make sure you factor in charges, and also a bit of slippage, because charges and slippage make up a substantial portion of a small intraday trade. If it only works well for a few months of the backtest, chances are that it is not going to work reliably. Once you have backtested, paper trade the setup for a few weeks, and make sure you are getting fills that are similar to those in the backtest.
+Use first five five minute candles to mark my range.
+If the box breaks out & 6th candle closes above go long & vice versa.
+I keep an eye on Nifty futures vwap levels along with this.
+I keep a predetermined target of 22 option premium point stop loss & 45 point target.
+Some people keep the other end of the range as stop loss, some keep midway.
+If the range is below 50 points do not enter if it’s above 150 points very limited quantity.
