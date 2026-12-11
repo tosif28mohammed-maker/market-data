@@ -1,44 +1,47 @@
-# छँटी हुई खबरें — 2026-12-10 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
+# छँटी हुई खबरें — 2026-12-11 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
 
-कुल headlines 1188, छँटी 1185, काम की (ताकत ≥3, fact, एक कहानी एक बार) 362, अफ़वाह/राय/clickbait 234
+कुल headlines 1194, छँटी 1184, काम की (ताकत ≥3, fact, एक कहानी एक बार) 371, अफ़वाह/राय/clickbait 298
 
-- [5/negative] overall: Sensex settles 700 pts lower, Nifty ends near 25,700: 3 key factors behind market decline - Moneycontrol.com
-- [5/positive] VEDL, HINDZINC: Vedanta to invest ₹80,000 cr in Rajasthan for Hindustan Zinc expansion - Business Standard
-- [5/negative] Finance: Wall Street sees the Fed walking a tightrope on rates after hikes - Reuters
-- [5/positive] Technology: Wall Street Rebounds as Tech Returns; Fed Set to Deliver Final 2026 Rate Hike - BigGo Finance
-- [5/negative] Finance: US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera
-- [5/negative] Finance: Fed raises rates, sees more hikes coming; Warsh says inflation is too high - Reuters
-- [5/negative] Finance: Federal Reserve ignores Trump’s demands, votes unanimously to raise interest rates - NBC News
-- [5/negative] Finance: Federal Reserve hikes US interest rate and signals further rises likely in 2027 - BBC
-- [5/negative] Finance: Fed Raises Rates Again and Plans for More - The New York Times
-- [5/negative] Finance: How the Federal Reserve’s rate hike will affect your borrowing, from credit cards to mortgages - The Conversation
-- [5/negative] Finance: Why US Fed Hiked Interest Rates And What It Means For India, World Economy - NDTV
-- [5/negative] Finance: Fed votes to raise interest rates for second time this year in bid to curb inflation - The Guardian
-- [5/negative] Finance: US Fed Meeting Updates: 5 Key Things to Watch After the Federal Reserve Raises Interest Rates by 25 Basis Points - Kotak Neo
-- [5/negative] Finance: Fed Raises Interest Rates Despite Trump’s Call for a Cut - Time Magazine
-- [5/negative] Finance: What is happening with US interest rates and the economy? - BBC
-- [5/negative] Tariffs,Food: New U.S. Tariffs Proposed on 14 Countries - Specialty Food Association
-- [5/negative] Tariffs,Agriculture: US Moves Ahead With New Tariffs on Brazilian Sugar and Aircraft - Global Agriculture
-- [5/negative] Tariffs,Auto: US House passes Chinese car ban after lengthy negotiations - South China Morning Post
-- [5/negative] Tariffs: Trump unveils new tariffs over excess industrial capacity, undeterred by midterms defeat - 朝日新聞
-- [5/negative] Oil,Geopolitics: US naval blockade 'choked off' more than $35B in Iranian oil revenue: CENTCOM chief - Anadolu Ajansı
-- [5/negative] Oil,Sanctions: New US sanctions on Iran’s oil trade: What are they, whom do they target? - Al Jazeera
-- [5/negative] Oil,Sanctions: Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions - CNBC
-- [5/negative] Oil,Sanctions: US Intercepts Three Iranian Oil Tankers in Asian Waters, Sources Say - EnergyNow.com
-- [5/negative] Oil: Oil Heads for Record Monthly Leap as Houthi Attacks Widen Gulf Conflict - EnergyNow.com
-- [5/negative] Oil & Gas: Oil Prices at Near Three-Week High as US-Iran Peace Hopes Fade - EnergyNow.com
-- [5/positive] ['COALINDIA']: Coal India bags ₹8,000-cr order for 975-MW solar project with battery storage in Rajasthan - BusinessLine
-- [4/negative] RELIANCE,JSWSTEEL,HCLTECH: Stock Market Highlights: Sensex Tanks 672 Points, Nifty Ends Below 25,800; Reliance, JSW Steel, HCL Tech Top Losers - NDTV Profit
-- [4/negative] IT: Fed’s hawkish stance rattles markets; Sensex sheds 673 points, Nifty IT tumbles 2% - The Hindu
-- [4/negative] overall: Taking Stock: Sensex slips 673 pts, Nifty below 25,750; Fed's hawkish outlook weighs - Moneycontrol.com
-- [4/negative] Interest Rates: RBI Hikes Repo Rate by 50 Bps to 6% in December 2026 Amid Rising Inflation - SCC Online
-- [4/negative] Equities: Share Market Crash: दिन के हाई से 965 अंक गिरा सेंसेक्स, 3 वजहों से Nifty टूटकर 25720 से नीचे - Moneycontrol Hindi
-- [4/positive] Trade/Policy: EU Council clears India trade deal for signing on December 16 - Fibre2Fashion
-- [4/positive] PTC: Defence Stock PTC Industries In Focus After IAF Nod To Develop 1,000 Kg Aerial Bomb - NDTV Profit
-- [4/positive] BEL: Bharat Electronics secures additional order worth ₹755 crore; everything investors should know - Upstox
-- [4/positive] HAL: HAL shares jump over 4% to 29-month high after Rs 650 crore defence order - TradingView
-- [4/positive] HAL: HAL Share Price Hits 52-Week High on Rs 650 Crore Contract - Univest
-- [4/positive] BEL: BEL Adds ₹755 Crore in Defence Orders, Signs Rail Technology Pact with RVNL - Equitypandit
-- [4/positive] BHARATFORG: Bharat Forge-led trio wins AMCA prototype mandate as CLSA flags production upside - machinetools.economictimes.indiatimes.com
-- [4/positive] BEL: BEL Shares Gain After Securing ₹755 Crore in Additional Defence Orders Across Major Equipment Segments - Kotak Neo
-- [4/positive] BOI: PSU Bank Stocks Rally After RBI Hike: Bank of India Up 12.8% - Univest
+- [5/negative] Gold: Spot gold set for biggest intraday drop in over one month as Fed outlook weighs - CNBC
+- [5/positive] BEL: BEL Adds ₹755 Crore in Defence Orders, Signs Rail Technology Pact with RVNL - Equitypandit  
+  जाँच: *   Headline: "BEL Adds ₹755 Crore in Defence Orders, Signs Rail Technology Pact with RVNL - Equitypandit"     *   Current Date: 2026-12-11     *   Task: Verify if this news is true, fake, old, or unknown using Google Search.     *   Format: One line: [SACH / AFWAH / PURANI / PATA NAHI] + [short rea
+- [5/positive] HAL: HAL Share Price Hits 52-Week High on Rs 650 Crore Contract - Univest  
+  जाँच: *   Task: Verify a specific news headline using Google Search.     *   Headline: "HAL Share Price Hits 52-Week High on Rs 650 Crore Contract - Univest".     *   Current Date: 2026-12-11.     *   Required Format: One line answer: [SACH / AFWAH / PURANI / PATA NAHI] + [short reason] + [source name].  
+- [5/positive] PTC: PTC Industries expands defence play with IAF order for 1,000 kg aerial bomb - CNBC TV18
+- [5/positive] BEL: BEL Shares Gain After Securing ₹755 Crore in Additional Defence Orders Across Major Equipment Segments - Kotak Neo
+- [5/positive] PTC: PTC Industries shares jump 4% on securing order from Indian Air Force; check all details - Upstox
+- [5/positive] HAL: HAL shares jump over 4% to 29-month high after Rs 650 crore defence order - TradingView
+- [5/positive] BDL: Bharat Dynamics Share Price - Live NSE: BDL Stock Price & Chart - Upstox
+- [5/positive] AU Small Finance Bank: AU Small Finance Bank shares jump 3% after record ₹6,000-crore QIP - Business Standard
+- [5/positive] CBI: Central Bank of India Shares Jump 6%: What Is Driving the PSU Bank Stock Rally? - Equitypandit
+- [5/positive] BOI: PSU Bank Stocks Rally After RBI Hike: Bank of India Up 12.8% - Univest
+- [5/positive] IOB: Nifty PSU Bank index gains 1%; Central Bank, IOB, Union Bank zoom up to 6% - Business Standard
+- [5/positive] Semiconductors: CUMI, Infineon Partner to Set Up SiC Wafer Facility In India with USD 141 Mn Investment - Saur Energy
+- [5/positive] Semiconductors: CUMI Partners with Infineon to Manufacture Silicon Carbide Substrate Wafers for Compound Semiconductors in India - TheWire.in
+- [5/positive] Semiconductors: Infineon and CUMI plan $141 million silicon carbide wafer plant in India - MLQ.ai
+- [5/positive] Semiconductors: India Moves Upstream: How the $141M CUMI-Infineon Silicon Carbide Wafer Manufacturing Deal Reshapes Global Power Electronics - Bisinfotech
+- [5/positive] ADANIGREEN: Adani Green Energy Signs 25-Year Power Purchase Agreements For 410 MW Solar And Wind Projects In India - Kotak Neo
+- [5/positive] Solar: India’s Solar Capacity Reaches 180 GW With Nearly 45 GW Added In 2026 - SolarQuarter
+- [5/positive] NLCINDIA: NLC India Renewables Wins 1,000 MW Rajasthan Solar Project - Multibagg AI
+- [5/negative] RELIANCE: Reliance to pay Centre ₹16,371 crore to settle KG basin gas migration dispute - Upstox
+- [5/negative] RELIANCE: Reliance, Centre end KG-D6 gas dispute with ₹16,371 crore settlement - Livemint
+- [5/negative] RELIANCE: Mukesh Ambani-led RIL settles KG-D6 gas migration claims with govt for Rs 16,371 cr - The Financial Express
+- [5/negative] Monetary Policy: Federal Reserve hikes US interest rate and signals further rises likely in 2027 - BBC
+- [5/negative] Monetary Policy: Fed Raises Rates Again and Plans for More - The New York Times
+- [5/negative] Monetary Policy: US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera
+- [5/negative] Monetary Policy: Federal Reserve ignores Trump’s demands, votes unanimously to raise interest rates - NBC News
+- [5/negative] RELIANCE: Reliance Industries to Pay $1.8 Billion to Indian Government in Gas Dispute Settlement - marketscreener.com
+- [5/mixed] APLAPOLLO: Tata Steel to Launch INR 16,756 Crore Open Offer for 26% Stake in APL Apollo - Tube & Pipe India
+- [5/positive] SUNPHARMA: Sun Pharma completes $11.75 bn Organon buyout; focus shifts to integration - Business Standard
+- [5/positive] SUNPHARMA: Sun Pharma Acquires Organon, Becomes Top 25 Global Pharma - Rediff MoneyWiz
+- [5/positive] SUNPHARMA: Sun Pharmaceutical completes acquisition of US-based Organon & Co - The Economic Times
+- [5/positive] SUNPHARMA: Sun Pharma Closes Organon Deal at $11.75 Billion Enterprise Value - Securities.io
+- [5/positive] SUNPHARMA: Sun Pharmaceutical Industries Limited (SUNPHARMA) Completes Organon Acquisition - TradingView
+- [5/positive] SUNPHARMA: Sun Pharma Completes Organon (OGN) Acquisition at $14.00 Per Share in Cash - GuruFocus
+- [4/positive] TATAMOTORS,AXISBANK,INDIGO: Stock Market Today: Sensex Jumps 765 Points, Nifty Ends Above 25,900; Tata Motors PV, Axis Bank, IndiGo Lead Gains - NDTV Profit
+- [4/positive] HAL: HAL shares rally 5%, Zen Tech, BDL in focus as NIFTY India Defence Index gains over 2% on Dec 10 - Upstox
+- [4/negative] Policy: RBI Hikes Repo Rate by 50 Bps to 6% in December 2026 Amid Rising Inflation - SCC Online
+- [4/negative] YESBANK: YES bank raises RBI terminal repo rate forecast to 6.5%, sees two more hikes amid Fed tightening - bfsi.economictimes.indiatimes.com  
+  जाँच: *   Headline: "YES bank raises RBI terminal repo rate forecast to 6.5%, sees two more hikes amid Fed tightening - bfsi.economictimes.indiatimes.com"     *   Task: Verify if this news is true/false/old/unknown using Google Search.     *   Current Date: 2026-12-11.     *   Format: One line: [SACH / AF
+- [4/positive] economy: ADB Raises India's FY27 GDP Growth Forecast to 7.1% - IPO Watch
+- [4/positive] trade: Modi heads to Europe, Canada for mega trade deals under Trump tariff shadow - Al Jazeera
