@@ -1,0 +1,642 @@
+===== INSTRUCTIONS (follow exactly) — Packet_2026-12-11_04, 39 videos =====
+ROLE: You are a meticulous trading-research analyst for an Indian retail trader. Quality over speed. Read EVERYTHING in this file.
+
+CHAT RULE: Do NOT write the answer in the chat. Create ONE downloadable file named Packet_2026-12-11_04_answer.md containing the whole output below. In the chat write only one line: "File ready". (Write more in chat only if something is truly blocking.)
+
+INPUT: Below are 39 stock-market YouTube videos (mostly Indian: Nifty, BankNifty, stocks, options, futures, gold, mutual funds; some global). Each comes in one of two types:
+- GEMINI NOTES: another AI already summarised the video. Check it critically: rewrite the rules into exact testable form, fix vague ones, mark anything that looks wrong or illogical.
+- FILTERED TRANSCRIPT: a robot kept only the transcript lines with numbers/methods ("..." = lines removed). Auto-captions can be wrong: if a number looks wrong, write it as heard + "(transcript may be wrong)".
+
+DO NOT INCLUDE: speaker's life story, money made/lost, portfolio, followers; course/app/Telegram/broker promotion; generic advice everyone repeats (discipline, emotions, 1:2 risk-reward, diversify, long term, don't over-trade) unless it has an unusual specific number or condition.
+
+DO INCLUDE (every number given): setups and how to identify them; timing (time of day, weekday, expiry, month, season, events); entry, stop-loss, target/exit, trailing, position size, option strike/expiry; filters (MAs, indicators, volume, OI, VIX, gap); instruments; speaker's claimed statistics (as CLAIM to test); stock-selection criteria (ROE, debt, growth, promoter, valuation) and themes; logical/qualitative investing principles; forecasts with time frame. If a number is not given write "number not given" — never guess.
+
+OUTPUT (inside the file):
+For each video:
+### Video N: <title> | <channel> | <video_id>
+Useful: YES / PARTLY / NO (if NO: one line why, next video)
+A. Key points (numbered, short, complete)
+B. Rules — Rule / Type (intraday, swing, positional, options, futures, investing, macro, other) / Market / Timeframe / Entry / Stop / Exit / Conditions / Data needed / Testable (yes, partly, no) / Claim / Clarity (high, medium, low)
+C. Forecasts to track (with date)
+D. Your comment (max 3 lines): what is new or unusual, and any weakness in the logic.
+
+At the end:
+1. Top 10 most promising rules across all videos, one line why each.
+2. One CSV block (```csv ... ```), one row per rule, columns exactly:
+packet,video_id,title,rule,type,market,timeframe,entry,stop,exit,conditions,data_needed,testable,claim,clarity
+(packet = Packet_2026-12-11_04; quote any text containing commas.)
+3. Last line: "ALL VIDEOS DONE: 39"
+
+Check yourself before finishing: every video covered? any rule with numbers left out? Do not ask what to do — start now.
+===== END INSTRUCTIONS — VIDEOS START BELOW =====
+
+
+===== VIDEO 1 of 39 =====
+video: https://www.youtube.com/watch?v=1IJTjiVtAaM
+title: Session 32 (of 42): Market Timing - Mean Reversion and Macro Fundamentals
+channel: Aswath Damodaran
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** Video me koi bhi naya testable trading setup ya actionable number nahi diya gaya hai. Yeh sirf Aswath Damodaran ka academic lecture hai jo market timing (mean reversion, PE ratio, GDP growth, interest rates, aur Fed model) ke fail hone ya noisy hone ke baare me batata hai.
+## Point-by-point
+- Aswath Damodaran ke anusaar traditional PE ratio ya Shiller PE (inflation-adjusted normalized PE) ko dekhkar market timing karna reliable nahi hai, kyunki historical norms ke tootne par lambe samay tak galat position me rehna pad sakta hai.
+- Interest rates (jaise US 10-year T-bond rate) ke level ya unke badlav (drop/rise) aur agle saal ke stock returns ke beech koi saaf ya strong predictable relationship nahi hai.
+- Fed Model (earnings yield vs T-bond rate ka comparison) ek achha cocktail party discussion topic ho sakta hai, par market timing device ke roop me iska performance inconsistent aur noisy hai.
+- Real GDP growth aur agle saal ke stock returns ke beech bhi koi seedha ya dependable positive link nahi hota, kyunki market pehle se hi expectations ko price-in kar chuka hota hai.
+- Structural shifts (jaise interest rates ka lambe samay tak low rehna inflation aur anemic GDP growth ki wajah se) purane historical norms ko invalid kar dete hain.
+## Niyam
+
+===== VIDEO 2 of 39 =====
+video: https://www.youtube.com/watch?v=1zOF_7kVSfE
+title: Best Timeframe For Trading | Trading Strategy | Trading For Beginners
+channel: Neeraj joshi
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+जबकि अगर वहीं आप 15 मिनट के टाइम फ्रेम में चले जाते हैं तो यहां पर आपको लग रहा होगा कि मार्केट बढ़ रहा है और इस जगह पे आपका जो डिसीजन हो सकता है वो डिफरेंट हो सकता है। ... जैसे अगर मान लीजिए आप स्विंग ट्रेडिंग कर रहे हैं तो इस जगह पर अगर आप 15 मिनट की कैंडल का यूज़ करेंगे तो फिर तो आपका एनालिसिस गलत ही निकलेगा ना। ... इसके अलावा अगर मान लीजिए आप बीटीएसटी कर रहे हैं या फिर क्रिप्टो के फ्यूचर्स में काम कर रहे हैं जिसमें आप चाहते हैं कि आप 10 घंटे, 12 घंटे या एक-द दिन के लिए ट्रेड लेना चाहते हैं तो इस जगह पर आपका जो हायर टाइम फ्रेम होगा जिससे आप मार्केट की डायरेक्शन पता करने की कोशिश करेंगे वो डेली होगा। इसके अलावा आप मार्केट का एनालिसिस 4 घंटे के टाइम फ्रेम में कर सकते हैं और आप एंट्री 1 घंटे के टाइम फ्रेम में ले सकते हैं और इवन जब भी मैं आपको क्रिप्टो के फ्यूचर्स में ट्रेड करने के बारे में बताता हूं तो मैं आपको कहता हूं कि आप 1 घंटे के टाइम फ्रेम में ट्रेड करेंगे तो वो ज्यादा बेहतर रहेगा। ... तो इसके लिए वापस से आ जाते हैं हम अपने डेल्टा एक्सचेंज के प्लेटफार्म पे। ... 4 घंटे के टाइम फ्रेम में आप एनालिसिस कर सकते हैं और 1 घंटे के टाइम फ्रेम में आप मार्केट में एंट्री ले सकते हैं। ... तो इसके लिए हम आ चुके हैं डेल्टा एक्सचेंज के प्लेटफार्म में। अगर आप क्रिप्टो के फ्यूचर्स में ट्रेड करना चाहते हैं, तो इसके लिए जो बेस्ट प्लेटफार्म है वह elल्टा एक्सचेंज का ही है। और फ्यूचर्स में ट्रेड करने का फायदा यह है कि यहां पर जो 30% टैक्स है जो क्रिप्टो में लगता है वो एप्लीकेबल नहीं होता है। और दूसरा अगर आप क्रिप्टो के फ्यूचर्स में ट्रेड करते हैं तो यहां पर आपको 200 टाइम्स तक का लवरेज भी मिल जाता है। ... तो यहां पर हमने डेल्टा एक्सचेंज को ओपन कर रखा है। जब आप डेल्टा एक्सचेंज में लॉगिन हो जाते हैं, उसके बाद आपको यहां पर मार्केट का एक ऑप्शन देखने को मिलता है। ... अब यहां पर हम सपोर्ट एंड रेजिस्टेंस को मार्क करेंगे। ... वैसे अगर आप इस चार्ट को पूरा देखेंगे तो आपको कोई ना कोई चार्ट पैटर्न ये दिखाई दे रहा होगा। अगर आपको समझ आ गया यह कौन सा चार्ट पैटर्न है तो कमेंट करके जरूर बता दीजिएगा। और अगर आपको पता ही नहीं है कि ये कौन सा चार्ट पैटर्न है या फिर चार्ट पैटर्न क्या होते हैं तो हमने चार्ट पैटर्न के ऊपर एक वीडियो बना रखी है। अगर आप नीरज जोशी चार्ट पैटर्न लिख के सर्च करेंगे तो आपको ये वीडियो मिल जाएगी। ... अब रेंज को मार्क करने के लिए हमें यहां पे जाना है और यहां पे रेक्टेंगल का एक ऑप्शन दिखता है। ... तो हम इस रेंज को भी मार्क कर देते हैं एक सपोर्ट की तरह। ... यानी ये जो रेंज है ये हमारी एक सपोर्ट है। ... आप देखेंगे कि ये जो सपोर्ट है वो आपको करीब-करीब यहां भी नजर आ रहा है क्योंकि हम 4 घंटे के टाइम फ्रेम में देखें तो प्राइस ने इस लेवल पे आने के बाद फिर वापस से इस लेवल पे आने के बाद और फिर वापस से इस लेवल पे आने के बाद सपोर्ट लिया है। ... हम यहां पर भी अपना एक सपोर्ट ज़ोन मार्क कर देते हैं। तो ये हमने एक और सपोर्ट ज़ोन मार्क कर दिया है 4 घंटे के टाइम फ्रेम में। ... इस ज़ोन को भी एक रेजिस्टेंस की तरह मार्क कर सकते हैं। ... जिस टाइम फ्रेम में हमें ट्रेड लेना है, अगर आप क्रिप्टो के फ्यूचर्स में काम कर रहे हैं, जिसमें आप हो सकता है कि 10 घंटे, 12 घंटे या एक से 2 दिन के लिए ट्रेड लेते हैं। ... जैसे अगर हम चार्ट को ध्यान से देखें तो यहां पर आपको दिखाई देगा कि प्राइस ने इस जगह पे सपोर्ट लिया था। ... तो ये इसके लिए एक रेजिस्टेंस की तरह काम करेगा। ... जिसके लिए वापस से हमने रेक्टेंगल वाला ऑप्शन ले लिया है और इस तरीके से हम अपना एक लेवल ड्रॉप कर सकते हैं। ... एग्जैक्ट लाइन नहीं हो सकता है 81,000 या 80,000 के आसपास प्राइस सपोर्ट ले। और अगर प्राइस बढ़ती है तो हो सकता है कि यहां पर ये जो हमारा 84,000 से 85,000 का लेवल है यहां पर हो सकता है प्राइस वापस से रेजिस्टेंस ले और उसके बाद गिर जाए। ... वो एक स्ट्रांग रेजिस्टेंस लेवल है। ... हो सकता है प्राइस ने यहां पर इसको ब्रेक कर दिया उसके बाद प्राइस थोड़ा नीचे आए यहां पर कंसोलिडेट करे और उसके बाद ब्रेकआउट दे। ... तो अगर प्राइस नीचे गिरेगी तो उसके बाद बहुत ज्यादा चांसेस हैं कि यह जो हमारा लेवल है 79,000 से 81,000 का प्राइस यहां पर सपोर्ट ले सकती है। ... रात को भी आप इसमें ट्रेड कर सकते हैं तो अपना डेल्टा एक्सचेंज में अकाउंट जरूर खुलवा लीजिएगा।
+
+===== VIDEO 3 of 39 =====
+video: https://www.youtube.com/watch?v=2MVSsVi1_e4
+title: The Case for Going Beyond Plain Index Funds
+channel: Ben Felix
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Market cap weighted index funds hold stocks in proportion to their total market capitalization, resulting in large allocations to large-cap stocks and an even split between value and growth stocks.
+- Factor investing focuses on independent risk factors beyond market beta, specifically company size (SMB) and relative price/value (HML), which historically deliver meaningful risk premiums.
+- Fama-French three-factor model incorporates market risk, size risk, and value risk, explaining approximately 90% of the difference in returns between diversified portfolios.
+- Size premium (SMB - Small Minus Big) is measured by small-cap stock returns minus large-cap stock returns, while value premium (HML - High Minus Low) is measured by high book-to-market stock returns minus low book-to-market stock returns.
+- Small-cap growth stocks with weak profitability can drag down overall small-cap performance, implying that screening out weak small-caps improves results.
+- Historical US data from July 1926 to December 2018 showed positive rolling 10-year risk premiums for market risk 85% of the time, size premium 72% of the time, and value premium 84% of the time.
+- To gain exposure to small-cap and value risk factors beyond market cap weights, investors can allocate capital to additional small-cap and value ETFs on top of standard market cap weighted ETFs.
+- A practical factor-tilted US equity model portfolio can be constructed using a one-third split across broad market (XUU or ITOT), small-cap value (IJS), and value ETFs (IUSV).
+## Niyam
+- [new/yes] US Equity Factor-Tilted Portfolio Allocation Setup: Split the US equity portion equally into one-third broad market ETF (XUU or ITOT), one-third small-cap value ETF (IJS), and one-third value ETF (IUSV). | entry: Allocate capital in equal thirds across XUU/ITOT, IJS, and IUSV | exit: Number nahi diya | stop: Number nahi diya
+
+===== VIDEO 4 of 39 =====
+video: https://www.youtube.com/watch?v=3_KfPl6KGLA
+title: Mark Minervini Powerplay strategy that can triple your money in one year with a detailed buy setup
+channel: Dark Bull Capital
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Mark Minervini Powerplay strategy requires a strong prior uptrend followed by tight consolidation forming a flag-like channel or volatility contraction.
+- The pattern shows price digesting supply with profit-taking, followed by higher lows creating a rising support line.
+- Volume must dry up as it reaches the end of the volatility contraction pattern, indicating a lack of supply.
+- Entry is triggered by a breakout through resistance at the pivot point with a considerable volume increase.
+- Breakouts occurring without a significant increase in volume should be ignored.
+- Stop-loss level is placed just below the pivot underneath the wick of the previous candle.
+## Niyam
+- [new/yes] Mark Minervini Powerplay setup: Enter on a breakout above resistance pivot following a strong prior uptrend and volatility contraction with drying volume, with stop-loss placed just below the pivot under the previous candle's wick. | entry: Breakout above resistance at the pivot point with considerable volume increase | exit: Number nahi diya | stop: Just below the pivot underneath the wick of the previous candle
+
+===== VIDEO 5 of 39 =====
+video: https://www.youtube.com/watch?v=69xWC8nlh3g
+title: 5 Things I Learned from Mark Minervini Books | Mark Minervini Trading
+channel: Linus Lim
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Mark Minervini Trend Template Criteria 1: Stock price must be above both the 150-day moving average and the 200-day moving average.
+- Mark Minervini Trend Template Criteria 2: The 150-day moving average must be above the 200-day moving average.
+- Mark Minervini Trend Template Criteria 3: The 200-day moving average must be trending up for at least one month (preferably 4-5 months or longer).
+- Mark Minervini Trend Template Criteria 4: The 50-day moving average must be above both the 150-day moving average and the 200-day moving average.
+- Mark Minervini Trend Template Criteria 5: Current stock price must be at least 25% above its 52-week low.
+- Mark Minervini Trend Template Criteria 6: Current stock price must be within at least 25% of its 52-week high (closer to the high is better).
+- Mark Minervini Trend Template Criteria 7: Relative strength of the stock must be high (preferably in an uptrend for at least six weeks, outperforming the S&P 500 benchmark).
+- Losing streak management 1: Tighten up stop losses (e.g., from 2% down to 1%).
+- Losing streak management 2: Settle for smaller profit targets (e.g., from 10% down to 7% or 5%).
+- Losing streak management 3: Get off leverage immediately if trading with leverage.
+- Losing streak management 4: Reduce position size and market exposure.
+- Scale-up recovery condition: Scale back exposure to normal levels only when win rate and risk-to-reward ratio improve.
+- Position scaling rule without increasing risk: Buy 1000 shares at $16.50 with stop loss at $15.50 (risk = $1000). When price moves to $17.50, buy another 1000 shares (total 2000 shares) and move the stop loss for all 2000 shares up to $16.50, maintaining the total capital risk at $1000 using accumulated paper profits.
+- Growth vs Cheap principle: Avoid cheap/underperforming stocks as a warning rather than a bargain; be willing to pay a premium for high-potential growth stocks that are already moving up.
+## Niyam
+- [known/yes] Mark Minervini Trend Template: Stock price must be above 150-day and 200-day SMA, 150 SMA > 200 SMA, 200 SMA rising for >= 1 month, 50 SMA > 150 and 200 SMA, price >= 25% above 52w low, price within 25% of 52w high, and high relative strength. | entry: Buy long when all 7 trend template conditions are satisfied and a breakout occurs | exit: Number nahi diya | stop: Number nahi diya
+- [new/partly] Losing streak mitigation: When encountering losing streaks, tighten stop losses, reduce profit targets, eliminate leverage, and reduce position size/exposure until win rate and risk-to-reward improve. | entry: Reduce position size and exposure during losing streaks | exit: Scale back to normal size when win rate and risk-to-reward ratio improve | stop: Tighten existing stop-loss percentage (e.g. reduce by half or specific smaller buffer)
+- [new/yes] Pyramiding / Scaling-in without extra risk: Add equal position size at a higher price (e.g. +$1 move) and trail the stop loss for the entire position to the initial entry price, keeping total monetary risk constant using unrealized profits. | entry: Add secondary tranche of shares when price increases by the risk unit amount | exit: Number nahi diya | stop: Move stop loss for all combined shares to the breakeven/initial entry price level of the first tranche
+- [new/no] Growth vs Cheap stock selection: Avoid cheap, severely underperforming stocks and prioritize buying high-potential growth stocks trading near highs even if valuations appear expensive. | entry: Buy growth stocks showing strong upward momentum near highs | exit: Number nahi diya | stop: Number nahi diya
+
+===== VIDEO 6 of 39 =====
+video: https://www.youtube.com/watch?v=6e3SWagq0Z4
+title: 
+channel: 
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Larry Connors RSI-2 strategy setup for short positions using 200 SMA trend filter, 5 SMA exit, and RSI(2) > 95 overbought condition.
+- Indicator settings: RSI length 2, upper band 95, lower band 5 (or 90/10 for staple assets, 95/5 for volatile assets like crypto/forex).
+- Moving averages: 200 Simple Moving Average (blue) to determine the major trend, and 5 Simple Moving Average (red) for exit.
+- Short Entry Condition: Price is below the 200 SMA, and RSI(2) closes below 95 after having gone above 95 (waiting for RSI to cross back and close below 95).
+- Short Exit Condition: When a candle closes below the 5 SMA.
+- Stop Loss: Set above the previous swing high or above the high of the trigger candle.
+## Niyam
+- [new/yes] Short entry when price is below 200 SMA, RSI(2) goes above 95 and then closes below 95; exit when price closes below 5 SMA | entry: RSI(2) closes below 95 while price < 200 SMA | exit: Candle close below 5 SMA | stop: Above previous swing high or above the high of the trigger candle
+
+===== VIDEO 7 of 39 =====
+video: https://www.youtube.com/watch?v=8JcjmkYrv8k
+title: RSI 2 Strategy: 90% Win Rate, 33 Years Backtested
+channel: Backtested Trading Only
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Larry Connors RSI 2 Strategy backtested on S&P 500 (SPY) daily data from 1993 to November 2026 (33 years).
+- Rule 1: Trade only when price is above its 200-day moving average (uptrend filter).
+- Rule 2: RSI length is 2. When 2-period RSI drops below 10, buy on the next day's open.
+- Rule 3: Exit / sell when price closes above its 5-day moving average (usually takes 3 to 4 days).
+- No stop-loss is used in the original strategy; holding through drawdowns until the price bounces works because the underlying market recovers.
+- Backtest results on S&P 500: 268 trades, 75% win rate, average win 1.2%, average loss -1.4%, max drawdown 15%.
+- Adding any stop-loss (1%, 2%, 5%) degrades performance, lowers profit, and cuts win rate because it exits right before the bounce.
+- Strategy spends only about 10% of the time in the market (approx. 8 trades per year), which causes it to underperform a simple buy-and-hold index strategy over long horizons.
+- Testing 192 variations of parameters showed that no variation outperformed a simple buy-and-hold over both in-sample and out-of-sample periods.
+## Niyam
+- [known/yes] Larry Connors RSI 2 mean-reversion strategy: Buy at open when price > 200 SMA and 2-day RSI < 10, and exit when price closes > 5-day SMA. | entry: Next open when Price > 200 SMA and 2-day RSI < 10 | exit: Close when Price > 5-day SMA | stop: Number nahi diya (No stop-loss used)
+
+===== VIDEO 8 of 39 =====
+video: https://www.youtube.com/watch?v=8uJMQm-5WZ8
+title: Does the Connors RSI 2 Strategy Work in Forex? My Surprising Results
+channel: Trading Heroes
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Larry Connors RSI 2 strategy ko forex ya kisi bhi market par daily timeframe par test karne ke rules aur setup bataye gaye hain.
+- Long Trade Entry Setup: Jab price 200-period Simple Moving Average (SMA) ke upar close ho aur 2-period RSI 5 se kam ho, tab buy order enter karein (number nahi diya / ya 2-period RSI < 5).
+- Long Trade Exit Setup: Jab price 5-period Simple Moving Average (SMA) ke upar close ho, tab long position exit/close karein.
+- Short Trade Entry Setup: Jab price 200-period Simple Moving Average (SMA) ke niche close ho aur 2-period RSI 95 se zyada ho, tab sell/short order enter karein.
+- Short Trade Exit Setup: Jab price 5-period Simple Moving Average (SMA) ke niche close ho, tab short position exit/close karein.
+- Stop-Loss: Is strategy me koi stop-loss ka upyog nahi kiya jata kyuki yeh ek behad short-term mean reversion trade hai jo jaldi close ho jata hai.
+- Position Sizing / Risk Management: Static lot size (jaise 2 standard lots) ka upyog kiya gaya hai kyunki stop-loss na hone ke karan percent-risk calculation sambhav nahi hai.
+- Filter / Multiple Trade Avoidance: Open trades count 0 hona chahiye taaki ek hi currency pair par RSI ke overbought/oversold zone me lamba rehne par baar-baar nayi entries na ho sakein.
+## Niyam
+- [twist/yes] Connors RSI 2 Long Strategy on Daily Chart: Price > 200 SMA and RSI(2) < 5, exit when Price > 5 SMA, no stop loss | entry: Price close > 200 SMA and 2-period RSI < 5 | exit: Price close > 5 SMA | stop: Number nahi diya (No stop-loss used)
+- [twist/yes] Connors RSI 2 Short Strategy on Daily Chart: Price < 200 SMA and RSI(2) > 95, exit when Price < 5 SMA, no stop loss | entry: Price close < 200 SMA and 2-period RSI > 95 | exit: Price close < 5 SMA | stop: Number nahi diya (No stop-loss used)
+
+===== VIDEO 9 of 39 =====
+video: https://www.youtube.com/watch?v=9JgBx6E3fmg
+title: Mark Minervini Trading Strategy Complete Tutorial— Mark Minervini Part #2 Trend Template 333
+channel: Stocks & Stories 2
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Stock price must be trading above both the 150-day and 200-day moving averages.
+- The 200-day moving average must be trending upward for at least one month.
+- Both the 150-day and 200-day moving averages must be sloping upward for at least one month.
+- The 50-day moving average must be positioned above both the 150-day and 200-day moving averages.
+- Stock price must be at least 30% above its 52-week low before the breakout occurs.
+- Stock price must be within a 25% range (ideally even closer, e.g., under 10%) of its 52-week high while forming the base.
+- Stock must exhibit high relative strength (RS) compared to the overall market (e.g., holding up or going up while the benchmark index like S&P 500 is dropping).
+## Niyam
+- [known/yes] Mark Minervini Trend Template: Stock price > 150 SMA and 200 SMA, 200 SMA trending up for 1+ month, 150 SMA trending up, 50 SMA > 150 and 200 SMA, price > 30% above 52w low, price within 25% of 52w high, and high relative strength. | entry: Breakout from VCP base after fulfilling all trend template criteria | exit: Number nahi diya | stop: Number nahi diya
+
+===== VIDEO 10 of 39 =====
+video: https://www.youtube.com/watch?v=AppIK2e1Xnw
+title: Nifty Option Selling Strategy with Smart Adjustments | Works in All Market Scenarios
+channel: Option Seekho Academy
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+तो नमस्कार दोस्तों, इस वीडियो में बात करेंगे एक निफ्टी की ऑप्शन सेलिंग स्ट्रेटजी के बारे में जिसको आपको होल्ड करना है सिर्फ और सिर्फ 48 आवर्स तक। ... यह स्ट्रेटजी बुलिश, बेयरिश और साइडवेज तीनों मार्केट कंडीशन में बहुत ही बेहतरीन तरीके से काम करता है। इस स्ट्रेटजी को आपको लेना है निफ्टी की वीकली एक्सपायरी में एक दिन बिफोर एक्सपायरी जो कि है मंडे को सुबह 10:00 बजे। ... सबसे पहले आपको बाय करना है वन लॉट की पुट ऑप्शन वीकली एक्सपायरी में एट द मनी पे। उसके बाद आपको सेल करना है वन लॉट की पुट ऑप्शन वीकली एक्सपायरी में 50 पॉइंट आउट ऑफ द मनी जाके। ... कोई भी कंफर्टेबल प्रॉफिट में आप इस ट्रेड को बुक कर सकते हो 3 टू 5% लेके। ... आपको बाय करना है वन लॉट पुट ऑप्शन वीकली एक्सपायरी में 200 पॉइंट्स इन द मनी जाके जो कि और फिर आपको सेल करना है तीन लॉट पुट ऑप्शन वीकली एक्सपायरी में 150 पॉइंट्स आउट ऑफ द मनी जाके यह करने के बाद आपको स्टॉप लॉस रखना है 2% का ओवरऑल ट्रेड के ऊपर अगर आप यह एडजस्टमेंट करते हो तो और उसके बाद आपको कुछ भी नहीं करना है। ... मंडे को सुबह 10:00 बजे इस ट्रेड को हम लोग लेंगे फिफ्थ अक्टूबर को निफ्टी है लगभग 22,550 पे। तो, सबसे पहले एट द मनी पे वन लॉट बाइंग करते हैं और 50 पॉइंट्स आउट ऑफ द मनी जाके वन लॉट सेल करते हैं। ... देखिए आप पहले ही 2 घंटे में यहां पे 2.3% का आपको प्रॉफिट मिल रहा है। ... तो इसके बाद देखते हैं मार्केट फिर से रिवर्स किया है और 3:00 बजे तक मार्केट लगभग साइडवेज ही रहा है। ... तो इससे लगभग 150 पॉइंट्स आउट ऑफ द मनी जाके हम लोग इन लॉट [गला साफ़ करने की आवाज़] सेलिंग करेंगे और फिर 200 पॉइंट्स आउट ऑफ द मनी जाके हम वन लॉट बाइंग करेंगे। ... तो इसके बाद आपका जो ब्रेक इवन है वो आप देख सकते हो 22428 है और निफ्टी अभी चल रहा है 22693 में जो कि काफी वाइड रेंज आपको मिल जाता है और अगर मार्केट रिवर्स भी होता है तब भी यहां पे प्रॉफिटेबल रेंज में आप आ जाओगे तो यहां पे मैं आगे लेके जाता हूं अभी इसको देखते हैं मार्केट कहां जाता है तो मार्केट यहां पे ऊपर ही जाता है तो यहां पे हमें कोई टेंशन लेने की जरूरत नहीं है और 3:00 बजे तक यहां पे आपको प्रॉफिट ही होने वाला है। ... तो, तो यहां पे एक अच्छा प्रॉफिट लेके आप 3:00 बजे निकल सकते हो। एक और एक्सपायरी देख लेते हैं। तो, इससे पहले वाला जो एक्सपायरी है 28 सितंबर को आ जाते हैं 10:00 बजे। ... तो यहां पे आप चाहो तो 3:00 बजे निकल सकते हो। 1.9% की प्रॉफ़िट लेके। ... 5% के ऊपर प्रॉफिट हो रहा है। ... सुबह 10:00 बजे मार्केट है लगभग 23,400 पे। ... तो यहां पे हमें एडजस्टमेंट करना है तो 23450 से 150 पॉइंट्स आउट ऑफ द मनी जाके तीन लॉट हम यहां पे सेलिंग कर लेते हैं और फिर 200 पॉइंट्स आउट ऑफ द मनी जाके वन लॉट बाइंग कर लेते हैं। ... 3:00 बजे तक रुकते हैं। ... तो यहां पर आप देख सकते हो कि 3:30 बजे के आसपास मार्केट जो है आपके प्रॉफिटेबल रेंज में आके बंद हुआ है। ... अगर आपको इससे भी बढ़िया प्रीमियम स्ट्रेटजी जानना है जो कि वर्किंग पे और फुल टाइम ट्रेडर्स दोनों के लिए बहुत ही बढ़िया है।
+
+===== VIDEO 11 of 39 =====
+video: https://www.youtube.com/watch?v=EybXQmxIq6U
+title: The Problem with High Stock Valuations
+channel: Ben Felix
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- US stock market valuations measured by CAPE ratio are currently hovering near levels that preceded historical crashes like 1929 and 1999, implying lower expected future real returns (around 3% for the S&P 500 based on the Shiller earnings yield).
+- Market expensiveness in the US is primarily driven by a small handful of largest stocks (Magnificent Seven: Apple, Microsoft, Alphabet, Amazon, Nvidia, Tesla, Meta) and growth stocks, whereas value stocks and smaller/cheaper stocks do not look overly expensive relative to history.
+- Historically, during periods following high growth-stock valuations (such as the 10-year period ending Feb 2010, or the post-December 1968 period, or Japan post-1990), value stocks significantly outperformed growth stocks and broad market indices while preserving purchasing power against inflation.
+- International developed and emerging market stocks currently have much more attractive valuations and correspondingly higher expected returns compared to dominant US large-cap growth stocks.
+- Attempting to time exposure to certain types of stocks based on valuation ratios rarely generates reliably positive excess returns and is highly sensitive to time periods and strategy design; staying invested in a broadly diversified portfolio is more effective.
+## Niyam
+- [new/partly] Tilting equity allocation away from US large-cap growth stocks toward US value stocks or globally diversified international/emerging markets when US CAPE/valuation metrics are extremely high | entry: Allocate capital to value stocks or international/emerging market equities when domestic large-cap growth valuations reach historical highs | exit: Hold as part of a strategic long-term diversified asset allocation | stop: Number nahi diya
+
+===== VIDEO 12 of 39 =====
+video: https://www.youtube.com/watch?v=IzJDl18rnqw
+title: Connors RSI(2) on SPY Backtest: Profit Factor 3.3, 81% Wins, but Buy and Hold Earned 3x More
+channel: MetaDuro
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Larry Connors RSI(2) rule backtested on SPY from 1993 through November 2026.
+- Entry Condition: SPY must close above its 200-day simple moving average AND 2-day RSI must close below 10. Buy at that close.
+- Exit Condition: Sell when the 2-day RSI closes above 70.
+- Backtest Performance Metrics: 250 trades total, 202 won, 48 lost (81% win rate), profit factor 3.26, average winner +1.37%, average loser -1.76%.
+- Without the 200-day average trend filter, trades increase to 383, profit factor drops to 2.27, worst drawdown on closed trades increases from 8.4% to 23.4%, and worst single trade worsens to -11.3% in March 2020.
+- The 200-day filtered rule takes zero trades during the 2008 financial crisis (compared to 12 trades for unfiltered).
+- Capital utilization: The filtered strategy is invested only about 14% of the time.
+- Drawdown comparison: Filtered strategy max drawdown on closed trades is 14.8% and maximum time underwater is 2.9 years, compared to Buy and Hold's 56% drawdown and 7.2 years underwater.
+- Transaction cost impact: Subtracting 0.1% round-trip cost per trade drops profit factor to 2.86 and total return to 407%; at 0.2%, profit factor drops to 2.49 and total return to 296%.
+## Niyam
+- [twist/yes] Connors RSI(2) Long Strategy with 200 DMA Filter on SPY: Buy at close when Price > 200 DMA and 2-day RSI < 10; Exit when 2-day RSI > 70 | entry: Buy at close when Price > 200-day moving average and 2-day RSI < 10 | exit: Sell at close when 2-day RSI > 70 | stop: Number nahi diya
+
+===== VIDEO 13 of 39 =====
+video: https://www.youtube.com/watch?v=JZXDocEovZ8
+title: Connors RSI Forex Reversal Strategy [Backtested 10 Years]
+channel: Trading Tact
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Connors RSI is composed of three components: (1) 3-period RSI of prices, (2) 2-period RSI of the consecutive closing streak (higher/lower closes), and (3) Percent Rank of the 100-period price change magnitude, averaged together.
+- Default parameters for Connors RSI: 3-period price RSI, 2-period streak RSI, and 100-period price change lookback.
+- Connors RSI overbought level is 90 and oversold level is 10.
+- Long Entry Setup: Connors RSI falls below 10 for at least 2 consecutive bars, AND current close is below the lowest low of the last 50 periods (50-period Donchian channel breakout using a shift of 2).
+- Long Entry Execution: Place a limit order at the previous low, valid for 3 bars.
+- Trade Management / Exit: Fixed 60-pip profit target and 60-pip stop loss.
+- Asset & Timeframe tested: USDCAD on 15-minute timeframe over 10 years.
+## Niyam
+- [new/yes] Connors RSI 3-component formula calculation: average of 3-period price RSI, 2-period streak RSI, and 100-period price change percent rank | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+- [new/yes] Connors RSI long entry: Connors RSI < 10 for at least 2 consecutive bars and current close < lowest low over last 50 periods (50-period Donchian breakout with shift 2) | entry: Limit order at the previous low, valid for 3 bars | exit: 60-pip profit target | stop: 60-pip stop loss
+
+===== VIDEO 14 of 39 =====
+video: https://www.youtube.com/watch?v=JjPB5qJWg-c
+title: How Exactly Mark Minervini Won the US Investing Championship Twice
+channel: Margin Called
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Mark Minervini Trend Template: Price must be above 150-day and 200-day moving averages, 150-day above 200-day, 200-day rising for at least a month, 50-day above 150 and 200, price above 50-day.
+- Trend Template distance filters: Stock price must be at least 30% above its 52-week low and within 25% of its 52-week high, along with outperforming relative strength ranking.
+- Volatility Contraction Pattern (VCP): Look for bases where pullbacks get smaller left to right (e.g., 25%, then 12%, then 6%) with trading volume drying up on dips.
+- VCP Entry / Pivot Setup: Buy at the exact price of the top of the final tight contraction (the last ceiling before breakout), ideally with volume picking up.
+- Stop-Loss Placement in VCP: Place the stop-loss just below the last tight contraction area, maintaining a hard maximum loss limit around 5% to 10% per trade.
+## Niyam
+- [known/yes] Minervini Trend Template: Buy stocks only when price > 50 SMA > 150 SMA > 200 SMA, 200 SMA rising for >= 1 month, price >= 30% above 52w low and <= 25% of 52w high. | entry: When all trend template conditions are met and VCP triggers | exit: Trailing stop or trend breakdown | stop: Below final contraction base
+- [known/yes] Volatility Contraction Pattern (VCP) Entry: Enter long when price breaks above the pivot point (top of the final tightest contraction) with expanding volume, after 2 to 4 progressively smaller pullbacks. | entry: At the top of the final tight contraction (pivot) with volume surge | exit: Strategy specific or trailing stop | stop: Just below the low of the last tight contraction area (max 5-10% loss)
+
+===== VIDEO 15 of 39 =====
+video: https://www.youtube.com/watch?v=MMwxlTZuxmg
+title: Larry Connors Published This in 2008. It Still Prints Money.
+channel: Ali Casey | StatOasis
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Larry Connors ki 2008 me publish ki gayi 2-period RSI mean-reversion strategy ko S&P 500 ETF (SPY) aur ES Futures par 3,470 se zyada combinations me backtest kiya gaya.
+- Original rules ke mutabiq S&P 500 index apne 200-day simple moving average (SMA) ke upar hona chahiye, aur 2-period RSI ke 5 se niche girne par close par long entry leni chahiye.
+- Exit tab hota hai jab price ya close 5-day SMA ke upar cross kar jaye (original rule) ya phir testing me 20-bar exit, 14 ATR stop loss, aur 6 ATR profit target ko safety net ke roop me use kiya gaya.
+- Backtest me 2 se 8 tak ke RSI lookbacks, alag-alag entry/exit thresholds, aur trending ya falling volatility filters ko test kiya gaya jisse yeh pata chala ki edge time ke sath decay nahi hua balki aur strong hua hai.
+- Logical roop se yeh strategy isliye kaam karti hai kyunki S&P 500 ka long-term upward bias hai aur log short-term giravat (fear) par panic sell karte hain jisse market me bounce aane ka structural edge milta hai.
+## Niyam
+- [known/yes] Price 200 SMA ke upar ho, 2-period RSI < 5 ho toh close par long buy karein, aur jab close 5-day SMA ke upar cross kare tab exit karein | entry: S&P 500 index > 200-day SMA aur 2-period RSI < 5 hone par bar ke close par buy | exit: Close crosses above 5-day simple moving average (SMA) | stop: 14 ATR stop-loss (safety net ke roop me)
+
+===== VIDEO 16 of 39 =====
+video: https://www.youtube.com/watch?v=QI4uK7YH_Sg
+title: The Single Trading Pattern That Made Mark Minervini $72 Million
+channel: Dollar Wisdom
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Mark Minervini ka mukhya setup Volatility Contraction Pattern (VCP) hai, jisme stock pehle ek mazboot 250% tak ki tezi (prior uptrend) dikhata hai.
+- Tezi ke baad stock consolidate hota hai aur price ki giravat (pullbacks) dheere-dheere choti hoti jaati hai - pehla pullback 25-30% ya ~17%, doosra ~15%, teesra ~10%, aur chautha sirf 4-5% ka hota hai.
+- Har naye contraction ke dauran volume dheere-dheere sookhne (dry up) lagta hai, jo yeh dikhata hai ki sellers ki aapoorti (supply) khatam ho rahi hai.
+- Entry tab leni hai jab stock tightening range ke peaks ko jodkar banayi gayi resistance line (pivot point) ko bade volume ke surge ke sath upar ki taraf breakout de.
+- Stop-loss ko sabse haal hi ke contraction (last pullback) ke theek niche rakha ja sakta hai taki risk tightly manage ho sake.
+## Niyam
+- [known/yes] Mark Minervini VCP Setup: Strong prior uptrend ke baad consolidation me aate huye stock me jab pullbacks ki lambai ghatti jaye (jaise pehla 25-30%, fir 15%, fir 10%, fir 4-5%) aur volume dry up ho, toh resistance line ke upar volume surge ke sath breakout par entry karein. | entry: Resistance line (pivot point) ke upar breakout hone par | exit: Number nahi diya | stop: Sabse haal hi ke contraction (last pullback) ke theek niche
+
+===== VIDEO 17 of 39 =====
+video: https://www.youtube.com/watch?v=Vck-3Fu9ARc
+title: Brokerage Report Today | Expert Insights | Stock Market News | Market Outlook | CNBC Awaaz
+channel: CNBC Awaaz.
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+## Niyam
+
+===== VIDEO 18 of 39 =====
+video: https://www.rbi.org.in/scripts/BS_SpeechesView.aspx?id=1592
+title: Government Securities Market: Deepening Liquidity, Broadening Participation and Strengthening Resilience – the Expanding Role of Primary Dealers - Add
+channel: RBI speeches (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The transcript does not contain any trading/investing rules or specific market setups.
+## Point-by-point
+- The transcript discusses the role of Primary Dealers in the Government Securities market, regulatory framework, and market dynamics. It does not provide any specific trading/investing rules or setups.
+- Key points include the performance of PDs in primary and secondary markets, their contribution to the borrowing programme, and the challenges faced in terms of liquidity distribution.
+## Niyam
+
+===== VIDEO 19 of 39 =====
+video: https://forum.valuepickr.com/t/shera-energy-ltd-an-integrated-non-ferrous-metals-platform/225873
+title: Shera Energy Ltd - An integrated non-ferrous metals platform
+channel: ValuePickr forum (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Shera Energy Ltd (NSE Emerge: SHERA) operates in the non-ferrous metals sector, focusing on copper, aluminium, brass, and nickel-related products catering to power transmission, transformers, and infrastructure.
+- Fundamental metrics as of Oct 2026: Promoter holding is 62.35% with 0% pledge; FY2025-26 revenue growth approx 28.4% YoY; P/E ratio approx 14x based on FY26 EPS of ₹12.03 at price of ₹168.60.
+- Key structural catalysts and product expansions include: Entry into CTC (Continuously Transposed Conductor) for EHV/765kV transformers, copper cathode manufacturing facility in Zambia for backward integration and margin expansion, and nickel-iron alloy capacity expansion.
+- Vendor approvals include Power Grid Corporation of India, GSECL, and Hitachi Energy, alongside upcoming BIS approval to remove regulatory barriers.
+- Key risk factors and monitoring metrics: High consolidated debt-to-equity ratio (approx 1.35), substantial working capital requirements for raw materials/inventory, disputed GST interest liability of ₹8.91 lakh, and potential inventory losses due to sharp corrections in copper prices.
+- Corporate milestones: Received principal approval from BSE on Dec 2, 2026, for migration from SME EMERGE to Main Board, with subsidiary consolidation under one roof in progress (taking approx 10-11 months).
+## Niyam
+- [new/no] Copper value chain integration aur import dependence tailwind par non-ferrous metal processing companies (jaise Shera Energy) ko long-term investing ke liye track karein jab company upstream integration (jaise copper cathode plant) aur specialized high-value products (CTC conductors, nickel-iron alloys) me expand kar rahi ho. | entry: Fundamental evaluation par jab valuation reasonable ho (jaise P/E around 14x) | exit: Jab debt-to-equity ratio uncontrolled badhe ya free cash flow generation revenue growth ke sath match na kare | stop: Number nahi diya
+- [new/no] SME EMERGE se Main Board par migration ke liye principal approval (jaise BSE/NSE se) milne aur subsidiaries ko ek chhat ke neeche merge karne ki announcement par stock ko long-term ya HNI/MF visibility trigger ke roop me consider karein. | entry: Exchange principal approval announcement ke baad | exit: Main board listing complete hone aur institutional participation badhne ke baad target valuation par | stop: Number nahi diya
+
+===== VIDEO 20 of 39 =====
+video: https://quantpedia.com/custom-strategy-grading-with-quantpedia-api/
+title: Custom Strategy Grading with Quantpedia API
+channel: Quantpedia (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The transcript does not contain any specific trading/investing rules or setups.
+## Point-by-point
+- The discussion focuses on evaluating trading strategies using the Quantpedia API, which involves metrics like adjusted Sharpe ratio and average correlation. No specific trading rules or setups are mentioned.
+## Niyam
+
+===== VIDEO 21 of 39 =====
+video: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64027
+title: State Government Securities - Full Auction Result
+channel: RBI press releases (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** Yeh video ya article sirf RBI ke State Government Securities (SGS) auction ke official results aur partial/rejected amounts ki jankari deta hai, jisme koi trading niyam, technical setup, ya programmatic strategy nahi hai.
+## Point-by-point
+- RBI State Government Securities (SGS) auction results dated November 23, 2026.
+- Various state bonds re-issued including Assam, Bihar, Chhattisgarh, Gujarat, Haryana, Jharkhand, Manipur, Nagaland, Sikkim, Tamil Nadu, Uttar Pradesh, and Uttarakhand.
+- Specific partial acceptances and rejections noted for Bihar, Chhattisgarh, Jharkhand, and Uttarakhand.
+## Niyam
+
+===== VIDEO 22 of 39 =====
+video: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64148
+title: Result of Yield/Price Based Auction of State Government Securities
+channel: RBI press releases (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** Ye RBI ka press release hai jo State Government Securities (SGS) ki auction ke results (yield, re-issue, accepted/rejected amounts) batata hai, isme koi trading ya investment strategy, rule, setup, ya technical indicator nahi hai.
+## Point-by-point
+- RBI press release detailing the yield and price-based auction results of various State Government Securities (SGS) across states like Assam, Bihar, Chhattisgarh, Haryana, Kerala, Odisha, Tamil Nadu, Uttar Pradesh, and Uttarakhand.
+- Mentions specific re-issued bonds with coupon rates and maturity years (e.g., 8.10% Assam SGS 2037, 7.76% Bihar SGS 2051, etc.).
+- Contains administrative auction data regarding partial amounts accepted (e.g., Bihar accepting ₹1880.582 crore, Uttarakhand accepting ₹126.089 crore) and rejections (Chhattisgarh not accepting any amount).
+## Niyam
+
+===== VIDEO 23 of 39 =====
+video: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64024
+title: Result of Yield/Price Based Auction of State Government Securities
+channel: RBI press releases (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** Yeh video ya press release RBI ke State Government Securities (SGS / State Development Loans) ke auction results ki list hai, jismein koi trading setup, technical indicator, entry/exit niyam, ya testable algorithmic strategy nahi di gayi hai.
+## Point-by-point
+- RBI press release detailing the re-issue auction results of various State Government Securities (SGS) across states like Assam, Bihar, Chhattisgarh, Gujarat, Haryana, Jharkhand, Manipur, Nagaland, Sikkim, Tamil Nadu, Uttar Pradesh, and Uttarakhand.
+- Mentions specific coupon rates and maturity years such as 7.66% Assam SGS 2036, 8.18% Bihar SGS 2035, etc.
+- Notes specific partial acceptances and rejections of bids by state issuers during auctions, which are fundamental debt issuance data points rather than trading rules.
+## Niyam
+
+===== VIDEO 24 of 39 =====
+video: https://quantpedia.com/earnings-calendar-seasonality-in-spy-which-month-of-the-quarter-to-own/
+title: Earnings-Calendar Seasonality in SPY: Which Month of the Quarter to Own
+channel: Quantpedia (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Quantpedia research paper analyzing quarterly earnings seasonality in SPY total returns from February 1993 to October 2026 (405 months).
+- Each calendar quarter is split into three months: M1 (Jan, Apr, Jul, Oct - 44.7% earnings reports), M2 (Feb, May, Aug, Nov - 47.7% earnings reports), and M3 (Mar, Jun, Sep, Dec - 7.6% earnings reports).
+- SPY average monthly returns by quarter month: M1 averages +1.45% (t=3.8), M2 averages +0.92% (t=2.6), M3 averages +0.47% (t=1.3).
+- Rule A1 (M1 Filter): Holding SPY in M1 only if M1 of the previous quarter was positive achieves Sharpe 0.58, Calmar 0.36, and Max Drawdown of -9.81%.
+- Rule C4 (M2 Filter): Holding SPY in M2 only if M1 of the current quarter was positive achieves 2.59% CAGR, Sharpe 0.46, and Max Drawdown of -13.50%. The inverse rule D4 (holding M2 after negative M1) performed worst (-32.43% Max DD).
+- Composite Strategy #1 (Conservative): Hold M1 if previous M1 > 0, hold M2 if current M1 > 0, never hold M3; uninvested capital in 1-month T-Bills. Achieves 7.60% CAGR, Max DD of -11.42% (vs -50.78% for Buy & Hold), Sharpe 0.62, Calmar 0.67.
+- Composite Strategy #4 (Aggressive + Dec): Hold M1 unconditionally, hold M2 if current M1 > 0, hold Dec if Nov > 0; cash in T-Bills. Captures 9.80% CAGR (91% of SPY Buy & Hold return) with 75% of SPY volatility and Max DD of -26.92% (vs -50.78%).
+## Niyam
+- [new/yes] Buy SPY at month-end close before M1 of a calendar quarter (Jan, Apr, Jul, Oct) and hold for 1 month only if the first month of the previous quarter (M1 of Q-1) had a positive total return. | entry: Month-end close before M1 (Dec 31, Mar 31, Jun 30, Sep 30) | exit: Month-end close of M1 (Jan 31, Apr 30, Jul 31, Oct 31) | stop: number nahi diya
+- [new/yes] Hold SPY during the second month of a calendar quarter M2 (Feb, May, Aug, Nov) only if the first month of the current quarter M1 had a positive return. | entry: Month-end close of M1 (Jan 31, Apr 30, Jul 31, Oct 31) | exit: Month-end close of M2 (Feb 28/29, May 31, Aug 31, Nov 30) | stop: number nahi diya
+- [new/yes] Hold SPY in December (M3 of Q4) only if the total return of November (M2 of Q4) was positive. | entry: November month-end close (Nov 30) | exit: December month-end close (Dec 31) | stop: number nahi diya
+- [new/yes] Earnings Seasonality Conservative Composite Model (Composite #1 / #3): Hold SPY in M1 if previous M1 > 0; hold M2 if current M1 > 0; hold Dec if Nov > 0; deploy 100% idle capital into 1-month Treasury Bills during all uninvested months. | entry: Month-end close when rule signals positive for M1, M2, or Dec | exit: Month-end close when rule signal fails; switch 100% into 1-month T-Bills (BIL) | stop: number nahi diya
+- [new/yes] Earnings Seasonality Aggressive Composite Model (Composite #2 / #4): Hold SPY in every M1 unconditionally; hold M2 only if current M1 > 0; hold Dec only if Nov > 0; keep uninvested capital in 1-month T-Bills. | entry: Month-end close before M1 (unconditional), or after M1 if M1 > 0, or after Nov if Nov > 0 | exit: Month-end close when conditions fail; switch capital into 1-month T-Bills | stop: number nahi diya
+- [new/no] Earnings reports cluster in M1 (44.7%) and M2 (47.7%), with M2 re-reporting same fiscal quarter data causing correlation neglect and momentum continuation from M1 to M2, whereas M3 (7.6% news) suffers from news scarcity and underperforms. | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+
+===== VIDEO 25 of 39 =====
+video: https://forum.valuepickr.com/t/etf-investing-india/225979
+title: ETF Investing || India
+channel: ValuePickr forum (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The transcript does not contain specific trading/investing rules or strategies.
+## Point-by-point
+- The speaker discusses his shift to ETFs and the reasons behind it, but does not provide any specific trading/investing rules or strategies.
+## Niyam
+
+===== VIDEO 26 of 39 =====
+video: https://www.youtube.com/watch?v=dGpaqp2Vruk
+title: 10-Month SMA Timing Model | Backtest Video | S&P 500 (SPY)
+channel: Backtested Strategies
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- 10-Month Simple Moving Average (SMA) timing model ko S&P 500 ETF (SPY) par 1994 se 2025 (31 saal) ke data par backtest kiya gaya.
+- Har calendar month ke aakhri trading day par SPY ke monthly closes (current month-end close ko shamil karke) se 10-month SMA calculate kiya jata hai.
+- Agar current month-end close 10-month SMA ke upar hai to 100% equity se SPY buy/hold kiya jata hai (Market On Close order). Agar close 10-month SMA ke niche hai to exit hokar 100% cash me shift ho jate hain (0% yield modelled). Agar close exactly equal ho to prior position maintain rehti hai.
+- Trade execution cost 1 basis point per side (1 bps buy + 1 bps sell) assume ki gayi hai.
+- Backtest results (1994-2025): Time in market 78%, trade frequency 0.6 trades/year (~har 1.6 saal me ek trade), win rate 65%. Volatility 12.8% (vs Buy & Hold 18.8%), Max Drawdown -25.5% (vs B&H -55.2%), Sharpe ratio 0.8 (vs B&H 0.6), Calmar ratio 0.4 (vs B&H 0.2), CAGR 9.7% (vs B&H 10.7%).
+- Crash protection proof points: Dotcom crash me timing model sirf -11.5% gira (vs B&H -47.5%), Global Financial Crisis me sirf -6.1% gira (vs B&H -55.2%), COVID crash me -12.4% gira (vs B&H -33.7%). 2001 aur 2008 me strategy poore saal 100% cash me rahi.
+- Model ki sabse badi kamzori/failure mode whipsaw market hai: 2022-2023 ke sideways/choppy period me model ka apna max drawdown (-25.5%) aaya jabki B&H sirf -18.0% gira tha, kyunki monthly signal galat time par flip hokar late entry/exit karta raha.
+- Video me tuned version ka zikr kiya gaya (CAGR 10.3%, Max Drawdown -20.8%, 0.5 trades/yr), par tuned SMA lookback length ka number video me nahi bataya gaya (website par email download ke peeche rakha gaya hai).
+## Niyam
+- [twist/yes] Har mahine ke aakhri trading day ke close par SPY ka 10-month SMA calculate karein; agar month-end close > 10-month SMA ho to 100% capital se SPY hold/buy karein, aur agar close < 10-month SMA ho to 100% cash me exit ho jayein. | entry: Month-end close bar par Market-on-Close (MOC) buy jab Close > 10-month SMA | exit: Month-end close bar par Market-on-Close (MOC) exit to cash jab Close < 10-month SMA | stop: SMA crossover rule hi trailing stop ka kaam karta hai (no hard price stop)
+- [new/no] 10-month SMA jaise monthly trend-following timing model prolonged bear markets (jaise 2000-02 ya 2008) me drawdowns ko 50%+ se ghata kar single digits me laate hain, par range-bound/whipsaw markets (jaise 2022-23) me Buy & Hold se zyada drawdown (-25.5% vs -18%) dete hain. | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+
+===== VIDEO 27 of 39 =====
+video: https://www.youtube.com/watch?v=dZoVO3ZlVxE
+title: Meb Faber Ivy Portfolio Review and ETFs To Use
+channel: Optimized Portfolio
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Ivy Portfolio allocation breakdown: 20% total US stock market (VTI), 20% international stock market (VXUS), 20% intermediate bonds (VGIT), 20% commodities (PDBC), and 20% REITs (VNQ).
+- Critique of the Ivy Portfolio: High allocations to commodities and REITs can introduce idiosyncratic risks and poor historical performance relative to simple equity benchmarks like the S&P 500.
+- Suggested structural improvement: Intermediate bonds at 20% offer limited protection; long-term bonds can serve as better diversifiers when combined with high equity and REIT exposure.
+- Alternative multi-asset allocation strategies mentioned for risk mitigation and diversification: All-Weather Portfolio, Golden Butterfly Portfolio, and Permanent Portfolio.
+## Niyam
+- [known/yes] Ivy Portfolio asset allocation: 20% VTI, 20% VXUS, 20% VGIT, 20% PDBC, and 20% VNQ with periodic rebalancing. | entry: Allocate 20% capital to each of the five specified ETFs (VTI, VXUS, VGIT, PDBC, VNQ) | exit: Rebalance periodically back to target 20% weights | stop: Number nahi diya
+
+===== VIDEO 28 of 39 =====
+video: https://www.youtube.com/watch?v=eXgGdkur8dE
+title: Gold & Silver: The Only Swing Strategy You Need - 8yrs Back Test
+channel: Quantinuous
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Dual Supertrend swing trading strategy tested on Gold and Silver from 2018 onwards.
+- Weekly Supertrend (settings 10, 3) provides the macro direction filter.
+- Daily Supertrend (settings 10, 3) provides the entry trigger.
+- For Long entry: Weekly Supertrend must be green, wait for daily Supertrend to flip from red to green, and enter on a break above the high of the flip candle.
+- Stop loss for long trades is placed at the daily Supertrend level and trails upward as price rises.
+- Exit long trades when the daily Supertrend flips red.
+- For Short entry (mirror image): Weekly Supertrend must be red, wait for daily Supertrend to flip from red to green (transcript galat ho sakti hai, context ke mutabiq red flip), and enter on a break below the low of the flip candle.
+- Position sizing and risk management: Keep position sizes small for silver due to high volatility, or hedge using options, and use high liquidity ETFs if trading ETFs instead of futures.
+## Niyam
+- [new/yes] Dual Supertrend swing strategy for Gold and Silver: Weekly Supertrend green, daily Supertrend flips red to green, enter on break above flip candle high, trail stop at daily Supertrend | entry: Buy stop order placed above the high of the daily Supertrend green flip candle, provided the weekly Supertrend is green | exit: Exit when the daily Supertrend flips red | stop: At the daily Supertrend indicator level, trailing upward as price rises
+
+===== VIDEO 29 of 39 =====
+video: https://www.youtube.com/watch?v=gUeeddny_Dc
+title: Improving Larry Connors 2-Period RSI Strategy Without Coding!
+channel: Algorithmic Trading With Jeff Swanson
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Larry Connors 2-period RSI baseline strategy: Go long when close > 200 SMA AND 2-period RSI < 20; exit when 2-period RSI > 70. No stop-loss.
+- First optimization step: Strip out the 200 SMA regime filter and data-mine a replacement filter using Build Alpha.
+- New entry filter found via data mining: Value close indicator where 3 bars ago close < 4 bars ago close (looking for short-term weakness), combined with 2-period RSI < 20.
+- Second optimization step: Data-mine a new exit signal, keeping the new entry filter fixed. Exit rule found: 50 SMA < 200 SMA.
+- Behavior of 50 SMA < 200 SMA exit: In a bear market (50 SMA below 200 SMA), trades exit very quickly (often 1 bar). In a bull market, trades can be held for many days or weeks, letting profits run.
+- Third optimization step: Combine entry filter search, exit filter search, and ATR stop-loss search simultaneously.
+- Final optimized strategy rules: Enter long on Monday, Tuesday, or Wednesday ONLY IF 2-period RSI < 20; Exit when daily close < 200 EMA; Stop-loss set at 2x ATR.
+## Niyam
+- [known/yes] Larry Connors Baseline: Long when Close > 200 SMA and 2-period RSI < 20, Exit when 2-period RSI > 70 | entry: Close > 200 SMA AND 2-period RSI < 20 | exit: 2-period RSI > 70 | stop: Number nahi diya
+- [new/yes] Data-mined Entry Filter: 3 bars ago close < 4 bars ago close AND 2-period RSI < 20 | entry: 3 bars ago close < 4 bars ago close AND 2-period RSI < 20 | exit: 2-period RSI > 70 | stop: Number nahi diya
+- [new/yes] Dynamic Exit Filter: Exit when 50 SMA < 200 SMA | entry: Number nahi diya | exit: 50 SMA < 200 SMA | stop: Number nahi diya
+- [new/yes] Fully Optimized Strategy: Enter on Monday, Tuesday, or Wednesday when 2-period RSI < 20; Exit when Close < 200 EMA; Stop-loss at 2 ATR | entry: Day of week is Monday, Tuesday, or Wednesday AND 2-period RSI < 20 | exit: Close < 200 EMA | stop: 2 ATR
+
+===== VIDEO 30 of 39 =====
+video: https://www.youtube.com/watch?v=gvzCDqjccLs
+title: New Improved! 2 Period RSI Trading Strategy
+channel: The Transparent Trader
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- S&P 500 (SPX CFD) daily chart par 2-period RSI aur 200-day Simple/Exponential Moving Average ka upyog karke long-only pullback trading strategy.
+- Entry Condition: Jab closing price 200 SMA ke upar ho (uptrend confirmation) aur 2-period RSI 10 ke niche cross kare, toh agle din ke open par buy karein.
+- Stop-Loss: Trade me 200 points ka fixed stop loss rakhein taaki price ko thoda room mile.
+- Modified Exit Strategy (First Profitable Close with Day Delay): Trade me enter karne ke baad kam se kam 12 trading days tak hold karein. 12 din ke baad, har daily close par check karein ki position profit me hai ya nahi. Agar kisi bhi din close par position profit me hai (chahe 1 point hi kyun na ho), toh exit kar lein; nahi toh hold karein jab tak stop-loss hit na ho ya agli profitable close na mile.
+- Baseline comparison ke liye Larry Connors ki purani exit (jab 2-period RSI 70 ke upar close ho tab exit) ka bhi zikr hai, jisse modified exit (12-day delay + first profitable close) ne net profit, win rate, aur average trade me behtar performance di.
+## Niyam
+- [twist/yes] S&P 500 par 200 SMA ke upar trend filter lagakar aur 2-day RSI < 10 par agle din open mein buy karein, exit 12 din ke baad pehli profitable daily close par karein, stop-loss 200 points. | entry: Next day open when Close > 200 SMA and 2-period RSI < 10 | exit: After minimum 12 days holding, exit at daily close if position is in profit (First Profitable Close) | stop: 200 points fixed stop loss
+
+===== VIDEO 31 of 39 =====
+video: https://www.youtube.com/watch?v=hyoTr2-xYQ4
+title: RSI2 Larry Connors | Holy Grail Indicator!
+channel: Ali Casey | StatOasis
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Larry Connors ki 2010 me publish ki gayi RSI(2) strategy ko SPY ETF par test kiya gaya hai jahan price 200-day moving average ke upar hone par hi long entries li jati hain.
+- RSI(2) me entry tab hoti hai jab 2-period RSI 25 se niche cross kare aur exit tab hoti hai jab RSI 75 ke upar cross kare.
+- Portfolio diversification ke liye ek hi instrument (SPY) par alag-alag lookback periods wali 3 strategies (RSI 2, RSI 4, aur RSI 8) ka use kiya gaya hai jisme capital ko barabar baanta jata hai.
+- RSI 2, RSI 4, aur RSI 8 ke liye alag-alag entry/exit levels rakhe gaye hain (jaise RSI 2 ke liye <25 aur >90, RSI 4 ke liye <42 aur >75, RSI 8 ke liye <45 aur >70) bina kisi curve fitting ya over-optimization ke.
+## Niyam
+- [twist/yes] Multi-Lookback RSI Portfolio Strategy: Capital ko 3 barabar hisso me baant kar SPY par RSI(2), RSI(4), aur RSI(8) ki alag-alag entry/exit thresholds par trade karein jab price 200 DMA ke upar ho. | entry: RSI(2) < 25, RSI(4) < 42, RSI(8) < 45 (alag-alag capital allocation par) | exit: RSI(2) > 90, RSI(4) > 75, RSI(8) > 70 par exit | stop: Number nahi diya
+
+===== VIDEO 32 of 39 =====
+video: https://www.youtube.com/watch?v=jvKNDZ0ucSA
+title: I Backtested RSI Trading Strategy for 6 Years (6,047% Return)
+channel: Quant Tactics
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- RSI ko 30-70 overbought/oversold extreme fade karne ke bajaye ek trend momentum indicator ke roop me istemal kiya gaya hai (50 ke upar bull, 50 ke niche bear).
+- Signal A (Momentum Cross): RSI ke upar 9-period EMA plotted hota hai; jab RSI us EMA ko upar ki taraf cross kare aur wo EMA 50 ke upar ho, to entry milti hai.
+- Signal B (50 Level Retest): Jab RSI 56 ke upar jaakar wapas 44 se 55 ke zone me pullback kare aur RSI ki 9-period EMA 50 ke upar bani rahe, tab entry hoti hai.
+- Common Entry Conditions: Price 200-period EMA ke upar honi chahiye aur volume > 0 hona chahiye.
+- Stop Loss: Entry price se 1.5 times ATR (Average True Range) niche dynamically set hota hai.
+- Exit Rule: Jab 20-period EMA 50-period EMA ko niche ki taraf cross kare, tab position exit ki jati hai.
+- Backtest Timeframes: 1-hour se lekar 12-hour tak test kiya gaya, jisme 4-hour chart par sabse behtareen risk-to-reward aur 6,047% return (18.5% max drawdown ke sath) mila.
+## Niyam
+- [new/yes] 200 EMA ke upar price hone par, 9-period EMA on RSI ke upar RSI ke cross hone par (jab EMA 50 ke upar ho) long entry lein, 1.5x ATR stop loss aur 20/50 EMA cross exit ke sath | entry: RSI crosses above its 9-period EMA when the EMA is > 50 and price > 200 EMA | exit: 20-period EMA crosses below 50-period EMA | stop: 1.5 times ATR below entry price
+- [new/yes] 200 EMA ke upar price hone par, jab RSI 56 ke upar jaane ke baad 44-55 zone me pullback kare aur 9-period RSI EMA 50 ke upar ho, tab long entry lein | entry: RSI pulls back to 44-55 zone after being > 56, while 9-period RSI EMA > 50 and price > 200 EMA | exit: 20-period EMA crosses below 50-period EMA | stop: 1.5 times ATR below entry price
+
+===== VIDEO 33 of 39 =====
+video: https://www.youtube.com/watch?v=nKtzOA1grfs
+title: MARK MINERVINI Trading Strategy EXPLAINED | Volatility Contraction Patterns
+channel: Jack Corsellis
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Minervini price cycle ke 4 stages hain: Stage 1 Neglect phase/consolidation, Stage 2 Advancing/accumulation (jisme VCP, power play, cup & handle dhoondhte hain), Stage 3 Topping/distribution, aur Stage 4 Declining/capitulation.
+- Stage 2 uptrend ki technical shartein: Price 150-day (30-week) aur 200-day (40-week) SMA ke upar ho; 150-day, 200-day ke upar ho; 200-day kam se kam 4-5 mahine se upar ki taraf dhal (slope) raha ho; price general me higher highs aur higher lows bana raha ho.
+- Stage 3 topping phase ki pehchaan: Price badhne ke baad high relative volume ke sath price volatility me bhari izafa, bade aggressive declines, moving averages ka flat ya roll over hona, aur earnings ka unsustainably high hona.
+- Stage 4 decline ki pehchaan: Price 50-day (10-week), 150-day, aur 200-day SMA ke neeche ho; 50-day 150 aur 200 ke neeche ho; 200-day neeche ki taraf dhal raha ho; price lower highs aur lower lows bana raha ho.
+- VCP (Volatility Contraction Pattern) setup: Stock strong uptrend me ho, base me higher lows ban rahe hon, contractions ki gehraai (depth) left se right ghatti jaye (jaise 20% -> 10% -> 5%), aur aakhiri contraction single digit percentage me ho taaki risk control ho sake.
+- VCP me volume filter: Pullback ke dauran volume rallies ke mukable kam hona chahiye, jisse supply ghattne ka pata chale; breakout wale din volume high ho.
+- Cup Completion Cheat (3C) / Low Cheat: Cup ke lower ya middle third me chhota vcp/handle banta hai jahan price 50 SMA ke 8% ke daayre me hota hai aur volume sookh jata hai.
+- Power Play / High Tight Flag setup: Stock 8 hafte se kam samay me 10% ya zyada (100%+) badhe, peak-to-trough giravat 20-25% se kam ho, aur price 21 EMA ya 10 EMA ko respect karte hue tight range me chale.
+- Market Trend Filter (91% Rule): Kisi bhi vcp ya breakout strategy ke liye general market (jaise NASDAQ Composite) ka monthly 10 EMA ke upar hona zaroori hai, kyunki 91% breakout tabhi kaam karte hain jab bada trend up ho.
+- Relative Strength (RS) Filter: Aise stocks chunein jo market me giravat ke dauran bhi 52-week highs bana rahe hon ya market se pehle bottoms banakar upar ja rahe hon (Market se zyada strong RS line).
+- Fundamental Criteria (Code 3): Aise growth stocks dhoondhein jinki Quarterly Earnings per share (EPS), Sales, aur Net Profit Margins tezi se accelerate ho rahe hon.
+- Minervini Trend Template: Share price > 150 SMA & 200 SMA; 150 SMA > 200 SMA; 200 SMA upward sloping; 50 SMA > 150 & 200 SMA; Current price 52-week high ke 25% ke andar aur 52-week low se 25% upar; IBD Relative Strength rating 70+ (preferably 90+).
+- Stop Loss & Risk Management: Initial stop loss hamesha base ke ya final contraction / 10 EMA ke neeche rakhein; max account risk per trade 1% se 2% tak rakhein; average loss trade me 5-6% se zyada na ho.
+- Free Rolling & Trade Management: Jab trade 2x risk (2:1 reward) achieve kar le, tab adhi position bech dein aur baki position ka stop loss entry/break-even par le aayein taaki risk khatam ho jaye.
+- Progressive Exposure: Jab aapki pichhli 10 trades achha profit de rahi hon tab capital exposure badhayein (100% invested), aur jab trades lagataar loss ya flat hon tab exposure ghata dein.
+## Niyam
+- [known/yes] Stock price 150 SMA aur 200 SMA ke upar ho, 150 SMA 200 ke upar ho, 200 SMA kam se kam 4-5 mahine se upar ki taraf dhal raha ho, aur 50 SMA in sabke upar ho | entry: Trend template clear karne ke baad vcp breakout par entry | exit: Moving average (20/50 SMA) tootne par ya trailing stop hit hone par exit | stop: Final contraction ya key moving average ke neeche
+- [new/yes] General market index (jaise NASDAQ) apne monthly 10 EMA ke upar trade kar raha ho tabhi long vcp breakouts execute karein | entry: Index 10 EMA ke upar hone par stock long positions lena | exit: Index 10 EMA ke neeche close hone par long positions reduce karna | stop: Number nahi diya
+- [new/yes] Power Play setup: Stock 8 hafte ya usse kam me 100% upar gaya ho, correction 20-25% se kam ho, aur price 10 ya 21 EMA ke paas tight consolidation banaye | entry: Tight range / flag ke upar breakout par entry | exit: 21 EMA ya trailing stop break hone par exit | stop: Flag / tight base ke low ke neeche
+- [new/yes] VCP Contraction Depth Rule: Base me 2 se 4 contractions hon jinki gehraai left se right lagbhag aadhi hoti jaye (jaise 20%, 10%, 5%), aur aakhiri contraction single-digit percentage me ho | entry: Aakhiri tight contraction ke breakout par entry | exit: Key moving average (20/50 day) violate hone par exit | stop: Aakhiri contraction ke low ke theek neeche
+- [new/yes] Free-roll risk management: Jab trade entry price se 2x risk amount (2:1 reward) upar jaye, tab adhi position bech dein aur stop loss ko entry price (break-even) par shift kar dein | entry: Existing position par profit target hit hone par execution | exit: Adhi position target par sell, baki par trailing stop | stop: Break-even (entry price)
+
+===== VIDEO 34 of 39 =====
+video: https://www.youtube.com/watch?v=o5XbMrBSScU
+title: दैनिक भास्कर डबल कीर्तिमान समारोह  with Mr  Rakesh Jhunjhunwala
+channel: Dainik Bhaskar
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+चल रहा है परेशानी है तो लिखा है कि परेशानी है यह हिंदुस्तान इतना ग्रो करने वाला है तुम देखते जाओ टाइपिंग जो पॉजिटिविटी राकेश भाई हमको मिलती है पूरा देश अगर उसी पॉजिटिविटी का एक अंश भी ले तो हम लोग बहुत बहुत तरक्की कर पाएंगे तो राहुल भाई मैं आपसे मुखातिब होता है वो संजय जी आपसे अनुरोध करूंगा कि राज्य से पूछिए और यह प्रयास करिए कि जब सोमवार को आपसे एक घंटा बातचीत सुनने के बाद जब हमारे दर्शकगण तरह शेयर मार्किट में इनवेस्टमेंट करेंगे तो मैं उम्मीद करता हूं कि सोमवार को उन सबकी दीवाली हो जानी चाहिए बहुत-बहुत लेने क्वेश्चन संजय रिपोर्ट यू अब्सोल्युटली आधा दृश्य आपका बहुत शुक्रिया यह कार्यक्रम आपने बहुत ही अच्छे विचार के साथ बनाया है कि किस तरीके से हम पॉजिटिविटी लाइन ... देखते हैं हम पोस्टमॉर्टम करते हैं यह मच्छरों लॉजिस्ट है और इसे शेयर मार्केट एक्सपर्ट नहीं यह शेयर मार्केट के सूत्रधार हैं भारत में इनको लोग वर्ण बट कहते हैं और बड़ी मेहनत करते हैं जब देखो राकेश अपने काम में जुटे रहते हैं ... यू आई वांट एंड वोटिंग बोलते हैं कि मेरे माइंड आईएस विदाउट फीयर एंड थे हेड आईएस हेल्ड हाई क्या किसको मालूम है आपने बिल्कुल ठीक कहा कि किसके पास कितना पैसा है बात यह है कि लाइफ में हम एक अच्छा सुखी जीवन सार्थक जीवन जिए इसके लिए कुछ बुनियादी चीज़ें हराम करता है मेहनत करता है आपका तरीका मेहनत करने का एक अलग है और उसमें सब लोग आपसे एक्सप्रेशन लेते हैं कि कैसे इनको हम अ यह हमारे रोल मॉडल इन SIM कैसे सीखे जो शेयर बाजार में और निवेश के लेवल पर इंट्रस्टेड ... वन अधिकार नहीं होती है वहीं दूसरी चीज की जॉब ढूंढ तो लोगों को इनवेस्टमेंट करने और डी बहुत कम है हैं और आइटम भेजा तो मेन रिसर्च एंड लिक्विड जो है इट इज द कैंसर फिर और आलू को कि हिंदुस्तान में रोड 25 लाख लोगों को फॉलो टर्न ऑफ करें और दूसरी तरफ और दुनिया में ब्याज 347 सिगरेट नहीं बढ़ेंगी ब्याज के डेट है यह बहुत ही टेक्निकल्स में और इंडिया में भी लोगों को बहुत कम एक्सपोजर रिक्रूटिंग अमेरिका मिट्टी से 32 प्रतिशत हाउसफुल वेल्थ इक्विटी में है इंडिया ... टो जीडीपी इज द बेस्ट एवर इन हिस्ट्री टो इंटरेक्ट डायरेक्टली प्रॉफिट ग्रुप और उसमें मार्किट जैसा लेकिन इस कर रहा है कि दोनों ने काफी डिफेम किया मीडिया से जरा GST एग्रीकल्चरल लेबरर्स फ्रॉम पावर माइनिंग और हिंदुस्तान के लोगों ... प्रोफेशनल एंड मिस्टर है और 24 घंटे काम करते हैं तो बात अलग यह एक बड़ी सड़क आ सकता करने के लिए बिल्कुल ना मैं 10 लाख लोगों से मिलता हूं 999921 मैंने कमाया वह में नौ लाख 90 हजार जूठ बोलता है वह 10 लाख से कम आते 963 मुझे बोलेंगे ... हमारे दर्शकों को 21 प्रिंटर का मतलब क्या होता है वह जैसे लोग स्पैकुलेटर नहीं है एक्टिव ट्रेडिंग अगर आप हम तो एक्टिंग करते क्योंकि पिछले दिनों से ढूंढ लूंगा था उस पर क्या रिएक्शन क्या उसमें क्या गलत है लेकिन उसके है वह 10 भगवान उसको करना चाहिए सौ भगवान ने 10 लाख जो लोग करते हैं उसमें इसे 4 से 5 से कोई मुश्किल दीजिए जब मैंने बोल रहा हूं कि मैं कोई भगवान हुआ कुछ पर मेरे टैबलेट कहां रखा है और सच्चाई यह है कि दर्शक मुझे 1094 रुख करते हैं कि लुट ... फ्रंट के ढेर कर दो कुछ नए लोगों को म्यूचुअल फंड के थ्रू आना चाहिए जिनको थोड़ा बहुत अनुभव है वह इक्विटी में आए तो नेक्स्ट सवाल यह है इन लोगों के लिए कि कैसे सपोर्ट करें और चुप इसको इस वक्त कि वृषभ करो कौन सा अच्छा म्यूचल फंड ... लायक है तो आप यह दर्शकों को चाहते कि जो लोग सोचते हैं कि स्टॉक मार्केट में जो इनवेस्टमेंट है वह तो घाघरा में थोड़ा और यह मामला और हां Bell बटन जो आप समझे ना राकेश झुनझुनवाला सबको बात करके लखपति करोड़पति बना देता तो बनाएं बना सकता वो बनाई दिखा दो लुट नहीं तो यह जो गिरीश पूछना यह पता पड़ा इंपॉर्टेंट कॉन्ट्रैक्टर इसका क्योंकि अब हम लोग वर्क फ्रॉम होम मूड में है जाहिर है कि बहुत लोगों की इनकम कम हुई होगी तो लगता है कि शेयर बाजार में इनवेस्टमेंट का टाइम है तो आप की सलाह बड़ी क्लियर है कि यह आईडियली फुल टाइम जॉब है लेकिन जो लोग कुछ करते हुए करना चाहे फिर उनको क्या ध्यान रखने का झाला वह तो यार व संजय बहुत-बहुत हिंदी में बोल रहा है आदमी है बताऊंगी 40 साल हो गए लेकिन फिर भी तो यह कोई नहीं सकता सीखना पड़ता है तो नहीं दे रहा है कि उन लोगों के लिए काम कर रहे हो और लोग शेयर बाजार में पैसा कमाने के अलावा इसलिए मजा आता है तो मेरी डिवाइस कि अस्सी से नब्बे प्रतिशत पैसा और इस प्रश्न को लीजिए 10 ... जिस प्रकार लेकिन फॉर म्युचुअल फंड पैसा इनवेस्ट करते हैं सूर्य कस्टम लेटर का मैक्सिमम दो क्वेश्चन तो जब कॉस्ट यूजिंग प्रोफेशनल हेल्प थिस अलसो नॉट वरी हाईट को बिलकुल अच्छी लगी नई चीज देख रहे हैं आप भी ऐसे बहुत सारे विज्ञापन ... यूज कर सकते हैं एवरी सेंस s2u कि एंड यूजिंग आफ एवरी सेंस डेवलपमेंट तुम मेरे को शेयर सबसे बड़ा इंटरेस्ट है कि मैं सब्सिडेड पढ़ता हूं लोगों से बात करता हूं कंट्रोल करता हूं यह क्यों नहीं करना चाहिए की कोशिश करने से लोगों से ... चिंतित हो गया हूं जल्दी हम लोग यह मानते हैं कि राकेश भाई को सुनेंगे एक बार टैप लेकर बाजार में जाएंगे और अगले हफ्ते दीवाली हो जाएगी तो मैं तो दीवाली नहीं हो रही है उसको सोची चिंता में आगे वहीं हिंदुस्तान के दीवाली कर देता लेकर दुआर हो रेसिपी मीटिंग राकेश झुनझुनवाला ने इस लूंगी 10 डिसीजन लेता हूं तो उसमें शहद चार गलत निकलते समय यह मेरे बस का नहीं है कि मेरी झोली बैंकिंग इन एडिशन मार्केट मैं भी बहुत बड़ा झटका थी कि यह बहुत जरूरी है लोगों को जोखिम समझना यह बहुत महत्वपूर्ण बात है कि जो लोग सोचते हैं कि शेयर बाजार तो किस्मत है यह खेल सकते हैं ने बताया कि राकेश झुनझुनवाला 40 साल इस बाजार में रहने के बाद भी आज भी ठीक रहें हैं यह बहुत ही इंपोर्टेंट पॉइंट अपने दर्शकों के लिए नहीं कहते हैं इसमें घृतकुमारी काम करना चाहता हूं परसों से आपके इंप्रूव सारे लोग देखते हैं मैं भी कई बार कर चुका हूं आपसे दो सवाल का जवाब देने के लिए और उसका जवाब भी नहीं देते अगर आप जवाब दे देंगे तो फिर गिरी मुझे इस शो करने के लिए पेमेंट करेंगे अगर आप नहीं दे दूंगा ठीक इस सवाल का जवाब चाहिए पुस्तक दो सवाल किया है नंबर एक लोग कहते हैं कि अच्छा कंपनी बताइए तो सेक्टर से ज्यादा आगे ले जाते आप कंपनी ने बताते हुए लोगों को कभी भी दूसरा बाजार ... करोड़ के हैं आठ हजार करोड़ के है 25 हजार करोड़ कह यूट्यूब के वीडियो बनते हैं बल्कि पीड़ित विकिपीडिया पर है इसलिए डॉलर का आपका प्रिंस क्वेश्चन मैं आपको आंसर करता हूं कि मैं कंपनी नहीं बताता हूं क्योंकि आज समझो 5,000 लोग सुन ... बोलता है मैं स्टेप आपको कुछ तो लोग कहेंगे लोगों का काम है कहना है एक बड़ा फिल्म हेलो गिरी जी कुछ कहना चाहते हैं घृत अभिषेक शर्मा के बारे में बताया कि बंद S2 वेरी मच फॉर जिम्मेदारी से बहुत गंभीरता से डिटेल लेना चीज उस पैसे ... अ एयरप्लेन मोड को मेरे को बहुत बड़ा लंबा जूलरी फॉर गवर्नमेंट कर रही है और जो इंडियन गर्ल लोगों की लेंथ स्किल है और इंडिया की डेमोग्राफिक 6 कि ऑडियो रिकॉर्डर एयरपोर्ट अथॉरिटी ऑफ इंडिया में प्लेटफार्म में जुटे गेस्टबुक कि तुम लोग बहुत लंबा बड़ा तेज उबाल मारपीट कि उस बुल मार्केट में सभी चीज में डेबिट अमराई जाएगा है प्रॉफिट जो लेना है लीडिंग एक्टर्स कौन से देखते हैं लीडिंग एक्टर्स में फायदा उठा लगते हैं इनवर्टर अच्छे लगते हैं इट इज गोल्ड बैंक सर गुड डे कि उपयोग फ्रेंड सब चीज अच्छे बेनिफिट बता रहे इसको जरूर थोड़ा सा हम लोगों को समझाइए क्योंकि अभी अब ऊपर से देख कर लग रहा है बैंकिंग में बहुत स्पेस है हां लेकिन एक चीज यह तो यह इंडिया में लौट ब्रॉड बैंड स्पीड को थे इंडियन ... अपनी ड्यूटी होगा फ्रेंड्स एक चीज और है जिसके बारे में बहुत डिजिटल डिजिटल बिल्कुल बड़े पैमाने पर उसमें समस्या यह है कि लिस्टेड कंपनी तो नहीं लेकिन वहां पर नहीं होगी लेकिन वह बाजार के बाहर रहने वाले लोग हैं तो कैसे होगा कब ... नहीं पाइप लाइन है जो जब हम कहते अपने आईपीओ जाने वाले हैं तो उसमें का टेक्नोलॉजी कंपनी यह फ्रंट फ्ट नेट चाहिए ई विल ओके अब कि एक बात पर आपका फोकस बहुत रहा है आपने अभी बोला भी के लोगों के पेमेंट नहीं आते अब सरकारी कंपनियों ... कंपलीट पॉलिसी हो जाएगा तो भी स्वप्न दोष मैं आपको भी क्या चैलेंज सकता है थे लेवल आफ चेंज कि उन्होंने मतलब जैसे माइनिंग है आपके माइंड को भी कॉल ऑप्शन माइन हो तो जनरेटर यूजर कॉल फॉर स्पेसिफिक परपज एंड कॉलेजेस इन थिस वेरी वेरी डिफिकल्ट कैन यू हेल्प मी हुआ था और जी और जो एक नई बात चली है हम लोगों के बारे में वह यह है कि इंडिया जो है वह बिल्कुल सप्लाई चेन का पार्ट बन जाएगा क्योंकि योर पॉलीटिकल सिचुएशन इस प्रकार की हो गई है और इस पर आपको कितना प्रोग्रेस अभी दिखता है मेरे को लगता है प्रोग्रेस अब अपनी गाड़ी चार किलोमीटर में चल रही है देखकर 20 किलोमीटर में चलेगी और 3 साल में ऐसी किलोमीटर चली कि झाल ओके खास वचन ध्यान जो टॉक्स कम कर दिया अपने लिंग ओर बढ़ा दिए दाम देने को तैयार ... जोर-जोर से इस पर प्रॉपर्टी ओके आप यह कहना है कि अभी शायद थोड़ा स्लो प्रोग्रेस है फिर लिखेंगे बहुत से लोग कंपनियां आएंगी इनवेस्ट करेंगे तो एक नंबर स्वरूप पकाते हैं कि यहां का जो पॉवर ट्रांसपोर्ट यह वह सब टैक्स वगैरह का जो ... अधिक प्लेयर है हर बड़े सिस्टम में तीसरे चौथे का स्पेशली जो बहुत फिक्र अब इन थिस वेरी गुड फॉर प्रॉफिट ब्रिटेन अमेरिका में सॉफ्ट वीडियो जीडीपी ठे अरे ऑल टाइम हाई ग्रोथ Industries बट कंसोलिडेट थे सुप्रीम कोर्ट आईएस इन पावर बी को एक पर शोल्डरिंग भी निष्कंप इमेज हॉट सींस वॉल्यूम म्यूट कर लो आंच पर भून लें लुट और मैं अपना आप कोई नुकसान नहीं समझता हूं कि अभी मिडकैप चलेगा ले लो फिर अभी के अभी टाइम आ गए भेज दो अभी समय जब ले लो अपने को नहीं मानता हूं और तू भी मुझसे बहुत सारे मैसेज आ रहे लोग अभी भी गहरे पुष्पों की मंडे के सुबह कैसी क्या करेंगे कि बुढ़ापे की कोई नहीं मालूम अच्छा एक चीज आपको और आगे जाते हुए जो कितने एक्टिवेट करना चीजों को ज्ञापन पोटेंशियल की बहुत-बहुत करते ... भेजना बेटा सो इंडिया का लाभ पेट और फिर इंडियन इंपोर्ट ड्यूटी लगा दी तो इस प्रॉस्टिट्यूशन इन इंडिया फॉर वुमेन के गांव तुमने डेट ऑफ डेट 16th कर दिया मुझे मोस्ट कॉम्पिटेटिव फिर आप पहले परफॉर्म लिया ए प्लैंड जमशेदपुर पॉवर है ... तो यह लगाना है पहले तो कुछ नहीं था उसमें आधार पर भेजें पासपोर्ट बन गया उसका बैंक अकाउंट है मैं अप्लाई किया यूज हुई है कंप्लीट को से मिश्रा ले लिया आज जो आदमी का मेरे रामू की आइडेंटी है एक तो यह थोड़ा थे प्रोग्रेस हो रहा है ... गीत अब तो रोज भाई मोटा मोटा जो आप कहना चाहते हैं कि आप बहुत पॉजिटिव है ना रहूं चार-पांच साल लग सकते 10 मिनट हो सकते हैं बट अलसो सिग्निफीज कंटिन्यू अगर तो इसका मतलब यह हुआ कि मतलब हुआ कि आप हमारे नए दर्शक चाहते हैं कि जो लोग ... रहे हैं कि चार से पांच साल भी आपने कह दिया तो आप क्वेश्चसं होने के नाते कह हैं दस परसेंट मेरा सवाल क्लियारिटी के लिए था कि 99 जो है अगले साल है उसके अगले थे एंड सेंट 2120 की जो प्रोफेसर जीडी भी थी टॉर्च लाइट बिल एक्सीडेंट मतलब 12.5% पर सेंट्रो दैट पॉइंट को ऐसे ही रहेगा मेरा लगता है ट्वेंटी-20 तो बहुत ही हाइड्रोक्साइड 12% प्रति घृणा 2223 में फाइव परसेंट से जिंक है बस गुरु जी यह समझने की कोशिश कर रहे थे समझा अच्छा रहेगा पर थोड़ा सा और आप फोकस ... आठ परसेंट 9 पर सेंट परसेंट से तो इसका मतलब है जो आज देश का युवा है वह बहुत आसान में होना चाहिए उसको जाना चाहिए कि वह अगले तीन चार पांच साल में वापस बुलंदियों पर देश को पहुंचा सकता है और बहुत सारे ऑप्शंस निकलेंगी कि अगर भेज नौ दस परसेंट पर पहुंचे का स्टॉक मार्केट बढ़ेगा तो पॉजिटिव बढ़ेगी और इसमें स्टॉक मार्केट कितन
+
+===== VIDEO 35 of 39 =====
+video: https://www.youtube.com/watch?v=o8Lk9wiGL3M
+title: Swiggy का बड़ा फैसला! 10 शहरों में बंद होगा Instamart, क्या है वजह?
+channel: Zee Business
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** Video mein trading/investing niyam nahi diye gaye hain. Aam khabar aur raay ke baare mein baat ki thi.
+## Point-by-point
+- 10 सिटीज में बंद होने की वजह से Instamart का बाजार असुरक्षित हो सकता है।
+- Swiggy के टियर टू टिए थ्री सिटीज में तेजी से विकास हो रहा है।
+## Niyam
+
+===== VIDEO 36 of 39 =====
+video: https://www.youtube.com/watch?v=qQqLL_Bp-os
+title: THIS Strategy From Larry Connors Will Blow Up Your Trading Account (+203% in 2 Weeks)
+channel: Trading Strategy
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Larry Connors trading strategy using 200-period Simple Moving Average (white, max thickness), 5-period Simple Moving Average (yellow, thickness 2), and Ultimate RSI (modified RSI with length 2 periods, overbought at 90, oversold at 10).
+- Timeframe: 30 minutes and above on any financial asset (demonstrated on Bitcoin 30-minute chart).
+- Buy setup: Price > 200-period MA, Price < 5-period MA, and Ultimate RSI turns green (oversold level 10).
+- Buy exit/stop: Stop loss at 1.5%, exit on the first candle that closes above the 5-period yellow MA.
+- Sell setup: Price < 200-period MA, Price > 5-period MA, and Ultimate RSI turns red (overbought level 90).
+- Sell exit/stop: Stop loss at 1.5%, exit on the first candle that closes below the 5-period yellow MA.
+## Niyam
+- [new/yes] Larry Connors mean reversion buy strategy using 200 MA, 5 MA, and 2-period Ultimate RSI | entry: Buy when Price > 200-period MA, Price < 5-period MA, and 2-period Ultimate RSI turns green at/below oversold level 10 | exit: Exit on the first candle that closes above the 5-period yellow moving average | stop: 1.5 percent fixed stop-loss
+
+===== VIDEO 37 of 39 =====
+video: https://www.youtube.com/watch?v=qoA4FuTNsiA
+title: 200 Day Moving Average Strategy Tested: 15 Versions, 7 Markets
+channel: Hard Numbers
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- 200-day moving average (approximately 10 months of trading days) tested across 7 markets (S&P 500, NASDAQ, Nikkei, Japan fund, gold, long treasuries, SNP index) and 15 variations.
+- Classic rule daily check over 33 years: compounds at 8.2% a year vs 10.9% for buy and hold; in the market 75% of the time, switches 215 times.
+- Slower version used by quantitative managers: checks the 200-day moving average line once a month instead of every day, giving up less than 1% a year in growth while cutting the worst drawdown in half and trading only 43 times in 33 years.
+- Shorter averages like the 50-day moving average perform poorly, losing 7% a year due to whipsaws.
+- Adding a 3% band around the moving average helps reduce small wiggles and false triggers.
+- During volatile downtrends (1/5th of all days), the 200-day moving average rule earns 9% a year over buy and hold; in volatile uptrends (1/3rd of all days), it loses 13% a year.
+## Niyam
+- [known/yes] 200-day moving average monthly check strategy: check price against 200-day moving average once a month, buy/hold when price is above, exit to cash when price is below | entry: When monthly check shows price is above the 200-day moving average | exit: When monthly check shows price is below the 200-day moving average | stop: Number nahi diya
+- [new/yes] 200-day moving average with 3% band filter to avoid whipsaws around the moving average line | entry: When price crosses 3% above the 200-day moving average band | exit: When price crosses 3% below the 200-day moving average band | stop: Number nahi diya
+
+===== VIDEO 38 of 39 =====
+video: https://www.youtube.com/watch?v=uvG9uF4QjOs
+title: The Truth About Rakesh Jhunjhunwala's "Genius" | Kushal Lodha Clips
+channel: Kushal Lodha Clips
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+सो यू हैव मेड अ लॉट ऑफ लेजेंडरी इन्वेस्टर्स एस वेल। सो मिस्टर राकेश झुंझुनवाला इस वन ऑफ देम एंड आई रेड योर आर्टिकल व्हिच वास लाइक ब्रिलियंट वेयर यू मेंशंड अ फार्मूला ऑफ इन्वेस्टिंग जीनियस एंड आपने वो फार्मूला में एकदम ऐसे ... मतलब एंड दैट टू विद वॉल्यूम यू कैन बाय इन साइज एग्जिट इन साइज और फॉर दैट मैटर देयर वर लॉट ऑफ़ इंडियन आईटी सर्विज और टेक कंपनीज़ दैट रिटर्न यू विल नेवर मेक अगेन इट वाज़ वाज़ अ मेनिया एंड द मेनिया एंडेड लाइक ऑल मेनियाज़ एंड यू नो एटलीस्ट आई वाज़ लकी इनफ टू अंडरस्टैंड दैट एंड आ गॉट आउट बिफोर मेनी पीपल डिड नॉट राकेश डिड नॉट एंटर इदर ही डिड नॉट ही डिड नॉट नीड टू एग्जिट बट ही फेल्ट दैट कि यार वो छूट गया सो 20034 में बेसिकली व्हेन द बुल मार्केट रिवाइव्ड ... दे डिसअपीयर्ड डीएसयक्यू सॉफ्टवेयर यह वो बहुत कंपनियां थी। तो, ही गॉट इन हिम टू अर्ली। सो इट्स लाइक अराइविंग एट अ पार्टी 10:00 बजे पार्टी यू आर लैंडेड अप एट 7:00 pm ही देयर फॉर सफर्ड द लास्ट वन वन एंड हाफ इयर्स ऑफ़ एक्चुअली अ वेरी वेरी बैड बेयर मार्केट एंड दैट पीरियड वाज़ वेरी टफ फॉर हिम वेरी वेरी टफ फॉर हिम एंड देन द मार्केट्स रिवाइव फ्रॉम 20034 एंड देन ही हैड बिल्ट ए पोजीशन इन टाइटन ही हैड अ पोजीशन फ्रॉम आई थिंक 90ज इटसेल्फ बट ही प्रोब्ली इंक्रीज ... पॉसिबल टू गेट दैट काइंड ऑफ़ स्टॉक। सो अ लॉट ऑफ़ थिंग्स हैव टू हैपन इंक्लुडिंग अ लार्ज डोज़ ऑफ़ लक, टाइमिंग एंड देन हाउ अग्रेसिव यू आर इन दैट पोजीशन। ही वेंट इनटू इट ऑल इन। नाउ आई कैन नेवर डू दैट। दैट्स नॉट लाइक आई सेड दैट दैट ... इज़ हिस्ट्री। नाउ वंस यू मेक अ लॉट ऑफ़ मनी इन अ सर्टेन पोजीशन देन इट्स ओनली अ मैटर ऑफ़ देन डवर्सिफाइंग इंटू एक से दो से पांच 10 से 15 में चलते जाओ। उसके बीच में आपकी गलतियां भी होंगी बट द गलतियां अल्टीमेटली आपकी कितनी होंगी इन टर्म्स ऑफ़ परसेंटेज लॉस 50% समथिंग आई मीन ह डीएचएफएल वेंट टू ज़ीरो दैट्स अ डिफरेंट पॉइंट भशन स्टील वेंट टू ज़ीरो बट इन अ पोर्टफोलियो 20-30 स्टॉक्स अगर कुछ ज़ीरो भी हो जाए बट द अदर्स आर फाइव 10 20 टाइम्स इट इज़ इट डज़ नॉट मैटर व्हिच व्हाट आई हैव सेइंग दे डोंट वरी टू मच अबाउट मिस्टेक्स एंड ऑल दैट ये तो पार्ट एंड पार्सल है भूषण में फ्रॉड है डीएचएफ में फ्रॉड है डीएचएफएल एस अ कंपनी आई हैव नोन द प्रमोटर द ओरिजिनल प्रमोटर ऑफ़ 1989 एंड आई ऑलवेज टॉस अ वेरी ... फ्रैंकली आई डोंट इवन थिंक देयर इज़ एनीथिंग कॉल्ड एनीथिंग कॉल्ड इन्वेस्टिंग जीनियस। देन नथिंग कॉल्ड जीनियस इन दिस गेम। ऑल यू नीड इज़ अ गुड बुल मार्केट। वी हैव बीन लकी इन इंडिया दैट वी हैव हैड अ गुड बुल मार्केट फॉर द लास्ट 30 ... मेड अ लॉट ऑफ़ मनी। अभी आप बोलोगे इज़ ही इन्वेस्टिंग जीनियस? नो वो ले रहा है 15 20 साल से। अब आप गोल्ड बुल मार्केट में आ गया है। तो अब उसको सडनली हम थोड़े उसको बोलेंगे यादव जी आप तो यार महान हो आओ कुशल उड़ा के आप यू नो पडकास्ट
+
+===== VIDEO 39 of 39 =====
+video: https://www.youtube.com/watch?v=xCRHliGC_3g
+title: Larry Connors RSI-2 D1 Strategy - Full | Trading Highlights
+channel: Project Trade
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Strategy developed by Larry Connors and Cesar Alvarez using 200 SMA for trend filter, 2-period RSI for overbought/oversold entry, 5 SMA for exit, and 14-period ATR for position sizing.
+- Trend filter: 200-period Simple Moving Average on daily chart. Price above 200 SMA = Long/Buy trades only; Price below 200 SMA = Short/Sell trades only.
+- Entry filter & trigger: 2-period RSI. For Buy trades: Price must be above 200 SMA and 2-period RSI must close below 5. For Sell trades: Price must be below 200 SMA and 2-period RSI must close above 95.
+- Exit strategy: No fixed stop-loss used. Exit occurs when price closes beyond the 5-period Simple Moving Average (i.e., close above 5 SMA for long trades, close below 5 SMA for short trades).
+- Position sizing & Risk management: Risk 1% of total account capital per 1 times ATR (14-period Average True Range) value, without using a fixed price stop-loss.
+- Timeframe and Universe: Daily timeframe across 28 forex major and minor pairs (8 individual currencies: USD, CAD, GBP, EUR, CHF, JPY, AUD, NZD). Maximum 1 open trade per individual currency at a time.
+- Currency selection rule for conflicting signals: If multiple pairs involving the same base/quote currency give simultaneous signals, choose the weaker/stronger currency pair based on the most recent daily candle performance.
+- Backtest results and observation: Tested across 10 trades over 49 days on forex pairs, resulting in 4 winners and 6 losers, with a net loss of 464.97 starting from $9,119.22.
+## Niyam
+- [known/yes] Daily 200 SMA trend filter with 2-period RSI extreme overbought/oversold entries and 5 SMA close exit without stop loss | entry: For Buy: Close above 200 SMA and 2-period RSI < 5. For Sell: Close below 200 SMA and 2-period RSI > 95. | exit: For Buy: Price closes above 5-period SMA. For Sell: Price closes below 5-period SMA. | stop: Number nahi diya (No stop loss used)
+
+===== END OF Packet_2026-12-11_04 - ALL 39 VIDEOS ABOVE =====
