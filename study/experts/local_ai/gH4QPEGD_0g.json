@@ -1,0 +1,37 @@
+{
+ "video_id": "gH4QPEGD_0g",
+ "url": "https://www.youtube.com/watch?v=gH4QPEGD_0g",
+ "title": "52-Week High Strategy: Does Momentum Actually Work? (Backtested)",
+ "channel": "Quantified Strategies",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-11 08:55",
+ "result": {
+  "title": "52-Week High Strategy: Does Momentum Actually Work? (Backtested)",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "No specific numbers mentioned for filters or entry/exit criteria."
+  ],
+  "rules": [
+   {
+    "rule": "Go long at a 250-day high and sell on strength or after 75 days. Exit signal is a 2-day RSI reading above 99. If this doesn't happen within 75 days, sell.",
+    "type": "positional",
+    "market": "individual stocks",
+    "timeframe": "long-term",
+    "entry": "250-day high",
+    "exit": "strength or after 75 days, 2-day RSI > 99",
+    "stop": "number nahi diya",
+    "conditions": "250-day high, 2-day RSI",
+    "testable": "partly",
+    "data_needed": "250-day high, 2-day RSI",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "52-week high",
+    "verified": ""
+   }
+  ]
+ }
+}
