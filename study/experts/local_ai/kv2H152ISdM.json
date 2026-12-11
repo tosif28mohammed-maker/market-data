@@ -1,0 +1,38 @@
+{
+ "video_id": "kv2H152ISdM",
+ "url": "https://www.youtube.com/watch?v=kv2H152ISdM",
+ "title": "Linda Raschke  Short Term Scalping Patterns with Candlesticks",
+ "channel": "Linda Raschke",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-11 12:09",
+ "result": {
+  "title": "Linda Raschke Short Term Scalping Patterns with Candlesticks",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "(udaharan) Gold/silver ratio 90 ke upar gaya to silver sasta maana",
+   "(udaharan) Copper ka bhaav 3 mahine me 15% chadha"
+  ],
+  "rules": [
+   {
+    "rule": "(udaharan) If a one-bar pattern is identified on a five-minute chart, enter at the close of that bar, set a stop-loss at the open of the next bar, and exit after two to three bars or scale out, no target mentioned",
+    "type": "positional",
+    "market": "any market",
+    "timeframe": "five-minute",
+    "entry": "close of the bar",
+    "exit": "two to three bars or scale out",
+    "stop": "open of the next bar",
+    "conditions": "candlestick pattern, volume",
+    "testable": "yes",
+    "data_needed": "five-minute OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high",
+    "kind": "positional",
+    "group": "scalping",
+    "verified": ""
+   }
+  ]
+ }
+}
