@@ -1,0 +1,35 @@
+{
+ "video_id": "qMXUMjckVhU",
+ "url": "https://www.youtube.com/watch?v=qMXUMjckVhU",
+ "title": "Hacking Larry Connors Mean Reversion Trading Strategy",
+ "channel": "The Transparent Trader",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-11 13:14",
+ "result": {
+  "title": "Hacking Larry Connors Mean Reversion Trading Strategy",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [],
+  "rules": [
+   {
+    "rule": "Look back of 14 bars, highest close over last 14 bars, stop loss 250 pips, target N/A",
+    "type": "positional",
+    "market": "euro pound forex pair",
+    "timeframe": "daily",
+    "entry": "highest close over last 14 bars",
+    "exit": "entry to short",
+    "stop": "250 pips",
+    "conditions": "look back of 14 bars",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high",
+    "kind": "positional",
+    "group": "trading strategy",
+    "verified": ""
+   }
+  ]
+ }
+}
