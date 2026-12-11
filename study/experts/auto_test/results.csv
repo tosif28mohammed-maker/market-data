@@ -2644,3 +2644,157 @@ AI-2A6D34,tilt equity allocation away from us large cap,fundamentals,,,,,,,,,DAT
 AI-A9892D,maintain minimum margin buffer for depressed securities,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 08:51,
 AI-3924EC,gsadf unit root test on pe ratio bubble detection,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-11 08:51,
 AI-29B64D,cointegrated pair trading ols z score spread limit,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 08:51,
+FC-13900D,free cash flow positive,fundamentals,FUND,long,(fcf>0),,12,,,,FAIL,47,1.711,51.064,-0.249,0.011,-1.215,-0.402,-0.061,0.0,2026-12-11 20:15,"mahine 2022-12..2026-10, ausat 694 share; FY2022-26 sirf ~4 saal, aaj ke shares (survivor) - pakka nahi; Core tested: positive free cash flow. Could not test capital intensity (capex, debt) or why cash flow is the buy reason."
+FC-DB317F,favor companies with buybacks,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:15,fund: Buyback data not available in the provided variables.
+FC-EE26F6,slow grower low pe,fundamentals,FUND,long,(np_g>=2)&(np_g<=4)&(div_y>0),,12,,,,FAIL,29,0.117,51.724,-0.461,0.032,-0.684,-0.794,-0.109,0.333,2026-12-11 20:15,"mahine 2024-06..2026-10, ausat 25 share; FY2022-26 sirf ~4 saal, aaj ke shares (survivor) - pakka nahi; Dividend‑high threshold not defined; low‑PE expectation not encoded."
+FC-B4ED1C,pe vs growth acceptable bands,fundamentals,FUND,long,(pe>=np_cagr-5)&(pe<=np_cagr+5),,12,,,,FAIL,29,0.021,48.276,-0.557,-0.01,-0.687,-1.26,0.139,0.0,2026-12-11 20:15,"mahine 2024-06..2026-10, ausat 90 share; FY2022-26 sirf ~4 saal, aaj ke shares (survivor) - pakka nahi; Exact PE‑growth bands (20/20,30/30) and exit rule (PE>=2.5x growth) not encoded."
+FC-072E65,hold while eps growth >=25%,fundamentals,FUND,long,(np_g>=25),,12,,,,FAIL,32,0.261,53.125,-0.879,0.083,-1.371,-1.982,0.266,0.0,2026-12-11 20:15,"mahine 2024-03..2026-10, ausat 451 share; FY2022-26 sirf ~4 saal, aaj ke shares (survivor) - pakka nahi; Only EPS growth used; no exit condition captured."
+FC-A405C0,hold equity during hike cycles if GDP & earnings growth accelerating,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:16,fund: GDP and earnings‑growth‑acceleration metrics are not in the variable list.
+FC-B0B7DA,favor PSU banks over private banks in credit upcycle,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:16,fund: Relative P/B gap between PSU and private banks and sector classification are missing.
+FC-A368A3,avoid companies without positive operating cash flow,fundamentals,FUND,avoid,(ocf_np<=0),,12,,,,FAIL,41,0.114,58.537,0.114,0.419,0.463,0.263,0.013,0.5,2026-12-11 20:16,"mahine 2023-06..2026-10, ausat 226 share; FY2022-26 sirf ~4 saal, aaj ke shares (survivor) - pakka nahi; Only operating‑cash‑flow positivity tested; sector‑specific filter omitted."
+FC-ADC9A3,roce hurdle rate above 18 percent screen,fundamentals,FUND,long,(roce>=18),,12,,,,FAIL,44,1.674,47.727,-0.485,-0.056,-1.483,-0.766,-0.163,0.0,2026-12-11 20:16,"mahine 2023-03..2026-10, ausat 410 share; FY2022-26 sirf ~4 saal, aaj ke shares (survivor) - pakka nahi; "
+FC-8D02D2,primary market heavy issuance supply overhang filter,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:16,fund: Data on primary issuance supply (IPO/OFS/PE‑exit) not available.
+FC-43FEC6,nifty pe band trade,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:16,"fund: requires Nifty index trailing P/E, not in variable list"
+FC-3209D9,mps promoter sale avoid,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:16,"fund: requires promoter shareholding data, not in variable list"
+FC-BFAEB9,regional bank value basket low pb,fundamentals,FUND,long,(pb <= 1.5),,12,,,,FAIL,41,1.669,48.78,-0.114,-0.031,-0.275,-0.504,0.299,0.0,2026-12-11 20:16,"mahine 2023-06..2026-10, ausat 178 share; FY2022-26 sirf ~4 saal, aaj ke shares (survivor) - pakka nahi; missing credit growth >=20% and falling NPA criteria"
+FC-68A608,kims positional buy high roe capex,fundamentals,FUND,long,(roe >= 18),,12,,,,FAIL,44,1.689,54.545,-0.471,0.051,-1.408,-0.782,-0.118,0.0,2026-12-11 20:16,"mahine 2023-03..2026-10, ausat 337 share; FY2022-26 sirf ~4 saal, aaj ke shares (survivor) - pakka nahi; capex addition data not available"
+FC-B44AB6,screen free cash flow capital allocation,fundamentals,FUND,long,(fcf > 0),,12,,,,FAIL,47,1.711,51.064,-0.249,0.011,-1.215,-0.402,-0.061,0.0,2026-12-11 20:16,"mahine 2022-12..2026-10, ausat 694 share; FY2022-26 sirf ~4 saal, aaj ke shares (survivor) - pakka nahi; EBITDA data not available for FCF/EBITDA ratio"
+FC-F1FEBC,buy high return on capital businesses,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:16,"fund: requires long record of high return on capital, not captured by available variables"
+FC-8045FC,bearish bias after promoter bulk sale,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:16,fund: requires promoter bulk/block sale event data
+FC-7B6807,mutual fund bulk buy bullish bias,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:16,fund: requires mutual fund/insurer bulk purchase data
+FC-D57835,deficient monsoon underweight tractor makers,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:16,fund: requires monsoon deficit and tractor volume data
+FC-AB839E,preempt msci small cap inclusion buy,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:16,"fund: requires MSCI inclusion bucket data, not in variable list"
+FC-5211B8,surprise rate hike hurts realty sector,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:16,fund: No quantitative criteria; rule is qualitative sector weakness after surprise rate hike (avoid realty)
+FC-557988,accenture guidance read through for it,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:16,fund: Rule refers to external Accenture guidance; no testable fundamentals in provided list (avoid IT)
+FC-82E6E9,buy before board meeting corporate action,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:16,fund: Timing‑based rule (buy before board meeting) cannot be expressed with yearly fundamentals (long)
+FC-8D1D9E,buffett balance sheet solvency screen,fundamentals,FUND,long,(de < 0.8),,12,,,,FAIL,47,1.766,42.553,-0.194,-0.067,-1.033,-0.281,-0.07,0.0,2026-12-11 20:16,"mahine 2022-12..2026-10, ausat 857 share; FY2022-26 sirf ~4 saal, aaj ke shares (survivor) - pakka nahi; Core balance‑sheet test (debt/equity < 0.8) covered; cannot test cash>debt, preferred=0, retained‑earnings trend, treasury‑stock buybacks"
+FC-C8604A,exclude operating leases from debt to equity,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:17,fund: Requires lease‑liability data to recompute D/E; not available in variable list
+FC-250681,quality over cyclicals roce compounders buy,fundamentals,FUND,long,(roce > 15),,12,,,,FAIL,44,1.688,47.727,-0.472,-0.066,-1.497,-0.764,-0.138,0.0,2026-12-11 20:17,"mahine 2023-03..2026-10, ausat 542 share; FY2022-26 sirf ~4 saal, aaj ke shares (survivor) - pakka nahi; Tests high ROCE; cannot test Nifty weight shift, quality‑underperformance period, or sector‑level signals"
+FC-C81B4B,buy ipo after 3 to 4 quarters,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:17,fund: Rule is based on IPO age and price correction; no numeric fundamentals provided (long)
+FC-C7790E,low pb high roe value buy,fundamentals,FUND,long,(pb <= 0.6) & (roe >= 15),,12,,,,KAM DATA,0,,,,,,,,,2026-12-11 20:17,"mahine , ausat 0 share; FY2022-26 sirf ~4 saal, aaj ke shares (survivor) - pakka nahi; Growth component not quantified; exit target (≈1× book) not expressed"
+FC-1DEAF5,peg based sector allocation overweight,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:17,"fund: Needs forward PE and expected EPS growth per market‑cap segment; only PEG (pe/np_cagr) available, insufficient for ranking"
+FC-85E8DF,screener fundamental multi filter multibagger buy,fundamentals,FUND,long,(mcap > 1000) & (mcap < 5000) & (roce > 15) & (roe > 20) & (de < 0.5) & (rev_cagr > 10) & (np_cagr > 10) & (opm > 10),,12,,,,FAIL,29,-0.341,37.931,-0.919,-0.989,-1.488,0.003,-1.74,0.0,2026-12-11 20:17,"mahine 2024-06..2026-10, ausat 14 share; FY2022-26 sirf ~4 saal, aaj ke shares (survivor) - pakka nahi; Missing promoter ownership, DII holdings, public float criteria; those filters omitted"
+FC-8D6A2D,quarterly profit reserves fii holding growth check,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:17,fund: none testable
+FC-364875,fyers multibagger fundamental screening criteria,fundamentals,FUND,long,(mcap<10000)&(rev_cagr>15)&(np_cagr>20)&(roe>15)&(roce>15)&(opm>10)&(de<0.5),,12,,,,FAIL,29,0.168,31.034,-0.41,-1.352,-0.803,-0.243,-0.526,0.0,2026-12-11 20:17,"mahine 2024-06..2026-10, ausat 41 share; FY2022-26 sirf ~4 saal, aaj ke shares (survivor) - pakka nahi; promoter, pledge not testable"
+FC-C913DF,operating leverage filter pat cagr sales cagr,fundamentals,FUND,long,(np_cagr>rev_cagr),,12,,,,FAIL,32,0.755,46.875,-0.385,-0.091,-0.741,-0.853,0.124,0.0,2026-12-11 20:17,"mahine 2024-03..2026-10, ausat 574 share; FY2022-26 sirf ~4 saal, aaj ke shares (survivor) - pakka nahi; none"
+FC-B40969,institutional stake spike quarterly shareholding,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:17,fund: shareholding data not available
+FC-EB61CF,buy businesses with high fcf cagr,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:17,fund: FCF CAGR not available
+FC-46201D,credit growth exceeds nominal gdp ratio,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:17,"fund: credit growth, CD ratio not available"
+FC-FEB718,gdp minus cpi inflation filter,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:17,fund: macro data not available
+FC-C4848D,valuation below 10y average forward pe,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:17,"fund: forward PE, 10‑year avg not available"
+FC-505D39,financials derated with strong credit growth,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:17,"fund: sector PB, credit growth not available"
+FC-3945A4,hold msci inclusion candidates into rebalance close,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:17,fund: inclusion candidates not available
+FC-E4C341,avoid stocks after non mandatory promoter stake sale,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:17,fund: promoter stake sale data not available
+FC-F5E7C1,it value screen pe 14 to 15 buy,fundamentals,FUND,long,(pe >= 14) & (pe <= 15) & (np_cagr >= 34) & (div_y >= 2) & (div_y <= 3),,12,,,,KAM DATA,0,,,,,,,,,2026-12-11 20:17,"mahine , ausat 0 share; FY2022-26 sirf ~4 saal, aaj ke shares (survivor) - pakka nahi; EV/EBITDA data not available"
+FC-9028CB,promoter open market buying near ipo price,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:17,fund: IPO price and promoter buying data not available
+FC-175447,market cap to gdp above average reduce equity,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:17,fund: GDP data not available
+FC-A86113,fii inflow sector overweight long,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:17,fund: FII inflow data not available
+FC-CFCF25,india valuation premium high limits upside,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:17,fund: valuation premium data not available
+FC-D37809,it company margins expand in q2,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:17,fund: quarterly margin data not available
+FC-315416,promoter block selling bearish for stock,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:17,fund: promoter block selling data not available
+FC-7791A4,compare education companies yoy not qoq,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:17,fund: sector classification not available
+FC-6379BB,margin expansion over 200 bp follow through,fundamentals,FUND,long,(opm_chg >= 2),,12,,,,FAIL,32,0.86,40.625,-0.28,-0.045,-0.627,-0.598,0.079,0.0,2026-12-11 20:17,"mahine 2024-03..2026-10, ausat 313 share; FY2022-26 sirf ~4 saal, aaj ke shares (survivor) - pakka nahi; "
+FC-F149AB,prefer companies with order book 4x revenue,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:18,fund: order book not available
+FC-DD2833,it sector stable ebit margin with weak peers,fundamentals,FUND,long,(opm > 15) & (opm < 17) & (abs(opm_chg) < 1),,12,,,,FAIL,29,-0.39,31.034,-0.968,-0.862,-1.443,-1.76,-0.188,0.0,2026-12-11 20:18,"mahine 2024-06..2026-10, ausat 24 share; FY2022-26 sirf ~4 saal, aaj ke shares (survivor) - pakka nahi; peers' CC growth not available"
+FC-96142E,nifty at 17x pe valuation support zone,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:18,fund: Nifty P/E not available
+FC-0B6374,news based buy fund raise,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:18,fund: news not available
+FC-FE925E,promoter mps compliance block deal,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:18,fund: promoter holdings not available
+FC-55CDE8,long run index cagr eps cagr,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:18,fund: index CAGR not available
+AI-BF59E0,nifty gold 50 50 10 month sma,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:18,fund: SMA not available
+AI-B26575,market cap greater than 1000 crore,fundamentals,FUND,long,(mcap > 1000),,12,,,,FAIL,47,1.639,31.915,-0.321,-0.131,-1.798,-0.483,-0.125,0.0,2026-12-11 20:18,"mahine 2022-12..2026-10, ausat 985 share; FY2022-26 sirf ~4 saal, aaj ke shares (survivor) - pakka nahi; "
+AI-1A657B,net equity mutual fund inflow vs monthly sip disparity,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:18,fund: MF inflows and SIP inflows not available
+AI-616632,revenue guidance order inflow 52-week high breakout,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:18,fund: order inflow growth and guidance not available
+AI-BD8F90,avoid banks low casa low nim,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:18,fund: CASA and NIM data not available in the provided fundamentals
+AI-276F26,deposit growth outpaces casa growth divergence,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:18,fund: Deposit growth and CASA growth data not available
+AI-60F046,reduce position before upcoming quarterly earnings,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:18,fund: Earnings timing data not available
+AI-A6A645,market cap to gdp adjustment macro,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:18,fund: Macro Market‑Cap‑to‑GDP ratio not available
+AI-2A6D34,tilt equity allocation away from us large cap,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:18,fund: US CAPE/valuation metrics not available
+AI-3924EC,gsadf unit root test on pe ratio bubble detection,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:18,fund: Time‑series PE data required for unit‑root test not available
+AI-9B2449,water cut drop to 20-30% confirms EOR,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:18,
+AI-C99C44,gross volume drop >50% and opex >$18 avoid,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-11 20:18,
+AI-73C5FB,US tech sell-off triggers Nifty outperformance,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-11 20:18,
+AI-3C1711,delivery volume % spike signals accumulation,daily_price,STOCKS,long,(volume>2*avgvol(20)),close,10,,,,FAIL,601,0.602,55.574,-0.236,-0.237,-3.434,-0.25,-0.223,0.0,2026-12-11 20:18,4 variants 16s
+AI-797C83,order book >80% with price variation clauses,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-11 20:18,
+AI-2CABAF,shift from low-margin LT to high-margin MV,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-11 20:18,
+AI-5E587C,negative cash flow despite rising PAT warning,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-11 20:18,
+AI-804FE4,sell iron fly after earnings for IV crush,options,,,,,,,,,DATA: options,,,,,,,,,,2026-12-11 20:18,
+AI-6AD7B5,delivery volume % spike signals accumulation,daily_price,STOCKS,long,(volume>2*avgvol(20)),close,10,,,,FAIL,601,0.602,55.574,-0.236,-0.237,-3.434,-0.25,-0.223,0.0,2026-12-11 20:18,dohraav: AI-3C1711
+AI-22C43D,multi-factor growth valuation momentum portfolio,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:18,
+AI-4B7CE8,peg less than 1.5 and pe less than 40,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-11 20:18,
+AI-E880AD,avoid holding 3x short leveraged ETFs in strong momentum,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:18,
+AI-053333,nifty intraday 15min range breakout entry,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-11 20:18,
+AI-2EABBC,nifty opening range option premium trade,options,,,,,,,,,DATA: options,,,,,,,,,,2026-12-11 20:18,
+AI-83043D,inverse fair value gap intraday entry exit,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-11 20:18,
+AI-3F807F,calculate free float on listing day,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-11 20:18,
+AI-0D3C06,increase value tilt when AQR spread at 97th percentile,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-11 20:18,
+AI-DA2B86,market intrinsic valuation model for overvaluation,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:18,
+AI-9EDB41,earnings yield vs t-bond regression timing,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-11 20:18,
+AI-07B82B,cross-country regression of PE against rates and growth,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-11 20:18,
+AI-F7FC07,use funds with high securities lending revenue to reduce expense ratios,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-11 20:18,
+AI-3A23E5,avoid high dividend yield stocks and use multi-factor value composite,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-11 20:18,
+AI-1F4991,200 DMA above and double bottom near 823 long,daily_price,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:18,fixed price level (ek share ka bhaav) - har share par lagu nahi
+AI-330CCF,DCF fair value vs index price for market valuation,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:18,
+AI-71A2F0,regress index E/P with bond rates for timing,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-11 20:18,
+AI-91867D,regress country PE with rates and growth to find cheap markets,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-11 20:18,
+AI-578A90,intraday trend day cancellation if low volume and mixed sector breadth,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-11 20:18,
+AI-77EB12,three consecutive pushes at swing end reversal,daily_price,STOCKS,short,"(close > prev(close,1)) & (prev(close,1) > prev(close,2)) & (prev(close,2) > prev(close,3))",close,1,,,,FAIL,5925,-0.402,32.658,-0.049,-0.018,-5.025,-0.046,-0.053,0.0,2026-12-11 20:18,3 variants 5s
+AI-3A0961,monthly ETF selection based on inflation compass,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-11 20:18,
+AI-44E5A4,buy long-term bond funds in low rate environment,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-11 20:18,
+AI-7B5B47,derivatives settlement price using 3:00-3:30 PM VWAP,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:18,
+AI-37D8E8,index derivatives settlement using 3:00-3:30 PM VWAP,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:18,
+AI-972A1C,futures trade within 3% band of 3:15-3:30 PM VWAP,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:18,
+AI-208033,predict Nifty next day using news sentiment,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:18,
+AI-5DCA54,avoid overweight top-performing industry for next decade,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:18,
+AI-967A2A,avoid newly added index stocks for 12 months,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-11 20:18,
+AI-20EEDF,tilt to cheap/high expected return stocks within industry,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:18,
+AI-D9BAD3,select high-tech companies with non-dilutive shares and EPS growth equals revenue growth,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:18,
+AI-169793,Ivy Portfolio 10-month SMA timing strategy,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:18,
+AI-1EBE84,pairs trade on block trade misalignment,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-11 20:18,
+AI-99AD4C,low-cost option buy for fixed downside,options,,,,,,,,,DATA: options,,,,,,,,,,2026-12-11 20:18,
+AI-CD096D,liquidate 100% positions on 40% drawdown,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:18,
+AI-99BDBB,macro factor lag long entry,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-11 20:18,
+AI-8B238F,scale up short-term trading in volatility,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-11 20:18,
+AI-88DFC6,global allocation to reduce portfolio volatility,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-11 20:18,
+AI-B3B5F3,use 1-year+ basket options for leverage,options,,,,,,,,,DATA: options,,,,,,,,,,2026-12-11 20:18,
+AI-16057C,umbrella trade breakout after long tail,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-11 20:18,
+AI-BBADE0,eat tail continuation trade after swing,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-11 20:18,
+AI-BB0844,3-bar overlap breakout entry,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-11 20:18,
+AI-9E0E76,Keltner channel wide range reversal,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-11 20:18,
+AI-4C9A06,inside bar breakout fail mean-reversion entry,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-11 20:18,
+AI-6E9178,reduce equity exposure after 2 consecutive up years,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-11 20:18,
+AI-BF0E3E,VIX above average long equities,daily_price,NIFTY,long,"(vix > sma(vix,20))",next_open,10,"(vix < sma(vix,20))",,,FAIL,311,0.014,59.807,0.022,0.248,0.133,-0.126,0.169,0.0,2026-12-11 20:18,4 variants 0s
+AI-4754E0,"MF cash high buy, low sell",not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:18,
+AI-200E4A,credit spread widening bearish equity view,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-11 20:18,
+AI-9B74B9,14-bar lowest close long entry,daily_price,NIFTY,long,(close == llc(14)),next_open,1,"(close > prev(close,1))",,,KAM DATA,0,,,,,,,,,2026-12-11 20:18, 0s
+AI-70208E,"trade lower half of range buy, upper half sell",intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-11 20:18,
+AI-F98F31,momentum channel trade market order entry,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-11 20:18,
+AI-C6CCAA,one trade per day discipline,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:18,
+AI-93F714,convertible bond arbitrage buy discount short overvalued calls,options,,,,,,,,,DATA: options,,,,,,,,,,2026-12-11 20:18,
+AI-23DC7F,on the run off the run fixed income arbitrage,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-11 20:18,
+AI-5DF8BD,volatility arbitrage delta neutral implied vs realized volatility,options,,,,,,,,,DATA: options,,,,,,,,,,2026-12-11 20:18,
+AI-974322,capital structure arbitrage debt equity mispricing,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-11 20:18,
+AI-0516D3,post event trend following multi asset portfolio adaptation,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:18,
+AI-4545B8,first close below 5 sma buy exit above,daily_price,STOCKS,long,"(close < sma(close, 5)) & (prev(close, 1) >= sma(close, 5))",close,10,"close > sma(close, 5)",,,FAIL,606,0.044,61.386,0.13,0.174,3.901,0.244,0.015,1.0,2026-12-11 20:18,6 variants 30s
+AI-28B849,dcf terminal value perpetual growth rate cap,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-11 20:19,
+AI-BA7D58,mature stage return on capital terminal adjustment,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-11 20:19,
+AI-D68D83,equity value bridge adjustment operating to equity value,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-11 20:19,
+AI-8B9AE8,buy treasury bonds 7 days before month end,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-11 20:19,
+AI-CA84FF,short treasury bonds month end cover before month end,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-11 20:19,
+AI-EAF6D4,bond seasonality month end long short rotation,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-11 20:19,
+AI-A2612D,value vs growth rotation expensive market,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-11 20:19,
+AI-E857B0,price to sales regression valuation revenue cash,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-11 20:19,
+AI-47E9FC,user based platform valuation median value per user,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-11 20:19,
+AI-14CCD3,cross sectional multiple regression valuation growth beta,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-11 20:19,
+AI-43705F,sotp valuation subtract unallocated corporate expense perpetuity,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-11 20:19,
+AI-1BFA72,private company valuation adjust owner replacement salary,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-11 20:19,
+AI-979482,lowest close 14 bars long entry pip stops,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-11 20:19,
+AI-68F08A,progressive exposure position sizing on success,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:19,
+AI-01AF2C,take profit early during choppy market whipsaws,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:19,
+AI-E6A543,use fixed profit targets instead of trailing stops,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:19,
+AI-5EF504,day traders execute entries on bid or offer,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:19,
+AI-705D13,use market orders only in urgent breakout environments,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:19,
+AI-C7C7E9,monthly sip on monthly fo expiry date,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:19,
+AI-75C747,nifty pe ratio below 13 long term investment,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-11 20:19,
+AI-7BBCFC,nifty pe ratio 16 to 22 moderate risk,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-11 20:19,
+AI-5E8D90,nifty pe ratio above 27 defensive allocation hedging,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-11 20:19,
+AI-E09D48,reconstruct small cap index using daily traded value,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-11 20:19,
