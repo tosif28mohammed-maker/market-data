@@ -1,0 +1,38 @@
+{
+ "video_id": "T_wZSE3p5LY",
+ "url": "https://www.youtube.com/watch?v=T_wZSE3p5LY",
+ "title": "Hacked Larry Connors Reversal Trading Strategy Still Works Today!",
+ "channel": "The Transparent Trader",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-11 16:13",
+ "result": {
+  "title": "Hacked Larry Connors Reversal Trading Strategy Still Works Today!",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "(udaharan) Gold/silver ratio 90 ke upar gaya to silver sasta maana",
+   "(udaharan) Copper ka bhaav 3 mahine me 15% chadha"
+  ],
+  "rules": [
+   {
+    "rule": "closing price lowest over past 14 bars entry, close on next bar open, close on first profitable close, number nahi diya, Nifty",
+    "type": "positional",
+    "market": "Forex (Euro Pound)",
+    "timeframe": "daily",
+    "entry": "lowest close over 14 bars",
+    "exit": "first profitable close",
+    "stop": "number nahi diya",
+    "conditions": "closing price",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high",
+    "kind": "positional",
+    "group": "reversal",
+    "verified": ""
+   }
+  ]
+ }
+}
