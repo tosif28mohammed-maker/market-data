@@ -1,0 +1,18 @@
+video: https://tradingqna.com/t/how-is-a-contract-settled-practically/200014
+title: How is a contract settled practically?
+channel: TradingQnA (article)
+
+Trading Q&A by Zerodha - All your queries on trading and markets answered How is a contract settled practically?
+ka000 December 11, 2026, 1:39pm 1 The details here pertains to the Sensex83900CE option expired on 10-Dec-2026.
+Last Traded Price/Closing price on EOD: 68.3
+Settlement price: 0 (As the sensex closed at 83839 using VWAP of last 30 minutes)
+What happens to the contract of Sensex 83900CE sold before 3 PM (let us say, for a premium of Rs. 150) and left to expire in practical sense?
+Is it a profit of Rs. 81.7 (i.e 150-68.3) or Rs 150 (i.e 150-0)?
+In my case, I practically received Rs. 81.7 as the profit. Is that normal?
+You should be able to keep the whole ₹150 premium received, wait for broker’s EOD reconciliation.
+Your final gross profit should be ₹150 (before deducting brokerage, STT, exchange charges, GST and other applicable charges), not ₹81.70, provided you did not square off the position and allowed it to expire worthless at an official settlement price of ₹0
+My contract note shows only Rs. 81.7 as the profit. Let me see whether the broker reconciliates.
+I did not square off. But the contract note does not show Rs. 150 profit.
+The 68.3 is only the last traded price of the option. It isn’t what the exchange settles on. At expiry an option settles at its intrinsic value, and with Sensex settling at 83839 your 83900 CE was out of the money, so it settled at zero.
+What usually confuses people is the timing. Expiry settlement isn’t a trade, so it doesn’t show in the trade day contract note the way your sell does. Until the exchange settlement is processed, the P&L screen can value the open short at the closing price, which gives exactly 150 minus 68.3.
+I’d check the ledger or P&L again after the next working day for a settlement entry. If it still shows 81.7 then, send the broker that contract note and ask them to explain it.
