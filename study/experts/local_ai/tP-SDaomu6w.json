@@ -1,0 +1,35 @@
+{
+ "video_id": "tP-SDaomu6w",
+ "url": "https://www.youtube.com/watch?v=tP-SDaomu6w",
+ "title": "RSI Trading Strategy for NIFTY | Exact Entry & Exit Points Explained (Hindi)",
+ "channel": "Trading Guru",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-11 23:43",
+ "result": {
+  "title": "RSI Trading Strategy for NIFTY | Exact Entry & Exit Points Explained (Hindi)",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [],
+  "rules": [
+   {
+    "rule": "RSI 50 से अबव क्लोजिंग होने पर ट्रेड एग्जीक्यूट करें। जब आरएसआई जो है ये अभी दे रखा है हमें 52 तो ये यहां से डिक्रीज होते-होते या मार्केट गैप डाउन खुलते है। अगर ये यहां 30 से नीचे आ जाता है तो हम वहां पे ट्रेड एग्जीक्यूट करेंगे। अगर यह वापस ऊपर की तरफ मूव करता है तो हम वहां पे ट्रेड एग्जीक्यूट करेंगे।",
+    "type": "positional",
+    "market": "NIFTY",
+    "timeframe": "5 minutes",
+    "entry": "RSI 50 से अबव क्लोजिंग",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "RSI 50 से अबव क्लोजिंग",
+    "testable": "yes",
+    "data_needed": "5-minute RSI",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high",
+    "kind": "positional",
+    "group": "RSI",
+    "verified": ""
+   }
+  ]
+ }
+}
