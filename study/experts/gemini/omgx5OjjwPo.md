@@ -1,0 +1,19 @@
+# Quant Trading - A History
+स्रोत: transcript: Patrick Boyle · https://www.youtube.com/watch?v=omgx5OjjwPo · Gemini ने पढ़ा 2026-12-11 11:51 UTC
+
+## Point-by-point
+- Patrick Boyle ne Quantitative Trading ka itihaas Purane Babylon (2000 BC) se lekar modern hedge funds tak samjhaaya hai.
+- Ancient Babylonians ne sabse pehle clay tablets par fasal aur sone-chaandi ke daam record karke future prices predict karne ki koshish ki thi.
+- Thales of Miletus ne winter me saste daam par olive-presses par deposit (options contract ka shuruaati roop) diya; aage chalkar bumper harvest hone par exclusive rights ke zariye mota munaafa kamaya (Asymmetrical Risk-Reward).
+- 16th century Antwerp trader Christopher Kurz ne astrological signals ko pehli baar backtest kiya aur dekha ki agricultural commodities me lambi avadhi ke trends (Trend Following) bante hain.
+- Dojima Rice Exchange (1710, Japan) me duniyaka pehla futures market aur Munehisa Homma ne Candlestick charting banayi. Homma ka ultimate siddhant tha - jab cheezein behad mehangi ho jaati hain, to unhe wapas sasta hona hi padta hai (Mean Reversion).
+- Edward Thorp (1964) aur Victor Niederhoffer (1966) ne modern statistical arbitrage aur market microstructure par kaam shuru kiya; Niederhoffer ne news print ke font size se market reaction measure karne ka tarika nikala.
+- Morgan Stanley ke Gerry Bamberger (1985) ne Pairs Trading (Jaise Coke vs Pepsi ya Home Depot vs Lowes) shuru kiya: Jab koi bada block trade kisi ek stock ko temporary hila de par doosra na hile, tab spread ke wapas historic level par aane par trade liya jata hai.
+- AHL (Michael Adam, Martin Leuck, David Harding) ne computers ka istemal karke commodities me automated trend-following systematic strategies banayein jo aaj Winton aur Aspect Capital bani.
+- Quant trading me sabse zaroori cheez hai creative idea generation aur data par rigorous backtesting karna, taaki emotional bias khatam ho sake.
+
+## Niyam
+- [twist/yes] Statistical Arbitrage / Pairs Trading on Block Trade Disruption: Track highly correlated stock pairs (e.g., Coke vs Pepsi). Jab bada institutional block trade ek stock ke price ko temporarily misalign kar de, tab spread ke historic mean par revert hone ka trade lein. | entry: Jab do correlated stocks me se ek stock par block trade ke karan temporary price distortion aaye aur pair spread historical average se deviate ho jaye. | exit: Jab pair price spread dobara apne historical mean/average level par laut aaye. | stop: Agar spread mean-reversion ke bajaye structural breakdown karke aage nikal jaye (number nahi diya).
+- [new/partly] Asymmetric Risk Off-Season Option / Capacity Booking (Thales Setup): High uncertainty ke dauran off-season me low upfront cost/deposit dekar asset/capacity right buy karein, jisse downside fixed ho aur upside uncapped ho. | entry: Off-season ya low-demand period me jab asset/derivative ka premium/deposit behad sasta ho. | exit: High demand / peak season aane par jab underlying demand badh jaye. | stop: Shuruaat me diya gaya chhota upfront deposit hi max loss / stop loss hai.
+- [known/yes] Agricultural Commodity Trend Following Persistence: Agricultural commodities price charts par continuous structural trends banati hain, isliye inme trend-following models use karein. | entry: Commodity price me long-term breakout ya moving average crossover aane par trend direction me entry lein. | exit: Trend reversal indicator ya opposite moving average cross par exit karein. | stop: number nahi diya
+- [known/partly] Extreme Value Homma Mean Reversion Rule: Jab koi asset extreme overbought/expensive price zone me pahunch jaye, tab tezi ke peechhe bhaagne ke bajaye short/exit mean-reversion setup dhoondhein. | entry: Jab price asset ke historical valuation ya price range ke extreme upper band par ho. | exit: Jab price wapas apne average/mean price zone par pahunch jaye. | stop: number nahi diya

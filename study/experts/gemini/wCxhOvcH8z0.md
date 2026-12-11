@@ -1,0 +1,19 @@
+# Session 31: Market Timing - Non-financial and Technical Indicators (Aswath Damodaran)
+स्रोत: transcript: Aswath Damodaran · https://www.youtube.com/watch?v=wCxhOvcH8z0 · Gemini ने पढ़ा 2026-12-11 11:51 UTC
+
+## Point-by-point
+- Aswath Damodaran ne market timing ke non-financial aur technical indicators ka analysis kiya hai, jisme 153 saal (1871-2024 Shiller data) ke historical data ka upyog kiya gaya hai.
+- Spurious indicators (jaise Super Bowl indicator): paper par achhe dikhte hain (28/35 baar kaam kiya) lekin iska koi economic rationale nahi hota aur yeh purely luck/chance se chalti hain.
+- Contemporaneous vs Leading Indicators: Aise indicators jo market ke saath-saath chalte hain (jaise high-end restaurants me bankers ki bheed, money flow, ya same-period VIX spike) trade karne me bekaar hain kyunki jab tak data milta hai tab tak market move ho chuka hota hai. Sirf leading indicators hi kaam aate hain.
+- Hype / Sentiment indicators: Cocktail parties, Uber driver, shoeshine boy ya Twitter/social media par stocks ki baat hona bubble ka signal hai, lekin is par timing karna mushkil hai kyunki correction aane me 5 saal bhi lag sakte hain.
+- 153 saal ke US market data par observation: 1 down year ke baad agle saal avg return 10.14%, 1 up year ke baad 12.05%. Lekin 2 consecutive up years ke baad agle saal ka return gir kar sirf 1.78% reh jata hai.
+- January Barometer test: January ka return poore saal ke return se correlated hota hai, lekin agar January ke baad ke 11 mahine (Feb-Dec) alag se test karein toh yeh signal fail ho jata hai.
+- VIX (Volatility Index) Timing Rule: VIX badhne par same period me market girta hai, lekin VIX ke high hone ke BAAD aane wale period me stock returns average se zyada (positive) hote hain. Low VIX ke baad aane wale period me returns kam hote hain.
+- Mutual Fund Cash Position (Contrarian Signal): Mutual funds jab market se dar kar apna cash percentage badhate hain, toh contrarian traders ke liye yeh buy signal hota hai.
+
+## Niyam
+- [new/yes] 2 Consecutive Up-Years ke baad broad market equity exposure kam karein kyunki agle saal average return gir kar 1.78% reh jata hai (vs normal ~10-12%). | entry: 2 consecutive positive annual close ke baad naye saal ke pehle din position light karein ya hedge karein. | exit: 1 saal hold karne ke baad. | stop: number nahi diya
+- [new/yes] VIX Historical Average se zyada hone (VIX spike) par equities me long position lein; VIX average se neeche jaane par equity exposure kam karein. | entry: Jab VIX historical mean (jaise VIX 25 baseline) se significantly upar ho, tab index / stocks me buy entry lein. | exit: Jab VIX historical average se neeche gir jaye tab profits book karein. | stop: number nahi diya
+- [new/yes] Mutual Funds ke Cash Holding Ratio ko contrarian indicator ki tarah use karein: Jab MF cash percentage high ho tab Buy, jab cash percentage lowest par ho tab Sell. | entry: Jab aggregate mutual fund cash holding historical range ke top end par ho (extreme bearish sentiment), tab long positions banayein. | exit: Jab mutual fund cash levels historical low par aa jayein (extreme bullishness), tab exit karein. | stop: number nahi diya
+- [new/yes] Confidence Index / Credit Spread Filter: BBB Corporate Bond yield aur AAA/Treasury yield ke beech ka spread badhne par equity risk premium badhta hai, broad market par bearish view lein. | entry: Jab BBB-AAA credit spread widen hone lage, tab equity exposure kam karein ya put options hedge karein. | exit: Jab credit spread narrow hokar normal range me aaye, tab equity buy filter reset karein. | stop: number nahi diya
+- [new/no] Market Timing Indicators Filter Rule: Sirf unhi indicators par algorithmic test ya trading model banayein jo LEADING hon aur jinme saaf Economic Rationale ho; Contemporaneous (saath-saath chalne wale) ya Spurious indicators par trading hamesha loss-making hoti hai. | entry: N/A | exit: N/A | stop: N/A
