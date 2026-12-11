@@ -1,5 +1,5 @@
 # Dost ke Claude ke packet (robot ne banaye)
-Updated 2026-12-11 12:02 UTC. Pending: 27
+Updated 2026-12-11 12:03 UTC. Pending: 27
 
 Kaise: link dabao -> file download -> dost ke Claude me NAYI chat -> file attach -> sirf likho "file padho aur kaam karo" -> jo file wo de, wapas yahan Claude ko de do.
 
