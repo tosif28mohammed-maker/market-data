@@ -16,3 +16,13 @@
 - High-debt कंपनियों पर असर: data/fund में Total Debt सिर्फ़ 2023+ → पुराने events पर नहीं जाँच सकते (data gap).
 
 Sources: Outlook Money 4 Dec 2026 (RBI hike sector moves); RBI press releases (data/events_friend/rbi_policy.csv).
+
+## Fed (US) ब्याज दर → दुनिया का पैसा → India / EM  (जोड़ा 11 Dec 2026, r259)
+- कड़ी: Fed कटौती→hike पलटे (pivot) → US yield/dollar ↑ → EM (Korea/Taiwan/EEM) से पैसा निकलना → India?
+- सबूत r259 (Fed पहला hike 1994-2022, n4-6; दूसरा hike n4-5): S&P 20 दिन 5/6 बार नीचे (−2.6% vs +0.7, p0.05), EEM 20d 3/3 नीचे, TAIEX 3/4 नीचे.
+  पर Sensex 120 दिन बाद 8/8 बार ऊपर (पहला hike +15.7%, दूसरा +17.0% vs आम +6.6%) — India पर pivot का लंबा दबाव इतिहास में नहीं दिखा.
+- जिस pivot के बाद dollar (DXY) चढ़ा (2022: 60d +5.9%) वहाँ KOSPI/TAIEX/EEM 120d −11..−22%; Sensex फिर भी +5..+7%.
+- 2026 pivot (17 Sep) से 11 Dec: DXY +5.2%, KOSPI −20%, TAIEX −20.5%, EEM −14.6%, S&P −7.3%, Sensex +13.9% — 2022 जैसा dollar-ऊपर हाल, India अलग चला (FII rotation, chain fii-rotation.md).
+- Sector tilt (u1000 top-500, 2004/2015/2022): कोई sector तीनों बार chance-band के बाहर नहीं; IT 2022 −15.7 (60d) पर 2004 +9.7 → दिशा पक्की नहीं.
+- UNVERIFIED: n बहुत छोटा (4-6) — सिर्फ़ जानकारी, trade नियम नहीं.
+Sources: data/macro/fed_changes_approx.csv, data/global/*; Chase Dec 2026 Fed note (event_log 9 Dec).
