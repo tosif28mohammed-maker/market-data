@@ -1,0 +1,17 @@
+# Strong foreign inflows & softer crude prices fuel Nifty’s comeback above 25,800
+स्रोत: transcript: Zerodha Aftermarket Report (article) · https://aftermarketreport.zerodha.com/p/strong-foreign-inflows-and-softer · Gemini ने पढ़ा 2026-12-11 01:46 UTC
+
+## Point-by-point
+- Nifty 50 gap-up opening by 309 points to 25,658, touched intraday high near 25,950 at 11:40 AM, dropped to 25,650 by 1:15 PM, and finally recovered to close at 25,819.25 (+1.85%).
+- Fear & Greed index decreased from 71 to 68. High Beta 50 index rose only 0.24% while Low Volatility 30 index jumped 1.92%, signaling institutional defensive positioning despite index rally.
+- Market breadth was negative: 1,445 stocks declined vs 946 advanced (~1.5 decliners per advancer). Nifty 500 average stock rose only 0.22% while Nifty 50 index rose 1.17%, confirming a heavyweights-driven narrow index rally.
+- Institutional flows: Foreign Institutional Investors (FIIs) net bought ₹4,479 crore (17th consecutive buying session), while Domestic Institutional Investors (DIIs) net bought ₹4,019 crore.
+- Options open interest positioning for 1st December weekly expiry indicates expected move of ±440 points (range 25,394 to 26,274), with maximum Put OI at 25,500 (support) and maximum Call OI at 26,000 (resistance). Nifty 20-day moving average sits at 24,679.
+- Sectoral performance: FMCG (+3.79%), Pharma (+2.38%), and Private Banks (+2.21%) led the gains, while Media (-4.44%) was the weakest sector.
+- Rupee strengthened 40 paise to close at 92.24 against US dollar (8-month high) supported by FII inflows and softer Brent crude prices ($92/barrel).
+- Corporate & Macro news: PepsiCo ₹868 Cr greenfield plant in TN, TVS Motor ₹2,000 Cr MoU in TN, Cabinet ₹11,000 Cr scheme for construction equipment manufacturing, Wipro-BP finance AI partnership, and global tech volatility linked to Nvidia.
+
+## Niyam
+- [new/yes] Market Breadth Heavyweight Divergence Filter: Avoid aggressive broad-market long entries when Nifty 50 gains >1.5% in a single session but market breadth is negative (decliners/advancers ratio >= 1.5:1) and average Nifty 500 stock return is <=0.25%. | entry: Restrict aggressive long buying in mid/small caps when Nifty 50 rises >1.5% while decliner to advancer ratio is >=1.5:1 and Nifty 500 average stock return is <=0.25%. | exit: number nahi diya | stop: number nahi diya
+- [new/yes] High Beta vs Low Volatility Risk Appetite Rotation Filter: Rotate capital into defensive sector baskets (FMCG, Pharma) when Low Volatility 30 index outperforms High Beta 50 index by >1.5 percentage points during an index rally while India VIX remains elevated. | entry: Go long on FMCG and Pharma defensive stocks/ETFs when Low Volatility 30 daily return minus High Beta 50 daily return exceeds 1.5% alongside elevated VIX. | exit: number nahi diya | stop: number nahi diya
+- [new/yes] Weekly Expiry Options Max OI Support-Resistance Range Strategy: Trade weekly options using maximum Put Open Interest strike as primary demand floor and maximum Call Open Interest strike as primary resistance ceiling. | entry: Initiate bullish/long positions near max Put OI support level (e.g., 25,500) or short/bearish positions near max Call OI resistance level (e.g., 26,000) for the weekly option series. | exit: Exit position as price reaches opposite OI strike level or on weekly expiry day. | stop: Stop-loss outside option implied move boundaries (e.g., pricing range 25,394 to 26,274).
