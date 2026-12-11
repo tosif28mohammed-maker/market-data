@@ -1,5 +1,5 @@
 # Source study — todo (कुछ भी भूलना नहीं)
-Updated: 2026-12-10 (9/10 Dec raat Wednesday deep study r196-r239)
+Updated: 2026-12-11 (r260)
 
 ## Robot (GitHub) — दिया हुआ
 - [x] 22 Nov 22:15 Tosif: **पहले किताबें, YouTube बाद में.** gemini_reader अब: Tosif links → books (हर run 8 हिस्से तक) → YouTube queue सिर्फ़ सारी किताबें ख़त्म होने के बाद. World scan reader के बाद.
@@ -431,3 +431,8 @@ Updated: 2026-12-10 (9/10 Dec raat Wednesday deep study r196-r239)
 - [x] r257 (FC flat-year analysis, −18% dd jaankari, FII streak + oversold बेकार); test_queue 24 nipte (1404 waiting)
 - [ ] r257 forward: Sensex 2027 kalendar saal (2026 phika, 10 Dec close 83,968, YTD −1.5%) — Jan 2028 me bharna; Midcap/Smallcap par dohrana
 - [ ] auto_tester: price-level filter (`close>X`) jaise bekaar spec ko PASS na de — rule_spec me 'sirf bhaav-star' spec reject
+
+## 11 Dec
+- [ ] r260 forward: Nifty RSI2<10 >200DMA (exit close>SMA5) — har signal paper watch me ginna (30 sauda tak), koi rule change nahi
+- [ ] r260 dohrana: BankNifty + asli futures bhav (nse_hist fo/) par RSI2
+- [ ] universe500 daily 26 Nov par ruka (u1000) — universe1000.yml dispatch/cron jaanchna
