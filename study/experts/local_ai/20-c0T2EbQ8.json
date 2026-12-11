@@ -1,0 +1,36 @@
+{
+ "video_id": "20-c0T2EbQ8",
+ "url": "https://www.youtube.com/watch?v=20-c0T2EbQ8",
+ "title": "We Backtested Connors RSI: The Results Surprised Us",
+ "channel": "Quantified Strategies",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-11 09:30",
+ "result": {
+  "title": "We Backtested Connors RSI: The Results Surprised Us",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [],
+  "rules": [
+   {
+    "rule": "कॉनर्स RSI 10 से नीचे गिरता है तो एसएंडपी 500 खरीदें, अगले दिन बाजार खुलने पर खरीदें, बेचने पर समापन मूल्य कल के उच्च स्तर से ऊपर समाप्त होता है (QS एक्जिट)",
+    "type": "positional",
+    "market": "S&P 500",
+    "timeframe": "2 days",
+    "entry": "कॉनर्स RSI 10 से नीचे गिरता है",
+    "exit": "समापन मूल्य कल के उच्च स्तर से ऊपर समाप्त होता है (QS एक्जिट)",
+    "stop": "number nahi diya",
+    "target": "N/A",
+    "conditions": "कॉनर्स RSI",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "RSI",
+    "verified": ""
+   }
+  ]
+ }
+}
