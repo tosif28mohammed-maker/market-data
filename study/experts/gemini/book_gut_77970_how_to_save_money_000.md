@@ -1,0 +1,27 @@
+# How to Save Money
+स्रोत: book: gut_77970_how_to_save_money.txt · gut_77970_how_to_save_money.txt · Gemini ने पढ़ा 2026-12-11 09:20 UTC
+
+## Point-by-point
+- Systematic saving requires establishing a disciplined habit where the initial psychological resistance decreases over time through repeated adherence.
+- Budget control allocates income across standard divisions: Shelter, Food, Clothing, Operating, Savings, and Advancement based on income level and family size.
+- Investment allocation steps scale with capital: $1-$100 in savings bank at 3-4% or postal savings; $100-$1,000 in Government bonds and Treasury certificates; $1,000-$5,000 in high-grade bonds; $5,000-$10,000 in diversified securities including bonds, preferred stocks, and dividend-paying common stocks during non-inflationary periods; >$10,000 in a wider diversified spread with 20-25% in stable common stocks.
+- Bonds are categorized into Gilt-Edge (A), High-grade (B), and Medium-grade (C); Stocks are categorized into High-grade preferred (A), Medium-grade preferred (B), Speculative preferred (C), High-grade common (B), Medium-grade common (C), and Speculations (D-Z).
+- Bargain hunting in stocks involves purchasing off-season during lower economic ebbs or market depressions rather than at market peaks or inflation periods, focusing strictly on New York Stock Exchange listed companies.
+- Baby bonds allow small investors to purchase $100 denominations of corporate, railroad, and utility issues across high, medium, and speculative grades.
+- Bond acid test criteria evaluate: (1) average annual interest coverage over the last 5 years, (2) years of full interest payment without default, (3) presence of underlying senior/junior support, and (4) 7-year dividend record on preferred and common stocks.
+- Preferred and common stocks can be accumulated on installment plans to enforce disciplined savings, prioritizing companies with seasoned reliability, moderate funded debt, and dividend track records.
+- Compound interest doubles money invested at 6% in approximately 12 years when interest is left to accumulate.
+- Mutual savings banks operate under strict state laws restricting investments to US bonds, municipal bonds, and high-grade first mortgages, yielding 4 to 4.5% with depositor ownership.
+- Insurance policies (straight life and endowment) serve as structured saving instruments providing liquidity, disability waivers, and retirement income streams.
+- Employer-sponsored savings and stock purchase plans accelerate wealth accumulation through automatic salary deductions and corporate matching contributions or bonuses.
+
+## Niyam
+- [known/yes] Jab available savings $1 se $100 ke beech ho, toh 3% se 4% byaj dene wale savings bank ya postal savings stamps me jama karein. | entry: Savings available between $1 and $100 | exit: As needed for higher investment tiers | stop: number nahi diya
+- [known/yes] Jab available savings $100 se $1,000 ke beech ho, toh Government bonds, Treasury certificates aur Liberty/Victory issues kharidein. | entry: Savings available between $100 and $1,000 | exit: At bond maturity or when capital crosses $5,000 | stop: number nahi diya
+- [known/partly] Jab available savings $5,000 se $10,000 ke beech ho, toh diversified portfolio banayein jisme bonds, high-grade preferred stocks aur agar business cycle peak par na ho toh dividend-paying common stocks shamil hon. | entry: Capital range $5,000 to $10,000 and business conditions not at inflationary peak | exit: Periodic rebalancing | stop: number nahi diya
+- [known/yes] Jab total investment capital $10,000 se adhik ho, toh 20% se 25% hissa well-known, stable industrial, railway aur public utility companies ke common stocks me allocate karein. | entry: Total investment capital exceeds $10,000 | exit: Portfolio rebalancing | stop: number nahi diya
+- [known/partly] Preferred ya common stocks me kharidari tabhi karein jab business inflation ya prosperity ke peak par na ho, balki lower ebb ya depression ke dauran saste daam par milein. | entry: Market conditions at lower ebb / off-season bargain periods | exit: When market is inflated or at peak demand | stop: number nahi diya
+- [known/yes] Sirf New York Stock Exchange par listed stocks ya sound local stocks me deal karein. | entry: Stock is listed on major exchange (NYSE) | exit: Delisting or strategy exit | stop: number nahi diya
+- [known/yes] Preferred stock ko high-grade tabhi maane jab corporation ka funded debt moderate ho, preferred issue ke baad substantial dividend-paying common stock maujud ho, aur yield 6% ya usse adhika ho. | entry: Yield >= 6%, moderate funded debt, followed by dividend-paying common stock | exit: Deterioration of fundamentals | stop: number nahi diya
+- [known/yes] Common stocks ko installment par tabhi kharidein jab woh diversified list ka 20% hissa ho jisme bonds ya good preferred stocks bhi shamil hon. | entry: Common stocks form exactly 20% of a diversified bond/preferred stock portfolio | exit: Portfolio rebalancing | stop: number nahi diya
+- [known/yes] Bond reliability ke acid test ke roop me check karein: pichle 5 saal me interest charges kitni baar earn hue hain, funded debt par bina default kitne saal interest diya gaya hai, aur pichle 7 saal me preferred/common stocks par dividend record kaisa raha hai. | entry: Positive 5-year interest coverage and 7-year dividend record | exit: Default or missed interest payment | stop: number nahi diya
