@@ -1,5 +1,5 @@
 {
- "last": "2026-12-08",
+ "last": "2026-12-10",
  "open": [
   {
    "id": "T00570",
@@ -13,7 +13,7 @@
    "note": "dist -6.9% (limit -5.5%)",
    "entry_date": "2026-11-17",
    "entry_price": 262.4,
-   "days": 15
+   "days": 17
   },
   {
    "id": "T00599",
@@ -23,12 +23,12 @@
    "qty": 531,
    "signal_date": "2026-11-19",
    "sl": 171.68,
-   "target": 196.0,
+   "target": 195.13,
    "note": "SMA 56: दूरी -6.4% (सीमा -6.1%); 2021-26 जीत 71%; RSI 40; MACD नीचे (मुड़ रहा); BB %B 0.15; 50 SMA नीचे, 200 SMA नीचे; 52w high से -27%; support 185.3 / resistance 208.9, volume 1.1x",
    "entry_date": "2026-11-20",
    "entry_price": 188.05,
-   "days": 11,
-   "mark": -2703.0
+   "days": 13,
+   "mark": -2873.0
   },
   {
    "id": "T00617",
@@ -42,7 +42,7 @@
    "note": "dist -8.7% (limit -4.2%)",
    "entry_date": "2026-11-25",
    "entry_price": 163.17,
-   "days": 10
+   "days": 12
   },
   {
    "id": "T00618",
@@ -56,7 +56,7 @@
    "note": "dist -3.9% (limit -3.4%)",
    "entry_date": "2026-11-25",
    "entry_price": 384.25,
-   "days": 10
+   "days": 12
   },
   {
    "id": "T00654",
@@ -70,73 +70,7 @@
    "note": "dist -3.7% (limit -3.5%)",
    "entry_date": "2026-12-02",
    "entry_price": 10213.0,
-   "days": 5
-  },
-  {
-   "id": "T00740",
-   "strategy": "EQ_FOCUS",
-   "symbol": "PCJEWELLER",
-   "side": "Buy",
-   "qty": 6451,
-   "signal_date": "2026-12-04",
-   "sl": 13.58,
-   "target": 15.79,
-   "note": "HMA 2: दूरी -2.3% (सीमा -1.5%); 2021-26 जीत 56%; RSI 56; MACD नीचे; BB %B 0.64; 50 SMA ऊपर, 200 SMA ऊपर; 52w high से -25%; support 13.8 / resistance 16.4, volume 1.9x",
-   "entry_date": "2026-12-07",
-   "entry_price": 15.5,
-   "days": 2,
-   "mark": 1677.0
-  },
-  {
-   "id": "T00749",
-   "strategy": "EQ_FOCUS",
-   "symbol": "WEBELSOLAR",
-   "side": "Buy",
-   "qty": 1375,
-   "signal_date": "2026-12-07",
-   "sl": 63.17,
-   "target": 78.41,
-   "note": "HMA 2: दूरी -1.8% (सीमा -1.6%); 2021-26 जीत 48%; RSI 64; MACD ऊपर; BB %B 0.86; 50 SMA ऊपर, 200 SMA नीचे; 52w high से -43%; support 61.8 / resistance 76.6, volume 5.5x",
-   "entry_date": "2026-12-08",
-   "entry_price": 72.68,
-   "days": 1,
-   "mark": 5912.0
-  },
-  {
-   "id": "T00759",
-   "strategy": "FUT_EXP",
-   "symbol": "NIFTY",
-   "side": "Long",
-   "qty": 65,
-   "entry_date": "2026-12-08",
-   "entry_price": 25935.35,
-   "sl": null,
-   "target": null,
-   "days": 0,
-   "note": "expiry-day close"
-  },
-  {
-   "id": "T00760",
-   "strategy": "OPT_BUY_EXP",
-   "symbol": "NIFTY 25950 CE",
-   "side": "Buy",
-   "qty": 65,
-   "entry_date": "2026-12-08",
-   "entry_price": 213.45,
-   "entry_val": 213.45016119377942,
-   "legs": [
-    [
-     "C",
-     25950,
-     1,
-     "2026-12-15"
-    ]
-   ],
-   "expiry": "2026-12-15",
-   "days": 0,
-   "sl": null,
-   "target": null,
-   "note": "VIX 14.4"
+   "days": 6
   },
   {
    "id": "T00761",
@@ -162,10 +96,11 @@
     ]
    ],
    "expiry": "2026-12-15",
-   "days": 0,
+   "days": 2,
    "sl": null,
    "target": null,
-   "note": "credit 74.4 pts, VIX 14.4"
+   "note": "credit 74.4 pts, VIX 14.4",
+   "mark": 1491.0
   },
   {
    "id": "T00762",
@@ -203,16 +138,51 @@
     ]
    ],
    "expiry": "2026-12-15",
-   "days": 0,
+   "days": 2,
    "sl": null,
    "target": null,
-   "note": "credit 51.0 pts, VIX 14.4"
+   "note": "credit 51.0 pts, VIX 14.4",
+   "mark": 944.0
   }
  ],
- "pending": [],
- "seq": 770,
- "gap_last": "2026-12-09",
- "usfade_last_BANKNIFTY": "2026-12-08",
- "usfade_last_NIFTY": "2026-12-08",
- "usfadeopt_last": "2026-12-08"
+ "pending": [
+  {
+   "id": "T00772",
+   "strategy": "EQ_FOCUS",
+   "symbol": "63MOONS",
+   "side": "Buy",
+   "qty": 0,
+   "signal_date": "2026-12-09",
+   "sl": 863.17,
+   "target": 1041.72,
+   "note": "HMA 2: दूरी -3.7% (सीमा -1.6%); 2021-26 जीत 55%; RSI 68; MACD ऊपर (मुड़ रहा); BB %B 1.15; 50 SMA ऊपर, 200 SMA ऊपर; 52w high से -3%; support 851.0 / resistance 1037.0, volume 26.2x"
+  },
+  {
+   "id": "T00774",
+   "strategy": "EQ_DIP",
+   "symbol": "BHARTIARTL",
+   "side": "Buy",
+   "qty": 0,
+   "signal_date": "2026-12-10",
+   "sl": 1928.92,
+   "target": 2058.75,
+   "note": "dist -2.9% (limit -2.4%)"
+  },
+  {
+   "id": "T00775",
+   "strategy": "EQ_DIP",
+   "symbol": "RELIANCE",
+   "side": "Buy",
+   "qty": 0,
+   "signal_date": "2026-12-10",
+   "sl": 1232.99,
+   "target": 1331.83,
+   "note": "dist -4.0% (limit -3.5%)"
+  }
+ ],
+ "seq": 780,
+ "gap_last": "2026-12-10",
+ "usfade_last_BANKNIFTY": "2026-12-10",
+ "usfade_last_NIFTY": "2026-12-10",
+ "usfadeopt_last": "2026-12-10"
 }
