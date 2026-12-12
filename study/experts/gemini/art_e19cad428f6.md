@@ -1,0 +1,14 @@
+# Gold price prediction 2027: 10% downside or 20% rally for MCX gold rate as US Fed signals 50 bps rate hike in 2027?
+स्रोत: transcript: LiveMint markets (article) · https://www.livemint.com/market/stock-market-news/gold-price-prediction-2027-10-downside-or-20-rally-for-mcx-gold-rate-as-us-fed-signals-50-bps-rate-hikes-in-2027-11796891039000.html · Gemini ने पढ़ा 2026-12-12 01:44 UTC
+
+## Point-by-point
+- World Gold Council (WGC) Valuation Framework ke mutabiq gold ka risk-reward asymmetric hai: Baseline case me +/- 5% range-bound reh sakta hai.
+- Bullish Scenario (Gold allocation): Jab economic slowdown ya financial market correction (jaise AI trade unwinding) shuru ho, interest rates me katauti ho aur US dollar kamzor ho, tab gold me 10% se 20% (aur severe stress me isse bhi zyada) ki rally dekhi ja sakti hai.
+- Bearish Scenario: Agar inflation ziddi rahe aur Fed rate hikes jari rakhe ya dollar index mazboot ho, toh downside maximum 10% se 15% tak simit rehta hai kyunki central bank demand (>700 tonnes per year) structural support deti hai.
+- Augmont Technical Range Trading Setup (Gold): Range-bound market me $3,700 (MCX par lagbhag ₹1,28,500) ke support level ke paas buy karein aur $3,850 (MCX par lagbhag ₹1,31,000) resistance ke paas sell/exit karein.
+- Augmont Technical Range Trading Setup (Silver): $44.5 (MCX par lagbhag ₹1,57,000) support ke paas buy karein aur $47.0 (MCX par lagbhag ₹1,65,000) resistance ke paas sell/profit-book karein.
+
+## Niyam
+- [new/yes] Gold Range-Bound Trading: MCX Gold ya Spot Gold me defined support ($3,700 / ₹1,28,500) ke paas aane par buy karein aur resistance zone ($3,850 / ₹1,31,000) ke paas exit/short karein. | entry: Gold price support level $3,700 ya MCX ₹1,28,500 ke paas pahunchne par long buy karein | exit: Resistance level $3,850 ya MCX ₹1,31,000 ke paas aate hi target book karein | stop: Support level ke thik neeche closing basis par (specific stop-loss number nahi diya)
+- [new/yes] Silver Range-Bound Trading: MCX Silver ya Spot Silver me $44.5 (₹1,57,000) support ke paas buy karein aur $47 (₹1,65,000) resistance par exit karein. | entry: Price support level $44.5 (MCX ₹1,57,000) ke paas test karne par buy karein | exit: Resistance level $47.0 (MCX ₹1,65,000) ke paas target book karein | stop: Support level ke neeche break hone par (exact number nahi diya)
+- [new/partly] Macro Gold Asymmetry Allocation: Jab financial market correction ya economic growth me slowdown ke sanket milein aur US Dollar Index v Treasury yields girne lagein, tab Gold me position badhayein kyunki downside 10-15% tak capped rehta hai jabki upside 10-20%+ asymmetric hota hai. | entry: Equity markets me sharp correction, rate-cut cycle shuru hone ya dollar index me continuous kamzori ke sanket aane par gold buy karein | exit: Macro recovery poori hone aur Fed hawkish cycle dobara shuru hone par | stop: Baseline entry se 10-15% downside drawdown par structural stop

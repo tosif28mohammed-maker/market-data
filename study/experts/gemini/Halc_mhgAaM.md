@@ -1,0 +1,19 @@
+# RBI Policy Shift and Macro Economic Impact Under Sanjay Malhotra's Tenure
+स्रोत: NDTV Profit (YouTube) · https://www.youtube.com/watch?v=Halc_mhgAaM · Gemini ने पढ़ा 2026-12-12 01:44 UTC
+
+## Point-by-point
+- Sanjay Malhotra took charge as the 26th Governor of the Reserve Bank of India on December 11, 2024, for an initial 3-year term.
+- External headwinds during his tenure included US tariffs affecting trade and growth risks, and geopolitical tensions such as the US-Israel-Iran conflict.
+- Macroeconomic stress factors featured higher crude oil prices increasing inflation risks, trade uncertainty, and capital outflows pressuring the Indian Rupee down to near 97 against the US dollar.
+- Repo rate trajectory adjusted during his leadership: 6.50% in Dec 2024 (baseline), reduced by 25 bps to 6.25% in Feb 2025, further reduced by 25 bps to 6.00% in Apr 2025, and cut by 50 bps to 5.50% in Jun 2025 to support domestic growth amidst tariff pressures.
+- Subsequent repo rate hikes occurred later in the cycle: increased by 25 bps to 5.25% in Dec 2025, further increased by 25 bps to 5.50% in Oct 2026, and raised by 50 bps to 6.00% in Dec 2026.
+- Cash Reserve Ratio (CRR) was reduced by a cumulative 100 bps to 3.00% delivered in four equal 25-bps cuts, injecting nearly ₹2.5 lakh crore of liquidity into the banking system.
+- Banking sector health improved during this period of stability despite external shocks: Gross NPAs dropped from 2.05% (Sept 2025) to 1.52% (Sept 2026); Net NPAs declined from 0.47% to 0.34%; Return on Assets (ROA) improved from 1.32% to 1.35%; Return on Equity (ROE) rose from 13.05% to 13.59%.
+- MSES Credit support: Collateral-free credit limits for micro and small enterprises were doubled to ₹20 lakh (marking the first revision since 2010), with banks extending limits up to ₹25 lakh as per internal policies.
+- Forex and Currency Stabilization Measures: The RBI introduced a special USD-INR swap window, cancelled INR-linked forex derivatives that could not be rebooked, and launched the FCNR(B) deposit scheme which attracted $132.98 billion in fresh inflows to support the rupee and boost forex reserves.
+- OMC support measure: Permitted Oil Marketing Companies (OMCs) to buy dollars directly from the Reserve Bank of India, resulting in an orderly appreciation of the Rupee.
+
+## Niyam
+- [new/yes] Jab central bank (RBI) external macro shocks (jaise geopolitical conflicts, crude oil spike, ya currency depreciation near lows) ke dauran CRR me cut kare aur liquidity infuse kare, toh banking sector ke Gross/Net NPAs aur ROA/ROE me improvement aane par banking stocks me long position lein. | entry: CRR cut aur liquidity injection ke baad banking stocks me fundamental improvement (NPA decline) confirm hone par | exit: Macroeconomic tightening ya repo rate hike cycle shuru hone par | stop: External geopolitical ya currency shocks ke aur zyada deep hone par
+- [new/yes] Jab rupee dollar ke mukable critical low levels par pahunch jaye aur central bank FCNR(B) deposit schemes ya special USD-INR swap windows announce kare, toh forex inflows badhne par currency-sensitive export/import sectors ke liye macro positioning karein. | entry: FCNR(B) deposit scheme announcement aur USD-INR swap window khulne par | exit: Forex reserves stable hone aur rupee ke range-bound hone par | stop: Geopolitical tensions aur crude oil prices ke naye extreme highs par jaane par
+- [new/yes] Micro and Small Enterprises (MSEs) ke liye jab collateral-free credit limits ko double kiya jaye (jaise ₹10 lakh se ₹20 lakh), toh un smallcap aur SME lenders/borrowers ko target karein jinke working capital constraints ease hote hain. | entry: Collateral-free credit limit revision aur working capital expansion policy aane par | exit: Credit growth me slowdown ya SME default rates badhne par | stop: Interest rate tightening cycle ke tez hone par
