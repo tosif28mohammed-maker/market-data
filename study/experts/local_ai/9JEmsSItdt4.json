@@ -1,0 +1,41 @@
+{
+ "video_id": "9JEmsSItdt4",
+ "url": "https://www.youtube.com/watch?v=9JEmsSItdt4",
+ "title": "The Strategy That Made Him $1.1 Million In 12 Months",
+ "channel": "TradingLab",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-12 21:03",
+ "result": {
+  "title": "The Strategy That Made Him $1.1 Million In 12 Months",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "5-minute timeframe is used for this strategy.",
+   "Settings for the Donchian Channels: length 96, line color red.",
+   "Settings for the LWTI: period 25, smoothing period 20.",
+   "Volume indicator settings: ma length 30, white color for moving average."
+  ],
+  "rules": [
+   {
+    "rule": "Price touches the upper red line, LWTI is green, and volume bars are above the white line and green for entry; stop loss is set below the middle orange line or at the recent swing low; take profit is set at a 2:1 risk to reward ratio.",
+    "type": "positional",
+    "market": "any",
+    "timeframe": "5 minutes",
+    "entry": "Price touches the upper red line, LWTI is green, and volume bars are above the white line and green",
+    "exit": "N/A",
+    "stop": "Below the middle orange line or at the recent swing low",
+    "target": "2:1 risk to reward ratio",
+    "conditions": "Donchian Channels, LWTI, volume",
+    "testable": "yes",
+    "data_needed": "5-minute OHLC, LWTI, volume",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high",
+    "kind": "positional",
+    "group": "trading strategy",
+    "verified": ""
+   }
+  ]
+ }
+}
