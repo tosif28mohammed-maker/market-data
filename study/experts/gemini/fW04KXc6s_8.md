@@ -1,0 +1,16 @@
+# Solar Manufacturing Sector Analysis and Investment Rules
+स्रोत: transcript: Stock Market Kannada · https://www.youtube.com/watch?v=fW04KXc6s_8 · Gemini ने पढ़ा 2026-12-12 12:02 UTC
+
+## Point-by-point
+- Solar sector analysis involves four major steps: 1. Polysilicon (fully imported, not commercialized in India), 2. Ingot and Wafer (domestic capacity 8.12 GW, no recent additions), 3. Cell (core technology where margins and profit pool reside, domestic capacity 42 GW), 4. Module (assembly stage, high capacity of 233 GW which is 7x cell capacity, lower entry barriers and low utilization around 35-40%).
+- Pricing difference: Non-DCR topcon module price is ₹14.20 per watt while DCR topcon module price is ₹22.30 per watt (as of April 2026 data by JMK Research), creating an ₹8 per watt difference due to government ALMM regulations requiring domestic cells for government-backed projects.
+- Margin divergence: Integrated companies with cell manufacturing enjoy high EBITDA margins (~31%), partially integrated companies have ~17.6%, while pure module assemblers have low margins (~7.7%).
+- Four key numbers to track for any solar company: 1. EBITDA per watt, 2. DCR share in total sales, 3. Ratio of own cell capacity to module capacity, 4. Order book execution speed to revenue conversion.
+- Cyclical P/E trap: When cyclical stocks show very low P/E ratios due to peak profits, it is a danger zone and time to exit rather than enter, because margins and profits are likely to decline subsequently.
+- Key monitoring indicators for exit or entry: Track MNRE ALMM list revisions monthly, additions to cell capacity (watch if capacity exceeds demand and touches 60-80 GW leading to margin compression), module capacity utilization (good if it improves from 35-40% towards 50-65%), and DCR vs Non-DCR price convergence.
+
+## Niyam
+- [new/yes] Solar sector me pure module assemblers ke bajaye cell manufacturing capacity wali companies ko chunen kyunki margin pool cell stage par hota hai. | entry: Jab company ke paas apni cell manufacturing capacity ho aur EBITDA per watt high ho. | exit: Jab cell capacity demand ko cross kar le aur margins decline hone lagen. | stop: number nahi diya
+- [new/yes] Cyclical solar manufacturing stocks me low P/E ratio dekh kar entry na len kyunki peak earnings ke baad margins girne par P/E badh jata hai; yeh exit ka samay hota hai. | entry: number nahi diya | exit: Jab cyclical peak profits ke chalte P/E ratio bahut kam dikhe. | stop: number nahi diya
+- [new/yes] Solar module assembly companies me tabhi invest karein ya hold karein jab unki capacity utilization 35-40% se badhkar 50% - 65% ya usse upar pahunch jaye. | entry: Jab module capacity utilization 50% se 65% ke beech ya usse upar trend karne lage. | exit: Jab capacity utilization low (35-40%) par bani rahe aur overcapacity ke chalte margins dabne lagen. | stop: number nahi diya
+- [new/yes] MNRE ki ALMM List revisions aur monthly cell capacity additions ko track karein; agar domestic cell capacity demand (jaise ~60 GW) ko cross kar deti hai toh sector se exit karne ka vichar karein. | entry: Jab cell capacity demand se kam ho aur DCR modules ke liye high pricing/margins mil rahe hon. | exit: Jab total cell capacity 60-80 GW ke level ko cross karke demand se aage nikal jaye. | stop: number nahi diya
