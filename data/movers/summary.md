@@ -1,15 +1,15 @@
-# Movers review — 15 din ka hisaab
+# Movers review — 16 din ka hisaab
 
       shares  robot_list  news_pehle  andhera
 side                                         
-DOWN     281          11          18       39
-UP       281           5          17       19
+DOWN     283          11          18       39
+UP       283           5          17       19
 
 (%) robot_list = hamari kharid list mein the; news_pehle = 9:15 se pehle hamari files mein khabar; andhera = koi ishaara nahi
 
 ## Wajah (sab din)
 cause
-pata nahi (khabar nahi mili)    213
+pata nahi (khabar nahi mili)    217
 nateeje (results)               175
 poora sector                     35
 deal / M&A / stake               31
