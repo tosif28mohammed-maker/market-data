@@ -519,3 +519,24 @@
 {"rule_id": "AI-A6A645", "spec": null, "partial": "Macro Market‑Cap‑to‑GDP ratio not available", "model": "openai/gpt-oss-20b"}
 {"rule_id": "AI-2A6D34", "spec": null, "partial": "US CAPE/valuation metrics not available", "model": "openai/gpt-oss-20b"}
 {"rule_id": "AI-3924EC", "spec": null, "partial": "Time‑series PE data required for unit‑root test not available", "model": "openai/gpt-oss-20b"}
+{"rule_id": "AI-C99C44", "spec": null, "partial": "Requires gross volume change and per‑barrel OPEX data not present in the fundamentals list.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-797C83", "spec": null, "partial": "Needs order‑book composition and hedging information which are not available among the listed variables.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-2CABAF", "spec": null, "partial": "Selection depends on segment‑specific EBITDA margins and capacity‑expansion status, data not included in the provided fundamentals.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-5E587C", "spec": {"entry": "(ocf_np < 0) & (np_g > 0)", "side": "avoid", "hold_months": 12}, "partial": "None", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-4B7CE8", "spec": {"entry": "(peg < 1.5) & (pe < 40)", "side": "long", "hold_months": 12}, "partial": "None", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-3F807F", "spec": null, "partial": "Requires share‑structure details (pre‑IPO promoter/public/anchor shares) not in the fundamentals set.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-0D3C06", "spec": null, "partial": "Relies on an AQR value‑spread metric unavailable in the given data.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-F7FC07", "spec": null, "partial": "Needs ETF/fund revenue‑sharing and expense‑ratio information not provided.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-3A23E5", "spec": null, "partial": "Avoidance based on \"high\" dividend yield but no quantitative threshold is defined; dividend yield alone is present.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-28B849", "spec": null, "partial": "Involves DCF terminal‑growth assumptions and risk‑free rate proxy, which are outside the listed fundamentals.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-BA7D58", "spec": null, "partial": "rule describes valuation methodology (terminal ROC adjustment) not testable with listed fundamentals", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-D68D83", "spec": null, "partial": "equity bridge calculation requires asset‑level data not in the list", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-A2612D", "spec": null, "partial": "allocation rotation based on market‑wide performance; no per‑stock metric provided", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-E857B0", "spec": null, "partial": "requires regression on log‑revenues, growth and cash‑to‑revenue, not a simple threshold", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-47E9FC", "spec": null, "partial": "needs active‑user count and market‑value‑per‑user, unavailable in fundamentals", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-14CCD3", "spec": null, "partial": "needs regression using growth, payout ratio, beta; not expressible as a direct comparison", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-43705F", "spec": null, "partial": "SOTP valuation of divisions and HQ expenses cannot be captured with given variables", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-1BFA72", "spec": null, "partial": "adjustment for owner labor requires expense detail not provided", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-75C747", "spec": {"entry": "(pe<13)", "side": "long", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-7BBCFC", "spec": {"entry": "(pe>=16)&(pe<=22)", "side": "long", "hold_months": 48}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-5E8D90", "spec": {"entry": "(pe > 27)", "side": "avoid", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
