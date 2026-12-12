@@ -7,14 +7,14 @@
 /home/runner/work/market-data/market-data/study/research/claims/pwl_pwh_trap.py:21: Pandas4Warning: Series.values returning an object-dtype ndarray for PeriodDtype dtype is deprecated. In a future version, this will return the underlying ExtensionArray instead. Use 'Series.to_numpy()' to get a NumPy array, or 'Series.array' to get the ExtensionArray.
   PWL = WL.shift(1).reindex(wk.values); PWL.index = dates
  side grp       era     n  win  t1_hit  t2_hit   avg   med  avgwin  avgloss  days
- LONG ctl   2003-12  3995 40.8    40.2    21.0 -0.71 -2.30    4.64    -4.41   2.7
- LONG ctl   2013-20  3426 43.8    43.0    22.4 -0.21 -1.75    3.76    -3.31   2.9
- LONG ctl   2021-26  2567 42.8    41.8    22.7 -0.27 -1.60    3.46    -3.06   3.0
- LONG ctl Nov23-now  1314 42.8    42.0    23.7 -0.26 -1.57    3.44    -3.04   2.9
- LONG ctl    last6m   204 39.2    38.7    22.1 -0.64 -1.73    2.98    -2.98   2.3
- LONG ctl    last4m   132 39.4    38.6    22.7 -0.55 -1.60    3.14    -2.94   2.2
- LONG ctl    last2m    59 49.2    47.5    32.2 -0.06 -1.53    3.66    -3.66   2.5
- LONG ctl       ALL  9988 42.4    41.6    21.9 -0.43 -1.88    4.02    -3.70   2.9
+ LONG ctl   2003-12  3992 42.0    41.2    21.9 -0.55 -2.22    4.71    -4.36   2.7
+ LONG ctl   2013-20  3371 42.6    41.9    21.8 -0.34 -1.79    3.68    -3.32   2.9
+ LONG ctl   2021-26  2605 45.3    44.3    24.0 -0.12 -1.49    3.40    -3.04   3.0
+ LONG ctl Nov23-now  1336 44.0    43.0    23.7 -0.18 -1.61    3.42    -3.01   2.9
+ LONG ctl    last6m   218 40.4    39.4    20.6 -0.53 -1.87    3.29    -3.11   2.6
+ LONG ctl    last4m   140 41.4    40.7    22.1 -0.40 -1.85    3.48    -3.14   2.6
+ LONG ctl    last2m    70 50.0    48.6    28.6  0.03 -0.01    3.64    -3.59   3.0
+ LONG ctl       ALL  9968 43.0    42.2    22.4 -0.37 -1.82    4.00    -3.67   2.9
  LONG sig   2003-12 29676 45.9    44.0    24.4 -0.22 -2.05    5.39    -4.99   4.0
  LONG sig   2013-20 27654 48.3    46.3    25.3  0.08 -1.40    4.17    -3.75   4.1
  LONG sig   2021-26 20549 46.8    45.2    24.5 -0.06 -1.49    3.77    -3.44   4.0
@@ -23,14 +23,14 @@
  LONG sig    last4m  1241 42.7    41.0    22.4 -0.20 -1.62    3.52    -2.97   3.3
  LONG sig    last2m   532 46.1    43.4    24.8  0.01 -1.45    3.91    -3.31   3.2
  LONG sig       ALL 77879 47.0    45.2    24.7 -0.07 -1.63    4.52    -4.15   4.1
-SHORT ctl   2003-12  3785 37.7    36.9    17.4 -0.80 -2.35    5.14    -4.40   2.8
-SHORT ctl   2013-20  3271 39.6    38.8    19.3 -0.46 -1.85    3.93    -3.34   2.9
-SHORT ctl   2021-26  2380 41.2    40.1    20.8 -0.34 -1.53    3.32    -2.91   2.8
-SHORT ctl Nov23-now  1251 43.4    42.4    22.5 -0.24 -1.40    3.19    -2.88   2.8
-SHORT ctl    last6m   225 43.6    42.2    22.7 -0.22 -1.41    2.87    -2.61   2.9
-SHORT ctl    last4m   153 45.8    44.4    25.5 -0.06 -1.29    2.87    -2.52   2.8
-SHORT ctl    last2m    67 49.3    47.8    31.3  0.25 -0.98    3.30    -2.72   2.2
-SHORT ctl       ALL  9436 39.3    38.4    18.9 -0.57 -1.90    4.24    -3.67   2.8
+SHORT ctl   2003-12  3749 39.6    38.6    18.0 -0.67 -2.21    5.15    -4.48   2.9
+SHORT ctl   2013-20  3219 41.1    40.1    19.3 -0.36 -1.77    3.89    -3.33   2.9
+SHORT ctl   2021-26  2388 41.5    40.7    19.7 -0.35 -1.54    3.40    -3.00   2.8
+SHORT ctl Nov23-now  1261 40.1    39.6    18.7 -0.48 -1.60    3.27    -3.00   2.7
+SHORT ctl    last6m   224 37.5    36.6    17.9 -0.64 -1.57    2.82    -2.72   2.3
+SHORT ctl    last4m   150 42.0    40.7    18.0 -0.42 -1.32    2.74    -2.72   2.4
+SHORT ctl    last2m    73 37.0    35.6    17.8 -0.57 -1.86    3.39    -2.90   1.9
+SHORT ctl       ALL  9356 40.6    39.7    18.8 -0.48 -1.84    4.25    -3.71   2.9
 SHORT sig   2003-12 37580 41.5    39.4    18.8 -0.86 -2.35    5.20    -5.15   4.0
 SHORT sig   2013-20 32509 44.9    42.9    21.7 -0.12 -1.68    4.04    -3.51   3.9
 SHORT sig   2021-26 23941 45.3    43.5    22.0 -0.08 -1.46    3.64    -3.16   3.7
