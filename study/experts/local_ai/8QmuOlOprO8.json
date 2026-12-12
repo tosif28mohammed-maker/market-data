@@ -1,0 +1,35 @@
+{
+ "video_id": "8QmuOlOprO8",
+ "url": "https://www.youtube.com/watch?v=8QmuOlOprO8",
+ "title": "A QQQ Trading Strategy With a 3.94 Profit Factor",
+ "channel": "Quantified Strategies",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-12 12:16",
+ "result": {
+  "title": "A QQQ Trading Strategy With a 3.94 Profit Factor",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "RSI, EMA, and rolling VWAP are used together.",
+   "Backtest showed 215 trades and a 3.94 profit factor."
+  ],
+  "rules": [
+   {
+    "rule": "RSI 3 value should be below 22, 100-day EMA value should be higher than 5 trading days ago, QQQ should be below 1% of its 10-day rolling VWAP, buy on next open and exit when RSI goes above 55",
+    "type": "positional",
+    "market": "QQQ",
+    "timeframe": "intraday",
+    "entry": "RSI 3 < 22, 100-day EMA > 5 trading days ago, QQQ < 1% of 10-day rolling VWAP",
+    "exit": "RSI 55",
+    "stop": "number nahi diya",
+    "conditions": "RSI, EMA, 10-day rolling VWAP",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high"
+   }
+  ]
+ }
+}
