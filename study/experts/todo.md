@@ -434,10 +434,16 @@ Updated: 2026-12-11 (r260)
 
 ## 11 Dec
 - [ ] r260 forward: Nifty RSI2<10 >200DMA (exit close>SMA5) — har signal paper watch me ginna (30 sauda tak), koi rule change nahi
-- [ ] r260 dohrana: BankNifty + asli futures bhav (nse_hist fo/) par RSI2
+- [x] r260 dohrana BankNifty (r262: placebo jaisa). [ ] asli futures bhav (nse_hist fo/, 6 Nov ke baad ruka) par RSI2 — data aane par
 - [ ] universe500 daily 26 Nov par ruka (u1000) — universe1000.yml dispatch/cron jaanchna
 
 ## 12 Dec
 - [ ] r261 forward: gold 27 Nov 2026 (3,639.6) से 60d (~24 Feb 2027) और 120d (~20 May 2027) — dollar-surge के बाद gold ऊपर? (UNCLEAR, p threshold पर निर्भर)
 - [ ] i311: US AI-capex डर दिन → Indian transformer/wire/genset exporters 5/20d (u1000 26 Nov के बाद data भरना पहले)
 - [ ] GAPFADE live (Oct-Dec, n150) +0.04%/सौदा बनाम replay (Aug-Oct, n280) +0.56% — 200 live सौदों पर फ़ैसला: size आधा या बंद (d06 guardrail से)
+
+## 12 Dec 21:11 run
+- [x] r262 local-AI ke 3 Quantified Strategies niyam Nifty/BankNifty par → बेकार; RSI2 BankNifty placebo jaisa
+- [ ] collector: 'NSE circulars' feed fail (12 Dec 15:03 UTC) — agle run me dekhna, 2 din lagatar fail ho to URL badalna
+- [ ] local AI (qwen2.5:7b) quality: 90 me 22 'useful' par zyadatar aam salah / 'number nahi diya' — prompt me 'sirf number wale niyam' sakht karna (office-PC script, Tosif ke PC par)
+- [ ] VCP / High Tight Flag (dCP4wYqiXL4, 7fqtRfrOfAw) — HTF: 8 hafte me +100% phir <25% flag; u1000 data 26 Nov ke baad bharne par stocks par test
