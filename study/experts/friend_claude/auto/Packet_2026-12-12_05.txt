@@ -1,0 +1,667 @@
+===== INSTRUCTIONS (follow exactly) — Packet_2026-12-12_05, 45 videos =====
+ROLE: You are a meticulous trading-research analyst for an Indian retail trader. Quality over speed. Read EVERYTHING in this file.
+
+CHAT RULE: Do NOT write the answer in the chat. Create ONE downloadable file named Packet_2026-12-12_05_answer.md containing the whole output below. In the chat write only one line: "File ready". (Write more in chat only if something is truly blocking.)
+
+INPUT: Below are 45 stock-market YouTube videos (mostly Indian: Nifty, BankNifty, stocks, options, futures, gold, mutual funds; some global). Each comes in one of two types:
+- GEMINI NOTES: another AI already summarised the video. Check it critically: rewrite the rules into exact testable form, fix vague ones, mark anything that looks wrong or illogical.
+- FILTERED TRANSCRIPT: a robot kept only the transcript lines with numbers/methods ("..." = lines removed). Auto-captions can be wrong: if a number looks wrong, write it as heard + "(transcript may be wrong)".
+
+DO NOT INCLUDE: speaker's life story, money made/lost, portfolio, followers; course/app/Telegram/broker promotion; generic advice everyone repeats (discipline, emotions, 1:2 risk-reward, diversify, long term, don't over-trade) unless it has an unusual specific number or condition.
+
+DO INCLUDE (every number given): setups and how to identify them; timing (time of day, weekday, expiry, month, season, events); entry, stop-loss, target/exit, trailing, position size, option strike/expiry; filters (MAs, indicators, volume, OI, VIX, gap); instruments; speaker's claimed statistics (as CLAIM to test); stock-selection criteria (ROE, debt, growth, promoter, valuation) and themes; logical/qualitative investing principles; forecasts with time frame. If a number is not given write "number not given" — never guess.
+
+OUTPUT (inside the file):
+For each video:
+### Video N: <title> | <channel> | <video_id>
+Useful: YES / PARTLY / NO (if NO: one line why, next video)
+A. Key points (numbered, short, complete)
+B. Rules — Rule / Type (intraday, swing, positional, options, futures, investing, macro, other) / Market / Timeframe / Entry / Stop / Exit / Conditions / Data needed / Testable (yes, partly, no) / Claim / Clarity (high, medium, low)
+C. Forecasts to track (with date)
+D. Your comment (max 3 lines): what is new or unusual, and any weakness in the logic.
+
+At the end:
+1. Top 10 most promising rules across all videos, one line why each.
+2. One CSV block (```csv ... ```), one row per rule, columns exactly:
+packet,video_id,title,rule,type,market,timeframe,entry,stop,exit,conditions,data_needed,testable,claim,clarity
+(packet = Packet_2026-12-12_05; quote any text containing commas.)
+3. Last line: "ALL VIDEOS DONE: 45"
+
+Check yourself before finishing: every video covered? any rule with numbers left out? Do not ask what to do — start now.
+===== END INSTRUCTIONS — VIDEOS START BELOW =====
+
+
+===== VIDEO 1 of 45 =====
+video: https://www.youtube.com/watch?v=--evyUuG50A
+title: Overnight Effect in Gold Mining Stocks - Quantpedia Explains (Trading Strategies)
+channel: Quantpedia
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The transcript does not contain specific trading/investing rules or numbers.
+## Point-by-point
+- The transcript discusses the overnight effect in gold mining stocks and the dangers of using open high low close data, but does not provide specific trading rules or numbers.
+## Niyam
+
+===== VIDEO 2 of 45 =====
+video: https://www.youtube.com/watch?v=1iefofmWC_E
+title: Tier 2
+channel: HassleForIt
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Funded accounts are structured to limit risk and provide open upside, but the initial eval fee is a significant risk. The edge comes from the structure, not the chart. The firm adds rules to make it harder, but the eval fee is capped, limiting the maximum loss.
+- The edge is tested over multiple years and across different market conditions, showing consistent performance but with some variability. The edge is not market-dependent, but the performance can be affected by market changes.
+## Niyam
+- [known/partly] Funded accounts require passing evals to start, with rules like 5 winning days of $150 to $200 or 3 trading days under a 40% consistency rule. The account cost is $139, and payouts are limited to 50% or 100% of profits, with a 90/10 split with the firm. | entry: NQ futures data from 2016 to 2026 | exit: same day, always inside the daily loss limit | stop: number nahi diya
+
+===== VIDEO 3 of 45 =====
+video: https://www.youtube.com/watch?v=BNnVbMjPl20
+title: Gold vs Silver: Which Is Safer? Why the World Needs Both in 2026 & Beyond
+channel: Growth Mindset AI
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Gold and silver do not pay interest or dividends simply by being held physically.
+- Changes in real interest rates, the US dollar, inflation expectations, investor sentiment, and geopolitical uncertainty influence both metals.
+- Silver has high industrial exposure (electronics, solar cells/photovoltaics, EV components, brazing alloys, etc.) alongside precious metal demand.
+- Roughly 3/4 of mined silver is recovered alongside other minerals (lead, zinc, copper, gold operations), meaning silver supply does not respond solely to silver prices.
+- Gold-to-silver ratio is calculated by dividing the gold price by the silver price using the same currency weight and time; it is a relative price and not a fixed market rule.
+- Physical metal holdings carry risks such as storage costs, theft, authenticity checks, dealer spreads, and larger storage space requirements for silver due to lower unit value per bulk.
+## Niyam
+
+===== VIDEO 4 of 45 =====
+video: https://www.youtube.com/watch?v=KEnypJh7uG8
+title: Nothing Good Happens Below the 200-Day Moving Average | Systematic Investor 341
+channel: Top Traders Unplugged
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- 200-day moving average is a key level to watch for sentiment and behavior changes in the market.
+- Trend following strategies have faced challenges due to increased uncertainty and policy impacts.
+## Niyam
+- [known/partly] Prices below the 200-day moving average indicate a change in sentiment and behavior, with more selling and increased volatility. | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+
+===== VIDEO 5 of 45 =====
+video: https://www.youtube.com/watch?v=LsLv-m1AAK4
+title: Magical RSI Trading Strategy (Backtest & Rules)
+channel: Quantified Strategies
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+## Niyam
+- [known/yes] RSI below 20, entry; RSI above 60 or today's close higher than yesterday's high, exit; target not mentioned | entry: RSI < 20 | exit: RSI > 60 or today's close > yesterday's high | stop: number nahi diya
+
+===== VIDEO 6 of 45 =====
+video: https://www.livemint.com/market/stock-market-news/cas-impact-sensex-nifty-jump-over-0-8-on-1st-day-of-revised-closing-auction-rules-can-markets-turn-positive-in-2026-11796640127319.html
+title: CAS impact: Sensex, Nifty jump over 0.8% on 1st day of revised closing auction rules: Can markets turn positive in 2026?
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- SEBI revised the Closing Auction Session (CAS) framework effective from Monday, 7 December 2026.
+- Equity cash segment regular trading continues until 3:30 pm, and CAS operates within a price band of plus or minus 3% from the reference price.
+- Reference price for CAS is calculated between 3:30 pm and 3:31 pm using the VWAP of trades executed during the final 15 minutes of continuous trading (3:15 pm to 3:30 pm).
+- Order entry window for CAS: Market and limit orders between 3:31 pm and 3:36 pm; only limit orders accepted thereafter; order-entry window closes randomly during the final two minutes followed by matching and confirmation.
+- Post-closing session operates between 3:50 pm and 4 pm.
+- Derivatives expiry days (Tuesdays and Thursdays) closing prices and final settlement prices: Calculated using the volume-weighted average price (VWAP) of trades executed during the final 30 minutes of the continuous trading session (3:00 pm to 3:30 pm).
+- Stock derivatives trading continues until 3:45 pm on all trading days, while expiring index derivatives contracts stop trading at 3:30 pm on expiry days and non-expiring index contracts remain open until 3:45 pm.
+## Niyam
+- [new/yes] Derivatives settlement price calculation using final 30 minutes VWAP: On expiry days, calculate final settlement prices for index and stock derivatives using the volume-weighted average price (VWAP) of the underlying during the final 30 minutes of continuous trading (3:00 pm to 3:30 pm). | entry: not applicable | exit: not applicable | stop: not applicable
+
+===== VIDEO 7 of 45 =====
+video: https://www.business-standard.com/markets/news/smaller-banks-under-pressure-ahead-of-rbi-policy-cub-dcb-tmb-slide-up-to-6-126120300475_1.html
+title: Smaller banks under pressure ahead of RBI Policy; CUB, DCB, slide up to 6%
+channel: Business Standard markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Banking stocks, particularly small- and mid-sized private banks (like City Union Bank and DCB Bank) and PSU banks, experience downward pressure and sell-offs in intraday deals ahead of the RBI Monetary Policy Committee (MPC) repo rate decisions amid inflationary pressures and rate hike expectations.
+- Private banks are projected to outperform PSU banks with a 22 per cent earnings CAGR compared to 11 per cent for PSU banks over FY26-28E, supported by systemic credit growth of 16.5% to 19.5% YoY.
+## Niyam
+- [new/partly] RBI rate hike cycle ke dauran banking sector me small/mid-sized private banks ya PSU banks me short ya underweight position lein jab policy meeting ke paas pressure dikhe | entry: RBI policy meeting ke dauran intraday dips ya weakness par short/underweight karein | exit: Policy announcement ya target support levels par position square-off karein | stop: Recent swing high ya resistance ke upar
+
+===== VIDEO 8 of 45 =====
+video: https://www.livemint.com/market/stock-market-news/mcx-gold-recovers-rs-3-300-from-days-low-silver-pares-losses-what-changed-after-us-jobs-data-ahead-of-us-fed-meet-11796397375310.html
+title: MCX gold recovers ₹3,300 from day's low, silver pares losses; what changed after US jobs data ahead of US Fed meet?
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- MCX Gold December contract rebounded by ₹3,331 per 10 grams from its intraday low following a weaker-than-expected US jobs report.
+- Dollar index dropped to 104.8 following the US employment report, lowering the pressure on precious metals.
+- US Nonfarm payrolls fell by 6,000 in November, with lower revisions for previous months, signalling weaker hiring momentum.
+## Niyam
+- [new/yes] US Nonfarm Payrolls data miss hone aur dollar index me giravat aane par MCX Gold me intraday dips par long position lein | entry: Intraday low se recovery ya dollar index weak hone par | exit: Day high ya session close | stop: Intraday low ke neeche
+
+===== VIDEO 9 of 45 =====
+video: https://www.livemint.com/market/commodities/mcx-gold-rates-crash-from-1-8-lakh-in-jan-to-1-25-lakh-10-gms-can-it-fall-below-1-lakh-what-50-yrs-of-history-say-11796179908032.html
+title: MCX Gold rates crash from ₹1.8 lakh in Jan to ₹1.25 lakh/10 gms. Can it fall below ₹1 lakh? What 50 yrs of history say?
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- International gold prices me $3,420-$3,500 ka range crucial support zone hai jahan multiple technical indicators converge karte hain.
+- International gold prices me $3,420 ke neeche decisive break hone par selling pressure badh sakta hai aur price psychological $3,000 level tak gir sakti hai.
+- International gold prices me $3,800 ke upar sustained recovery aane par prevailing bearish momentum kam ho sakta hai.
+- Domestic market me MCX Gold ke liye ₹1,17,500 - ₹1,20,000 ka range critical support zone hai.
+- MCX Gold me ₹1,17,500 - ₹1,20,000 ke range ke neeche decisive breakdown hone par correction badhkar ₹1,10,000 aur phir ₹1,00,000 tak ja sakta hai.
+- MCX Gold me upside par ₹1,27,000 aur ₹1,30,000 key resistance levels hain, jinke upar sustained move aane par near-term market sentiment improve hoga.
+## Niyam
+- [new/yes] International gold prices $3,420 ke neeche break hone par bearish continuation ke tahat $3,000 target ke liye short position lein | entry: International gold price breaking decisively below $3,420 | exit: $3,000 psychological support level | stop: Above $3,500 resistance zone
+- [new/yes] MCX Gold me ₹1,17,500 - ₹1,20,000 support zone ke neeche decisive breakdown hone par ₹1,00,000 target ke liye short sell ya exit karein | entry: Decisive daily close below ₹1,17,500 in MCX Gold | exit: ₹1,00,000 psychological level | stop: Above ₹1,20,000 resistance
+- [new/yes] MCX Gold me ₹1,27,000 aur ₹1,30,000 key resistance levels ke upar sustained close aane par long position banayein | entry: Sustained daily close above ₹1,30,000 | exit: Higher resistance levels or trailing stop | stop: Below ₹1,27,000 support
+
+===== VIDEO 10 of 45 =====
+video: https://www.cnbctv18.com/economy/japan-inflation-tokyo-core-cpi-november-2026-boj-interest-rate-hike-december-20042574.htm
+title: Tokyo's core CPI hits 2.9%, strengthening case for BOJ rate hike in December
+channel: CNBC-TV18 market (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Tokyo core CPI rose 2.9% in November, highest since July 2025, strengthening Bank of Japan rate hike expectations for December 18 policy decision.
+- Core-core inflation (excluding fresh food and energy) climbed 2.5%, monitored closely by BOJ for underlying inflation.
+- Utility bills drove increases with electricity up 9.5% and city gas up nearly 14% due to the end of summer subsidies.
+- Rice prices fell nearly 34%, the steepest drop since 1971 records.
+## Niyam
+- [new/yes] When Tokyo core CPI exceeds or reaches high levels (e.g., 2.9%) alongside rising core-core measures, anticipate and position for potential Bank of Japan (BOJ) interest rate hike policy decisions in upcoming meetings. | entry: Short Japanese Government Bonds (JGBs) or long/short currency positions anticipating BOJ rate hike | exit: On policy announcement date (e.g., December 18) | stop: Stop-loss based on bond yield volatility or currency support/resistance levels
+
+===== VIDEO 11 of 45 =====
+video: https://www.livemint.com/market/commodities/gold-slips-from-2-week-high-as-dollar-strengthens-ahead-of-us-fed-meet-should-investors-book-profits-or-stay-invested-11796647974290.html
+title: Gold slips from 2-week high as dollar strengthens ahead of US Fed meet: Should investors book profits or stay invested?
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- MCX gold and silver fell from intraday highs after hitting a two-week high, while extending weekly gains.
+- A weaker-than-expected US nonfarm payrolls report (unexpected drop of 6,000 jobs in November vs expected increase of 90,000) led to reduced expectations for 2027 Fed rate hikes (pricing in two quarter-point hikes instead of three).
+- A 25-basis-point rate increase by the US Fed remains widely expected with around a 95% probability.
+- Tech stock volatility (such as weakness in Nvidia) can cause pressure on precious metals as investors liquidate profitable positions to raise cash.
+## Niyam
+- [new/yes] Jab US nonfarm payrolls data consensus se significantly kam (negative growth) aaye, toh 2027 ke expected Fed rate hikes ki pricing ko 3 se ghata kar 2 quarter-point hikes par evaluate karein. | entry: N/A | exit: N/A | stop: N/A
+- [new/partly] Tech sector (jaise Nvidia ya broad tech stocks) me volatility aur weakness ke dauran precious metals (Gold/Silver) me profit booking ya liquidation pressure ka risk maankar chalen. | entry: N/A | exit: Liquidate profitable positions in precious metals during tech sell-offs if risk sentiment deteriorates | stop: N/A
+
+===== VIDEO 12 of 45 =====
+video: https://economictimes.indiatimes.com/markets/bonds/india-bonds-bolted-in-place-as-fed-decision-looms/articleshow/136581489.cms
+title: India bonds bolted in place as Fed decision looms
+channel: ET Markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Indian government bond yields remained steady near 7.288% for the benchmark 6.94% 2036 bond while traders anticipated the US Federal Reserve policy decision and domestic November CPI data.
+- RBI raised repo rate by 50 bps recently (total 75 bps in current tightening cycle to 6%), with terminal rate expected to reach 6.50% by Bank of America, Axis Bank, and Capital Economics.
+- Elevated oil prices driven by the US-Iran war (Brent struggling near/above $90 a barrel) lift inflation and debt burdens, posing pressures on Indian bonds, rupee, and fiscal deficit.
+- Upcoming new 10-year government bond auction on Friday acts as a market test for demand and liquidity under cautious sentiment.
+## Niyam
+- [new/yes] Jab US Fed ya RBI ke rate hike cycle / tightening environment ke dauran crude oil prices (Brent) $90/barrel ke paas ya usse upar bane rahein aur domestic inflation 6% tolerance ceiling ko breach kare, toh Indian government bonds (jaise benchmark 10-year ya 2036 bond) me cautious ya bearish stance rakhein aur long duration bond exposure kam karein. | entry: Short duration bonds / avoid long duration bonds | exit: Jab interest rate tightening cycle peak par pahunch jaye aur rate cuts ki ummeed bane | stop: number nahi diya
+
+===== VIDEO 13 of 45 =====
+video: https://www.cnbctv18.com/market/fed-raises-interest-rates-by-25-bps-signals-two-more-hikes-in-2027-20051807.htm
+title: Fed raises interest rates by 25 bps, signals two more hikes in 2027
+channel: CNBC-TV18 market (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Federal Reserve raised benchmark interest rate by 25 bps to 4%-4.25% in December 2026 meeting.
+- Central bank signalled at least two further rate hikes in 2027, median projection putting federal funds rate at 4.6%.
+- Core inflation expected to ease to 2.7% in 2027 and headine inflation to 2.4%.
+- US GDP growth forecast for 2026 raised to 2.9%, moderating to 2.5% in 2027; unemployment projected at 4.2%.
+- US equities (S&P 500, Nasdaq, Dow Jones) declined by around 0.4% to 0.5% following the hawkish Fed rate decision.
+## Niyam
+- [new/yes] When US Federal Reserve implements a rate hike cycle accompanied by a hawkish dot plot projecting further tightening, short US equities or underweight broad market indices (S&P 500, Nasdaq) in the immediate term. | entry: Short upon announcement of rate hike with hawkish projection signals | exit: Cover short position after initial negative market reaction (-0.5% to -1%) plays out | stop: Break of immediate pre-announcement swing high
+
+===== VIDEO 14 of 45 =====
+video: https://economictimes.indiatimes.com/markets/stocks/news/nifty-eyes-26200-as-rally-strengthens-6-sectors-signal-outperformance/articleshow/136050218.cms
+title: Nifty eyes 26,200 as rally strengthens; 6 sectors signal outperformance
+channel: ET Markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Nifty surged 2.61% (+656.30 points) last week, closing at 25,935.35, with India VIX rising 3.94% to 16.11.
+- Immediate resistance for Nifty is identified at 25,950 - 26,200, and supports are at 25,500 and 25,350.
+- Weekly RSI stands at 65.74, forming a fresh 14-period high (bullish, neutral, no divergence), and weekly MACD is above its signal line.
+- Relative Rotation Graph (RRG) against CNX 500 shows Nifty Bank, PSU Bank, Services Sector, Media, IT, and Financial Services Indices inside the leading quadrant (relative outperformance expected).
+- Nifty Pharma and Realty Indices are inside the weakening quadrant.
+- Nifty Metal, Midcap, Energy, and Auto Indices are inside the lagging quadrant (though Auto is improving relative momentum).
+- Nifty FMCG, PSE, and Infrastructure Indices are inside the improving quadrant.
+## Niyam
+- [new/partly] Relative Rotation Graph (RRG) leading quadrant sectors (Nifty Bank, PSU Bank, Services, Media, IT, Financial Services) ko Nifty 500 ke mukable relative outperformance ke liye track karein | entry: Leading quadrant sectors me relative strength aane par stock selection karein | exit: Weakening ya lagging quadrant me shift hone par exit karein | stop: number nahi diya
+- [new/yes] Nifty ke 25,950 - 26,200 resistance zone ke paas pahunchne par cautious rahen aur naye extended moves ko chase karne se bachen | entry: number nahi diya | exit: Resistance zone 25,950 - 26,200 par profit booking karein | stop: number nahi diya
+
+===== VIDEO 15 of 45 =====
+video: https://www.cnbctv18.com/market/maruti-suzuki-india-share-price-motilal-oswal-20-percent-upside-buy-sell-triggers-new-launches-cagr-20051996.htm
+title: Motilal Oswal sees 20% upside in this automaker on market share gains, margin recovery
+channel: CNBC-TV18 market (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Motilal Oswal expects Maruti Suzuki's revenue, EBITDA, and PAT to grow at CAGRs of 12%, 26%, and 29% respectively between FY2027 and FY2029.
+- Maruti Suzuki target price set at ₹16,200 with an implied upside of 20% from base price ₹13,500.
+- Domestic passenger vehicle volumes expected to grow at 10% CAGR between FY2026 and FY2029, supported by GST rationalisation improving affordability for first-time buyers.
+- Compact car segment grew 21% YoY in YTD FY27 up to October; new models (Victoris, Brezza updates, Baleno) support utility and compact car positions.
+- Vehicle registration data shows Maruti gained 2.3 percentage points in overall market share in YTD FY2027 vs FY2026, reaching 40.6% with low dealer inventory.
+- Product pipeline: 6 new nameplates by FY2031 including an electric 3-row utility vehicle in Q4 FY2027.
+- Exports targeted at 750,000-800,000 units by FY2031 (after record 448,000 in FY2026, up 35%).
+- EBITDA margins expected to recover from 8.9% in FY2027 to 10.5% in FY2028 and 11.2% in FY2029 driven by realisations, price increases, and operating leverage.
+- Proposed Eighth Pay Commission noted as a potential demand catalyst for higher disposable incomes, supporting first-time purchases and upgrades.
+- Analyst consensus: 44 out of 50 analysts have a Buy rating (88%), average 12-month target price ₹14,553 against reference price ₹13,650.
+- Kotak Institutional Equities downgraded Maruti Suzuki to Reduce from Add (fair value ₹13,750), arguing small-car demand recovery is already reflected in valuation.
+## Niyam
+- [new/partly] Maruti Suzuki long-term investment setup based on domestic market share recovery, compact car demand growth, and expanding EBITDA margins (target ₹16,200) | entry: At base price reference (e.g. ₹13,500 - ₹13,650) | exit: Target price ₹16,200 | stop: number nahi diya
+
+===== VIDEO 16 of 45 =====
+video: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64018
+title: Money Market Operations as on November 20, 2026
+channel: RBI press releases (article)
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+@ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 14,897.60 5.64 4.80-5.95 I. Call Money 1,283.60 5.27 5.00-5.70 II. Triparty Repo 5,479.30 5.56 5.00-5.74 III. Market Repo ... Facility (LAF), Marginal Standing Facility (MSF) & Standing Deposit Facility (SDF) I. Today's Operations 1. Fixed Rate 2. Variable Rate & (a) Repo Operation Fri, 20/11/2026 3 Mon, 23/11/2026 50,003.00 5.56 Fri, 20/11/2026
+
+===== VIDEO 17 of 45 =====
+video: https://www.cnbctv18.com/market/jp-morgan-sees-indian-stocks-rise-further-in-2027-after-great-comeback-of-2026-20042274.htm
+title: JP Morgan sees Indian stocks rise further in 2027 after 'great comeback' of 2026
+channel: CNBC-TV18 market (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- JP Morgan sets base-case Nifty 50 target of 29,000 by end-2027 (~12% upside), with bull case at 31,000 and bear case at 22,000.
+- Forecasts MSCI India earnings growth of 14% in 2027 and 12% in 2026, driven by resilient consumption, credit growth, and private investment.
+- Anticipates up to $100 billion in potential FII inflows if long-only investors return to benchmark weights.
+- Favours domestic cyclicals over exporters due to lower oil prices and a firmer rupee.
+- Sectoral stance: Overweight on financials, industrials, healthcare, and consumer discretionary stocks; Underweight on materials (including two-notch downgrade of metals and mining) and IT.
+- Macro assumptions include three consecutive 25 bps RBI rate hikes, alongside risks from US rate hikes, weak monsoons, El Niño food inflation, rural stress, and fiscal consolidation.
+## Niyam
+- [new/partly] Nifty 50 target allocation and milestone setting based on JP Morgan 2027 base case of 29,000 index level | entry: Allocate/buy equities when market aligns with base-case trajectory targeting Nifty 29,000 | exit: Exit or rebalance when Nifty approaches bull case (31,000) or breaches bear case (22,000) | stop: Nifty 22,000 bear-case threshold
+- [new/partly] Overweight domestic cyclicals (financials, industrials, healthcare, consumer discretionary) and underweight IT and materials/metals | entry: Overweight allocation to financials, industrials, healthcare, and consumer discretionary; underweight/avoid IT and metals/mining | exit: Rotate out when sector momentum or valuation parameters shift | stop: Sector-specific downside triggers
+
+===== VIDEO 18 of 45 =====
+video: https://economictimes.indiatimes.com/markets/commodities/news/gold-rebounds-as-dollar-treasury-yields-retreat-on-track-for-weekly-loss/articleshow/136671799.cms
+title: Gold rebounds as dollar, Treasury yields retreat; on track for weekly loss
+channel: ET Markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Gold prices rebounded following a drop to a one-week low when the US dollar weakened and benchmark 10-year Treasury yields fell to a more than two-week low.
+- Bargain hunters tend to enter on dips for gold after the bulk of a hawkish Federal Reserve rate hike outlook has been factored into the market.
+## Niyam
+- [new/partly] Jab US dollar aur 10-year Treasury yields kam ho rahe hon aur gold price apne haal hi ke low se bounce karein, toh bargain hunting ke roop me gold me dip par long position lein | entry: Gold price dip par aur dollar/treasury yields me retreat dekhne par | exit: Target number nahi diya | stop: Stop-loss number nahi diya
+
+===== VIDEO 19 of 45 =====
+video: https://www.cnbctv18.com/market/stock-market-live-updates-sensex-nifty-50-today-tata-steel-apl-apollo-paytm-meesho-lenskart-emcure-poonawalla-welspun-share-price-liveblog-20045924.htm
+title: Sensex Today | Stock Market LIVE Updates: Nifty may slump to 25,700 at open; auto stocks in focus
+channel: CNBC-TV18 market (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Tata Steel buy on dips recommended with support zone at ₹150-155.
+- Chemical sector structural growth drivers identified as CDMO, import substitution, battery materials, and premium consumer ingredients.
+- Nomura initiated coverage on Aditya Birla Capital with a 'Buy' rating and a price target of ₹520.
+- Elara Securities downgraded IndiGo to 'Sell' with a target price of ₹5,000, suggesting profit booking on rallies.
+## Niyam
+- [new/yes] Tata Steel me ₹150-155 ke support zone par dips me long position kharidein | entry: ₹150-155 support zone | exit: number nahi diya | stop: number nahi diya
+- [new/yes] Aditya Birla Capital par Nomura dwara 'Buy' rating aur target ₹520 ke sath long position lein | entry: Current market price on brokerage coverage initiation | exit: ₹520 | stop: number nahi diya
+- [new/yes] IndiGo me rally ke dauran profit book karein aur 'Sell' rating ke tahat exit karein | entry: number nahi diya | exit: ₹5,000 target | stop: number nahi diya
+- [new/no] Chemical sector me commodity plays ke bajaye CDMO aur import substitution themes ( jaise Jubilant Ingrevia, Godrej Agrovet, SH Kelkar ) ko priority dein | entry: Structural theme alignment | exit: number nahi diya | stop: number nahi diya
+
+===== VIDEO 20 of 45 =====
+video: https://www.livemint.com/market/pulse-of-the-street-dalal-street-shrugs-off-rbi-s-surprise-50-bps-hike-to-end-week-higher-11796387873960.html
+title: Pulse of the Street: Stocks shrug off RBI’s sharp 50-bps hike, post weekly gains
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- RBI raised policy rate from 5.5% to 6% (50 bps hike) due to headline inflation breaching 6% in October.
+- Central bank raised FY27 growth forecast from 7.1% to 7.5% and expects inflation to average 5.3% in FY27.
+- BSE Bankex gained 1.5% during the week; banks benefit from repo-linked loan rates adjusting faster than deposit costs, leading to wider margins.
+- Sectoral performance: Healthcare stocks led gains (+2.6%), Capital goods (+2.4%); Laggards included Metals (-1.2%), Oil & gas (-1.06%), Auto (-0.83%).
+- FPIs bought net ₹12,285 crore of Indian equities during the week, while DIIs sold net ₹138 crore.
+- Nifty is trading at more than 20 times estimated FY27 earnings, leaving limited room for further sharp gains after a ~13% rally in November.
+## Niyam
+- [twist/yes] Go long on banking stocks when the central bank executes a sharp repo rate hike, as lending rates adjust faster than deposit rates to expand net margins. | entry: Buy banking stocks immediately following a surprise or larger-than-expected repo rate hike by the central bank. | exit: Exit when margin expansion stabilizes or central bank shifts policy stance. | stop: Use fundamental invalidation stop based on credit growth deceleration.
+- [new/yes] Avoid or underweight rate-sensitive sectors such as autos, consumer durables, and real estate during aggressive monetary tightening cycles. | entry: Avoid long positions or short/underweight these sectors when policy rates are aggressively hiked. | exit: Cover or re-enter when interest rate cycle peaks and rate cuts begin. | stop: N/A
+- [new/yes] Exercise caution and expect limited upside when the Nifty trades at forward P/E multiples above 20x estimated FY earnings following a strong monthly rally. | entry: Reduce fresh long exposure or book profits when Nifty P/E exceeds 20x after a double-digit monthly rally. | exit: Book profits on trailing portfolio holdings. | stop: N/A
+
+===== VIDEO 21 of 45 =====
+video: https://www.livemint.com/market/stock-market-news/black-box-shares-ai-stock-rallies-70-in-2026-whats-driving-the-surge-target-other-key-levels-you-may-like-to-know-11796196968767.html
+title: Black Box shares: AI stock rallies 70% in 2026; what's driving the surge | Target, other key levels you may like to know
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Black Box stock formed a cup-and-handle pattern on the daily chart with a breakout level at ₹950.
+- The ₹950-₹970 range acts as a key resistance zone where selling pressure and rejections have occurred multiple times since mid-October.
+- A higher high-higher low structure has been maintained since finding support at the 200-day EMA on September 4.
+- RSI is gradually trending higher and ADX is moving up, indicating improving trend strength and bullish momentum.
+- Data centre segment revenue contribution grew to 20% in Q2 FY27 from ~17% in FY26, with an expected increase to ~30% in FY27.
+- Order backlog surged 88% YoY to $1.04 billion as of September 2026, providing 24-36 months of revenue visibility.
+- Q2 FY27 revenue grew 22% YoY to ₹1,936 crore, EBITDA rose 23% to ₹175 crore, and net profit increased 31% to ₹73 crore.
+- Secured a $131 million (~₹1,240 crore) order from a US-based global Tier-1 hyperscaler for a data centre project running over three years.
+- First-half order bookings reached $637 million (up 62% YoY), with data centre bookings crossing $250 million.
+## Niyam
+- [new/yes] Black Box Cup and Handle Breakout: Buy when price gives a decisive close above the ₹950-₹970 resistance zone supported by strong volume. | entry: Decisive close above ₹950 to ₹970 zone | exit: Not specified | stop: Not specified
+
+===== VIDEO 22 of 45 =====
+video: https://www.cnbctv18.com/market/us-stock-market-today-sp-500-falls-1-nasdaq-slides-2-as-ai-stock-sell-off-deepens-20048675.htm
+title: US stock market today: S&P 500 falls 1%, Nasdaq slides 2% as AI stock sell-off deepens
+channel: CNBC-TV18 market (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Nvidia shares tumbled 7% following filing delay worries of quarterly 10-Q report and softer OpenAI revenue targets.
+- Broad semiconductor sector sell-off observed: Micron Technology and Broadcom fell 5% each, Advanced Micro Devices dropped 7%, iShares Semiconductor ETF declined 5%, CoreWeave slid 9%.
+- US November jobs report showed unexpected job losses of 6,000 jobs against expectations of 86,000 additions, with unemployment rate declining to 4%.
+- Fed funds futures indicated nearly 95% probability of a 25-basis-point rate hike ahead of the central bank's rate decision.
+- Juniper Green Energy signed a 25-year PPA for a 50 MW wind project with GUVNL.
+- NIIT Learning Systems approved a share buyback of up to 82.5 lakh shares at ₹220 apiece.
+- Rubicon Research received VAI status from USFDA for its Satara manufacturing facility.
+- Sun Pharma completed the acquisition of Organon, entering the top 25 global pharma companies by market capitalisation.
+## Niyam
+- [new/yes] NIIT Learning Systems share buyback setup: Buy/tender shares if buyback price is at a premium when announced for up to 82.5 lakh shares at ₹220 apiece | entry: Buy in open market below buyback price of ₹220 if spread permits | exit: Tender in buyback or exit at market post-announcement | stop: number nahi diya
+- [new/yes] US Macro employment surprise setup: When US non-farm payrolls show unexpected job contraction against positive consensus expectations ahead of Fed rate decisions, expect short-term downward pressure on high-multiple tech and AI equities | entry: Short or reduce long exposure on tech indices when payrolls report negative job growth unexpectedly | exit: Cover or exit before Federal Reserve rate announcement | stop: number nahi diya
+
+===== VIDEO 23 of 45 =====
+video: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64130
+title: Directions under Section 35 A read with Section 56 of the Banking Regulation Act, 1949 – Nagar Sahakari Bank Ltd., Maharajganj, U.P.
+channel: RBI press releases (article)
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+issued certain Directions to Nagar Sahakari Bank Ltd., Maharajganj, U.P. (“the bank”), whereby, as from the close of business on December 04, 2026, the bank shall not, without prior approval of RBI in writing, grant or renew ... (DICGC), as applicable under the provisions of the DICGC Act, 1961, based on submission of willingness by the depositors concerned and after due verification. As on November 27, 2026, 99.54% of the depositors are fully covered ... shall remain in force for a period of six months from the close of business on December 04, 2026 and are subject to review.
+
+===== VIDEO 24 of 45 =====
+video: https://www.cnbctv18.com/market/nifty-outlook-wednesday-december-2-index-faces-resistance-at-higher-levels-ahead-of-expiry-rbi-policy-20045754.htm
+title: Nifty Outlook for December 2: Index faces resistance at higher levels ahead of expiry, RBI policy
+channel: CNBC-TV18 market (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Nifty immediate support is identified in the 25,500-25,800 / 25,550-25,700 band, where buying interest typically emerges during a correction.
+- Nifty immediate resistance is placed in the 26,000-26,100 zone, with a sustained move above 26,000 required to open the path towards the previous all-time high of 26,373 (or 26,500 target).
+- Bank Nifty immediate support is seen in the 63,700-63,800 range.
+- Bank Nifty immediate resistance is placed in the 64,600-64,700 zone, with a sustained move above 64,700 extending the uptrend towards 65,100 and 65,500.
+- Aditya Birla Sun Life Insurance to invest 250 crore in DCB Bank via preferential issue.
+## Niyam
+- [new/yes] Nifty me 25,550-25,700 ya 25,500-25,800 ke support zone par dip aane par long position banayein jab tak index is range ke upar tike. | entry: Dip towards 25,550-25,700 support band | exit: Resistance around 26,000-26,100 | stop: Below 25,500 support range
+- [new/yes] Bank Nifty me 64,600-64,700 ke resistance zone ke upar sustained move aane par long position lein, target 65,100 aur 65,500. | entry: Sustained move above 64,700 | exit: 65,100 / 65,500 | stop: Below 63,700-63,800 support zone
+- [new/partly] Jab koi insurance company ya corporate kisilisted bank me preferential issue ke zariye lamba investment kare (jaise ABSLI ka DCB Bank me ₹250 crore nivesh), toh us stock ko medium-term accumulation ke liye track karein. | entry: Preferential issue announcement / accumulation phase | exit: Fundamental target / holding period | stop: Support break
+
+===== VIDEO 25 of 45 =====
+video: https://www.livemint.com/market/stock-market-news/laurus-labs-bank-of-india-shares-top-2-stocks-to-buy-on-11-dec-check-expected-returns-stop-loss-target-price-11796951586429.html
+title: Laurus Labs, Bank of India shares: Top 2 stocks to buy on 11 Dec; check expected returns, stop loss, target price
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Laurus Labs buy recommendation at CMP ₹2,740, stop-loss ₹2,660, target ₹2,900 based on strong uptrend, higher highs and higher lows, trading near all-time high zones, above rising 20 and 50 DEMA, and consolidation near recent highs.
+- Bank of India buy recommendation at CMP ₹178, stop-loss ₹173, target ₹190 based on verge of a breakout above previous swing high of 178.3 on weekly chart, supported by volume surge.
+- Nifty immediate trading range identified between 25,500 and 25,900 levels, with broader range between 25,300 and 26,100 based on options open interest data (Max Call OI at 26,000/25,900 and Max Put OI at 25,800/25,500).
+- Nifty directional condition: Cross and hold above 25,750 for up move towards 25,900-26,000; hold below 25,750 to extend weakness towards 25,550-25,450.
+- Bank Nifty directional condition: Cross and hold above 64,000 for up move towards 64,250-64,500; hold below 64,000 to lead to weakness towards 63,500-63,250.
+## Niyam
+- [new/yes] Laurus Labs me CMP ₹2,740 par buy karein, stop-loss ₹2,660, target ₹2,900 | entry: 2740 | exit: 2900 | stop: 2660
+- [new/yes] Bank of India me CMP ₹178 par buy karein, stop-loss ₹173, target ₹190 | entry: 178 | exit: 190 | stop: 173
+
+===== VIDEO 26 of 45 =====
+video: https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13769&Mode=0
+title: Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026
+channel: RBI notifications (article)
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026 RBI/FMRD/2026-27/480 FMRD.DIRD.No.05/14.01.001/2026-27 Please refer to Paragraph 6 the Statement on Developmental and Regulatory Policies announced ... Based on the feedback received, the Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026 , have since been finalised and are enclosed herewith. 3. These Directions have been issued by the Reserve Bank ... 2026. (b) These Directions shall be applicable with immediate effect. These Directions shall be applicable to all transactions undertaken by eligible participants in the call, notice and term money markets. (a) For the purpose ... or a “cooperative bank” as defined in clause (cci) of section 5 read with section 56 of the said Act; (iii) “Call Money” means borrowing or lending in unsecured funds on overnight basis; (iv) “Capital Funds” shall have the ... Contract Regulation Act, 1956; (viii) “Fortnight” shall have the meaning assigned to it under section 42 of the Reserve Bank of India Act, 1934; (ix) “Negotiated Dealing System-CALL” or “NDS-CALL” is the electronic trading platform for execution and reporting of transactions in Call, Notice and Term Money Markets; (x) “Net Owned Fund” shall have the meaning assigned to it under the Explanation to section 45-IA of the Reserve Bank of India Act, ... Department of Regulation of the Reserve Bank for the entity concerned. (b) Prudential limits for outstanding borrowing transactions in the Call, Notice and Term Money Markets are set out in Table 1 . Table 1: Prudential limits ... of Regulation, Reserve Bank of India. Call and Notice and Term Money (i) 100 per cent of capital funds, on a daily average basis in a reporting fortnight, and (ii) 125 per cent of capital funds on any given day. Call and Notice and Term Money 2.0 per cent of aggregate deposits as at the end of the previous financial year. Call and Notice Money 225 per cent of Net Owned Fund (NOF) as at the end of the previous financial year on a daily average ... operator authorised by the Reserve Bank for setting of limits in the NDS-CALL platform immediately after approval. (d) Any lending in the term money market by participants specified at paragraphs 4(a) (i) to (iv) and 4(c) ... platform or any other Electronic Trading Platform authorised for the purpose by the Reserve Bank. (b) Market timings: The market timings for Call, Notice and Term Money transactions shall be from 9:00 AM to 7:00 PM on each ... agreed price. A term money transaction can be terminated only after 14 days from the date of the transaction. (a) All Call, Notice or Term Money transactions, other than those executed on NDS-CALL platform, shall be reported to the NDS-CALL platform within 15 minutes of execution (the time when interest rate is agreed), by both counterparties to the transaction or by the Electronic Trading Platform concerned, as the case may be. For this purpose, ... (c) Any cancellation or termination of a Call, Notice and Term Money transaction shall be reported on the NDS-CALL platform within 15 minutes of cancellation or termination by each counterparty to the transaction or by the ... and also to the Financial Markets Regulation Department, Reserve Bank of India, Central Office, Fort, Mumbai, through email . 9. Obligation to provide information sought by the Reserve Bank: The Reserve Bank may call for ... Bank, may publish any anonymised data related to transactions in Call, Notice and Term Money Markets. 11. Violation of Directions: In the event of any person or agency violating any provision of these Directions or the provisions ... superseded vide Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026 FMRD.DIRD.02/14.01.001/2023-24 dated June 08, 2023 FMRD.DIRD.06/14.01.001/2021-22 dated June 25, 2021 FMRD.DIRD.01/14.01.001/2021-22 dated April 01, 2021 2. List of directions / circulars superseded vide Master Direction- Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2021 FMRD.DIRD.01/14.01.001/2020-21 dated December 04, 2020
+
+===== VIDEO 27 of 45 =====
+video: https://www.cnbctv18.com/market/sensex-nifty-end-in-green-as-rbi-rate-hike-lifts-financials-5-factors-that-drove-d-street-20048408.htm
+title: Sensex, Nifty end in green as RBI rate hike lifts financials: 5 factors that drove D-Street
+channel: CNBC-TV18 market (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- RBI ke 50 bps rate hike ke turant baad banking, financial aur housing finance stocks (jaise Axis Bank, Kotak Mahindra Bank, RBL Bank, Bank of India, Bank of Baroda, LIC Housing Finance, PNB Housing Finance) me tezi aayi.
+- IT stocks (Infosys, TCS, HCL Tech) me AI-led sell-off ke baad rebound aur 2-4% ki tezi dekhne ko mili.
+- Cement stocks (UltraTech Cement, Shree Cement) demand concerns ki wajah se lagbhag 3% tak slide hue.
+- Tata Group stocks (Tata Technologies, Tata Investment Corp) me RBI Governor ke listing comments ke baad 8% tak ki badhotri hui.
+- Market breadth weak hone ke bawajood (advance-decline ratio 3:4), financial stocks ne outperformance dikhaya.
+## Niyam
+- [new/yes] RBI dwara 50 bps repo rate hike ki ghoshna ke turant baad banking, public sector banks aur housing finance stocks me long position lein | entry: RBI rate hike announcement ke din ya agle din market khulte hi banking/housing finance leaders me buy karein | exit: Swing momentum pura hone par ya target aane par exit karein | stop: Recent swing low ya support ke neeche
+- [new/yes] Demand headwinds aur volume pressure ke chalte cement sector ki companies (jaise UltraTech, Shree Cement) me short position ya avoidance strategy apnayein | entry: Demand slowdown ya negative commentary ke baad cement stocks me breakdown par short karein | exit: Support level ya demand recovery ke sanchar par | stop: Recent swing high ke upar
+
+===== VIDEO 28 of 45 =====
+video: https://www.thehindubusinessline.com/markets/nifty-q3-earnings-growth-seen-slowing-to-15-17-after-17-quarter-high-in-q2/article71754402.ece
+title: Nifty Q3 earnings growth seen slowing to 15-17% after 17-quarter high in Q2
+channel: BusinessLine markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Nifty 50 combined earnings growth reported at 18% in Q1FY27 and 27% in Q2FY27.
+- Nifty 50 profit growth in December quarter (Q3FY27) expected to ease to 15-17% due to rising inflation, elevated input costs, and a high base effect.
+- High base effect in Q3FY26 was driven by volume boosts following GST rate cuts announced in September 2025.
+- Retail inflation accelerated to 6.09% YoY in October from 5.54% in September, breaching the RBI upper tolerance band of 6%.
+- Sectors vulnerable to margin pressures due to rising crude, energy, freight, and labour costs include autos, FMCG, cement, aviation, and consumer discretionary.
+- Resilient sectors expected to withstand macro pressures better include banking, industrials, and pharmaceuticals.
+## Niyam
+- [new/partly] Reduce exposure or avoid consumer-facing sectors (FMCG, cement, auto, retail, consumer discretionary) when retail inflation breaches the 6% upper tolerance band and input costs rise. | entry: Avoid long positions in consumer-facing sectors during high retail inflation (>6%) regimes | exit: Exit or underweight vulnerable sector stocks | stop: number nahi diya
+- [new/partly] Maintain allocation or overweight defensive and resilient sectors like banking, industrials, and pharmaceuticals during periods of slowing corporate earnings growth and margin pressures. | entry: Accumulate banking, industrial, and pharma stocks when broader Nifty earnings growth moderates to mid-teens | exit: Exit when sector momentum reverses or macroeconomic conditions deteriorate | stop: number nahi diya
+
+===== VIDEO 29 of 45 =====
+video: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64036
+title: Money Market Operations as on November 24, 2026
+channel: RBI press releases (article)
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+@ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 0.00 - - I. Call Money 0.00 - - II. Triparty Repo 0.00 - - III. Market Repo 0.00 - - IV. Repo in Corporate Bond 0.00 - ... Date Tenor (Days) Maturity Date Amount Current Rate / Cut off Rate C. Liquidity Adjustment Facility (LAF), Marginal Standing Facility (MSF) & Standing Deposit Facility (SDF) I. Today's Operations 1. Fixed Rate 2. Variable
+
+===== VIDEO 30 of 45 =====
+video: https://www.livemint.com/market/commodities/gold-silver-rates-today-12-december-2026-mcx-gold-falls-2-silver-tanks-5-this-week-where-are-prices-headed-11797051830263.html
+title: Gold, silver rates today, 12 December 2026: MCX gold falls 2%, silver tanks 5% this week - Where are prices headed?
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Gold and silver prices are inversely correlated with US interest rate hikes, a stronger dollar, and elevated Treasury yields.
+- Central bank demand (e.g., China's consistent monthly purchases) and supply constraints (e.g., silver production deficit) provide long-term support for bullion.
+- Gold prices historically tend to rally ahead of the first interest rate cut in a cycle.
+- Silver production is heavily dependent on being a by-product of other mining activities (approx 70%), making supply inelastic.
+- Technical support levels for Gold (COMEX): $3,700 (broken), $3,550, and $3,500.
+- Technical support levels for Silver (COMEX): $44.5 (broken), $41, and $40.
+- MCX Gold trading range expected: ₹1,22,000 - ₹1,42,500 per 10g; Breakout above ₹1,42,500 triggers fresh buying.
+- MCX Silver trading range expected: ₹1,46,000 - ₹1,90,000 per kg.
+## Niyam
+- [new/yes] Buy Gold on MCX if price breaks above ₹1,42,500 per 10g | entry: Above ₹1,42,500 | exit: Not specified | stop: Not specified
+- [new/no] Monitor Gold/Silver as a long-term hedge when central bank demand is high and supply is in deficit | entry: Accumulate on dips | exit: Not specified | stop: Not specified
+- [new/no] Avoid fresh positions in bullion during high volatility periods caused by Fed rate hike uncertainty | entry: Avoid | exit: N/A | stop: N/A
+
+===== VIDEO 31 of 45 =====
+video: https://www.cnbctv18.com/videos/market/sanjay-parekh-sohum-asset-managers-bank-earnings-fy28-rbi-rate-hike-bank-margins-market-analysts-20048227.htm
+title: Sanjay Parekh sees banks benefiting from RBI rate hike; expects 18% earnings growth
+channel: CNBC-TV18 market (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Banking sector earnings are expected to grow around 18% in FY28 due to higher interest rates improving margins and maintaining healthy credit demand.
+## Niyam
+- [new/partly] Expect 18% banking sector earnings growth in FY28 driven by RBI rate hikes improving margins and credit demand. | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+
+===== VIDEO 32 of 45 =====
+video: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64126
+title: Directions under Section 35 A read with Section 56 of the Banking Regulation Act, 1949 – Nirmal Urban Cooperative Bank Ltd., Nagpur
+channel: RBI press releases (article)
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+has issued certain Directions to Nirmal Urban Cooperative Bank Ltd., Nagpur, (“the bank”), whereby, as from the close of business on December 04, 2026, the bank shall not, without prior approval of RBI in writing, grant or ... concerned and after due verification. As on December 01, 2026, 99.28% of the depositors are fully covered under DICGC insurance. The depositors may contact the bank officials for further information. Details may also be accessed ... warranted, depending upon circumstances and in the interest of the depositors. 5. These Directions shall remain in force for a period of six months from the close of business on December 04, 2026, and are subject to review.
+
+===== VIDEO 33 of 45 =====
+video: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64034
+title: Money Market Operations as on November 23, 2026
+channel: RBI press releases (article)
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+@ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 7,92,140.65 5.73 4.25-6.10 I. Call Money 13,306.12 5.74 4.30-6.10 II. Triparty Repo 5,68,390.35 5.73 5.64-5.80 III. Market ... Facility (LAF), Marginal Standing Facility (MSF) & Standing Deposit Facility (SDF) I. Today's Operations 1. Fixed Rate 2. Variable Rate & (a) Repo Operation Mon, 23/11/2026 2 Wed, 25/11/2026 50,003.00 5.64 Mon, 23/11/2026
+
+===== VIDEO 34 of 45 =====
+video: https://www.livemint.com/market/commodities/jaipur-leads-jewellery-searches-with-78-growth-delhi-tops-gold-testing-centre-searches-at-58-says-report-11795779411777.html
+title: Jaipur leads jewellery searches with 78% growth, Delhi tops gold testing centre searches at 58%, says report
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Justdial search trends indicate nationwide consumer interest in physical gold: jewellery showroom searches rose 53% YoY, gold testing centre queries rose 36%, and searches for gold buyers increased 34% (comparing Nov 2025-Oct 2026 vs Nov 2024-Oct 2025).
+- Geographic breakdown for jewellery showroom search growth: Jaipur leads at 78%, followed by Delhi (65%), Pune (53%), Mumbai (34%), and Bengaluru (9%).
+- Geographic breakdown for gold testing centre search growth: Delhi leads at 58%, followed by Hyderabad (49%), Mumbai (37%), and Chennai (12%).
+- Geographic breakdown for gold buyer searches: Hyderabad leads with 34% growth, followed by Kolkata (31%), Chennai (17%), Mumbai (14%), and Bengaluru (13%).
+- Retail gold pricing context as of November 27: 24-karat gold priced between ₹1,24,960 and ₹1,26,550 per 10 grams (₹12,496 to ₹12,655 per gram); 22-karat at ₹1,14,560–₹1,16,000 per 10 grams; 18-karat at ₹93,720–₹94,910 per 10 grams (excluding making charges and 3% GST).
+## Niyam
+- [new/no] Track consumer search trends for jewellery showrooms, testing centres, and gold buyers as a proxy for physical retail gold demand and resale activity during periods of elevated gold valuations. | entry: Monitor search volume spikes in key urban centers (e.g., Jaipur, Delhi) as an indicator of local retail consumer engagement in gold. | exit: Not specified | stop: Not specified
+
+===== VIDEO 35 of 45 =====
+video: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64023
+title: Money Market Operations as on November 22, 2026
+channel: RBI press releases (article)
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+@ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 0.00 - - I. Call Money 0.00 - - II. Triparty Repo 0.00 - - III. Market Repo 0.00 - - IV. Repo in Corporate Bond 0.00 - ... Date Tenor (Days) Maturity Date Amount Current Rate / Cut off Rate C. Liquidity Adjustment Facility (LAF), Marginal Standing Facility (MSF) & Standing Deposit Facility (SDF) I. Today's Operations 1. Fixed Rate 2. Variable
+
+===== VIDEO 36 of 45 =====
+video: https://economictimes.indiatimes.com/markets/bonds/japans-10-year-bond-yield-jumps-as-boj-chief-signals-december-rate-hike/articleshow/136279207.cms
+title: Japan's 10-year bond yield jumps as BOJ chief signals December rate hike
+channel: ET Markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Japan 10-year government bond yield rose by 5 basis points to 2.69% following Bank of Japan (BOJ) Governor Kazuo Ueda's signals regarding a potential interest rate hike in December.
+- Longer-term Japanese government bond yields also rose, with the 30-year yield increasing to 3.890% and the 40-year yield ascending to 4.12%.
+## Niyam
+- [new/yes] Bank of Japan (BOJ) ke rate hike signal ya policy tightening ke dauran Japanese government bonds (jaise 10-year, 30-year, 40-year JGBs) ki yields badhne par bond prices me giravat ya global bond market sentiment par asar ko track karein | entry: Number nahi diya | exit: Number nahi diya | stop: Number nahi diya
+
+===== VIDEO 37 of 45 =====
+video: https://www.cnbctv18.com/economy/monthly-economic-review-consumption-demand-resilient-private-investment-broadening-gradually-20043568.htm
+title: Monthly Economic Review: Consumption & demand resilient, private investment broadening gradually
+channel: CNBC-TV18 market (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- CPI (Retail) rose to 6.09% in October (up 55 bps), driven by ~9% food inflation, unfavorable base effect, and festive demand, while 52% of the CPI basket remains below the 4% target.
+- WPI fuel and power inflation surged to 32.8% (from 25.8% in Sept), and crude petroleum/natural gas inflation reached 71%.
+- Economy entered Q3 FY27 with broad-based momentum supported by domestic demand, industrial activity, e-way bill generation, GST collections, electricity consumption, and freight movement.
+- IIP grew 6.7% YoY in September led by manufacturing; Core Industries Index (ICI) grew 10.9% YoY in October (led by iron ore 26.4%, coal 23.1%, electricity 21.6%, cement 15.4%, and steel 7.3%).
+- Merchandise exports hit a record $49.5 billion in October (up 45% YoY, highest-ever monthly value), driven by petroleum products (+140.2%), electronics ($6.6B, +62.7%), engineering ($12.7B, +36%), and gems & jewellery (+40.1%).
+- Services exports reached $40.5 billion (+15.2%) with a surplus of $19.8 billion, offsetting 49.6% of the merchandise deficit; total trade deficit narrowed to $20.1 billion.
+- Forex reserves stood at $705.3 billion as of Nov 13 (10 months' import cover, 90.6% of external debt); Rupee appreciated 2% in FY27 till Nov 23 (1.7% in Nov alone).
+- Fiscal data for April-September: gross tax revenue ₹19.8 lakh crore (+6.1%), capital expenditure ₹6.5 lakh crore (+12.7%), fiscal deficit ₹7.1 lakh crore (+24.7%).
+- Employment metrics: October unemployment rate at 4.9%; white-collar hiring (Naukri Index) up 14% YoY to 2,836; MGNREGA demand up 82.3% YoY indicating rural stress.
+- Crude oil dynamics: Indian crude basket averaged $119.9/barrel in October vs $65.1 a year earlier, but dropped below $100 by early November; macro risks include Middle East conflict and Strait of Hormuz shipping disruptions.
+- Policy support focus: Critical minerals, electronics, energy storage, and containers.
+## Niyam
+- [new/yes] Jab Core Industries (ICI) growth YoY me 10% se upar ho aur IIP growth 6% se zyada chale, toh broad industrial sector me long-term ya swing positions banayein | entry: Core Industries growth > 10% aur IIP > 6% aane par industrial stocks me accumulation karein | exit: Growth data me lagataar 2 mahine ki giravat aane par exit karein | stop: number nahi diya
+- [new/yes] Jab merchandise export growth 40% YoY ya usse upar pahunch jaye aur top growth sectors (electronics, engineering, petroleum) me tezi ho, toh un export-oriented sectors me long positions lein | entry: Monthly merchandise export growth >= 40% YoY hone par | exit: Export growth YoY negative ya trend slow hone par | stop: number nahi diya
+- [new/yes] Foreign exchange reserves agar 10 months import cover se upar aur external debt ke 90% se zyada hon, aur Rupee appreciate ho raha ho, toh macro-economic stability maan kar domestic cyclical aur banking stocks me exposure badhayein | entry: Forex reserves > 10 months import cover aur Rupee appreciation trend hone par | exit: Forex reserves me tezi se depletion ya Rupee depreciation shuru hone par | stop: number nahi diya
+- [/no] Critical minerals, electronics, energy storage, aur containers se jude policy-backed sectors ko long-term growth ke liye chunen | entry: Government policy support aur high public capital expenditure (capex) growth ke dauran | exit: Policy backing wapas hone ya growth metrics girne par | stop: number nahi diya
+
+===== VIDEO 38 of 45 =====
+video: https://www.livemint.com/market/stock-market-news/devyani-intl-doms-industries-shares-top-2-stocks-to-buy-in-near-term-check-target-price-stop-loss-by-nagaraj-shetti-11795622752268.html
+title: Devyani Intl, DOMS Industries shares: Top 2 stocks to buy in near term; check target price, stop loss by Nagaraj Shetti
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Nagaraj Shetti recommended buying Devyani International at Rs 124.60 with a target of Rs 135 and a stop-loss of Rs 119 for a 2-3 week timeframe, noting a sharp breakout after 6-7 sessions of downward correction, higher bottom formation at Rs 119, expanded volume, and positive daily RSI.
+- Nagaraj Shetti recommended buying DOMS Industries at Rs 2,195 with a target of Rs 2,375 and a stop-loss of Rs 2,105 for a 2-3 week timeframe, citing a sharp uptrend, bullish chart pattern, recent higher bottom formation, volume expansion, and positive daily RSI.
+- Nifty technical levels: Immediate support placed at 25,400 and overhead resistance near 26,000 levels.
+## Niyam
+- [new/yes] Devyani International swing trade buy at Rs 124.60, target Rs 135, stop-loss Rs 119, timeframe 2-3 weeks, based on breakout after correction and higher bottom at Rs 119 with volume expansion and positive daily RSI | entry: Rs 124.60 | exit: Rs 135 | stop: Rs 119
+- [new/yes] DOMS Industries swing trade buy at Rs 2,195, target Rs 2,375, stop-loss Rs 2,105, timeframe 2-3 weeks, based on sharp uptrend, higher bottom formation, volume pattern, and positive daily RSI | entry: Rs 2,195 | exit: Rs 2,375 | stop: Rs 2,105
+
+===== VIDEO 39 of 45 =====
+video: https://www.livemint.com/market/stock-market-news/gold-silver-price-prediction-25-bps-or-50-bps-what-us-fed-rate-hike-means-for-rates-movement-experts-share-strategy-11796270052319.html
+title: Gold, silver price prediction: 25 bps or 50 bps — what US Fed rate hike means for rates movement |Experts share strategy
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- MCX Gold February contracts saw resistance and selling pressure near ₹1,30,500; avoid chasing recovery and accumulate in portions on dips.
+- MCX Silver needs to move back above ₹1,62,200 to ease selling pressure; silver has higher volatility and should account for a smaller share of the portfolio.
+- COMEX Gold immediate resistance is at $3,660-$3,700, and support is in the $3,580-$3,600 zone; a sustained break below $3,500 could test $3,400-$3,300.
+- COMEX Silver support zone is at $42-$42.50, and a sustained move above $44 strengthens the near-term outlook.
+## Niyam
+- [new/partly] MCX Gold me ₹1,30,500 ke neeche hone par recovery chase na karein, dips par staggered accumulation karein | entry: Staggered accumulation on dips | exit: Not specified | stop: Not specified
+- [new/partly] MCX Silver me ₹1,62,200 ke upar aane par hi selling pressure kam hoga, aur ise chote allocation ke sath trade karein | entry: Above ₹1,62,200 confirmation | exit: Not specified | stop: Not specified
+- [new/yes] COMEX Gold me $3,580-$3,600 support zone ke paas long accumulation karein aur $3,660-$3,700 ko resistance manein | entry: $3,580-$3,600 support zone | exit: $3,660-$3,700 resistance zone | stop: Below $3,500 psychological support
+- [new/yes] COMEX Silver me $42-$42.50 support zone par buy karein aur $44 ke upar sustained move par bullish outlook rakhein | entry: $42-$42.50 support zone | exit: Above $44 continuation | stop: Below $42 support
+
+===== VIDEO 40 of 45 =====
+video: https://www.cnbctv18.com/economy/public-sector-banks-business-crosses-rs-300-lakh-crore-for-first-time-as-h1-profit-rises-16-9-pc-20037058.htm
+title: Public sector banks' business crosses ₹300 lakh crore for first time as H1 profit rises 16.9%
+channel: CNBC-TV18 market (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Public sector banks (PSBs) reported 16.9% YoY rise in H1FY27 profit to ₹1.10 lakh crore, marking 5 consecutive years of profit growth.
+- Aggregate business of PSBs crossed ₹300 lakh crore (₹301.6 lakh crore as of September 30, 2026), growing 15.5% YoY.
+- Advances grew faster (18.8% to ₹136.4 lakh crore) compared to deposit growth (13.1% to ₹275 lakh crore).
+- Segment-wise credit growth: MSME lending grew 20.4%, agricultural credit grew 19.5%, and retail advances increased 17%.
+- Asset quality improved: Gross NPA ratio declined to 1.69%, net NPA ratio declined to 0.33%, and provisioning coverage ratio exceeded 90% for all PSBs.
+- Capital adequacy improved: CRAR stood at 16.89% (up 93 bps YoY) and RWA density declined by 94 bps to 47.9%.
+- Operational efficiency improved: Cost-to-income ratio declined 191 bps YoY to 47.38%, and cost per asset fell 14 bps to 1.60%.
+## Niyam
+- [new/yes] Public sector banks (PSBs) me long-term ya positional investment ke liye dekhein ki advances growth deposit growth se zyada ho (jaise advances 18.8% aur deposits 13.1%), Gross NPA 1.69% ya usse kam ho, aur Provisioning Coverage Ratio 90% se upar ho. | entry: Fundamental screening par jab PSBs ki aggregate advances growth deposits growth se zyada ho aur Gross NPA < 1.7% ho | exit: Fundamental deterioration ya NPA badhne par | stop: number nahi diya
+
+===== VIDEO 41 of 45 =====
+video: https://www.cnbctv18.com/market/rbi-policy-impact-banking-stocks-see-sharp-swings-auto-realty-names-fall-20048081.htm
+title: RBI Policy Impact: Nifty Bank jumps 1,050 points after 50 bps rate hike; auto, realty stocks fall
+channel: CNBC-TV18 market (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- RBI Monetary Policy Committee raised repo rate by 50 basis points (bps) to 6% (MSF at 6.25%, SDF at 5.75%).
+- Real estate stocks (DLF, Lodha Developers, Godrej Properties) and automobile stocks (Eicher Motors, Hyundai Motor India, Ashok Leyland) declined following the rate hike.
+- Nifty Bank index climbed 1,050 points with Axis Bank and Kotak Mahindra Bank rising up to 4%.
+- Nifty IT index led sectoral gains, rising 2.34% to 33,051.10, followed by Nifty Private Bank and Nifty Bank.
+- Nifty Realty index fell 1.68% to 937.85; consumer durables, metal, and cement stocks under pressure.
+- MPC retained its 'Calibrated Tightening' stance after shifting from 'Neutral'.
+- Brent crude traded 0.8% lower at $92.18 per barrel, viewed as a positive macro support by strategists.
+## Niyam
+- [new/yes] Jab RBI repo rate me 50 bps ya usse zyada ki badhotri kare, toh Nifty Realty aur Automobile stocks me short position lein ya unse dur rahein | entry: RBI policy announcement ke din ya agle din open par short ya exit | exit: Trend reversal ya target support | stop: Recent swing high ya 1-2%
+- [new/yes] RBI dwara 50 bps repo rate hike ke turant baad Nifty Bank aur Private Bank stocks me long position banayein | entry: Policy announcement ke din banking heavyweights (jaise Axis Bank, Kotak Mahindra Bank) me buy | exit: 1000+ points index rally ya resistance | stop: Policy day low
+
+===== VIDEO 42 of 45 =====
+video: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64008
+title: RBI to conduct Second 3-day Variable Rate Repo (VRR) auction under LAF on November 20, 2026
+channel: RBI press releases (article)
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+a review of current and evolving liquidity conditions in the near term, it has been decided to conduct a second Variable Rate Repo (VRR) auction on Friday, November 20, 2026, as under: Sl. No. Notified Amount (₹ crore) Tenor (day) Window Timing Date of Reversal 1 25,000 3 12:45 PM to 1:15 PM November 23, 2026 (Monday) 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January
+
+===== VIDEO 43 of 45 =====
+video: https://www.youtube.com/watch?v=fobD-iiaFbI
+title: Opening Range Breakout "Stocks In Play" | Day Trading Strategy
+channel: Quantified Strategies
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Relative volume filter: 5-minute lookback, price above $5, average 14-day volume above 1 million shares, 14-day ATR above 50 cents.
+- Entry: Bullish 5-minute candle, price breaks above the high or below the low of the initial 5-minute range.
+- Stop loss: 10% of 14-day ATR from entry price.
+- Risk management: Total risk on any single trade does not exceed 1% of trading capital.
+## Niyam
+- [known/yes] Relative volume filter: 5-minute lookback, price above $5, average 14-day volume above 1 million shares, 14-day ATR above 50 cents, entry: Bullish 5-minute candle, price breaks above the high or below the low of the initial 5-minute range, stop 10% of 14-day ATR from entry price, risk management: Total risk on any single trade does not exceed 1% of trading capital | entry: Bullish 5-minute candle, price breaks above the high or below the low of the initial 5-minute range | exit: N/A | stop: 10% of 14-day ATR from entry price
+
+===== VIDEO 44 of 45 =====
+video: https://www.youtube.com/watch?v=jppmjKx9GOc
+title: I Backtested a Strategy on 5 Years of Nifty Data: One Small Change Made It Work | @TradeHull
+channel: TradeHull
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+## Niyam
+- [known/yes] 30-minute timeframe with 40% range buffer, entry when 30-minute candle closes above range high, exit when 30-minute candle closes below range low, stop loss at range low, profit target 3:1 | entry: 30-minute candle closes above range high | exit: 30-minute candle closes below range low | stop: range low
+
+===== VIDEO 45 of 45 =====
+video: https://www.youtube.com/watch?v=nkajxO7jYLg
+title: What @Quantpedia Found in 1,000+ Quant Trading Research
+channel: StrategyQuant
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The content is mostly narrative and lacks specific trading/investing rules.
+## Point-by-point
+- No specific trading/investing rules mentioned. Focus on diversification, trend following, and ETFs.
+- Mentioned that 50% of results are in-sample, but no specific rules provided.
+## Niyam
+
+===== END OF Packet_2026-12-12_05 - ALL 45 VIDEOS ABOVE =====
