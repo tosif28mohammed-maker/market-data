@@ -1,0 +1,282 @@
+===== INSTRUCTIONS (follow exactly) — Packet_2026-12-12_08, 16 videos =====
+ROLE: You are a meticulous trading-research analyst for an Indian retail trader. Quality over speed. Read EVERYTHING in this file.
+
+CHAT RULE: Do NOT write the answer in the chat. Create ONE downloadable file named Packet_2026-12-12_08_answer.md containing the whole output below. In the chat write only one line: "File ready". (Write more in chat only if something is truly blocking.)
+
+INPUT: Below are 16 stock-market YouTube videos (mostly Indian: Nifty, BankNifty, stocks, options, futures, gold, mutual funds; some global). Each comes in one of two types:
+- GEMINI NOTES: another AI already summarised the video. Check it critically: rewrite the rules into exact testable form, fix vague ones, mark anything that looks wrong or illogical.
+- FILTERED TRANSCRIPT: a robot kept only the transcript lines with numbers/methods ("..." = lines removed). Auto-captions can be wrong: if a number looks wrong, write it as heard + "(transcript may be wrong)".
+
+DO NOT INCLUDE: speaker's life story, money made/lost, portfolio, followers; course/app/Telegram/broker promotion; generic advice everyone repeats (discipline, emotions, 1:2 risk-reward, diversify, long term, don't over-trade) unless it has an unusual specific number or condition.
+
+DO INCLUDE (every number given): setups and how to identify them; timing (time of day, weekday, expiry, month, season, events); entry, stop-loss, target/exit, trailing, position size, option strike/expiry; filters (MAs, indicators, volume, OI, VIX, gap); instruments; speaker's claimed statistics (as CLAIM to test); stock-selection criteria (ROE, debt, growth, promoter, valuation) and themes; logical/qualitative investing principles; forecasts with time frame. If a number is not given write "number not given" — never guess.
+
+OUTPUT (inside the file):
+For each video:
+### Video N: <title> | <channel> | <video_id>
+Useful: YES / PARTLY / NO (if NO: one line why, next video)
+A. Key points (numbered, short, complete)
+B. Rules — Rule / Type (intraday, swing, positional, options, futures, investing, macro, other) / Market / Timeframe / Entry / Stop / Exit / Conditions / Data needed / Testable (yes, partly, no) / Claim / Clarity (high, medium, low)
+C. Forecasts to track (with date)
+D. Your comment (max 3 lines): what is new or unusual, and any weakness in the logic.
+
+At the end:
+1. Top 10 most promising rules across all videos, one line why each.
+2. One CSV block (```csv ... ```), one row per rule, columns exactly:
+packet,video_id,title,rule,type,market,timeframe,entry,stop,exit,conditions,data_needed,testable,claim,clarity
+(packet = Packet_2026-12-12_08; quote any text containing commas.)
+3. Last line: "ALL VIDEOS DONE: 16"
+
+Check yourself before finishing: every video covered? any rule with numbers left out? Do not ask what to do — start now.
+===== END INSTRUCTIONS — VIDEOS START BELOW =====
+
+
+===== VIDEO 1 of 16 =====
+video: https://www.youtube.com/watch?v=dRrNRc_aUS4
+title: $284,520 Backtested NQ RSI Mean Reversion Trading Strategy
+channel: SoloQuantTrader
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+इस साधारण आरएसआई (RSI) डिप बाइंग रणनीति ने 284,520 डॉलर कमाए। 1,00,000 डॉलर के खाते पर, यह 285% का रिटर्न है। इसका परीक्षण 16 वर्षों से अधिक के नैस्डैक फ्यूचर्स पर 416 वास्तविक ट्रेडों में किया गया है। आप सटीक एंट्री और एग्जिट नियम, स्टॉप कहाँ लगाना है, और उन खतरों के बारे में जानेंगे जो आपको नुकसान पहुँचा सकते हैं। ... यह लैरी कॉनर्स की आरएसआई 2 रणनीति का एक संस्करण है। यदि आरएसआई आपके लिए नया है , तो रिलेटिव स्ट्रेंथ इंडेक्स 0 से 100 के पैमाने पर हाल के अप क्लोज के औसत आकार की तुलना हाल के डाउन क्लोज के औसत आकार से करता है। यह रणनीति दो की लंबाई का उपयोग करती है, इसलिए केवल पिछले कुछ क्लोज ही मायने रखते हैं। 22 अक्टूबर, 2025 को, एनक्यू (NQ) 255.5 अंक नीचे बंद हुआ, और दो-बार वाला आरएसआई 86.3 से गिरकर 28.5 पर आ गया। अधिकांश ट्रेडर्स 14 की लंबाई वाले आरएसआई का उपयोग करते हैं और 30 से नीचे को ओवरसोल्ड—यानी बहुत अधिक गिरावट—और 70 से ऊपर को ओवरबॉट मानते हैं। उसी अक्टूबर की गिरावट में, 14- बार वाला आरएसआई केवल 54.1 तक गिरा, और पूरे परीक्षण में यह केवल 27 बार ही 30 से नीचे गया। दो की लंबाई आरएसआई को बहुत तेज़ ऑसिलेटर बनाती है। यह केवल पिछले कुछ क्लोज को देखता है, इसलिए यह एक या दो दिनों के भीतर एक चरम से दूसरे चरम पर जा सकता है। उन्हीं वर्षों में, दो-बार वाले आरएसआई ने 538 बार 30 के नीचे क्रॉस किया। ... यह रणनीति तब खरीदती है जब दो -बार वाला आरएसआई 30 से नीचे जाता है, जैसे यहाँ 28.5 पर हुआ, और तब बेचती है जब यह वापस 70 के ऊपर जाता है, साथ ही उन गिरावटों के लिए स्टॉप होता है जो गिरती रहती हैं। ... किसी बार की ट्रू रेंज उसका हाई से लो तक का दायरा है, जो प्राइस गैप होने पर पिछले क्लोज तक फैलता है। ... ये पूर्ण नियम हैं और केवल चार ही हैं। एक, क्लोजिंग पर दो- बार वाला आरएसआई 30 के नीचे क्रॉस करे । ... चार, जब आरएसआई वापस 70 के ऊपर क्रॉस करे तो आप अगले ओपन पर बेच दें। ... स्टॉप आपके फिल से 935.25 अंक नीचे रहता है और इसमें कोई लाभ लक्ष्य ( प्रॉफिट टारगेट) नहीं होता। दो दैनिक बार के बाद आरएसआई 70 को पार कर जाता है और आप अगले ओपन पर बेच देते हैं। प्रत्येक NQ पॉइंट $ 20 का है, इसलिए स्टॉप लॉस एक कॉन्ट्रैक्ट पर $ 18,705 का जोखिम डालता है। ... 2022 में, NQ अपने पहले क्लोज से आखिरी तक 5,679.75 पॉइंट गिरा, और रणनीति ने 33 ट्रेड लिए और $ 14,700 का नुकसान हुआ। ... NQ 18 पॉइंट नीचे बंद हुआ, और RSI 47.4 से गिरकर 14.1 पर आ गया। ... दो डेली बार के बाद , RSI 70 के ऊपर चला गया और इसने 27 पॉइंट ऊपर ओपन पर इसे बेच दिया । ... उन्हीं नियमों ने प्रति ट्रेड कहीं अधिक डॉलर कमाए क्योंकि NQ अब एक दिन में कहीं अधिक पॉइंट चलता है। ... यह 71.88%समय जीता, लेकिन औसत विजेता ने $ 3,234 कमाए और औसत हारने वाले ने $ 5,832 खोए। ... 416 ट्रेडों में से, 324 RSI एग्जिट पर समाप्त हुए, और उनमें से 299 विजेता थे। ... अगले 6 हफ्तों में चार स्टॉप हिट हुए, और 21 अप्रैल, 2025 तक, यह उस हाई से $ 77,700 नीचे था। जब 31 अगस्त, 2026 को टेस्ट समाप्त हुआ, तब भी यह उस हाई से $ 57,458 कम था । ... अगले दिन हाई 30,062.5 तक पहुँच जाता है। तो, ट्रेड $ 12,330 फायदे में है, लेकिन इसे बुक करने के लिए कोई टारगेट नहीं है । ... RSI 21 जुलाई को 70 को पार करता है , और अगले ओपन पर बिक्री से $ 2,720 का नुकसान होता है। ... RSI निकास कोई प्रॉफिट टारगेट नहीं है, इसलिए यह मुनाफे वाले ट्रेड को भी घाटे में बेच सकता है, और 25 RSI निकासों में नुकसान हुआ। उस बिक्री के एक दिन बाद, RSI गिरकर 17 पर आ गया । ... 3 अप्रैल, 2025 को, NQ 1,082.5 अंक नीचे बंद हुआ और RSI गिरकर 9.7 पर आ गया। ... फिर, RSI 70 के ऊपर उछला, और इसने 24 अप्रैल को $ 8,690 के लाभ पर बिक्री की। ... 9 नवंबर, 2022 को, RSI गिरकर 24.1 पर आ गया। ... इसलिए, केवल लंबी मूविंग एवरेज, यानी पिछले 200 दिनों के औसत क्लोज के ऊपर खरीदारी करना एक विकल्प है।
+
+===== VIDEO 2 of 16 =====
+video: https://www.youtube.com/watch?v=fA_g1okBa1g
+title: Next China+1 Opportunity: 10 Mid & Smallcap stocks to study now | Capital Gains latest video
+channel: Capital & Gains
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Global CDMO market me China ka share 18-21% hai jabki India ka share sirf 2-3% hai. Macquarie ke anusaar Indian CDMO market share 2028 tak 5% tak ja sakta hai.
+- US BioSecure Act (18 Dec 2025/2024 passage context) ke zariye Chinese biotech firms par restriction lagne se global pharma companies supply chain diversify kar rahi hain, jisse Indian CDMO players ko China+1 ka faida milega.
+- 2025 se 2030 ke beech lagbhag 200 branded drugs ki exclusivity khatam hogi ($200-400 billion global revenue risk par), jisse global pharma players fast launch aur cost reduction ke liye outsourcing badhayenge.
+- GLP-1 (weight loss drug) ka patent 20 March 2026 ko India me expire hone par 40 se zyada Indian drug makers generic launch kar rahe hain. Laurus Labs, Divi's, aur Neuland peptide capacity bana rahe hain.
+- Indian CDMO market size 2024 me $17.51 billion tha jo 2030 tak $37.71 billion (13.60% CAGR) hone ka anuman hai.
+- Government inssiatives: BioPharma Shakti Plan (₹10,000 crore outlay), Bulk Drugs PLI scheme, aur proposed Bulk Drug Scheme (₹7,000 crore outlay). India ka 75% API import China se hota hai jise kam karna objective hai.
+- CDMO Value Chain economics (Piramal Pharma example): Discovery 4%, Development 26%, On-patent commercial manufacturing 20%, Other commercial manufacturing 50%. Commercial manufacturing me volume badhne par sabse zyada kamai hoti hai.
+- CDMO analysis ke do mukhya metrics: Late-stage / Phase 3 molecules ki ginti aur commercialized molecules ki ginti. Phase 3 molecules future potential revenue indicate karte hain (jaise Neuland me Phase 3 molecules 8 se badhakar 13 hue).
+- Company highlights & filters: Syngene (US bioreactor capacity acquisition 50,000L), Sai Life Sciences (34 commercialized, 14 Phase 3, max customer 12% revenue), Anthem Biosciences (87.5% CDMO revenue, high PE ~90), Blue Jet Healthcare (127% Q2 revenue growth, QIP ₹800 Cr), Akums Drugs (83.1% CDMO revenue, 10-11% domestic market share), Windlas Biotech (CDMO revenue +34%, top 10 clients contribution dropped to 32%).
+## Niyam
+- [new/partly] CDMO Stock Selection via Phase 3 Pipeline Tracking: CDMO/CRDMO stocks chunne ke liye unke late-stage (Phase 3) molecules aur commercialized molecules ki ginti track karein; Phase 3 molecules ka badhna future commercial revenue growth ka leading indicator hai. | entry: Jab kisi CDMO company ke Phase 3 molecules me consecutive quarters me badhotri ho (jaise 8 se 13 molecules) aur PE valuation reasonable ho tab buy/accumulate karein. | exit: Jab Phase 3 pipeline me sharp drop ho ya commercialization transition fail hone lage tab exit karein. | stop: number nahi diya
+- [new/partly] US BioSecure Act & Drug Patent Cliff Sector Rotation: US BioSecure Act aur 2025-2030 patent expiries ($200-400B market shift) ke chalte Indian CDMO sector me long-term allocation karein jab tak Indian market share 2-3% se 5% na pahunch jaye. | entry: USBioSecure Act legislative progress aur global pharma outsourcing acceleration ke dauran quality USFDA-approved Indian CDMO stocks par dips me buy/accumulate karein. | exit: 2028-2030 target window me jab market share projections reach ho jayen ya global trade policy me reverse shift ho. | stop: number nahi diya
+- [new/yes] Customer Concentration & CDMO Revenue Share Filter: Unhi small-cap/mid-cap pharma companies ko select karein jahan CDMO revenue overall business ka >70% ho aur top 10 customers ka revenue concentration <35% ho. | entry: Buy jab CDMO vertical revenue contribution >70% ho, YoY growth >30% ho, aur top 10 client concentration 35% se kam ho (jaise Windlas 32%, Sai Life max client 12%). | exit: Exit agar kisi single client par revenue dependency >20% ho jaye ya top 10 clients ka share >50% cross kar jaye. | stop: number nahi diya
+- [new/yes] Low Capacity Utilization Drag Filter: Un CDMO/Injectables stocks me fresh aggressive buying rok dein jinki nayi plant capacity utilization <30% ho, jab tak utilization rate 40-50% na pahunch jaye. | entry: Wait for plant capacity utilization to ramp up past 40-50% before adding heavy long positions. | exit: Exit or avoid if capacity utilization stays stuck below 25% for multiple quarters causing fixed cost margin drag (jaise Concord 5% injectables, Innova Jammu 24%). | stop: number nahi diya
+
+===== VIDEO 3 of 16 =====
+video: https://www.youtube.com/watch?v=ifB2sK4eMLo
+title: CENTRAL BANKS ARE BUYING GOLD WHILE INVESTORS SELL — WHO IS RIGHT? | STANLEY DRUCKENMILLER
+channel: The Macro Strategist
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Central banks and official institutions bought 321 tons of gold in Q3, representing a 42% YoY jump and the strongest quarter since late 2024.
+- Through the first 9 months of the year, central banks bought 675 tons (6% more than the same stretch last year), with full-year expectations matching the prior year's 848 tons.
+- Only about 120 of the 321 tons were officially reported by central banks, while the rest (~200 tons) were estimated or reported late, indicating deliberate quiet accumulation to avoid driving up prices.
+- The People's Bank of China was the largest buyer, adding 63 tons in Q3 to reduce dependence on dollar assets and sovereign counterparty risk.
+- The National Bank of Poland added 40 tons in Q3 as a sovereign safe asset near active conflict zones.
+- Other official buyers included Kazakhstan and Uzbekistan (14 tons each), while India's central bank bought just 0.3 tons in the first 9 months.
+- Gold behaves differently based on two distinct participants: central banks (sovereign time horizon, decades, seeking insurance and independence from liabilities) and leveraged funds/investors (quarterly returns, subject to margin calls and forced liquidation during market stress).
+- During major geopolitical crises or liquidity squeezes (e.g., Middle East conflict starting late Feb), gold can drop significantly (e.g., 13%) while safe-haven flows go into the US Dollar and US Treasuries because those assets provide liquidity and positive yield.
+- Real yield (bond yield minus inflation) and US Dollar strength act as dual headwinds for gold; when real yields and the dollar rise, holding zero-yielding gold becomes expensive, often causing liquidations by institutional investors.
+## Niyam
+- [new/yes] Accumulate gold on price dips when central bank net buying exceeds historical quarterly averages (above 250-300 tons per quarter) while private leveraged investors liquidate due to margin pressure. | entry: Staggered buying during price pullbacks/dips when central bank accumulation is high | exit: Long-term hold for sovereign/strategic risk mitigation or multi-year macro cycle shifts | stop: number nahi diya
+
+===== VIDEO 4 of 16 =====
+video: https://www.youtube.com/watch?v=kfO-_vntLKI
+title: Why Silver Prices Are Rising in 2026 📈 | Silver Price Forecast, Market Trends & Investment Outlook.
+channel: FuturistiX
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The content is mostly narrative and opinion-based, lacking specific trading/investing rules.
+## Point-by-point
+- Gold/silver ratio 90 ke upar gaya to silver sasta maana
+- Copper ka bhaav 3 mahine me 15% chadha
+## Niyam
+
+===== VIDEO 5 of 16 =====
+video: https://www.youtube.com/watch?v=mZrcE0GX_hA
+title: Trend Following: How much should I Invest? | Systematic Investor 216 | feat. Alan Dunne
+channel: Top Traders Unplugged
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** Is video mein koi bhi testable trading setup, entry, exit, stop-loss, target, ya specific stock/index strategy discuss nahi ki gayi hai. Yeh podcast sirf trend following allocations, GIC macro resilience paper, McKinsey Global Institute economic eras, aur central bank monetary policies par general discussion hai.
+## Point-by-point
+- Podcast mein systematic trend following aur managed futures ki multi-asset portfolio mein allocation par charcha ki gayi hai, jismein historical optimization ke mutabiq optimal allocation 20% se 48% tak bataya gaya hai.
+- GIC aur MSCI ke macro resilience paper ke anusar, traditional 60/40 portfolio ki jagah forward-looking macro environments (demand vs supply shocks) ke adhar par asset allocation karne ki salah di gayi hai.
+- McKinsey Global Institute ki report 'On the cusp of a new era' ke tahat 1989-2019 ke market era se naye macro environment (supply constraints, rising geopolitical risks, inflation volatility) mein transition ki baat ki gayi hai.
+## Niyam
+
+===== VIDEO 6 of 16 =====
+video: https://www.youtube.com/watch?v=mbucjS_F5_g
+title: Profit from FED Monetary Cycles - Quantpedia Explains (Trading Strategies)
+channel: Quantpedia
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- 2-year government bond futures are extremely sensitive to short-term monetary policy set by the Federal Open Market Committee (FOMC) and exhibit predictable, multi-year directional trends during rate-hiking and rate-cutting cycles.
+- Long-term (10-year or 30-year) futures are sensitive to factors other than purely short-term inflation expectations, making 2-year futures superior for capturing monetary policy momentum.
+- Backtesting 2-year futures requires correctly rolled continuous futures price series to account for 1-month or 3-month expirations and gaps.
+- A buy-and-hold strategy on 2-year futures yields low annual performance (~0.42%) with minimal volatility (~0.8%) and a small maximum drawdown (-5%), allowing for high leverage (e.g., 5:1 to 10:1).
+- Applying a momentum filter (Rate of Change or Simple Moving Average) using a 9-month to 12-month lookback period on 2-year futures significantly improves the Sharpe ratio and reduces drawdowns.
+- Combining long and short positions based on a 9-to-12-month momentum lookback on 2-year futures yields a low or negative correlation to broader equity markets while maintaining stable low-volatility returns that can be leveraged.
+## Niyam
+- [new/yes] Trade 2-year government bond futures using a 9-month to 12-month Rate of Change (ROC) or Simple Moving Average (SMA) momentum filter to go long or short based on monetary policy trends | entry: Go long when the 9-month to 12-month Rate of Change (ROC) or price relative to the Simple Moving Average (SMA) is positive; go short when negative during extended tightening cycles | exit: Exit or reverse position when the 9-to-12 month momentum indicator changes sign | stop: None specified (controlled via low volatility and position sizing / leverage)
+
+===== VIDEO 7 of 16 =====
+video: https://www.youtube.com/watch?v=nYmqvh6ZLOk
+title: Larry Connors RSI-2 Trading System: Adapted to higher performance
+channel: Ali Casey | StatOasis
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+larry connor's rs2 trading strategy is already a very robust trading system that works on multiple mere version markets today i will inject this strategy with high octane fuel to get high performance out of it without losing ... extremely simple rsi2 below 25 we go long rsi2 above 75 we exit our long position i'm using playstation engine with the futures the spy futures which is the es mini dot d is for daily time frame and the data i have is two since 2001 money management is one and like i mentioned we've done the strategy many times so strategy is already good don't worry about the draw down here because i'm starting with ten thousand dollars which is really low for the strategy but here are some figures so this is a 75 percent profitable strategy high drawdown in the beginning like i mentioned because we need more money but here we are the exposure is 41 average trade at 376 and ... combine multiple indexes in this strategy to build a portfolio adding the 200-day moving average so as not to trade during bear markets so let's start adding some fuel to the strategy so the first thing we will do is switch ... and we are still very close the other one was 75 this is 72 percent profitable 144 profit factor we decreased the exposure in the market which is always good and we also decreased the average trade so i kept the strategy ... market conditions so in this case it's 77 76 winning percentage we can trade double the amount so if we're trading one contract in normal market conditions we will trade two contracts in our favorable market condition so ... or when my volatility is one then i will trade two contracts otherwise which is when i am not in these con favorable conditions i will trade one contract one and then i will come to long entry and instead of using the global ... are not done yet we also know from many tests we did before on the strategy in previous videos that this strategy suited very well with a simple ball bear market filter which is the 200-day moving average and here i added the 200-day moving average now we are trading this intraday so remember we have this intraday so we need to add the daily chart to calculate the 200-day moving average and this you can add it here you can see strategy charts ... the same thing for the sma we need to use data and again keeping everything else is the same now this is our final strategy so now we increase the number of trades so while the original daily strategy traded 390 trades in 22 years this one trades 520 trades in almost 12 years and also we kept the high average trade that's really good we increased our profit factor and we kept our winning percentage which is also good but look at this now our ... overlapping they don't open and close at the same day exactly so this is may 6. uh both of them open the trade but the es close on the same day while the nasdaq close on the next day then this is may 11 and this is may 7.
+
+===== VIDEO 8 of 16 =====
+video: https://www.youtube.com/watch?v=o8mvXpKwDqs
+title: BEST POWER COMPANY OF INDIA !💥 क्या गिरावट एक मौका है?🛑NTPC 🛑JSW ENERGY 🛑 TATA POWER
+channel: Growth capital
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Power sector is identified as a major upcoming theme in India driven by high power demand for AI data centers and increasing energy consumption.
+- JSW Energy saw a bulk stake purchase worth ₹713 crores by GQG Partners on a Friday following their stake sell in Adani Power.
+- GQG Partners holds a long-standing 1.68% stake in JSW Energy.
+- NTPC historical pattern: The stock tends to witness an upward bounce whenever its price-to-earnings (P/E) ratio drops below 10.
+- Tata Power reported its highest-ever quarterly profit of ₹1652 crore on a revenue of ₹19,000 crore for the September quarter, with 19% margins, despite a price correction driven purely by profit booking.
+## Niyam
+- [new/yes] Buy NTPC when its valuation P/E ratio drops below 10 after a correction from top highs. | entry: When P/E ratio drops below 10 | exit: Not specified | stop: Not specified
+
+===== VIDEO 9 of 16 =====
+video: https://www.youtube.com/watch?v=rmGUi91d4kc
+title: “Trading statistical edges in crypto” – Brian Blandin
+channel: Better System Trader
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Crypto markets are highly decentralized; focus data collection on the most liquid futures and spot exchanges (e.g., Binance, FTX) to get a representative price.
+- Data history: Use data from 2017 onwards, as this marks the shift from spot-based liquidity to futures/perpetual swaps, which defines modern price behavior.
+- Liquidity filter: Avoid coins where a $20k-$50k order moves the price by a few percentage points. Use volume-to-price-impact metrics rather than just order book volume.
+- Momentum/Trend Following: Buying begets buying. Simple strategies like moving averages or Donchian channel breakouts remain effective.
+- Time-of-day effect: Midnight UTC is the highest volume hour of the day; useful for scalping inefficiencies.
+- Volatility/Liquidation: Crypto is prone to 'liquidation cascades' where forced selling causes price wicks. Set generous slippage assumptions in backtests.
+- Risk Management: Do not keep all capital on one exchange. Use leverage to maintain smaller account balances on exchanges while keeping the rest in cold storage.
+- Performance Metric: Use Sharpe Ratio as the primary metric; it is highly correlated with risk-adjusted returns and path-dependent drawdown tolerance.
+- Fractal Analysis: Use machine learning to compare the last 30 days of price action with historical patterns to identify potential market tops or bottoms.
+## Niyam
+- [new/yes] 3-day range breakout: If a daily bar's high is < 3-day high and low is > 3-day low, set breakout orders at the 3-day high/low. | entry: Breakout of 3-day high/low | exit: Not specified | stop: Not specified
+- [new/yes] Midnight UTC volume spike: Trade inefficiencies during the first hour after midnight UTC due to high automated rebalancing flow. | entry: Midnight UTC | exit: End of session | stop: Not specified
+- [new/no] Sector rotation: Identify hot themes (e.g., NFTs, DeFi, Gaming) via social media/sentiment and rotate capital into tokens exposed to those themes. | entry: Sector momentum | exit: Trend exhaustion | stop: Not specified
+
+===== VIDEO 10 of 16 =====
+video: https://www.youtube.com/watch?v=s4xx_9L_uEY
+title: 3 RSI Trading Strategies (Backtested with 30 Years of Data)
+channel: Quantified Strategies
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Strategy 1: Buy when 2-day RSI crosses below 10, and sell when 2-day RSI crosses above 80 on daily bars (tested on SPY ETF).
+- Strategy 2 (Improved Mean Reversion): Buy when 2-day RSI crosses below 10, and sell when today's close is higher than yesterday's high (QS exit).
+- Strategy 3 (RSI Momentum): Bull regime filter using 100-day lookback period combined with 14-day RSI.
+- RSI works best as a short-term mean reversion indicator on stocks and stock ETFs using low lookback periods (2 or 3 days) on daily bars, rather than day trading or other asset classes.
+## Niyam
+- [new/yes] Buy when 2-day RSI crosses below 10, and sell when 2-day RSI crosses above 80 | entry: 2-day RSI crosses below 10 at close | exit: 2-day RSI crosses above 80 at close | stop: number nahi diya
+- [new/yes] Buy when 2-day RSI crosses below 10, and sell when close is higher than yesterday's high | entry: 2-day RSI crosses below 10 at close | exit: Close is higher than yesterday's high | stop: number nahi diya
+- [new/yes] RSI momentum strategy using a 100-day lookback period and 14-day RSI in a bull regime | entry: Enter long when in a bull regime defined by 100-day lookback filter | exit: Exit when out of bull regime | stop: number nahi diya
+
+===== VIDEO 11 of 16 =====
+video: https://www.youtube.com/watch?v=t2P6iAmI-Vc
+title: Quantpedia Awards 2026 - Winners Announcement
+channel: Quantpedia
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** Yeh video sirf Quantpedia Awards 2026 ke winners aur unke research papers ki ghoshna (announcement) hai. Isme kisi bhi tarah ke actionable trading rules, numbers, entry, exit, stop-loss, ya specific strategy parameters ki koi jankari nahi di gayi hai.
+## Point-by-point
+- Quantpedia Awards 2026 ke top 5 winning quantitative research papers ki ghoshna ki gayi.
+- 5th place: 'The Volatility Edge: A dual approach for VIX ETNs trading' by Carlos Zarattini et al. - VIX ETNs ke liye dual strategy approach.
+- 4th place: 'Reviving Anomalies' by Beckmeyer et al. - Purane market anomalies ko updated methodologies ke sath revisit karna.
+- 3rd place: 'Can AI do financial research? LLM-guided hypothesis discovery in asset pricing' by Liu et al. - LLMs ka upyog karke financial research aur asset pricing hypotheses generate karna.
+- 2nd place: 'The intra-month momentum cycle' by Nathan et al. - Institutional trading behavior aur fund flows ke chalte month ke andar predictable momentum patterns.
+- 1st place: 'All days are not created equal: Understanding momentum by learning to weight past returns' by Vitaman and Beckmeyer - Historical returns ko alag-alag informational value ke adhar par weight karke adaptive momentum framework banana.
+## Niyam
+
+===== VIDEO 12 of 16 =====
+video: https://www.youtube.com/watch?v=uVtc9bNhsVs
+title: An Introduction to Machine Learning Trading Strategies - Quantpedia Explains (Trading Strategies)
+channel: Quantpedia
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Machine learning algorithms shine and provide high performance specifically when processing unstructured big data sets (like millions of tweets, satellite data, scraped web pages, earnings call transcripts, facial expressions, annual report visuals, and vocal cues) that are otherwise very hard to analyze using traditional methods.
+- For traditional structured data (like price data, fundamental data, price-to-earnings ratios, and earnings announcements), simpler methods like double sorting and traditional factor models can achieve the same performance as complex machine learning models.
+- Earnings Call Vocal Cues Strategy: Analyze CEO speech recognition and vocal cues (speaking fast/slow, with or without confidence) during earnings calls, and buy stocks where CEOs show high confidence.
+- BERT Model Sentiment Trading Strategy: Use BERT or large language models to analyze news articles, journals, and social networks to assess stock sentiment, going long on stocks with the best sentiment and shorting stocks with the worst sentiment.
+- CEO Facial Expression Analysis Strategy: Use machine learning on video/images of CEO facial expressions during earnings announcements to predict stock performance.
+- Annual Report Visual Sentiment Strategy: Use machine learning to analyze charts, tables, and visuals inside quarterly or annual reports to extract hidden information and sentiment for predicting company performance.
+## Niyam
+- [new/no] Go long on stocks where machine learning speech recognition models detect high confidence and positive vocal cues from CEOs during earnings calls | entry: Buy stock when ML model identifies confident vocal cues during earnings call | exit: number nahi diya | stop: number nahi diya
+- [new/no] Go long on stocks with the best sentiment and short stocks with the worst sentiment based on BERT or large language model analysis of news articles and social networks | entry: Long top sentiment stocks, short bottom sentiment stocks based on LLM/BERT news analysis | exit: number nahi diya | stop: number nahi diya
+
+===== VIDEO 13 of 16 =====
+video: https://www.youtube.com/watch?v=uua43_PvYVk
+title: Early Retirement on Dividends | Where Most People Go Wrong
+channel: FIRE Psy Chat
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The content is more about dividend investing principles and tax implications rather than specific trading/investing rules.
+## Point-by-point
+- Gold/silver ratio 90 ke upar gaya to silver sasta maana
+- Copper ka bhaav 3 mahine me 15% chadha
+## Niyam
+
+===== VIDEO 14 of 16 =====
+video: https://www.youtube.com/watch?v=xSPGjYBYvJs
+title: Crazy Silver Price Warning! Most People Have No Idea What's Coming for Silver, MASSIVE Move Ahead!!
+channel: Hot Commodities
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Gold and silver prices have pulled down significantly (gold down ~35-37%, silver down ~65-67% from highs) and are currently building a strong base and touching key support zones (silver major support in the $36-$40 range).
+- COMEX margin requirements and carry costs have increased across the board (up ~1%), putting severe pressure on leveraged short positions while long positions have largely exited, creating a short squeeze setup where shorts must buy back contracts.
+- Physical demand is surging significantly across global bullion dealers (Singapore, Bangkok, Shenzhen, UK) with high buyer queues and product shortages, mirroring early-year peak demand patterns but occurring at market pullbacks/bottoms.
+- Historical divergence analysis using price versus the 200-day moving average (200 SMA) shows one of the largest negative spreads/divergences in history for silver, indicating an impending strong slingshot recovery move.
+- Long-term monthly log charts and cup-and-handle patterns on silver and gold indicate that prices have tagged handle support and are positioned for a structural continuation toward triple-digit targets.
+- Bitcoin experienced a sharp drop (~15%) following broader cybersecurity and encryption warnings (Cloudflare/Elon Musk) and formed a head-and-shoulders pattern with a neckline break pointing toward a support zone near $25,000 to $30,000.
+- Macro liquidity injections by the Federal Reserve via overnight repurchase agreements (repos) have surged to over $101 billion (the largest 4-day injection of the year), signaling systemic liquidity expansion.
+- The Dow-to-Gold ratio and capital rotation models indicate cyclical flows between equities and precious metals, suggesting long-term outperformance potential for gold and silver as fiat currency dilution continues.
+## Niyam
+- [new/partly] Gold aur Silver me recent pullback aur support zones ($36-$40 silver range) par physical accumulation aur long positions banayein jab 200-day moving average divergence extreme levels par ho. | entry: Silver price ₹36-$40 support zone / Gold support near $3,400-$3,625 | exit: Long-term triple-digit target ($100-$500 for silver) | stop: number nahi diya
+- [new/yes] Bitcoin me Head and Shoulders pattern neckline breakdown ke baad support zone ($25,000 - $30,000) tak short position ya downside target play karein. | entry: Neckline breakdown ke turant baad | exit: $25,000 - $30,000 support zone | stop: number nahi diya
+- [new/partly] COMEX margin requirements me hike aur leverage shorts par pressure ke dauran basing phase par short squeeze breakout trade execute karein. | entry: Margin hike ke baad price consolidation aur key resistance ke upar breakout | exit: number nahi diya | stop: number nahi diya
+
+===== VIDEO 15 of 16 =====
+video: https://www.youtube.com/watch?v=xVsZ25ZST-8
+title: Short Term Trading Strategies That Work | Book Summary & RealTest Backtest
+channel: SetupAlpha
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Larry Connors aur Cesar Alvarez ki research ('Short Term Trading Strategies That Work') par aadharit short-term quantified trading rules.
+- Regime Filter: Long trades sirf tab lo jab stock ya index ka price 200-day Simple Moving Average (200 SMA) ke upar ho. Isse drawdown kam hota hai aur bearish phases me kharab trades filter ho jaate hain.
+- Entry Pattern (Gap Down + Close Down): Uptrend (Price > 200 SMA) me jab market gap down open hokar din ke ant me lower close karta hai, toh agle session me upward mean reversion / reversal ki strong probability hoti hai.
+- Stop-Loss Rule for Mean Reversion: Short-term mean reversion strategies me arbitrary fixed percentage stop-loss lagane se system ki overall performance aur CAGR gir jaati hai, kyunki mean reversion ko execute hone ke liye price ka trade ke against move hona zaroori hota hai.
+- Exit Strategy: Stop-loss ke bajaye time-based exit (fixed number of days hold karna) ya price-based target / bounce trailing exit use karein.
+## Niyam
+- [new/yes] Price 200 SMA ke upar ho, session me gap down open ho aur lower close de, toh agle din mean reversion upward bounce ke liye long buy karein; exit time-based ya price bounce par karein bina arbitrary percentage stop-loss ke. | entry: Jab stock 200-day SMA ke upar ho aur daily candle gap down open hokar din ke end me neeche close kare (Gap Down + Close Down), toh agle session ke open/bounce par long entry lein. | exit: Fixed number of days (time exit) ya price bounce / profit target par exit karein; exact din number video me nahi bataya. | stop: Arbitrary percentage stop-loss na lagayein (Connors-Alvarez backtest ke anusaar mean reversion me tight/fixed stop system performance ko hurt karta hai).
+- [new/yes] Short-term equity mean reversion strategies me fixed percentage stop-loss lagane se bachein; uski jagah time exit (fixed holding days) ya price target bounce exit lagayein. | entry: Mean reversion setups me entry ke baad. | exit: Time-based exit (fixed number of holding days) ya price-based profit target / bounce exit. | stop: Fixed percentage stop-loss avoid karein kyunki yeh mean reversion trades ko revert hone se pehle prematurely cut kar deta hai.
+
+===== VIDEO 16 of 16 =====
+video: https://www.youtube.com/watch?v=xu7kMpLbJJs
+title: The Problem with Equal Weight Index Funds
+channel: Ben Felix
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The video does not provide specific trading/investing rules or setups.
+## Point-by-point
+- Market capitalization weighting assigns weights based on company size, while equal weighting assigns equal weights to all stocks.
+- Equal weighting has outperformed market capitalization weighting in the past but introduces unique risks and inefficiencies.
+- Equal weighting results in significant under and overweights of stocks relative to their market capitalization weights.
+- Equal weight index funds have higher standard deviation and turnover compared to market cap weighted index funds.
+- Equal weighting results in a natural tilt towards smaller and lower-priced stocks.
+- Dimensional US Core Equity One Fund has similar exposures to small cap and value factors but uses market cap weights as a starting point and applies modest tilts.
+- Dimensional fund has lower turnover and net expense ratio compared to equal weight S&P 500 ETF.
+## Niyam
+
+===== END OF Packet_2026-12-12_08 - ALL 16 VIDEOS ABOVE =====
