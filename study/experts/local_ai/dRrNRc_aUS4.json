@@ -1,0 +1,26 @@
+{
+ "video_id": "dRrNRc_aUS4",
+ "url": "https://www.youtube.com/watch?v=dRrNRc_aUS4",
+ "title": "$284,520 Backtested NQ RSI Mean Reversion Trading Strategy",
+ "channel": "SoloQuantTrader",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-12 14:47",
+ "result": {
+  "strategy_name": "RSI Exit Trading Strategy Backtest",
+  "key_findings": [
+   "The strategy exited 324 trades via RSI exit, with 299 of them being profitable.",
+   "92 trades hit the stop, resulting in losses in each of them.",
+   "The highest loss occurred on April 21, 2025, where the account balance dropped from its peak to $77,700.",
+   "The strategy's risk management focused on maintaining stop losses proportional to the account balance.",
+   "The largest drawdown was from April 3, 2025, to August 31, 2026, where the account balance fell from its peak by $57,458.",
+   "The strategy's performance was tested with random entries to assess the trend's impact alone.",
+   "Improvements could include setting a specific dollar limit for stops, using trend filters, and implementing exit strategies based on profit levels."
+  ],
+  "improvement_opportunities": [
+   "Set a fixed dollar limit for stops to avoid prematurely closing profitable trades like the April 2025 winner.",
+   "Use trend filters such as a 200-day moving average or a 50-day moving average to reduce the impact of market trends.",
+   "Implement exit strategies based on profit levels to maximize profits while avoiding premature exits."
+  ]
+ }
+}
