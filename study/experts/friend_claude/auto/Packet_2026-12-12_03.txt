@@ -1,0 +1,889 @@
+===== INSTRUCTIONS (follow exactly) — Packet_2026-12-12_03, 62 videos =====
+ROLE: You are a meticulous trading-research analyst for an Indian retail trader. Quality over speed. Read EVERYTHING in this file.
+
+CHAT RULE: Do NOT write the answer in the chat. Create ONE downloadable file named Packet_2026-12-12_03_answer.md containing the whole output below. In the chat write only one line: "File ready". (Write more in chat only if something is truly blocking.)
+
+INPUT: Below are 62 stock-market YouTube videos (mostly Indian: Nifty, BankNifty, stocks, options, futures, gold, mutual funds; some global). Each comes in one of two types:
+- GEMINI NOTES: another AI already summarised the video. Check it critically: rewrite the rules into exact testable form, fix vague ones, mark anything that looks wrong or illogical.
+- FILTERED TRANSCRIPT: a robot kept only the transcript lines with numbers/methods ("..." = lines removed). Auto-captions can be wrong: if a number looks wrong, write it as heard + "(transcript may be wrong)".
+
+DO NOT INCLUDE: speaker's life story, money made/lost, portfolio, followers; course/app/Telegram/broker promotion; generic advice everyone repeats (discipline, emotions, 1:2 risk-reward, diversify, long term, don't over-trade) unless it has an unusual specific number or condition.
+
+DO INCLUDE (every number given): setups and how to identify them; timing (time of day, weekday, expiry, month, season, events); entry, stop-loss, target/exit, trailing, position size, option strike/expiry; filters (MAs, indicators, volume, OI, VIX, gap); instruments; speaker's claimed statistics (as CLAIM to test); stock-selection criteria (ROE, debt, growth, promoter, valuation) and themes; logical/qualitative investing principles; forecasts with time frame. If a number is not given write "number not given" — never guess.
+
+OUTPUT (inside the file):
+For each video:
+### Video N: <title> | <channel> | <video_id>
+Useful: YES / PARTLY / NO (if NO: one line why, next video)
+A. Key points (numbered, short, complete)
+B. Rules — Rule / Type (intraday, swing, positional, options, futures, investing, macro, other) / Market / Timeframe / Entry / Stop / Exit / Conditions / Data needed / Testable (yes, partly, no) / Claim / Clarity (high, medium, low)
+C. Forecasts to track (with date)
+D. Your comment (max 3 lines): what is new or unusual, and any weakness in the logic.
+
+At the end:
+1. Top 10 most promising rules across all videos, one line why each.
+2. One CSV block (```csv ... ```), one row per rule, columns exactly:
+packet,video_id,title,rule,type,market,timeframe,entry,stop,exit,conditions,data_needed,testable,claim,clarity
+(packet = Packet_2026-12-12_03; quote any text containing commas.)
+3. Last line: "ALL VIDEOS DONE: 62"
+
+Check yourself before finishing: every video covered? any rule with numbers left out? Do not ask what to do — start now.
+===== END INSTRUCTIONS — VIDEOS START BELOW =====
+
+
+===== VIDEO 1 of 62 =====
+video: https://www.youtube.com/watch?v=1FXuMs6YRCY
+title: International Diversification
+channel: Ben Felix
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The video does not provide specific trading/investing rules or setups.
+## Point-by-point
+- The video discusses the importance of international diversification and the historical performance of U.S. stocks compared to international markets.
+- It mentions that U.S. stocks have outperformed international markets over the long term, but this is largely due to higher valuations rather than intrinsic performance.
+## Niyam
+
+===== VIDEO 2 of 62 =====
+video: https://www.youtube.com/watch?v=2BOd85w1j5o
+title: Stock Screening System: Minervini's 3-List Watch List Method
+channel: TraderLion Clips
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The video does not provide specific trading/investing rules.
+## Point-by-point
+- Market analysis is minimal, focusing on price and volume of major indexes.
+- The speaker discusses general market trends based on the number of stock setups, but does not provide specific trading rules.
+- The speaker mentions creating three lists: buy alert, high on deck, and watch list, but does not provide specific rules for trading based on these lists.
+## Niyam
+
+===== VIDEO 3 of 62 =====
+video: https://www.youtube.com/watch?v=4Kd-GZOengw
+title: Mark Minervini VCP & SEPA Strategy Hindi
+channel: Candle Backtest
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+## Niyam
+
+===== VIDEO 4 of 62 =====
+video: https://www.youtube.com/watch?v=4TTb0f9fk1U
+title: I Tested Larry Connors' Famous Trading Strategy (Does It Still Work?)
+channel: Unbiased Trading
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Larry Connors Double Seven Strategy rule 1: Instrument must be above its 200-day moving average.
+- Larry Connors Double Seven Strategy rule 2: If the instrument closes at a 7-day low, execute a long buy entry.
+- Larry Connors Double Seven Strategy rule 3: If a long position is open and the instrument closes at a 7-day high, exit/sell the position.
+- There are no stop losses or fixed profit targets used in the basic Double Seven strategy.
+- Backtest configuration: Tested on ETFs (SPY, QQQ) and gold over a 5-year period with $100K starting capital, zero commissions, and 5 pips slippage per side.
+- Equal Sizing Method: Split total capital equally into independent sleeves per symbol (e.g., $33,333 each for 3 symbols).
+- Volatility-Based Sizing Method: Scale trade size by symbol volatility using a fixed dollar risk per trade ($2,000 risk) and a 3 ATR stop loss calculated from a 20-day rolling ATR average.
+- Warm-up Data Requirement: Indicators like the 200-day moving average require at least 1.5 years of historical warm-up data before running the backtest on the target 5-year period.
+- Live Execution Timing Options: Submit orders just before market close (e.g., 15:58), during after-hours, or at the next day's open bar price.
+- Live Algo Reconciliation Rule: Always treat the broker's API position data as the source of truth rather than internal code state upon startup or restart.
+## Niyam
+- [known/yes] Price 200 DMA ke upar ho aur pichle 7 din ke lowest close par close kare toh long buy karein; exit tab karein jab price pichle 7 din ke highest close par close kare. | entry: Price > 200 SMA AND Close == 7-day lowest close | exit: Close == 7-day highest close | stop: number nahi diya
+- [new/yes] Volatility-based position sizing me har trade ka risk $2,000 fix karein aur entry ke waqt 20-day rolling ATR ka 3 times (3 ATR) stop loss use karein. | entry: Risk $2,000 per trade using 3 ATR stop loss | exit: number nahi diya | stop: 3 * 20-day ATR at entry
+
+===== VIDEO 5 of 62 =====
+video: https://www.youtube.com/watch?v=9Bz0p9unPUM
+title: SEVEN (7-11) Stock Analysis | 100% Stock Dividend  Effect
+channel: The MoneyWise Engineer
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- 1:1 stock dividend (stock split effect): Share price cuts in half, number of shares doubles, overall investment value remains the same on distribution date.
+- PIECE Framework for fundamental stock analysis: Profitability (EPS), Inflow of cash (Operating Cash Flow), Efficiency (ROE), Conservative (Debt-to-Equity ratio), and Economic Moat.
+- Profitability criteria: EPS must be consistently positive and growing over multi-year periods (10-yr and 5-yr).
+- Operating Cash Flow criteria: Inflow of cash from operations must be positive and growing.
+- Efficiency criteria: Return on Equity (ROE) must be 15% or greater, and significantly higher than industry average.
+- Conservative balance sheet criteria: Debt-to-Equity ratio must be low with substantial available cash.
+- Economic Moat criteria (Phil Town / Buffett approach): Big Five metrics (Revenue, EPS, ROE, Operating Cash Flow, ROIC) must grow at 10% or greater annually over 1, 5, and 10-year periods, and be stable or growing.
+- Margin of Safety entry filter: Wait for a buying opportunity that offers at least 30% margin of safety before initiating a position.
+## Niyam
+- [new/yes] 1:1 stock dividend / stock split event par share price half hone aur shares double hone par overall investment value same rehti hai | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+- [new/yes] PIECE Framework - Profitability: EPS must be consistently positive and growing over multi-year periods | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+- [new/yes] PIECE Framework - Efficiency: Return on Equity (ROE) must be 15% or greater and higher than the industry average | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+- [new/yes] Phil Town / Buffett Big Five Moat criteria: 1-year, 5-year, and 10-year growth rates of key metrics (Revenue, EPS, ROE, Operating Cash Flow, ROIC) must be 10% or greater | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+- [new/partly] Margin of Safety entry requirement: Wait for a pullback or price decline to ensure at least 30% margin of safety relative to intrinsic value before buying | entry: Jab price par kam se kam 30% margin of safety available ho | exit: number nahi diya | stop: number nahi diya
+
+===== VIDEO 6 of 62 =====
+video: https://www.youtube.com/watch?v=BNZYzfxVF3c
+title: Session 30 (of 42): Market Timing - Setting the Table
+channel: Aswath Damodaran
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The content is more about the concept of market timing and its challenges rather than specific trading/investing rules.
+## Point-by-point
+- Asset allocation decisions are discussed, but no specific trading rules are mentioned.
+- The speaker mentions the importance of asset allocation but does not provide specific rules for trading or investing.
+## Niyam
+
+===== VIDEO 7 of 62 =====
+video: https://www.youtube.com/watch?v=CG7thxKSoN0
+title: Trend Following, Market Volatility, and Portfolio Strategy: Meb Faber’s Guide for Financial Advisors
+channel: Adrenaline Advisor Consulting
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** No specific trading/investing rules mentioned in the transcript.
+## Point-by-point
+- Meb Faber discusses the importance of being asset class agnostic and not getting attached to a specific style of investing.
+- He mentions that stocks have outperformed bonds for the last 15 years but also notes that there have been periods where stocks underperformed bonds for decades.
+- Mention of the 10-month moving average as a significant level in the market, but no specific trading rules are provided.
+## Niyam
+
+===== VIDEO 8 of 62 =====
+video: https://www.youtube.com/watch?v=Foo3Qi_6u_g
+title: US Stocks meeting M. Minervini's trend template with VCPs marked
+channel: VCP sniper
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+## Niyam
+
+===== VIDEO 9 of 62 =====
+video: https://www.youtube.com/watch?v=H08NfUzNIfc
+title: David Varadi - "Managing Risk is Absolutely Critical"
+channel: The Meb Faber Show
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** No specific trading/investing rules mentioned, mostly discussion on risk management and investing philosophy.
+## Point-by-point
+- Video discusses risk management strategies and the importance of discipline, but no specific trading/investing rules are provided.
+- Varadi emphasizes the importance of stop-losses, risk-reward ratios, and long-term thinking, but these are not presented as testable rules.
+## Niyam
+
+===== VIDEO 10 of 62 =====
+video: https://www.youtube.com/watch?v=IBo_2HrUL28
+title: Ben Felix's Portfolio is HOT GARBAGE - Factor Investing is for NOOBS!
+channel: Strong Man Personal Finance
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** Lacks actionable trading/investing rules
+## Point-by-point
+- Video is a critique of Ben Felix's portfolio and factor investing, not providing actionable rules
+## Niyam
+
+===== VIDEO 11 of 62 =====
+video: https://www.youtube.com/watch?v=N3eaS2c4h7Q
+title: Why 2027 Interest Rates Could Move Gold and Silver
+channel: Wealth Mindset
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Federal Reserve Official December 2026 Median Projection for 2027 Year-End Fed Funds Rate: 4.6% (up from 4.1% in September projection), with 2027 PCE Inflation projected at 2.4% against the Fed's 2.0% longer-run goal.
+- World Gold Council 2027 Baseline Scenario: Gold expected to trade range-bound within a +/- 5% band around current levels if US Fed Funds rate ends 2027 at 4.5%-4.75%, US 10-Year Treasury Yield remains at 4.75%-5.0%, and US Dollar weakens by 1.5%.
+- World Gold Council Bearish Stress Scenario: If US interest rates and US Dollar rise significantly more than expected, Gold price faces a potential 10% to 15% downside decline.
+- World Gold Council Bullish Stress Scenario: If US economic growth deteriorates, bond yields drop, and financial uncertainty spikes, Gold price is projected for a 10% to 20% upside rebound.
+- Central Bank Demand Buffer: Central banks accumulated 675 metric tons of Gold through Q3 2026, helping cushion Gold's 16% decline through November 2026 driven by higher rates and dollar strength.
+- Silver Supply/Demand Deficit Nuance: Silver Institute estimated a 2026 market deficit of 35 million ounces, but total demand declined by 5% to 1.08 billion ounces and industrial demand fell by 3% to 640 million ounces due to weaker solar cell utilization. A market deficit alone does not guarantee price appreciation if overall demand is shrinking.
+- Gold Macro Monitoring Checklist: Real yields (Nominal yield minus PCE inflation), US Dollar Index (DXY), Central Bank net purchases, Gold ETF flows, and geopolitical risk factors.
+- Silver Industrial Monitoring Checklist: Industrial order PMIs, solar panel manufacturing silver usage, mine production output, recycling volume, and physical market tightness.
+## Niyam
+- [new/partly] World Gold Council 3-Scenario Macro Framework: Gold baseline (+/-5% range) holds when Fed funds are 4.5-4.75%, 10Y yield 4.75-5.0%, DXY -1.5%; position long for 10-20% gain if yields drop/growth slows; exit/avoid if yields/USD surge leading to 10-15% drop. | entry: Go long Gold when US 10Y Treasury yield drops and growth slows; reduce/avoid when 10Y yield >5% and USD surges. | exit: Exit or rebalance when price achieves +10-20% upside scenario target or macro yield direction reverses. | stop: US 10Y yield breakout above 5.0% paired with USD index rally.
+- [new/yes] Silver Market Deficit vs Total Demand Growth Filter: Do not take structural long trades in Silver based solely on a physical deficit (e.g. 35M oz deficit) if total demand is contracting YoY (e.g. down 5% to 1.08B oz, industrial down 3% to 640M oz). | entry: Enter structural long in Silver only when a physical market deficit is accompanied by positive YoY total/industrial demand growth (>0%). | exit: Exit long positions if updated Silver Institute or industry reports indicate total annual demand contracting by >=3%. | stop: Breakdown of daily support level or downward revision in solar cell silver consumption data.
+
+===== VIDEO 12 of 62 =====
+video: https://www.youtube.com/watch?v=Qe8ni_Vjbz8
+title: Session 25: Valuation Inputs
+channel: Aswath Damodaran
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The content is about valuation inputs and does not contain any trading/investing rules.
+## Point-by-point
+- Example of dividend discount model and free cash flow to equity model for Deutsche Bank and Dole Food in 2008 and 2016.
+- Explanation of cost of equity and cost of capital calculation for Tata Motors and Disney.
+## Niyam
+
+===== VIDEO 13 of 62 =====
+video: https://www.youtube.com/watch?v=RBfTdrUaHHU
+title: Silver Deficit, Inventories & The Fed: Are The Pieces In Place For $200?
+channel: American Finance Guy
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Silver ke $200 tak pahunchne ke liye gold ke price me substantial tezi, gold-silver ratio me sharp compression (jaise 18:1 tak), ya dono ka hona zaroori hai (current ratio around 85:1 hai).
+- Silver Institute aur Metals Focus ke anusaar, 2026 me cumulative deficit lagbhag 35 million ounces rehne ki ummeed hai, jisse 2021-2026 ke dauran total shortfall 746 million ounces ho jayega.
+- Primary silver mines ka global mine supply me yogdan sirf 26.1% hai (2025 data), baaki supply doosri metals ki mining ka byproduct hai, isliye silver price badhne par bhi naye mines jaldi shuru nahi hote.
+- Scrap recycling supply 6% tak badh rahi hai aur 2012 ke baad sabse unche star par pahunchne ki projection hai.
+- Total industrial silver demand 3% girkar 640 million ounces rehne ki ummeed hai, jisme photovoltaic demand lagbhag 148 million ounces hai.
+- COMEX approved warehouses me registered silver inventories June ke 84.6 million ounces se badhkar November 19 tak 101 million ounces ke upar ho gayi hain, jabki eligible aur registered total stocks 330.7 million ounces hain.
+- Silver-backed ETFs me is saal net selling ke baad lagbhag 85.8 million ounces holdings hain, aur bar/coin retail demand 215 million ounces forecast ki gayi hai.
+- Deutsche Bank aur Metals Focus ke anusaar, 2027 me weakening industrial demand ki wajah se silver market surplus ya balanced state me ja sakti hai.
+- Fed rate hikes aur interest rate expectations silver ke short-term price trend ko dominate karte hain, jahan rate badhne ya hawkish projections se precious metals par dabav aata hai.
+## Niyam
+- [new/partly] Fed rate hike ya tightening cycle ke peak par pahunchne aur rate expectations ke girne par precious metals (jaise silver/gold) me long position initiate karein | entry: Jab Federal Reserve ki interest rate hike cycle peak par pahunch kar reverse hone ya rate cut ki expectation bane | exit: Jab tak rate tightening ya macroeconomic pressure wapas shuru na ho | stop: number nahi diya
+- [new/yes] Gold-Silver ratio me 85:1 ya usse upar ke extreme level se sharp compression (neeche ki taraf movement) shuru hone par silver ko gold ke mukable outperformer maankar long karein | entry: Jab Gold-Silver ratio historically high levels (jaise 85:1) se drop hona shuru kare | exit: Jab ratio lower historical band (jaise 45:1 ya uske neeche) ke paas pahunch jaye | stop: number nahi diya
+- [new/yes] COMEX registered inventories me pichle mahino ki low level se recovery hone aur inventories stabilise hone ke data ko physical tightness ke roop me track karein | entry: COMEX registered warehouse stocks me continuous decline ruk kar jab upward stabilization ya growth dikhe | exit: Inventory depletion dobara shuru hone par | stop: number nahi diya
+
+===== VIDEO 14 of 62 =====
+video: https://www.youtube.com/watch?v=WILZABEsY5w
+title: Linda Raschke shares trading tips from 45 years of trading and being a hedge fund trader
+channel: Edgewonk
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Linda emphasizes the importance of a technical approach and staying in the present.
+- She mentions the importance of processing new information each day and trading based on it.
+## Niyam
+
+===== VIDEO 15 of 62 =====
+video: https://www.youtube.com/watch?v=Wt8qb6qmgzw
+title: LINDA RASCHKE Interview - The New Market Wizard
+channel: Market Maker Podcast
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** Interview content, no specific trading/investing rules mentioned
+## Point-by-point
+- Discussion on horse training and trading similarities
+- Emphasis on self-awareness and cognitive biases in trading
+## Niyam
+
+===== VIDEO 16 of 62 =====
+video: https://www.youtube.com/watch?v=Z8ykDHMnBV4
+title: THEY BROKE SILVER: Why Today's Price Is 100% Fake (EXPOSED).
+channel: Market Report
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Silver mein 29 January 2026 ko $121 peak ke baad ek hi session me 30% ki giravat aayi aur baad me price $45 par aa gaya jabki world silver survey ke mutabiq 2025 aur 2026 me lagataar deficit raha.
+- US Federal Reserve dwara benchmark interest rate 4 se 4.25% karne par silver me tezi ke baad violent reversal aaya aur December 9-10, 2026 ko spot silver 4% se zyada girkar $45 ke aas-pass trade hua.
+- CME Group (Comex) dwara January aur February 2026 me silver futures ke margin requirements ko baar-baar badhaya gaya jisse leveraged positions walo ko forced selling karni padi aur liquidation cascade trigger hua.
+- Silver Institute ke data ke anusar solar panel makers ne high price ki wajah se 2026 me silver use 19% tak kam karne aur cheaper materials substitute karne ka plan banaya.
+- CFTC ke record ke anusar September 2020 me JP Morgan Chase par precious metals aur treasury futures me 8 saal tak spoofing aur manipulation ke liye $920.2 million ka fine lagaya gaya tha.
+- Paper silver (futures aur derivatives) ka volume physical market ke muqable kai guna bada hota hai jisse price ka control physical supply/demand ke bajaye financial flows aur leverage par depend karta hai.
+- Silver streaming agreements (jaise Rio Tinto aur Franco Nevada ke beech $2.75 billion ka deal) ke tahat large institutions future production ko fixed low price par kharidne ke liye upfront capital commit karte hain.
+## Niyam
+- [new/yes] Silver futures me exchange dwara margin requirements badhaye jaane par aur price peak se sharp drop dikhane par leveraged long positions turant exit karein | entry: number nahi diya | exit: Margin hike ya trend breakdown par | stop: number nahi diya
+- [new/partly] Industrial demand sectors (jaise solar panel manufacturing) me jab silver ka input cost high ho aur consumption per unit 15-20% reduce hone ke reports aayein, tab raw metal par bullish thesis avoid karein | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+
+===== VIDEO 17 of 62 =====
+video: https://www.youtube.com/watch?v=a_T72UwDne8
+title: Stock Picking vs Indexing? Meb Faber on How to Maximize Returns and Reduce Risk
+channel: Anthony Pompliano
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** No specific trading/investing rules mentioned, mostly general advice and anecdotes.
+## Point-by-point
+- Mentioned that the global market portfolio is roughly half stocks and half bonds, with about half US and half foreign.
+- Discussed the Talmud portfolio, which is a 2,000-year-old portfolio that invests a third in land, a third in business, and a third in reserve.
+- Mentioned that value investing and trend following are important pillars, but no specific rules or setups are provided.
+## Niyam
+
+===== VIDEO 18 of 62 =====
+video: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64165
+title: Foreign Exchange Turnover Data: November 02, 2026 – November 06, 2026
+channel: RBI press releases (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** This press release contains data on foreign exchange turnover but does not provide any trading/investing rules or strategies.
+## Point-by-point
+- Data provided is for daily merchant and Inter-Bank transactions in foreign exchange for the period November 02, 2026 – November 06, 2026.
+- The data includes various transactions such as purchases, sales, and cancellations of forwards and swaps.
+## Niyam
+
+===== VIDEO 19 of 62 =====
+video: https://tradingqna.com/t/investment-in-gold-outside-india/199903
+title: Investment in gold outside india
+channel: TradingQnA (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The transcript does not contain any trading/investing rules or strategies.
+## Point-by-point
+- RBI and FEMA rules for investing in gold outside India are discussed, but no trading/investing rules are provided.
+## Niyam
+
+===== VIDEO 20 of 62 =====
+video: https://www.federalreserve.gov/newsevents/pressreleases/other20261009a.htm
+title: Federal Reserve Board releases results of the 2025 Survey of Consumer Finances, which provides the public and policymakers with detailed insights into
+channel: US Federal Reserve (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The transcript does not contain any trading or investing rules or strategies.
+## Point-by-point
+- The transcript discusses the results of the 2025 Survey of Consumer Finances by the Federal Reserve, providing insights into the economic condition of American families. It includes data on income, net worth, homeownership, retirement plan participation, and debt. No trading or investing rules or strategies are mentioned.
+- Key findings include changes in income, net worth, asset distribution, and debt levels. However, these are not actionable trading/investing rules.
+## Niyam
+
+===== VIDEO 21 of 62 =====
+video: https://tradingqna.com/t/buying-ishares-bitcoin-etf-ibit-on-interactive-brokers-as-an-indian-resident/199967
+title: Buying iShares Bitcoin ETF (IBIT) on Interactive Brokers as an Indian resident?
+channel: TradingQnA (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The video does not contain any trading/investing rules or strategies.
+## Point-by-point
+- IBIT is not available to Indian residents through Interactive Brokers due to regulatory restrictions.
+- Regulatory Framework for Global Access in the IFSC (12 August 2025) restricts access to crypto-assets and instruments with underlying assets as crypto.
+## Niyam
+
+===== VIDEO 22 of 62 =====
+video: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64166
+title: Foreign Exchange Turnover Data: November 09, 2026 – November 13, 2026
+channel: RBI press releases (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** This press release contains data on foreign exchange turnover but does not provide any trading/investing rules.
+## Point-by-point
+- (udaharan) Data shows daily merchant and Inter-Bank transactions in USD millions for the period November 09, 2026 – November 13, 2026
+- (udaharan) Purchases and sales figures are provided for each day, but no trading strategy is mentioned
+## Niyam
+
+===== VIDEO 23 of 62 =====
+video: https://www.business-standard.com/markets/news/benchmarks-slide-nearly-1-amid-rising-oil-prices-sensex-declines-850-pts-126120201326_1.html
+title: Benchmarks slide nearly 1% amid rising oil prices; Sensex declines 850 pts
+channel: Business Standard markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** Yeh ek news report aur market summary hai, isme koi naya ya testable quantitative trading rule ya program-based strategy nahi di gayi hai, sirf market overview aur experts ki general commentary hai.
+## Point-by-point
+- Market down by nearly 1 percent on Wednesday due to rising oil prices and broad-based selling ahead of RBI policy.
+- IT, banking, and heavyweight stocks led the selling pressure after November's rally.
+## Niyam
+
+===== VIDEO 24 of 62 =====
+video: https://www.livemint.com/market/stock-market-news/city-union-bank-shares-crash-6-despite-bank-niftys-big-fly-after-rbi-repo-rate-hike-what-went-wrong-for-the-psu-bank-11796375008503.html
+title: City Union Bank shares crash 6% despite Bank Nifty's big fly after RBI repo rate hike; what went wrong for the PSU bank?
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- RBI ne repo rate 50 bps badhakar 6% kiya aur general-purpose bonds ke zariye funds raise karne ka proposal rakha.
+- City Union Bank ke shares me 2 din me ~11% ki giravat aayi, jabki Bank Nifty upar tha, jiska karan high deposit costs, margins par pressure aur slower gold lending hain.
+- Chote regional banks (jaise City Union Bank) ke paas low-cost CASA deposits kam hote hain, jisse rate hike ke dauran unka deposit cost aur NIM (Net Interest Margin) dabav me aata hai.
+- Gold loans City Union Bank ke total loan book ka ~15% hissa hain, aur gold prices girne ya gold lending slow hone se overall loan growth 6%-10% tak affect ho sakti hai.
+- Scheduled commercial banks ka credit growth (19.31%) deposit growth (16.41%) se tez chal raha hai, jisse funding gap badh raha hai.
+## Niyam
+- [new/yes] Agar kisi chote regional bank ya lender ka loan book ka bada hissa (jaise 15% ya zyada) gold loans me ho aur gold prices me giravat ya slowdown aaye, toh regional lender ke overall credit growth aur margins par negative asar pad sakta hai, jisse short-term positional shorting ya avoid karne ka filter lagayein. | entry: Avoid buying or consider shorting regional banks with high gold loan exposure during gold price moderation | exit: Exit when credit growth normalizes or gold lending picks up | stop: number nahi diya
+
+===== VIDEO 25 of 62 =====
+video: https://premium.capitalmind.in/2025/05/bajaj-finance-analysis/
+title: Bajaj Finance 3.0 : The Next Phase of Growth
+channel: Capitalmind (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Bajaj Finance maintains cumulative gap ratio in the 60-110% range for the up to 1-month liquidity bucket, and 30-90% for the 1-year bucket to balance liquidity and asset deployment.
+- BFL targets building a 2,000 crore green finance portfolio by FY26 by financing solar and EV products for retail and MSME customers.
+- BFL executes a 5-year rolling Long Range Strategy (LRS) with 12-24 month execution roadmaps to identify and implement emerging megatrends.
+- Product Per Customer (PPC) metric tracks the average number of products a customer uses over their lifetime with the NBFC, reaching 6.10 in 9M FY25.
+## Niyam
+- [new/no] NBFCs me liquidity management ke liye 'up to 1-month' bucket me cumulative gap ratio 60-110% aur 1-year bucket me 30-90% maintain karein | entry: Jab company historical comfortable liquidity buffer (60-110% in 1-month bucket) maintain kar rahi ho | exit: Liquidity buffer dangerously drop hone par | stop: number nahi diya
+
+===== VIDEO 26 of 62 =====
+video: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64053
+title: Result of Underwriting Auction conducted on November 27, 2026
+channel: RBI press releases (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** No trading/investing rules mentioned in the transcript.
+## Point-by-point
+- No trading/investing rules mentioned in the transcript.
+- Contains information about the underwriting auction results for government securities.
+## Niyam
+
+===== VIDEO 27 of 62 =====
+video: https://www.cnbctv18.com/economy/india-gdp-growth-fy27-fy28-rbi-rate-hikes-bofa-rahul-bajoria-alpha-article-20045218.htm
+title: India's economy to grow 7.5% in FY27 and FY28; RBI need not rush rate hikes: BofA Global
+channel: CNBC-TV18 market (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Macro Growth Outlook: BofA Global ke mutabiq India ki real GDP growth FY27 aur FY28 me lagbhag 7.5% average rehne ka anuman hai. Q2 me 7.9% growth construction, manufacturing aur electricity ke dum par aayi, par isme purane consumption slowdown ka low base effect bhi shamil hai.
+- RBI Monetary Policy Stance: Strong GDP print ke bawajood RBI ko front-loaded aggressive rate hikes/tightening karne ki zaroorat nahi hai; 6-quarter terminal rate cycle anticipate ki ja rahi hai.
+- Growth Moderation H2: H2 me real GDP growth 7.2% se 7.3% tak moderate ho sakti hai kyunki weak Kharif estimates ke chalte agriculture sector soft rahega aur financial sector credit growth normalise hogi.
+- Fiscal Deficit & Pay Commission: Current financial year me fiscal deficit ~4.5% aur agle budget me 4.3%-4.5% ke aas-paas rehne ki umeed hai. Aane wala Pay Commission fiscal deficit figure me 50 se 70 basis points (0.50%-0.70%) ka bojh daal sakta hai.
+- Earnings & Sector Rotation Logic: Corporate earnings agle saal 12% se 13% grow hone ka anuman hai (nominal GDP 11%-12% ke barabar). Lower commodity prices ki wajah se bottom-line margins ko support milega, halanki consumer top-line momentum fade hoga. Is mahol me sectoral rotation dekhne ko milega: Industrials outgrow/outperform karenge jabki Financials ki credit growth margin par slow hogi.
+## Niyam
+- [new/no] Jab commodity prices gir rahi ho aur consumer top-line growth slow ho, par industrial investment resilient rahe, tab Industrials/Manufacturing sector me overweight shift karein (input cost drop se bottom-line margin expansion) aur Financials sector me weight kam karein (credit growth normalization ke chalte). | entry: Jab macro data me commodity prices drop ho rahe ho aur financial credit growth peak out hokar decelerate hona shuru ho, tab Industrials/Manufacturing stocks me allocate karein | exit: Jab input cost benefit margins me poori tarah reflect ho jaye aur monetary cycle terminal rate tak pahunch jaye (number nahi diya) | stop: number nahi diya
+
+===== VIDEO 28 of 62 =====
+video: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64188
+title: Auction of State Government Securities
+channel: RBI press releases (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** Yeh video ya press release kisi trading strategy, technical setup, ya stock selection niyam ke baare me nahi hai, balki RBI ke State Government Securities (SGS) ke auction schedule aur non-competitive bidding process ki official jaankari hai.
+## Point-by-point
+- RBI ke E-Kuber system par State Government Securities (SGS) ki auction ki jaankari di gayi hai.
+- Competitive bids ke liye samay 10:30 AM se 11:30 AM tak aur non-competitive bids ke liye 10:30 AM se 11:00 AM tak निर्धारित hai.
+- Retail Direct portal ke madhyam se individual investors non-competitive scheme ke antargat bid kar sakte hain.
+- State Government Securities me nivesh banks ke liye Statutory Liquidity Ratio (SLR) ke antargat eligible investment maana jata hai.
+## Niyam
+
+===== VIDEO 29 of 62 =====
+video: https://economictimes.indiatimes.com/markets/bonds/india-bonds-seen-rising-as-treasury-yields-dip-on-weak-us-data/articleshow/136518040.cms
+title: India bonds seen rising as Treasury yields dip on weak US data
+channel: ET Markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** Yeh ek aam daily market news article hai jisme Indian government bond yields, RBI repo rate, US nonfarm payrolls data aur Fed rate hike ki commentary di gayi hai. Isme koi testable trading setup, entry/exit, ya actionable systematic strategy nahi hai.
+## Point-by-point
+- Article me US nonfarm payrolls data kamjor aane aur US Treasury yields girne ke baad Indian government bonds me tezi (yields girne) ki aam charcha hai.
+- RBI repo rate 50 bps badhakar 6% karne aur Fed ke 25 bps rate hike expectations ka zikr hai.
+- Benchmark 6.94% 2036 bond yield ka din ka anumanit range 7.28% se 7.32% bataya gaya hai, jo sirf rozmarra ki news commentary hai.
+## Niyam
+
+===== VIDEO 30 of 62 =====
+video: https://www.cnbctv18.com/market/stock-market-live-updates-sensex-nifty-50-today-banks-record-high-auto-tata-steel-chemicals-apl-delta-sml-zee-share-price-liveblog-20044888.htm
+title: Sensex Today | Stock Market Live Updates: Nifty may slip below 26,100 at open; Tata Group stocks in focus
+channel: CNBC-TV18 market (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- CNBC-TV18 liveblog summary detailing Nifty, Sensex, and sector-specific updates for the trading session.
+- Auto stocks (TVS Motor, Bajaj Auto) faced sharp selling pressure (down 6-7%) after November sales volumes came in lower than consensus poll estimates despite YoY growth.
+- Tata Group stocks (Tata Investment Corp +10%, Afcons Infra +16%) rallied following news of Tata Sons listing implementation plan submitted to RBI.
+- Technical buy recommendations by Ruchit Jain (Motilal Oswal): Apollo Hospitals (SL 8820, TGT 9500) and Data Patterns (SL 4240, TGT 4760).
+- Nifty Put-Call Ratio (PCR) slipped from 1.19 to 0.82 during the session, reflecting intraday expiry pressure and bearish sentiment.
+## Niyam
+- [new/yes] Monthly Auto Sales Announcement Strategy: Agar kisi auto company ka monthly total sales volume consensus/poll estimate se kam aaye (jaise TVS Motor 5.81 Lk vs poll 6.15 Lk), toh sales data release hone par stock me short ya exit position lein. | entry: Monthly sales announcement ke baad agar actual volume poll estimate se kam ho | exit: Intraday close ya 1-2 din baad | stop: Announcement candle ka high ya 2% stop loss
+
+===== VIDEO 31 of 62 =====
+video: https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261106~356f2fc73a.en.html
+title: ECB publishes consolidated banking data for end-June 2026
+channel: ECB press (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** Yeh ek macro/banking press release hai jisme European banks ke quarterly balance sheet figures, NPL ratio, ROE, aur CET1 ratio ke aggregate data diye gaye hain. Isme koi bhi trading setup, niyam, entry-exit strategy, ya testable quantitative algorithm maujood nahi hai.
+## Point-by-point
+- European Central Bank (ECB) ne end-June 2026 ke liye consolidated banking data publish kiya hai.
+- EU-headquartered credit institutions ke total assets June 2025 ke €33.27 trillion se badhkar June 2026 me €34.99 trillion (5.18% increase) ho gaye.
+- Aggregate non-performing loans (NPL) ratio saal-dar-saal 0.03 percentage points badhkar June 2026 me 1.99% ho gaya.
+- Aggregate return on equity (ROE) June 2026 me 5.31% raha aur Common Equity Tier 1 (CET1) ratio 16.43% raha.
+- Data me 336 banking groups aur 2283 stand-alone credit institutions ko shamil kiya gaya hai.
+## Niyam
+
+===== VIDEO 32 of 62 =====
+video: https://nsearchives.nseindia.com/content/circulars/SURV77833.zip
+title: Measure in respect of companies with high Promoter as well as non - Promoter 'Encumbrance' as per Reg. 28(3) of SEBI (SAST) Regulation 2011
+channel: NSE circulars (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+## Niyam
+
+===== VIDEO 33 of 62 =====
+video: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64167
+title: Foreign Exchange Turnover Data: November 16, 2026 – November 20, 2026
+channel: RBI press releases (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** This press release contains data on foreign exchange turnover and does not provide any trading/investing rules.
+## Point-by-point
+- Data for daily merchant and inter-bank transactions in USD millions is provided for the period November 16, 2026 – November 20, 2026.
+- No specific trading/investing rules or strategies are mentioned.
+## Niyam
+
+===== VIDEO 34 of 62 =====
+video: https://www.livemint.com/market/stock-market-news/why-are-sensex-nifty-50-falling-today-3-key-triggers-behind-d-street-sell-off-titan-tcs-among-top-laggards-11796184512740.html
+title: Why are Sensex, Nifty 50 falling today? 3 key triggers behind D-Street sell-off |Titan, TCS among top laggards
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** Yeh LiveMint ka ek daily market news article hai jo ek khas din par Sensex aur Nifty ke girne ke tatkalik karano (crude oil, US bond yields, profit-booking, RBI policy caution) ko discuss karta hai. Isme koi bhi systematic, repeatable, ya quantitative testable trading rule ya investment setup nahi bataya gaya hai.
+## Point-by-point
+- November ke strong rally (+3,000 points Nifty move) ke baad Indian markets me profit-booking dekhi gayi.
+- Bazaar girne ke 3 mukhya macro triggers: Global crude oil (Brent $95/bbl) me tezi, US 10-year Treasury yield (5.06%) aur Dollar Index (104.7) me uchhal, aur RBI monetary policy se pehle caution.
+- US me job openings aur Q3 GDP growth (4.3%) ke robust hone se Federal Reserve ke hawkish rehne ki aashanka hai, jisse emerging markets (India) se capital outflow ho sakta hai.
+- Global AI trade ke revival ke karan FII flows US aur South Korea market ki taraf shifts ho rahe hain, jisse Indian IT stocks (Nifty IT -2%) par heavy selling pressure dekha gaya.
+- Technical commentary: Nifty ke liye 25,500 ko immediate support level aur 25,750-26,000 ko resistance/supply zone bataya gaya hai (lekin yeh sirf us khas din ke liye dynamic comment tha, koi systematic strategy rule nahi).
+## Niyam
+
+===== VIDEO 35 of 62 =====
+video: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64082
+title: Monthly Data on India’s International Trade in Services for the Month of October 2026
+channel: RBI press releases (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** This press release contains data on India’s international trade in services but does not provide any trading/investing rules or strategies.
+## Point-by-point
+- Data for October 2026 shows exports and imports of services. Exports increased by 2.2% and imports by 6.7% compared to the same period in 2025. Services trade deficit narrowed to 21,057 million USD from 23,445 million USD in the same period of 2025.
+- The data is useful for macroeconomic analysis but not for trading/investing strategies.
+## Niyam
+
+===== VIDEO 36 of 62 =====
+video: https://alphaarchitect.com/value-momentum-everywhere/
+title: Are Value and Momentum Still Everywhere?
+channel: Alpha Architect (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** Yeh video ya article kisi actionable ya testable intraday/swing trading setup ke bare me nahi hai, balki Asness et al. ki 'Value and Momentum Everywhere' research paper ke post-publication (2013-2026) performance, factor decay, aur quant winter (value underperformance vs momentum outperformance) ka statistical aur academic analysis hai.
+## Point-by-point
+- Value aur momentum factor portfolios ka post-publication performance decay evaluate kiya gaya hai.
+- 50% value aur 50% momentum combination portfolios ko monthly rebalance karne ki strategy discuss ki gayi hai.
+## Niyam
+
+===== VIDEO 37 of 62 =====
+video: https://www.livemint.com/market/commodities/mcx-gold-plunges-rs-4-500-10g-silver-sheds-nearly-rs-8-800-kg-as-pce-data-fuels-december-fed-rate-hike-fears-11795621934097.html
+title: MCX gold plunges ₹4,420/10g, silver sheds nearly ₹8,800/kg as PCE data fuels December Fed rate hike bets
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- US PCE Inflation reading 3.8% (Fed target 2% se kaafi upar) aane par US Fed rate hike ki ummeed badhti hai, jisse non-yielding assets (Gold aur Silver) me heavy sell-off aata hai.
+- US Dollar Index (DXY) ka 104 ke level tak rebound karna dollar-denominated commodities (sona aur chaandi) ko mehenga banata hai, jisse MCX par Gold aur Silver futures me tezi se giravat aati hai.
+- Tech/AI stocks me sell-off aur liquidity constraints ke karan bhi precious metals par extra selling pressure banta hai.
+- Macro rule: Higher interest rate expectations + strong US Dollar = short/exit Gold and Silver positions.
+## Niyam
+- [new/yes] US PCE Inflation reading target (2%) se adhik (jaise 3.8%) aane aur Fed rate hike expectations ke sath US Dollar Index (DXY 104 level) me tezi aane par, non-yielding assets (MCX Gold aur Silver) me short position lein ya long positions exit karein. | entry: US PCE inflation > 2% target aane par aur US Dollar Index (DXY) me 104 ki taraf rally hone par MCX Gold/Silver me short trade lein | exit: Fed rate pause/cut ki khabar aane ya DXY me giravat shuru hone par target book karein | stop: PCE data release se pehle ke swing high par stop loss rakhein
+
+===== VIDEO 38 of 62 =====
+video: https://www.livemint.com/market/stock-market-news/psu-bank-stocks-tumble-up-to-5-after-five-day-rally-nifty-psu-bank-index-crashes-3-2-whats-behind-the-selloff-11795427367855.html
+title: PSU bank stocks tumble up to 5% after five-day rally, Nifty PSU Bank index crashes 3.2%; what's behind the sell-off?
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** Yeh article ek news report hai jo PSU banking sector me ek din ki giravat aur pichle performance ki charcha kar rahi hai. Isme koi testable ya actionable trading rule, setup, entry, exit, stop-loss ya systematic program nahi diya gaya hai.
+## Point-by-point
+- Article Nifty PSU Bank index me 3.25% ki ek din ki giravat ki khabar deta hai jo 5 din ki lagataar tezi ke baad aayi.
+- Bataaya gaya hai ki H1FY27 me PSU banks ka aggregate operating profit 13.9% YoY badhakar ₹1.81 lakh crore ho gaya aur RoA 1.11% ho gaya.
+- Gross NPA record low 1.69% aur Net NPA 0.33% par aa gaya hai, jabki provisions coverage ratio 90% se upar hai.
+- Motilal Oswal ke anusaar FY27 me systemic credit growth 16.5% rahne ka anuman hai.
+- Yeh saari jaankari fundamental analysis aur sector update ke roop me hai, koi niyam ya algorithmic strategy nahi hai.
+## Niyam
+
+===== VIDEO 39 of 62 =====
+video: https://www.livemint.com/market/stock-market-news/us-fed-meeting-bets-are-high-for-a-25-bps-rate-hike-what-does-it-mean-for-the-us-stock-market-bonds-and-us-dollar-11796729401909.html
+title: US Fed meeting: Bets are high for a 25-bps rate hike! What does it mean for the US stock market, bonds and US dollar?
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The text is a general news article about US Federal Reserve interest rate expectations, macroeconomic inflation data (PCE, CPI), and general impacts on bonds and equities without providing any specific backtestable trading rules, setups, technical indicators, or quantitative trading strategies.
+## Point-by-point
+- Article discusses US Fed meeting expectations for a 25 basis point rate hike.
+- Mentions PCE price index annual inflation at 3.8% and CPI data releases.
+- Discusses GDP growth rates of 2.5% in H1 and 4.3% in Q3.
+- Notes CME Group's FedWatch tool probability pricing for rate hikes.
+- Discusses broad macroeconomic impacts on US dollar, Treasury yields, and equities due to high interest rates and AI infrastructure capital expenditure.
+## Niyam
+
+===== VIDEO 40 of 62 =====
+video: https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm
+title: Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions,
+channel: US Federal Reserve (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The transcript is about Federal Reserve's announcement on payment services pricing and changes in check services. It does not contain any trading or investing rules.
+## Point-by-point
+- The transcript discusses the Federal Reserve's pricing for payment services and changes in check services effective January 1, 2027. It does not provide any trading or investing rules or strategies.
+## Niyam
+
+===== VIDEO 41 of 62 =====
+video: https://www.cnbctv18.com/market/coforge-share-price-ai-day-strong-performance-in-quarters-ahead-analysts-see-stock-testing-2700-levels-20051858.htm
+title: Coforge expects strong performance in the quarters ahead; analysts see stock testing ₹2,700 levels
+channel: CNBC-TV18 market (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Coforge has reiterated its EBIT margin targets of 16% for FY27 and 17% for FY28, with an expected exit margin of 17% in the March quarter.
+- Adoption of AI in fixed-price contracts is identified as a margin lever contributing around 100 basis points to margins.
+- Outcome-based contracts account for 6-7% of Coforge's business and carry higher margins.
+- Coforge targets revenue growth in Q3 FY27 while net headcount potentially declines, demonstrating improved revenue per employee through decoupling headcount growth from revenue growth.
+- Morgan Stanley maintains an 'Overweight' rating with a target price of ₹2,300, driven by near-term revenue growth and margin guidance.
+- Five key demand areas driving AI growth: agentic development and operations, vertical or domain-specific AI, owned intelligence, security and remediation, and resilience.
+## Niyam
+- [new/no] Coforge me Q3 FY27 aur FY28 ke liye 16% aur 17% EBIT margin targets, fixed-price contracts me AI adoption se 100 bps margin expansion, aur headcount growth ko revenue growth se decouple karne ki strategy ke adhaar par positional ya investing call lein | entry: Fundamental growth aur margin targets ke adhaar par dips me kharidein | exit: Target price ₹2,300 (Morgan Stanley) ya ₹2,700 (Analysts) tak pahunchne par | stop: number nahi diya
+
+===== VIDEO 42 of 62 =====
+video: https://nsearchives.nseindia.com/content/circulars/SURV77722.zip
+title: Applicability of Surveillance Measure in respect of companies with high 'Encumbrance' as per Reg. 28(3) of SEBI (SAST) Regulation 2011
+channel: NSE circulars (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+## Niyam
+
+===== VIDEO 43 of 62 =====
+video: https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-shares-climbs-11-as-bank-nifty-rebounds-ahead-of-rbi-policy/article71759799.ece
+title: HDFC Bank shares climbs 1.1% as Bank Nifty rebounds ahead of RBI policy
+channel: BusinessLine markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- HDFC Bank shares rose 1.10% to ₹866.70 on the NSE at 10:20 AM on Monday, extending a 1-month recovery of 25.04% ahead of RBI and US Federal Reserve policy decisions.
+- Bank Nifty opened with a gap-up near 63,574, trading at 63,789.95 (up 1.19%), with 11 of 12 constituents advancing.
+- Bank Nifty immediate resistance is marked between 64,000 and 64,200, with key support at 63,000.
+- Macro events: RBI decision scheduled for December 4 and FOMC outcome on December 9, with expected rate hikes of 25 basis points amidst falling crude prices and rupee weakening near 93 against the dollar.
+## Niyam
+- [new/partly] Bank Nifty immediate resistance and support levels tracking for intraday/swing trading around RBI and FOMC policy dates | entry: Number not given | exit: Number not given | stop: Number not given
+
+===== VIDEO 44 of 62 =====
+video: https://www.livemint.com/market/stock-market-news/stocks-to-buy-hindalco-axis-bank-nykaa-kotak-neo-suggests-3-shares-for-short-term-check-targets-stop-losses-11796372096931.html
+title: Stocks to buy: Hindalco, Axis Bank, Nykaa - Kotak Neo suggests 3 shares for short term; check targets, stop losses
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Nifty support zone at 25,500 and Sensex support at 83,200; breaking below this triggers fresh selling towards Nifty 25,400-25,350 and Sensex 83,000-82,700.
+- If Nifty holds above 25,500 and Sensex holds above 83,200, an intraday/short-term recovery can push Nifty to 25,750-25,800 and Sensex to 83,800-84,000.
+- Hindalco positional trade setup: Buy with target ₹990 and stop-loss/crucial support level at ₹890 for a 1-2 week timeframe during an accumulation phase.
+- Axis Bank positional trade setup: Buy with target ₹1,510 and stop-loss/crucial support level at ₹1,360 for a bullish continuation pattern over 1-2 weeks.
+- Nykaa positional trade setup: Buy with target ₹385 and stop-loss/crucial support level at ₹345 following a consolidation phase above its short-term moving average.
+## Niyam
+- [new/yes] Nifty 25,500 aur Sensex 83,200 ke upar tickne par intraday ya short-term recovery me Nifty ko 25,750-25,800 aur Sensex ko 83,800-84,000 tak target karein | entry: Indices holding above Nifty 25,500 / Sensex 83,200 | exit: Nifty 25,750-25,800 / Sensex 83,800-84,000 | stop: Nifty < 25,500 / Sensex < 83,200
+- [new/yes] Hindalco me accumulation phase aur range breakout par buy karein, target ₹990, stop-loss ₹890 | entry: CMP ₹921.4 (accumulation range breakout) | exit: ₹990 | stop: ₹890 close below
+- [new/yes] Axis Bank me bullish continuation pattern par buy karein, target ₹1,510, stop-loss ₹1,360 | entry: CMP ₹1,408.8 | exit: ₹1,510 | stop: ₹1,360
+- [new/yes] Nykaa me short-term moving average ke upar consolidation aur bullish continuation par buy karein, target ₹385, stop-loss ₹345 | entry: CMP ₹360.4 | exit: ₹385 | stop: ₹345
+
+===== VIDEO 45 of 62 =====
+video: https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-23-nov-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11795394068928.html
+title: Stock market outlook today,23 Nov:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Nifty 50 breakout above 25,500 resistance level after 7-8 sessions of consolidation; 25,500 now acts as crucial downside support level.
+- Nifty 50 target expected towards 26,000 and 26,350 over 1 to 2 weeks, with 52-week high at 26,328 acting as a major hurdle.
+- Sensex trading range expected between 83,000 and 84,500, with immediate support zone at 83,000-83,500 where dips attract fresh buying.
+- PSU Bank index historical trend: gained more than 40% during the 2022-23 monetary tightening (interest rate hike) cycle.
+- Recommendation to stay invested in quality large-cap stocks, specifically banking stocks, while maintaining a selective approach towards mid- and small-caps during rate hike environments.
+## Niyam
+- [new/yes] Nifty breakout ke baad 25,500 support zone par pullback ya dip milne par long entry lein | entry: 25,500 support zone ke paas | exit: 26,000 se 26,350 target | stop: 25,000 downside level ke neeche
+- [new/yes] Sensex me 83,000-83,500 ke immediate support zone par dip aane par long buy karein | entry: 83,000 - 83,500 support zone | exit: 84,200 - 84,500 resistance zone | stop: 83,000 ke neeche decisive close
+- [new/yes] Monetary tightening (interest rate hike cycle) ke dauran PSU Bank index me long position banayein | entry: RBI ya Central Bank dwara interest rate hike announcement ke turant baad | exit: number nahi diya | stop: number nahi diya
+
+===== VIDEO 46 of 62 =====
+video: https://www.livemint.com/market/commodities/gold-silver-extend-recovery-from-15-month-lows-why-the-fed-s-next-rate-decision-is-crucial-11796477488744.html
+title: Gold, silver extend recovery from 15-month lows: Why the Fed’s next rate decision is crucial
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Gold and silver prices extended recovery from 15-month lows, supported by safe-haven demand due to cybersecurity risks from quantum computing and weak US jobs data.
+- Spot gold traded near $3,793.40 an ounce on Friday, December 4, gaining ~1.6%, while silver quoted at $46.24 an ounce.
+- In India, 24-carat gold was priced at ~₹1,30,250 per 10 grams, and silver at ~₹1,61,850 per kg.
+- US non-farm payroll employment declined by 6,000 in November (against expectations of +92,000), with September and October figures revised down by 78,000, and unemployment at 4%.
+- Terri-Leigh Bennett (CMS Prime) identified $3,700 an ounce as an important support level for gold, suggesting dips could attract buying interest as long as prices remain above it.
+- Upcoming key events: Federal Reserve policy meeting on December 8-9 and US November CPI inflation data release on Thursday, December 10.
+## Niyam
+- [new/partly] Gold me $3,700 an ounce ke support level ke upar rehne par dips par buying karein | entry: Dip buying when price is above $3,700 an ounce support level | exit: Not specified (number nahi diya) | stop: Below $3,700 support level (transcript galat ho sakti hai)
+
+===== VIDEO 47 of 62 =====
+video: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64168
+title: Foreign Exchange Turnover Data: November 23, 2026 – November 27, 2026
+channel: RBI press releases (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** This press release contains foreign exchange turnover data and does not provide any trading/investing rules.
+## Point-by-point
+- Data provided is for the period November 23, 2026 – November 27, 2026.
+- Includes daily merchant and Inter-Bank transactions in foreign exchange.
+- Numbers are in USD Millions.
+## Niyam
+
+===== VIDEO 48 of 62 =====
+video: https://allocatesmartly.com/selecting-taa-strategies-based-on-recent-performance-part-2-recent-sharpe-ratio/
+title: Selecting TAA Strategies Based on Recent Performance, Part 2: Recent Sharpe Ratio
+channel: Allocate Smartly (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The content is more about a study and analysis rather than specific trading/investing rules.
+## Point-by-point
+- The Sharpe Ratio is calculated as (return – risk-free rate) / volatility.
+- The study involves tracking 100+ TAA strategies and selecting the top Y strategies based on their Sharpe Ratio over the last X months.
+- The approach has been less effective for lookbacks shorter than 12 months.
+- Removing the risk-free hurdle tends to select more conservative strategies.
+## Niyam
+
+===== VIDEO 49 of 62 =====
+video: https://zerodha.com/z-connect/news/zepto-targets-%e2%82%b911000-crore-ipo-launch-in-july-may-file-updated-drhp-soon
+title: Zepto Targets ₹11,000 Crore IPO Launch in July, May File Updated DRHP Soon
+channel: Zerodha Z-Connect (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** Yeh ek news article/update hai jo Zepto ke upcoming IPO ke bare me jankari deta hai. Isme koi bhi quantitative trading strategy, testable program rule, ya technical setup nahi hai.
+## Point-by-point
+- Quick commerce company Zepto is planning to launch an ₹11,000 crore IPO in July and file an updated DRHP.
+- The IPO will include a mix of fresh issue shares and an offer for sale (OFS).
+## Niyam
+
+===== VIDEO 50 of 62 =====
+video: https://www.cnbctv18.com/videos/market/india-corporate-earnings-growth-12-13-percent-fy28-lower-commodity-prices-bofa-20045385.htm
+title: Lower commodity prices could boost India Inc earnings by 12-13% in FY28: BofA Global
+channel: CNBC-TV18 market (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** Yeh ek news article aur headlines ka collection hai jisme koi bhi step-by-step testable trading strategy, quantitative entry/exit rules, ya program karne layak trading setup nahi diya gaya hai.
+## Point-by-point
+- Article mentions BofA Global projection for India Inc earnings growth of 12-13% in FY28 driven by lower commodity prices.
+- Contains various unrelated news headlines regarding company updates (Atomberg, Nykaa, Kwality Wall's, Milky Mist, ICICI Bank, Divi's Labs, etc.) without actionable trading rules.
+- No numerical trading thresholds, indicators, or program-testable rules provided in the text.
+## Niyam
+
+===== VIDEO 51 of 62 =====
+video: https://www.livemint.com/market/stock-market-news/gold-price-prediction-2027-10-downside-or-20-rally-for-mcx-gold-rate-as-us-fed-signals-50-bps-rate-hikes-in-2027-11796891039000.html
+title: Gold price prediction 2027: 10% downside or 20% rally for MCX gold rate as US Fed signals 50 bps rate hike in 2027?
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- World Gold Council (WGC) Valuation Framework ke mutabiq gold ka risk-reward asymmetric hai: Baseline case me +/- 5% range-bound reh sakta hai.
+- Bullish Scenario (Gold allocation): Jab economic slowdown ya financial market correction (jaise AI trade unwinding) shuru ho, interest rates me katauti ho aur US dollar kamzor ho, tab gold me 10% se 20% (aur severe stress me isse bhi zyada) ki rally dekhi ja sakti hai.
+- Bearish Scenario: Agar inflation ziddi rahe aur Fed rate hikes jari rakhe ya dollar index mazboot ho, toh downside maximum 10% se 15% tak simit rehta hai kyunki central bank demand (>700 tonnes per year) structural support deti hai.
+- Augmont Technical Range Trading Setup (Gold): Range-bound market me $3,700 (MCX par lagbhag ₹1,28,500) ke support level ke paas buy karein aur $3,850 (MCX par lagbhag ₹1,31,000) resistance ke paas sell/exit karein.
+- Augmont Technical Range Trading Setup (Silver): $44.5 (MCX par lagbhag ₹1,57,000) support ke paas buy karein aur $47.0 (MCX par lagbhag ₹1,65,000) resistance ke paas sell/profit-book karein.
+## Niyam
+- [new/yes] Gold Range-Bound Trading: MCX Gold ya Spot Gold me defined support ($3,700 / ₹1,28,500) ke paas aane par buy karein aur resistance zone ($3,850 / ₹1,31,000) ke paas exit/short karein. | entry: Gold price support level $3,700 ya MCX ₹1,28,500 ke paas pahunchne par long buy karein | exit: Resistance level $3,850 ya MCX ₹1,31,000 ke paas aate hi target book karein | stop: Support level ke thik neeche closing basis par (specific stop-loss number nahi diya)
+- [new/yes] Silver Range-Bound Trading: MCX Silver ya Spot Silver me $44.5 (₹1,57,000) support ke paas buy karein aur $47 (₹1,65,000) resistance par exit karein. | entry: Price support level $44.5 (MCX ₹1,57,000) ke paas test karne par buy karein | exit: Resistance level $47.0 (MCX ₹1,65,000) ke paas target book karein | stop: Support level ke neeche break hone par (exact number nahi diya)
+- [new/partly] Macro Gold Asymmetry Allocation: Jab financial market correction ya economic growth me slowdown ke sanket milein aur US Dollar Index v Treasury yields girne lagein, tab Gold me position badhayein kyunki downside 10-15% tak capped rehta hai jabki upside 10-20%+ asymmetric hota hai. | entry: Equity markets me sharp correction, rate-cut cycle shuru hone ya dollar index me continuous kamzori ke sanket aane par gold buy karein | exit: Macro recovery poori hone aur Fed hawkish cycle dobara shuru hone par | stop: Baseline entry se 10-15% downside drawdown par structural stop
+
+===== VIDEO 52 of 62 =====
+video: https://aftermarketreport.zerodha.com/p/cooling-oil-prices-help-nifty-defy
+title: Cooling oil prices help Nifty defy global market rout; closes above 25,900
+channel: Zerodha Aftermarket Report (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Nifty opened with a 129-point gap-down following a ~3% sell-off in US markets, but recovered nearly 400 points from intraday low (25,590) to close near the day's high at 25,921.80 (+0.8%), driven by falling Brent crude oil prices (<$85/bbl).
+- Zerodha Fear & Greed Index fell from 66 to 58 (greed zone). Nifty 500 trading above its 125-day average and strong FII index-futures positioning kept sentiment positive, although hedging demand spiked 40 points towards fear.
+- Market breadth remained negative with 954 advances versus 1,441 declines on the NSE. Cash turnover was ₹1.10 lakh crore (10% below 20-session median) and delivery value was 16% below normal.
+- Technical sector health check: 11 out of 15 sector indices are trading above all four key moving averages (20-day, 50-day, 100-day, and 200-day SMAs). Healthcare, IT, and PSU Banks led performance over 1-month and 3-month periods.
+- Options market dynamics: Nifty Put Open Interest rose 37.0% while Call Open Interest dropped 9.8%, pushing the Put-Call Ratio (PCR) from 0.77 to 1.18 while implied volatility (IV) on ATM options eased from 13.3% to 12.9%, indicating aggressive put writing support.
+- Swiggy surged ~13% following its decision to exit Instamart quick-commerce operations in 10 unviable cities, signaling a structural pivot from aggressive market expansion towards unit economics and profitability.
+## Niyam
+- [new/yes] Jab 11 ya usse adhik sector indices apne 20, 50, 100 aur 200-day SMAs sabhi ke upar trade kar rahe hon, tab market me broad technical strength maante hue top-performing sectors ke stocks me breakout buy position lein. | entry: Jab 11+ sector indices 20, 50, 100, 200 DMA ke upar hon, tab top leading sectors ke outperforming stocks me breakout par khareedein | exit: Jab sector index apne 20 DMA ke neeche close de | stop: Breakout candle ke low ya 20 DMA ke neeche closing
+- [new/yes] Global markets me 3% ki badi giravat ke dauran agar Brent Crude Oil 4-5% girkar $85 ke neeche aaye, toh Nifty me 100+ point gap-down par pehle 45 minute ke recovery setup par intraday long trade lein. | entry: Nifty gap-down > 100 points hone par jab price 10:00-10:45 AM ke dauran trough banakar 15-min high cross kare aur crude oil >4% down ho | exit: 3:00 PM se 3:15 PM ke beech ya intraday high zone par | stop: Intraday lowest point (low of the day)
+- [new/yes] Index recovery ke sath jab Put OI >35% badhe, Call OI me unwinding dehkne ko mile aur ATM Implied Volatility (IV) 13.3% se kam hokar 12.9% aaye, tab PCR 0.77 se 1.15+ hone par bullish support structure confirm maante hue weekly option long/spread trade lein. | entry: Intraday me Jab Put OI growth > 30%, Call OI drop > 5%, aur PCR 1.10 ke upar cross kare aur IV gire | exit: Expiry close ya expected target strike achieve hone par | stop: Underlying index intraday swing low breach hone par
+- [new/no] Loss-making high cash-burn platform / tech companies jab unviable geographical regions se exit karke aggressive expansion ki jagah margin improvement aur profitability prioritisation par focus karti hain, toh unme structural turnaround long bet li ja sakti hai. | entry: Unviable operations withdrawal announcement ke baad high volume rebound candle close par | exit: Fundamental valuation target hit hone par ya agle 2-3 quarters tak EBITDA margin negative rehne par | stop: Recent 52-week low breach hone par
+
+===== VIDEO 53 of 62 =====
+video: https://www.livemint.com/market/stock-market-news/how-rbi-mpc-50-bps-rate-hike-impacted-bank-nifty-600-points-jump-axis-bank-kotak-mahindra-bank-among-top-gainers-11796361743129.html
+title: How RBI MPC 50 bps rate hike impacted Bank Nifty: 600 points jump | Axis Bank, Kotak Mahindra Bank among top gainers
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- RBI MPC rate hike of 50 bps creates near-term positive impact for banking stocks due to floating rate loans repricing faster than deposit costs, supporting Net Interest Margins (NIMs).
+- Permission to issue general-purpose bonds provides banks with alternative funding options when credit growth outpaces deposit growth.
+## Niyam
+- [new/partly] RBI ke repo rate hike (jaise 50 bps ki badhotri) ke turant baad banking stocks me tezi ka anuman lagayein kyunki floating rate loans tezi se reprice hote hain jabki deposit costs me lag hota hai, jisse NIMs ko support milta hai | entry: RBI rate hike announcement ke turant baad banking stocks me long position | exit: NIM expansion ya near-term momentum ke baad exit | stop: Number nahi diya
+
+===== VIDEO 54 of 62 =====
+video: https://tradingqna.com/t/what-review-habit-made-the-biggest-difference-to-how-you-manage-your-trades-on-kite/199828
+title: What review habit made the biggest difference to how you manage your trades on Kite?
+channel: TradingQnA (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Maintain a simple trade journal noting the reason for every entry and exit.
+- Set price alerts to reduce impulsive trades.
+- Decide position size before placing the order to fix risk per trade.
+- Review the P&L report weekly for a calmer, more honest picture.
+- Check charges and taxes on each trade to avoid quick accumulation of costs.
+- Use GTT or stop-loss orders consistently to remove emotional trading.
+- Revisit long-term holdings each quarter to check fundamentals.
+- Review trades in R (units of risk) instead of rupees to control losses, make trades comparable, and track expectancy.
+- Tag every trade with the setup and market condition (trending, range, event day) for filtering and analysis.
+- Separate good decisions from profitable ones to maintain discipline.
+- Download tradebook and P&L with charges from Console into a spreadsheet for detailed analysis.
+- Review the biggest winning trade to see the impact of other trades.
+- Write down stop and target before entry to ensure planned exits.
+- Count early exits every week to reduce them over time.
+- Practice options on paper to cheaply fix early exits.
+## Niyam
+- [known/partly] Write down stop and target before entry, exit where planned, and review trades in R (units of risk). | entry: number nahi diya | exit: number nahi diya, target number nahi diya | stop: number nahi diya
+- [known/yes] Review trades weekly for a calmer, more honest picture of performance. | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+- [known/yes] Check charges and taxes on each trade to avoid quick accumulation of costs. | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+- [known/partly] Use GTT or stop-loss orders consistently to remove emotional trading. | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+- [known/partly] Revisit long-term holdings each quarter to check fundamentals. | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+
+===== VIDEO 55 of 62 =====
+video: https://www.youtube.com/watch?v=czdJYn9mCEg
+title: Masterclass with Linda Raschke - The Truth About Trading, Technical Analysis & Long-term Success!
+channel: Crowded Market Report
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** No specific trading/investing rules mentioned, mostly discussion and personal insights.
+## Point-by-point
+- Linda discusses the importance of volatility in trading, mentioning that the markets have been volatile with significant swings, but not necessarily directional.
+- She emphasizes the importance of understanding the framework of trading, similar to mathematical games, and avoiding ego-driven projections.
+- Linda mentions the importance of decision points and key support and resistance levels, but no specific rules are provided.
+## Niyam
+
+===== VIDEO 56 of 62 =====
+video: https://www.youtube.com/watch?v=gBAkkDfdp6Y
+title: Silver & Gold Price UPDATE - December 10th 2026
+channel: Good Morning Stackers!
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+यह रहा आपका दैनिक चांदी और सोने की कीमत का अपडेट और आज का चार्ट। ... आज गुरुवार, 10 दिसंबर 2026 है। ... मैं इस बारे में 99.99%निश्चित हूँ, ठीक है? ... हमने वहां आरएसआई (RSI) पर आधे से अधिक को रीसेट कर लिया है। हम स्टोकेस्टिक आरएसआई ( stochastic RSI) पर भी अत्यधिक अवमूल्यित या ओवरसोल्ड हैं। यह 100%नहीं कहता कि निचला स्तर आ गया है, लेकिन अभी कई संकेत हैं या शायद एक और गिरावट आ सकती है। ... हमें एक निचला उच्च (lower high) और एक उच्च उच्च ( higher high) मिला है। ... 25 आधार अंक, जिसका मतलब है एक चौथाई प्रतिशत। ... जैसे कि इसे देखिए, आज सुबह 6:00 बजे के बाद से, हमने एक गिरावट देखी। ... तो, RSI एक हायर हाई बना रहा है, तो यह भी एक हायर हाई बना रहा होगा। ... मैं यह नहीं देखना चाहता कि वह हाई उस 53.75 से नीचे आए, जो मुझे लगता है कि था । मैं यह नहीं देखना चाहता कि हाई यहाँ आए और फिर नीचे गिर जाए क्योंकि तब यह लोअर हाई और हायर हाई हो जाता है और इसका मतलब हिडन बेयरिश डाइवर्जेंस होता है और हमने इसके बारे में पहले बात की है। ... लेकिन अगर आप देखें तो 37 तक एक और गिरावट मुझे आश्चर्यचकित नहीं करेगी, तब आपको आखिरकार डेली टाइमफ्रेम पर वह बुलिश डाइवर्जेंस मिल जाएगा जहाँ आपको लोअर लो मिलता है और फिर RSI पर हायर लो मिलता है । ... 53.75 को तोड़ें या नीचे आकर लोअर लो बनाएं और फिर रिलेटिव स्ट्रेंथ इंडेक्स पर हायर लो प्राप्त करें । ... एक बार फिर, आपके पास एक बड़ा सपोर्ट और रेजिस्टेंस ज़ोन है जो 3,880 से 3,950 के बीच स्थित है। ... यदि आपको रेजिस्टेंस मिलता है, तो आप साप्ताहिक समय सीमा पर चाहते हैं कि यह वापस नीचे आए, एक ऊंचा निचला स्तर बनाए और आगे बढ़े। ... उच्च निचला रेजिस्टेंस, वहाँ से ऊंचा निचला स्तर, डाउनट्रेंड लाइन के माध्यम से , उस सपोर्ट और रेजिस्टेंस के माध्यम से, ताकि यह सपोर्ट और रेजिस्टेंस फ्लिप जैसा हो जाए। ... इसने सुबह 6:00 बजे की खबर पर सभी को धोखा दिया, अमेरिका के लोगों के लिए दोपहर 2:00 बजे, और फिर एक फेक आउट। ... पहले रेजिस्टेंस को पार करें, फिर सपोर्ट के रूप में परीक्षण करने के लिए वापस आएं, फिर यहाँ कदम रखें। ... यह नहीं कह रहा कि आप मुझे प्यार करते हैं , लेकिन जो आपको उपयोगी लगता है उसे सपोर्ट करना एक बेहतरीन विचार है। ... हमने 0.5 फिबोनाची से उछाल लिया है और डेली चार्ट पर, अगर हम यहाँ से आगे बढ़ते हैं, अगर हम $ 57.60 पर ऐसा करते हैं, तो वह क्या होगा ? ... आपको एक लोअर लो देखने को मिल रहा है। ... अगर आप अच्छी वॉल्यूम के साथ उस कीमत, $ 55.40 को पार करते हैं।
+
+===== VIDEO 57 of 62 =====
+video: https://www.youtube.com/watch?v=iqyAHpXZ0Ws
+title: Session 12: Valuation
+channel: Aswath Damodaran
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The content is a valuation lecture and does not contain specific trading/investing rules.
+## Point-by-point
+- Gold/silver ratio 90 ke upar gaya to silver sasta maana
+- Copper ka bhaav 3 mahine me 15% chadha
+## Niyam
+
+===== VIDEO 58 of 62 =====
+video: https://www.youtube.com/watch?v=jTbj-InTvRw
+title: 20 Years of Backtesting the RSI Trading Strategy (Surprising Results)
+channel: Chantelle - Lach Quant
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- RSI standard 14-period (implied by classic RSI) daily closing values ko use karein.
+- Long entry rule: Jab daily RSI close 30 ya usse kam ho, toh agle din market open par long position enter karein.
+- Long exit rule: Jab daily RSI wapas badhkar 50 tak pahunch jaye ya cross kar jaye, toh agle din open par exit karein.
+- Short entry rule: Jab daily RSI close 70 ya usse zyada ho, toh agle din market open par short position enter karein.
+- Short exit rule: Jab daily RSI wapas girkar 50 tak pahunch jaye, toh agle din open par exit karein.
+- Backtest scope: Is strategy ko 28 Forex currency pairs par 2005 se 2025 tak ke daily historical data par test kiya gaya hai.
+## Niyam
+- [known/yes] RSI standard 30/50 mean reversion strategy on daily timeframe | entry: Next day open when daily RSI closes at or below 30 for long, or at or above 70 for short | exit: Next day open when daily RSI returns back to 50 | stop: number nahi diya
+
+===== VIDEO 59 of 62 =====
+video: https://www.youtube.com/watch?v=oGFRB0T8j_o
+title: Bogleheads University 501 2023 - The Case for Factor Investing with Paul Merriman
+channel: Bogleheads
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The video does not contain specific trading/investing rules.
+## Point-by-point
+- The video focuses on the importance of factor investing and small cap value in portfolios, but does not provide specific trading rules or numbers.
+## Niyam
+
+===== VIDEO 60 of 62 =====
+video: https://www.youtube.com/watch?v=r4PsBprHM4o
+title: Meb Faber's Simple Investing Rules to beat the markets
+channel: Lumida Wealth
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Gold/silver ratio 90 ke upar gaya to silver sasta maana, copper ka bhaav 3 mahine me 15% chadha
+## Niyam
+
+===== VIDEO 61 of 62 =====
+video: https://www.youtube.com/watch?v=yHV4JfKV3_0
+title: Five risk factors I use to build my portfolio
+channel: TD
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** No trading/investing rules mentioned
+## Point-by-point
+- No specific trading/investing rules or numbers mentioned
+## Niyam
+
+===== VIDEO 62 of 62 =====
+video: https://www.youtube.com/watch?v=yz0tcIMDYC0
+title: Private Client Q&A with Mark Minervini at Minervini Private Access using Minervini Markets 360.
+channel: Mark Minervini
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Mark Minervini mentioned buying small positions in MSGS and CWEN, but he is light and just testing the water.
+- He advises to buy stocks that break out first or close to new highs, 52-week highs, or all-time highs with big volume.
+## Niyam
+- [known/yes] Buy stocks breaking out first or close to new highs, 52-week highs, or all-time highs with big volume. | entry: breaking out first or close to new highs, 52-week highs, or all-time highs | exit: number nahi diya | stop: number nahi diya
+- [known/partly] Use tight stops for new names in the small mid-cap area to avoid giving too much room. | entry: number nahi diya | exit: number nahi diya | stop: 14-15% down or to an obvious area where the trade soured
+- [known/no] Evaluate trades using post-analysis and look for common denominators in behavior. | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+- [known/yes] Use a stop to break even and consider tightening stops for new names. | entry: stop to break even | exit: number nahi diya | stop: number nahi diya
+- [known/no] Be cautious in volatile periods and avoid getting caught in back and fill trades. | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+
+===== END OF Packet_2026-12-12_03 - ALL 62 VIDEOS ABOVE =====
