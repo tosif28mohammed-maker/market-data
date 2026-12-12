@@ -1,0 +1,37 @@
+{
+ "video_id": "fobD-iiaFbI",
+ "url": "https://www.youtube.com/watch?v=fobD-iiaFbI",
+ "title": "Opening Range Breakout \"Stocks In Play\" | Day Trading Strategy",
+ "channel": "Quantified Strategies",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-12 05:54",
+ "result": {
+  "title": "Opening Range Breakout 'Stocks In Play' | Day Trading Strategy",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Relative volume filter: 5-minute lookback, price above $5, average 14-day volume above 1 million shares, 14-day ATR above 50 cents.",
+   "Entry: Bullish 5-minute candle, price breaks above the high or below the low of the initial 5-minute range.",
+   "Stop loss: 10% of 14-day ATR from entry price.",
+   "Risk management: Total risk on any single trade does not exceed 1% of trading capital."
+  ],
+  "rules": [
+   {
+    "rule": "Relative volume filter: 5-minute lookback, price above $5, average 14-day volume above 1 million shares, 14-day ATR above 50 cents, entry: Bullish 5-minute candle, price breaks above the high or below the low of the initial 5-minute range, stop 10% of 14-day ATR from entry price, risk management: Total risk on any single trade does not exceed 1% of trading capital",
+    "type": "positional",
+    "market": "stocks",
+    "timeframe": "5-minute",
+    "entry": "Bullish 5-minute candle, price breaks above the high or below the low of the initial 5-minute range",
+    "exit": "N/A",
+    "stop": "10% of 14-day ATR from entry price",
+    "conditions": "Relative volume filter: 5-minute lookback, price above $5, average 14-day volume above 1 million shares, 14-day ATR above 50 cents",
+    "testable": "yes",
+    "data_needed": "5-minute OHLC, 14-day ATR",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high"
+   }
+  ]
+ }
+}
