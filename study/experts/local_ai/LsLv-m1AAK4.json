@@ -1,0 +1,35 @@
+{
+ "video_id": "LsLv-m1AAK4",
+ "url": "https://www.youtube.com/watch?v=LsLv-m1AAK4",
+ "title": "Magical RSI Trading Strategy (Backtest & Rules)",
+ "channel": "Quantified Strategies",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-12 06:40",
+ "result": {
+  "title": "Magical RSI Trading Strategy (Backtest & Rules)",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [],
+  "rules": [
+   {
+    "rule": "RSI below 20, entry; RSI above 60 or today's close higher than yesterday's high, exit; target not mentioned",
+    "type": "positional",
+    "market": "S&P 500 ETF (SPDR S&P 500 ETF Trust)",
+    "timeframe": "daily",
+    "entry": "RSI < 20",
+    "exit": "RSI > 60 or today's close > yesterday's high",
+    "stop": "number nahi diya",
+    "conditions": "RSI",
+    "testable": "yes",
+    "data_needed": "daily RSI, daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high",
+    "kind": "numerical",
+    "group": "RSI",
+    "verified": ""
+   }
+  ]
+ }
+}
