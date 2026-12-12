@@ -14,3 +14,10 @@
 - US tariff (17% प्रस्ताव, 4 Dec) इन exporters पर कितना? (r171: tariff ख़बर का असर d0 पर ही)
 - Shilchar/TARIL का US revenue %: annual report से
 Sources: angelone.in (KSH-Virginia Transformer 3 Dec 2026); arthneeti.com Reg 30 announcement; business-standard (KSH +15%, 4 Dec); data/news 5 Dec (copper)
+
+## E. 12 Dec 2026 — demand-side ख़तरा (AI data-centre financing)
+- 10 Dec: Nvidia ने पहली बार कहा कि data-centre partners को financing, ज़मीन और बिजली मिलने में दिक्कत; Nscale (Nvidia-backed) ने West Virginia data-centre का काम financing तक रोका; Caterpillar (Nscale supplier) −7.5% — पक्का (Reuters via gvwire)
+- कड़ी: US data-centre capex धीमा → transformer/switchgear/genset/winding-wire की नई मांग धीमी → Indian exporters (KSHINTL, SHILCHAR, TARIL, VOLTAMP, APARINDS, KIRLOSENG data-centre gensets — UNVERIFIED हिस्सा) के आगे के orders पर असर. मौजूदा orders (KSH 3-साल ₹1,850 cr) पर तुरंत असर नहीं.
+- जाँच अगला (i311): US AI-capex डर वाले दिन (Nvidia/CAT/semis ≥5% गिरावट) के बाद इन Indian exporters का 5/20 दिन excess; पहले u1000 data 26 Nov से आगे भरना ज़रूरी.
+- Input: copper LME ~$12.4k (Dec शुरुआत); Standard Chartered 2027 अनुमान $13,210/t (21 Oct, oilprice) — copper महँगा = wire maker का revenue बढ़ता (pass-through), margin पर असर UNVERIFIED.
+Sources: gvwire.com 10 Dec 2026 (Reuters); oilprice.com 21 Oct 2026; businesstoday.in 4 Dec 2026
