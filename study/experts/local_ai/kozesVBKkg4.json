@@ -1,0 +1,35 @@
+{
+ "video_id": "kozesVBKkg4",
+ "url": "https://www.youtube.com/watch?v=kozesVBKkg4",
+ "title": "2 Stupid Simple VWAP Trading Strategies",
+ "channel": "The Rumers",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-12 20:38",
+ "result": {
+  "title": "2 Stupid Simple VWAP Trading Strategies",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [],
+  "rules": [
+   {
+    "rule": "S&P 500 ES futures trading below its VWAP, entry at the first 15 to 20 minutes of market open, target VWAP, stop number nahi diya",
+    "type": "positional",
+    "market": "S&P 500 ES futures",
+    "timeframe": "intraday",
+    "entry": "first 15 to 20 minutes of market open",
+    "exit": "VWAP reconvening with price",
+    "stop": "number nahi diya",
+    "conditions": "S&P 500 ES futures trading below VWAP",
+    "testable": "yes",
+    "data_needed": "1-minute, 5-minute, 1-hour charts",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high",
+    "kind": "positional",
+    "group": "vwap",
+    "verified": ""
+   }
+  ]
+ }
+}
