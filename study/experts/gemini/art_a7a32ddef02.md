@@ -1,0 +1,14 @@
+# US Fed meeting December 2026: Here's date, time, expectations, where to watch upcoming Kevin Warsh's policy announcement
+स्रोत: transcript: LiveMint markets (article) · https://www.livemint.com/market/stock-market-news/us-fed-meeting-december-2026-heres-date-time-expectations-where-to-watch-upcoming-kevin-warshs-policy-announcement-11796741960475.html · Gemini ने पढ़ा 2026-12-12 09:51 UTC
+
+## Point-by-point
+- December FOMC meeting me policy interest rate ko 25 bps badhakar target range 4.00%-4.25% (midpoint 4.125%) karne ki sambhavna batayi gayi hai.
+- US Fed interest rate announcement ka samay: 2:00 PM Eastern Time (Wednesday) yaani 12:30 AM Indian Standard Time (Thursday), aur Chair press conference 2:30 PM ET (1:00 AM IST).
+- Inflation deceleration ke key leading indicators: Downstream energy prices me tezi se giravat. Refining margins September ke $68/barrel se girkar November me lagbhag $33/barrel (50%+ giravat) par aana aur retail gasoline prices $4.48/gallon se girkar $3.50/gallon par aana aane wale quarter (Q1) me inflation ko neeche laane me madad karte hain.
+- Favourable base effects aur fuel/refining margin drop ke chalte central bank rate hike trajectory pause ho sakti hai aur saal ke aakhir tak discussion rate hike se shift hokar rate cuts par aa sakti hai.
+- Jab 2-year aur 10-year US Treasury yields 100 bps se adhik chadhein aur central bank policy rate steady rakhe, toh bazaar ise central bank ke 'behind the curve' hone ka sanket maanta hai, jisse aage chalkar aggressive tightening ya volatility ka risk badh jaata hai.
+- Fed Dot Plot me median projection agar terminal rate ko indicate kare (jaise ~4.1% par freeze) toh financial markets me monetary tightening cycle ke aakhri daur ka confirmation milta hai.
+
+## Niyam
+- [new/partly] Jab refining margins me 50% ya usse zyada ki giravat (jaise $68/bbl se $33/bbl) aur gasoline prices me 20%+ giravat (jaise $4.48 se $3.50/gallon) aaye aur favourable base effects ho, toh aage inflation me sharp deceleration aur central bank rate pause/cut pivot ka anuman lagayein | entry: Jab downstream energy crack spreads/refining margins aur retail gasoline prices me pichle 2-3 mahino me 20-50% ki sharp giravat dikhai de | exit: Jab headline aur core inflation prints target ke paas aa jayein aur central bank officially rate pause ya cut cycle shuru kare | stop: Agar crude oil prices me fresh supply shock aaye aur refining margins dubara spike karein
+- [new/yes] Agar central bank pause par ho jabki 2-year aur 10-year Treasury yields dono 100 bps se adhik chadhein, toh central bank ko 'behind the curve' maante hue unannounced/aggressive rate hikes aur risk asset volatility ke liye hedge karein | entry: Jab 2Y aur 10Y yields dono pichle 2-3 policy meetings ke pause dauran +100 bps move karein | exit: Jab central bank yields ko catch-up karne ke liye rates badha de ya yields normalize ho jayein | stop: Yields ka reversal hokar pre-breakout levels ke neeche sustained close
