@@ -540,3 +540,22 @@
 {"rule_id": "AI-75C747", "spec": {"entry": "(pe<13)", "side": "long", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
 {"rule_id": "AI-7BBCFC", "spec": {"entry": "(pe>=16)&(pe<=22)", "side": "long", "hold_months": 48}, "partial": "", "model": "openai/gpt-oss-120b"}
 {"rule_id": "AI-5E8D90", "spec": {"entry": "(pe > 27)", "side": "avoid", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-AB4FED", "spec": null, "partial": "cannot test input cost or consumption reduction; rule not testable with available data", "side": "avoid", "hold_months": 12, "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-7A91A8", "spec": {"entry": "(loss == 0) & (np_g > 0)", "side": "long", "hold_months": 12}, "partial": "EPS not directly available; using net profit growth and loss flag as proxy", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-9369B5", "spec": {"entry": "(roe >= 15)", "side": "long", "hold_months": 12}, "partial": "industry average ROE not available; only absolute ROE tested", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-A4263A", "spec": {"entry": "(rev_g >= 10) & (np_g >= 10) & (rev_cagr >= 10) & (np_cagr >= 10)", "side": "long", "hold_months": 12}, "partial": "5‑year and 10‑year growth data, EPS, OCF and ROIC not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-BCDE9A", "spec": null, "partial": "price and intrinsic‑value data not provided; cannot assess 30% margin of safety", "side": "avoid", "hold_months": 12, "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-5D6C14", "spec": null, "partial": "macro shock, NPA and ROA figures missing; only ROE present but insufficient for rule", "side": "long", "hold_months": 12, "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-33F7AB", "spec": null, "partial": "credit‑limit expansion data not in dataset; small‑cap identification possible via mcap but core condition missing", "side": "long", "hold_months": 12, "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-A1309B", "spec": null, "partial": "median 3‑year/5‑year PE values not available; cannot compare current PE", "side": "long", "hold_months": 12, "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-561B13", "spec": null, "partial": "expense ratio, tracking difference and tracking error not part of fundamentals data", "side": "long", "hold_months": 12, "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-FF7F17", "spec": null, "partial": "sector‑allocation preferences cannot be derived from company‑level fundamentals", "side": "long", "hold_months": 12, "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-15FE7C", "spec": {"entry": "(mcap > 100)", "side": "long", "hold_months": 12}, "partial": "Missing listing age, daily/monthly volume, and turnover data.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-76F8AC", "spec": null, "partial": "Requires gold loan recovery and early‑stress loan metrics not present in the fundamentals list.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-09495B", "spec": null, "partial": "Requires individual policy growth data for life insurers, which is not in the provided variables.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-1BFBA5", "spec": null, "partial": "Needs FII holding change information, unavailable in the fundamentals list.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-D78BEC", "spec": null, "partial": "EBIT margin guidance is forward‑looking and not captured by the available variables.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-50826E", "spec": null, "partial": "Relies on sector‑specific excise duty and retail monopoly data, which are not included.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-33F218", "spec": null, "partial": "Depends on state policy changes and sector classification, not present in the dataset.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-0B5392", "spec": null, "partial": "Requires comparison of EBITDA margins between parent and target assets, not available.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-2A007C", "spec": null, "partial": "Needs acquisition financing details, EPS impact, and premium valuation data, which are absent.", "model": "openai/gpt-oss-120b"}

@@ -1,20 +1,20 @@
-# Auto test — saar (2026-12-12 08:00 UTC)
+# Auto test — saar (2026-12-12 19:24 UTC)
 
-test_queue me waiting: 1628 | AI ne chhaante (specs): 2339 | is run me naye: 73 (test 7)
+test_queue me waiting: 1891 | AI ne chhaante (specs): 2602 | is run me naye: 263 (test 33)
 
 | nateeja | ginti |
 |---|---|
-| TEST NAHI HO SAKTA | 861 |
-| FAIL | 438 |
-| DATA: macro_cross | 346 |
-| DATA: intraday | 315 |
-| DATA: options | 279 |
-| WEAK | 31 |
+| TEST NAHI HO SAKTA | 953 |
+| FAIL | 472 |
+| DATA: macro_cross | 423 |
+| DATA: intraday | 333 |
+| DATA: options | 287 |
+| DATA: fundamentals | 47 |
+| WEAK | 32 |
 | KAM DATA | 29 |
-| DATA: fundamentals | 19 |
-| PASS | 12 |
+| PASS | 14 |
+| ERROR | 7 |
 | DATA: daily_price | 5 |
-| ERROR | 4 |
 
 PASS = sirf umeedwar: Claude jaanch -> forward/paper. WEAK = kuch ishara, pakka nahi. dohraav = pehle jaancha hua niyam dobara aaya.
 
@@ -24,6 +24,7 @@ PASS = sirf umeedwar: Claude jaanch -> forward/paper. WEAK = kuch ishara, pakka 
 |---|---|---|---|---|---|---|---|---|---|---|
 | FC-EC14C9 | STOCKS long | `(close <= (hh(20) - 0.618 * (hh(20) - ll(20))))` | 15 | 403 | 0.273 | 51.613 | 0.196 | 5.924 | 1.0 | WEAK |
 | AI-8EECAF | STOCKS long | `(rsi(2) < 10) & (close > sma(close, 200))` | 5 | 1097 | 0.197 | 63.719 | 0.325 | 5.691 | 1.0 | PASS |
+| AI-29782A | STOCKS long | `(rsi(3) < 22) & (ema(close, 100) > prev(ema(close, 100), 5))` | 10 | 595 | 0.383 | 63.025 | 0.41 | 5.236 | 1.0 | PASS |
 | AI-FD5ABF | STOCKS long | `((dow == 0) & (close < prev(close, 1)) & (prev(close, 1) < prev(close,` | 10 | 528 | 0.219 | 61.742 | 0.158 | 5.104 | 1.0 | WEAK |
 | AI-2C588A | STOCKS long | `(close <= 44.5)` | 10 | 606 | 1.179 | 58.911 | 0.813 | 4.828 | 1.0 | PASS |
 | AI-14EC85 | STOCKS long | `(close > sma(close, 200)) & (rsi(2) < 10)` | 10 | 556 | 0.392 | 65.108 | 0.426 | 4.468 | 1.0 | PASS |
@@ -44,6 +45,7 @@ PASS = sirf umeedwar: Claude jaanch -> forward/paper. WEAK = kuch ishara, pakka 
 | AI-B1B7C3 | FUND long | `(pb >= 1.5) & (pb <= 1.8)` | 12 | 41 | 2.304 | 58.537 | 0.522 | 2.591 | 0.5 | WEAK |
 | AI-B92622 | STOCKS long | `(dom_last == 1) & (close > sma(close, 200))` | 30 | 138 | 3.681 | 64.493 | 0.847 | 2.495 | 0.25 | WEAK |
 | FC-84CE59 | STOCKS long | `(close>sma(close,21))` | 10 | 603 | 0.349 | 51.078 | 0.174 | 2.48 | 1.0 | WEAK |
+| AI-BAE6E1 | STOCKS long | `(close > ema(close, 21)) & (close > hh(20))` | 60 | 100 | 8.624 | 63.0 | 1.846 | 2.37 | 1.0 | PASS |
 | FC-BAA911 | STOCKS long | `(ret(40) > 15) & (ret(40) < 20)` | 60 | 99 | 7.619 | 65.657 | 1.26 | 2.342 | 0.667 | PASS |
 | FC-92D03D | STOCKS long | `(close <= ll(20))` | 30 | 201 | 1.557 | 51.244 | 0.737 | 2.197 | 0.75 | PASS |
 | FC-010649 | STOCKS short | `crossdown(close, sma(close, 20))` | 20 | 302 | -0.971 | 45.364 | 0.312 | 2.166 | 0.75 | WEAK |
@@ -60,5 +62,3 @@ PASS = sirf umeedwar: Claude jaanch -> forward/paper. WEAK = kuch ishara, pakka 
 | AI-E86DBE | STOCKS long | `( (close >= 0.9 * hh(252)) & (nifty > ema(nifty, 100)) )` | 30 | 115 | 3.63 | 71.304 | 0.826 | 1.811 | 0.5 | WEAK |
 | AI-AE84E7 | FUND avoid | `(inv_g > (2 * rev_g))` | 12 | 29 | 0.293 | 72.414 | 0.293 | 1.793 | 1.0 | WEAK |
 | FC-9FCA5E | STOCKS long | `((close / sma(close, 200)) < 0.7) & (rsi(14) < 30)` | 60 | 82 | 6.334 | 56.098 | 4.568 | 1.708 | 0.778 | WEAK |
-| AI-ACBF20 | STOCKS long | `((close > ema(close, 200)) & (crossup(rsi(14), ema(rsi(14), 9))) & (em` | 60 | 98 | 6.807 | 68.367 | 1.376 | 1.692 | 0.667 | WEAK |
-| AI-5E8D90 | FUND avoid | `(pe > 27)` | 12 | 44 | 0.365 | 52.273 | 0.365 | 1.664 | 1.0 | WEAK |
