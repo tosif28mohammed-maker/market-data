@@ -1,0 +1,34 @@
+{
+ "video_id": "3OQz5ZQjV5k",
+ "url": "https://www.youtube.com/watch?v=3OQz5ZQjV5k",
+ "title": "Probando Estrategia de Trading Con RSI 2 Periodos De Larry Connors",
+ "channel": "Trading Zone",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-12 20:21",
+ "result": {
+  "title": "Probando Estrategia de Trading Con RSI 2 Periodos De Larry Connors",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [],
+  "rules": [
+   {
+    "rule": "RSI 2 periodos > 70 entrar a la compra, RSI 2 periodos < 30 entrar a la venta, stop number nahi diya, target 10-15 puntos",
+    "type": "positional",
+    "market": "crypto (BTC/USD)",
+    "timeframe": "4 hours",
+    "entry": "RSI 2 periodos > 70",
+    "exit": "RSI 2 periodos < 30",
+    "stop": "number nahi diya",
+    "conditions": "RSI 2 periodos",
+    "testable": "yes",
+    "data_needed": "4 hours OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high"
+   }
+  ],
+  "type": "intraday",
+  "testable": "yes"
+ }
+}
