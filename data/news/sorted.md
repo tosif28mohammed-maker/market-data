@@ -1,44 +1,45 @@
-# छँटी हुई खबरें — 2026-12-11 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
+# छँटी हुई खबरें — 2026-12-12 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
 
-कुल headlines 1194, छँटी 1181, काम की (ताकत ≥3, fact, एक कहानी एक बार) 340, अफ़वाह/राय/clickbait 295
+कुल headlines 1112, छँटी 921, काम की (ताकत ≥3, fact, एक कहानी एक बार) 314, अफ़वाह/राय/clickbait 213
 
-- [5/positive] market: Sensex Rallies 760 Points, Nifty Reclaims 25,900 - HDFC Sky
-- [5/positive] TATAMOTORS,AXISBANK,INDIGO: Stock Market Today: Sensex Jumps 765 Points, Nifty Ends Above 25,900; Tata Motors PV, Axis Bank, IndiGo Lead Gains - NDTV Profit
-- [5/positive] BEL: BEL Adds ₹755 Crore in Defence Orders, Signs Rail Technology Pact with RVNL - Equitypandit
-- [5/positive] BEML: BEML order book crosses ₹22,000 crore as H1FY27 revenue hits ₹2,100 crore - scanx.trade
-- [5/positive] CARBORUNIV: Murugappa Group's Carborundum Universal shares surge 15% as it enters semiconductor manufacturing with Rs - The Economic Times
-- [5/negative] Monetary Policy: Federal Reserve hikes US interest rate and signals further rises likely in 2027 - BBC
-- [5/negative] Monetary Policy: Fed Raises Rates Again and Plans for More - The New York Times
-- [5/negative] Monetary Policy: US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera
-- [5/negative] Monetary Policy: Federal Reserve ignores Trump’s demands, votes unanimously to raise interest rates - NBC News
-- [5/negative] Energy: Trump threatens more strikes on Iran’s Kharg Island, pushes allies on Strait of Hormuz - DD News
-- [5/negative] RELIANCE: Reliance agrees to pay Rs 16,371 cr to settle decade-old KG-D6 gas dispute - Rediff.com
-- [5/negative] RELIANCE: Reliance Industries to Pay $1.8 Billion to Indian Government in Gas Dispute Settlement - marketscreener.com
-- [5/negative] RELIANCE: Reliance Industries settles KG-D6 gas migration dispute with Centre for Rs 16,371 crore - ETLegalWorld
-- [5/positive] SUNPHARMA: Sun Pharma completes $11.75 bn Organon buyout; focus shifts to integration - Business Standard
-- [5/positive] SUNPHARMA: Sun Pharma Acquires Organon, Becomes Top 25 Global Pharma - Rediff MoneyWiz
-- [5/positive] SUNPHARMA: Sun Pharmaceutical completes acquisition of US-based Organon & Co - The Economic Times
-- [5/positive] SUNPHARMA: Sun Pharma Closes Organon Deal at $11.75 Billion Enterprise Value - Securities.io
-- [5/positive] SUNPHARMA: Sun Pharmaceutical Industries Limited (SUNPHARMA) Completes Organon Acquisition - TradingView
-- [5/positive] SUNPHARMA: Sun Pharma Completes Organon (OGN) Acquisition at $14.00 Per Share in Cash - GuruFocus
-- [4/positive] market: Sensex jumps 800 points: 3 reasons why stock market is rising today - India Today
-- [4/positive] market: Sensex jumps 573 points, Nifty rises to 25,870 as markets reverse early fall - BusinessLine
-- [4/positive] macro: ADB Raises India's FY27 GDP Growth Forecast to 7.1% - IPO Watch
-- [4/positive] trade: Modi heads to Europe, Canada for mega trade deals under Trump tariff shadow - Al Jazeera
-- [4/positive] macro: EU Council clears signing of trade deal with India - https://www.indiagazette.com/
-- [4/negative] TITAN,TATASTEEL,NTPC,BAJFINANCE: लाल निशान में खुला शेयर बाजार- टाइटन, टाटा स्टील, एनटीपीसी, बजाज फिनसर्व के स्टॉक्स में बड़ी गिरावट - India TV Hindi
-- [4/negative] equities: Share Market Today : शेयर बाजार में भारी गिरावट, सेंसेक्स 397 अंक टूटा; निफ्टी 25,600 के नीचे फिसला - hindi.revoi.in
-- [4/positive] indices: ग्लोबल मार्केट में तबाही के बीच डे लो से 164 अंक ऊपर आया Nifty, Sensex में 524 अंक की रिकवरी - Times Now Navbharat
-- [4/negative] indices: Sensex 500 अंक से ज्यादा टूटा, Nifty 26,000 के नीचे; लाल निशान में खुला बाजार - ETV Bharat
-- [4/positive] PATELENG: Patel Engineering shares rally 11% on securing order from Bhutan worth ₹4,534 crore - Upstox
-- [4/negative] Gold: Spot gold set for biggest intraday drop in over one month as Fed outlook weighs - CNBC
-- [4/negative] Gold: Gold slides after the Fed's December hike while central banks keep buying - Startup Fortune
-- [4/negative] Silver: SilverBeES Falls Over 4% to ₹141.83 as Silver Prices Extend Losses. Check Reasons Behind the Fall - Kotak Neo
-- [4/mixed] banking: RBI Releases AI Guidelines For Banks And Financial Institutions, Lists Key Risks - Outlook Money
-- [4/positive] trade: EU Council clears India trade deal for signing on December 16 - Fibre2Fashion
+- [5/positive] : Why Markets Are Rising Today? Sensex Recovers 1,150 Points From Day's Low, Nifty Above 25,800; Three Reasons Explained - NDTV Profit
+- [5/none] Finance: Union Budget 2027: Key facts about when, why and how India's biggest financial event unfolds, from present - The Economic Times
+- [5/negative] Overall: Sensex 500 अंक से ज्यादा टूटा, Nifty 26,000 के नीचे; लाल निशान में खुला बाजार - ETV Bharat
+- [5/negative] : Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos
+- [5/negative] : US Federal Reserve Raises Interest Rates By 25 Basis Points To 4–4.25 Per Cent, Signals Further Monetary Tightening In 2027 - Swarajya
+- [5/positive] Energy: Oil Prices Jump 6% as Iran Sets UAE Oil Port Ablaze, Strikes Vessels in Strait of Hormuz - EnergyNow.com
+- [5/negative] Energy: Two Tankers Carrying Saudi Oil Attacked in Strait of Hormuz - EnergyNow.com
+- [5/positive] BANKNIFTY: Bank Nifty Rises Over 1% Above 64,500 as Axis Bank, HDFC Bank and Kotak Mahindra Bank Lead Gains on 11 December - Kotak Neo
+- [5/positive] SENSEX,NIFTY: Sensex surges 765 pts, Nifty reclaims 25,900 on falling crude prices - Rediff.com
+- [5/positive] BAJFINANCE: Bajaj Finance hikes FD interest rates by up to 35 bps; senior citizens can earn up to 8.60% - Livemint
+- [4/positive] TATAMOTORS,AXISBANK,INDIGO: Stock Market Today: Sensex Jumps 765 Points, Nifty Ends Above 25,900; Tata Motors PV, Axis Bank, IndiGo Lead Gains - NDTV Profit
+- [4/positive] KOTAKBANK: NSE Shares Extend Gains After Crossing Rs 6 Trillion Market Cap. Kotak Raises Target But Cuts Rating: Why? - NDTV Profit
+- [4/positive] CANTABIL: Cantabil Retail Q2FY27 Results: Revenue up 9%, keeps FY27 target of ₹1,000 crore - scanx.trade
+- [4/positive] IHCL: IHCL Reports Q2 FY2027 Financial Results - https://safariindia.com/
+- [4/positive] TIERAMET: Tieramet Limited Files September Results, Revenue Rises 79% - Multibagg AI
+- [4/positive] COALINDIA: Coal India Bags 975-MW Solar Project with 2,540-MWh Battery Storage in Rajasthan - APAC Media
+- [4/positive] RELIANCE: Jio IPO Live Tracker – Subscription, GMP & Latest Updates - Multibagg AI
+- [4/positive] BANKOFINDIA: Bank of India Approves ₹5,000 Crore Basel-III Bond Raise - Multibagg AI
+- [4/negative] PATANJALI: Top Losers Today 11-Dec-2026: Patanjali Foods Falls 15% - Multibagg AI
+- [4/positive] GRANULES: Granules India Receives USFDA Tentative Approval for Avatrombopag - Multibagg AI
+- [4/positive] IRFC: IRFC becomes the Railways Ministry's first Maharatna CPSE - Multibagg AI
+- [4/none] Economy: Major Initiatives, Landmark Events and Institutional Achievements during 2026 - Press Information Bureau
+- [4/positive] Finance: Union Budget 2027: From ₹12 Lakh Tax-Free Income to Kisan Credit Card, 4 Major Reforms That Have Shaped India's Economic Landscape - Juris Hour
+- [4/positive] Trade: Modi Eyes Key Trade Deals in Global Trip as US Talks Drag On - Bloomberg.com
+- [4/negative] Trade: Higher US tariffs erode India's trade surplus: Report - The Economic Times
+- [4/negative] Trade: India-US Trade Deal Unlikely At Miami G20, Rubio Says - BW Businessworld
+- [4/negative] Multiple: लाल निशान में खुला शेयर बाजार- टाइटन, टाटा स्टील, एनटीपीसी, बजाज फिनसर्व के स्टॉक्स में बड़ी गिरावट - India TV Hindi
+- [4/negative] Overall: Share Market Today : शेयर बाजार में भारी गिरावट, सेंसेक्स 397 अंक टूटा; निफ्टी 25,600 के नीचे फिसला - hindi.revoi.in
+- [4/positive] AXISBANK: जोरदार बढ़त लेकर बंद हुआ शेयर बाजार- एक्सिस बैंक, इंडिगो में बंपर तेजी, आईटी स्टॉक्स लाल निशान में बंद - India TV Hindi
+- [4/positive] PATELENG: Patel Engineering shares rally 11% on securing order from Bhutan worth ₹4,534 crore - Upstox  
+  जाँच: *   Headline: "Patel Engineering shares rally 11% on securing order from Bhutan worth ₹4,534 crore - Upstox"     *   Current Date: 2026-12-12     *   Task: Verify if this news is true, fake, old, or unknown using Google Search.     *   Format: One line: [SACH / AFWAH / PURANI / PATA NAHI] + [short r
+- [4/mixed] Banking: RBI Releases AI Guidelines For Banks And Financial Institutions, Lists Key Risks - Outlook Money
 - [4/positive] TCS: TCS bags multi-year AI-led IT transformation deal from Belgium’s Agfa - The Times of India
-- [4/positive] HAL: Defence index surges 2%; HAL, BDL, Paras, Data Patterns, Zen rally up to 5% - Business Standard
-- [4/positive] BEL: Bharat Electronics secures additional order worth ₹755 crore; everything investors should know - Upstox
-- [4/positive] HAL: HAL shares jump over 4% to 29-month high after Rs 650 crore defence order - Moneycontrol.com
-- [4/positive] HAL: HAL Share Price Hits 52-Week High on Rs 650 Crore Contract - Univest
-- [4/positive] PTC: PTC Industries expands defence play with IAF order for 1,000 kg aerial bomb - CNBC TV18
+- [4/positive] Technology: Zen Technologies to acquire 52% stake in Cogknit for ₹135.15 crore - scanx.trade
+- [4/positive] RAILTEL: RailTel shares jump over 4% after bagging Rs 525 crore order from Indian Navy - Moneycontrol.com
+- [4/negative] Brokerage: NSE seeks Rs 4,034.12 crore in four defaulting broker suits - Multibagg AI
+- [4/positive] AUSFB: AU Small Finance Bank shares jump 3% after record ₹6,000-crore QIP - Business Standard
+- [4/positive] Auto, Banking: Sensex Jumps 765 Points, Nifty Closes At 25,922; Auto And Bank Stocks Lead Gains - BW Businessworld
+- [4/positive] AXISBANK,UNIONBANK: Axis Bank, Union Bank Emerge As Top Banking Picks After RBI Rate Hikes: Report - BW Businessworld
+- [4/none] SWIGGY,ETERNAL: F&O Talk: 26,150 is the immediate hurdle for Nifty, says Sudeep Shah; gives Swiggy, Eternal, and 5 stocks - The Economic Times
+- [4/negative] HINDALCO,SAIL,HINDCOPPER: NIFTY METAL falls over 9% in a month: Why are Hindalco, SAIL, Hindustan Copper under pressure? - Upstox
