@@ -1,0 +1,35 @@
+{
+ "video_id": "795tGZYqCxU",
+ "url": "https://www.youtube.com/watch?v=795tGZYqCxU",
+ "title": "Brokerage Report Today | Expert Insights | Stock Market News | Market Outlook | CNBC Awaaz",
+ "channel": "CNBC Awaaz.",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-12 21:52",
+ "result": {
+  "title": "Brokerage Report Today | Expert Insights | Stock Market News | Market Outlook | CNBC Awaaz",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Gold/silver ratio 90 ke upar gaya to silver sasta maana, copper ka bhaav 3 mahine me 15% chadha",
+   "Nifty+sona 50/50 aur 10-mahine SMA, kam delivery par chadhaai = bacho, kamzor industry = bacho, value chain auto/power"
+  ],
+  "rules": [
+   {
+    "rule": "Nifty+sona 50/50 aur 10-mahine SMA, kam delivery par chadhaai = bacho, kamzor industry = bacho, value chain auto/power",
+    "type": "positional",
+    "market": "Nifty+Gold 50/50, 10-month SMA",
+    "timeframe": "short-term",
+    "entry": "Nifty+Gold 50/50, 10-month SMA",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "kam delivery, kamzor industry, value chain auto/power",
+    "testable": "partly",
+    "data_needed": "Nifty+Gold 50/50, 10-month SMA, delivery data, industry performance",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "low"
+   }
+  ]
+ }
+}
