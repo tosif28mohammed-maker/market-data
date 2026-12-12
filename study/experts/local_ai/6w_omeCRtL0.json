@@ -1,0 +1,35 @@
+{
+ "video_id": "6w_omeCRtL0",
+ "url": "https://www.youtube.com/watch?v=6w_omeCRtL0",
+ "title": "Linda Raschke - Mean Reversion, Trend Trading, and Breakouts",
+ "channel": "Linda Raschke",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-12 12:33",
+ "result": {
+  "title": "Linda Raschke - Mean Reversion, Trend Trading, and Breakouts",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Volume distribution and price overlap in three small range bars indicate a market coming into balance.",
+   "Support in the middle of the range is a key point to look for after a false breakout."
+  ],
+  "rules": [
+   {
+    "rule": "Volume distribution and price overlap in three small range bars indicate a market coming into balance, followed by support in the middle of the range after a false breakout.",
+    "type": "positional",
+    "market": "general",
+    "timeframe": "5-minute, hourly, weekly",
+    "entry": "volume node formation",
+    "exit": "support in the middle of the range",
+    "stop": "number nahi diya",
+    "conditions": "volume distribution, price overlap",
+    "testable": "yes",
+    "data_needed": "OHLC, volume",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high"
+   }
+  ]
+ }
+}
