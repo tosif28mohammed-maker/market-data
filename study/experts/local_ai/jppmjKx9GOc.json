@@ -1,0 +1,33 @@
+{
+ "video_id": "jppmjKx9GOc",
+ "url": "https://www.youtube.com/watch?v=jppmjKx9GOc",
+ "title": "I Backtested a Strategy on 5 Years of Nifty Data: One Small Change Made It Work | @TradeHull",
+ "channel": "TradeHull",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-12 04:34",
+ "result": {
+  "title": "I Backtested a Strategy on 5 Years of Nifty Data: One Small Change Made It Work | @TradeHull",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [],
+  "rules": [
+   {
+    "rule": "30-minute timeframe with 40% range buffer, entry when 30-minute candle closes above range high, exit when 30-minute candle closes below range low, stop loss at range low, profit target 3:1",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "30 minutes",
+    "entry": "30-minute candle closes above range high",
+    "exit": "30-minute candle closes below range low",
+    "stop": "range low",
+    "target": "3:1",
+    "conditions": "30-minute range formation, 40% range buffer",
+    "testable": "yes",
+    "data_needed": "30-minute OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high"
+   }
+  ]
+ }
+}
