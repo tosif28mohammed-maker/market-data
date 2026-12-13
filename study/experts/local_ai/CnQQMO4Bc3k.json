@@ -1,0 +1,38 @@
+{
+ "video_id": "CnQQMO4Bc3k",
+ "url": "https://www.youtube.com/watch?v=CnQQMO4Bc3k",
+ "title": "🔴Top 20 Stocks Picks LIVE | Stock Market | Top 20 Stocks | Business News | Anuj Singhal | CNBC Awaaz",
+ "channel": "CNBC Awaaz.",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-13 10:28",
+ "result": {
+  "title": "Top 20 Stocks Picks LIVE | Stock Market | CNBC Awaaz",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Gold/silver ratio 90 ke upar gaya to silver sasta maana",
+   "Copper ka bhaav 3 mahine me 15% chadha"
+  ],
+  "rules": [
+   {
+    "rule": "10-20 DMA चार्ट पर चार्ज होने पर लॉन्ग ट्रेड करें। यदि 10 और 20 DMA डिक्लाइनिंग हो तो 20 DMA पर बन जाए तो बेचें।",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "intraday",
+    "entry": "10 और 20 DMA चार्ट पर चार्ज",
+    "exit": "20 DMA पर बन जाए",
+    "stop": "number nahi diya",
+    "conditions": "10 और 20 DMA",
+    "testable": "partly",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "intraday",
+    "verified": ""
+   }
+  ]
+ }
+}
