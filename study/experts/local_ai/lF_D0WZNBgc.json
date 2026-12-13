@@ -1,0 +1,35 @@
+{
+ "video_id": "lF_D0WZNBgc",
+ "url": "https://www.youtube.com/watch?v=lF_D0WZNBgc",
+ "title": "The 200-Day KAMA Strategy: A Surprisingly Strong Backtest",
+ "channel": "Quantified Strategies",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-13 11:07",
+ "result": {
+  "title": "The 200-Day KAMA Strategy: A Surprisingly Strong Backtest",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "5-दिवसीय KAMA का उपयोग किया गया है।",
+   "SPY के नीचे KAMA आते ही खरीदें, जब SPY वापस KAMA के ऊपर जाते ही बेचें।"
+  ],
+  "rules": [
+   {
+    "rule": "जब SPY, KAMA के नीचे आता है तो खरीदें, और जब यह वापस ऊपर जाता है तो बेचें।",
+    "type": "positional",
+    "market": "SPY",
+    "timeframe": "intraday",
+    "entry": "SPY < KAMA",
+    "exit": "SPY > KAMA",
+    "stop": "number nahi diya",
+    "conditions": "5-दिवसीय KAMA",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high"
+   }
+  ]
+ }
+}
