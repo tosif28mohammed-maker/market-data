@@ -1,0 +1,38 @@
+{
+ "video_id": "seH8Y0RLyjA",
+ "url": "https://www.youtube.com/watch?v=seH8Y0RLyjA",
+ "title": "Trading the 15 minute ORB the MAX way!",
+ "channel": "Max Options Trading",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-13 13:20",
+ "result": {
+  "title": "Trading the 15 minute ORB the MAX way!",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "(udaharan) Gold/silver ratio 90 ke upar gaya to silver sasta maana",
+   "(udaharan) Copper ka bhaav 3 mahine me 15% chadha"
+  ],
+  "rules": [
+   {
+    "rule": "First 15-minute candle high or low, entry on the first 15-minute candle, no stop-loss mentioned, exit when price breaks out of the orb, no target mentioned",
+    "type": "positional",
+    "market": "options",
+    "timeframe": "15-minute",
+    "entry": "first 15-minute candle high or low",
+    "exit": "price breaks out of the orb",
+    "stop": "number nahi diya",
+    "conditions": "first 15-minute candle",
+    "testable": "partly",
+    "data_needed": "15-minute OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high",
+    "kind": "positional",
+    "group": "orb",
+    "verified": ""
+   }
+  ]
+ }
+}
