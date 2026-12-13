@@ -13,18 +13,19 @@ Agar video me koi testable niyam hai hi nahi (sirf khabar/raay), to "rules": [] 
 
 Ye niyam hum pehle hi jaanch chuke hain - inhe dobara mat likho (sirf naya twist ho to likho):
 {known}
+Upar wali jaanchi-hui list sirf pehchaan ke liye hai - uske shabd (sona 50/50, SMA, VIX 14-22, ROC, gold/silver ratio) KABHI rules me copy mat karo jab tak isi video me bola na gaya ho. (13 Dec: 7b model ye list aur udaharan galat videos me chipka raha tha.)
 
 Jawab SIRF is JSON me do. Neeche sirf FORMAT dikhane ke liye ek UDAHARAN hai - iske shabd, numbers, entry/stop/target BILKUL mat utaro; har niyam sirf isi video me jo bola gaya wahi ho. Video me stop/target nahi bola to "number nahi diya" likho:
 {{"title": "video ka naam",
  "useful": true,
  "why_not_useful": "",
- "detailed_notes": ["(udaharan) Gold/silver ratio 90 ke upar gaya to silver sasta maana", "(udaharan) Copper ka bhaav 3 mahine me 15% chadha"],
+ "detailed_notes": ["<is video ki number wali baat 1>", "<is video ki number wali baat 2>"],
  "rules": [
-  {{"rule": "(udaharan) Gold/silver ratio 90 ke upar band ho to SILVERBEES kharido, ratio 70 aane par becho, stop number nahi diya",
-    "type": "positional", "market": "silver ETF", "timeframe": "weekly", "entry": "ratio > 90 close", "exit": "ratio 70",
-    "stop": "number nahi diya", "conditions": "gold/silver ratio", "testable": "yes",
+  {{"rule": "<is video ka niyam poore vaakya me: setup, entry, exit, stop, target>",
+    "type": "positional", "market": "<share/index>", "timeframe": "<daily/5-min/...>", "entry": "<video ka number>", "exit": "<video ka number>",
+    "stop": "number nahi diya", "conditions": "<filters>", "testable": "yes",
     "data_needed": "daily OHLC", "new_or_known": "new", "duplicate_of": "", "confidence": "medium",
-    "kind": "numerical", "group": "gold", "verified": ""}}
+    "kind": "numerical", "group": "<group>", "verified": ""}}
  ]}}
 "type" sirf inme se ek: swing, intraday, options, positional, investing, macro, other. "testable": yes / partly / no.
 

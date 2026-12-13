@@ -447,3 +447,9 @@ Updated: 2026-12-11 (r260)
 - [ ] collector: 'NSE circulars' feed fail (12 Dec 15:03 UTC) — agle run me dekhna, 2 din lagatar fail ho to URL badalna
 - [ ] local AI (qwen2.5:7b) quality: 90 me 22 'useful' par zyadatar aam salah / 'number nahi diya' — prompt me 'sirf number wale niyam' sakht karna (office-PC script, Tosif ke PC par)
 - [ ] VCP / High Tight Flag (dCP4wYqiXL4, 7fqtRfrOfAw) — HTF: 8 hafte me +100% phir <25% flag; u1000 data 26 Nov ke baad bharne par stocks par test
+
+## 13 Dec 21:11 run
+- [x] r265 local-AI batch (219 reads, 49 'useful'): Minervini template analysis, '+8% din bacho' बेकार, Triple RSI बेकार
+- [x] local_prompt.txt: udaharan (GSR 90 SILVERBEES) placeholder kiya + known-list copy na karne ki line — 7b model ise galat videos me chipka raha tha. [ ] 14-15 Dec: naye reads me 'SILVERBEES'/'Nifty+sona' kitni baar aaya ginna (0 hona chahiye)
+- [ ] r265 A aage: trend template + momentum 12-1 (PASS) saath — template kuch jodta hai ya sirf momentum ka naam?
+- [ ] LAI-DAM-JAN: Damodaran midday swoon (India 11:30-13:30 dip?) Nifty 5-min intraday_hist par; Dec-end/January India smallcap (tax saal March — r144 se milao)
