@@ -1,45 +1,46 @@
-# छँटी हुई खबरें — 2026-12-12 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
+# छँटी हुई खबरें — 2026-12-13 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
 
-कुल headlines 1112, छँटी 1050, काम की (ताकत ≥3, fact, एक कहानी एक बार) 327, अफ़वाह/राय/clickbait 269
+कुल headlines 1004, छँटी 964, काम की (ताकत ≥3, fact, एक कहानी एक बार) 298, अफ़वाह/राय/clickbait 204
 
-- [5/positive] : Why Markets Are Rising Today? Sensex Recovers 1,150 Points From Day's Low, Nifty Above 25,800; Three Reasons Explained - NDTV Profit
-- [5/positive] CARB: Carborundum Universal shares zoom 13%: All you need to know about its $141 million semiconductor foray - Upstox
-- [5/positive] SERVOTECH: Servotech Q1 revenue rises 58%, targets 10x BESS capacity expansion - scanx.trade
-- [5/negative] : Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos
-- [5/negative] : US Federal Reserve Raises Interest Rates By 25 Basis Points To 4–4.25 Per Cent, Signals Further Monetary Tightening In 2027 - Swarajya
-- [5/positive] : Oil Prices Jump 6% as Iran Sets UAE Oil Port Ablaze, Strikes Vessels in Strait of Hormuz - EnergyNow.com
-- [5/positive] SUNPHARMA: Sun Pharma completes $11.75 billion Organon acquisition, shifts focus to integration - Free Press Kashmir
-- [5/positive] SUNPHARMA: Organon Acquisition Completed by Sun Pharma - Pharmacy Business
-- [5/positive] SUNPHARMA: Sun Pharma completes acquisition of Organon, finds place among top 25 globally - Indian Pharma Post
-- [5/positive] SUNPHARMA: Sun Pharma merges with Organon to create top 25 global pharma firm - scanx.trade
-- [4/positive] : Sensex Rallies 760 Points, Nifty Reclaims 25,900 - HDFC Sky
-- [4/positive] TATAMOTORS,AXISBANK,INDIGO: Stock Market Today: Sensex Jumps 765 Points, Nifty Ends Above 25,900; Tata Motors PV, Axis Bank, IndiGo Lead Gains - NDTV Profit
-- [4/negative] Rates: Taming inflation dragon: RBI delivers jumbo rate hike | The Pioneer Bhubaneswar - newspaper - Magzter
-- [4/positive] KOTAKBANK: NSE Shares Extend Gains After Crossing Rs 6 Trillion Market Cap. Kotak Raises Target But Cuts Rating: Why? - NDTV Profit
-- [4/positive] CANTABIL: Cantabil Retail Q2FY27 Results: Revenue up 9%, keeps FY27 target of ₹1,000 crore - scanx.trade
-- [4/positive] TIERAMET: Tieramet Limited Files September Results, Revenue Rises 79% - Multibagg AI
-- [4/positive] COALINDIA: Coal India Bags 975-MW Solar Project with 2,540-MWh Battery Storage in Rajasthan - APAC Media
-- [4/positive] BANKOFINDIA: Bank of India Approves ₹5,000 Crore Basel-III Bond Raise - Multibagg AI
-- [4/negative] PATANJALI: Top Losers Today 11-Dec-2026: Patanjali Foods Falls 15% - Multibagg AI
-- [4/positive] GRANULES: Granules India Receives USFDA Tentative Approval for Avatrombopag - Multibagg AI
-- [4/negative] market: Share Market: शेयर बाजार में हाहाकार! सेंसेक्स 397 अंक टूटा, निफ्टी भी लाल निशान में खुला - Navbharat Live
-- [4/negative] TITAN,TATASTEEL,NTPC,BAJAJFINSV: लाल निशान में खुला शेयर बाजार- टाइटन, टाटा स्टील, एनटीपीसी, बजाज फिनसर्व के स्टॉक्स में बड़ी गिरावट - India TV Hindi
-- [4/mixed] AXISBANK,INDIGO: जोरदार बढ़त लेकर बंद हुआ शेयर बाजार- एक्सिस बैंक, इंडिगो में बंपर तेजी, आईटी स्टॉक्स लाल निशान में बंद - India TV Hindi
-- [4/positive] auto,banking: शेयर बाजार में लौटी रौनक! सेंसेक्स 812 अंक उछलकर बंद और निफ्टी 25,941 के पार, ऑटो और प्राइवेट बैंकों ने भरी हुंकार - Upstox
-- [4/negative] market: Sensex 500 अंक से ज्यादा टूटा, Nifty 26,000 के नीचे; लाल निशान में खुला बाजार - ETV Bharat
-- [4/positive] market: Share Market Today: सेंसेक्स 84600 के पार हुआ बंद, निफ्टी में तेज उछाल, मार्केट में हरियाली - Hindustan
-- [4/positive] market: ग्लोबल मार्केट में तबाही के बीच डे लो से 164 अंक ऊपर आया Nifty, Sensex में 524 अंक की रिकवरी - Times Now Navbharat
-- [4/positive] Auto, Banking: Sensex Jumps 765 Points, Nifty Closes At 25,922; Auto And Bank Stocks Lead Gains - BW Businessworld
-- [4/positive] AXISBANK,UNIONBANK: Axis Bank, Union Bank Emerge As Top Banking Picks After RBI Rate Hikes: Report - BW Businessworld  
-  जाँच: *   Task: Verify a specific news headline using Google Search.     *   Headline: "Axis Bank, Union Bank Emerge As Top Banking Picks After RBI Rate Hikes: Report - BW Businessworld".     *   Current Date: 2026-12-13 (User says "aaj 2026-12-12", but system time is 2026-12-13).     *   Constraint: One-
-- [4/negative] pharma: Vanda's rare skin disease drug hits US FDA roadblock on manufacturing issues - Reuters
-- [4/positive] pharma: Strides receives USFDA EIR on continued cGMP status for Formulations Facility at Alathur, Chennai - BioSpectrum India
-- [4/positive] pharma: Gland Pharma gets PAS nod from U.S. FDA for additional formulation site - The Hindu
-- [4/negative] pharma: Vanda Pharmaceuticals Receives FDA Complete Response Letter for QUIMILZA™ Citing Third-Party Manufacturing Issues - PR Newswire
-- [4/negative] UNICHEMLAB: Unichem Laboratories (NSE:UNICHEMLAB): What Triggered the US Product Recall in December 2026? - Kalkine India
-- [4/negative] pharma: Novartis India terminates Dr. Reddy's distribution pact to regain exclusivity - scanx.trade
-- [4/positive] pharma: Rubicon Research gets VAI status from USFDA for Satara manufacturing facility - CNBC TV18
-- [4/positive] semiconductor: CUMI, Infineon Partner to Set Up SiC Wafer Facility In India with USD 141 Mn Investment - Saur Energy
-- [4/positive] semiconductor: CUMI Partners with Infineon to Manufacture Silicon Carbide Substrate Wafers for Compound Semiconductors in India - TheWire.in
-- [4/positive] semiconductor: Infineon and CUMI plan $141 million silicon carbide wafer plant in India - MLQ.ai
-- [4/positive] semiconductor: India Moves Upstream: How the $141M CUMI-Infineon Silicon Carbide Wafer Manufacturing Deal Reshapes Global Power Electronics - Bisinfotech
+- [5/positive] Infrastructure: 2 metro tunnel stocks. One has a Rs 43,837 cr order book. The other trades at 7.9x earnings - The Financial Express
+- [5/negative] Finance: US Federal Reserve raises interest rates by 0.25 percentage points - News On AIR
+- [5/negative] Finance: The Fed Raised Rates in December. History Says This Is What the Stock Market Does Next. - Nasdaq
+- [5/negative] Finance: Fed Raises Rates a Quarter Percent: How It Affects Your Debt and Savings - Yahoo Finance
+- [5/negative] Commodity: Gold crashes 29% from 2026 peak of ₹1.8 lakh to ₹1.27 lakh: Is worst behind or will 2027 bring a golden comeback? - Livemint
+- [5/negative] Energy: Crude Oil Prices Fall on Iran Hormuz Ban, 11 Dec 2026 - CMB News
+- [5/negative] Energy: Oil plunges nearly 6% after Iran war powers vote, Netanyahu ouster - Al-Monitor
+- [5/positive] SUNPHARMA: Sun Pharma completes $11.75-bn Organon acquisition, creates a top 25 global pharma entity - The Hindu
+- [5/positive] SUNPHARMA: Billionaire Dilip Shanghvi's Sun Pharma closes $11.75bn deal - Billionaires.Africa
+- [5/positive] SUNPHARMA: Sun Pharma closes $11.75 Bn Organon buyout, eyes $350 Mn in synergies over 4 years - ETPharma
+- [5/positive] SUNPHARMA: Sun Pharma Completes Acquisition of Organon & Co. - Nasdaq
+- [5/positive] SUNPHARMA: Sun Pharma Completes Organon Deal, Expanding Global Reach - Voice of Healthcare
+- [4/positive] IT: Sensex surges 1,109 points, Nifty closes above 22,700 as IT stocks lead market recovery - DD News
+- [4/positive] : OECD Projects India’s Growth at 6.3% in FY27, 6.4% in FY28 Despite Global Economic Headwinds - DD News
+- [4/positive] : Budget 2027: CII seeks 4% fiscal deficit, Rs 12.7 lakh crore capex - The Economic Times
+- [4/positive] : ADB Raises India's FY27 Growth Forecast To 7.1%, Lifts Inflation Outlook - BW Businessworld
+- [4/positive] Trade: Canada clinches India trade deal with farm tariff concessions, investment pledges - CNBC
+- [4/positive] Trade: India, Canada conclude trade deal talks, Ottawa to cut tariffs on 98% lines - Business Standard
+- [4/positive] Trade: Canada seals India trade deal after China outreach, as Trump tariff threat looms - South China Morning Post
+- [4/positive] Trade: India-Canada trade deal: Zero tariffs for almost all Indian exports, $50 billion target; top 10 things to - The Times of India
+- [4/positive] Trade: India-Canada trade agreement highlights: Tariff cuts, $100 billion investment plan and more - The Economic Times
+- [4/negative] Silver: Silver Plunges 5% as Fed’s Hawkish 25 Bps Hike and 21-Month High Dollar Crush Industrial Demand Outlook - HDFC Sky
+- [4/positive] trade: India, Canada Seal Landmark Trade Deal, Target $48 Billion In Trade By 2030 - NDTV Profit
+- [4/positive] PEPSICO: PepsiCo plans Rs 5,700 crore investment in India by 2030, targets to double business in five years - Moneycontrol.com
+- [4/positive] ZEN: Zen Technologies to acquire 52% stake in Cogknit for ₹135.15 crore - scanx.trade
+- [4/positive] Engineering: 3 Engineering stocks eye robotics and physical AI. One already has Rs 900 cr in orders - The Financial Express
+- [4/positive] Technology: Dynacons Systems’ ₹6,500 Crore Order Book Pipeline and Revenue Breakdown: What Are Its Key Revenue Streams and Their Contributions? - Trade Brains
+- [4/positive] PMV: PMV Pharma prices $50.8M offering as it plans rezatapopt NDA submission - scanx.trade  
+  जाँच: *   Headline: "PMV Pharma prices $50.8M offering as it plans rezatapopt NDA submission - scanx.trade"     *   Current Date: 2026-12-13     *   Task: Verify if the news is SACH (True), AFWAH (Rumor), PURANI (Old), or PATA NAHI (Unknown) using Google Search.     *   Format: One line: [STATUS] + [short
+- [4/negative] UNICHEMLAB: Unichem Laboratories (NSE:UNICHEMLAB): What Triggered the US Product Recall in December 2026? - Kalkine India  
+  जाँच: *   Headline: "Unichem Laboratories (NSE:UNICHEMLAB): What Triggered the US Product Recall in December 2026? - Kalkine India"     *   Current Date: 2026-12-13     *   Task: Verify if this news is true, fake, old, or unknown using Google Search.     *   Format: One line: [SACH / AFWAH / PURANI / PATA
+- [4/positive] Pharma: Granules India Arm Gets Tentative USFDA Approval for Avatrombopag in USD 550 Million Market - Dalal Street Investment Journal
+- [4/positive] TATAMOTORS: Tata Motors set to finish year at No. 2 on balanced portfolio - The Financial Express
+- [4/positive] energy/nuclear: Canada to help India design and develop nuclear reactors: Piyush Goyal - Telangana Today
+- [4/positive] solar/renewables: India’s Solar Balance of Materials Market Expected to Expand 2.2 Times by 2028, Driven by Renewable Energy Growth-CEEW – EQ - https://megaproject.com/
+- [4/positive] Solar: Avudari Engineering Receives ₹81.6 Crore Solar PV EPC Order - Multibagg AI
+- [4/negative] JSWENERGY: GQG Partners pares 1% stake in JSW Energy for ₹713 crore - ET EnergyWorld
+- [4/positive] Solar, BESS: NLC India Unit Secures LOA For 1,000 MW Solar And BESS Project In Rajasthan - Sahi
+- [4/negative] UEL: Ujaas Energy (NSE:UEL) Bank Guarantee Invoked by SSNNL - Kalkine India
+- [4/positive] Finance: Citigroup injects record $2.4 billion into India operations - ETCFO.com
+- [4/positive] RELIANCE,ONGC: Reliance and ONGC set to partner with a Spanish firm for Venezuelan crude oil deal - ET EnergyWorld
+- [4/positive] Industrial Motor, Solar: Crompton Greaves Enters Industrial Motor Market And Secures ₹53.2 Crore Solar Order - Sahi
