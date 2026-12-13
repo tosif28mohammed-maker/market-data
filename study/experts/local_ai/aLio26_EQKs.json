@@ -1,0 +1,39 @@
+{
+ "video_id": "aLio26_EQKs",
+ "url": "https://www.youtube.com/watch?v=aLio26_EQKs",
+ "title": "Stop Loss Kaise Lagayein? 90% Traders Yahi Galti Karte Hain | Reality",
+ "channel": "Bulls And Bears With Somya Jain",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-13 17:14",
+ "result": {
+  "strategy": "Stop Loss and Trailing Stop Loss",
+  "key_points": [
+   "Always fix the stop loss (SL) at the same level, never adjust it below the entry price.",
+   "If the market moves in your favor, you can trail the stop loss to lock in profits.",
+   "For example, if the entry price is ₹200 and the initial SL is ₹190, if the market moves to ₹210, you can raise the SL to ₹210.",
+   "If the market falls back to ₹200 or below, the SL will be hit, and you will exit the trade with minimal loss.",
+   "This strategy helps in managing risk and ensures that your capital remains intact.",
+   "For indices like Nifty, the lot size is 65, and for Sensex, it is 20. You can divide your total capital by 1% to determine the quantity.",
+   "If the market moves against you, you can manually exit the trade to avoid further losses.",
+   "Always use round numbers for stop loss levels to minimize the chances of it being hit."
+  ],
+  "example": {
+   "entry_price": 200,
+   "initial_sl": 190,
+   "market_movement": [
+    {
+     "price": 210,
+     "action": "Trailing SL to 210"
+    },
+    {
+     "price": 200,
+     "action": "SL hit, exit at 200"
+    }
+   ],
+   "capital_risk": 1000,
+   "quantity": 100,
+   "total_loss": 10000
+  }
+ }
+}
