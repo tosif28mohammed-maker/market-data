@@ -1,0 +1,11 @@
+# My 3 High-Yield Dividend Stocks DOMINATE Global X QYLD ETF for Dividend Income!
+स्रोत: transcript: Darth Dividend · https://www.youtube.com/watch?v=1fGlLQMepWo · Gemini ने पढ़ा 2026-12-13 11:10 UTC
+
+## Point-by-point
+- Arbor Realty Trust (ABR): Mortgage-backed REIT, multifamily lender, top 10 lender by volume for more than a decade, FHA lender, single-family rental portfolio financing, Arbor Loan Express, in-house loan servicing, mezzanine and preferred equity financing, bridge financing, Freddie Mac multifamily lender, top 3 sbl lender. Price around ₹13.70 ($13.70), dividend yield 11.39%, P/E ratio 7.63, market cap $2.33 billion. Revenue and dividend history shows consistent growth over the years with 17 dividend increases in the last 5 years and 13.14% annualized 5-year dividend growth.
+- Hercules Capital (HTGC): Business Development Company (BDC), venture lending and lender of choice for innovative entrepreneurs and venture capital partners. Focuses on Life Sciences, Technology, SaaS, Sustainable and Renewable energy, and Special Situations. Price around ₹14.51 ($14.51), dividend yield 9.92% (or 9.65%), P/E ratio 132.62, market cap $1.85 billion. Consistent dividend hikes and growing revenue.
+- Aries Capital Corporation (ARCC): Business Development Company (BDC), 458 portfolio companies backed by 224 private equity sponsors. Diversified portfolio across West, Midwest, Southeast, software and services, healthcare services, Ivy Hill Asset Management, secured senior loans, power generation, consumer services, and capital goods. Dividend yield 9.81%, P/E ratio 11.76, market cap $9.95 billion. Strong historical revenue and recent dividend increases.
+
+## Niyam
+- [new/no] Invest in Business Development Companies (BDCs) like Hercules Capital or Aries Capital Corporation where roughly 90% of earnings are distributed back to investors, featuring growing revenue and consistent dividend hikes over 5 years. | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+- [new/no] Invest in mortgage-backed Real Estate Investment Trusts (REITs) like Arbor Realty Trust with strong multi-year revenue growth, high historical dividend growth (>10% annualized over 5 years), and top market positioning in lending sectors. | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya

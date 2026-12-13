@@ -1,0 +1,15 @@
+# SEBI mulls early payout of up to 80% of sale proceeds to FPOs in commodity derivatives market
+स्रोत: transcript: CNBC-TV18 market (article) · https://www.cnbctv18.com/market/sebi-mulls-early-payout-of-up-to-80-pc-of-sale-proceeds-fpos-commodity-derivatives-market-20041342.htm · Gemini ने पढ़ा 2026-12-13 09:51 UTC
+
+## Point-by-point
+- SEBI ne agricultural commodity derivatives segment me Farmer Producer Organisations (FPOs) ke liye Early Pay-Out (EPO) framework ka prastav rakha hai.
+- Is framework ke tehat, accredited warehouses me stock deposit karke Early Pay-In (EPI) karne wale FPO clients ko contract expiry se 30 din pehle tak sale proceeds ka maximum 80% early payout mil sakta hai.
+- Is facility ko dene ke liye corporate trading members ki minimum net worth ₹3 crore honi chahiye, aur ek trading member ka maximum exposure net worth ke 3 guna (3x) tak simit rahega.
+- Early payout lene wale FPO clients ko corresponding derivative sale positions ko square off karne ki anumati nahi hogi.
+- Sugar sector update: Bharat sarkar ne raw sugar ke duty-free aayat (import) ko 4 mahine ke liye aage badha diya hai, jisse domestic sugar availability aur pricing par asar padta hai.
+- Pharma sector update: Rubicon Research ko apne Pithampur manufacturing facility ke liye US FDA clearance mili hai, jisse 2027 commercial ramp-up ki ummeed hai.
+
+## Niyam
+- [new/yes] SEBI FPO Early Payout Framework in Agri Commodity Derivatives: FPO clients marking Early Pay-In (EPI) against executed derivative sell positions can receive up to 80% early payout up to 30 days prior to expiry, via TMs with >= ₹3 crore net worth (exposure capped at 3x net worth), with mandatory position hold till expiry. | entry: Mark Early Pay-In (EPI) of warehouse stocks against executed sale contract on commodity exchange platform. | exit: Hold position till contract expiry settlement (square off prohibited post EPO payout). | stop: number nahi diya
+- [new/yes] Sugar Sector Duty-Free Import Extension Filter: Jab sarkar raw sugar ke duty-free import ko extend (jaise 4 mahine ke liye) karti hai, toh domestic sugar mill stocks me aggressive long positions se bachein ya cautious/short bias rakhein. | entry: Duty-free raw sugar import extension notification aane par sugar stocks me exposure kam karein ya short/defensive position banayein. | exit: Import duty extension period samapt hone ya tariff dubara lagu hone par position exit karein. | stop: Sugar stocks ka pre-announcement key resistance/swing high ke upar breakout.
+- [new/yes] Pharma US FDA Facility Clearance Ramp-up Setup: Jab pharma company ko major manufacturing plant ke liye US FDA clearance/EIR mil jaye, toh multi-year commercial ramp-up trajectory ke liye long position plan karein. | entry: US FDA clearance notification aane par stock me long position accumulation karein. | exit: Commercial target achieved (jaise 2027 commercial ramp-up milestone) ya trailing stop/fundamental reversal par. | stop: US FDA event se pehle ke key swing low support break hone par.

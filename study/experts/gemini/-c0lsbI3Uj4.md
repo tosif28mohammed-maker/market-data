@@ -1,0 +1,17 @@
+# Best Intraday Strategy Using VWAP + EMA | Daily Stock Screener Setup | Live Examples
+स्रोत: transcript: CA Akshatha Udupa · https://www.youtube.com/watch?v=-c0lsbI3Uj4 · Gemini ने पढ़ा 2026-12-13 09:51 UTC
+
+## Point-by-point
+- Strategy timeframe: 5-minute candlestick chart on highly liquid large-cap stocks (e.g., Bharti Airtel, Reliance, Infosys, TCS, Maruti, etc.).
+- Indicators used: VWAP (default calculation, bands disabled) and 10-period Exponential Moving Average (10 EMA).
+- Prior-Day Setup: Stock must have exhibited a strong directional move (sharp rally or sharp fall) during the prior session (especially in the last hours) and stagnated/consolidated near the extreme.
+- Short Entry: The next morning, stock begins reversing. Wait for 10 EMA to cross and stay below the VWAP line with a narrow gap between 10 EMA and VWAP (if gap is wide, avoid as mean-reversion risk is high). Enter short on the close of a bearish breakdown candle or upon a minor pullback/retracement to the 10 EMA.
+- Long Entry: Stock that experienced prior-day heavy selling reverses upwards. Wait for 10 EMA to cross and sustain above the VWAP line with a small gap. Enter long on the close of a bullish breakout candle or pullback to 10 EMA.
+- Timing Cut-off Filter: Trade signals must be triggered before 11:00 AM. Any signal forming after 11:00 AM (e.g., at 11:20 AM) must be completely skipped because the market typically turns range-bound midday.
+- Risk Management: Stop-loss is set just beyond the VWAP line (above VWAP for shorts, below VWAP for longs), avoiding excessive SL if the breakout candle is exceptionally wide. Target is fixed at a minimum 1:2 to 1:2.5 Risk-to-Reward ratio.
+- Proprietary 'Trade Level Pro' indicator promotion, crypto practice paper trading platform, and Telegram marketing pitches were ignored.
+
+## Niyam
+- [new/yes] 5-minute Intraday Reversal Short Setup: Short when previous day's rally stalls and next morning 10 EMA crosses below VWAP with a narrow gap; enter on breakdown candle close or 10 EMA pullback before 11:00 AM with SL above VWAP and 1:2 RR target. | entry: Short on close of bearish breakdown candle below 10 EMA and VWAP, or on retracement back to 10 EMA, strictly between 09:15 AM and 11:00 AM | exit: Target 1:2 to 1:2.5 Risk-to-Reward ratio, or mandatory intraday square-off before 03:15 PM | stop: Just above the VWAP line (or above the high of the breakout candle)
+- [new/yes] 5-minute Intraday Reversal Long Setup: Buy when previous day's sharp fall stalls and next morning 10 EMA crosses above VWAP with a narrow gap; enter on breakout candle close or 10 EMA pullback before 11:00 AM with SL below VWAP and 1:2 RR target. | entry: Go long on close of bullish candle above 10 EMA and VWAP, or on pullback to 10 EMA, strictly between 09:15 AM and 11:00 AM | exit: Target 1:2 to 1:2.5 Risk-to-Reward ratio, or mandatory intraday square-off before 03:15 PM | stop: Just below the VWAP line (or below the low of the breakout candle)
+- [new/yes] Intraday Momentum Time Window Filter: Discard any new intraday trend-following or breakout trade entries triggered after 11:00 AM as markets frequently enter low-volatility range-bound phases. | entry: Only permit intraday entries between 09:15 AM and 11:00 AM; block new trade execution from 11:01 AM onwards | exit: Hold existing valid morning positions to trailing stop or profit target | stop: As per base strategy

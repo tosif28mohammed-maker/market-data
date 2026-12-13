@@ -1,0 +1,15 @@
+# Best Stocks Kaise Choose Karein? | Value Chain Investing & Sector Analysis 2025
+स्रोत: transcript: Stock Market Education by Mukul Agrawal · https://www.youtube.com/watch?v=lc9Qn-csutc · Gemini ने पढ़ा 2026-12-13 11:10 UTC
+
+## Point-by-point
+- Government controlled companies (jaise state-run PSU, tobacco with regular tax hikes, fuel-price controlled petroleum marketing companies) se bachein kyunki inke stock prices lambe samay tak move nahi karte aur profit se zyada welfare par focus hota hai.
+- Value Chain Investing Approach apnaein: End-product ya popular brand (jaise Mahindra Thar ya Vande Bharat trains) seedhe kharidne ke bajaye uske peechhe ke components/parts banane wale suppliers (jaise Minda Corp for lighting/switches, Motherson Sumi for dashboards/wiring, KPIT Tech for software/driver assist, Sona BLW for drivetrain/gears, aur small/mid-cap bogie/break/AC cable/infotainment suppliers) ko identify karein aur invest karein kyunki end product ki demand ke sath inki sales multi-fold badhti hai.
+- Portfolio Allocation Rule: Agar total capital ₹1,00,000 hai, toh kisi bhi ek stock me ₹5,000 se kam na lagayein (taaki meaningful impact mile) aur ₹1,50,000 se zyada ek stock me na lagayein (taaki diversification khatam na ho); total 15 se 20 shares ko track karein.
+- Pricing Power & Margin Filter: High profit margins hamesha pricing power ko darshate hain (jaise patented cancer drug wali pharma company), aur pricing power hi multi-bagger potential banati hai; aisi companies se bachein jahan sales badh rahi ho par margins gir rahe hon (pricing power ki kami ke karan).
+- Economic Survey of India (har saal budget se pehle aane wala document) ka upyog karein: Isme sarkar ke agle 5-10 saal ke targets (jaise power 500 GW target, defense investment, clean energy, recycling, data infrastructure) likhe hote hain, jisse aane wale 5 saal ke growth sectors aur unki value chain ke second/third market leaders (jo market leader ke baad aate hain aur jinme zyada expansion space hota hai) ko chuna ja sake.
+
+## Niyam
+- [new/no] Avoid government-controlled companies or highly regulated PSUs where pricing and profits are capped by state policies | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+- [new/no] Value Chain Upstream Investing: Invest in Tier-2/Tier-3 component suppliers and sub-system makers of top-selling final products | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+- [new/yes] Portfolio Concentration Limit: Allocate a minimum of 5% and maximum cap based on capital division rules (e.g., ₹5k min to avoid no impact, max single stock limit to preserve diversification across 15-20 stocks) | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+- [new/no] Economic Survey Mega-Trend Sector Targeting: Screen and pick stocks from sectors outlined with massive government capex targets in the Economic Survey of India | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
