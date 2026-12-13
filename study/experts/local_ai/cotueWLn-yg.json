@@ -1,0 +1,73 @@
+{
+ "video_id": "cotueWLn-yg",
+ "url": "https://www.youtube.com/watch?v=cotueWLn-yg",
+ "title": "Option Chain से Support & Resistance कैसे निकालें? | Nitin Murarka Nifty ke Nishanebaaz",
+ "channel": "Nitin Murarka Nifty ke Nishanebaaz",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-13 09:47",
+ "result": {
+  "title": "Option Chain से Support & Resistance कैसे निकालें? | Nitin Murarka Nifty ke Nishanebaaz",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video में निफ्टी के सपोर्ट और रेजिस्टेंस की जांच के लिए ऑप्शन चेन का उपयोग किया गया है। इसमें ऑपन इंटरेस्ट और सीओआई चेंज का वर्णन किया गया है।"
+  ],
+  "rules": [
+   {
+    "rule": "Nifty 24,000 से बाहर रहने के लिए ऑप्शन चेन का उपयोग करें। यदि निफ्टी 24,000 के आसपास है तो 24,000 का सपोर्ट और 24,500 का रेजिस्टेंस है।",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "intraday",
+    "entry": "N/A",
+    "exit": "N/A",
+    "stop": "N/A",
+    "conditions": "Nifty 24,000 support and 24,500 resistance",
+    "testable": "partly",
+    "data_needed": "option chain data",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "intraday",
+    "group": "Nifty support and resistance",
+    "verified": ""
+   },
+   {
+    "rule": "ऑपन इंटरेस्ट और सीओआई चेंज का विश्लेषण करें। यदि कॉल और पुट दोनों का बैलेंस इक्विब्रियम है तो रेंज बाउंड रहने की संभावना है।",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "intraday",
+    "entry": "N/A",
+    "exit": "N/A",
+    "stop": "N/A",
+    "conditions": "balance between call and put options",
+    "testable": "partly",
+    "data_needed": "option chain data",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "intraday",
+    "group": "Nifty range bound",
+    "verified": ""
+   },
+   {
+    "rule": "पुट में 60% और कॉल में 39% का बैलेंस होने पर इंट्राडे में इमंबैलेंस होता है। यदि पुट में बैलेंस बढ़ता है तो रेजिस्टेंस रहने की संभावना है।",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "intraday",
+    "entry": "N/A",
+    "exit": "N/A",
+    "stop": "N/A",
+    "conditions": "imbalance in put and call options",
+    "testable": "partly",
+    "data_needed": "option chain data",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "intraday",
+    "group": "Nifty imbalance",
+    "verified": ""
+   }
+  ]
+ }
+}
