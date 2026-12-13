@@ -1,0 +1,32 @@
+{
+ "video_id": "g9_9-tzpMXk",
+ "url": "https://www.youtube.com/watch?v=g9_9-tzpMXk",
+ "title": "Nifty Intraday Expiry Option Selling Strategy with Rule Based Adjustments",
+ "channel": "Option Seekho Academy",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-13 11:25",
+ "result": {
+  "title": "Nifty Intraday Expiry Option Selling Strategy with Rule Based Adjustments",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [],
+  "rules": [
+   {
+    "rule": "Sell 1 lot of Call Option and 1 lot of Put Option at the money on Nifty Weekly expiry day, 10:00 AM. If either Stop Loss is hit, sell 1 lot of the opposite option at the money. If Call Option Stop Loss is hit, sell 1 lot of Call Option 100 points out of the money. If Put Option Stop Loss is hit, sell 1 lot of Put Option 100 points out of the money. Repeat the process until 2:00 PM. Close the position at a comfortable profit if available.",
+    "type": "intraday",
+    "market": "Nifty",
+    "timeframe": "weekly",
+    "entry": "Sell 1 lot of Call Option and 1 lot of Put Option at the money",
+    "exit": "Close position at a comfortable profit or 2:00 PM",
+    "stop": "30% Stop Loss on both legs",
+    "conditions": "Nifty Weekly expiry, 10:00 AM",
+    "testable": "partly",
+    "data_needed": "Nifty Weekly expiry data",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high"
+   }
+  ]
+ }
+}
