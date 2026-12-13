@@ -1,0 +1,68 @@
+{
+ "video_id": "KzEJsqbAmB0",
+ "url": "https://www.youtube.com/watch?v=KzEJsqbAmB0",
+ "title": "Mark Minervini Made Millions VCP Profitable Trading Strategy Tutorial David Ryan -  Risk Management",
+ "channel": "Stocks & Stories 2",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-13 06:03",
+ "result": {
+  "title": "Mark Minervini Made Millions VCP Profitable Trading Strategy Tutorial David Ryan - Risk Management",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Mark Minervini's VCP strategy relies on specific entry points and risk management.",
+   "The strategy involves using technical indicators like moving averages and volume to identify entry points."
+  ],
+  "rules": [
+   {
+    "rule": "Price above 150-day and 200-day moving averages (150 MA and 200 MA) for at least one month (1 month)",
+    "type": "positional",
+    "market": "any stock",
+    "timeframe": "long-term",
+    "entry": "price above 150 MA and 200 MA",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "target": "number nahi diya",
+    "conditions": "150 MA and 200 MA trending upward",
+    "testable": "yes",
+    "data_needed": "daily OHLC, moving averages",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high"
+   },
+   {
+    "rule": "50-day moving average (50 MA) above 150-day and 200-day moving averages (150 MA and 200 MA) (150 MA and 200 MA)",
+    "type": "positional",
+    "market": "any stock",
+    "timeframe": "short-term",
+    "entry": "50 MA above 150 MA and 200 MA",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "target": "number nahi diya",
+    "conditions": "50 MA above 150 MA and 200 MA",
+    "testable": "yes",
+    "data_needed": "daily OHLC, moving averages",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high"
+   },
+   {
+    "rule": "Price 30% above 52-week low (52-week low)",
+    "type": "positional",
+    "market": "any stock",
+    "timeframe": "long-term",
+    "entry": "price 30% above 52-week low",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "target": "number nahi diya",
+    "conditions": "price 30% above 52-week low",
+    "testable": "yes",
+    "data_needed": "52-week low",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high"
+   }
+  ]
+ }
+}
