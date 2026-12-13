@@ -21,3 +21,8 @@ Sources: angelone.in (KSH-Virginia Transformer 3 Dec 2026); arthneeti.com Reg 30
 - जाँच अगला (i311): US AI-capex डर वाले दिन (Nvidia/CAT/semis ≥5% गिरावट) के बाद इन Indian exporters का 5/20 दिन excess; पहले u1000 data 26 Nov से आगे भरना ज़रूरी.
 - Input: copper LME ~$12.4k (Dec शुरुआत); Standard Chartered 2027 अनुमान $13,210/t (21 Oct, oilprice) — copper महँगा = wire maker का revenue बढ़ता (pass-through), margin पर असर UNVERIFIED.
 Sources: gvwire.com 10 Dec 2026 (Reuters); oilprice.com 21 Oct 2026; businesstoday.in 4 Dec 2026
+
+## D. 13 Dec 2026 — r263 test (i311) नतीजा
+- US semis ≤−4% & CAT ≤−2.5% (63 बार, 2003-26): Indian basket अगले दिन बाज़ार से −0.30% (2021-26 −0.69), फिर 5/20 दिन कुछ नहीं (chance). असर पहले दिन में ही दाम में.
+- कड़ी की ताक़त (sensitivity): नए/AI-theme नाम ज़्यादा हिलते — KSHINTL −3.2, ATLANTAELE −3.1, NETWEB −2.2, CGPOWER −1.0 (reaction दिन); पुराने/domestic-order वाले कम — HBLENGINE +0.6, KPIL +0.3, KEI +0.1. मतलब: US AI-capex से जुड़ाव बाज़ार 'theme' से तय करता है, revenue हिस्से से नहीं (revenue % अब भी UNVERIFIED).
+- नया सवाल (i314): नई listing वाले theme शेयर US झटके पर ज़्यादा क्यों हिलते — सब sectors पर जाँच.

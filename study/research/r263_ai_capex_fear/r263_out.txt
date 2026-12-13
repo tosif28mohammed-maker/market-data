@@ -1,0 +1,143 @@
+basket 26 ['KSHINTL', 'TARIL', 'VOLTAMP', 'APARINDS', 'KIRLOSENG', 'POLYCAB', 'KEI', 'CGPOWER', 'SIEMENS', 'ABB', 'BHEL', 'HBLENGINE', 'TDPOWERSYS', 'CUMMINSIND', 'GENUSPOWER', 'TRITURBINE', 'RRKABEL', 'FINCABLES', 'SCHNEIDER', 'TECHNOE', 'KPIL', 'QPOWER', 'ATLANTAELE', 'ANANTRAJ', 'NETWEB', 'BLUESTARCO']
+
+==== E1 semis<=-4%: n=107
+  react: mean -0.13 median -0.05 up% 47  chance +0.02 p 0.019
+  d5: mean -0.04 median -0.08 up% 47  chance +0.11 p 0.324
+  d20: mean +0.42 median +0.78 up% 56  chance +0.42 p 0.997
+  eras:
+        react          d5         d20      
+         mean count  mean count  mean count
+era                                        
+2003-12 -0.19    42 -0.18    42 -0.20    42
+2013-20  0.15    24 -0.20    24 -0.56    24
+2021-26 -0.24    41  0.19    41  1.62    41
+  scenario India market on r1:
+           react          d5         d20      
+            mean count  mean count  mean count
+mscn                                          
+India down -0.34    50 -0.09    50  0.15    50
+flat       -0.01    38  0.10    38  1.15    38
+India up    0.17    19 -0.21    19 -0.33    19
+  Nifty>200DMA:
+      react          d5         d20      
+       mean count  mean count  mean count
+n200                                     
+False -0.24    56 -0.29    56 -0.15    56
+True  -0.02    51  0.24    51  1.04    51
+  basket hot (pre60 excess > median):
+      react          d5         d20      
+       mean count  mean count  mean count
+hot                                      
+False -0.20    54  0.05    54  0.04    54
+True  -0.07    53 -0.13    53  0.81    53
+  reaction <= -1% (basket fell hard vs mkt):
+            d5         d20      
+          mean count  mean count
+bigreact                        
+False    -0.06    92  0.23    92
+True      0.09    15  1.56    15
+  trade buy-basket after hard reaction: raw20 mean +5.09 net, win 60%, n 15
+
+==== E2 semis<=-4% & CAT<=-2.5%: n=63
+  react: mean -0.30 median -0.14 up% 40  chance +0.02 p 0.000
+  d5: mean -0.01 median +0.09 up% 52  chance +0.11 p 0.572
+  d20: mean +0.28 median +0.88 up% 54  chance +0.43 p 0.735
+  eras:
+        react          d5         d20      
+         mean count  mean count  mean count
+era                                        
+2003-12 -0.20    29 -0.09    29 -0.33    29
+2013-20  0.07    14 -0.02    14 -0.35    14
+2021-26 -0.69    20  0.13    20  1.59    20
+  scenario India market on r1:
+           react          d5         d20      
+            mean count  mean count  mean count
+mscn                                          
+India down -0.55    33 -0.16    33 -0.94    33
+flat       -0.03    21  0.42    21  2.19    21
+India up    0.01     9 -0.43     9  0.28     9
+  Nifty>200DMA:
+      react          d5         d20      
+       mean count  mean count  mean count
+n200                                     
+False -0.49    42 -0.29    42 -0.14    42
+True   0.10    21  0.56    21  1.11    21
+  basket hot (pre60 excess > median):
+      react          d5         d20      
+       mean count  mean count  mean count
+hot                                      
+False -0.38    32 -0.10    32 -0.62    32
+True  -0.21    31  0.09    31  1.20    31
+  reaction <= -1% (basket fell hard vs mkt):
+            d5         d20      
+          mean count  mean count
+bigreact                        
+False     0.07    48 -0.04    48
+True     -0.25    15  1.28    15
+  trade buy-basket after hard reaction: raw20 mean +6.01 net, win 53%, n 15
+
+==== E3 semis<=-3%: n=174
+  react: mean +0.03 median +0.08 up% 55  chance +0.02 p 0.879
+  d5: mean +0.11 median -0.04 up% 49  chance +0.11 p 0.967
+  d20: mean +0.69 median +0.66 up% 57  chance +0.44 p 0.353
+  eras:
+        react          d5         d20      
+         mean count  mean count  mean count
+era                                        
+2003-12  0.03    74  0.17    74  0.25    74
+2013-20  0.04    36 -0.06    36 -0.11    36
+2021-26  0.02    64  0.14    64  1.65    64
+  scenario India market on r1:
+           react          d5         d20      
+            mean count  mean count  mean count
+mscn                                          
+India down -0.05    68  0.15    68  0.32    68
+flat        0.04    70  0.19    70  1.23    70
+India up    0.17    36 -0.11    36  0.34    36
+  Nifty>200DMA:
+      react          d5         d20      
+       mean count  mean count  mean count
+n200                                     
+False -0.14    73 -0.20    73 -0.10    73
+True   0.15   101  0.34   101  1.26   101
+  basket hot (pre60 excess > median):
+      react          d5         d20      
+       mean count  mean count  mean count
+hot                                      
+False  0.01    87  0.04    87  0.17    87
+True   0.04    87  0.19    87  1.21    87
+  reaction <= -1% (basket fell hard vs mkt):
+            d5         d20      
+          mean count  mean count
+bigreact                        
+False     0.16   160  0.75   160
+True     -0.46    14  0.01    14
+  trade buy-basket after hard reaction: raw20 mean +4.24 net, win 57%, n 14
+
+E3 recent (2025-26):
+/home/claude/market-data/study/research/r263_ai_capex_fear/r263.py:91: UserWarning: obj.round has no effect with datetime, timedelta, or period dtypes. Use obj.dt.round(...) instead.
+  D=out[2][1]; print('\nE3 recent (2025-26):'); print(D[D.r1>='2025-01-01'][['us','r1','react','d5','d20','mkt_r1','pre60']].round(2).to_string())
+            us         r1  react    d5    d20  mkt_r1  pre60
+151 2025-01-27 2025-01-28  -3.54 -0.95   1.00   -1.15  -6.35
+152 2025-02-21 2025-02-24   0.63 -2.16  -0.26   -1.09 -11.70
+153 2025-03-10 2025-03-11  -0.20  3.86  -0.41   -0.55 -15.08
+154 2025-03-28 2025-04-01  -1.59 -2.67   0.01    0.53 -12.15
+155 2025-04-16 2025-04-17  -0.53 -0.34   5.94    0.72 -10.93
+156 2025-07-31 2025-08-01   0.36  0.04   0.97   -1.43   8.73
+157 2025-10-10 2025-10-13   0.34 -0.40   0.67   -0.49   5.07
+158 2025-11-04 2025-11-06  -0.65 -1.38  -2.97   -1.54   5.95
+159 2025-11-20 2025-11-21  -0.40 -0.85   0.42   -1.29   4.32
+160 2025-12-12 2025-12-15   0.42  1.05  -2.98    0.38   1.48
+161 2026-01-30 2026-02-02   1.78  1.88  11.82   -1.20  -2.93
+162 2026-02-26 2026-02-27   1.74  0.66   0.38   -0.92  12.26
+163 2026-03-12 2026-03-13  -0.83  1.33   3.67   -2.91  13.31
+164 2026-03-26 2026-03-27   0.35 -1.42   8.27   -2.38  14.62
+165 2026-04-28 2026-04-29   0.01 -0.66   3.75    0.09  27.30
+166 2026-05-12 2026-05-13  -0.11  0.87   1.78    0.59  18.69
+167 2026-06-05 2026-06-08  -1.44 -0.02  -4.21   -1.76  12.95
+168 2026-06-23 2026-06-24  -1.73 -3.45  -6.94    0.21  14.05
+169 2026-07-13 2026-07-14  -0.21 -0.66   1.00   -0.90   4.71
+170 2026-07-28 2026-07-29  -1.14  2.70   3.97    1.02  -4.42
+171 2026-08-18 2026-08-19  -1.03 -1.07  -0.45   -0.41  -0.31
+172 2026-09-14 2026-09-15  -1.85  0.64   3.16   -2.67  -3.09
+173 2026-10-06 2026-10-07  -0.33 -0.63  -7.84   -0.00   4.91

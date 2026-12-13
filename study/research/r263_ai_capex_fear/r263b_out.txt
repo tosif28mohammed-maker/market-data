@@ -1,0 +1,43 @@
+E1 hard-reaction n15 d20 +1.56 vs baseline +0.25; sims p 0.20
+E2 hard-reaction n15 d20 +1.28 vs baseline +0.25; sims p 0.33
+
+E1 stock-level n2060: react -0.15 (down 57%), d5 -0.01, d20 +0.50
+   react chance +0.02 p 0.004
+   d20 chance +0.36 p 0.696
+   by stock react (top/bottom):
+            mean  count
+s                      
+NETWEB     -1.55     23
+KSHINTL    -1.53     11
+TECHNOE    -0.61     94
+CGPOWER    -0.58    107
+FINCABLES  -0.54    107
+GENUSPOWER -0.50     95
+            mean  count
+s                      
+BLUESTARCO  0.27    107
+KPIL        0.28    107
+KEI         0.28     95
+HBLENGINE   0.31     94
+
+E2 stock-level n1247: react -0.36 (down 58%), d5 -0.01, d20 +0.34
+   react chance +0.02 p 0.000
+   d20 chance +0.35 p 0.978
+   by stock react (top/bottom):
+            mean  count
+s                      
+KSHINTL    -3.22      9
+ATLANTAELE -3.07     10
+NETWEB     -2.16     14
+CGPOWER    -0.98     63
+SCHNEIDER  -0.91     35
+QPOWER     -0.83     11
+            mean  count
+s                      
+BLUESTARCO  0.05     63
+KEI         0.10     61
+KPIL        0.29     63
+HBLENGINE   0.57     61
+
+WEEKLY semis week<=-8% n30: next week excess -0.20 (all weeks +0.12), next 4wk -0.09 (all +0.47)
+   p next week 0.266
