@@ -1,0 +1,77 @@
+{
+ "video_id": "yID89h8sAzQ",
+ "url": "https://www.youtube.com/watch?v=yID89h8sAzQ",
+ "title": "Intraday Option Trading Strategies | Call & Put Options Trading for beginners | No Loss strategy",
+ "channel": "A&A Trading Blog",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-13 07:33",
+ "result": {
+  "title": "Intraday Option Trading Strategies | Call & Put Options Trading for beginners | No Loss strategy",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [],
+  "rules": [
+   {
+    "rule": "Exactly at 9:25 AM, select the first two stocks from the top gainer list, use 10-minute time frame, and check for bullish candle patterns (all green, second most bullish, or normal bullish candles).",
+    "type": "positional",
+    "market": "any stock",
+    "timeframe": "10 minutes",
+    "entry": "9:25 AM, first two stocks from top gainer list, all green, second most bullish, or normal bullish candles",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "bullish candle patterns",
+    "testable": "yes",
+    "data_needed": "10-minute OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high"
+   },
+   {
+    "rule": "Buy 500 strike price call option instead of at-the-money call option.",
+    "type": "positional",
+    "market": "call option",
+    "timeframe": "10 minutes",
+    "entry": "high of the first candle",
+    "exit": "number nahi diya",
+    "stop": "low of the first candle (up to 60% of the candle's high for big candles)",
+    "conditions": "500 strike price call option",
+    "testable": "yes",
+    "data_needed": "10-minute OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high"
+   },
+   {
+    "rule": "Enter the trade at the low of the first candle and set the stop loss at the low of the first candle (up to 60% of the candle's high for big candles).",
+    "type": "positional",
+    "market": "call option",
+    "timeframe": "10 minutes",
+    "entry": "low of the first candle",
+    "exit": "number nahi diya",
+    "stop": "low of the first candle (up to 60% of the candle's high for big candles)",
+    "conditions": "500 strike price call option",
+    "testable": "yes",
+    "data_needed": "10-minute OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high"
+   },
+   {
+    "rule": "Calculate risk and profit based on the difference between the entry price and the stop loss price, multiplied by the lot size.",
+    "type": "positional",
+    "market": "call option",
+    "timeframe": "10 minutes",
+    "entry": "3.28",
+    "exit": "number nahi diya",
+    "stop": "2.07",
+    "conditions": "500 strike price call option, lot size 3200",
+    "testable": "yes",
+    "data_needed": "10-minute OHLC, lot size",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high"
+   }
+  ]
+ }
+}
