@@ -1,0 +1,38 @@
+{
+ "video_id": "nVkCR9W-VOI",
+ "url": "https://www.youtube.com/watch?v=nVkCR9W-VOI",
+ "title": "Jesse Livermore’s 100-Year-Old Strategy for Finding Breakouts Using Backtests",
+ "channel": "Jesse Livermore Trading Insights",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-13 10:41",
+ "result": {
+  "title": "Jesse Livermore’s 100-Year-Old Strategy for Finding Breakouts Using Backtests",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Volume and breakout on high volume are key indicators. Livermore emphasized the importance of a breakout with significant volume.",
+   "A failed breakout is a clear signal to exit. Livermore's method involves recognizing when a breakout is false and exiting immediately."
+  ],
+  "rules": [
+   {
+    "rule": "Stock breaks out of well-defined base on high volume, entry at breakout point, stop just below entry, target not mentioned, volume > 2x average, market trend in favor, breakout on 5-10 times daily average volume, hold gains and continue to press higher, if returns to old range, it's a failed breakout, exit immediately",
+    "type": "positional",
+    "market": "any stock",
+    "timeframe": "intraday",
+    "entry": "breakout point",
+    "exit": "number nahi diya",
+    "stop": "just below entry",
+    "target": "number nahi diya",
+    "conditions": "volume > 2x average, market trend in favor",
+    "testable": "yes",
+    "data_needed": "daily OHLC, volume data",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high"
+   }
+  ],
+  "type": "positional",
+  "testable": "yes"
+ }
+}
