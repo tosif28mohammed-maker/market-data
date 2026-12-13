@@ -1,0 +1,44 @@
+{
+ "video_id": "y5giX413R4Q",
+ "url": "https://www.youtube.com/watch?v=y5giX413R4Q",
+ "title": "The 1% Trading Strategy (Backtested Over 9 Years) | Trading For Beginners | Trading Strategies",
+ "channel": "Neeraj joshi",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-13 11:45",
+ "result": {
+  "strategy": "Risk-rewound strategy with 1:4 risk-reward ratio and partial exits",
+  "example": {
+   "initial_lot_size": 100,
+   "first_entry_lot_size": 50,
+   "second_entry_lot_size": 25,
+   "third_entry_lot_size": 25,
+   "target_profit_percentage": 1.4,
+   "stop_loss_percentage": 1.01,
+   "entry_price_1": 71640,
+   "entry_price_2": 72940,
+   "exit_price_1": 71000,
+   "exit_price_2": 65000,
+   "profit_per_lot": 6000,
+   "profit_percentage": 9,
+   "leverage": 10
+  },
+  "results": {
+   "annual_result": "200%",
+   "90_day_result": "35%",
+   "drawdown": {
+    "long_term": "19%",
+    "short_term": "47%"
+   },
+   "example_trade": {
+    "initial_price": 73000,
+    "average_price_1": 71000,
+    "exit_price_1": 66000,
+    "average_price_2": 65000,
+    "profit_per_lot": 6000,
+    "profit_percentage": 9
+   }
+  },
+  "explanation": "The strategy involves splitting the initial lot size into smaller portions and exiting partially to manage risk. The risk-reward ratio is maintained at 1:4, and partial exits are made when the target profit is reached. This approach helps in managing drawdowns and maintaining profitability over the long term."
+ }
+}
