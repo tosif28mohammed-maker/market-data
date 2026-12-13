@@ -1,0 +1,34 @@
+{
+ "video_id": "SBE8ACQj08Y",
+ "url": "https://www.youtube.com/watch?v=SBE8ACQj08Y",
+ "title": "VWAP Trading Strategy in Hindi | Bank Nifty Intraday Strategy 2026 | Professional Trading System",
+ "channel": "Ecom Udaan",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-13 08:53",
+ "result": {
+  "title": "VWAP Trading Strategy in Hindi | Bank Nifty Intraday Strategy 2026 | Professional Trading System",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "15-minute timeframe rule: Price above VWAP line, confirmation candle, entry 510 points below, exit 50% at upper band 1, 50% at upper band 2, minimum 12 risk-reward ratio",
+   "5-minute timeframe rule: 50% profit if 50% profit booked, trailing stop loss, 1% maximum risk per trade, 30-minute break after 10 consecutive losses"
+  ],
+  "rules": [
+   {
+    "rule": "Price above 15-minute VWAP line, confirmation candle, entry 510 points below, exit 50% at upper band 1, 50% at upper band 2, minimum 12 risk-reward ratio",
+    "timeframe": "15-minute",
+    "entry": "510 points below VWAP line",
+    "exit": "50% at upper band 1, 50% at upper band 2",
+    "risk_reward": "Minimum 12 risk-reward ratio"
+   },
+   {
+    "rule": "50% profit if 50% profit booked, trailing stop loss, 1% maximum risk per trade, 30-minute break after 10 consecutive losses",
+    "timeframe": "Daily",
+    "entry": "N/A",
+    "exit": "50% at upper band 1, 50% at upper band 2",
+    "risk_reward": "1% maximum risk per trade, 3% maximum daily loss"
+   }
+  ]
+ }
+}
