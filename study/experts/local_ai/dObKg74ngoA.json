@@ -1,0 +1,35 @@
+{
+ "video_id": "dObKg74ngoA",
+ "url": "https://www.youtube.com/watch?v=dObKg74ngoA",
+ "title": "Qullamaggie breakout setup explained with examples",
+ "channel": "Qullamaggie Playlists",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-13 07:29",
+ "result": {
+  "title": "Qullamaggie breakout setup explained with examples",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [],
+  "rules": [
+   {
+    "rule": "10-दिन का मूविंग एवरेज पर सर्फिंग करता है, फिर ब्रेकआउट होता है। ट्रेडिंग दिन की पहली 1-मिनट, 5-मिनट, या 60-मिनट की कैंडल का उच्च स्तर पर एंट्री करें। ट्रेलिंग स्टॉप-लॉस को 10-दिन के मूविंग एवरेज के नीचे पहली क्लोजिंग पर ब्रेक-इवन पर लाएं। जब ब्रेकआउट होता है, तो ट्रेडिंग दिन की पहली 1-मिनट, 5-मिनट, या 60-मिनट की कैंडल का ब्रेकआउट पर एंट्री करें। बाजार निचले स्तर पर आने के बाद ब्रेकआउट होता है।",
+    "type": "positional",
+    "market": "any stock",
+    "timeframe": "intraday",
+    "entry": "10-दिन का मूविंग एवरेज पर उच्च स्तर पर",
+    "exit": "ब्रेकआउट पर",
+    "stop": "10-दिन के मूविंग एवरेज के नीचे पहली क्लोजिंग पर ब्रेक-इवन पर",
+    "conditions": "10-दिन और 20-दिन का मूविंग एवरेज बढ़ रहा है",
+    "testable": "yes",
+    "data_needed": "10-दिन, 20-दिन का मूविंग एवरेज, 1-मिनट, 5-मिनट, 60-मिनट की कैंडल",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high",
+    "kind": "positional",
+    "group": "breakout",
+    "verified": ""
+   }
+  ]
+ }
+}
