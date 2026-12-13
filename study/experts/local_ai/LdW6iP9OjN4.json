@@ -1,0 +1,35 @@
+{
+ "video_id": "LdW6iP9OjN4",
+ "url": "https://www.youtube.com/watch?v=LdW6iP9OjN4",
+ "title": "Overnight Trading in Bitcoin - Quantpedia Explains (Trading Strategies)",
+ "channel": "Quantpedia",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-13 01:22",
+ "result": {
+  "title": "Overnight Trading in Bitcoin - Quantpedia Explains (Trading Strategies)",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "(udaharan) Data from 2014 or 2015 onwards is used for analysis due to higher liquidity and more trades.",
+   "(udaharan) Bitcoin price appreciation from 2014 to 2022 was significant, with multiple bear markets in between."
+  ],
+  "rules": [
+   {
+    "rule": "Hold Bitcoin during the two-hour nightly session from 10 PM to 11 PM UTC, entry at the start of the session, exit at the end, no stop-loss mentioned, target 43% annual performance, no drawdown mentioned",
+    "type": "positional",
+    "market": "Bitcoin",
+    "timeframe": "daily",
+    "entry": "10 PM UTC",
+    "exit": "11 PM UTC",
+    "stop": "number nahi diya",
+    "conditions": "nightly session",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high"
+   }
+  ]
+ }
+}
