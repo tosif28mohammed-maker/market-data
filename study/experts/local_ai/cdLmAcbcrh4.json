@@ -1,0 +1,35 @@
+{
+ "video_id": "cdLmAcbcrh4",
+ "url": "https://www.youtube.com/watch?v=cdLmAcbcrh4",
+ "title": "5 years Backtest of Intraday VWAP combined premium option selling strategy",
+ "channel": "Finance With Sai",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-13 10:44",
+ "result": {
+  "title": "5 years Backtest of Intraday VWAP combined premium option selling strategy",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [],
+  "rules": [
+   {
+    "rule": "Combined premium is less than VWAP and less than previous day low of combined premium, then enter the trade. Exit the trade when combined premium closes above VWAP. If nothing happens, exit the trade at 325. Re-enter the trade each morning and close by end of the day.",
+    "type": "intraday",
+    "market": "Nifty",
+    "timeframe": "5 minutes",
+    "entry": "Combined premium < VWAP and < previous day low of combined premium",
+    "exit": "Combined premium > VWAP",
+    "stop": "325",
+    "conditions": "Combined premium, VWAP",
+    "testable": "yes",
+    "data_needed": "5-minute OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high",
+    "kind": "positional",
+    "group": "options",
+    "verified": ""
+   }
+  ]
+ }
+}
