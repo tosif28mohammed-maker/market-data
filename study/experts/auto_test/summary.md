@@ -1,20 +1,20 @@
-# Auto test — saar (2026-12-13 06:13 UTC)
+# Auto test — saar (2026-12-13 18:51 UTC)
 
-test_queue me waiting: 1978 | AI ne chhaante (specs): 2688 | is run me naye: 86 (test 5)
+test_queue me waiting: 2294 | AI ne chhaante (specs): 2995 | is run me naye: 307 (test 23)
 
 | nateeja | ginti |
 |---|---|
-| TEST NAHI HO SAKTA | 1040 |
-| FAIL | 481 |
-| DATA: macro_cross | 437 |
-| DATA: intraday | 333 |
-| DATA: options | 289 |
-| KAM DATA | 34 |
+| TEST NAHI HO SAKTA | 1174 |
+| FAIL | 511 |
+| DATA: macro_cross | 491 |
+| DATA: intraday | 348 |
+| DATA: options | 296 |
+| DATA: fundamentals | 72 |
+| KAM DATA | 39 |
 | WEAK | 33 |
-| PASS | 14 |
-| DATA: fundamentals | 14 |
+| PASS | 15 |
 | ERROR | 8 |
-| DATA: daily_price | 5 |
+| DATA: daily_price | 8 |
 
 PASS = sirf umeedwar: Claude jaanch -> forward/paper. WEAK = kuch ishara, pakka nahi. dohraav = pehle jaancha hua niyam dobara aaya.
 
@@ -32,6 +32,7 @@ PASS = sirf umeedwar: Claude jaanch -> forward/paper. WEAK = kuch ishara, pakka 
 | AI-7C920F | STOCKS long | `(close > sma(close, 200)) & (rsi(2) < 5)` | 10 | 545 | 0.254 | 63.119 | 0.451 | 4.108 | 1.0 | PASS |
 | AI-45889F | STOCKS long | `(close < ll(5))` | 10 | 605 | 0.284 | 60.0 | 0.252 | 4.06 | 1.0 | WEAK |
 | AI-6AD283 | STOCKS long | `((close > sma(close, 200)) & (rsi(2) < 10))` | 10 | 556 | 0.193 | 63.669 | 0.307 | 3.771 | 1.0 | PASS |
+| AI-9C84D2 | STOCKS long | `(close > sma(close, 200)) & (rsi(5) < 30) & (rsi(5) < prev(rsi(5), 1))` | 10 | 543 | 0.415 | 65.378 | 0.46 | 3.742 | 1.0 | PASS |
 | AI-695C4B | STOCKS long | `(rsi(5) < 30)` | 10 | 606 | 0.255 | 62.541 | 0.169 | 3.551 | 1.0 | WEAK |
 | AI-1BEB63 | STOCKS long | `(prev(close, 3) < prev(close, 4)) & (rsi(2) < 20)` | 10 | 604 | 1.168 | 60.762 | 0.284 | 3.478 | 0.625 | WEAK |
 | AI-6FDEA5 | FUND long | `(roe >= 20) & (roe <= 21) & (np_g > 30)` | 12 | 29 | 1.659 | 75.862 | 1.07 | 3.473 | 0.375 | WEAK |
@@ -61,4 +62,3 @@ PASS = sirf umeedwar: Claude jaanch -> forward/paper. WEAK = kuch ishara, pakka 
 | AI-CC4A9E | STOCKS long | `(close > sma(close, 200)) & (rsi(5) < 30) & (rsi(5) < prev(rsi(5), 1))` | 60 | 95 | 1.165 | 70.526 | 0.662 | 1.826 | 0.455 | WEAK |
 | AI-F8F5DA | FUND long | `(opm>60)` | 12 | 41 | 2.589 | 58.537 | 0.806 | 1.82 | 0.75 | WEAK |
 | AI-E86DBE | STOCKS long | `( (close >= 0.9 * hh(252)) & (nifty > ema(nifty, 100)) )` | 30 | 115 | 3.63 | 71.304 | 0.826 | 1.811 | 0.5 | WEAK |
-| AI-AE84E7 | FUND avoid | `(inv_g > (2 * rev_g))` | 12 | 29 | 0.293 | 72.414 | 0.293 | 1.793 | 1.0 | WEAK |

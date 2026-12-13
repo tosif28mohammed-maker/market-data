@@ -606,3 +606,17 @@
 {"rule_id": "AI-7DAE26", "spec": null, "partial": "sector information not available", "model": "openai/gpt-oss-20b"}
 {"rule_id": "AI-F9A528", "spec": null, "partial": "data center project info not available", "model": "openai/gpt-oss-20b"}
 {"rule_id": "AI-6BB8FE", "spec": null, "partial": "smart city data not available", "model": "openai/gpt-oss-20b"}
+{"rule_id": "AI-B98976", "spec": {"entry": "(rev_cagr >= 14)", "side": "long", "hold_months": 12}, "partial": "order book >= 220 billion not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-47F282", "spec": null, "partial": "order book condition not testable with available data", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-503897", "spec": null, "partial": "order book condition not testable with available data", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-72A05B", "spec": {"entry": "(rev_cagr >= 35)", "side": "long", "hold_months": 12}, "partial": "order book > 270 billion not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-B9F21C", "spec": {"entry": "(pb <= 1.2)", "side": "long", "hold_months": 12}, "partial": "relative discount vs private banks and gross slippage <=0.65% not testable", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-5605F4", "spec": {"entry": "(roe >= 17)", "side": "long", "hold_months": 12}, "partial": "loan book CAGR and gross slippage not testable", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-C66A26", "spec": {"entry": "(opm >= 14.4)", "side": "long", "hold_months": 12}, "partial": "future margin target (17%) and AI efficiency not testable", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-62DC2B", "spec": {"entry": "(de < 0.5)", "side": "long", "hold_months": 12}, "partial": "definition of \"low\" debt‑to‑equity and market consolidation context not testable", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-8A68AE", "spec": null, "partial": "major capital infusion condition not testable with available data", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-C8B8C9", "spec": null, "partial": "LPG distribution volume growth target not testable with available data", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-793792", "spec": null, "partial": "promoter holding data and business model assessment are not available in the provided variables", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-6AED17", "spec": {"entry": "((rev_g >= -5) & (rev_g <= 5) & (de > 0.5)) | (((rev_g < -5) | (rev_g > 5)) & (de < 0.5))", "side": "long", "hold_months": 12}, "partial": "sector classification (e.g., transmission) and explicit definition of \"stable\" vs \"lumpy/cyclical\" are not present; revenue growth is used as a proxy for stability", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-6D1CEF", "spec": {"entry": "(mcap_rank <= 100) & (pe < 20) & (peg < 1.5)", "side": "long", "hold_months": 12}, "partial": "sector (IT) is not part of the variable list; valuation thresholds are approximated", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-D7E47A", "spec": {"entry": "(mcap_rank > 500) & ~((np_cagr > 20) & (rev_cagr > 20))", "side": "avoid", "hold_months": 12}, "partial": "sector (IT) and precise small‑cap definition are missing; growth consistency is approximated with 3‑year CAGR thresholds", "model": "openai/gpt-oss-120b"}
