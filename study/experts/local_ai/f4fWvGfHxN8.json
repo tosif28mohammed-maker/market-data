@@ -1,0 +1,38 @@
+{
+ "video_id": "f4fWvGfHxN8",
+ "url": "https://www.youtube.com/watch?v=f4fWvGfHxN8",
+ "title": "The 50 EMA Strategy That Changed My Trading Forever",
+ "channel": "sixlots ",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-13 08:13",
+ "result": {
+  "title": "The 50 EMA Strategy That Changed My Trading Forever",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "(udaharan) Gold/silver ratio 90 ke upar gaya to silver sasta maana",
+   "(udaharan) Copper ka bhaav 3 mahine me 15% chadha"
+  ],
+  "rules": [
+   {
+    "rule": "Price below 50 EMA and returns to kiss it, that's a short setup. Price above 50 EMA and returns to kiss it, that's a long setup.",
+    "type": "positional",
+    "market": "any",
+    "timeframe": "any",
+    "entry": "price returns to kiss 50 EMA",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "50 EMA",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "high",
+    "kind": "positional",
+    "group": "50 EMA",
+    "verified": ""
+   }
+  ]
+ }
+}
