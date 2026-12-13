@@ -1,0 +1,56 @@
+{
+ "video_id": "nVg_J9_hl7Q",
+ "url": "https://www.youtube.com/watch?v=nVg_J9_hl7Q",
+ "title": "WTF! This Swing Trading STRATEGY Feels Like CHEATING",
+ "channel": "The Finance Note",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-13 11:41",
+ "result": {
+  "title": "WTF! This Swing Trading STRATEGY Feels Like CHEATING",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Gold/silver ratio 90 ke upar gaya to silver sasta maana",
+   "Copper ka bhaav 3 mahine me 15% chadha"
+  ],
+  "rules": [
+   {
+    "rule": "If sector is trending, trade stocks in that sector, entry when stock is around 20 DMA, stop 2-3% below, target 5-6% above, monthly move 15-20%, weekly move 8-10%, daily move 1-2%.",
+    "type": "positional",
+    "market": "any share/index",
+    "timeframe": "monthly, weekly, daily",
+    "entry": "around 20 DMA",
+    "exit": "number nahi diya",
+    "stop": "2-3% below",
+    "target": "5-6% above",
+    "conditions": "sector trending, 15-20% monthly move, 8-10% weekly move, 1-2% daily move",
+    "notes": "Trade only in sectors with market cap above 1000-1500 crore, avoid sectors with market cap below 2000 crore."
+   },
+   {
+    "rule": "If stock has moved 8-10% in a day, avoid trading that stock.",
+    "type": "risk management",
+    "market": "any share/index",
+    "timeframe": "daily",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "target": "number nahi diya",
+    "conditions": "8-10% daily move",
+    "notes": "This is a risk management rule."
+   },
+   {
+    "rule": "Trade only in sectors with 15-20% monthly move, 8-10% weekly move, and 1-2% daily move.",
+    "type": "trend identification",
+    "market": "any share/index",
+    "timeframe": "monthly, weekly, daily",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "target": "number nahi diya",
+    "conditions": "15-20% monthly move, 8-10% weekly move, 1-2% daily move",
+    "notes": "This is a trend identification rule."
+   }
+  ]
+ }
+}
