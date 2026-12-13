@@ -1,0 +1,78 @@
+{
+ "video_id": "fqu_xw-ZuoM",
+ "url": "https://www.youtube.com/watch?v=fqu_xw-ZuoM",
+ "title": "Session 10 (of 42): Temporal Price Patterns",
+ "channel": "Aswath Damodaran",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-13 13:39",
+ "result": {
+  "title": "Session 10 (of 42): Temporal Price Patterns",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "January effect: January is the best month for US stocks, with a 3% return compared to 1% in other months.",
+   "Weekend effect: Mondays are the worst days to invest, while Fridays are the best. This effect is consistent across many markets.",
+   "Midday swoon: There is some evidence of a price dip in the middle of the trading day, followed by a recovery."
+  ],
+  "rules": [
+   {
+    "rule": "Buy stocks towards the end of December to take advantage of the January effect.",
+    "type": "positional",
+    "market": "US stocks",
+    "timeframe": "yearly",
+    "entry": "end of December",
+    "exit": "N/A",
+    "stop": "N/A",
+    "target": "N/A",
+    "conditions": "January effect",
+    "testable": "partly",
+    "data_needed": "monthly returns",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "temporal",
+    "group": "January effect",
+    "verified": ""
+   },
+   {
+    "rule": "Consider buying stocks on Monday if they are undervalued, as the market tends to perform poorly on this day.",
+    "type": "positional",
+    "market": "US stocks",
+    "timeframe": "intraday",
+    "entry": "undervalued stock on Monday",
+    "exit": "N/A",
+    "stop": "N/A",
+    "target": "N/A",
+    "conditions": "Weekend effect",
+    "testable": "partly",
+    "data_needed": "daily returns",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "temporal",
+    "group": "Weekend effect",
+    "verified": ""
+   },
+   {
+    "rule": "Be aware of the midday swoon and consider buying stocks in the afternoon to avoid the price dip.",
+    "type": "positional",
+    "market": "US stocks",
+    "timeframe": "intraday",
+    "entry": "N/A",
+    "exit": "N/A",
+    "stop": "N/A",
+    "target": "N/A",
+    "conditions": "Midday swoon",
+    "testable": "partly",
+    "data_needed": "intraday returns",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "low",
+    "kind": "temporal",
+    "group": "Midday swoon",
+    "verified": ""
+   }
+  ]
+ }
+}
