@@ -1,0 +1,65 @@
+{
+ "video_id": "egL9evD7RSI",
+ "url": "https://www.youtube.com/watch?v=egL9evD7RSI",
+ "title": "The Billion Backtest Experiment",
+ "channel": "Portfolio Boss",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-13 10:48",
+ "result": {
+  "title": "The Billion Backtest Experiment",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "(udaharan) Gold/silver ratio 90 ke upar gaya to silver sasta maana",
+   "(udaharan) Copper ka bhaav 3 mahine me 15% chadha"
+  ],
+  "rules": [
+   {
+    "rule": "number nahi diya",
+    "type": "other",
+    "market": "general",
+    "timeframe": "long-term",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "gold/silver ratio, copper price",
+    "testable": "no",
+    "data_needed": "daily OHLC, metal prices",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "low"
+   },
+   {
+    "rule": "number nahi diya",
+    "type": "other",
+    "market": "general",
+    "timeframe": "long-term",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "volume, earnings, news, indicators",
+    "testable": "no",
+    "data_needed": "company data, news, indicators",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "low"
+   },
+   {
+    "rule": "number nahi diya",
+    "type": "other",
+    "market": "general",
+    "timeframe": "long-term",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "short sale volume, daily volume",
+    "testable": "no",
+    "data_needed": "FINRA short sale volume, daily volume",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "low"
+   }
+  ]
+ }
+}
