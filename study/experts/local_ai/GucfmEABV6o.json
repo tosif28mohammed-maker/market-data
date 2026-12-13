@@ -1,0 +1,46 @@
+{
+ "video_id": "GucfmEABV6o",
+ "url": "https://www.youtube.com/watch?v=GucfmEABV6o",
+ "title": "RSI + 50 SMA Strategy",
+ "channel": "FIRE in India",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-13 18:15",
+ "result": {
+  "strategy": "ARSI + 50 SMA",
+  "description": "A trading strategy that tracks stocks when they fall below 35 and sells when they rise above 50, with a 8% difference from the 6-month high. The next buy signal should be at least 2% below the previous buy price.",
+  "results": {
+   "performance": {
+    "XIRR": "79%",
+    "CAGR": "34%"
+   },
+   "testing_period": "6.57 years",
+   "max_investment": "65,000",
+   "average_holding_days": "14"
+  },
+  "comparison": {
+   "ARSI + 50 SMA vs. 50 SMA": "The ARSI + 50 SMA strategy outperformed the 50 SMA strategy by a margin of 2.5 times in terms of XIRR and 1.2 times in terms of CAGR."
+  },
+  "example": {
+   "stock": "Reliance",
+   "buy_date": "27th September 2019",
+   "sell_date": "2nd April 2020",
+   "profit": "2 days"
+  },
+  "test_duration": "6.57 years",
+  "example_stocks": [
+   {
+    "stock": "Reliance",
+    "buy_price": "₹100",
+    "sell_price": "₹98",
+    "buy_date": "27th September 2019",
+    "sell_date": "2nd April 2020",
+    "profit_days": "2"
+   }
+  ],
+  "notes": {
+   "color_code": "Red color is used to indicate when the stock falls below 35.",
+   "example": "If the next buy signal is at ₹98, the color code will change back to 35."
+  }
+ }
+}
