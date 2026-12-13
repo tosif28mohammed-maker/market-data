@@ -1,0 +1,35 @@
+{
+ "video_id": "-c0lsbI3Uj4",
+ "url": "https://www.youtube.com/watch?v=-c0lsbI3Uj4",
+ "title": "🔥 Best Intraday Strategy Using VWAP + EMA | Daily Stock Screener Setup | Live Examples",
+ "channel": "CA Akshatha Udupa",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-13 10:59",
+ "result": {
+  "title": "🔥 Best Intraday Strategy Using VWAP + EMA | Daily Stock Screener Setup | Live Examples",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "VWAP and EMA indicators are used for the strategy.",
+   "The strategy is applicable for stocks, Bitcoin, Ethereum, and other cryptos."
+  ],
+  "rules": [
+   {
+    "rule": "VWAP line above EMA line for buying, VWAP line below EMA line for selling, stop number nahi diya, entry 10:20, exit 11:00, target 1:2 RR",
+    "type": "positional",
+    "market": "stocks",
+    "timeframe": "5 minutes",
+    "entry": "VWAP > EMA close",
+    "exit": "11:00",
+    "stop": "number nahi diya",
+    "conditions": "VWAP and EMA crossover, VWAP line above EMA line for buying, VWAP line below EMA line for selling",
+    "testable": "yes",
+    "data_needed": "5-minute OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high"
+   }
+  ]
+ }
+}
