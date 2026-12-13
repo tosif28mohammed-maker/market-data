@@ -1,0 +1,83 @@
+{
+ "video_id": "wXhn7Il72FQ",
+ "url": "https://www.youtube.com/watch?v=wXhn7Il72FQ",
+ "title": " #Sensex and #Nifty में जबरस्त options #strategy | 3 years backtest के साथ",
+ "channel": "Financial Freedom with Atul Jain",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-13 07:05",
+ "result": {
+  "title": "Nifty 50 Call and Put Option Strategy with Trailing Stop Loss and Take Profit",
+  "date": "12th October 2023 (Manday)",
+  "expiry_date": "13th October 2023",
+  "strategy": "Buy 1 Call, 1 Put at 20 Strike Price for Nifty 50",
+  "initial_spot_price": "22633",
+  "strike_price": "21650 (Put) and 23650 (Call)",
+  "lot_size": "5 lots",
+  "steps": [
+   {
+    "step": 1,
+    "description": "Buy 1 Call and 1 Put at 20 Strike Price",
+    "price": "₹22633"
+   },
+   {
+    "step": 2,
+    "description": "Wait for 922 level",
+    "price": "₹922"
+   },
+   {
+    "step": 3,
+    "description": "Sell ATM Straddle at 922",
+    "price": "₹922"
+   },
+   {
+    "step": 4,
+    "description": "Set Stop Loss at 1005 and 84",
+    "price": "₹1005 (Call) and ₹84 (Put)"
+   },
+   {
+    "step": 5,
+    "description": "Close position when Stop Loss is hit",
+    "price": "₹126 (Call) and ₹17 (Put)"
+   },
+   {
+    "step": 6,
+    "description": "Wait for 1016 level",
+    "price": "₹1016"
+   },
+   {
+    "step": 7,
+    "description": "Close position when Stop Loss is hit",
+    "price": "₹1016"
+   },
+   {
+    "step": 8,
+    "description": "Re-enter the strategy at 217 PM",
+    "price": "₹217 PM"
+   },
+   {
+    "step": 9,
+    "description": "Buy 1 Call and 1 Put at 80 Strike Price",
+    "price": "₹80"
+   },
+   {
+    "step": 10,
+    "description": "Set Stop Loss at 82 and 80",
+    "price": "₹82 and ₹80"
+   },
+   {
+    "step": 11,
+    "description": "Close position when Stop Loss is hit",
+    "price": "₹82 and ₹80"
+   },
+   {
+    "step": 12,
+    "description": "Close position at 335 level",
+    "price": "₹335"
+   }
+  ],
+  "profit": "₹3770 (Call) and ₹3320 (Put)",
+  "total_profit": "0.8% (65990.8%)",
+  "risk_management": "Trailing Stop Loss and Take Profit"
+ }
+}
