@@ -1,0 +1,38 @@
+{
+ "video_id": "KueHQxyvHcA",
+ "url": "https://www.youtube.com/watch?v=KueHQxyvHcA",
+ "title": "🆕 Mark Minervini's Trend Template",
+ "channel": "Christopher Uhl - OVTLYR",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-14 13:59",
+ "result": {
+  "title": "Mark Minervini's Trend Template",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions the use of a tool to check if a stock fits the trend template, but no specific numbers or filters are provided.",
+   "The template requires the stock price to be above the 150-day and 200-day moving averages, but no specific entry or exit points are given."
+  ],
+  "rules": [
+   {
+    "rule": "Stock price is above the 150-day and 200-day moving averages, and the 200-day moving average is above the 50-day moving average, and the 50-day moving average is above the 150-day and 200-day moving averages. The current stock price is above the 52-week low by at least 25% and below the 52-week high by at least 25%. The relative strength line is below 70. The stock is trading above the 50-day moving average, indicating it is trading above a base.",
+    "type": "positional",
+    "market": "stock",
+    "timeframe": "daily",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "150-day MA > 200-day MA, 200-day MA > 50-day MA, 50-day MA > 150-day MA and 200-day MA, current price > 52-week low by 25%, current price < 52-week high by 25%, relative strength line < 70, 50-day MA > 200-day MA",
+    "testable": "partly",
+    "data_needed": "daily OHLC, 50-day, 150-day, 200-day moving averages, 52-week high and low, relative strength line",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "trend following",
+    "verified": ""
+   }
+  ]
+ }
+}
