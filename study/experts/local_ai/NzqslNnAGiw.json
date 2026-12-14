@@ -1,0 +1,38 @@
+{
+ "video_id": "NzqslNnAGiw",
+ "url": "https://www.youtube.com/watch?v=NzqslNnAGiw",
+ "title": "He CRACKED Option Buying | Ft. DD Nifty",
+ "channel": "Upsurge Club",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-14 13:03",
+ "result": {
+  "title": "He CRACKED Option Buying | Ft. DD Nifty",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mein kuch numbers nahi bola, to 'number nahi diya' likha gaya hai.",
+   "Video mein kuch khabar/raay bola hai, to 'rules': [] aur 'useful': false likha gaya hai."
+  ],
+  "rules": [
+   {
+    "rule": "When RSI is above 70, enter on the breakout of the super trend, and the price is above the R1 level. Exit when the super trend changes to a downtrend. Stop-loss not mentioned.",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "intraday",
+    "entry": "RSI above 70, super trend green, price above R1",
+    "exit": "super trend changes to downtrend",
+    "stop": "number nahi diya",
+    "conditions": "Bollinger band breakout, RSI above 70, super trend green",
+    "testable": "yes",
+    "data_needed": "daily OHLC, RSI, super trend, R1 level",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "numerical",
+    "group": "options",
+    "verified": ""
+   }
+  ]
+ }
+}
