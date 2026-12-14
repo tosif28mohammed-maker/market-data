@@ -682,3 +682,21 @@
 {"rule_id": "AI-012F8E", "spec": null, "partial": "defence sector project news omitted", "model": "openai/gpt-oss-20b"}
 {"rule_id": "AI-EDC072", "spec": {"entry": "(np_g > 15) & (mom3 > 0)", "side": "long", "hold_months": 12}, "partial": "Analyst target upgrades and stock-specific news/results dates are not available; proxying post-results target upgrade momentum using strong net profit growth and 3-month price momentum.", "model": "gemini-3.6-flash"}
 {"rule_id": "AI-5B244D", "spec": null, "partial": "Rule specifies a method for calculating index-level aggregate median earnings growth rather than stock-level screening criteria.", "model": "gemini-3.6-flash"}
+{"rule_id": "AI-2F88C0", "spec": {"entry": "(rev_g >= 50)", "side": "long", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-DD4CDB", "spec": {"entry": "(npm >= 10)", "side": "long", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-B8A23B", "spec": {"entry": "(de < 0.5) & (fcf > 0)", "side": "long", "hold_months": 12}, "partial": "cash‑reserve threshold not defined; using fcf>0 as proxy", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-5D94D0", "spec": null, "partial": "requires bonus‑issue announcement and Q1 margin/revenue data not present in list", "side": "long", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-C48EC1", "spec": null, "partial": "requires promoter open‑market buying data not available", "side": "long", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-38F14C", "spec": null, "partial": "requires order‑book data not available", "side": "avoid", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-B1D3EF", "spec": null, "partial": "requires regulatory/news data (USFDA Form 483) not available", "side": "avoid", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-60848F", "spec": {"entry": "(opm_chg > 0) & (mom12 > 0)", "side": "long", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-A62B2C", "spec": null, "partial": "QIP debt‑reduction intent cannot be quantified; could use low debt (de) as proxy but insufficient", "side": "long", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-F17D9A", "spec": {"entry": "(opm_chg > 5) & (rev_g > 30)", "side": "long", "hold_months": 12}, "partial": "operating‑leverage threshold chosen arbitrarily", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-A22F46", "spec": {"entry": "(mcap_rank <= 5) & (mom3 >= 2) & (np_g > 0) & (np_cagr > 0) & (opm_chg > 0)", "side": "long", "hold_months": 12}, "partial": "megacap tech sector classification and sector‑wide drop condition are not testable with the given variables", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-517F92", "spec": null, "partial": "price level (~Rs 5,500), order‑backlog strength and FY2027 delivery catalyst cannot be expressed with the available fundamentals", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-804078", "spec": null, "partial": "price level (~Rs 409) and projected order‑book expansion to Rs 1.36 trillion are not testable", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-EE9D2A", "spec": null, "partial": "price level (~Rs 4,256) and power‑transmission infrastructure growth expectations are not represented in the data set", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-77DF32", "spec": {"entry": "(rev_g < 10) & (np_g > rev_g + 5) & (opm_chg > 0) & (rec_g > 10)", "side": "long", "hold_months": 12}, "partial": "EBITDA growth is approximated by net‑profit growth; exact EBITDA figure is unavailable", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-3FDB38", "spec": null, "partial": "the narrow quarterly revenue‑beat (<$10 M) and market‑expectation pricing cannot be derived from the listed variables", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-4D4B8C", "spec": null, "partial": "IPO price condition and P/E discount relative to Maruti Suzuki are not available in the dataset", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-C32515", "spec": {"entry": "(np_g > 50) & (rev_g > 30)", "side": "long", "hold_months": 12}, "partial": "daily volume‑spike (60x) and order‑book size (>₹1 lakh cr) are not testable; small‑cap classification is omitted", "model": "openai/gpt-oss-120b"}
