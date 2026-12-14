@@ -1,0 +1,18 @@
+video: https://tradingqna.com/t/python-developer-needed-to-deploy-chartink-webhook-to-zerodha-kite-connect-automation-aws-vps/200063
+title: Python Developer Needed to Deploy Chartink Webhook to Zerodha Kite Connect Automation (AWS/VPS)
+channel: TradingQnA (article)
+
+Trading Q&A by Zerodha - All your queries on trading and markets answered Python Developer Needed to Deploy Chartink Webhook to Zerodha Kite Connect Automation (AWS/VPS)
+sunil77 December 14, 2026, 8:12am 1 Scope of Work: I already have the complete strategy rules and FastAPI Python code ready and need an experienced developer to deploy, test, and hand over a production setup on a cloud server with a static IP:
+Configure an Ubuntu cloud VPS (AWS Mumbai / DigitalOcean) with a static IP and SSL domain/reverse proxy (Nginx) to receive 3:15 PM HTTP POST webhooks from Chartink.
+Automated 9:00 AM IST Zerodha Kite Connect TOTP login ( pyotp + requests ).
+3:15 PM entry execution (14-day ATR position sizing + CNC limit order + initial GTT stop-loss).
+3:15 PM exit execution (cancel active GTT + CNC limit sell).
+3:20 PM daily scheduled job ( APScheduler ) to trail active GTT stop-losses upward using 3× ATR.
+Add simple Telegram bot alerts for order fills, GTT updates, and any login/API errors.
+Run 1-share live market tests for 3 trading days and conduct a 30-minute handover walkthrough.
+Security Requirement: All credentials ( KITE_API_KEY , password, TOTP secret) will be entered by me directly into the .env file upon handover, followed by SSH key rotation. Please share examples of past Zerodha Kite Connect or Chartink automation work.
+Why don’t you let your agents do it for you?
+Can try Kite Connect developer forum maybe they can help you.
+I have done all such deployment and much more with zten.in
+It is hosted on Oracle Cloud out of Hyderabad though and not AWS, but they all are same. Drop me a DM and we can discuss on this in detail.
