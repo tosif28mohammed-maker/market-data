@@ -18,3 +18,8 @@ IPO/OFS भीड़ → (1) anchor/pre-IPO lock-in खुलने पर न�
 जाँच r083: 90-दिन anchor lock-in (Apr 2022 से नियम) से पहले के 10 दिन नए शेयर बाज़ार से -2.4% (363 IPO, 2023-26 हर साल -); नियम से पहले (2013-22) -0.5% = नियम का असर. Listing भाव से नीचे वाले -3.8%.
 Side: पिछले 3 महीने में listings की भीड़ (ऊपरी तिहाई) के बाद Nifty 6m +1.8% vs कम listings +9.7% (2005-14 साफ़, 2015-26 हल्का 4.2 vs 7.0; overlapping महीने, survivorship) → UNCLEAR.
 अगला: chittorgarh से 2026 के lock-in तारीख़ें (fetch आज permission पर अटका) → forward.
+
+## 14 Dec 2026
+- Budget 2027 LTCG-change buzz (REPORTED, Business Today closing report; no official word) lifted ANGELONE, BSE, CAMS, CDSL. Who benefits from the buzz: brokers/exchanges (volume). Idea i321: pre-budget tax buzz run-up -> fade after budget day? (event study on past budgets).
+- SEBI may ease FPI disclosure norms, decision due 22 Dec (REPORTED, same source).
+Source: https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-close-on-flat-note-trent-itc-infosys-among-top-losers-573177-2026-12-14

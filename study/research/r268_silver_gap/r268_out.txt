@@ -1,0 +1,46 @@
+HINDZINC all days: gap +0.22 oc -0.14
+VEDL all days: gap +0.24 oc -0.11
+HINDALCO all days: gap +0.18 oc -0.10
+NATIONALUM all days: gap +0.24 oc -0.15
+HINDCOPPER all days: gap +0.27 oc -0.21
+HINDALCO: n65 gap -0.59% | open->close -0.87% (neg 57%) | next5d after close -1.13% (neg 52%)
+   <=2012: n32 gap -0.25 oc -0.92 n5 -2.99
+   2013+: n33 gap -0.91 oc -0.82 n5 +0.68
+HINDCOPPER: n44 gap -0.75% | open->close -1.02% (neg 68%) | next5d after close -1.12% (neg 55%)
+   <=2012: n11 gap +0.06 oc -1.41 n5 -2.28
+   2013+: n33 gap -1.02 oc -0.89 n5 -0.73
+HINDZINC: n65 gap -1.04% | open->close -0.52% (neg 51%) | next5d after close -1.27% (neg 46%)
+   <=2012: n32 gap -0.51 oc -0.40 n5 -1.94
+   2013+: n33 gap -1.56 oc -0.64 n5 -0.61
+NATIONALUM: n65 gap -0.86% | open->close -0.15% (neg 52%) | next5d after close -0.36% (neg 49%)
+   <=2012: n32 gap -0.71 oc -0.04 n5 -1.98
+   2013+: n33 gap -1.01 oc -0.25 n5 +1.20
+VEDL: n65 gap -0.77% | open->close -1.01% (neg 69%) | next5d after close -0.68% (neg 49%)
+   <=2012: n32 gap -0.58 oc -0.98 n5 -1.66
+   2013+: n33 gap -0.95 oc -1.04 n5 +0.27
+scen gap<=-3%: n28 oc +1.83 (neg 29%) n5 -3.84 (pos 46%)
+scen gap -3..0: n172 oc -0.63 (neg 59%) n5 -0.59 (pos 46%)
+scen gap>0: n104 oc -1.48 (neg 67%) n5 -0.61 (pos 47%)gap>-3% event oc -0.95 neg 0.62 n 276 | control all days same gap -0.2 neg 0.53 chance pct 0.0
+    <=2012 129 -0.95 neg 0.63
+    2013+ 147 -0.95 neg 0.61
+gap>0 event oc -1.48 neg 0.67 n 104 | control all days same gap -0.3 neg 0.58 chance pct 0.0
+    <=2012 46 -1.69 neg 0.76
+    2013+ 58 -1.32 neg 0.6
+gap<=-3% event oc 1.83 neg 0.29 n 28 | control all days same gap 2.76 neg 0.28 chance pct 0.192
+    <=2012 10 3.21 neg 0.2
+    2013+ 18 1.07 neg 0.33
+short open->close (gap>-3%): avg 0.85 win 0.59 avgwin 2.49 avgloss -1.55
+{2004: 16, 2006: 27, 2007: 4, 2008: 24, 2009: 4, 2010: 5, 2011: 44, 2012: 5, 2013: 10, 2014: 5, 2015: 5, 2016: 10, 2020: 25, 2021: 15, 2024: 5, 2025: 20, 2026: 52}
+nights 62 mean -0.98 neg 0.69
+us     2004  2006  2007  2008  2009  2010  2011  2012  2013  2014  2015  2016  2020  2021  2024  2025   2026
+count  4.00  7.00  1.00  7.00  1.00  1.00  9.00  1.00  2.00  1.00  1.00  2.00  6.00  3.00  1.00  4.00  11.00
+mean  -1.08 -0.57 -1.81 -1.63  0.93 -0.46 -1.31  0.21 -0.42 -1.61 -0.77 -3.96 -1.89 -1.43 -1.37 -0.92   0.33
+          sym         day   gap  open_close  930_close
+0    HINDZINC  2026-10-15 -1.34       -0.33       1.06
+1        VEDL  2026-10-15 -0.80       -0.85       0.61
+2    HINDALCO  2026-10-15 -1.53        2.86       2.84
+3  NATIONALUM  2026-10-15 -2.51        1.06       1.87
+4  HINDCOPPER  2026-10-15 -1.11       -2.03      -0.88
+open_close    0.142
+930_close     1.100
+dtype: float64

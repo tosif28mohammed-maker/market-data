@@ -1,0 +1,23 @@
+days: all=4708 up>=0.7%=1080 signal=55 control(A/D>=1.2)=924
+H5: signal n51 mean small-minus-Nifty -0.35% med -0.65 hit(<0) 55% | control n493 +0.79% | all-up n547 +0.67% | chance pctile 0.00
+   era 2005-14: n20 -0.26% hit(<0) 55%
+   era 2015-26: n31 -0.42% hit(<0) 55%
+   scen above200: n26 -0.44% hit(<0) 62%
+   scen below200: n25 -0.26% hit(<0) 48%
+   scen vix>=18: n27 +0.18% hit(<0) 56%
+   scen vix<18: n20 -0.81% hit(<0) 55%
+   scen small already lagged 20d(<-3%): n18 +0.06% hit(<0) 50%
+   scen small not lagged: n32 -0.40% hit(<0) 56%
+H20: signal n42 mean small-minus-Nifty -0.12% med -0.66 hit(<0) 57% | control n195 +1.53% | all-up n200 +1.35% | chance pctile 0.03
+   era 2005-14: n16 -1.08% hit(<0) 69%
+   era 2015-26: n26 +0.46% hit(<0) 50%
+   scen above200: n22 -0.55% hit(<0) 68%
+   scen below200: n20 +0.35% hit(<0) 45%
+   scen vix>=18: n24 +2.15% hit(<0) 38%
+   scen vix<18: n15 -2.51% hit(<0) 80%
+   scen small already lagged 20d(<-3%): n13 +1.31% hit(<0) 46%
+   scen small not lagged: n28 -0.49% hit(<0) 61%
+abs 20d after signal: small +0.20% (pos 60%), Nifty +0.33% (pos 60%)
+recent signals: 2024-07-18, 2024-09-26, 2024-12-13, 2024-12-23, 2025-10-06, 2026-03-16, 2026-07-17, 2026-10-15
+VIX<18 H5: signal n20 -0.81% vs up&vix<18 n286 +0.61% chance pctile 0.00; eras 05-14:n2 -0.37 15-26:n18 -0.85
+VIX<18 H20: signal n15 -2.51% vs up&vix<18 n127 +1.09% chance pctile 0.00; eras 05-14:n2 -0.96 15-26:n13 -2.75
