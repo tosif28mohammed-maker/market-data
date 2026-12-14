@@ -49,8 +49,13 @@ def load(paths):
     return M
 
 
+ALT = {'analysts': ['noofanalystswithbuyreco']}
+
+
 def num(M, k):
     c = WANT[k]
+    if c not in M.columns:
+        c = next((a for a in ALT.get(k, []) if a in M.columns), c)
     return pd.to_numeric(M[c], errors='coerce') if c in M.columns else pd.Series(float('nan'), index=M.index)
 
 
@@ -66,8 +71,19 @@ def main():
         'fii_bech': (fi <= -1),
         'mf_khareed': (mf >= 0.5),
         'insider_bech': (ins < 0),
-        'analyst_kam': ((an < 3) | an.isna()) if WANT['analysts'] in M.columns else False,
-    }, index=M.index).astype(int)
+        'analyst_kam': ((an < 3) | an.isna()),
+    }, index=M.index)
+    # 14 Dec 2026: fundamentals se haan/na (asli aankda repo mein nahi)
+    g = lambda c: pd.to_numeric(M[c], errors='coerce') if c in M.columns else pd.Series(float('nan'), index=M.index)
+    roe5, de, rev5, eps5, npm, dii = g('5yavgreturnonequity'), g('debttoequity'), g('5yhistoricalrevenuegrowth'), g('5yhistoricalepsgrowth'), g('netprofitmargin'), g('diiholdingchange3m')
+    F['roe5_15'] = roe5 >= 15
+    F['karz_kam'] = de < 1
+    F['bikri5_15'] = rev5 >= 15
+    F['eps5_15'] = eps5 >= 15
+    F['margin_minus'] = npm < 0
+    F['dii_khareed'] = dii >= 0.5
+    F['quality'] = (roe5 >= 15) & (de < 1) & (pl < 10) & (rev5 >= 10)
+    F = F.astype(int)
     F.index.name = 'symbol'
     F = F[F.index.notna()]
     F.insert(0, 'asof', asof)
