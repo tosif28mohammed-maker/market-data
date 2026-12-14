@@ -458,3 +458,8 @@ Updated: 2026-12-11 (r260)
 - daily.yml cron (5 PM IST) GitHub par ~17 ghante late chalta; 11 Dec ko 10:17 IST par chala -> 11 Dec ki ADHOORI row bani (MAHABANK 102.87 vs asli 107.05, KARUR 336/322 vs asli 326.65). decision.md ne galat bhav se KARUR stop miss kiya.
 - fetch.py me guard dala: 15:45 IST se pehle aaj ki row nahi. Baaki: purani adhoori 11 Dec rows 5m close se theek karni; decision.py stop check ko 5m last close se cross-check karna.
 - [ ] (14 Dec) zenodo_options.yml 27 Nov se fail -> raat ko kaaran dekh kar dobara chalao (G2 option bhaav 2017-20, Tosif se kuch nahi chahiye)
+
+## 14 Dec 21:11 run
+- [x] r270 local-AI batch (160 reads, 28 useful): Connors R3, Raschke ROC2+3/10, Hanna VIX+thrust → teeno बेकार
+- [ ] collector: Capitalmind feed fail (14 Dec 14:50 UTC) — 15 Dec dekhna, 2 din lagatar fail ho to URL badalna
+- [ ] auto_test PASS list me wahi purane (RSI2, close<=44.5 price-level, fib 0.618) — rule_spec price-level reject abhi baaki (10 Dec item)
