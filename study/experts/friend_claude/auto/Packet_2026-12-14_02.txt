@@ -1,0 +1,676 @@
+===== INSTRUCTIONS (follow exactly) — Packet_2026-12-14_02, 47 videos =====
+ROLE: You are a meticulous trading-research analyst for an Indian retail trader. Quality over speed. Read EVERYTHING in this file.
+
+CHAT RULE: Do NOT write the answer in the chat. Create ONE downloadable file named Packet_2026-12-14_02_answer.md containing the whole output below. In the chat write only one line: "File ready". (Write more in chat only if something is truly blocking.)
+
+INPUT: Below are 47 stock-market YouTube videos (mostly Indian: Nifty, BankNifty, stocks, options, futures, gold, mutual funds; some global). Each comes in one of two types:
+- GEMINI NOTES: another AI already summarised the video. Check it critically: rewrite the rules into exact testable form, fix vague ones, mark anything that looks wrong or illogical.
+- FILTERED TRANSCRIPT: a robot kept only the transcript lines with numbers/methods ("..." = lines removed). Auto-captions can be wrong: if a number looks wrong, write it as heard + "(transcript may be wrong)".
+
+DO NOT INCLUDE: speaker's life story, money made/lost, portfolio, followers; course/app/Telegram/broker promotion; generic advice everyone repeats (discipline, emotions, 1:2 risk-reward, diversify, long term, don't over-trade) unless it has an unusual specific number or condition.
+
+DO INCLUDE (every number given): setups and how to identify them; timing (time of day, weekday, expiry, month, season, events); entry, stop-loss, target/exit, trailing, position size, option strike/expiry; filters (MAs, indicators, volume, OI, VIX, gap); instruments; speaker's claimed statistics (as CLAIM to test); stock-selection criteria (ROE, debt, growth, promoter, valuation) and themes; logical/qualitative investing principles; forecasts with time frame. If a number is not given write "number not given" — never guess.
+
+OUTPUT (inside the file):
+For each video:
+### Video N: <title> | <channel> | <video_id>
+Useful: YES / PARTLY / NO (if NO: one line why, next video)
+A. Key points (numbered, short, complete)
+B. Rules — Rule / Type (intraday, swing, positional, options, futures, investing, macro, other) / Market / Timeframe / Entry / Stop / Exit / Conditions / Data needed / Testable (yes, partly, no) / Claim / Clarity (high, medium, low)
+C. Forecasts to track (with date)
+D. Your comment (max 3 lines): what is new or unusual, and any weakness in the logic.
+
+At the end:
+1. Top 10 most promising rules across all videos, one line why each.
+2. One CSV block (```csv ... ```), one row per rule, columns exactly:
+packet,video_id,title,rule,type,market,timeframe,entry,stop,exit,conditions,data_needed,testable,claim,clarity
+(packet = Packet_2026-12-14_02; quote any text containing commas.)
+3. Last line: "ALL VIDEOS DONE: 47"
+
+Check yourself before finishing: every video covered? any rule with numbers left out? Do not ask what to do — start now.
+===== END INSTRUCTIONS — VIDEOS START BELOW =====
+
+
+===== VIDEO 1 of 47 =====
+video: https://www.youtube.com/watch?v=_ispYi2y2tI
+title: 116: Building entries without curvefitting [AUDIO ONLY]
+channel: Better System Trader
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+that we've been following a theme in episode number one one three we heard about a test Kevin Davey calls the monkey test which can be used to measure the effectiveness of entries and exits then in episode 114 we reviewed ... process of combining edges or maybe you call them filters or conditions into a trading system a common practice when building trading strategies is to combine indicators or filters to see how that particular combination impacts ... know bar charts for candlesticks or whatever and you know you'll get a feel for something that might work 99 out of honor' times it won't but but you know and then you just you code it and test it very rigorously yeah the ... the closes of the last three should be down for you to be a buyer immoral and vice versa that's a simple concept so the trick is test each of these building blocks independently okay don't put all your stuff in the hopper ... mean by simple bias a closed compared to an average closed what comes first the highest high or lowest low where are you closing relative to the daily range how does it compare to last three daily ranges and it just goes ... good in day trading for one thing I've got one idea that we've been selling on Tigershark trading dot-com where it's just like five simple biases put together with a volume filter and you know it's probably something that
+
+===== VIDEO 2 of 47 =====
+video: https://www.youtube.com/watch?v=ao-mbddv98g
+title: Effect of Dividend on Future & Options Prices
+channel: Apna Trader
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+क्या आपने कभी सोचा है की यदि आप किसी शेर के फ्यूचर या ऑप्शन में ट्रेड करते हैं और उसे शेर पे कोई एक बड़ा सा डिविडेंड दिया जाए तो वह आपके फ्यूचर के प्राइस को या आपके ऑप्शन के प्राइस को यानी ऑप्शन के प्रीमियम को किस तरह से ... की क्या होता है जो भी डिविडेंड की जड़ते होती है उससे पिछले दिन क्या होता है एक्स डेट के दिन परी मार्केट में क्या होता है और एक्स डेट खुलना के बाद क्या होता है किस तरह से और काफी इफेक्ट आता है आप लोगों को सुनकर आश्चर्य होगा और अगर आपको ये नहीं मालूम है तो पूरा वीडियो और तक जरूर देखना ये हर परसों जो फ्यूचर में या ऑप्शंस में ट्रेड करता है बहुत इंपॉर्टेंट फैक्टर होता है जो बहुत लोग इसे नहीं कंसीडर करते हैं और अगले दिन चीजें पुरी चेंज हो जाति हैं ... है डिविडेंड देती है वो होता है डिविडेंड अनाउंसमेंट दे ठीक है और हमारे इस एडजस्टमेंट के लिए इसे हम फ्यूचर से ऑप्शन का एडजस्टमेंट बोलते हैं तो फ्यूचर्स और ऑप्शन के एडजस्टमेंट के लिए जी दिन जो डिक्लेरेशन होता है डिविडेंड का अगर वो मार्केट टाइम के अंदर हुआ है तो पिछले दिन के क्लोजिंग प्राइस या मार्केट क्लोज के बाद हुआ है तो आज के क्लोजिंग प्राइस पे हम वो डिविडेंड का अनाउंसमेंट एडम करते हैं तो जब डिविडेंड का अनाउंसमेंट होता है तो फ्यूचरसल ऑप्शन ... तो जो भी प्रीवियस दे का या प्रीवियस जब भी क्लोजिंग हुई है उसका प्राइस उसे प्राइस से अगर 2% से कम है मां लीजिए की जो प्रीवियस प्राइस क्लोज था ₹100 था और अनाउंसमेंट अगर ₹190 पैसे हुआ है तो वो 2% से कम है तो उसे ऑर्डिनरी बोलते हैं तो ये ऑर्डिनरी डिविडेंड हुआ और अगर ये वही डिविडेंड यदि दो परसेंट से या उससे ज्यादा हुआ यानी ₹100 पे ₹2 या उससे ज्यादा हुआ तो उसे बोलते हैं एक्स्ट्रा ऑर्डिनरी डिबेट है ठीक है इन दोनों से बहुत फर्क पद जाता है तो यदि डिविडेंड अनाउंस किया है अनाउंसमेंट की एक डेट होती है और वो जी दिन से लागू होता है उसे एक एक्स डेट बोलते हैं तो एक्स डेट मतलब होता है की एक्स डेट से पिछले दिन अगर आप वो शेर खरीदेंगे तो मैं आपको डिविडेंड मिलेगा एक्स डेट पर आप वह डिविडेंड ... है तो ये इवेंट क्या है ये देखने के लिए हम यहां पे क्लिक करते हैं और ये फंडामेंटल्स के सामने इवेंट लिखा है इस पे हम क्लिक करते हैं तो आज मैं आप लोगों को दिखा देता हूं स्क्रीन पे आज 9 जून 2023 है और यहां पे कैश डिविडेंड अनाउंस हुआ है देखिए कैश डिविडेंड फाइनल 9 जून की एक्स डेट है ये एक्स डेट आज है यानी की जिसके पास कल शेर जिसने खरीद लिए थे यानी आज जिसके डीपी में शेर ए जाएगा यानी आपने कल आपने शेर खरीदे या कल आपके पास थे तो आपको डिविडेंड मिलेगा आज आप उसे बीच भी सकते हैं ठीक है तो ये एक्स डेट हो गई 9 जून और 48 का डिविडेंड ये जो है ये आज की एग्जिट पे ये अनाउंस हुआ है ठीक है तो अब इसमें इंपॉर्टेंट चीज क्या है ये ध्यान रखिए देखिए 9 जून है आज और ये लाइव चल रहा है 48 रुपए का डिविडेंड दिया ठीक है तो पहले बात तो ये समझिए की अगर आपका डिविडेंड ऑर्डिनरी है यानी 2% से कम है तो कोई चेंज नहीं होता है ना फ्यूचर के प्राइस में नो ऑप्शन के प्राइस में तो ये आपको जब आपकी स्ट्रीट्स जैसे ही डिवाइड और अनाउंसमेंट हो इस समय आपको अगर कुछ भी स्ट्रेटजी में चेंज करना है तो ये एडम करके की एक्स डेट को प्राइस हो सकता है लगभग 2% नीचे गिर जाए यह असम करके जो है वो आपको अपने ट्रेड जो है ले रहे हैं लेकिन यदि अगर यह डिविडेंड एक्स्ट्रा ऑर्डिनरी ... तो ये मैंने कल शाम को मार्केट क्लोज होने के बाद एक स्क्रीनशॉट लिया था तो ये आठ जून का स्क्रीनशॉट है यानी एक्स डेट से एक दिन पुराना तो यहां आप देख सकते हैं की ये एचडीएफसी का जो जो प्राइस है वो 1993 पॉइंट 65 पर बैंड हुआ था उसके बाद मैंने आज सुबह मार्केट खुलना से पहले भी एक स्क्रीनशॉट लिया ठीक है वो भी मैं आपको दिखता हूं तो यहां आप देख सकते हैं की ये जो है ये इसका क्लोजिंग प्राइस था कल का और आप तीनों फ्यूचर देखिए जून जुलाई और अगस्त तीनों फ्यूचर आप देखिए तो ये लगभग आधा-आधा परसेंट और ये वाला थोड़ा ज्यादा डॉ है तो लगभग 54 59 और 64 पे बैंड है लेकिन आज सुबह मार्केट खुलना से पहले क्या हुआ वो स्क्रीनशॉट देखिए मैं आपको दिखता हूं तो आप स्क्रीनशॉट पे अभी आप देख सकते हैं ये स्क्रीनशॉट आज सुबह मार्केट खुलना से पहले यानी एक्स डेट को मार्केट खुलना से पहले आप देखिए ये प्राइस जो है सारे प्राइस जो है जीरो परसेंट चेंज खाता है क्योंकि मार्केट नहीं खुला है और यह एचडीएफसी मेक का प्राइस भी से प्राइस है बट ये जीरो परसेंट दिखा रहा है ये प्रीवियस दे का प्राइस है सारे ये देखिए 993.65 और ये आज सुबह की प्राइस है लेकिन तीनों के प्राइस में देखिए मार्केट खुलना से पहले ही माइंस 2.45% जो है वो आपको ड्रॉप दिखे रहा है तो ये ड्रॉप जो है ये 48 रुपए का ड्रॉप जो की शेर में डिविडेंड 48 रुपए का अनाउंसमेंट हुआ है तो आप देख सकते हैं की इन प्राइस से प्राइस को 48 नीचे गिरा दिया गया है मार्केट ओपन होने से पहले तो अगर आपने फ्यूचर बाइक हुए हैं सेल किया हुए हैं तो यह प्राइस जो है वो एकदम आपको ढाई परसेंट अफेक्ट करेगा ये चीज आप ध्यान रखें पहले बात ये ठीक है अब हम बात करते हैं की ऑप्शन के प्राइस में क्या होता है देखिए यहां पे ये जो है पिछले दिन का स्क्रीनशॉट है फिर से यहां आप देख सकते हैं की मेरे पास एचडीएफसी के जून का 2100 का ये ध्यान रखिए ये 2100 का जो नंबर है 2100 का मैंने एक कल का एक लोट बेचा हुआ है क्योंकि मेरे पास 300 एचडीएफसी के शेर हैं तो मैं उसके कल भेजता राहत हूं तो ये एक कल मैंने जो है वो बेचा ... कल लिया था 2100 का और एक्स्ट्रा ऑर्डिनरी डिविडेंड अनाउंस हुआ तो वो कल की स्ट्राइक प्राइस ही मूव हो गई देखिए 48 रुपए से तो ये एक इंपॉर्टेंट फैक्टर है आपने शायद इस तरह का प्राइस कभी देखा नहीं होगा की जहां पे 100 100 के प्राइस होते हैं उसमें ऐसे एक-एक रुपए वाला प्राइस ए जाए तो ऑप्शंस में आपकी स्ट्राइक प्राइस चेंज हो जाति है मेरे 2100 की स्ट्राइक थी लेकिन वो स्ट्राइक ही 48 रुपए से कम हो के और इसमें ए गई तो आपने फ्यूचर्स में भी आपके जो है आपने देखा की 48 48 48 रुपए तीनों में कम हो गया और ऑप्शन में आपकी जो स्ट्राइक प्राइस है वही चेंज हो जाति है 48 से नीचे ए जाएगी तो वो कल में हो या पट में हो दोनों में 48 रुपए से नीचे आई है तो ये आप ध्यान रखें अब इसके बाद आज जब मार्केट ... वो लॉस में थी अभी आपके सामने लाइव मार्केट में प्रॉफिट मार्जिन है तो अभी शेर जो है ये मार्केट आपके सामने ये लाइव चल रहा है ये एचडीएफसी का दे का चार्ट है इसको मैं 5 मिनट पहले आता हूं तो ये मार्केट अभी आपके सामने लाइव चल रहा ... है और आपने फ्यूचर या उसके ऑप्शंस में ट्रेड लिया है तो डिविडेंड की उससे फर्क पद सकता है अगर डिविडेंड 2% या उससे ज्यादा है तो पहले बात आपको ये ध्यान रखना है की 2% है या नहीं यानी ऑर्डिनरी है या एक्सटर्नल अगर 2% से ज्यादा है तो आपके जो है वो प्राइसेस फ्यूचर के प्राइस चेंज हो जाएंगे ऑप्शंस के जो स्ट्राइक प्राइस है वो डिवाइड और अमाउंट से ड्रॉप हो जाता है अगर 2% से कम है तो ये नहीं होता है तो ये दोनों के बीच में फर्क है तो इसका एडजस्टमेंट आपको कब करना है जी दिन आपका डिविडेंड अनाउंस हुआ इस समय आपको समझ लेना है की इस तारीख को इतना प्राइस गिरेगी तो वो सोच के आपको और ट्रेड लेना है क्योंकि उसकी वजह से वो इफेक्ट हो सकता है तो डेट इसे आईटी दोस्तों आई होप ये वीडियो हेल्पफुल
+
+===== VIDEO 3 of 47 =====
+video: https://www.livemint.com/market/stock-market-news/ivalue-infosolutions-shares-hit-20-upper-circuit-gain-29-in-a-month-analyst-sees-more-upside-key-level-to-watch-11796371394710.html
+title: iValue Infosolutions shares hit 20% upper circuit, gain 29% in a month: Analyst sees more upside; key level to watch
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- iValue Infosolutions shares surged 20% on Friday with trading volume exceeding 150 times its one-week average, accompanied by a technical breakout and inverse head-and-shoulders pattern.
+- Rajesh Bhosale (Technical Analyst) identified breakout zone and 200-day simple moving average around ₹245 as immediate support levels, with near-term upside target towards ₹300.
+- Fundamental metrics reported: Q2 FY27 gross sales ₹731.6 crore (up 14.1% QoQ), annuity business ₹437 crore (up 47% QoQ), operating EBITDA ₹31.3 crore (up 54.7% QoQ), PAT ₹23.4 crore (up 48.7% QoQ), and net working capital at 45 days.
+- Segment breakdown of gross sales: Cybersecurity 51.5%, data centre infrastructure 16%, infrastructure lifecycle management (ILM) 16.1%, and application lifecycle management (ALM) 16.4%.
+## Niyam
+- [new/yes] iValue Infosolutions me inverse head-and-shoulders breakout aur 150x volume spike par ₹300 ke target ke liye long position lein, support ₹245 (200 SMA aur breakout zone) par rakhein | entry: On technical breakout with volume > 150x 1-week average | exit: ₹300 | stop: ₹245 (200-day SMA / breakout zone)
+
+===== VIDEO 4 of 47 =====
+video: https://www.thehindubusinessline.com/markets/nifty-ends-flat-on-expiry-day-as-investors-await-fed-decision/article71791345.ece
+title: Nifty ends flat on expiry day as investors await Fed decision
+channel: BusinessLine markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** Yeh ek daily post-market wrap-up news article hai jisme intraday movement, general market recap aur news events ka zikr hai. Isme diye gaye mukhya technical levels (Nifty 26,000 aur Bank Nifty 64,800) aur AMCA defence order catalyst pehle se jaanche ja chuke hain (AI-0C220F, AI-D916D3, AI-FEF4C0, AI-012F8E). Koi naya quantifiable trading setup ya investment rule nahi diya gaya hai.
+## Point-by-point
+- SEBI revised settlement framework: Expiring weekly derivative contracts ka final settlement 3:00 PM se 3:30 PM ke beech ke volume-weighted average price (VWAP) ke aadhar par hota hai.
+- Nifty 50 intraday high 26,142.05 banakar 26,000 mark hold karne me nakaam raha aur flat close hua (25,935.35). 26,000 ke upar sustain karna market ke agle directional move ke liye critical level hai.
+- Bank Nifty ke liye near-term directional recovery ke liye 64,800 ke upar sustain karna zaroori indicator bataya gaya hai.
+- India VIX 4.17% girkar 14.43 par aaya, jo bazaar me short-term expected volatility ke kam hone ka sanket deta hai.
+- AMCA defence order: Bharat Forge, Data Patterns aur BEML consortium dwara ₹15,000-crore Advanced Medium Combat Aircraft programme me L1 bidder banne ki khabar par Data Patterns me 10% ki tezi dekhi gayi.
+- Adani Power me 3.8% equity ke large block deal ke baad stock me kareeban 5% ki giravat aayi.
+- Crude oil prices $90/barrel ke paas aane aur US dollar weak hone se Indian rupee ko support mila aur emerging markets me risk sentiment improve hua.
+## Niyam
+- [new/yes] SEBI revised expiry settlement framework: Expiring derivatives contracts ka final settlement 3:00 PM se 3:30 PM ke Volume-Weighted Average Price (VWAP) ke aadhar par hota hai | entry: Expiry day par 3:00 PM se 3:30 PM ke dauran synthetic future / underlying index ke VWAP tracking ke aadhar par settlement arb ya position square-off execute karein | exit: 3:30 PM market close par final VWAP settlement par | stop: Number nahi diya
+- [known/partly] Bank Nifty recovery setup: Bank Nifty me short-term bullish recovery aur upside continuation ke liye 64,800 ke upar sustained breakout ka intezaar karein | entry: 64,800 ke upar sustained move aane par long entry | exit: Number nahi diya (pichle setup ke anusar 65,000-66,200) | stop: Number nahi diya
+
+===== VIDEO 5 of 47 =====
+video: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64189
+title: RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 14, 2026
+channel: RBI press releases (article)
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+of current and evolving liquidity conditions in the near term, it has been decided to conduct a Variable Rate Repo (VRR) auction on Monday, December 14, 2026, as under: Sl. No. Notified Amount (₹ crore) Tenor (day) Window Timing Date of Reversal 1 50,000 14 09:30 AM to 10:00 AM December 28, 2026 (Monday) 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022
+
+===== VIDEO 6 of 47 =====
+video: https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-live-hike-decision-today-at-10-am-watch-governors-speech-amid-expectations-all-eyes-on-impact-11796317742044.html
+title: RBI MPC Meeting LIVE: Hike decision today at 10 AM; Watch Governor's speech - amid expectations, all eyes on impact
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- RBI Monetary Policy Committee (MPC) announced a 50-basis-point repo rate hike to 6.00% on 4 December 2026.
+- Marginal Standing Facility (MSF) rate raised to 6.25%, and Standing Deposit Facility (SDF) rate raised to 5.75%.
+- RBI retained its 'calibrated tightening' monetary policy stance to focus on containing inflation after retail inflation breached the 6% upper tolerance limit at 6.09% in October 2026.
+- FY27 GDP growth forecast revised upwards to 7.5%, indicating strong economic resilience despite higher borrowing costs.
+- Experts (Nirav Karkera, Sujan Hajra) expect a front-loaded rate hike to pave the way for an extended pause or one more small hike in February 2027.
+- Higher interest rates and borrowing costs may put near-term pressure on interest-rate-sensitive sectors such as real estate, automobiles, consumer durables, small NBFCs, and microfinance lenders.
+- Banking sector may benefit from quicker loan repricing, while fixed-income investors are advised to favour shorter-duration bonds.
+## Niyam
+- [new/partly] Avoid or reduce exposure to interest-rate-sensitive sectors like real estate, automobiles, consumer durables, and small NBFCs when the RBI implements aggressive front-loaded repo rate hikes (e.g., 50 bps). | entry: Avoid long positions or trim exposure in high-beta rate-sensitive sectors upon a surprise/large repo rate hike. | exit: Book profits or exit when monetary policy enters an extended pause phase. | stop: number nahi diya
+- [new/partly] Favour shorter-duration bonds and expect 10-year G-Sec yields to remain elevated (7.25% - 7.50%) when the central bank maintains a calibrated tightening stance and executes front-loaded rate hikes. | entry: Invest in short-duration fixed-income securities when terminal rate expectations are revised higher. | exit: Exit short-duration instruments when rate cut cycles begin. | stop: number nahi diya
+
+===== VIDEO 7 of 47 =====
+video: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm
+title: Minutes of the Board's discount rate meetings on October 19 and October 28, 2026
+channel: US Federal Reserve (article)
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+Button Submit Home News & Events Press Releases Press Release Please enable JavaScript if it is disabled in your browser or access the information through the links provided below. November 24, 2026 Minutes of the Board's ... is distinct from the process the Federal Open Market Committee follows in setting the target range for the federal funds rate. For media inquiries, please email [email protected] or call 202-452-2955. Attachment (PDF) Last
+
+===== VIDEO 8 of 47 =====
+video: https://tradingqna.com/t/how-is-a-contract-settled-practically/200014
+title: How is a contract settled practically?
+channel: TradingQnA (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The transcript does not contain any trading/investing rules or strategies.
+## Point-by-point
+- The discussion revolves around the settlement of an expired option contract and does not provide any actionable trading/investing rules or strategies.
+- The conversation focuses on the discrepancy between the last traded price and the settlement price, which is not a trading rule.
+## Niyam
+
+===== VIDEO 9 of 47 =====
+video: https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-7-december-2026/article71783458.ece
+title: Sensex today | Stock Market Live: Sensex stuck in range-bound trade, Nifty holds 25,750 led by IT stocks
+channel: BusinessLine markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Sensex and Nifty ended higher for the second consecutive day led by heavy buying in IT stocks (Tech Mahindra, HCL Tech, TCS, Infosys).
+- RBI hiked repo rate by 50 bps to 6.0%, signaling a decisive shift toward active inflation-fighting ('calibrated tightening' stance).
+- Gold rose ~4% over the week despite a firmer dollar, driven by crypto-driven safe-haven flows and short covering.
+- Banking sector expected to benefit from RBI's proposed unsecured, INR-denominated general-purpose bonds up to 25% of Tier 1 capital starting April 1, 2027.
+## Niyam
+- [new/yes] Nifty me 25,400 ke support aur 26,200 ke resistance ke beech range-bound trade me selective stock-specific opportunities par focus karein | entry: Support 25,400 ke paas buy aur Resistance 26,200 ke paas sell/profit book | exit: Resistance zone ke paas | stop: Support ke neeche
+- [new/yes] Bank Nifty me 62,000 support aur 65,500 resistance ke daayre me trade karein | entry: Support 62,000 ke paas | exit: Resistance 65,500 ke paas | stop: Support ke neeche
+- [new/yes] LICHSGFIN me bullish setup ke tahat ₹595 ke support par entry lein aur ₹625 ke upside target ke liye hold karein | entry: CMP / ₹595 ke paas dip par | exit: ₹625 | stop: ₹595 ke neeche
+- [new/yes] MAHABANK me long position lein jiska stop loss ₹96 par ho aur target ₹102 aur ₹105 ho | entry: CMP | exit: ₹102 / ₹105 | stop: ₹96
+
+===== VIDEO 10 of 47 =====
+video: https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-8-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11796690047013.html
+title: Stock market outlook today, 8 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Nifty 50 closed at 25,921.20 (+0.87%) and Sensex at 84,478.13 (+0.81%) on Monday, driven by IT stocks and RBI's larger-than-expected rate hike.
+- Hitesh Rathi (Angel One) highlights a short-term trend reversal signal on Nifty based on a 0.1% 1-minute Point & Figure (P&F) Triple Top Buy pattern after crossing 25,800 resistance.
+- Sachin Gupta (Choice Equity Broking) gives key Sensex levels: immediate support at 83,500–84,000, resistance at 84,750–85,000. Bullish structure remains intact above 84,000.
+- Vatsal Bhuva (LKP Securities) notes Nifty consolidation in 25,500–26,000 range with base formation around 20 DMA and RSI > 60. A sustained breakout above 26,000 will negate daily RSI negative divergence.
+## Niyam
+- [new/yes] Go long on Nifty when 0.1% 1-minute Point & Figure (P&F) chart triggers a Triple Top Buy signal after breaking above 25,800 short-term resistance | entry: Breakout above 25,800 on 1-min 0.1% P&F Triple Top Buy signal | exit: number nahi diya | stop: number nahi diya
+- [new/yes] Maintain bullish bias on Sensex while price sustains above 84,000 (support zone 83,500-84,000); enter fresh long on a decisive breakout above 84,750-85,000 resistance | entry: Decisive breakout above 84,750-85,000 or buy-on-dips near 83,500-84,000 | exit: number nahi diya | stop: Below 83,500 (number nahi diya explicitly)
+- [twist/yes] Buy on dips in Nifty near 25,500 key support or take breakout long on sustained daily close above 26,000 (which negates RSI negative divergence), provided daily RSI > 60 and price holds 20 DMA base | entry: Dip near 25,500 support or daily close above 26,000 | exit: number nahi diya | stop: Below 25,500
+
+===== VIDEO 11 of 47 =====
+video: https://nsearchives.nseindia.com/content/circulars/SURV77601.zip
+title: Measure in respect of companies with high Promoter as well as non- Promoter 'Encumbrance' as per Reg, 28(3) of SEBI (SAST) Regulation 2011
+channel: NSE circulars (article)
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+PK   4y]                SURV77601.pdfux          UT  kkkuT]7 5R [[ 4hqw  \#(B)N[K >99g=yz;{f̵$LҲ\  C !P`NV@u  * Xl @-mFNN( ?*0ӍM \L G,n2@(umnp:n G of  G -grB;@% o. fc]EKATf7Cxxy̸xA ... PD_7߉&IY$܍~#B 6YdK]9j#`H0 Ji6pM903 _)/!^W G eo ;YpG+5/777u=4SS{3/_q>{|2BP- ؽ ~+@ؙ%~VeqmB" xX]=写&23$|fFNIkh\L ф.M8Pؾls>&KLye, t2*1\m|>j -,vлN>?`)K6^ɹ5^'\orh >`g 'u+g) Ò45h7G _R^_}xƺy;J()򗒃zl|IPsW!@,tg@Q)sk>%/@":ڋ)uKͶ4Vߟ$0 ... xb{{{Z+pTry6 iwa iW2ۦE,(~wŝ/[%㍑  ^{ lQ UV,I--JmnuQgyT\d9SX`>tBzŘ'3תC-[JL C LTs {yx0-}@ץ yƓJ ]aaKedqݣL 1s\r۠~N7ʣ2#s_'T}|즙o/m]d n­ lm#=v1JްP ?2dCeU-ݫ+UOUj%g; Xq_`7 :_~0 hLUtq>. }o+Wj >TKNl2G%lɩ ... %>wO >+$jq؃ P' Л iwaq ͅI'{ m%>ո wy@sib\ak㡐=xu{OF ,eD637Pâo縻v $FH @ x|d']v+߹] #XD*s#t؇ ٗ):QnfUp*Q+|uY CX$ty9 S+ ! vNjqvLHi#tO&~! ?4ܿ X>.^z!o ΎR +j ΤknI"Y 5Dg.(Y0F _9C{9='Bz-`:LAD迍ޞ 6ʯ$R0sBIW9 }+/sdBryj ][K;tXUQ dR~̇ʪ\ MB8c-46q q2' iי ql8e cLi힚kD#ޭ@ pu~m@B. EFe"  O+8l&8 8%>+]. ǔz#qIDjqz1 ve*y{6,U>h_[8F&>Ѿ +:?'N ĭOLq?'+y+ޜ l׶A{ ˂ *0ig\r bdUܟJ}aVє 9 )|$TP q޶ w`"7daLU{`}gN+٤yU`˥ܻ cYSiNZtm'o+EV'f 듁1NEILڅeJI|1Vr|^@|"m?imߐ@q9~+#u>=pEJ =pezezj"P"=Xguu:;WH8, XS6}&CmwD>z@03ryaaԲO |^۠xB`(F(=@_ߔN`__#Ğࣿ9CZ>-Z|8VikڴBS Ji"uܜӕ ܁_HwHyHVϷ78B4 Bަu[dQ g6bt8kNj#Y}#jw"D#w(nfC0KV5 Rԗk IG/XyU T8;9/MAovtU"#\QJ 4p3]札LEGCaD#6Bim'`z iKJ!g|Vu I9@d㏯%9l(A%&BCÜ;y*D1s1NԻ6?-G! 6]] /υۋ\`| HD"\!d:̡W[᠇nV}9(a 8RugSbh޽G~/)=i Vq @(lCv 20mxRl֜NOEvBg .qs}q!: vo+Aj7.M-Eз6g`Y,qƲۑDWc1Ө=fޥ8Yϖ"f4I`uYo >+Ko=ӏ ,K86Y>r@SC )'AaM Sϭ_>֩Hi VfySs۝v_ E78#S %n*#ǳ&DkC?'~8?I}ߡ6 R=wsM{N$g>c,}aeWpsQ/ٔ/Dڛ Jme B*7tr G,㧩W~1S"ȏ KHJo4}./exHlO68,Y BX17s._^5Yj Lz Frlus#)BȒKWᯟ~ $9 ܭg&02e~iEֿW|BsD 3sc鑘+i :ܪ儁qɉ_MN Kg·;\{0Mq&d [m^5-qm+Nk Mzf[Q NH1l# ܦ 10 Ƒ  [W)ʮZ`G  |t͍҆J\D£S.tp1ol~4_1?=bԘ9 ?-n ^qߵc귾Wc(N֝7wR/zocapck4$ w v#GG^;.fdzN8DXҒ)zϳ) j[ MN(fQ叶lqi~v Nhdz즪Ph(>~nB="赛`1Z)4k bȞoW[:;Wd)K-aް%mcn=qF7S~X=۾kq6o\櫈GQ: ]/JIinW*ȈS`DaB F "[H/Ѭ|\֬ ǽ 5Q ;uvK{ auBPut,f,پDM퉦5-2c/։;u9>v1Cѽl(o/ ߈˶R{ W!{Hk#wfj2 2)6zkZ[O. l U$>6U$v%aWDp;\tL tFSa'|f2+r\ 'M..US[b#lXt\_)$O4k>n~ȃ\qݫCTӺ*:, 6IGg W%ga.tZ3xzvN? -|U.si˴tMyLa%)F'ȔĈћ8Q'ū"6َMXʢ7ȶV/R+tݗeUC;I%6WnB#>]vd{x 1swP'XɫI/m~]|F5"O J9Q|a,Ka*iY=Fy-i=:$P!12.3^D;ayٖM̝W:۾oMV@ {KDTbdKIo6 »). hT;˧Է>KO77Q: 1"R_&6 A~{Rss sj6ImN]ȑ1FdU#C2i!iRy,`^lN~&5POKztLSL!JͶtq,)9 )sv^jx &E,.@ hۈ˙:U~qJ(( B;~ߣ|.５"^XXµSq$[2#xY1C4 k4\~S` \B%'Tڶ?I K+| H&8RC&:VVtZA 6a'}\?Joz/g CQd!nC8J8P2WM[ zsqwo;w% [&ˏL %$-W>-H^z ?o^x "b Y&p ffOMyxv[:|= q'p kk41|}D_}z %TGgQE TK{; BGKz.7J1v.߳a-+&(9Ѳhk xzR6֏5OVa¼+! ^lsqG`dytmþfDA%B3 ahGڹܰީl^>j y30`a%o nSR &X+Czy,ЗFU_m\ 'I3!ꗍf!gKﻬt6jx?Y.oL_mk a ⫥[ O /f=r^\ &|'Dqayˀ_$cXX}I 2ߝ`)?tE ;w nN8' \-kvD%G4)` \? 9XF "fc _ /sl[ \#UWE P:I %ɄӫaTL~'-dvcF eo10Jz x8e IARD*umw@(؇c.}|\{Rl*W tϴR?N{ՐVl\X˂Y|EԞ%;a+  =Ї\e%l 厘K; 10CD$\I>'2 ld?LCܪttf/ _ peCmMޝu б?%$._N,fx -ckeg}ZnLl]\'f0z Or{\t1pd0  f޴^h+i w9U4jiYAʫ`(Jn..))g$o/k> mt5Îa)=r@ԽDث'㵦0Ŷhۖր^]c*^cMV ״x+"@8+h*BdF ڼtfãϬ,|6Q[6 R@kyԚQ ... = %5  Ĝ@1qkPY1Ux5'a- Pd6a o(quˮ5 EZ p*?rƉͮJ@G= T&*H"h;N^ħ'fG(crWK5ek?e;!BXfEd£8d0CE2̵'ڎ8z[vh:pJh GzL!FleU*ư߮9+ӏE{"!Cj+$p,}|(N ټ@kx:Lݎ[Yvy!##拽&!]B ' QUmV*lzCV(@q 0G%!L X XOުn+VҋaQۢ=z%Opgg#yf(~`LNAο|a9Ws/-&9cK˕ll4ڞV >8-Emi ȁAd[|pQf4Q6;͚F% b \mcbZ]{==Y'Y*X/|~>=UߒY)>XXX;eW?8se?Yi t>4 =V ڒŅK !@ {d5u VU d2 EtӤEO ^߬X'|)iY5 6Qwo2v@|1a86f EYQ\d@ KH A "VǣbGo{. æ=a>>'.Cyk} 48p#i!FX0D.pgF@h_:IeS3|Co=-u $qRZ=. kj'}r +qΦ!.UxtJ+V/{)`\)- ... :?!O5gsE()P| b nA? fs2 oJB3,{T76!kxH &Qvt M0a /AB,,#$іGuݳ3  :l,3 J# of"` M 4-vAm*A[*Ү:-y|7}Rr-NE=zti -n3#D d(kt%ΰ5oI4h^&cI rR6qlR ;Z:=XWt98 z:"HSu5p}ߦa`Ӱy :X ~7o% =atnMnW54JίX:_ 7.LMWlx!e=x$3Qe6;4-C`V]Ϙ#^*=Y#]VQ+sX~(R{X C}Nd ߝwyg_73ɜO>kAzCSH 輶Lpnצ@ 9]*7/H6ɸ}c Fi [c0GpUHksV*=ho"[G*ΰucVJ39^bݭn~L@X 'B$ʴ-f^ lr_]pюq-'1 /s#%x1$XNd v=xOK;wi_ `p̡SS P+;P H} г&fh)'N¿YbJ1]][FEX ~K"[e䗗" Zeswg(NBc$|lV `/VS pQO=6g*cyU  7+sq #9v/-O1p鬠ٔid0Ez}4ajFWSl1$2WuCFԕs$ S;S)R|n 0_A[U;q?N(ىx38L=;?ީ.v\ˎ'~D Mݝq0ǝ \ j9vڨU'S kc ×wbHN B ?)ym)`%/ J*}{WzR -nH5,s\#Ygf 8-ێ5ҷ:TSl;,ٴOX9   Y *(Mk|o:F~GFT n'tPh͏t] K  eJA[f[# uXI#Bo׼i 8QCLm/4S^jPN? xȵYWt 5 "l&2>*s]#jIIzC"&}F6_VMF~G5&$k;MCtx9? Xy'B5i jqn`u"v\\م|%$ٌNJ>SJ@CJ3 mr4h,y( mgntw̬6'a4ImGRL >~5>ťT?p1oFjWV$ .+ YqͲqT6=6V߬[1Xgm]/!腜LE_ZhY ҂uDsAbCYOV |;V#=5q$.{&zX5Nl3KU); %|>21HyDIga a Z%q _SɝDX9 KW@ϗ j=PZl4͐z*NVbxEִOrcİ&:gjF5{ ! @'!^^n5qEM=e)4,E/"LsX*MOEыgF@G 8 A vZ>tu7l 憓h0НQujDduֳN\ &5uM|4 .w!e1k543߄[^+s'} ǏvC '{S>O5ENTT)"#YbME}T哗oqQwߝ9s'H2ڛ8b®5kH~7р.:ɒ )Z L.Uae U|:O,A}woߟIT" oaOw+_P#Ɯ%ˣ!t4hh_Y2.$wMU4',GW 8^5 _L.ɦx'8C-+_ ' )&6sb/~j ]bwc&ȔV>w8=PJcjr J_MȳmQ$+c~,ȴ Y ڹF"%Lsw"q(.SIm_]DR)VFꐇR ~ѵ>)?Ru8y _A/~uU8BcEv%|q3Y4J-';x"} INR.нNWEDl " : =򗐉kϮ@9LӥGHV8\!z 3`)RG]m; wU] ,U2hh = eY ,[{u{%Q]mPńvIb#lyUQ#sU.нRb"N^{}w nx3z[ w 1!/JRA]Ume=G QH7T` KlPH}"Y`h: / =Km}=0u8lEySRylBD@3ٰe87OCwf wxqx"@"}~6 2Uoz:`uUO>ixHgYl \u`|b1Гn>>6[C0Y*AT PXQ(h ~T\I EErSpLYqig:Ms=Q:>Zf[ʝVSص) ^> =.cs:7b,4HB9Q%r3on(sޝ;Exs;6>_ _ ۷}O^ߙY4D{jѲp3|/&-RX@W Ka!ћ3 zLCM#wbI=ˌCJ' &KCxQafP/Qm%>Xvjؘ;T ВS)V>kž:)Wʉ!;} ؤ\*.{ϊ Ľj%t umka_56 b A$Cvq uI`O6yޮ׶O|h;Bٿ #߯ ̣%ڔc[|kˬ&TÝ ,܍(6M| ãV~=sz 48 G'gS ... R\(ݙП(\ǞU @&7 8I"(L7,*K1p*Jc*SJc`~DR20TȆL T2,pT, b ! 2D:F10I VLbԊQ*+" 3@:B #"  Đf'` e$PT }v=ZnN >CtN%pldi%"0ƀ2 d@ ݤ~`w5wqa |"$'xV&_6_@jH-~֋*zؑK35#je#E#ĀތCwg!ٛ: b| 8 N  0z(I:t v M ;)"$CT0 ' Z S%I|C{@~!A Q2@&%`x ` K;`t$#\M.& PT@Vg &\%;G~,A{ 5(xO0 >& ?]Ch!4gWeA E{>Y M5HS)Ԛ9m)3_;W&2e:2fڕvJyTgR}@8Cz5L{a}mFl Mw18j9k xO8AH`" / XK((tҰ0rv喜 B*`feVXk7BQ@wy4$Iuq|6{ i ... YZZw XX Whz[\ry_f-HFR $B+͗.d`V #ĸiH)rkQgl%j,IzY 5͋_^93" o(cnud=:\~>>2+]¹N=dXq2o)2ļYUZ?c|.~|?}QW+,sEt X!C,ȸ| [VuyBG/Z>v֭r.Vw%պIK$D A7%;Ed *nm`N}6Urn?sG5G ~f#)Uש,#Q)KJH_f,ѻ "|Toku+#1 cD9cL &!Ґ ?8&^,sU?NngTk W xOکxv\Dg.$˅`iyU_-kܤDYp:~ 2?)ԉ0lh9t5nV8vԂg U" Neҙ3vo V=#q:ƞ-b 7 fdCǵ^d (:&oB1.US!墕0u8 6 ȳ2 @,O2e-*M=9F!&1Z7K tf0C֊T= J",!f*%vvVgl mB)_6ۆ?&p U'Xc_X[穜m}ÙT0Ju ZNgzL=!1}6s k~1b6 ݲUP?C oo+=%煹5t6Rc"{o o-B.PF_რГI12ˮ zjiQ8ˈX`p 9wOЌ~ j S  daXekm'Y52a[]}Л 3ƚhǬۧݐ_rD4KNS{ۯ 5 xߍC|J J=3$C#3\8 /v[w߽8̈Xc^ ʢV^Rm"E33B뜟tɫ Yb.AiU٤&t #?Bo5= .WU/^Q wI"1%: I+ O pl˖c>=P7 3#WZ3 iOwba_k$coHw>1㺄d3)JH>>A _Ƭ IنcOq6jP1ʃbb\PKr2r+HZwԵձ#~'YGΧ! qH"s:öh`+,3"!Ժ#jdZyS샂:!?Sa W+M 'D tkK^| W^KaVA._2uP9ngx 0ցڠ%VmEYd䎪n]WNrKr˱jbmW۳s7M^/e r=چMs 8 8!"Is/cF%uh/٭\"Ck; ?) |Y-Dr`! >m1.+nӟlKh [PXgb# C L:6n `T??VgF=- Dݩ>%_84#+BZ@hJ_#LyGy/4h(KVA (潵xv ᜧ"9* yp(j9p wt"/D'Z{z}o;nV!YcY נ|Y -N{$lYC"cĻV2sK [Zx툵#xﰤDD1Qw. li.?X=I)h?#?bFƨDG! }vKҋVbe)'5$;wUoon a ^d/ixsf s+ei ls .@ѿC 1u^8u~o^i~&NoVEU7)mQ}[=Sݓٷ} *k-j[5{Z x{'6h~z}'4'v:NV57I?s?RǖemχhTa:U} ޢ 56V5z3%^|y|3lHQRxgkCjs_ VKRͿ7_ * ~ ~5S * ! Ho4; 4O)oV&Q͛ռEBF#f1>3Cg QyU+A5k-5?\_k5 5kj~fk~#jr5o=_/ij~t* Cj~ʇ_>T#V ߦ> Sj8M'_Oi*EԼ}Ӧj~z?{Kjj~jj~sj&h9tBuS[ ... g,کp~޳ Z_*\܀p np=*uy=^?_ !7yޔ7/ނ5ox;:|" ??q~i~y~AXg~Q̯_*Ư ~b ! a","9QGD#X4/EG/~b%ƊbL,+bNߋK(v=b'8$#(m1v? co 0q8n0Nq8o\0~6.Wq͸nf0n qόidEYI>)+˧dYUVO겆)䳲|N֑ue=Y_>/_ 䋲|I6eT6/|׫j#d;|C)-Q&N2Ev]۲+){weo#ߗ}e?_~ ? r $?'r *rTh9Fx9ANd9ENs\9OΗ BH.%r\&sR~!Wr\+r(7/f"[7rVn {S w nG~y@ ayD ?c } :!:1:):9:%:5:-:=:#:3ub~]['pth%'p|!^ ߅#bH1NP p)oɿ!vV, FIM˴XASkKC?N3,.u_~έiZں զtiw5/%_yKmV 0a Zmܩ Q}M'j cor5m݃CxȌ%ݿj>,T-Uo;?VF/W& ... kL%S >69&>1UL>lVvovz soGoD "gr# YʾP}AP}`hLh ٠ܮn70Qѹ2jld:G6tP;B;?אPg fC zoPꆸf՝QDw_auƉd7-"BnQ0FH8rmṞ[RtK"ŏt+9[٭"*Uj"ǭ:n]Qŭ^) ݫEuDtu;)q)IYJr-*[XjU(BBQjB***x*QPZ2*V UDB U$h =f#~d Ċ(@yO@/=Zh%3ݵh IPEQTMҦL̐(AeeY2 uE YuEmYe yTGZ %y閲 -N{9Vl?doFyE,ٌҌxANTEܛC=)Лqoiσp~a1y Ly9 nwήt:+invK\7Wp|q[ݭ!zڢ[ϭ'nvW[Fn#׽m*.6*zz;Š")E Rc(*UlUV!ZEIVQUDG* ũU[Imp&B?ۗQ!6^cr_2Ǚ ܉ȩ~>-= PBvy;TM 5ODkn5>\9`a,I1fgtihGK B%i Zד0zZRPh`..\*g| ... 2SBAX-aAbN5;c*P$ɛ#JAslݮ%x:ǹvOCC418yrýMSxa&f.# ГQvP>m,_?#Ё0.^ _w;yp呅 cڅCvb:A-+Va" ɸ%xD6y >y)  t mwEÁˣ18UYSǻe p Xy,6厎 j-bf-y=jЃ{= 3 ^6Ki(ΌfxϢ F{ n I Cgc2 v~@3@s@327 ,  j aS ]kFKMZN.Us]J. ... M'dXŶ. mMUbq]|Ɗvˁ_hBw?{Vx\t"z%P;H\-NB~% ^!|G3ԣ 9⾪P[8k28 :[1-6 rd 7TT~DlKdS_39'2[{z4AyhC7͢]bC.vޣY~dv\|eQ1 q /76x#r71 ̑!R 34'3 Zvw >Ȳ:eE2 c2bΑZVauPHDl 7ƀm/[ \#@:a3NIюeʻ0 rJdc8%bwo.ʮ3GZNw+>B"ic9 ͨ)?H],ڠgg#%cnz(;g ~(h7Q߇H/sucy?m|kJ p 4e\y:΁:[\'4}dLP.!ɘ.,cӊbUcrpشǆJNYcIusuז.Dɹ+)% rvݹZ;rvRE>ͱtÅ2\h icӨG%$KL&UI#v# _FhHJ#hǄJa i30% U# }C\MR@E1FR5]~Z.(9FlTat|j)_ d_d4W3S]K|'хLLE%> aۉI:i~f~' ... ?2lqc||q"w J?F)lG|qVd(GX]D\gH&d9u1UD m/|ⴷJ肃LJU+ miNkFpEClo f3@uU  6a>w2 iwmFmeEb_)Yh)q8 0"nJ}IOzU6U00 5o]rE0~X'mZJlL CƷIZ7ZG75#QCr|:d>\7cZ܊S7ZA5{iTZLvƧ-+ EZf5l5=TZM5lRFg5 2 Yj Z -)$ ˗JmM@bŧ@r^^4 QTulڰUhЕ  |3vΙ:k76c#c-Fwʬ5X  jhnf衺a(JfjItZkCg)1neܸ t!>PRۈ>dzr Իdr s 7@sC'?& Dd0 Žy$w]jx)WUG[Ė3/pZ2-CWQlW:(bcs%F\ٱ:Ԅ Yf\q* S \ o vPY#$OYuM>^+ڤiwf+ ~R5PR*/q5qe 4 p1+Յ >a`4'3̟3j64G ZV asכ檋=lMm;6LREۛYhMnr p Ph=r1k̹9) 9o nz,*  HqF?elP| 7X^2\06ʝ{d-k 7NyD}  x lN oFqq7ǅ h ߒI E#Hjv?=?- O >F  澇q SI =|;"yoBBh؋# ") Ƃ =0B6ЎՊ1AmRPH\աD0A;sp7}9%N 2 * G=RL-/okܞW$ XWL:H3 MW;V\ZzVM;Vf?T6~5Ǩ#yS;] ?P䆪cbG(nxȰ=_` gD0aWaд:q?B0C$ӄ jY5&cHj/}ӫ]KwagH`jjn$,|#uCo {y=7E7,J~W+֟y}/\ :jX 88mEt0vJ_pئ_9aӿ2x Y,wR+yAwl 6r4F[o1M
+
+===== VIDEO 12 of 47 =====
+video: https://www.livemint.com/market/stock-market-news/stock-market-outlook-us-fed-meeting-to-fii-flows-5-factors-that-will-dictate-sensex-nifty-next-week-11796530116057.html
+title: Stock market outlook: US Fed meeting to FII flows - 5 factors that will dictate Sensex, Nifty next week
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Sensex gained 0.55% to 83,796.94 and Nifty 50 gained 0.36% to close at 25,698.90 for the week after a strong November rally.
+- RBI hiked benchmark repo rate by a higher-than-expected 50 bps to 6% to tackle inflationary pressures.
+- On RBI policy announcement day, Nifty experienced volatility in the first hour but gained strength after 1 hour of trade and consolidated in a narrow range in the second half.
+- FIIs turned net sellers on Thursday Dec 3, snapping a continuous net buying streak that lasted over 1 month, though weekly total net FII buying remained positive at ~₹6,600 crore (with 95% concentrated on Monday).
+- US Fed FOMC meeting scheduled for Dec 8-9 with interest rate decision on Dec 9 at 2 PM ET (Dec 10 12:30 AM IST).
+- Spot Gold dropped by $79.26 (2.12%) to $3,654.30/oz (domestic ₹1,25,500/10g) and Silver fell nearly 5% to $43.79/oz (domestic ₹1,66,500/kg).
+- Brent Crude fell to $91.63/bbl and WTI to $83.15/bbl due to disappointing US employment data and rising US crude/fuel inventories.
+- Indian Rupee closed lower at 93.03 per USD despite RBI's 50 bps rate hike.
+## Niyam
+- [new/yes] RBI Policy Day Intraday Recovery Setup: On RBI monetary policy announcement day, wait for the first 1 hour of trade to absorb initial volatility; if Nifty starts gaining strength post the 1-hour mark, enter intraday long positions. | entry: 1 hour after RBI policy announcement if Nifty moves above its post-announcement 1-hour high | exit: Market close / end of day consolidation upper boundary | stop: Low of the 1-hour period post-policy announcement
+- [new/yes] FII Monthly Net-Buying Streak Reversal Macro Filter: When FIIs turn daily net sellers after a continuous buying streak of more than 1 month right around an RBI rate hike decision, expect a phase of index consolidation and profit booking. | entry: Reduce fresh long exposures or tighten trailing stops upon first FII net sell day after >30 days buying streak | exit: number nahi diya | stop: number nahi diya
+
+===== VIDEO 13 of 47 =====
+video: https://www.business-standard.com/markets/news/asian-stocks-mixed-as-nvidia-inquiry-widens-japan-s-nikkei-gains-1-6-126120300314_1.html
+title: Asian stocks mixed as Nvidia inquiry widens; Japan's Nikkei gains 1.6%
+channel: Business Standard markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** This is a general market news and syndication report covering Asian and US market indices movements, geopolitical updates, and macro news (Nvidia, Fed, oil). It does not contain any concrete, quantitative, backtestable, or actionable trading rules, setups, indicators, or specific entry/exit strategies.
+## Point-by-point
+- Asian markets showed mixed trends with Japan's Nikkei 225 up 1.6%, South Korea's Kospi up 3.1%, and Taiwan's Taiex up 1.8%.
+- Global technology and AI-related shares faced pressure and volatility due to scrutiny surrounding Nvidia and concerns over profitability vs. massive infrastructure spending.
+- Macroeconomic factors mentioned include expectations of US Federal Reserve interest rate hikes, US-Iran tensions impacting oil prices (Brent crude around $95.10), and currency fluctuations (USD/JPY at 160.94).
+- Individual corporate news highlights include SoftBank Group surging 9.2%, Tokyo Electron up 6.4%, Samsung up 3.1%, SK Hynix up 4.1%, and Berkshire Hathaway trading up 0.4% following Warren Buffett's death announcement.
+- Indian market snippets mention specific stock movements such as Thermax soaring 11%, Crompton Greaves falling 8% after CFO resignation, UPL slipping 3% ahead of preferential issue consideration, and Jio Platforms gaining 2% on Accenture JV.
+## Niyam
+
+===== VIDEO 14 of 47 =====
+video: https://www.cnbctv18.com/market/meesho-block-deal-softbank-arm-svf-meerkat-to-sell-5-2-pc-stake-for-rs-1406-crore-20045638.htm
+title: Meesho block deal: SoftBank arm SVF Meerkat to sell 1.2% stake for ₹1,406 crore
+channel: CNBC-TV18 market (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- SVF Meerkat (SoftBank affiliate) launched a block deal to sell a 1.2% stake in Meesho worth ₹1,406 crore at a floor price of ₹255.60 per share (3% discount to last close) with a 30-day lock-up period.
+- Stock momentum and institutional interest supported by MSCI Global Standard Index inclusion, projected to drive inflows of around $307 million.
+- Meesho Q2 fundamentals: Net merchandise value (NMV) up 23% YoY to ₹12,911 crore, net loss narrowed 68% to ₹132 crore, positive free cash flow of ₹345 crore, cash balance ₹7,048 crore, annual transacting users up 21% to 284 million, orders up 17% to 819 million, and festive NMV growth of 33%.
+- India extends duty-free import of raw sugar by 4 months.
+- Rubicon Research receives US FDA clearance for its Pithampur facility, eyeing commercial ramp-up by 2027.
+- NTPC Green declares commercial operation of 6.3 MW wind power capacity in Gujarat.
+## Niyam
+- [new/yes] MSCI Global Standard Index Inclusion Catalyst Setup: Go long or accumulate stocks upon announcement of inclusion in the MSCI Global Standard Index to capture anticipated institutional inflows. | entry: Upon MSCI Global Standard Index inclusion announcement | exit: Post-inflow completion or target achievement | stop: Number not given
+- [new/partly] Promoter/Large Shareholder Block Deal Discount Setup: Avoid buying immediately during large block deals by major entities (e.g., SoftBank selling 1.2% stake at a 3% discount with a 30-day lock-up) due to near-term supply overhang, unless fundamental turnaround outweighs dilution. | entry: Avoid entry during block deal overhang / 30-day lock-up period | exit: N/A | stop: N/A
+- [twist/yes] Sugar Sector Duty-Free Import Extension Filter: Go long on sugar stocks when the government extends duty-free import of raw sugar (e.g., 4-month extension). [Note: Related to AI-66D27D twist/continuation] | entry: Buy on government notification extending duty-free raw sugar imports | exit: Target based on margin expansion or policy expiry | stop: Number not given
+- [twist/yes] Pharma USFDA Facility Clearance Ramp-up Setup: Go long on pharma stocks upon receiving US FDA clearance for a major manufacturing facility (e.g., Pithampur facility) targeting commercial ramp-up. [Note: Related to AI-A65559 twist/continuation] | entry: Buy upon official US FDA facility clearance announcement | exit: Target based on commercial ramp-up timeline (e.g., 2027) | stop: Number not given
+
+===== VIDEO 15 of 47 =====
+video: https://www.cnbctv18.com/market/meesho-share-price-1881-crore-block-deal-softbank-entity-likely-seller-stock-record-high-gains-shareholding-20046015.htm
+title: Softbank unit likely seller in Meesho's ₹1,881 crore block deal on Wednesday
+channel: CNBC-TV18 market (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Meesho me SoftBank affiliate (SVF Meerkat) dwara ₹1,881.6 crore ka block deal (7.3 crore shares at ₹256.6/share) execute kiya gaya.
+- Block deal ke sellers par aage 30 din ka lock-up period rahega stake sale ke liye.
+- Nifty outlook ke mutabiq 26,000 level wapas dhyan me hai aur trade deal sectors focus me hain.
+- Sarkar dwara raw sugar ke duty-free import ko 4 mahine ke liye badha diya gaya hai.
+- Rubicon Research ko Pithampur facility ke liye US FDA clearance mil gaya hai jiska commercial ramp-up 2027 me hoga.
+## Niyam
+- [new/partly] Block deal ke baad sellers par 30 din ka lock-up period lagne par immediate secondary market supply restriction ko monitor karein | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+- [twist/partly] Rubicon Research jaise pharma stocks me long position lein jab company ko major manufacturing plant ke liye US FDA clearance mil jaye aur 2027 tak commercial ramp-up target ho | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+
+===== VIDEO 16 of 47 =====
+video: https://www.livemint.com/market/stock-market-news/defence-stocks-to-buy-nomura-picks-hal-bel-and-ge-vernova-t-d-sees-up-to-43-potengains-check-targets-rational-11796804607411.html
+title: Defence stocks to buy: Nomura picks HAL, BEL and GE Vernova T&D; sees up to 43% gains | Check targets, rationale
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Nomura has given a Buy rating on Hindustan Aeronautics Ltd (HAL), Bharat Electronics Ltd (BEL), and GE Vernova T&D India based on government infrastructure and defence spending.
+- HAL target price raised to Rs 6,588 (CMP Rs 5,500.40); near-term trigger is the likely delivery of the first tranche of Light Combat Aircraft (LCA) Mk-1A jets in early 2027, with expected EPS CAGR of 19% from FY26 to FY29.
+- BEL target price set at Rs 520 (CMP Rs 409.00); order book expected to double to Rs 1.36 trillion between FY26 and FY29, with EPS CAGR of around 17%.
+- GE Vernova T&D India target price set at Rs 6,090 (CMP Rs 4,256.00) with expected earnings CAGR of 30% from FY26 to FY29 driven by power transmission infrastructure and exports.
+- Macro projection: Central government capital expenditure expected to grow 8-10% in FY28 after an estimated 14.3% increase in FY27; defence allocations expected to rise 10% YoY to Rs 8.3 trillion in FY27 with defence capex up 18% to Rs 2.6 trillion.
+## Niyam
+- [new/partly] HAL me positional/long-term long entry lein jab CMP ~Rs 5,500.40 ho, target Rs 6,588, takat strong manufacturing order backlog aur early 2027 me LCA Mk-1A jets ke pehle tranche ki delivery ke catalyst par | entry: CMP ~5500.40 | exit: 6588 | stop: number nahi diya
+- [new/partly] BEL me positional/long-term long entry lein jab CMP ~Rs 409 ho, target Rs 520, jab company ka order book FY26 se FY29 ke beech double hokar Rs 1.36 trillion tak pahunchne ki ummeed ho | entry: CMP ~409.00 | exit: 520 | stop: number nahi diya
+- [new/partly] GE Vernova T&D India me positional/long-term long entry lein jab CMP ~Rs 4,256 ho, target Rs 6,090, power transmission aur distribution infrastructure invest/export growth ke adhar par | entry: CMP ~4256.00 | exit: 6090 | stop: number nahi diya
+
+===== VIDEO 17 of 47 =====
+video: https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13748&Mode=0
+title: Implementation of Section 51A of UAPA, 1967: Updates to UNSC’s 1267/ 1989 ISIL (Da'esh) & Al-Qaida Sanctions List: Amendment of 03 Entries
+channel: RBI notifications (article)
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+1989 (2011) and 2253 (2015) concerning ISIL (Da’esh), Al‑Qaida and associated individuals, groups, undertakings and entities enacted the amendments specified with strikethrough and underline in the entries below on its ISIL ... the Charter of the United Nations. QDi.340 Name: 1: EMILIE 2: EDWIGE 3: KONIG 4: na Title: na Designation: na DOB: 9 Dec. 1984 POB: Ploemeur, France Good quality a.k.a.: na Low quality a.k.a.: Emilie Samra Konig Nationality: ... QDi.342 Name: 1: OUMAR 2: DIABY 3: na 4: na Title: na Designation: na DOB: 5 Aug. 1975 POB: Dakar, Senegal Good quality a.k.a.: na Low quality a.k.a.: a) Omsen b) Oumar Omar Omsen Nationality: Senegal Passport no: na National ... CHERIF 3: na 4: na Title: na Designation: na DOB: 26 Aug. 1982 POB: Paris, 20th district, France Good quality a.k.a.: na Abou Hamza Low quality a.k.a.: na Nationality: France Passport no: na National identification no: na ... and strictly follow the procedure as laid down in the UAPA Order dated February 02, 2021 (amended on April 22, 2024) annexed to the Directions. 6. Updated lists of individuals and entities linked to ISIL (Da'esh), Al-Qaida
+
+===== VIDEO 18 of 47 =====
+video: https://www.livemint.com/market/stock-market-news/bloom-energy-space-x-elon-musk-link-multibagger-mtar-technologies-share-price-up-33-in-5-days-why-buy-or-avoid-11796185900322.html
+title: Bloom Energy, Space X, Elon Musk link! Multibagger MTAR Technologies share price up 33% in 5 days - Why? | Buy or Avoid?
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- MTAR Technologies supplies precision-engineering components (particularly hot boxes and is the sole supplier of electrolyser units) to Bloom Energy, which accounts for 55-65% of its total revenue.
+- A key fundamental catalyst is emerging from reports that Elon Musk's SpaceX plans to use Bloom Energy's fuel cell technology to power its proposed $24 billion AI data centre at Starbase, Texas, driving fresh order expectations for MTAR.
+- MTAR has a record order book exceeding ₹5,000 crore and management targets 80% revenue growth for FY27 alongside a sixfold expansion in fuel cell manufacturing capacity.
+- Technical Setup by Mayank Jain (PhonePe Invest): The stock broke out above its short-term 20-day SMA (₹5,865), 50-day SMA (₹6,689.90), and 200-day SMA (₹6,118.70) in a single move on the daily timeframe, trading near ₹6,999.
+- Immediate technical resistance is placed at ₹7,200–₹7,300, and a sustained daily close above ₹7,300 can trigger a continuation move toward the ₹7,700–₹8,100 supply zone.
+- Dynamic support levels include the 50-day SMA near ₹6,689.90, a cluster support between ₹5,865 and ₹6,120 (20-day and 200-day SMAs), and a deeper structural floor at ₹5,200–₹5,350.
+## Niyam
+- [new/yes] MTAR Technologies me positional long entry lein jab stock 20-day SMA (₹5,865), 50-day SMA (₹6,689.90) aur 200-day SMA ke upar sustain kare aur ₹7,300 ke upar sustained daily close de | entry: Sustained daily close above ₹7,300 | exit: ₹7,700 to ₹8,100 supply zone | stop: 50-day SMA near ₹6,689.90 (dynamic support) ya deeper floor at ₹5,200-₹5,350
+
+===== VIDEO 19 of 47 =====
+video: https://economictimes.indiatimes.com/markets/us-stocks/news/marvell-stock-falls-after-earnings-6-key-things-investors-need-to-know/slideshow/136359339.cms
+title: Marvell stock falls after earnings: 6 key things investors need to know
+channel: ET Markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Marvell Technology shares fell ~4% in extended trading on December 1 despite reporting record Q3 fiscal 2027 revenue of $3.16 billion (up 52% YoY).
+- Adjusted earnings came in at $1.11 per share, and data centre revenue surged 75% YoY to $2.65 billion (accounting for 84% of total revenue).
+- Results offered only a marginal surprise against expectations: revenue of $3.155 billion was just $5.2 million above the midpoint of previous guidance ($3.15 billion).
+- Non-GAAP gross margin declined by 1.3 percentage points YoY to 58.4% (from 59.7%), showing revenue growth did not translate into equivalent gross margin improvement.
+- Proposed all-stock acquisition of Lumentum with an implied enterprise value of $115 billion overshadowed quarterly earnings due to shareholder dilution and integration concerns.
+- Q4 fiscal 2027 guidance: expected revenue of $3.9 billion (+/- 5%), adjusted EPS of $1.47 (+/- $0.09), non-GAAP gross margin of 59-60%, with data centre business expected to more than double YoY.
+## Niyam
+- [new/yes] Avoid buying high-growth AI semiconductor stocks post-earnings when quarterly revenue beats guidance by an extremely narrow margin (<$10 million), as lofty market expectations are already priced in. | entry: Do not enter / short or avoid long accumulation | exit: Exit existing long positions prior to earnings if whisper numbers exceed guidance midpoint by a wide margin | stop: number nahi diya
+- [new/no] Avoid or reduce exposure when a high-valuation technology company announces a massive all-stock mega-acquisition (e.g., enterprise value > $100 billion), as equity dilution and integration risks often outweigh near-term operational growth. | entry: Avoid long positions or trim holdings upon announcement | exit: Book profits on announcement of massive all-stock takeovers | stop: number nahi diya
+
+===== VIDEO 20 of 47 =====
+video: https://www.livemint.com/market/stock-market-news/pc-jeweller-share-price-rises-77-in-6-months-whats-driving-the-rally-should-you-buy-sell-or-hold-what-experts-say-11796710269737.html
+title: PC Jeweller share price rises 77% in 6 months: What's driving the rally? Should you buy, sell or hold - What experts say
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- PC Jeweller reported strong Q2 FY27 results with consolidated net profit rising 58% YoY to ₹330.66 crore and revenue up 28% YoY to ₹1,054.47 crore.
+- Company completed full debt settlement of ~₹3,000 crore by repaying all 14 consortium banks in September, drastically reducing interest costs.
+- PC Jeweller plans to open up to 100 large-format showrooms over 12-18 months using an asset-light franchise model along with launching demi-fine, lightweight, and lab-grown diamond jewellery brands.
+- Enrich Money analyst Ponmudi R highlights MCX Gold key technical levels: immediate resistance at ₹1,31,300-₹1,32,000, next resistance at ₹1,35,000-₹1,36,000; support at ₹1,27,300-₹1,28,000, next support at ₹1,23,000-₹1,24,000.
+- Choice Broking analyst Hitesh Tailor notes PC Jeweller technical setup: strong support base at ₹13.80 (20-week EMA + 50% Fibonacci retracement level), reclaimed 38.2% Fib level at ₹15.31; resistance at ₹17.15 (23.6% Fib level) and target near peak of ₹20.
+- SAHI Head of Research Gaurav Arora notes momentum trigger above ₹16.40 for PC Jeweller while warning of risks including equity dilution from debt repayment, gold price volatility, and low tax components.
+## Niyam
+- [new/yes] MCX Gold: Go long on a sustained breakout above ₹1,31,300 - ₹1,32,000 targeting ₹1,35,000 - ₹1,36,000. | entry: Sustained move above ₹1,31,300 - ₹1,32,000 | exit: Target ₹1,35,000 - ₹1,36,000 | stop: number nahi diya
+- [new/yes] MCX Gold: Go short or expect deeper correction on a breakdown below ₹1,27,300 - ₹1,28,000 targeting ₹1,23,000 - ₹1,24,000. | entry: Decisive break below ₹1,27,300 - ₹1,28,000 | exit: Target ₹1,23,000 - ₹1,24,000 | stop: number nahi diya
+- [new/yes] PC Jeweller: Buy/Hold above ₹13.80 (20-week EMA + 50% Fibonacci retracement) or on sustained move above ₹17.15, targeting ₹20. | entry: Rebound holding above ₹13.80 support or sustained breakout above ₹17.15 | exit: Target 1 ₹17.15 (23.6% Fib), Target 2 ₹20 | stop: Weekly close below ₹13.80
+- [new/yes] PC Jeweller: Enter momentum long position on a decisive breakout above ₹16.40. | entry: Breakout above ₹16.40 | exit: number nahi diya | stop: number nahi diya
+- [new/no] Turnaround Debt-Settlement Investment Rule: Accumulate stock when a distressed business completes 100% bank debt settlement, reports sharp net profit and revenue recovery, and plans asset-light franchise expansion. | entry: Post announcement of full bank debt settlement combined with strong YoY quarterly profit expansion and asset-light retail expansion plans | exit: number nahi diya | stop: number nahi diya
+
+===== VIDEO 21 of 47 =====
+video: https://www.livemint.com/market/stock-market-news/asia-markets-stage-relief-rally-after-us-fed-rate-hike-sensex-nifty-in-focus-11796865946452.html
+title: Asia markets stage relief rally after US Fed rate hike; Sensex, Nifty in focus
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** यह एक दैनिक मार्केट समाचार रिपोर्ट (news wrap/commentary) है जिसमें US Fed के 25 bps ब्याज दर बढ़ाने के बाद एशियाई बाजारों, टेक कंपनियों (Nvidia, Broadcom), बॉन्ड यील्ड और कमोडिटी की प्रतिक्रिया बताई गई है। इसमें कोई टेस्ट करने योग्य ट्रेडिंग रणनीति, एंट्री/एग्जिट नियम, स्टॉप-लॉस, टारगेट या निवेश फ्रेमवर्क नहीं दिया गया है।
+## Point-by-point
+- US Federal Reserve ने अपनी पॉलिसी रेट में 25 bps की बढ़ोतरी कर इसे 4.00%-4.25% की रेंज में पहुंचाया और आगे और बढ़ोतरी के संकेत दिए।
+- बाजार द्वारा फेड की इस हॉकिश चाल को पहले से डिस्काउंट कर लेने के कारण एशियाई बाजारों में रिलीफ रैली देखी गई (KOSPI +3.5%, Taiwan +2.4%, Nikkei +1.8%, MSCI Asia-Pac ex-Japan +1%)।
+- Broadcom के Q1 रेवेन्यू गाइडेंस के मजबूत रहने से कस्टम AI चिप्स की डिमांड को लेकर बाजार में भरोसा बढ़ा, जबकि Nvidia ने अपनी 10-Q फाइलिंग में रेगुलेटरी और लीगल जांच का खुलासा किया।
+- US 10-year ट्रेजरी यील्ड 4.961% पर पहुंची और डॉलर इंडेक्स (DXY) 104.70 पर रहा, जबकि ब्रेंट क्रूड ऑयल $89.83 पर स्थिर रहा।
+## Niyam
+
+===== VIDEO 22 of 47 =====
+video: https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13747&Mode=0
+title: Implementation of Section 51A of UAPA, 1967: Updates to UNSC’s 1267/ 1989 ISIL (Da'esh) & Al-Qaida Sanctions List: Removal of 03 Entries
+channel: RBI notifications (article)
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+SHAFI S. M. S. ALAJMI Low quality a.k.a.: Shaykh Abu-Sultan Nationality: Kuwait Passport no: a) Kuwait number 03111298 b) Kuwait number 003111298, issued on 16 Sep. 2010, issued in Kuwait, expires 15 Sep. 2020 (in the name ... Khalil Low quality a.k.a.: a) Iyad al-Toubasi b) Iyad al-Tubasi c) Abu al-Darda' d) Abu-Julaybib al-Urduni e) Abu-Julaybib Nationality: Jordan Passport no: a) Jordan 654781 (approximately issued in 2009) b) Jordan 286062 ... the ISIL (Da’esh) and Al-Qaida Sanctions List may also be found on the Committee’s website at the following URL: https://main.un.org/securitycouncil/en/sanctions/1267/aq_sanctions_list/procedures-for-delisting . 4. The details ... action in terms of Chapter IX of the aforementioned Directions and strictly follow the procedure as laid down in the UAPA Order dated February 02, 2021 (amended on April 22, 2024) annexed to the Directions. 6. Updated lists
+
+===== VIDEO 23 of 47 =====
+video: https://www.livemint.com/market/stock-market-news/koltepatil-shares-jump-11-today-on-high-volumes-gain-17-in-1-week-should-you-buy-expert-suggests-this-strategy-11796878752450.html
+title: Kolte-Patil shares jump 11% today on high volumes, gain 17% in 1 week: Should you buy? Expert suggests this strategy
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Kolte-Patil Developers shares surged 11.4% with exceptionally high trading volume (more than 30 lakh shares traded by 10 a.m., which was 23-32 times the 1-week and 2-week averages respectively).
+- Jigar S Patel (Anand Rathi) notes a technical breakout on the monthly chart indicating an improved broader price structure.
+- Immediate resistance is identified near the ₹555 level (previous supply zone), requiring a decisive breakout for further bullish continuation.
+- RSI across major timeframes remains bullish, supporting a positive bias across short-, medium-, and long-term charts.
+- Recommended strategy for the stock: Adopt a buy-on-dips approach while monitoring the ₹555 resistance zone.
+- Fundamental backing includes record quarterly sales (₹1,019 crore in September quarter, up 52% YoY), record launches (Vyana at The Reserve in Vadgaon, Pune generating ₹616 crore), and strong realization at ₹7,829 per square foot.
+- Institutional backing includes Blackstone's strategic 40% stake acquisition and rising foreign institutional investor (FII) shareholding.
+## Niyam
+- [new/partly] Kolte-Patil Developers Monthly Chart Breakout & Buy on Dips Setup: Buy on dips when stock exhibits abnormal volume surge (volume >20x weekly/bi-weekly average by 10 AM) accompanied by a monthly chart breakout, with a close watch on ₹555 resistance for confirmation. | entry: Buy on dips near support levels after an abnormal volume expansion (>20x average volume by 10 AM) | exit: Near resistance zone (₹555) or upon trend reversal | stop: number nahi diya
+
+===== VIDEO 24 of 47 =====
+video: https://www.cnbctv18.com/market/hyundai-motor-india-share-price-below-ipo-price-morgan-stanley-overweight-25-percent-upside-new-launches-triggers-20051273.htm
+title: Hyundai Motor India shares are back at their IPO price but Morgan Stanley sees the stock gaining 25%
+channel: CNBC-TV18 market (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Morgan Stanley identifies a valuation gap where Hyundai Motor India trades at a 10% P/E discount compared to Maruti Suzuki India Limited (MSIL) based on FY28 earnings projections.
+- The stock is considered a 'compelling entry point' when it trades at or below its IPO price of ₹1,960, provided the product cycle is gaining momentum.
+- Key growth triggers identified include double-digit volume growth (projected 13% for FY28), new product launches (Bayon CNG, electric SUV, Creta upgrade), and a rebound in export volumes driven by West Asian demand.
+- Sector-wide margin expansion is anticipated due to easing commodity prices, even if overall passenger vehicle industry volume growth moderates after FY27.
+## Niyam
+- [new/partly] Buy Hyundai Motor India when trading at or below IPO price (₹1,960) while trading at a P/E discount relative to Maruti Suzuki (MSIL) for FY28. | entry: At or below ₹1,960 | exit: Target ₹2,438 | stop: Not specified
+
+===== VIDEO 25 of 47 =====
+video: https://www.livemint.com/market/stock-market-news/nifty-50-to-hit-29-000-macquarie-flags-two-key-drivers-bullish-on-banks-autos-and-power-stocks-11797145888223.html
+title: Nifty 50 to hit 29,000? Macquarie flags two key drivers; bullish on banks, autos and power stocks
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Macquarie set a Nifty 50 target of 29,000 based on a 20x FY28 estimated P/E multiple.
+- Financial sector (37% of Nifty 50) is a key driver with expected 20% YoY EPS growth in FY27.
+- Bullish sectors: Large-cap banks, capital-market firms, automobiles, power, industrials, and consumer-discretionary.
+- FII inflows are identified as the primary catalyst for market re-rating, while domestic flows provide downside support.
+- India's MSCI EM index weight is currently ~14%, with potential for further inflows if it recovers toward its 20% peak.
+- Macro factors supporting the outlook: Declining crude oil prices, INR appreciation, strong GDP growth, and a shallow rate hike cycle.
+## Niyam
+- [known/partly] Overweight large-cap banks, capital market firms, autos, power, industrials, and consumer discretionary stocks. | entry: Accumulate large-cap leaders in these sectors. | exit: Not specified | stop: Not specified
+- [new/yes] Monitor India's weight in MSCI Emerging Markets index; increase exposure when weight trends toward 20%. | entry: Increase equity allocation as MSCI weight increases. | exit: Reduce exposure if weight peaks or declines significantly. | stop: Not specified
+
+===== VIDEO 26 of 47 =====
+video: https://www.cnbctv18.com/market/us-market-crash-dow-falls-1500-points-snp-500-trillion-dollars-rout-nasdaq-nvidia-inflation-ai-fears-20052584.htm
+title: US Market Crash: Key factors behind $1.5 trillion S&P 500 wipeout, Dow Jones tanking 1,500 points
+channel: CNBC-TV18 market (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Wall Street benchmark indices experienced severe selling: Dow Jones dropped over 1,500 points, S&P 500 lost 2.9% ($1.5 trillion single-day wipeout, cumulative $6 trillion shed from October peak with Nvidia contributing half), Nasdaq Composite fell 3%, and Nasdaq 100 declined 3.2%. CBOE VIX spiked above 26.
+- US KBW Bank Index fell 3%, taking its cumulative drawdown to 21% from the mid-August peak, officially placing the US financial sector (banks, asset managers, payment firms) into bear market territory.
+- Semiconductor and megacap tech stocks sold off heavily: Nvidia, AMD, Micron, Intel, SK Hynix, and Sandisk slid between 4% and 9%. Big tech (Microsoft, Apple, Amazon, Alphabet) fell 2.5% to 4%. Broadcom was the outlier, rising 2% on strong earnings results and positive guidance.
+- Root cause of market shock: US Fed delivered a 25 bps rate hike with hawkish forward guidance, followed by November CPI data (Headline -0.1% MoM, 3.7% YoY; Core CPI +0.2% MoM, 2.9% YoY). Sticky shelter, food, and auto prices pushed January 25 bps rate hike probability to 81% on CME FedWatch.
+- Cross-asset impact: Safe-haven flows rushed into US government bonds (10-year yield down to 4.91%) and US Dollar Index (DXY surging to 20-month high near 106). Conversely, gold tumbled over $100 from post-policy highs, silver slipped below $45, and Bitcoin plunged 7% below $47,000.
+- AI Capex and Infrastructure Financing Bottlenecks: Nscale paused construction on its flagship West Virginia data center ($45B multi-year deal with Anthropic) due to cash crunch and stalled Nvidia-backed credit guarantee negotiations. Nvidia regulatory filings confirmed financing delays among neocloud providers, causing CoreWeave (-7%) and Nebius Group (-10%) to tumble.
+- Corporate News Snippets: NTPC Green declared commercial operation of 6.3 MW wind power capacity in Gujarat; Marriott invested in OYO parent PRISM's ₹3,350-crore IPO.
+## Niyam
+- [new/partly] Jab neocloud providers aur AI data center developers (jaise Nscale, CoreWeave, Nebius) financing crunch ya delayed debt funding ke chalte capex aur construction pause karein, toh semiconductor aur memory chipmakers (AMD, Micron, Intel, SK Hynix, Nvidia) me long exposure cut karein ya short hedge banayein. | entry: Jab top AI infrastructure builders me cash crunch ya project halt ki news aaye aur chipmaker stocks me 4-9% selling pressure shuru ho | exit: Jab AI data center financing line-up confirm ho ya tech earnings commentary broad-based capex continuation dikhaye | stop: Leading semiconductor stocks previous week high cross karein
+- [new/yes] Banking benchmark index (jaise KBW Bank Index) apne recent peak se 20%+ girkar bear market territory me enter kare (jaise 21% down from August peak), toh financials (banks, asset managers, payments) me fresh long positions avoid karein ya relative short bias rakhein. | entry: Jab benchmark bank index peak se 20% drawdown breach kare | exit: Jab index 50 DMA ke upar decisive base breakout de | stop: Recent swing high ke upar closing
+- [twist/yes] Extreme risk-off liquidity crunch ke dauran jab US Dollar Index (DXY) 20-month high (>106) par spike kare aur Fed rate hike probability >80% ho, tab equities, precious metals (Gold/Silver) aur crypto me simultaneous long positions avoid karein kyunki safe-haven flows sirf sovereign cash/debt me aate hain. | entry: Jab DXY >106 ho aur Fed rate hike probability >80% ho sath hi VIX >26 spike kare | exit: Jab DXY retreat kare aur VIX normal cooling range me wapas aaye | stop: DXY trend reversal below key support
+- [new/yes] Broad-based tech sector breakdown (3-4% drop) ke dauran un select megacap tech stocks me relative strength long trade plan karein jo strong earnings delivery aur positive forward guidance ke dam par counter-trend green close (+2%) de rahe hon. | entry: Earning announcement ke agle din agar stock broader market selloff ke bawjood green (+2%) close ho | exit: Jab broad market stabilize hone ke baad 5-8% target achieve ho ya momentum candle low break ho | stop: Earnings reaction day ka low
+
+===== VIDEO 27 of 47 =====
+video: https://www.cnbctv18.com/market/us-fed-meeting-live-updates-december-2026-fomc-interest-rate-decision-kevin-warsh-markets-gold-liveblog-20051495.htm
+title: US Fed Meeting LIVE Updates: Fed set to announce final interest rate decision of 2026
+channel: CNBC-TV18 market (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Federal Open Market Committee (FOMC) ne benchmark interest rate ko 25 basis points (0.25%) se badhakar 4%-4.25% ki target range me kar diya hai (2026 ki doosri rate hike).
+- FOMC ne 2027 me kam se kam do aur rate hikes (jisse federal funds rate 4.6% tak jaane ka anuman hai) ka sanket diya hai.
+- US Fed ke chair Kevin Warsh ne kaha ki housing market me kamzori bani hui hai aur financial conditions ko tighten karne ki zaroorat hai.
+- October ka PCE (Personal Consumption Expenditures) price index 3.8% saal-dar-saal (YoY) bada hai jo Fed ke 2% target se upar hai.
+- November me US nonfarm payrolls me 6,000 jobs ki unexpected contraction dekhne ko mili, jabki unemployment rate 4.0% par rahi.
+- Bank of Canada ne bhi apan benchmark policy rate 25 bps se badhakar 2.75% kar diya hai.
+- Fed rate hike aur 2027 ke do aur hikes ke anuman ke baad US stock markets me giravat aayi (Dow Jones ~235 points, S&P 500 down 0.5%, Nasdaq down 0.4%).
+## Niyam
+- [new/yes] US Fed ke 25 bps rate hike aur 2027 me do aur rate hikes ke signal ke baad US equity indices (Dow Jones, S&P 500, Nasdaq) me short-term bearish ya cautious posture rakhein. | entry: US Fed policy announcement ke turant baad major US indices me weakness par shorting ya cautious exit. | exit: Intraday/Short-term downside targets ya market stabilization par. | stop: Recent swing high ke upar.
+
+===== VIDEO 28 of 47 =====
+video: https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-9-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11796776443017.html
+title: Stock market outlook today, 9 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Shrikant Chouhan (Kotak Neo) Sensex Level Setup: Fresh uptrend rally is possible only above 84,700 with targets of 85,200 and 85,500; downside correction below 84,300 towards 84,000-83,800.
+- Vatsal Bhuva (LKP Securities) Nifty 20 DMA Setup: Maintain buy-on-dips strategy as long as Nifty 50 trades above its 20-day moving average (DMA) and holds immediate support zone of 25,750-25,800, with a sustained breakout above 26,100 triggering the next upside leg.
+## Niyam
+- [new/yes] Sensex me 84,700 ke upar decisive breakout par 85,200 aur 85,500 ke target ke liye long position lein | entry: Above 84,700 | exit: 85,200 and 85,500 | stop: Below 84,300
+- [new/yes] Sensex me 84,300 ke neeche tutne par 84,000-83,800 ke target ke liye intraday short correction trade lein | entry: Below 84,300 | exit: 84,000 - 83,800 | stop: Above 84,700
+- [twist/yes] Nifty 50 me 20 DMA aur 25,750-25,800 support zone ke upar banaye rakhne par buy-on-dips strategy apnayein, 26,100 ke upar sustained breakout par naya upside leg shuru hoga | entry: Near support 25,750-25,800 or breakout above 26,100 | exit: Not specified | stop: Below 25,750
+
+===== VIDEO 29 of 47 =====
+video: https://www.livemint.com/market/stock-market-news/ai-stock-quick-heal-technologies-shares-soar-54-in-a-week-up-15-today-after-microsoft-warning-on-cybersecurity-buy-11796802463026.html
+title: AI stock Quick Heal Technologies shares soar 54% in a week, up 15% today after Microsoft warning on cybersecurity; Buy?
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Quick Heal Technologies broke out from a prolonged consolidation range of ₹140-160.
+- The breakout was accompanied by a sharp increase in trading volumes.
+- The stock moved decisively above its 10-day and 20-day Exponential Moving Averages (DEMA).
+- The daily Relative Strength Index (RSI) is currently at 83, indicating an overbought/overstretched condition.
+- Immediate resistance is identified at ₹225-230, with a support zone at ₹190-200.
+- Analysts suggest avoiding chasing the rally at current levels and waiting for a consolidation or healthy pullback for better risk-reward.
+## Niyam
+- [new/yes] Buy on breakout from consolidation range (₹140-160) with high volume and price above 10/20 DEMA | entry: Above ₹160 (post-breakout) | exit: ₹225-230 (resistance) | stop: ₹190-200 (support zone)
+
+===== VIDEO 30 of 47 =====
+video: https://www.livemint.com/market/stock-market-news/gold-silver-etfs-slip-up-to-1-ahead-of-us-fed-policy-decision-today-what-should-investors-watch-11796820529291.html
+title: Gold, silver ETFs slip up to 1% ahead of US Fed policy decision today; what should investors watch?
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** Is article me sirf general market news commentary hai US Fed policy outcome se pehle Gold aur Silver ETFs ke price movement par. Isme koi specific testable quantitative setup, entry/exit parameters, numerical rules ya naya actionable investment framework nahi diya gaya hai.
+## Point-by-point
+- US Fed monetary policy decisions, interest rate trajectory, aur inflation/employment commentary precious metals (Gold & Silver ETFs) ke liye key short-term catalysts hote hain kyunki yeh US Dollar aur Treasury bond yields ko prabhavit karte hain.
+- Hawkish policy outlook aur higher interest rates non-yielding assets (gold aur silver) ki opportunity cost badha dete hain, jisse bullion prices par दबाव banta hai.
+- Dovish stance ya rate-hike cycle ke anth ka sanket non-yielding assets ki opportunity cost kam karta hai, jo gold aur silver ko support deta hai.
+- Silver me gold ke mukable zyada volatility aur sharper price swings hote hain kyunki silver me monetary asset ke sath-sath industrial demand ki dual exposure hoti hai.
+- Major global economic events ke dauran ek din ki tez tezi ko trend reversal nahi manna chahiye jab tak broader trend ki confirmation na ho.
+## Niyam
+
+===== VIDEO 31 of 47 =====
+video: https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-3rd-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136399953.cms
+title: Gold trades marginally higher, silver rises 1% on MCX as US payrolls report nears: Gold Silver Rates Live Updates
+channel: ET Markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- MCX Gold needs to cross Rs 130,700 to extend recovery.
+- MCX Silver momentum strengthens as RSI rises and MACD turns positive.
+- Gold eyes breakout above $3,760 with next hurdle at $3,900.
+## Niyam
+- [new/yes] MCX Gold me recovery ko extend karne ke liye price ko Rs 130,700 ke upar cross/sustain karna chahiye | entry: Above Rs 130,700 | exit: Number nahi diya | stop: Number nahi diya
+- [new/yes] MCX Silver me momentum strong hone par tabhi entry lein jab RSI badh raha ho aur MACD positive ho jaye | entry: Jab RSI upar jaye aur MACD positive ho | exit: Number nahi diya | stop: Number nahi diya
+- [new/yes] Spot Gold me $3,760 ke upar breakout aur agla hurdle $3,900 par dekha jata hai | entry: Breakout above $3,760 | exit: Near $3,900 hurdle | stop: Number nahi diya
+
+===== VIDEO 32 of 47 =====
+video: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64185
+title: 27 NBFCs surrender their Certificate of Registration to the RBI
+channel: RBI press releases (article)
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+The RBI, in exercise of powers conferred on it under Section 45-IA (6) of the Reserve Bank of India Act, 1934, has therefore cancelled their CoR. i) Cancellation of CoR due to exit from Non-Banking Financial Institution (NBFI) ... Floor R No 201 & 203, Kolkata, West Bengal, India, 700071 Flat No.101, 1st Floor, Plot No.44, Chandragiri Colony, Adjacent To RTA Grounds, Trimulgherry, Hyderabad, Secunderabad, Telangana, 500015 511, Maker Chambers V, 221, ... entity due to amalgamation/ merger/dissolution/ voluntary strike-off, etc. Unit-2C, Trinity Building 226/1 A.J.C Bose Road, Kolkata, West Bengal, India, 700020 Unit-2C, Trinity Building 226/1, A.J.C.Bose Road, Kolkata, West
+
+===== VIDEO 33 of 47 =====
+video: https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/global-markets-5-key-triggers-investors-will-track-this-week/slideshow/136516838.cms
+title: Global Markets: 5 key triggers investors will track this week
+channel: ET Markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Global markets focus on US Federal Reserve interest rate decisions and potential 25 bps rate hike expectations.
+- US core personal consumption expenditures (PCE) inflation stands at 3.3% in October, exceeding the Fed's 2% target.
+- Monitor US November Consumer Price Index (CPI) data released after the Fed policy decision.
+- Track Broadcom's December 9 earnings report for indicators on the strength of the artificial intelligence (AI) investment cycle.
+- Cybersecurity sector positioned to benefit from rising demand for advanced encryption solutions amid digital encryption warning risks.
+- Monitor global central bank policy decisions including Reserve Bank of Australia, Reserve Bank of New Zealand, Bank of Canada, and Swiss National Bank.
+- Track emerging market interest rate and policy moves in Brazil (Selic rate at 13.75%) and Turkey (foreign exchange reserves and repo auction suspensions).
+- Evaluate China's November trade, consumer inflation, and producer inflation data to test the global economic growth outlook.
+## Niyam
+- [new/partly] Go long on cybersecurity stocks when major US technology or encryption warnings increase corporate demand for advanced encryption solutions | entry: On positive security demand catalysts or sector breakout following encryption vulnerability warnings | exit: Trailing stop or momentum exhaustion | stop: Below recent swing low or support
+- [new/yes] Monitor US Core PCE inflation reading (e.g., 3.3% vs 2% target) and upcoming CPI data releases as macroeconomic filters for rate-sensitive asset allocation | entry: Adjust equity/fixed income exposure based on inflation prints exceeding central bank targets | exit: When inflation normalizes toward target bands | stop: number nahi diya
+
+===== VIDEO 34 of 47 =====
+video: https://www.livemint.com/market/stock-market-news/glass-wall-systems-share-price-jumps-17-stock-rallies-65-from-ipo-price-what-s-driving-the-surge-11796889042155.html
+title: Glass Wall Systems share price jumps 17%; stock rallies 65% from IPO price — What’s driving the surge?
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Glass Wall Systems shares rose 17% on Thursday, taking total gains to 65% above the IPO price of ₹182 per share (listed on 16 September 2026).
+- Q2 FY27 financial performance: Revenue from operations increased 3.3% YoY to ₹131 crore, EBITDA rose 32.3% YoY to ₹38 crore, and Net Profit (PAT) grew 31.2% to ₹29 crore.
+- Margin expansion: EBITDA margin expanded to 28.5% (from 22.3% YoY) and PAT margin improved to 21.8% (from 17.1% YoY), primarily driven by escalation claims on receivables where associated expenses were previously incurred.
+- Adjusted metrics: Accounting for ₹9 crore of export freight costs (now initially borne by company and recovered from customers), adjusted EBITDA margin stood at 30.6%.
+- Segment-wise performance in Q2 FY27: Domestic façade business grew 7% YoY to ₹78 crore, international façade declined 16% to ₹37 crore, and fenestration business grew 69% to ₹16 crore.
+- H1 FY27 performance: Revenue increased 16% YoY to ₹239 crore, EBITDA rose 22% to ₹60 crore (25.3% margin), domestic business grew 33%, international declined 14%, and fenestration grew 82%.
+- Order book: Company reported an order book of ₹957 crore as of 30 September 2026, providing revenue visibility.
+- Management outlook: MD and CEO Eshan Hemrajani expressed confidence in significant revenue growth for FY27 over FY26, with EBITDA margins expected to remain broadly in line with the previous year.
+## Niyam
+- [new/partly] Glass Wall Systems fundamental catalyst: Monitor companies where EBITDA and net profit growth significantly outpace single-digit revenue growth due to margin expansion driven by receivable escalation claims. | entry: Fundamental accumulation based on quarterly earnings growth divergence | exit: Discretionary / Fundamental deterioration | stop: Number nahi diya
+
+===== VIDEO 35 of 47 =====
+video: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm
+title: Minutes of the Federal Open Market Committee, October 27-28, 2026
+channel: US Federal Reserve (article)
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+Button Submit Home News & Events Press Releases Press Release Please enable JavaScript if it is disabled in your browser or access the information through the links provided below. November 18, 2026 Minutes of the Federal Open Market Committee, October 27-28, 2026 For release at 2:00 p.m. EST Share --> --> --> --> --> --> The Federal Reserve on Wednesday released the minutes of the Federal Open Market Committee meeting that was held on October ... minutes are based solely on the information that was available to the Committee at the time of the meeting. The minutes can be viewed on the Board's website . For media inquiries, e-mail [email protected] or call 202-452-2955. Minutes of Federal Open Market Committee October 27–28, 2026: HTML | PDF Last Update: November 18, 2026
+
+===== VIDEO 36 of 47 =====
+video: https://www.cnbctv18.com/market/commodities/gold-silver-prices-crash-near-6-pc-key-factors-behind-the-fresh-sell-off-20048327.htm
+title: Gold, silver prices crash up to 5.6%: Key factors behind the fresh sell-off
+channel: CNBC-TV18 market (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- MCX Gold February futures ₹1,26,000 per 10g aur Silver March futures ₹1,53,000 per kg par slip hue.
+- International markets me Gold futures $3,649.33/oz aur Silver $43.45/oz tak correct hue profit booking aur long liquidation ke chalte.
+- US Non-Farm Payrolls (NFP) report bullion ke short-term trend ke liye primary catalyst hai: Weaker data tightening expectations kam karega aur gold ko support dekar $3,760-$3,800 tak le ja sakta hai; jabki stronger data dollar ko majboot karke gold ko $3,550 tak gira sakta hai.
+- Silver ki short-term expected range $42 se $46 per ounce aanki gayi hai.
+- Gold-Silver ratio badhkar 84 tak chala gaya hai, jo silver me gold ke mukable tez giravat ko darshata hai.
+- RBI dwara repo rate me 50 bps ki badhotri (6% tak) se financing costs badhegi aur short-term domestic gold investment demand moderate ho sakti hai, par akele yeh sustained fall nahi layega; sath hi real estate developers ke liye cost of debt badha kar leverage aur cash flow visibility critical kar dega.
+## Niyam
+- [twist/yes] US Non-Farm Payrolls Catalyst Setup for Gold: Agar US NFP data expectation se kamzor (weaker) aaye toh Gold me $3,760-$3,800 target ke liye long position plan karein; agar NFP data mazboot (stronger) aaye toh $3,550 target ke liye short position lein | entry: US Non-Farm Payrolls data release ke turant baad: Weaker payrolls par buy/long entry; Stronger payrolls par sell/short entry | exit: Long target: $3,760 - $3,800/oz; Short target: $3,550/oz | stop: number nahi diya
+- [new/yes] International Silver Range-Bound Mean Reversion: COMEX/Spot Silver me $42-$46 per ounce range ke mutabiq lower band ($42-$43) ke paas long entry lein target $46 ke liye, aur upper band ($45-$46) ke paas profit book karein ya short trade karein | entry: Support band $42-$43/oz par buy, resistance band $45.50-$46.00/oz par short | exit: Long exit: $45.50-$46.00; Short exit: $42.00-$43.00 | stop: number nahi diya
+- [twist/yes] Gold-Silver Ratio Spike Divergence Filter: Jab Gold-Silver ratio 84 ke level ko cross/touch kare, tab Silver me excessive speculative selling aur underperformance confirm hoti hai; metal basket rebalancing ke liye short-term silver exposure hedge ya reduce karein | entry: Ratio > 84 aane par silver long positions hedge karein ya silver ke mukable gold ko priority dein | exit: Ratio normalise hone par exit | stop: number nahi diya
+
+===== VIDEO 37 of 47 =====
+video: https://www.livemint.com/market/stock-market-news/data-patterns-axis-bank-jsw-steel-shares-top-3-stocks-to-buy-check-ratings-target-price-stop-loss-by-jay-thakkar-11796173726609.html
+title: Data Patterns, Axis Bank, JSW Steel shares: Top 3 stocks to buy; check ratings, target price, stop loss by Jay Thakkar
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Jay Thakkar (VP & Head of Derivatives and Quant Research at ICICI Securities) recommends buying futures of Data Patterns, Axis Bank, and JSW Steel based on derivative data (OI buildup, Max Pain, and Call/Put concentration) and relative strength.
+- Data Patterns Futures: Long buildup observed with rising OI and prices; call unwinding at 4,200 and 4,300 strikes, put additions at 4,300, 4,400, and 4,500 strikes acting as base.
+- Axis Bank Futures: Rally fueled by short covering followed by multi-session consolidation; stock trading above Max Pain (1,400); strong put additions at 1,380 and 1,400 strikes.
+- JSW Steel Futures: Demonstrating sector relative strength and outperformance against Nifty Metal Index and rising US Dollar Index; trading above Max Pain (1,320); range 1,300-1,350, breakout above 1,350 targets 1,400.
+- Nifty 50 Derivatives Range: Range defined by 25,500 (highest put open interest) and 26,000-26,500 (highest call open interest). Close above 26,000 opens upside to 26,500, while breakdown below 25,500 drags index to 25,000. India VIX elevated between 15-20.
+## Niyam
+- [new/yes] Data Patterns Futures Buy Setup: Buy in ₹4,450-₹4,470 range with stop loss below ₹4,380 for targets of ₹4,650-₹4,750. | entry: ₹4,450-₹4,470 (or continuation above ₹4,500) | exit: ₹4,650 - ₹4,750 | stop: Below ₹4,380
+- [new/yes] Axis Bank Futures Buy Setup: Buy in ₹1,410-₹1,425 range with stop loss below ₹1,365 for targets of ₹1,485-₹1,525. | entry: ₹1,410-₹1,425 | exit: ₹1,485 - ₹1,525 | stop: Below ₹1,365
+- [new/yes] JSW Steel Futures Buy Setup: Buy in ₹1,340-₹1,345 range with stop loss below ₹1,310 for targets of ₹1,400-₹1,430. | entry: ₹1,340-₹1,345 (or on breakout above ₹1,350) | exit: ₹1,400 - ₹1,430 | stop: Below ₹1,310
+- [twist/yes] Nifty 50 OI Band Tactical Setup: Long above 26,000 daily close targeting 26,500; Short/exit on sustained breakdown below 25,500 targeting 25,000; maintain sideways-to-positive bias within 25,500-26,000. | entry: Long on daily close > 26,000 OR short on decisive breakdown < 25,500 | exit: 26,500 (on upside long) / 25,000 (on breakdown short) | stop: Below 25,500 for long positions
+
+===== VIDEO 38 of 47 =====
+video: https://www.cnbctv18.com/market/stock-market-live-updates-sensex-nifty-50-today-it-stocks-jio-platforms-bse-idbi-bank-fortis-apl-apollo-share-price-liveblog-20046933.htm
+title: Sensex Today | Stock Market LIVE Updates: Nifty looks for support at 25,600; Grasim, HDFC Life top losers
+channel: CNBC-TV18 market (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Cochin Shipyard me Jay Thakkar (ICICI Securities) ki salah par ₹1,100 ke stop-loss aur ₹1,250 ke target ke sath positional/swing buy position lein.
+- MCX me Jay Thakkar ki salah par ₹3,950 ke stop-loss aur ₹4,400 ke target ke sath positional/swing buy position lein.
+- Apollo Hospitals me Jay Thakkar ki salah par ₹9,100 ke stop-loss aur ₹9,600-9,750 ke target ke sath positional/swing buy position lein.
+## Niyam
+- [new/yes] Cochin Shipyard me ₹1,100 ke stop-loss aur ₹1,250 ke target ke sath positional long position lein | entry: CMP | exit: ₹1,250 | stop: ₹1,100
+- [new/yes] MCX me ₹3,950 ke stop-loss aur ₹4,400 ke target ke sath positional long position lein | entry: CMP | exit: ₹4,400 | stop: ₹3,950
+- [new/yes] Apollo Hospitals me ₹9,100 ke stop-loss aur ₹9,600-9,750 ke target ke sath positional long position lein | entry: CMP | exit: ₹9,600-9,750 | stop: ₹9,100
+
+===== VIDEO 39 of 47 =====
+video: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm
+title: Minutes of the Federal Open Market Committee, September 15-16, 2026
+channel: US Federal Reserve (article)
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+Button Submit Home News & Events Press Releases Press Release Please enable JavaScript if it is disabled in your browser or access the information through the links provided below. October 07, 2026 Minutes of the Federal Open Market Committee, September 15-16, 2026 For release at 2:00 p.m. EDT Share --> --> --> --> --> --> The Federal Reserve on Wednesday released the minutes of the Federal Open Market Committee meeting that was held on September ... minutes are based solely on the information that was available to the Committee at the time of the meeting. The minutes can be viewed on the Board's website. For media inquiries, e-mail [email protected] or call 202-452-2955. Minutes of Federal Open Market Committee September 15–16, 2026: HTML | PDF Last Update: October 07, 2026
+
+===== VIDEO 40 of 47 =====
+video: https://www.livemint.com/market/stock-market-news/this-multibagger-small-cap-stock-rallies-12-today-on-heavy-volumes-soars-over-300-in-5-years-do-you-own-11796189869688.html
+title: This multibagger small-cap stock rallies 12% today on heavy volumes; soars over 300% in 5 years. Do you own?
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Techno Electric shares surged 12.3% on heavy trading volume exceeding 62 lakh shares, which is nearly 68 times the stock's 10-day average trading volume.
+- Fundamental triggers for the surge include a 52% YoY increase in quarterly net profit (₹1,584 crore), a 31% YoY increase in revenue (₹11,079 crore), and a massive order book of ₹1,01,000 crore.
+- Company expanded its business model beyond traditional EPC into high-growth segments like power infrastructure, smart metering, and data centres.
+- Strong order inflow with ₹15,284 crore secured in Q2FY27, additional ₹3,110 crore post-quarter, and lowest bidder (L1) status for ₹11,910 crore projects.
+- Clean promoter holding at 56.92% with zero pledged shares, complemented by 20.60% DII and 8.09% FII ownership.
+## Niyam
+- [new/yes] Techno Electric Volume Breakout & Order Book Momentum Setup: Buy/accumulate small-cap power infrastructure stocks when daily trading volume spikes to 60x+ of the 10-day average, accompanied by quarterly net profit growth >50%, revenue growth >30%, and an order book exceeding ₹1 lakh crore. | entry: On heavy volume breakout day (e.g., volume > 60x 10-day average) following strong earnings results | exit: Trailing stop loss or target based on multi-year resistance levels | stop: Number not specified (transcript galat ho sakti hai)
+
+===== VIDEO 41 of 47 =====
+video: https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261002a.htm
+title: Federal Reserve Board announces it will extend, until November 4, the comment period on its proposal to modernize Regulation O
+channel: US Federal Reserve (article)
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+it will extend, until November 4, the comment period on its proposal to modernize Regulation O For release at 4:00 p.m. EDT Share --> --> --> --> --> --> The Federal Reserve Board announced Friday that it will extend, until November 4, the comment period on its proposal to modernize Regulation O, its rule governing the extension of credit by a bank to its "insiders"—bank executives, board members and major shareholders who could potentially ... For media inquiries, please email [email protected] or call 202-452-2955. Federal Register notice: Loans to Executive Officers, Directors, and Principal Shareholders of Member Banks: Bank Holding Companies Comments: Submit
+
+===== VIDEO 42 of 47 =====
+video: https://www.livemint.com/market/stock-market-news/shiprocket-shares-jump-10-as-winning-streak-extends-to-4th-day-why-is-the-newly-listed-stock-rallying-11795802218230.html
+title: Shiprocket shares jump 10% as winning streak extends to 4th day; why is the newly listed stock rallying?
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Shiprocket shares jumped 10.3% to ₹124.30, marking the biggest intraday rise in 3 months.
+- Trading volumes surged to nearly 11.2 times the weekly average (around 31 million shares traded across BSE and NSE).
+- The stock extended its winning streak to 4 consecutive sessions and gained 12.5% in December within 3 trading sessions following a 12.5% decline in November.
+- Fundamental milestone: Reported first-ever consolidated net profit of ₹59.5 lakh in Q2 FY27 (swinging from ₹20.3 crore loss year-on-year and ₹13.71 crore loss quarter-on-quarter).
+- Revenue from operations rose 34.7% YoY to ₹673 crore (from ₹500 crore in Q2 FY26) and 13.8% QoQ (from ₹592 crore).
+- Core business generated adjusted EBITDA of ₹59.1 crore and is expanding into hyperlocal requirements.
+- IPO details: Listed in mid-August at ₹131 (35% premium over IPO price of ₹97), ending its first day at ₹143, currently trading ~28% above IPO price.
+## Niyam
+- [new/yes] Shiprocket Volume Breakout Setup: Go long on a newly listed stock when trading volume surges to >=11x of its weekly average with a strong intraday price jump (>10%) extending a multi-day winning streak. | entry: Buy on high volume breakout day when volume > 11x weekly average and stock jumps >10% | exit: Trailing stop loss or trend reversal | stop: Number not specified
+
+===== VIDEO 43 of 47 =====
+video: https://www.youtube.com/watch?v=b1MD48IFUL4
+title: 🔴LIVE: First Trade Strategy | Nifty & Bank Nifty | Anuj Singhal | India-EU FTA | 11th December 2026
+channel: CNBC Awaaz.
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+आते हुए। खैर कल सुबह जो लेवल्स मार्क करे थे बाजार ने ब्यूटीफुली वैसे ही बिहेव किया। सुबह एक एंट्री पॉइंट के मौके दिए। तेजी तूल पकड़ी वो शुरुआती ट्रेड में और उसके बाद एक चर्चा बार-बार हो रही थी कि हम 26,000 के इर्द-गिर्द रिजेक्शन ... चल रही है आज लेकिन वो एक अगर दायरा था भारतीय बाजार का तो उसके लोअर थ्रेशहोल्ड को मैं सुबह कह रहा था चैलेंज करने की तैयारी ऐसा लग रहा है हो रही है कैसे देख रहे हो आप इस बाजार के मूड माहौल को आज के गुड मॉर्निंग गुड मॉर्निंग गुड मॉर्निंग आशीष हैप्पी फ्राइडे है ना हफ्ता थोड़ा सा लंबा रहा ये वाला कहना होगा और लुकिंग फॉरवर्ड टू द वीकेंड देखिए ऑनेस्टली [हंसी] मतलब सच बताऊं तो कल की क्लोथ एक्चुअली काफी खराब थी तो इस वजह से शायद थोड़ा कॉन्फिडेंस हिला ... लॉजिक लॉजिक बाकी मार्केट जो देखिए मार्केट सुप्रीम है। इवेंचुअली जो मार्केट करेगा सारा को ऊपर रिस्पेक्ट करना है। जो है वो है 8870 है कच्चा तेल। ठीक है? अब कल हम ऑलरेडी 200 पॉइंट गिर चुके हैं। 250 पॉइंट और कल हम जब क्लोजिंग में बात कर रहे थे तो हम ये बात कह रहे थे कि मार्केट जो है ना आज ग्लोबल मार्केट में एक बड़ी गिरावट पचा के जा रहा है हम कि भ nसdc वगैरह फ्यूचर्स उससे ज्यादा ही गिर सकते हैं। इसकी एक प्रोबेबिलिटी रहेगी और हमारी मार्केट उस मामले में काफी स्मार्ट है। वो ऑलरेडी ये सब चीजें करके गई है। ठीक है? ये तो खैर फ्यूचर एक बार जरा मार्केट रख दीजिए। यूएस के मार्केट जो एक्चुअल सेशन में कल पैन आउट हुआ है। 700 पॉइंट nसdc नीचे है। करीब-करीब 3% ठीक है और कच्चा तेल ... और कॉस्पी जो दो इंडेक्स मैं सबसे ज्यादा क्लोजली मॉनिटर करता हूं। कॉस्पी 4.5% नीचे है। ताइवान देखिए कितना नीचे है। इसमें आप जोड़ दीजिए सोने और चांदी की गिरावट। हम कल मैं देख रहा था कि काफी मतलब लोगों पर इतनी सारी रील्स मैं देख रहा था सोना चांदी एकदम यह हो गया वो हो गया एक दिन लगा वापस वो लोज़ आने में है ना तो क्या है मैं क्यों ये सब बातें अप्रट कह रहा हूं ये सब वही चीजें हैं जिन्होंने हमारी नवंबर की रैली की नीव रखी थी हां जब हमारी नवंबर की रैली ... पूरे सेटअप में किसी एक चीज से थोड़ा सा इन्फ्लुएंस हो सकते हैं तो वो है डॉलर इंडेक्स। डॉलर रूपी भी रखिएगा एक बार। ध्यान रखिएगा जब हम पिछली बार 9696 पर थे और इस चीज को समझना लोगों के लिए बहुत जरूरी है। जब हम पिछली बार 9696 पर थे तब डॉलर इंडेक्स 99 पर था। मतलब वहां से ग्लोबली डॉलर में बड़ी रैली हुई है और हम उसके बावजूद 90 टू 76 पर हैं। मतलब और बाकी करेंसीज के मुकाबले तो हम काफी स्ट्रांग हुए हैं। ठीक है? तो इस चीज को और इसका कारण क्या रहा? एफआईएस ... जैसा मैं हमेशा कहता हूं मेरे लिए मार्केट का प्राइस एक्शन सुप्रीम होता है। और क्लोज टू क्लोज मैटर करती हैं चीजें। एक बार निफ्टी का 10 और 20 डेमा का चार्ट और रख दीजिएगा। अगर हम 25300 के नीचे बंद हुए और 20 डेमा के 20 डेमा के ... मोतीलाल ओसवाल स्टूडियो में आप सभी का स्वागत है फ्राइडे मॉर्निंग हफ्ते का लास्ट ट्रेडिंग सेशन और आज के मुनाफे की तैयारी की शुरुआत कर रहे हैं हेडलाइंस के साथ [संगीत] अच्छे मै संकेतों के बावजूद गैप डाउन ओपनिंग के संकेत गिफ्ट निफ्टी करीब 180 पॉइंट नीचे [संगीत] कच्चा तेल 89 के नीचे आया एफआईएस की खरीदारी से सपोर्ट लेकिन डॉलर इंडेक्स 106 के पास जाने से टेंशन बढ़ी। महंगाई और एआई फंडिंग की चिंताओं से अमेरिकी बाजारों में कोहराम डाऊ 1500 पॉइंट टूटा। SNP 500 nसdc 33% लुढ़के। SNP500 का 1.5 ट्रिलियन मार्केट कैप साफ। चिप और बिग्स टेक शेयरों में भी भारी बिकवाली। एनvीडिया समेत कई शेयर 9% तक फिसले। बैंकिंग इंडेक्स भी बेयर मार्केट में एआई ट्रेड रिवर्सल से एशियाई बाजारों में भारी दबाव कॉस्पियो और ताइवान 5% नीचे जापान का बाजार निके भी 3% टूटा [संगीत] यूएस में आगे और दरें बढ़ने की आशंका से सोने चांदी में भी बड़ी गिरावट सोना $ से ज्यादा फिसल कर $3700 के नीचे चांदी भी फिर $45 के नीचे बिटकॉइन में भी 7% की बड़ी गिरावट। [संगीत] सेल के ओएफएस को अच्छा रिस्पांस। पहले दिन करीब सात गुना भरा ग्रीन शू ऑप्शन का इस्तेमाल करेगी सरकार। आज रिटेल निवेशकों के लिए खुलेगा ऑफर फॉर सेल। 7% तक हिस्सेदारी बेच रही है सरकार। आरबीआई का एनबीएफसीस के लिए सख्त फिट एंड प्रॉपर नियम का प्रस्ताव। एनबीएफसीस में 25% या उससे अधिक हिस्सेदारी खरीदने से पहले आरबीआई की मंजूरी जरूरी। बड़े शेयर होल्डर्स के वित्तीय रिकॉर्ड और फंड सोर्स की भी होगी जांच। [संगीत] Tata S से बड़ी खबर। सूत्रों के मुताबिक कंपनी ने आरबीआई को सौंपा लिस्टिंग का प्लान। शेयर धारकों की मोहर लगते ही 180 दिनों में पूरी होगी [संगीत] प्रक्रिया। ओके। चलिए फिर एक काम करते हैं। आज की शुरुआत करते हैं। आखिर ये हुआ क्या ओवरनाइट ग्लोबल मार्केट ... गिरेंगे। कल हमारे फ्यूचर्स नीचे थे। nसdc फ्यूचर 300 400 पॉइंट नीचे था। इतना नीचे होगा नहीं आई थिंक किसी ने सोचा था। लेकिन हम प्रिपयर्ड थे। ऐसा नहीं है कि हम इस शॉक के लिए प्रिपयर्ड नहीं थे। हैंड ऑन हार्ट हमको सबको ये बात ... मार्केट पर आते हैं क्योंकि वो आज का सबसे बड़ा ट्रिगर है इनफ्लेशन का डाटा आया वहां पर फिर से हाई है वो डाटा तो फेड की रेट हाई की एक और पॉसिबिलिटी आगे जाते हुए एआई फंडिंग की चिंता और एआई फंडिंग की चिंता आई थिंक यह हमारे लिए ... बड़ी गिरावट हुई। NASDC 3% गिरा और NSDC 100 3.2% गिरा। इसके अलावा चिप शेयरों में कल भारी बिकवाली हुई। सिर्फ एक आई थिंक सिर्फ एक ब्रॉडकॉम था शायद जो बचा रहा था उसका अपने अलग रीज़न थे। अदरवाइज एनवीीडिया AMD Micron Intel SK Hinnx Sanddisk क्या दिखाएंगे नहीं वो लाइन सब 4 से 9% जो गिरे वो सब में बड़े मूव्स आए यहां पर है ना आप देख रहे हैं एस के HNX 7% के करीब नीचे है एंथ्रोपिक के शेयर में कल बड़ी गिरावट हुई और एंथ्रोपिक का शेयर तो मेरे ख्याल से लिस्टिंग के बाद से लगातार वन वे डाउन ही जा रहा है। ठीक है? एंथ्रोपी का शेयर कल गिरा। और एक चीज कल हुई। सोने चांदी में कल 3-3% की गिरावट हुई। [हंसी] चांदी में तो 6.5% की गिरावट हुई। ये सब चीजें देखिए मैं एक चीज बताऊं। ये कुछ ऐसी एसेट ... रहे हैं। लेकिन कल आप देखें तो यहां पर बड़ी गिरावट हुई। ठीक है? चांदी की कीमतें पॉलिसी के बाद से जो हाई बने सोना $ नीचे है वहां से और चांदी फिर $45 के नीचे आ चुकी है। अ रखिएगा एक बार जरा। इनफैक्ट अब तो आई थिंक उसके भी और नीचे है। आई थिंक 4250 पर आज 42 ठीक है। यूएस डॉलर इंडेक्स ये है 20 महीने की ऊंचाई पर और 106 की तरफ बढ़ा तेजी से। ये एक नेगेटिव है। ये एक नेगेटिव है। इसको आप नहीं इग्नोर कर सकते। ठीक है? और बिटकॉइन फिर 7% गिरा। ठीक है? और जनवरी में जो अह ब्याज दरों में 25 बेसिस पॉइंट की प्रोबेबिलिटी है वह 81% है कि जनवरी के जनवरी में वापस एक रेट हाई होगी। तो ये एक और आपके लिए एक इंपॉर्टेंट चीज रहेगी। ठीक है? वो वो लाइन रखिएगा ब्याज दरों वाली। उसके बाद आते हैं हम ... की पोस्ट पॉलिसी रिपकेशंस अपनी जगह इंपॉर्टेंट पर जो भी है यूएस के बाजार तीन-तीस गिरे। एशिया में मार्केट्स अभी दिखाए तीन से 5% की कमजोरी के साथ कामकाज कर रहे हैं। हमारा गिफ्ट निफ्टी दबाव में है लेकिन 3/4 2/3% कमजोर। तो कुछ तो अलग है। हम क्यों अलग हैं? क्यों हम इस ग्लोबल मेहम का हिस्सा नहीं है? देखिए एक समीर अरोड़ा जी ने बहुत अच्छी ट्वीट डाली थी पिछले महीने। हम एफआईआई हमारी मार्केट में इन्वेस्ट नहीं कर रहे थे क्योंकि हमारे यहां एआई नहीं है। हम एफआई हमारे यहां इन्वेस्ट कर रहे हैं क्योंकि हमारे यहां एआई नहीं है। [हंसी] है ना? अब देखिए ये ये ये जो चीज होती है ना बहुत लोग कहते हैं कि आप कैसे वो बातें कर लेते हैं ऐसी ये फैक्ट है तीन चार महीने पहले हमारे यहां पैसा ... अब कॉस पी अब कॉस्टी देख लीजिए 5 5 6% हमारी मार्केट ने कभी ऐसा किया है क्या कि एक-एक दिन में 5 6% मतलब ये तो वो हो गया रोज सुबह उठे कोई 5% इंडेक्स कभी ऊपर है कभी 5% नीचे हमारी मार्केट ऑल सडन डन टॉप टू बॉटम में भी कुल मिला के 15% गिरी थी ठीक है ऐसा नहीं है कि भई अनलेस एंड अंटिल आप बहुत ही खराब स्पाइसेट जैसे स्टॉक में फंस जाए अलग बात है। अदरवाइज ऐसा नहीं हुआ कि आपका एकदम से कैपिटल पूरा उड़ जाए। ठीक है? मेजर्ड मूव्स आते हैं हमारी मार्केट में। ... 3 महीना तो मैं अपने चॉइस से चूज़ कर रहा हूं क्योंकि 3 महीने में तो निफ्टी के अच्छे मूव दिखेंगे। बिल्कुल ईयर टू डेट देखेंगे। आप तो यही आपको उल्टा दिखाई देगा। ईयर टू डेट में आज भी कॉस्पी जो है वो निफ्टी से ज्यादा रिटर्न दे रहा है। निफ्टी का ईयर टू डेट पॉजिटिव जरूर हो गया है। लेकिन फिर भी कॉस्पी के मुकाबले हम शायद अभी पानी भी ना भर रहे हो। अगर ईयर टू डेट देखेंगे तो है ना ईयर टू डेट वो अभी भी 19% ऊपर है लेकिन हम एक फ्लैटिश ही हैं या लेकिन फैक्ट ये ... ये हमारी रैली कहां आ रही थी? इन सब पॉकेट्स में आ रही थी जहां पर हम कमोडिटी कंज्यूमर्स थे। तेल के कंज्यूमर, मेटल के कंज्यूमर, एलुमिनियम के कंज्यूमर, कॉपर के कंज्यूमर इन सब में इन सब में बड़ी रैली आ रही थी। वो पिछले दो हफ्ते से कंसोलिडेशन चल रहा था। क्या इनमें वापस बड़ी रैली आ सकती है? इसकी एक प्रोबेबिलिटी रहेगी। ठीक है? Q3 हमारे लिए शायद वन ऑफ़ द बेस्ट क्वार्टर्स हो। इसकी पॉसिबिलिटी रहेगी क्योंकि Q2 में हाईएस्ट था कच्चा तेल। 100 के ऊपर की एवरेज ... 2% अब वो रखिएगा 3 महीने का 1 महीने का चार्ट। लेकिन आईटी का ट्रेंड देखिए कितना पॉजिटिव है क्योंकि वो पूरा का पूरा एआई का रिवर्सल जो चल रहा है और ये अभी भी काफी इग्नोरर्ड स्पेस है एक तरीके से रैली आई है लोज़ से लेकिन फिर भी ... तो अब हम थोड़ा सा 10 के नीचे कल सेटल हुए हैं। अब ये देखना है कि 20 तक आते हैं या नहीं आते हैं और क्लोज कहां होती है। ठीक है? और HDFC बैंक ये एग्जैक्ट 20 डे मामा के करीब आ चुका है। एक बड़ी रैली के बाद नवंबर में HDFC बैंक में ... रखिएगा। कल का और निफ्टी का कंट्रीब्यूशन रखिएगा। कल जो हमारी मार्केट में कोलैप्स हुआ ना वो हुआ Reliance की वजह से और कहीं ना कहीं आई थिंक लोग इसके लिए तैयार नहीं थे। 65 पॉइंट का कंट्रीब्यूशन है। एक महीने का चार्ट रखिएगा Reliance का। बहुत लोगों को ये लग रहा था कि Reliance अब मार्केट की तेजी का लीडर बनेगा। उल्टा वो मार्केट की डिक्लाइन का लीडर बन गया। और पिछले कुछ दिनों में जिस तरीके से ये 1400 से गिर कर आया है 1278 पर कहीं ना कहीं इसने थोड़ा सा लोगों ... फैक्टर है। अदरवाइज बाकी तो मुझे लग रहा है कि सब ठीक ही है। बिल्कुल ठीक। बैंक नजर बैंक निफ्टी पे नजर आज इंपॉर्टेंट दिन उसके लिए उसमें HDFC बैंक और कल वीकनेस को वाकई 3.5% Reliance गिरता हुआ नजर आया था। तो Reliance कैसे बिहेव ... आपको गैप डाउन के बाद सरप्राइज़ कर सकता है। देखिए आप इवेंचुअली हम सब ये थ्योरी लेके चलते हैं। इवेंचुअली मार्केट सुप्रीम है और हम ऑनेस्टली मेरा अब व्यू ये रहता है कि मैं एक्शननेबल बात करूं। रिस्क होता है उसमें गलत पढ़ने का। ... चलें लेकिन अभी अपना फोकस जो है ना लार्ज कैप पर रखना है और खासतौर से एफआई फेवरेट स्टॉक्स पर क्योंकि वहां पर अभी भी उनकी बाइंग है। लेकिन आज जैसा मैंने कहा दो चीजें अगर हम डेलो पर बंद हुए और अगर हमने आज 25300 तोड़ा क्लोजिंग बेसिस पर मैं एक्सेप्ट करूंगा कि नहीं हमारी जो सोच थी वो गलत थी और अब हम अपने व्यू को चेंज करने के लिए तैयार हैं। ठीक है? कल हमने बेनिफिट और डाउट दिया था कल के क्लोज को। अब ऐसा नहीं है कि आज 200 पॉइंट नीचे हम खुल रहे हैं तो मैं बोलूं कि नहीं हम तो कल हमने कल दिया था बेनिफिट और डाउट। ये भी बोला था कि अगर आप एक अग्रेसिव ट्रेडर हैं और थोड़ा रिस्क ले सकते हैं तो मंथ एंड की कॉल लीजिए। ये भी बोला था मैंने। ठीक है? मैं उससे डिनाई नहीं कर रहा हूं। लेकिन आज देखते हैं क्लोजिंग किस तरीके से होगी। आज अगर क्लोजिंग खराब हुई तो उसको एक्सेप्ट करेंगे। लेकिन लेट्
+
+===== VIDEO 44 of 47 =====
+video: https://www.youtube.com/watch?v=bL4NlJshoMk
+title: Options Trading | Pro Tips by Experts | Intraday | Stocks to Buy | Anuj Singhal
+channel: CNBC Awaaz.
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+बिल्कुल देखिए अगेन लिमिटेड ट्रेड सेटअप है बट अच्छी बात ये है कि बाजार में बाय ऑन डिक्लाइन के डिस्टेंस देखने को मिले मैं फोकस करना चाहूंगा सेलेक्टिव फार्मा काउंटर पे और फार्मा काउंटर में देखिए तो चाहे ओरस ओरो फार्मा की बात करें या लोरस स्लेब की बात करें डीवी इन सब में पॉजिटिव मोमेंटम है। मैं फोकस करना चाहूंगा यहां पर लोरस लेव पर हल्का सा मार्जिनरी नेगेटिव बट मेजर ट्रेंड पिछले कुछ वीक का कुछ मंथ का पॉजिटिव है जो इस मोमेंटम को ड्राई करेगा। ओवरऑल देखें तो मैं यहां पे 2800 की कॉल पर फोकस करना चाहता हूं। 2800 की कॉल में हालांकि ओपन इंटरेस्ट कॉल की साइड खड़ा है बट थोड़े बहुत ओपन इंटरेस्ट यहां पे शेयर देखने को मिलेंगे। ... सो 2800 की कॉल लोरस की देख तो अभी लगभग 1167 के आसपास चल रही है खरीदारी की। ... ओवरऑल यदि हम लेवल की 2800 की कॉल की मैं बात करूं तो चंदन जी एक बार जरा रिविजिट करते हैं। ... बिल्कुल 2800 की कॉल पे फोकस करेंगे जो ₹50 के आसपास चल रही है। ₹35 का सपोर्ट रहेगा। ऊपर में लगभग 78 के टारगेट यहां पे बनने चाहिए। ओके लॉरस की अगर आप देखें 2800 की कॉल आशीष बहती जी आपका ट्रेड जी विल जी ऑटो में मोमेंटम बहुत स्ट्रांग बन रहा है और इसमें से आईशर इस पे खरीदारी की सलाह रहेगी बाय वे ऑफ़ ऑप्शन जो कॉल खरीदनी है वो 8400 की जो कॉल है उसमें पोजीशन बनाने की सलाह है 160 के आसपास में ट्रेड कर रही है 155 160 के ज़ोन में ट्रेड कर रही है उन्हीं लेवल्स पे लेना है जो स्टॉप लॉस इसमें मेंटेन करना है वो 130 का एसएल मेंटेन करे आई शेयर की 8400 की कॉल में और ऊपर में जो टारगेट रहेंगे इसके वो 180 और 210 दो टारगेट के लिए इसमें खरीदारी की जा सकती है। ... जो पांच दिन का करेक्शन था उसके बाद आज एक रिवर्सल दिखता है विथ अ राइज इन वॉल्यूम। सो मैक्स हेल्थ का 1080 का कॉल ऑप्शन बाय करे करीबन 35 27 35 37 के आसपास मिल रहा है। हमें स्टॉप लॉस रखना पड़ेगा 26 का। ... तो 5560 टारगेट के लिए Max Health का 1080 का कॉल ऑप्शन बाय करें। 26 का स्टॉप लॉस
+
+===== VIDEO 45 of 47 =====
+video: https://www.youtube.com/watch?v=cNM81rYOhwM
+title: The Impact of Stock Market Concentration on Strategies - Quantpedia Explains (Trading Strategies)
+channel: Quantpedia
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+this case we are checking the size premium so what's the interesting paper that we can use is a paper written by m and crator in 2023 and it shows exactly the answer to our questions about the impact of the concentration of the stocks on size premium Now what is the most interesting chart in our oponion is the chart of figure number one it shows the stock market concentration over the history so we can see current years 2020 2023 etc etc there is high concentration so it means there is significant Market capitalization concentrated in a few large stocks the position as it is at the moment was in the year 1970s or 60s so we are closing to the 1970s and 16s ... we move from the small concentration to high concentration so that's what happened after 2020 and the size premium went significantly significantly down but on the other hand when we have a change from the higher concentration ... a lot of trading strategies that are related to this small cap or to size premium I mean the size premium is just another Factor so there are a lot of strategy that trying to time the small cap Factor etc etc I will show ... can hold the small minus big factor portfolio only if the past 12 mon return is a negative in this case we are betting on the reversal and the performance is significantly more predictable than just holding the size premium ... a situation where there is a high concentration and we can have situation when there's low concentration and when we move in the market from low concentration to high or from high to low I mean that's the time when the small
+
+===== VIDEO 46 of 47 =====
+video: https://www.youtube.com/watch?v=cTPF0fCV9qc
+title: Advanced NIFTY Option Selling Strategy | Low Risk | StockShodh
+channel: StockShodh
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+तो इसके लिए आपको बिलिंगर बैंड्स या फिर आरएसआई का यूज़ करना पड़ेगा जो कि आपको एक बहुत अच्छा स्पॉट देंगे कि कहां पर आप सेल या फिर बाय कर सकते हो। क्योंकि हम लोग ऑप्शन सेलर्स हैं तो टॉप पर कॉल सेल करेंगे एंड बॉटम पर पुट सेल करेंगे। ... तो छोटा स्टॉप लॉस लेंगे 10 पॉइंट का एंड साथ में एक टारगेट भी रखेंगे 40 पॉइंट्स का जिससे कि इंस्टेंटली हमारा टारगेट भी हिट हो जाए अगर हमारी ट्रेड फेवर में जाती है। एंड ऑप्शन सेलिंग कर रहे हैं तो हमें थीटा भी बेनिफिट देगा। द 3 मिनट स्नैपक स्ट्रेटजी। दिस इज़ स्ट्रेटजी बेस्ड ऑन निफ़ी 3 मिनट टाइम फ्रेम विद बॉलिंगर बैंड्स एंड ऑप्शन सेलिंग। ... जैसे ही प्राइस ऊपर या फिर नीचे जाता है अपर बैंड या फिर लोअर बैंड से बाहर जाता है, हम लोग अपना पोजीशन एग्जीक्यूट करेंगे एंड टारगेट का इंतजार करेंगे या फिर एसएल हिट होगा हमारा। ... हम लोग इंतजार करेंगे स्नैपबैक का कि मार्केट वापस आता है रेंज में एंड जैसे ही वापस आता है रेंज में हम लोग एक ट्राई करेंगे। ... दिन में हम लोग मैक्सिमम दो ही ट्रेड लेंगे जिससे हमारा मैक्सिमम एसएल 20 पॉइंट ही जा सकता है। ... 3 मिनट का टाइम फ्रेम होना चाहिए। ... एटीएम ऑप्शंस यहां पर हम लोग सेल करेंगे जब एंट्री करेंगे। ... यह एग्जांपल हम लोग कॉल सेल का ले रहे हैं अपर बैंड का। जैसे ही मार्केट या फिर कैंडल क्लोजिंग देता है अपर बैंड के बाहर या फिर अपर बैंड के ऊपर। ... अब आपको इंतजार करना है कि मार्केट या फिर कैंडल अपर बैंड के मतलब कि बिंगर बैंड की रेंज के अंदर आ जाए एंड क्लोजिंग दे दे। जैसे ही यह क्लोजिंग देता है रेंज के अंदर तो आपको करना है कॉल ऑप्शन को सेल अप्र बैंड के केस में। एंड वाइसवरसा फॉर पुट लोअर बैंड से बाहर जाकर अंदर आता है एंड क्लोजिंग देता है तब आपको पुट ऑप्शन को सेल करना है। स्टॉप लॉस रहेगा आपका 10 पॉइंट्स का। टारगेट रहेगा 40 पॉइंट का। ... फॉर एन एग्जांपल यह प्रीमियम का चार्ट है। हमने ₹10 का कॉल सेल किया है। स्टॉप लॉस रखा है 130। टारगेट है हमारा 80 मतलब 40 पॉइंट्स का टारगेट 120 - 80 इज़ 40 तो ये जाता है 125 तक एंड उसके बाद डिक्लाइन होना शुरू होता है थीटा भी मिलता है हमें एंड थोड़ा बहुत डेल्टा भी मिलता है एंड यहां पर हमें 40 पॉइंट्स का प्रॉफिट होता है तो इस तरीके से प्रॉफिट होगा एंड रिस्क रहेगा हमारा 10 पॉइंट्स का रिवॉर्ड रहेगा 40 पॉइंट्स का 1:4 का रिस्क टू रिवॉर्ड रहेगा 20% विल रेट टू ब्रेक ईवल बिफोर कॉस्ट जब हमारी पहली ट्रेड का एसएल हिट होता है एंड 10 पॉइंट्स का तो हम लोग इंतजार करेंगे न्यू सिग्नल जनरेट होने का। वो कॉल का ही सिग्नल जनरेट दोबारा हो सकता है या फिर पुट की ट्रेड भी आ सकती है। सेकंड ट्रेड में हम लोग एसएल तो सेम ही रखेंगे 10 पॉइंट्स का लेकिन टारगेट कर देंगे 50 पॉइंट्स का जिससे हमारा मैक्सिमम डे प्रॉफिट फिक्स ही रहेगा कि अगर हमारी ट्रेड टू प्रॉफिट देती है ट्रेड वन लॉस देने के बावजूद तब भी हमारा 40 पॉइंट्स का प्रॉफिट निकल आएगा। ... टू ट्रेड मैक्स फॉर अ डे वन पोजीशन एट अ टाइम एक टाइम पर एक ही ट्रेड करना है। ... जब वह हिट हो जाए उसका एस तब पुट में जा सकते हो उसका सिग्नल आने के बाद एंड 1525 पर आपको एग्जिट करना है। ... 3 मिनट का मैंने चार्ट लगा लिया है। ... अगर यही कैंडल आपकी बाहर होती है तो आप नेक्स्ट कैंडल से ही एंट्री ले सकते हैं। ... तो, यह देखिए यह हमारा लास्ट कैंडल था जो कि क्लोज हुआ था बिंगर बैंड्स के बाहर। एंड इस कैंडल पर एंट्री हुई है बिलिंगर बैंड्स के अंदर। ... तो इसीलिए हम लोग यहां पर पुट की एंट्री लेंगे। तो 933 पर 933 ओपनिंग टाइम है इस कैंडल का। मतलब 936 पर हमें एंट्री लेनी है। ... दिन है थर्सडे का एंड टाइम इज़ 936 ओके एंड हमें करना है एटीएम पुट ऑप्शन को सेल एंड आप चाहो तो हैच भी कर सकते हो इसको अगर आपको मार्जिन चाहिए अभी 1.82 लाख का मार्जिन दिखा रहा है अगर आप इसको बहुत दूर जाके लगभग 1000 पॉइंट्स दूर का भी एक हैच ले लोगे तो आपका मार्जिन लगभग आधा रह जाएगा 98000 का तो आप यह भी कर सकते हो मैं अभी बिना हैच के बता रहा हूं। ... एसएल पॉइंट डालता हूं 10 एंड टारगेट पॉइंट डालता हूं 40। पहली ट्रेड है इसलिए हमने 40 पॉइंट्स का टारगेट रख रहे हैं। सेव अलर्ट करता हूं एंड इसे आगे बढ़ाता हूं 5-प मिनट करके। ... अगर हम लोग हैच कर लेंगे तो इन परसेंटेज टर्म यह इसका डबल हो जाएगा। तो अभी हमारा 1% इज़ ₹1651 एंड अगर हैच करेंगे तो इसका डबल हो जाएगा ऑब्वियसली। तो यहां पर अभी ऑप्शन आ चुका है 120 क्योंकि मार्केट एक तरफ से ऊपर बढ़ रहा है एंड हमें पुट में प्रॉफिट हो रहा है। तो अब 1-1 मिनट करके इसको आगे बढ़ाते हैं एंड देखते हैं हमारा टारगेट कब अचीव होता है। तो 145 - 40 इज़ 105 तो हमारा टारगेट यह अचीव हो गया। एग्जिट इसने दिखाया है 100 तो हमारा एग्जिट एक्चुअल में यह होना चाहिए। ... इसके लिए हम लोग एग्जांपल ले रहे हैं 6th नवंबर 2026। यहां पर भी पहली कैंडल का क्लोज बिंगर बैंड्स या फिर लोअर बिंगर बैंड से बाहर है। ... एंड नेक्स्ट कैंडल ने ही क्लोजिंग दिया है बिंगर बैंड्स के अंदर। ... यहां पर एट दिस कैंडल्स क्लोजिंग 921 पर हम लोग एक पुट ऑप्शन को सेल करते हैं। तो एट 921 वी विल सेल एन एटीएम पुट ऑप्शन। ... आधा हो गया एक तरीके से मार्जिन। ... एंड 40 पॉइंट्स का हम लोग टारगेट रखते हैं। ... मेरे ख्याल से इन दो कैंडल्स के अंदर ही एसएल हिट हो जाना चाहिए। ... आपके लिए डेफिनेटली यह फायदेमंद रहेगा क्योंकि आप बहुत ही कम मार्जिन में अच्छा खासा ऑप्शन सेल कर सकते हो। ... तो अभी हम लोग दोबारा से आते हैं। ... एंड नेक्स्ट कैंडल ने एंट्री दी है। तो आप सेम साइड भी एंट्री कर सकते हो दोबारा से। जरूरी नहीं है कि आपको अपोजिट साइड ही एंट्री दोबारा लेनी है। ... अभी आ चुके हैं हम लोग 9:30 पर। 927 का क्लोजिंग ईपी एक्ट 9:30 तो यहां पर हम लोग दोबारा से एक एटीएम ऑप्शन सेल करते हैं। ... पॉइंट दूर का ओके एंड अलर्ट में जाकर इसमें डाल देते हैं 10 पॉइंट्स का एसएल एंड टारगेट रखेंगे हम लोग 50 पॉइंट्स का जिससे कि हमारा जो पहला वाला 10 पॉइंट का लॉस है वो भी रिकवर हो जाए। ... एंड 190 से यह 140 ऐसे ही आएगा हमारा टारगेट बुक हो जाएगा।
+
+===== VIDEO 47 of 47 =====
+video: https://www.youtube.com/watch?v=dSoZ8l09t1I
+title: Market Sentiment and an Overnight Anomaly - Quantpedia Explains (Trading Strategies)
+channel: Quantpedia
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+we can have a traditional sentiment indicator like cbov what index the studio reported index implied volatility out of the options the high base index means the option prices are very high so that means there is a fear in the market of the near crash High numbers in the weakness index means that the mode in the market or sentiment in the market is a bad one and the low big thing that means that sentiment is a good one then we have the brain Market sentiment indicator gives a score on the Market's Mood by analyzing thousands of news from Financial media using the enteral language processing technology indicator weight depends between 0 and 100 the higher percentage ... and only only when the SPI is over it's a 20-day moving average is the red line we have a higher performance without the hydrogens the second possibility is that we will invest into the overnight anomaly only when the weeks the robot index is under its 20-day moving average and the third one is that we invest into the overhead and only only when the BMS the brain marketing indicator based on the news is all it's not 20-day moving average so ... because not all of them capture the same information so we can improve when we diversify between multiple settlement indicators now here we have the result of strategy we can change the calculation period from 20 days after
+
+===== END OF Packet_2026-12-14_02 - ALL 47 VIDEOS ABOVE =====
