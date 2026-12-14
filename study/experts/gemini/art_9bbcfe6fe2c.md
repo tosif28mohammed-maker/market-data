@@ -1,0 +1,15 @@
+# Bulls return to D-St! Sensex zooms 2,000 points intraday; key factors here
+स्रोत: transcript: Business Standard markets (article) · https://www.business-standard.com/markets/news/bulls-return-to-d-st-sensex-zooms-1-500-points-intraday-key-factors-here-126112500139_1.html · Gemini ने पढ़ा 2026-12-14 08:06 UTC
+
+## Point-by-point
+- Sensex staged a strong intraday rally of over 2,000 points (2.4%) reaching 84,498, while Nifty 50 surged 600 points (2.3%) to hit an intraday high of 25,951 before settling at 25,819.25.
+- FMCG (Nifty FMCG +3.79%), Banking, and Financial Services led the gains, with heavyweights HDFC Bank and ICICI Bank advancing over 3% each.
+- FII activity: Foreign investors registered record monthly inflows exceeding ₹1.27 trillion in November following two consecutive months of severe net outflows (₹34,843 crore in October and ₹35,861 crore in September).
+- Earnings catalyst: Q2 aggregate adjusted net profit for listed companies grew by 30.4% YoY (fastest in 12 quarters) and net sales rose 22.4% YoY (highest in 16 quarters), breaking out of a tight 2-12% growth band.
+- Global macro decoupling: Indian IT and broader markets showed strong relative resilience while Asian semiconductor-heavy tech markets crashed (Kospi down 5.7%, Taiex down 7%, Nikkei down 3.3%) due to AI trade unwinding.
+- Nifty technical support & target: Following a >15% rally in 4 weeks, Nifty consolidation is expected in the 24,800-25,800 range. Key short-term support confluence lies at 24,800-24,600 (20-day EMA + 38.2% Fibonacci retracement of the 4-week rally) targeting previous ATH of 26,373.
+
+## Niyam
+- [new/yes] Nifty 50 Buy-on-Dip Setup at 20-day EMA + 38.2% Fib Retracement Confluence: Enter long on Nifty during pullbacks to the 24,800-24,600 support zone (confluence of recent breakout level, 20-day EMA, and 38.2% retracement of recent >15% 4-week rally) targeting previous ATH of 26,373. | entry: 24,800 - 24,600 support zone during consolidation | exit: 26,373 (previous all-time high) | stop: Below 24,600 (breakdown of confluence support zone)
+- [new/yes] FII Aggressive Monthly Inflow Trend Reversal Macro Filter: Go long on large-cap indices (Nifty/Sensex) and frontline sectors (FMCG, Banking) when FII monthly net buying turns positive and crosses ₹1 trillion (₹1.27 trillion) following 2+ consecutive months of heavy net outflows (>₹30,000 crore/month). | entry: When monthly FII net buying crosses ₹1 trillion mark following consecutive heavy outflow months | exit: number nahi diya | stop: number nahi diya
+- [new/partly] Global AI Trade Unwinding Decoupling Macro Filter: Accumulate Indian equities (especially IT and FMCG) when Asian chip/tech indices (Kospi, Taiex, Nikkei) drop 3-7% due to AI trade cooling, provided Indian corporate Q2 net earnings growth accelerates to >30% YoY. | entry: During sharp global tech selloffs (Kospi -5%+, Taiex -7%) if Indian earnings growth breaks above historical 2-12% band to >30% YoY | exit: number nahi diya | stop: number nahi diya
