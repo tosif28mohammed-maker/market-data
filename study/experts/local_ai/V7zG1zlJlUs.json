@@ -1,0 +1,38 @@
+{
+ "video_id": "V7zG1zlJlUs",
+ "url": "https://www.youtube.com/watch?v=V7zG1zlJlUs",
+ "title": "🔥 Unleashing the Power of Larry Connors' R3 Strategy: Boosting Your Trading Edge 💪📈",
+ "channel": "Ali Casey | StatOasis",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-14 07:24",
+ "result": {
+  "title": "🔥 Unleashing the Power of Larry Connors' R3 Strategy: Boosting Your Trading Edge 💪📈",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Larry Connors' R3 strategy rules are based on RSI 2 and 200-day moving average, which are not mentioned in the video.",
+   "The video does not provide specific entry, exit, or stop-loss levels."
+  ],
+  "rules": [
+   {
+    "rule": "The close has to be above the 200-day moving average and the RSI 2 has to be below 10 today. The RSI 2 three bars ago has to be below 60. The RSI 2 has to drop three bars in a row.",
+    "type": "positional",
+    "market": "index",
+    "timeframe": "daily",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "200-day moving average, RSI 2 below 10, RSI 2 three bars ago below 60, RSI 2 three bars in a row",
+    "testable": "yes",
+    "data_needed": "daily OHLC, RSI 2",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "Larry Connors' R3 Strategy",
+    "verified": ""
+   }
+  ]
+ }
+}
