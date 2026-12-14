@@ -457,3 +457,4 @@ Updated: 2026-12-11 (r260)
 ## 14 Dec 2026 — data galti
 - daily.yml cron (5 PM IST) GitHub par ~17 ghante late chalta; 11 Dec ko 10:17 IST par chala -> 11 Dec ki ADHOORI row bani (MAHABANK 102.87 vs asli 107.05, KARUR 336/322 vs asli 326.65). decision.md ne galat bhav se KARUR stop miss kiya.
 - fetch.py me guard dala: 15:45 IST se pehle aaj ki row nahi. Baaki: purani adhoori 11 Dec rows 5m close se theek karni; decision.py stop check ko 5m last close se cross-check karna.
+- [ ] (14 Dec) zenodo_options.yml 27 Nov se fail -> raat ko kaaran dekh kar dobara chalao (G2 option bhaav 2017-20, Tosif se kuch nahi chahiye)
