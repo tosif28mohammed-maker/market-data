@@ -1,0 +1,38 @@
+{
+ "video_id": "wMCR20CWeUM",
+ "url": "https://www.youtube.com/watch?v=wMCR20CWeUM",
+ "title": "Intraday Options Selling Gave 2X Returns in 1 Year — Real Backtest Data",
+ "channel": "Lemonn",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-14 09:57",
+ "result": {
+  "title": "Intraday Options Selling Gave 2X Returns in 1 Year — Real Backtest Data",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions 24,000 as the key level for Nifty, but no specific filters are mentioned.",
+   "No specific stop-loss or target levels are mentioned for the trades."
+  ],
+  "rules": [
+   {
+    "rule": "Trade Nifty and Sensex using intraday options selling strategy. Trade only in weekly expiries. Trade current week's expiry, no other expiries. No discretion, trade only as per rules.",
+    "type": "positional",
+    "market": "Nifty and Sensex",
+    "timeframe": "intraday",
+    "entry": "916",
+    "exit": "130",
+    "stop": "50-50% of premium",
+    "conditions": "23,900 and 24,100 strike prices for put and call options respectively",
+    "testable": "yes",
+    "data_needed": "daily OHLC, option chain data",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "options",
+    "verified": ""
+   }
+  ]
+ }
+}
