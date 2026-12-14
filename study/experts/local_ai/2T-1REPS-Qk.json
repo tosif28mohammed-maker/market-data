@@ -1,0 +1,39 @@
+{
+ "video_id": "2T-1REPS-Qk",
+ "url": "https://www.youtube.com/watch?v=2T-1REPS-Qk",
+ "title": "I Coded Tori Trades' Trading Strategy. Does It Work?",
+ "channel": "IRONCLAD TRADING",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-14 12:54",
+ "result": {
+  "title": "I Coded Tori Trades' Trading Strategy. Does It Work?",
+  "useful": false,
+  "why_not_useful": "The video does not provide specific trading rules or strategies, instead it discusses the backtest results and the methodology of trend line analysis.",
+  "detailed_notes": [
+   "The video discusses the backtest results of Tori Trades' strategy, but does not provide specific trading rules or strategies.",
+   "The video mentions that the strategy is based on trend line analysis, but does not provide specific entry, exit, stop-loss, or target levels."
+  ],
+  "rules": [
+   {
+    "rule": "Setup: Trend line analysis using top-down approach, starting from higher time frames and moving to lower time frames. Entry: When the price breaks a trend line, enter the trade. Exit: Stay in the trade until the price returns above the down trend line. Stop: Number nahi diya. Target: Number nahi diya.",
+    "type": "positional",
+    "market": "index",
+    "timeframe": "4-hour, daily, weekly, monthly",
+    "entry": "price breaks a trend line",
+    "exit": "price returns above the down trend line",
+    "stop": "number nahi diya",
+    "conditions": "top-down approach, higher time frames to lower time frames",
+    "testable": "yes",
+    "data_needed": "OHLC data for different time frames",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "trend following",
+    "verified": ""
+   }
+  ],
+  "type": "positional"
+ }
+}
