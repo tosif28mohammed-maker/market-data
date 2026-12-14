@@ -1,0 +1,38 @@
+{
+ "video_id": "pai8XEVTzH8",
+ "url": "https://www.youtube.com/watch?v=pai8XEVTzH8",
+ "title": "ETF 28 SMA Momentum Trading Strategy | Part 1",
+ "channel": "FIRE in India",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-14 11:08",
+ "result": {
+  "futures": "28 S&P 500",
+  "initial_investment": 15000,
+  "target_percentage": 3.14,
+  "stop_loss_percentage": -5,
+  "stop_loss_divisor": 2,
+  "stop_loss_multiplier": 110,
+  "backtest_period": "First March 2024 to 9th April 2026",
+  "backtest_results": [
+   {
+    "date_of_entry": "1st April 2024",
+    "entry_price": 15000,
+    "exit_price": 16165,
+    "exit_percentage": 7.82,
+    "profit": 1165
+   },
+   {
+    "date_of_entry": "6th August 2024",
+    "entry_price": 15917,
+    "exit_price": 17082,
+    "exit_percentage": 10.24,
+    "profit": 1165
+   }
+  ],
+  "average_investment": 15000,
+  "max_investment": 19629,
+  "backtest_days": 730,
+  "backtest_profit": 2330
+ }
+}
