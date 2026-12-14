@@ -1,0 +1,82 @@
+===== INSTRUCTIONS (follow exactly) — Packet_2026-12-14_10, 3 videos =====
+ROLE: You are a meticulous trading-research analyst for an Indian retail trader. Quality over speed. Read EVERYTHING in this file.
+
+CHAT RULE: Do NOT write the answer in the chat. Create ONE downloadable file named Packet_2026-12-14_10_answer.md containing the whole output below. In the chat write only one line: "File ready". (Write more in chat only if something is truly blocking.)
+
+INPUT: Below are 3 stock-market YouTube videos (mostly Indian: Nifty, BankNifty, stocks, options, futures, gold, mutual funds; some global). Each comes in one of two types:
+- GEMINI NOTES: another AI already summarised the video. Check it critically: rewrite the rules into exact testable form, fix vague ones, mark anything that looks wrong or illogical.
+- FILTERED TRANSCRIPT: a robot kept only the transcript lines with numbers/methods ("..." = lines removed). Auto-captions can be wrong: if a number looks wrong, write it as heard + "(transcript may be wrong)".
+
+DO NOT INCLUDE: speaker's life story, money made/lost, portfolio, followers; course/app/Telegram/broker promotion; generic advice everyone repeats (discipline, emotions, 1:2 risk-reward, diversify, long term, don't over-trade) unless it has an unusual specific number or condition.
+
+DO INCLUDE (every number given): setups and how to identify them; timing (time of day, weekday, expiry, month, season, events); entry, stop-loss, target/exit, trailing, position size, option strike/expiry; filters (MAs, indicators, volume, OI, VIX, gap); instruments; speaker's claimed statistics (as CLAIM to test); stock-selection criteria (ROE, debt, growth, promoter, valuation) and themes; logical/qualitative investing principles; forecasts with time frame. If a number is not given write "number not given" — never guess.
+
+OUTPUT (inside the file):
+For each video:
+### Video N: <title> | <channel> | <video_id>
+Useful: YES / PARTLY / NO (if NO: one line why, next video)
+A. Key points (numbered, short, complete)
+B. Rules — Rule / Type (intraday, swing, positional, options, futures, investing, macro, other) / Market / Timeframe / Entry / Stop / Exit / Conditions / Data needed / Testable (yes, partly, no) / Claim / Clarity (high, medium, low)
+C. Forecasts to track (with date)
+D. Your comment (max 3 lines): what is new or unusual, and any weakness in the logic.
+
+At the end:
+1. Top 10 most promising rules across all videos, one line why each.
+2. One CSV block (```csv ... ```), one row per rule, columns exactly:
+packet,video_id,title,rule,type,market,timeframe,entry,stop,exit,conditions,data_needed,testable,claim,clarity
+(packet = Packet_2026-12-14_10; quote any text containing commas.)
+3. Last line: "ALL VIDEOS DONE: 3"
+
+Check yourself before finishing: every video covered? any rule with numbers left out? Do not ask what to do — start now.
+===== END INSTRUCTIONS — VIDEOS START BELOW =====
+
+
+===== VIDEO 1 of 3 =====
+video: https://www.youtube.com/watch?v=pPDwRfHuBqk
+title: Why Everything Is So Expensive - Financial Expert Patrick Boyle Explains
+channel: Triggernometry
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** This YouTube video is a general macroeconomic and geopolitical interview discussing government debt, inflation causes, energy costs, UK productivity issues, wealth taxes, rent control, and pension demographics. It does not contain any specific, testable stock trading setups, entry/exit rules, indicator combinations, or quantitative strategies for a computer program to backtest.
+## Point-by-point
+- Global inflation exploded largely due to COVID-19 lockdowns, government economic shutdowns, stimulus checks, and bailouts, acting essentially as debt accumulated on credit cards.
+- Developed countries' government debt-to-GDP ratios are at historic highs (above 100%), comparable to peak wartime levels, causing long-term burdens particularly on younger generations.
+- The US dollar holds a dominant global currency advantage because global capital surpluses flow back into US government bonds due to the lack of equally massive alternative bond markets.
+- High interest rates (moving away from near-zero rates seen since 1981) increase government debt servicing costs and affect asset affordability across the board.
+- Housing market unaffordability in countries like the UK is driven by supply shortages, strict planning and zoning regulations, and heavy policy protection of real estate values.
+- UK economic struggles stem from lower productivity compared to the US, resulting from significantly less capital per worker (software, physical infrastructure, equipment).
+- High industrial electricity and energy prices in the UK drain productive capacity and make heavy manufacturing (like steel) economically unviable.
+- Wealth taxes and extreme left-wing tax policies fail to solve national debt issues, generate insufficient revenue relative to total spending, and create perverse incentives that drive mobile wealth and talent out of the country.
+- Rent control policies cause severe economic distortions, including reduced landlord incentives for maintenance, housing degradation, and artificial supply constraints.
+- Geopolitical disruptions such as the closure of the Strait of Hormuz and damage to oil, gas, and fertilizer infrastructure create multi-year supply shortages, keeping input costs elevated globally.
+- Demographic shifts (low worker-to-retiree ratios) place severe structural strains on national budgets, making current pension systems (like the UK's triple lock) mathematically unsustainable without major policy reforms.
+## Niyam
+
+===== VIDEO 2 of 3 =====
+video: https://www.youtube.com/watch?v=tXPY-34nflM
+title: Marking Time: Another year, a new semester and fresh classes!
+channel: Aswath Damodaran
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** This video is an introductory lecture by Prof. Aswath Damodaran outlining his upcoming academic semester structure, teaching philosophy, and general corporate finance/valuation concepts (like cost of capital, flexibility, and debt). It contains no specific testable algorithmic trading rules, setups, indicators, entries, exits, or actionable stock recommendations.
+## Point-by-point
+- Professor Aswath Damodaran discusses the curriculum for his upcoming spring semester courses at NYU Stern, focusing on corporate finance, valuation, and investment philosophies.
+- He mentions teaching corporate finance structured around three principles: investment, financing, and dividend decisions, using companies like Disney and Tata Motors as live examples.
+- He explains his valuation class covering intrinsic valuation versus pricing, applied across assets, real options, and intangible assets like patents and technology platforms.
+- He highlights three lessons learned from economic crises/COVID-19 to be integrated into teaching: dynamic and volatile equity risk premiums (cost of capital), the value of operational and cost-structure flexibility over rigid capital-intensive investments, and the risks associated with high debt levels (need for buffers).
+- No specific share, index, F&O contract, entry price, stop-loss, target, or quantitative trading system is mentioned in the transcript.
+## Niyam
+
+===== VIDEO 3 of 3 =====
+video: https://www.youtube.com/watch?v=uWm1rdEFR-Q
+title: Quant-Trader: Der neue Ansatz für profitables Trading | Jonny Seiler
+channel: Inside Capital
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Video mein numbers ki baat nahi ki thi, to 'number nahi diya' likha gaya hai.
+- Nahi bola to har jagah 'number nahi diya' likha gaya hai.
+## Niyam
+- [known/yes] The turn-of-the-month effect occurs within 10 out of 30 invested days and is responsible for 70 to 75 percent of the total performance, which is quite a significant observation. | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+
+===== END OF Packet_2026-12-14_10 - ALL 3 VIDEOS ABOVE =====
