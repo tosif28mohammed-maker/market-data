@@ -1,0 +1,7 @@
+# BankNifty Intraday Strategy | VWAP with RSI Combo | Powerful Trading Setup
+स्रोत: transcript: Ecom Udaan [local qwen2.5:7b] · https://www.youtube.com/watch?v=ER1YxkESYCE · Gemini ने पढ़ा 2026-12-13 23:58 UTC
+
+## Point-by-point
+- 15-minute chart, RSI and VWAP indicators, RSI level 60, VWAP line above 60, trend in 15-minute chart should be upward, 10 points below last swing high, 150-200 points stop loss, 300 points target, 50% exit at 300 points, 500 points trailing stop, 1:2 risk-reward ratio, RSI speed more important, confirm all 3 conditions (15-minute trend, RSI above 60, price below VWAP) before trading, 15-minute chart on 16 February 2026, 5-minute chart switch, 50% exit when RSI crosses 60, 150 points target, 300 points first target, 450 points second target, 150 points RSI target, 150 points stop loss, 300 points target, 500 points trailing stop, 1:2 risk-reward ratio, 15-minute chart on 19 February 2026, 5-minute chart switch at 10:00 AM, 15-minute trend should be downward, 1% risk, 6-7 quantity for 150 points stop loss, 3% loss in a day, no risk more than 1%, no trade in 30 minutes, 15-minute trend check, 5-minute chart entry, risk management, psychology, recap: confirm strategy with RSI and VWAP, no trade alone, 15-minute trend check, against trend, 5-minute chart entry, 1:2 risk-reward, 50% exit at 300 points, 500 points trailing stop, paper trading, confidence building
+
+## Niyam
