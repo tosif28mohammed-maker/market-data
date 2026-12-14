@@ -1,0 +1,31 @@
+{
+ "video_id": "be45iM5M10c",
+ "url": "https://www.youtube.com/watch?v=be45iM5M10c",
+ "title": "RSI 52/32 Options Selling Strategy | Nifty Options Trading | Fully Hedged Options Selling Strategy",
+ "channel": "IBBM Academy",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-14 11:41",
+ "result": {
+  "strategy": "RSI-based Put and Call Option Selling Strategy",
+  "timeframe": "5 to 32 candles",
+  "rules": [
+   "If RSI closes above 52 on the 1st candle, sell put option",
+   "If RSI closes below 32 on the 1st candle, sell call option",
+   "Sell options at multiples of 500",
+   "Option range should be between 200 and 400",
+   "Monthly options should be rolled over every 18th of the month",
+   "If trade is active, roll over the monthly option",
+   "If trade is inactive, close the monthly option"
+  ],
+  "example": {
+   "current RSI": "Below 32",
+   "action": "Sell call option",
+   "strike price": "Multiple of 500",
+   "premium range": "200 to 400",
+   "distance": "Approx. 2%"
+  },
+  "clarification": "If the RSI crosses 52 in the current month, the next month's option should be sold. For instance, if March RSI crosses 52, the June option should be sold, not the March option. This ensures the trade aligns with the next quarter's RSI.",
+  "advice": "Understand the strategy before investing. A good understanding of the setup is necessary before moving into the algorithmic system."
+ }
+}
