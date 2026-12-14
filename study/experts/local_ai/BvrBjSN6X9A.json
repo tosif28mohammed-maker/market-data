@@ -1,0 +1,38 @@
+{
+ "video_id": "BvrBjSN6X9A",
+ "url": "https://www.youtube.com/watch?v=BvrBjSN6X9A",
+ "title": "2-Period ROC & 3-10 Oscillator Strategy | Linda Raschke",
+ "channel": "TraderLion Clips",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-14 06:07",
+ "result": {
+  "title": "2-Period ROC & 3-10 Oscillator Strategy | Linda Raschke",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mein numbers nahi bola gaye, to 'number nahi diya' likha gaya hai.",
+   "Linda Raschke ne 2-period rate of change aur 3-10 oscillator ke baare mein baat ki hai, jo trading ke liye use ki ja sakti hai."
+  ],
+  "rules": [
+   {
+    "rule": "Trend in the 2-period rate of change and 3/10 oscillator with positive slope in 2-period rate of change, market above 20-period EMA, and positive feedback for more than two days.",
+    "type": "positional",
+    "market": "futures",
+    "timeframe": "daily",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "2-period rate of change positive, 3/10 oscillator positive, 20-period EMA above",
+    "testable": "partly",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "momentum",
+    "verified": ""
+   }
+  ]
+ }
+}
