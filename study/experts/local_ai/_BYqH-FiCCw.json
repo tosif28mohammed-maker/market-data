@@ -1,0 +1,80 @@
+{
+ "video_id": "_BYqH-FiCCw",
+ "url": "https://www.youtube.com/watch?v=_BYqH-FiCCw",
+ "title": "How to Hedge Nifty Futures with Options | Futures hedging Trading strategy + Adjustments 🔥",
+ "channel": "Akshat Mahajan",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-14 12:14",
+ "result": {
+  "strategy": "Hedging with Options and Futures",
+  "context": "Nifty 50 Index",
+  "initial_position": {
+   "put_option": {
+    "strike_price": 20000,
+    "premium_paid": 144,
+    "max_loss": 4400
+   },
+   "future_position": {
+    "strike_price": 20000,
+    "premium_paid": 0,
+    "max_loss": 20000
+   }
+  },
+  "additional_positions": [
+   {
+    "put_option": {
+     "strike_price": 20200,
+     "premium_paid": 88,
+     "max_loss": 4400
+    },
+    "call_option": {
+     "strike_price": 20000,
+     "premium_received": 47,
+     "max_profit": 20000
+    }
+   }
+  ],
+  "market_conditions": {
+   "current_price": 19660,
+   "august_expiry": {
+    "put_option": {
+     "strike_price": 20000,
+     "premium_paid": 144,
+     "max_loss": 4400
+    },
+    "call_option": {
+     "strike_price": 20000,
+     "premium_received": 47,
+     "max_profit": 20000
+    }
+   },
+   "september_expiry": {
+    "put_option": {
+     "strike_price": 20000,
+     "premium_paid": 88,
+     "max_loss": 4400
+    },
+    "call_option": {
+     "strike_price": 20000,
+     "premium_received": 47,
+     "max_profit": 20000
+    }
+   }
+  },
+  "profit_loss_scenarios": {
+   "market_rises": {
+    "loss": 4400,
+    "profit": 20000
+   },
+   "market_falls": {
+    "loss": 0,
+    "profit": 1500
+   }
+  },
+  "risk_management": {
+   "max_loss": 4400,
+   "max_profit": 20000
+  }
+ }
+}
