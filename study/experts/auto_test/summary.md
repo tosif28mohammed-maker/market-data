@@ -1,19 +1,19 @@
-# Auto test — saar (2026-12-14 20:17 UTC)
+# Auto test — saar (2026-12-15 12:21 UTC)
 
-test_queue me waiting: 2529 | AI ne chhaante (specs): 3240 | is run me naye: 168 (test 12)
+test_queue me waiting: 2621 | AI ne chhaante (specs): 3332 | is run me naye: 92 (test 2)
 
 | nateeja | ginti |
 |---|---|
-| TEST NAHI HO SAKTA | 1350 |
-| FAIL | 547 |
-| DATA: macro_cross | 544 |
-| DATA: intraday | 358 |
-| DATA: options | 298 |
-| KAM DATA | 52 |
-| WEAK | 34 |
-| DATA: fundamentals | 25 |
+| TEST NAHI HO SAKTA | 1399 |
+| DATA: macro_cross | 565 |
+| FAIL | 552 |
+| DATA: intraday | 360 |
+| DATA: options | 300 |
+| KAM DATA | 54 |
+| WEAK | 35 |
+| DATA: fundamentals | 34 |
 | PASS | 15 |
-| ERROR | 9 |
+| ERROR | 10 |
 | DATA: daily_price | 8 |
 
 PASS = sirf umeedwar: Claude jaanch -> forward/paper. WEAK = kuch ishara, pakka nahi. dohraav = pehle jaancha hua niyam dobara aaya.

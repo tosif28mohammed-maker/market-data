@@ -700,3 +700,28 @@
 {"rule_id": "AI-3FDB38", "spec": null, "partial": "the narrow quarterly revenue‑beat (<$10 M) and market‑expectation pricing cannot be derived from the listed variables", "model": "openai/gpt-oss-120b"}
 {"rule_id": "AI-4D4B8C", "spec": null, "partial": "IPO price condition and P/E discount relative to Maruti Suzuki are not available in the dataset", "model": "openai/gpt-oss-120b"}
 {"rule_id": "AI-C32515", "spec": {"entry": "(np_g > 50) & (rev_g > 30)", "side": "long", "hold_months": 12}, "partial": "daily volume‑spike (60x) and order‑book size (>₹1 lakh cr) are not testable; small‑cap classification is omitted", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-8EE33C", "spec": {"entry": "(np_g > 80) & (opm_chg > 0)", "side": "long", "hold_months": 12}, "partial": "EBITDA margin not directly available; used operating margin change as proxy.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-08C585", "spec": null, "partial": "No fundamental variable for share buyback price; cannot test.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-FF708D", "spec": {"entry": "(mom6 > 20)", "side": "long", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-B7080B", "spec": null, "partial": "Volume growth not in variable list.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-D0CB6A", "spec": null, "partial": "Government holding data not available in variable list.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-0657DE", "spec": {"entry": "(pb >= 1.8) & (pb <= 2.2)", "side": "long", "hold_months": 12}, "partial": "Credit growth and valuation deviation not available; only price-to-book tested.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-9BD834", "spec": {"entry": "(pe >= 14) & (pe <= 18)", "side": "long", "hold_months": 12}, "partial": "Forward P/E not available; used current P/E as proxy.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-D0B8B5", "spec": {"entry": "(opm_chg >= 0)", "side": "long", "hold_months": 12}, "partial": "Raw material cost and sector filter not available; only margin‑change tested.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-494CEB", "spec": null, "partial": "Forward P/E and valuation premium data not in variable list.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-612577", "spec": null, "partial": "Supply‑order and capacity data not available in variable list.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-D2E239", "spec": null, "partial": "Requires share buyback announcement data not present in fundamentals", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-8069C3", "spec": null, "partial": "Requires order win announcement data not present in fundamentals", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-356FFC", "spec": null, "partial": "Requires information on large multi‑transaction deal and promoter cross‑holding not present in fundamentals", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-851D50", "spec": null, "partial": "Requires sector‑specific export catalyst data not present in fundamentals", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-63544E", "spec": {"entry": "(loss == 0)", "side": "long", "hold_months": 12}, "partial": "Only current profitability (loss == 0) can be tested; recent loss‑to‑profit transition not captured", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-1D6C9F", "spec": null, "partial": "Requires loan‑type and yield spread data not present in fundamentals", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-351139", "spec": null, "partial": "Requires demerger block‑deal and shareholder exit data not present in fundamentals", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-513858", "spec": null, "partial": "Requires announced price‑hike information not present in fundamentals", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-6C8A86", "spec": null, "partial": "Requires state sugarcane procurement price data not present in fundamentals", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-0EA6C9", "spec": null, "partial": "Requires renewable capacity commissioning data not present in fundamentals", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-D1B161", "spec": null, "partial": "Missing credit growth data, sector (large‑cap private/PSU banks) and net‑interest‑margin proxy; cannot test with available fundamentals.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-EEAEFC", "spec": null, "partial": "Missing dividend payout ratio, risk‑free rate comparison and utility‑sector filter; cannot test with available fundamentals.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-2FD74C", "spec": null, "partial": "Missing intrinsic value, cost of equity and expected dividend per share; cannot test with available fundamentals.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-4CC303", "spec": null, "partial": "Missing share‑buyback data; only dividend yield is available, insufficient to compute total cash returned to shareholders.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-395A73", "spec": null, "partial": "Missing market‑share, revenue‑rank and mature‑peer operating‑margin targets; cannot test with available fundamentals.", "model": "openai/gpt-oss-120b"}
