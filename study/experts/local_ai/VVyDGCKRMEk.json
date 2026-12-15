@@ -1,0 +1,38 @@
+{
+ "video_id": "VVyDGCKRMEk",
+ "url": "https://www.youtube.com/watch?v=VVyDGCKRMEk",
+ "title": "How To Spot Fake Breakouts in Indian Stocks | Breakout Checklist Explained",
+ "channel": "Breakout with Motilal Oswal",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-15 05:42",
+ "result": {
+  "title": "How To Spot Fake Breakouts in Indian Stocks | Breakout Checklist Explained",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Volume is very important for a real breakout. If the volume is not high, it could be a fake breakout.",
+   "A strong breakout happens when there is a real fundamental change in the company or good earnings. If news or random news from US and Europe comes, it can cause a stock to go up, but it can also go down, making it a strong breakout."
+  ],
+  "rules": [
+   {
+    "rule": "Volume is very important for a real breakout. If the volume is not high, it could be a fake breakout. Volume was not high on the day of the breakout, indicating a fake breakout.",
+    "type": "positional",
+    "market": "share",
+    "timeframe": "daily",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "volume",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "numerical",
+    "group": "volume-based",
+    "verified": ""
+   }
+  ]
+ }
+}
