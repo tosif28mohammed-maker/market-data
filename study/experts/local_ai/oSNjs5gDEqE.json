@@ -1,0 +1,38 @@
+{
+ "video_id": "oSNjs5gDEqE",
+ "url": "https://www.youtube.com/watch?v=oSNjs5gDEqE",
+ "title": "",
+ "channel": "",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-15 21:24",
+ "result": {
+  "title": "Bull Call Spread Strategy",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions the strategy is backtested on Nifty options, but no specific numbers or filters are provided.",
+   "The video discusses the strategy in detail but does not provide a testable rule."
+  ],
+  "rules": [
+   {
+    "rule": "On 1 April 2023, sell a call option at ₹24,500 and buy a call option at ₹24,100. The strategy is safe until the market reaches ₹24,926.",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "intraday",
+    "entry": "₹24,500",
+    "exit": "₹24,926",
+    "stop": "₹24,500",
+    "conditions": "High IV, high premium levels",
+    "testable": "partly",
+    "data_needed": "Nifty options data",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "bull call spread",
+    "verified": ""
+   }
+  ]
+ }
+}
