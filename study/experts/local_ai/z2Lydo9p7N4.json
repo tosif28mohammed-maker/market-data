@@ -1,0 +1,58 @@
+{
+ "video_id": "z2Lydo9p7N4",
+ "url": "https://www.youtube.com/watch?v=z2Lydo9p7N4",
+ "title": "Hull Moving Average Strategy | Capture Big Nifty Trends on the Hourly Chart",
+ "channel": "Lemonn",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-15 11:09",
+ "result": {
+  "title": "Hull Moving Average Strategy | Capture Big Nifty Trends on the Hourly Chart",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions using the Hull Moving Average on the hourly chart for capturing big market trends.",
+   "The strategy focuses on following trends and using weighted closing prices."
+  ],
+  "rules": [
+   {
+    "rule": "Use Hull Moving Average on the hourly chart to identify big market trends. Entry when the market crosses the Hull MA from below, exit when it crosses from above. No specific stop-loss or target mentioned.",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "hourly",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "target": "number nahi diya",
+    "conditions": "Hull MA, weighted closing prices",
+    "testable": "partly",
+    "data_needed": "hourly OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "trading strategy",
+    "verified": ""
+   },
+   {
+    "rule": "Trade only on strike prices of 100. Avoid trading on 50 strike prices. Sell options with premium below 30350. Prefer credit spreads around 90 to 120 or 150. Use 15-day expiry. Shift to next month's expiry when 15-day expiry is 16 days away.",
+    "type": "options",
+    "market": "Nifty options",
+    "timeframe": "15-day",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "target": "number nahi diya",
+    "conditions": "100 strike price, premium below 30350, credit spreads 90-120 or 150, 15-day expiry, shift to next month's expiry",
+    "testable": "partly",
+    "data_needed": "options data",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "options",
+    "group": "options strategy",
+    "verified": ""
+   }
+  ]
+ }
+}
