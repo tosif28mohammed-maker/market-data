@@ -1,5 +1,5 @@
 # Source study — todo (कुछ भी भूलना नहीं)
-Updated: 2026-12-11 (r260)
+Updated: 2026-12-15 (r273)
 
 ## Robot (GitHub) — दिया हुआ
 - [x] 22 Nov 22:15 Tosif: **पहले किताबें, YouTube बाद में.** gemini_reader अब: Tosif links → books (हर run 8 हिस्से तक) → YouTube queue सिर्फ़ सारी किताबें ख़त्म होने के बाद. World scan reader के बाद.
@@ -463,3 +463,7 @@ Updated: 2026-12-11 (r260)
 - [x] r270 local-AI batch (160 reads, 28 useful): Connors R3, Raschke ROC2+3/10, Hanna VIX+thrust → teeno बेकार
 - [ ] collector: Capitalmind feed fail (14 Dec 14:50 UTC) — 15 Dec dekhna, 2 din lagatar fail ho to URL badalna
 - [ ] auto_test PASS list me wahi purane (RSI2, close<=44.5 price-level, fib 0.618) — rule_spec price-level reject abhi baaki (10 Dec item)
+
+## 15 Dec (r273)
+- [ ] HMA50 60-min Nifty (r273, analysis): intraday 1-min data May 2026 par ruka — naya data (Kaggle update / Angel API pending) aaye to Jun-Dec 2026 out-of-sample; asli futures bhaav + slippage se dobara. Weekly forward note.
+- [ ] collector 1 fail (15 Dec 13:17) — kaun sa source, status file me naam nahi; collector_status.json me failed source ka naam likhwana (robot script)
