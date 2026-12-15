@@ -1,0 +1,56 @@
+{
+ "video_id": "uz6qb5ueaTA",
+ "url": "https://www.youtube.com/watch?v=uz6qb5ueaTA",
+ "title": "Vwap Strategy Power | Intraday Trading | Stock market | nifty 50",
+ "channel": "Prajwaltrades01",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-15 10:02",
+ "result": {
+  "title": "Vwap Strategy Power | Intraday Trading | Stock market | nifty 50",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions the Vwap strategy but does not provide specific rules or setups for trading.",
+   "No specific entry, exit, or stop-loss levels are mentioned for the Vwap strategy."
+  ],
+  "rules": [
+   {
+    "rule": "निफ्टी की रेजिस्टेंस पे शॉर्ट करने की कोशिश करी थी और फिर मार्केट में बस लास्ट में मूव आई और ऊपर पूरा कंसोलिडेट करता रहा। फिर स्टॉप लॉस हिट हो गया पहली ही कैंडल में।",
+    "type": "positional",
+    "market": "Nifty 50",
+    "timeframe": "intraday",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "रेजिस्टेंस पे शॉर्ट करने की कोशिश",
+    "testable": "no",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "low",
+    "kind": "positional",
+    "group": "short-term reversal",
+    "verified": ""
+   },
+   {
+    "rule": "वीवप का ब्रेकआउट अप साइड की डायरेक्शन में आएगा तो मैं 26,000 के लेवल तक अपनी एंट्री बनाना प्रेफर करूंगा।",
+    "type": "positional",
+    "market": "Nifty 50",
+    "timeframe": "5-minute",
+    "entry": "26,000",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "वीवप का ब्रेकआउट अप साइड की डायरेक्शन में आएगा",
+    "testable": "yes",
+    "data_needed": "5-minute OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "breakout",
+    "verified": ""
+   }
+  ]
+ }
+}
