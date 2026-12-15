@@ -1,0 +1,36 @@
+{
+ "video_id": "LUq9v5Z69Mw",
+ "url": "https://www.youtube.com/watch?v=LUq9v5Z69Mw",
+ "title": "Profitable Swing trading Strategy | Vivek Bajaj | Backtest | @StrategicStocks",
+ "channel": "Strategic Stocks",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-15 09:11",
+ "result": {
+  "title": "Profitable Swing trading Strategy | Vivek Bajaj | Backtest | @StrategicStocks",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions that the strategy is profitable, but no specific numbers or conditions are provided.",
+   "The video discusses the use of indicators like RSI, but does not provide specific rules or conditions."
+  ],
+  "rules": [
+   {
+    "rule": "If RSI is above 60, price is above zero, and stock price is above 60, then trade signal will be generated. Enter when the top breaks and exit when the stop loss is triggered. No specific stop loss or target is mentioned.",
+    "type": "positional",
+    "market": "index",
+    "timeframe": "daily",
+    "entry": "60",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "RSI > 60, Price > 0, Stock Price > 60",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "detailed_notes": "The video suggests that the strategy is profitable, but does not provide specific rules or conditions."
+   }
+  ]
+ }
+}
