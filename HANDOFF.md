@@ -1,3 +1,13 @@
+# >>> HANDOFF 15 Dec 2026 (share / 'aaj kya hai' chat) — notebook notes/h-share-1215 bhi
+- Holdings: AJANTPHARM 10 SL GTT 3240 par 9 Dec BIKA (-Rs817). Baaki: NAVINFLUOR 1, SHYAMMETL 8, SANSERA 2, WELCORP 13, KARURVYSYA 40, GCSL 40, MAHABANK 70. Cash ~Rs24k (Tosif). Asli P&L 9 Dec: +Rs8.7k (~5.7%); sujhav-matra par +6.5k (6.6%) — zyada matra (WELCORP/GCSL) is baar faydemand.
+- GTT (9 Dec screenshot): KARURVYSYA purana OCO REJECTED (RMS circuit: limit 313 < band 317.45) -> salaah naya OCO SL 330/326, T 500/495 — Tosif ne lagaya ya nahi, poochna. MAHABANK SL 95/95->95/94, SANSERA 4900/4900->4900/4850 salaah; MAHABANK BUY 70@91 cancel salaah. NIYAM: limit trigger se sirf 1-2% neeche.
+- Tosif niyam 9 Dec: bina asli edge ke kharid sujhav NAHI; 'aaj kuch nahi, cash rakho' sahi jawab.
+- Paper review 9 Dec: koi strategy 2:1 nahi; Tosif: '1.6 wala ya usse best follow karo', 6 haarne wale paper band OK -> TOSIF_LIST A11 + todo.md (9 Dec raat ke r196-r213) — lagu hua ya nahi check.
+- Gold: d11 — pehli kist (~Rs8k GOLDBEES) sirf jab $3,700-3,650 wapasi YA hafta-close >$3,800 + dollar hafta neeche.
+- Tickertape 14 Dec export (1,656 share) -> data/tt_flags.csv (quality 432; raw repo me nahi). GCSL, WELCORP: promoter 3M -1%+ (sirf jaankari). Tosif: har mahine 14 ko export; agli baar % Buy Reco, % Upside, RSI column jodne.
+- Pending Tosif: Screener.in free account + Nifty-50 Excel export (10 saal fundamentals, ~400 ruke niyam). Fyers = Tosif ka faisla.
+- Pending Claude: zenodo_options.yml (27 Nov fail) raat ko theek; YouTube 9 channel 14 Dec fail -> agli run dekho; laptop pending sirf 1 (7_LSEcoX8PA).
+
 # >>> HANDOFF 15 Dec 2026 (share study chat + dost-Claude)
 - Holdings (maa ka Angel): NAVINFLUOR 1@8730.62 st9500; SHYAMMETL 8@1252.96 st1165; SANSERA 2@4277.04 st4400; WELCORP 13@2182.62 st2090 tgt2434; AJANTPHARM 10@3321.67 st3240 tgt3590; MAHABANK 70@95.23 st89 tgt113.
 - 14/15 Dec salaah: KARURVYSYA 40 BECHO (11 Dec close 326.65 < stop 336); GCSL 40 BECHO (28 Nov plan, ~+9%). User ne abhi tak nahi bataya ki beche ya nahi -> poochho, bhav lo, paper/my_holdings.csv + my_sold.csv update karo.
