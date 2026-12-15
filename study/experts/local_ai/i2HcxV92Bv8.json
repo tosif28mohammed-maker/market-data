@@ -1,0 +1,39 @@
+{
+ "video_id": "i2HcxV92Bv8",
+ "url": "https://www.youtube.com/watch?v=i2HcxV92Bv8",
+ "title": "Lunch Effect in U.S. Stock Indices - Quantpedia Explains (Trading Strategies)",
+ "channel": "Quantpedia",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-15 12:50",
+ "result": {
+  "title": "Lunch Effect in U.S. Stock Indices - Quantpedia Explains (Trading Strategies)",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Data covers 14 years from 2010 to 2024",
+   "Performance metrics include overnight and intraday returns",
+   "Lunch effect is significant from 11:00 a.m. to 12:00 p.m. and from 12:00 p.m. to 2:00 p.m."
+  ],
+  "rules": [
+   {
+    "rule": "From 11:00 a.m. to 12:00 p.m., short the market; from 12:00 p.m. to 2:00 p.m., go long the market; hold until 2:00 p.m.",
+    "type": "positional",
+    "market": "S&P 500 ETF (SPI)",
+    "timeframe": "intraday",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "volume, DMA, RSI",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "lunch effect",
+    "verified": ""
+   }
+  ]
+ }
+}
