@@ -1,13 +1,13 @@
-# Aaj ke sabse bade chadhe / gire shares — 2026-12-11 (Nifty +0.79%)
+# Aaj ke sabse bade chadhe / gire shares — 2026-12-11 (Nifty +nan%)
 
 Sawaal: kya hum pehle jaan sakte the? kahan galti hui? kaun si khabar/source hamare paas nahi tha?
 
 ## Top 20 chadhe
 - **ARTEMISMED** +2.5% (nan, sector +nan%) — wajah: pata nahi (khabar nahi mili). NAHI — koi signal/khabar nahi thi. 
-- **MONARCH** -0.8% (Capital Markets, sector -0.8%) — wajah: pata nahi (khabar nahi mili). HALKA ISHAARA — RSI2 bahut neeche tha (bounce). Khabar: Ivalue Infosolutions to be key beneficiary of cybersecurity boom; Rated BUY with basecase target of Rs 340 and bull-case target of Rs 430: Monarch Networth Capi [Investment Guru]
+- **MONARCH** -0.8% (Capital Markets, sector -0.8%) — wajah: pata nahi (khabar nahi mili). HALKA ISHAARA — RSI2 bahut neeche tha (bounce). Khabar: Monarch Networth Trader Analysis | StockIQ - The Economic Times [The Economic Times]
 
 ## Top 20 gire
-- **MONARCH** -0.8% (Capital Markets, sector -0.8%) — wajah: pata nahi (khabar nahi mili). NAHI — koi signal/khabar nahi thi (khabar source: Investment Guru). Khabar: Ivalue Infosolutions to be key beneficiary of cybersecurity boom; Rated BUY with basecase target of Rs 340 and bull-case target of Rs 430: Monarch Networth Capi [Investment Guru]
+- **MONARCH** -0.8% (Capital Markets, sector -0.8%) — wajah: pata nahi (khabar nahi mili). NAHI — koi signal/khabar nahi thi (khabar source: The Economic Times). Khabar: Monarch Networth Trader Analysis | StockIQ - The Economic Times [The Economic Times]
 - **ARTEMISMED** +2.5% (nan, sector +nan%) — wajah: pata nahi (khabar nahi mili). NAHI — koi signal/khabar nahi thi. 
 
 ## Aaj ka sabak

@@ -29,8 +29,8 @@ HDFC Sky                            7
 TradingView                         7
 Yahoo Finance UK                    6
 Business Standard                   6
+The Economic Times                  4
 Multibagg AI                        4
-The Economic Times                  3
 CNBC TV18                           3
 Equitymaster                        3
 Simply Wall St                      2
