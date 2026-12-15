@@ -1,0 +1,61 @@
+{
+ "video_id": "JunoingZzRw",
+ "url": "https://www.youtube.com/watch?v=JunoingZzRw",
+ "title": "",
+ "channel": "",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-15 13:11",
+ "result": {
+  "fiscalYear": "2023-2024",
+  "tradeDetails": {
+   "tradeStartDate": "10th August",
+   "tradeEndDate": "25th August",
+   "initialMarginRequirement": "1.7-1.8%",
+   "maxProfit": "₹15,877",
+   "actualProfit": "₹3,688",
+   "maxLoss": "₹4,400",
+   "finalMarginRequirement": "1.66%"
+  },
+  "tradeStrategy": {
+   "type": "Strangle",
+   "strikePrices": {
+    "call": [
+     22700,
+     25600
+    ],
+    "put": [
+     22300,
+     23500
+    ]
+   },
+   "expiryDates": [
+    "10th August",
+    "18th August",
+    "25th August"
+   ],
+   "profitLoss": {
+    "morning9:30": "Profit of ₹2388 (1.5%)",
+    "14th August": "Profit of ₹3688 (17%)",
+    "25th August": "Profit of ₹5000 (3%)"
+   },
+   "marginAdjustments": {
+    "23500": "₹1.70",
+    "23600": "₹4.90",
+    "23700": "₹4.90"
+   }
+  },
+  "marketPerformance": {
+   "10th August": "Profit of ₹1000 (1%)",
+   "14th August": "Profit of ₹2901 (17%)",
+   "22nd August": "Profit of ₹2388 (1.5%)",
+   "25th August": "Profit of ₹5000 (3%)"
+  },
+  "keyEvents": {
+   "10th August": "Initial trade setup with call and put options",
+   "11th August": "Change in expiry date to next week",
+   "18th August": "Closing trade for margin purposes",
+   "25th August": "Final margin adjustment and profit realization"
+  }
+ }
+}
