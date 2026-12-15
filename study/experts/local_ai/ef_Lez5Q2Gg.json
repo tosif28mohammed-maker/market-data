@@ -1,0 +1,39 @@
+{
+ "video_id": "ef_Lez5Q2Gg",
+ "url": "https://www.youtube.com/watch?v=ef_Lez5Q2Gg",
+ "title": "NIFTY 50 Trading | Profit  31,000 |  Intraday Trading | prajwaltrades01",
+ "channel": "Prajwaltrades01",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-15 14:14",
+ "result": {
+  "title": "NIFTY 50 Trading | Profit 31,000 | Intraday Trading | prajwaltrades01",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "1 घंटे के टाइम फ्रेम पर मार्केट ने एक मैच्योर ट्रेंड का ब्रेकआउट दिखाया है।",
+   "1 घंटे के टाइम फ्रेम पर एक 100% कवरिंग मूव दिख रहा है।",
+   "30 मिनट के टाइम फ्रेम पर आरएसआई का डायवर्जन चेक किया गया है।"
+  ],
+  "rules": [
+   {
+    "rule": "निफ्टी को 30 मिनट के टाइम फ्रेम पर देखें। यदि आरएसआई का डायवर्जन नीचे आता है, तो शॉर्ट करें। टारगेट ₹31,000।",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "30-min",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "RSI divergence below",
+    "testable": "yes",
+    "data_needed": "30-min OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "intraday",
+    "verified": ""
+   }
+  ]
+ }
+}
