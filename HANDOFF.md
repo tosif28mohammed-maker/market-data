@@ -1,3 +1,12 @@
+# >>> HANDOFF 15 Dec 2026 (share study chat + dost-Claude)
+- Holdings (maa ka Angel): NAVINFLUOR 1@8730.62 st9500; SHYAMMETL 8@1252.96 st1165; SANSERA 2@4277.04 st4400; WELCORP 13@2182.62 st2090 tgt2434; AJANTPHARM 10@3321.67 st3240 tgt3590; MAHABANK 70@95.23 st89 tgt113.
+- 14/15 Dec salaah: KARURVYSYA 40 BECHO (11 Dec close 326.65 < stop 336); GCSL 40 BECHO (28 Nov plan, ~+9%). User ne abhi tak nahi bataya ki beche ya nahi -> poochho, bhav lo, paper/my_holdings.csv + my_sold.csv update karo.
+- Pending GTT: MCX BUY 10@3185; MAHABANK BUY ?@95. Nayi khareed: koi 2+ signal nahi (cash rakho).
+- DATA GALTI 14 Dec: daily.yml cron GitHub par ~17 ghante late; 11 Dec ki adhoori daily row bani -> decision.md ne KARUR stop miss kiya. fetch.py me guard (15:45 IST se pehle aaj ki row nahi). Live bhav ke liye intraday.yml dispatch karo aur data/intraday/*_5m.csv ka close (5th column) lo. Baaki: purani adhoori rows theek karna, decision.py stop ko 5m close se cross-check (todo.md).
+- Dost-Claude: Dost_8Dec.zip diya (P21d Nifty100 part4, P26 insider DOBARA — Tickertape connector jodkar, 30 pending packets). rules_all.csv 3,704 rules; fundamentals_nifty100.csv 76 companies. Agla: P26 data aane par insider-cluster event study; WCS forward test; deals dedupe; top rules backtest.
+- Naya (14 Dec): Tosif Angel research + Moneycontrol technical picks bhejega — har source alag study (open/closed calls, loss %, chhota-munafa exit), hamare passed rules se match; dono sahmat hon tabhi.
+- Khule sawal: purane GTT cancel, gold faisla, Fyers API (TOSIF_LIST A10).
+
 > 28 Nov 2026: "कंप्यूटर रोबोट बनाना" chat ka handoff -> study/ai/h-computer-robot.md (CLAUDE.md captain niyam bhi padho)
 
 # >>> HANDOFF 25 Nov 2026 (पाँचवाँ chat)
