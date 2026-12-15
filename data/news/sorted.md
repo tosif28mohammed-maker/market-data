@@ -1,45 +1,45 @@
-# छँटी हुई खबरें — 2026-12-14 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
+# छँटी हुई खबरें — 2026-12-16 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
 
-कुल headlines 1097, छँटी 1097, काम की (ताकत ≥3, fact, एक कहानी एक बार) 361, अफ़वाह/राय/clickbait 251
+कुल headlines 1192, छँटी 1168, काम की (ताकत ≥3, fact, एक कहानी एक बार) 374, अफ़वाह/राय/clickbait 243
 
-- [4/positive] General: Stock Market Today: Sensex gains 765 points, Nifty rises - Multibagg AI
-- [4/negative] General: Sensex falls 800 pts from day’s high, Nifty near 25,800: Key factors behind market turning red - Moneycontrol.com
-- [4/positive] Equities: FIIs, DIIs buy ₹2,554 crore worth of Indian equities on Monday - CNBC TV18
-- [4/positive] Medical Devices: Tonbo Imaging Q2FY27: Net profit ₹235 crore, revenue jumps 1975% YoY - scanx.trade
-- [4/positive] ULTRACEMCO: UltraTech lifts listed cement profit share to 42% in FY26 - Multibagg AI
-- [4/positive] Technology: India, Canada conclude trade deal covering AI, defence and digital ties - Tech Observer Magazine
-- [4/positive] Technology: Essar Group’s Black Box shares in focus as it bags Rs 5,000-cr data centre deal from US hyperscaler - The Economic Times
-- [4/positive] Technology: Watch: PM Modi Applauds 'Historic Milestone' As India, Canada Sign $48 Billion Landmark Trade Deal - Livemint
-- [4/positive] Technology: Atomberg Technologies IPO subscribed 15.25 times so far on Day 2: 10 things to know from RHP - Upstox
-- [4/negative] Technology: Dynamatic Technologies DGFT Penalty: Rs 5 Crore Order Explained - Kalkine India
-- [4/negative] Banking: PSU Bank Stocks Fall Up To 5 Per Cent After Supreme Court Pension Ruling Raises Liability Concerns - Outlook Money
-- [4/negative] PNB,SBI: PNB, SBI, other PSU bank shares fall up to 4.5% as SC revises pension norms of retired govt bank officials - Moneycontrol.com  
-  जाँच: *   Headline: "PNB, SBI, other PSU bank shares fall up to 4.5% as SC revises pension norms of retired govt bank officials - Moneycontrol.com"     *   Current Date: 2026-12-14     *   Task: Verify if this news is true, fake, old, or unknown using Google Search.     *   Format: One line: [SACH / AFWAH
-- [4/negative] Union Bank,PNB,SBI: Union Bank, PNB, SBI, other PSU bank stocks drop up to 4% after record rally. Here’s why - The Economic Times
-- [4/positive] VAML: Vedanta Aluminium profit surges 205% in record Q1FY27; declares ₹8 dividend - scanx.trade
-- [4/positive] Gold/Metals: Indians Bought Gold Like Never Before? Gold Imports Jump 141% In November Despite Price Correction - NDTV Profit
-- [4/negative] VANDA: Vanda Pharmaceuticals stock falls after FDA rejects QUIMILZA over manufacturing - Investing.com India
-- [4/positive] CONCORD: Concord Biotech clears PMDA Japan inspection at Dholka API facility - scanx.trade
-- [4/positive] PMV: PMV Pharma reports 46% response rate for rezatapopt in ovarian cancer trial - scanx.trade
-- [4/positive] Semiconductor: Marvell, Coherent, Lattice Semiconductor upgraded by Bank of America - TradingView
-- [4/negative] Semiconductor: [Sanken Electric FY2026 Q2 Earnings Call] Sanken Electric Swings to ¥2.6 Billion Operating Loss in First Half; China's Shift to Domestic Semiconductors for Whit
-- [4/negative] Renewable Energy: India solar module makers seek extension for imported cells, warn of severe shortage - Reuters
-- [4/negative] INA: Insolation Energy NSE:INA CFO Ravi Dusad Resigns December 2026 - Kalkine India
-- [4/mixed] Auto: India Customs Rejects Volkswagen's Challenge; $1.2 Billion Demand Upheld, Appeal Option Remains, Shares Rebound - BigGo Finance
-- [4/negative] PSU Bank: Bank Pension Ruling: Nifty PSU Bank Down 2.5%, SC Orders Arrears From March 2019 - NiftyTrader
-- [4/negative] Auto: Skoda Volkswagen loses $1.4 billion tax battle in Bombay High Court; may move Supreme Court - Moneycontrol.com
-- [4/negative] SPICEJET: SEBI to investigate resignation ‌of ‌auditors ⁠at ⁠SpiceJet; not to challenge ⁠court order in Jane Street case - BusinessLine
-- [4/negative] SPICEJET: SEBI to examine SpiceJet auditor resignation - Moneycontrol.com
-- [4/negative] SPICEJET: Sebi examines SpiceJet auditor's exit over lack of supporting documents - Business Standard
-- [4/positive] SPICEJET: SpiceJet names SRGA & Co as new auditor in race to file results, raise cash - Moneycontrol.com
-- [4/positive] SUNPHARMA: Sun Pharma closes Organon deal early: Why Nomura sees 17% upside on specialty push - The Financial Express
-- [4/positive] General: Vijay Kedia Stock Hits 20% Upper Circuit in Today's Trading Session: Here's What's Driving the Rally - Trade Brains
-- [4/mixed] Government: Budget 2027: Expect STT, LTCG Tax Review And Strategic Divestment Push, Says Kotak AMC's Nilesh Shah - NDTV Profit
-- [4/mixed] Government Bonds: India's 10-year G-sec yield may ease to 7.1% by December-end, 6.75-7% by March 2027: SBI - The Economic Times
-- [4/positive] BANKNIFTY: Bank Nifty may climb to 73,500 in 2027, 15% upside potential, predicts ICICI Direct; SBI top pick in banking sector - TradingView
-- [4/mixed] RELIANCE: Citi upgrades India to ‘Overweight’, pegs 2027 Nifty target at 30,000 but drops Reliance Industries from t - The Economic Times
-- [4/negative] Finance: US Federal Reserve raises interest rates by 0.25 percentage points - News On AIR
-- [4/negative] Finance: U.S. Two- to 10-Year Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes - WSJ
-- [4/negative] Finance: Fed’s Musalem Says a ‘Few More’ Rate Hikes Needed to Tame Prices - Bloomberg
-- [4/negative] Finance: Will the Bank of England Raise Interest Rates to 4.25% This Week? - Morningstar
-- [4/negative] Index: S&P 500 Falls As Fed Hikes Interest Rates And Signals More Are Coming - TalkMarkets - Howl.Link
+- [5/negative] Indices: Sensex falls 800 pts from day’s high, Nifty near 25,800: Key factors behind market turning red - Moneycontrol.com
+- [5/negative] Gold: Reserve Bank of Australia Governor Reveals Surprise Sale of 36 Tons of Gold, Raising $4.6 Billion, First in Nearly 30 Years - BigGo Finance
+- [5/positive] Technology: Multibagger stock Black Box surges 8% on ₹5,000-crore data centre order - Business Standard
+- [5/positive] Trade: India and the U.S. ink an interim trade deal in a bid to repair ties strained by Trump’s tariffs - NBC News
+- [5/positive] Trade: US concludes tariff agreement talks with Vietnam, India - Supply Chain Dive
+- [5/positive] Trade: Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways - CNBC
+- [5/positive] Trade: India, US sign joint statement wrapping up interim trade deal talks; Trump, Modi hail new chapter in ties | India News - Hindustan Times
+- [5/positive] Trade: US-India interim trade deal to open new opportunities for farmers, manufacturers: USTR - The New Indian Express
+- [5/positive] : Vijay Kedia-backed stock surges 20% today - here’s the catalyst behind the rally - FlipItMoney
+- [5/positive] : Vijay Kedia Stock Hits 20% Upper Circuit in Today's Trading Session: Here's What's Driving the Rally - Trade Brains
+- [5/negative] : The Federal Reserve Just Raised Rates For the Second Time in 2026, and It Expects 2 More Hikes in 2027. Here’s What History Says Happens Next. - Nasdaq
+- [5/negative] : After Iran hits Kuwait, Trump warns will 'finish' the war - The New Arab
+- [4/positive] SBIN: SBI, other lenders hike deposit rates as credit growth outpaces deposits - Business Standard
+- [4/none] rates: RBI’s MPC Decision: Repo Rate Kept Unchanged At 5.25% Once Again - Industry Odisha
+- [4/positive] BAJFINANCE,SHRIRAMP: NBFCs hike FD rates after RBI repo rate increase: Bajaj Finance, Shriram Finance offer up to 8.95%- Check latest offers - Livemint
+- [4/positive] SBIN: SBI hikes FD rates by up to 30 bps: Check revised fixed deposit interest rates for general and senior citizens effective today, 15 December - Upstox
+- [4/positive] SBIN: SBI hikes fixed deposit interest rates from today: Check new rates across tenures - CNBC TV18
+- [4/positive] TATAPROJ: Tata Projects Wins Four Adani Group Mandates, From a Lucknow Airport Hub to a Bihar Power Plant - The Realty Today
+- [4/positive] WOCKPHARMA: Wockhardt Launches Zaynich in India After 95.6% Phase 2 Cure Rate - Multibagg AI  
+  जाँच: "Wockhardt Launches Zaynich in India After 95.6% Phase 2 Cure Rate - Multibagg AI" December 16, 2026 (Note: The current date in the prompt is Dec 15, 2026, so the user is asking about a news item for "tomorrow" or just treating the current context as the present). One line: [SACH / AFWAH / PURANI / 
+- [4/mixed] : India Budget 2027: All you need to know about India's economy ahead of Sitharaman's 10th consecutive Budge - The Economic Times
+- [4/positive] : Budget 2027: Assocham pitches tax relief, export incentives, MSME reforms - Business Standard
+- [4/mixed] : Budget 2027: Will Any LTCG And STCG Changes Affect Your Existing Mutual Fund Portfolio? - NDTV Profit
+- [4/positive] : India to buy $500bn of US goods under trade deal: How did they get here? - Al Jazeera
+- [4/positive] : US and India Agree to Trade Deal Granting ‘Preferential Access’ for Diamonds - Rapaport
+- [4/mixed] : India, US finalise interim trade deal: what's in it for both sides? - Reuters
+- [4/mixed] : India-US trade deal: Why only 30% of exports face 17% tariff, and what gets relief? - Open Magazine
+- [4/mixed] : Explained: How India-US Trade Deal Will Change Tariffs And Market Access - NDTV
+- [4/mixed] : India-U.S. deal moves forward, but tariffs not set and other terms largely the same as in February - The Hindu
+- [4/mixed] : India-US trade deal: 30 stocks in focus as 15 sectors eye export gains from lower tariffs;who benefits? Experts weigh in - Livemint
+- [4/mixed] : U.S. and India Sign Trade Deal, With Tariff Details Still Unclear - WSJ
+- [4/mixed] : India-Canada trade deal explained: From textiles and pharma to jewellery, what gets cheaper and which sect - The Economic Times
+- [4/positive] : US, India sign trade deal on G20 summit sidelines - AFP.com
+- [4/positive] : Trade deal: India trades greater market access for export edge in US - Business Standard
+- [4/mixed] : India-US trade deal: What does it mean for equity and mutual fund investors? - Moneycontrol.com
+- [4/positive] : India-US trade deal: From 17% tariffs to $500 billion purchases, 10 key things to know - Livemint
+- [4/negative] : India-US Trade Deal Faces Section 301 Test: Here's Why It Matters - NDTV
+- [4/mixed] : India–US Interim Trade Agreement at a glance - The New Indian Express
+- [4/mixed] : Take a pictoral look at what the India-US trade deal means for the country - The Economic Times
+- [4/positive] Policy: द बोनस मार्केट अपडेट: अमेरिका के साथ ट्रेड डील के बाद बाजार में तेजी; सेंसेक्स 250 अंक चढ़ा, निफ्टी 26000 पार - Amar Ujala
+- [4/positive] Equities: Gujarat Victory Forging shares rally 6% after making a flat market debut - The Economic Times
