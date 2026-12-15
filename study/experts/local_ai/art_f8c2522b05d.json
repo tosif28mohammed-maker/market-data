@@ -1,0 +1,38 @@
+{
+ "video_id": "art_f8c2522b05d",
+ "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-outlook-can-nifty-bulls-reclaim-26300-this-week/articleshow/136697015.cms",
+ "title": "Market Outlook: Can Nifty bulls reclaim 26,300 this week?",
+ "channel": "ET Markets (article)",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-15 07:48",
+ "result": {
+  "title": "Market Outlook: Can Nifty bulls reclaim 26,300 this week?",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions VIX levels and their impact on the market, but no specific rules are given.",
+   "No specific trading/investing rules are mentioned, only general market outlook."
+  ],
+  "rules": [
+   {
+    "rule": "A sustained move above 26,150 would improve the odds of a test of the previous major highs near 26,300.",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "weekly",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "VIX 14-22, weekly RSI 65.66, weekly MACD above signal line",
+    "testable": "partly",
+    "data_needed": "daily OHLC, VIX, RSI, MACD",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "Nifty",
+    "verified": ""
+   }
+  ]
+ }
+}
