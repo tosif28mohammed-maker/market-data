@@ -488,3 +488,4 @@ Updated: 2026-12-16 raat (r278+)
 - [x] r289 AS-01 inflation compass → अभी analysis में (कमज़ोर)
 - [x] r290 AS-02/i68 recent-performance selection → काम का (guardrail)
 - [x] r291 asli Smallcap250 par mausam → अभी analysis में
+- [ ] r284c: IPO panel coverage 81-92% (NSE past issues) — ghayab IPO (delisted/merged) ka bhaav source mile to dobara; edge 2021-26 boom me kendrit

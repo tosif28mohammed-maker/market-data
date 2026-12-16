@@ -1,0 +1,23 @@
+past issues with listing date 574 range 2003-01-02 2026-12-16
+coverage by listing year (share of listed IPOs present in u1000/u2000 files | after liq-D filter):
+ld            2003  2016  2017  2018  2019  2020  2021  2022  2023  2024  2025  2026
+in_panel_any   0.0  0.83  0.81   0.9  0.86  0.85  0.89  0.92  0.91  0.92  0.92  0.78
+in_liq_panel   0.0  0.83  0.81   0.9  0.86  0.85  0.84  0.89  0.89  0.91  0.76  0.00
+verified listings used 379 events 280
+              study  h       era   n  excess  excess_med  raw_net  raw_win  t_dates  placebo_excess  vs_placebo
+       IPO_verified 20       ALL 280    4.36        0.95     5.04     53.6     4.18            0.43        3.93
+       IPO_verified 20   2013-20  66    2.99        0.39     3.89     53.0     1.47            2.60        0.39
+       IPO_verified 20   2021-26 214    4.78        1.02     5.40     53.7     3.95           -0.20        4.98
+       IPO_verified 20 Nov23-now 130    5.70        2.13     5.64     50.8     3.51            0.00        5.70
+       IPO_verified 60       ALL 280    6.81       -0.06    10.19     58.9     4.17            0.33        6.48
+       IPO_verified 60   2013-20  66   10.41        2.84    13.98     72.7     2.55            6.55        3.86
+       IPO_verified 60   2021-26 214    5.70       -0.57     9.03     54.7     3.30           -1.47        7.17
+       IPO_verified 60 Nov23-now 130    6.21       -0.77     6.26     50.0     2.93           -1.69        7.90
+IPO_verified_liqtop 20       ALL 111    5.22        1.72     5.56     56.8     3.16            0.11        5.11
+IPO_verified_liqtop 20   2013-20  30    2.63        0.99     2.48     53.3     0.96            2.24        0.39
+IPO_verified_liqtop 20   2021-26  81    6.17        2.22     6.71     58.0     3.05           -0.62        6.79
+IPO_verified_liqtop 20 Nov23-now  44    7.07        2.55     7.03     54.5     2.46           -0.72        7.79
+IPO_verified_liqtop 60       ALL 111    7.17       -0.05    10.08     55.9     2.81            0.19        6.98
+IPO_verified_liqtop 60   2013-20  30    5.10       -0.80     6.59     60.0     1.19            6.97       -1.87
+IPO_verified_liqtop 60   2021-26  81    7.93        2.26    11.37     54.3     2.54           -2.11       10.04
+IPO_verified_liqtop 60 Nov23-now  44   11.00        4.92    11.62     52.3     2.49           -2.14       13.14
