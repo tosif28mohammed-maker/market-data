@@ -835,3 +835,15 @@
 {"rule_id": "AI-786BFC", "spec": {"entry": "(fcf > 0)", "side": "long", "hold_months": 12}, "partial": "Mid‑cap fund holdings and management EBIT‑margin guidance are not in the available variables; only free‑cash‑flow positivity can be tested.", "model": "openai/gpt-oss-120b"}
 {"rule_id": "AI-8174BF", "spec": {"entry": "(opm_chg > 0) & (np_g > 0)", "side": "long", "hold_months": 12}, "partial": "Fund‑holding data and explicit EBITDA‑margin figures are missing; operating‑margin change and YoY net‑profit growth are used as proxies.", "model": "openai/gpt-oss-120b"}
 {"rule_id": "AI-FC327C", "spec": null, "partial": "The rule is based on sector (Textile, Gems & Jewellery, Leather, Seafood) and export‑tariff advantage, which are not represented in the provided fundamental variables.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-584D88", "spec": null, "partial": "requires foreign investment data not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-6FE248", "spec": {"entry": "(mom12<=-50)&(pe<8)", "side": "long", "hold_months": 12}, "partial": "forward revenue/profit growth estimates not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-74DF8C", "spec": {"entry": "(np_g>20)&(roe>15)&(de<0.5)", "side": "long", "hold_months": 12}, "partial": "portfolio stability, collection policies, AI-driven cost‑cutting not captured", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-1C50DF", "spec": null, "partial": "requires corporate action (bonus issue/stock split) data", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-7EAF2E", "spec": {"entry": "(pe<20)&(ocf_np>1)", "side": "long", "hold_months": 12}, "partial": "comparison to 5‑year median, international business and AI revenue not captured", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-B5E8FD", "spec": {"entry": "(rev_g>10)&(opm>15)", "side": "long", "hold_months": 12}, "partial": "deal wins and management commentary not captured", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-048982", "spec": {"entry": "(rev_g>10)&(opm_chg>0)", "side": "long", "hold_months": 12}, "partial": "sector positioning and deal wins not captured", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-08C3B2", "spec": {"entry": "(np_cagr>15)&(opm>10)", "side": "avoid", "hold_months": 12}, "partial": "specific turnaround context not captured", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-125C0E", "spec": null, "partial": "requires domestic revenue share data not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-6D6E1B", "spec": {"entry": "(rev_g>=15)&(loss==1)", "side": "long", "hold_months": 12}, "partial": "price <₹10 and upper‑circuit data not captured", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-8408FD", "spec": {"entry": "(pe < 11) & (pb < 1.5)", "side": "long", "hold_months": 12}, "partial": "FY28E PE estimate, specific ROE improvement target, and expected re‑rating are not available in the provided fundamentals.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-B7C60D", "spec": null, "partial": "The rule relies on dark‑store count and strategic focus shift, which are not part of the listed fundamentals.", "model": "openai/gpt-oss-120b"}
