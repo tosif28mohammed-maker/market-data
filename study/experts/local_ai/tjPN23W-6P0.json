@@ -1,0 +1,37 @@
+{
+ "video_id": "tjPN23W-6P0",
+ "url": "https://www.youtube.com/watch?v=tjPN23W-6P0",
+ "title": "Angel One Me Stop Loss and Target Kaise Lagaye? How to Set Stop Loss and Target in Angel One 2026",
+ "channel": "Broker Lab",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-16 09:51",
+ "result": {
+  "title": "Angel One Me Stop Loss and Target Kaise Lagaye? How to Set Stop Loss and Target in Angel One 2026",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mein stop loss aur target ka setup, entry, exit, stop, target ke liye numbers nahi diye gaye."
+  ],
+  "rules": [
+   {
+    "rule": "For ITC trade, set stop loss at ₹279 and target at ₹285.",
+    "type": "positional",
+    "market": "ITC",
+    "timeframe": "intraday",
+    "entry": "₹280",
+    "exit": "₹285",
+    "stop": "₹279",
+    "conditions": "trigger price ₹285, limit price ₹279",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "stop loss and target",
+    "verified": ""
+   }
+  ]
+ }
+}
