@@ -1,0 +1,38 @@
+{
+ "video_id": "MkEBWpfi0fA",
+ "url": "https://www.youtube.com/watch?v=MkEBWpfi0fA",
+ "title": "NIFTY EXPIRY: पुराने शिखर पर नई चुनौती! | क्या कहता है चार्ट? | एक महत्वपूर्ण PRICE ACTION SETUP",
+ "channel": "Ghanshyam Tech",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-16 15:03",
+ "result": {
+  "title": "NIFTY EXPIRY: पुराने शिखर पर नई चुनौती! | क्या कहता है चार्ट? | एक महत्वपूर्ण PRICE ACTION SETUP",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "निफ्टी की क्लोजिंग और सेटलमेंट में बड़ी अंतर दिखाई दे रही है, जो रेजिस्टेंस एरिया को बना रही है।",
+   "कल की ओपनिंग इंपॉर्टेंट है और राउंड फिगर रेजिस्टेंस एरिया को बना रहा है।"
+  ],
+  "rules": [
+   {
+    "rule": "जब निफ्टी की क्लोजिंग 25,845 पर होती है तो इसका इनपुट दिया जाता है। जब निफ्टी की सेटलमेंट 25,921 पर होती है तो इसका इनपुट दिया जाता है। यह रेजिस्टेंस एरिया को बना रहा है।",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "daily",
+    "entry": "25,845",
+    "exit": "25,921",
+    "stop": "number nahi diya",
+    "conditions": "volume, RSI, VIX, FII",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "price action",
+    "verified": ""
+   }
+  ]
+ }
+}
