@@ -479,3 +479,4 @@ Updated: 2026-12-16 raat (r278+)
 - [x] r280 Damodaran swoon/January → बेकार; FY-end April small-cap मौसम अभी analysis में\n- [ ] r280 forward: 31 Mar 2027 → 30 Apr 2027 Nifty Smallcap250 − Nifty (r144 losers forward ke saath)
 - [x] r281 HTF analysis / VCP बेकार\n- [ ] r281 HTF forward watch robot: har hafte HTF breakout list (liquidity A/B, 20d exit, stop 8%) → 30 saude ginna (script: study/research/r281_htf_vcp/r281.py ka htf() hissa)
 - [x] r282 test_queue candle (Open=Low, marubozu 52wH, marubozu+delivery) → 2 बेकार, C analysis\n- [ ] r282 C aage: delivery% + liquidity A/B par dohrana; r148 se overlap
+- [x] r283 sector rotation (20/60 RS, LowVol/HighBeta, Faber) → सब बेकार
