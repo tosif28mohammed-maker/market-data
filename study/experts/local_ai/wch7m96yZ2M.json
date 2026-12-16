@@ -1,0 +1,47 @@
+{
+ "video_id": "wch7m96yZ2M",
+ "url": "https://www.youtube.com/watch?v=wch7m96yZ2M",
+ "title": "This strategy works in INTRADAY: Everything about Opening Range Breakout (ORB) Day trading strategy",
+ "channel": "Nataraj Malavade - Trading",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-16 13:07",
+ "result": {
+  "title": "This strategy works in INTRADAY: Everything about Opening Range Breakout (ORB) Day trading strategy",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "15-minute chart data was used for the example, but the strategy can be applied to 5-minute or 1-hour timeframes.",
+   "The stop-loss was set at 2% of the initial equity, but the author did not specify a particular value, setting it to 5% maximum."
+  ],
+  "strategy": {
+   "timeframe": "1 hour (12 candles on a 5-minute chart)",
+   "entry": {
+    "type": "long",
+    "price": "38,179 (closing price of the first candle in the opening range)",
+    "reason": "The market broke out above the opening range high."
+   },
+   "exit": {
+    "type": "trailing stop",
+    "price": "38,150 (just above the opening range high)",
+    "reason": "The market moved in a downward direction after the breakout."
+   },
+   "stop-loss": {
+    "type": "trailing",
+    "percentage": "2%",
+    "reason": "To protect against significant losses."
+   },
+   "risk-management": {
+    "initial_equity": "3 lakh INR",
+    "slippage": "0.01%",
+    "max_slippage": "5%",
+    "backtest_period": "2009 to present",
+    "backtest_results": {
+     "accuracy": "48.12%",
+     "profit_factor": "1.22",
+     "drawdown": "11.52%"
+    }
+   }
+  }
+ }
+}
