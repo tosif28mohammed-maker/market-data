@@ -505,3 +505,4 @@ Updated: 2026-12-16 raat (r278+)
 - [x] r300 SSS-10 leverage (काम का), CHRON-04 बेकार, TSES-07 analysis kamzor
 - [x] r301 test_queue TA batch 8 niyam → सब बेकार (33/33/33 jaankari); test_queue waiting 3102
 - [ ] (r296d) BONUS run-up paper line (f71, corp_actions.py): live saude 30 tak gino, r296d se milao (survivor panel +3.4, survivorship-free F&O ~0); sirf liquidity A/B
+- [x] r302 CHRON-08 budget reversal analysis (kamzor), CLEWS-03/SEFW-04/RBI बेकार. [ ] forward: Budget 1 Feb 2027 — Nifty 22-29 Jan pre5 aur post5 note
