@@ -9,8 +9,8 @@ strat
 GAPBOUNCE      17       53    5398.0  317.53   0.63
 GAPFADE         5       40   -1039.0 -207.80  -0.17
 TRENDDAY        5       60    1252.0  250.40   0.33
-USNIGHT         8       38    5944.0  743.00  -0.15
-KUL            35       49   11555.0  330.14   0.30
+USNIGHT         9       33    1718.0  190.89  -0.17
+KUL            36       47    7329.0  203.58   0.28
 ```
 Galtiyon ki ginti:
 ```
@@ -25,13 +25,13 @@ Discipline niyam ki jaanch (base vs har niyam; jo base se behtar ho wahi rakheng
 ```
                                                  trades  total_rs  win_pct  sabse_bura
 niyam                                                                                 
-Bina niyam (base)                                    35   11555.0     49.0     -3670.0
-D1 din mein 2 haar ya -Rs2,000 -> band (akela)       35   11555.0     49.0     -3670.0
-D2 R:R >= 1.5 warna skip (akela)                     29   14428.0     55.0     -3670.0
-D3 +1R ke baad stop entry par (akela)                35    9559.0     46.0     -3670.0
-D4 Nifty ki disha ke khilaaf entry nahi (akela)      33   11755.0     52.0     -3670.0
-D5 din +Rs3,000 -> band (lalach nahi) (akela)        35   11555.0     49.0     -3670.0
-SAB niyam ek saath                                   27   12632.0     56.0     -3670.0
+Bina niyam (base)                                    36    7329.0     47.0     -4226.0
+D1 din mein 2 haar ya -Rs2,000 -> band (akela)       36    7329.0     47.0     -4226.0
+D2 R:R >= 1.5 warna skip (akela)                     30   10202.0     53.0     -4226.0
+D3 +1R ke baad stop entry par (akela)                36    5333.0     44.0     -4226.0
+D4 Nifty ki disha ke khilaaf entry nahi (akela)      34    7529.0     50.0     -4226.0
+D5 din +Rs3,000 -> band (lalach nahi) (akela)        36    7329.0     47.0     -4226.0
+SAB niyam ek saath                                   28    8406.0     54.0     -4226.0
 ```
 ## REPLAY (pichhle data par wahi niyam — shuruaati andaza): 59 din
 ```
@@ -66,3 +66,4 @@ SAB niyam ek saath                                   60   21633.0     48.0     -
 ## Aakhri din 2026-12-16
 
 - GAPBOUNCE UJJIVANSFB 09:30->15:10 TIME: Rs +734 (+0.78R). gap -5.3%, pehle 15 min hara, Nifty gap -0.57%. Seekh: Nifty ulti disha mein chala
+- USNIGHT NIFTY 25800CE 22Dec 10:20->15:10 TIME: Rs -4,226 (-0.32R). S&P raat -1.3% -> 10:15 ke baad Nifty sambhalta (f54). 
