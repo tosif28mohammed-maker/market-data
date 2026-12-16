@@ -1,0 +1,29 @@
+{
+ "video_id": "wm4A6qo0g3I",
+ "url": "https://www.youtube.com/watch?v=wm4A6qo0g3I",
+ "title": "Ex-Market Maker Shows the Exact VWAP Setup That Gets Traders Funded - Matteo Conti",
+ "channel": "IQCapital",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-16 10:36",
+ "result": {
+  "strategy_name": "VWAP-based Trading Strategy for NQ Futures and Micro NQ Futures",
+  "key_points": [
+   "The strategy is developed using in-sample data from 2020 to 2024, and tested out-of-sample until August 2, 2026.",
+   "The risk-reward ratio is 0.1%, optimized for the specific strategy.",
+   "For long positions, 80 points risk is taken to make 40 points; for short positions, 80 points risk is taken to make 50 points.",
+   "No new trades after 3:30 PM EST, and all positions are closed by 3:55 PM EST, with a 15-minute buffer.",
+   "The performance of the strategy is 64% profitable, with an average win rate of 866 and loss rate of 1,300.",
+   "The strategy has a 50% or 49.8% chance of passing a Prop Firm challenge, with an average time of 3 days.",
+   "Using NQ contract or 10 micro NQ, the pass rate increases to 49.8% with an average time of 3.4 days, within 20 trading days.",
+   "After two attempts, the pass rate increases to 74.8%, and after three attempts, at least one pass has an 87.3% chance.",
+   "Within four attempts, the chance of passing all challenges is 93.6%."
+  ],
+  "implementation": {
+   "language": "Python",
+   "simulations": 20000,
+   "feedback": "The strategy has a 50% or 49.8% chance of passing a Prop Firm challenge, with an average time of 3 days."
+  },
+  "community_remark": "This strategy is called the 'Golden Ticket' by my community because it significantly increases the chances of passing a Prop Firm challenge when viewed as a business."
+ }
+}
