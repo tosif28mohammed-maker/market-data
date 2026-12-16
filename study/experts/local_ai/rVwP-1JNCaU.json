@@ -1,0 +1,38 @@
+{
+ "video_id": "rVwP-1JNCaU",
+ "url": "https://www.youtube.com/watch?v=rVwP-1JNCaU",
+ "title": "",
+ "channel": "",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-16 12:54",
+ "result": {
+  "title": "Monthly Strategy Backtesting to Weekly Strategy",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions using Iron Condor strategy for monthly strategy backtesting to weekly strategy.",
+   "Video does not provide specific numbers or rules for trading."
+  ],
+  "rules": [
+   {
+    "rule": "If a monthly strategy backtests well, consider applying it weekly. For example, using Iron Condor strategy with strikes around 24350 and 24950, and adjusting positions based on market movement.",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "weekly",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "24350 and 24950 break-even points, Iron Condor strategy",
+    "testable": "partly",
+    "data_needed": "weekly OHLC",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "options",
+    "verified": ""
+   }
+  ]
+ }
+}
