@@ -1,0 +1,39 @@
+{
+ "video_id": "oZHOOAjR3ms",
+ "url": "https://www.youtube.com/watch?v=oZHOOAjR3ms",
+ "title": "Inside a Tested Gold Trading Strategy (Logic, Rules, Results, Pseudocode)",
+ "channel": "Algo Trading Studio",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-16 11:20",
+ "result": {
+  "title": "Inside a Tested Gold Trading Strategy (Logic, Rules, Results, Pseudocode)",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mein numbers ki baat nahi ki gayi, to 'number nahi diya' likha gaya hai.",
+   "Strategy mein risk management aur exits ka focus hai, lekin specific stop-loss aur target values nahi diye gaye."
+  ],
+  "rules": [
+   {
+    "rule": "When the RSI reverses and turns upward, the strategy places a pending buy stop order.",
+    "type": "positional",
+    "market": "gold (X AUSDCF)",
+    "timeframe": "intraday",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "target": "number nahi diya",
+    "conditions": "RSI indicator, weekly high or low barrier",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "breakout strategy",
+    "verified": ""
+   }
+  ]
+ }
+}
