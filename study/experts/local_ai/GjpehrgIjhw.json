@@ -1,0 +1,38 @@
+{
+ "video_id": "GjpehrgIjhw",
+ "url": "https://www.youtube.com/watch?v=GjpehrgIjhw",
+ "title": "Paul Tudor Jones' 200-Day Rule. Does It Work?",
+ "channel": "Hype Forensics",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-16 11:05",
+ "result": {
+  "title": "Paul Tudor Jones' 200-Day Rule. Does It Work?",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mein ek 100-saal ka backtest diya gaya hai, lekin 1900 se shuru hua hai jisme video ka 100-saal ka claim nahi bana paya.",
+   "YouTube mein viral video ka 10-saath ka average rule test kiya gaya hai, lekin 1900 se shuru hua backtest nahi bana paya."
+  ],
+  "rules": [
+   {
+    "rule": "When the price closes below the 200-day moving average, sell and sit in cash. If the price closes above it, you're in.",
+    "type": "positional",
+    "market": "S&P 500",
+    "timeframe": "daily",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "200-day moving average",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "defensive strategy",
+    "verified": ""
+   }
+  ]
+ }
+}
