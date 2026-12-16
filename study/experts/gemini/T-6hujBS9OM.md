@@ -1,5 +1,5 @@
 # The 3-Minute Trading Setup Most Retail Traders Ignore
-स्रोत: transcript: Lemonn [local qwen2.5:7b] · https://www.youtube.com/watch?v=T-6hujBS9OM · Gemini ने पढ़ा 2026-12-16 08:56 UTC
+स्रोत: transcript: Lemonn [local qwen2.5:7b] · https://www.youtube.com/watch?v=T-6hujBS9OM · Gemini ने पढ़ा 2026-12-16 10:23 UTC
 
 ## Point-by-point
 - Video mentions using a simple setup for retail traders, but the rules are not clearly defined.

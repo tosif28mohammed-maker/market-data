@@ -1,5 +1,5 @@
 # The Power of VWAP — The Only Intraday Indicator You Actually Need
-स्रोत: transcript: Lemonn [local qwen2.5:7b] · https://www.youtube.com/watch?v=ESuRiwdHbHw · Gemini ने पढ़ा 2026-12-16 08:56 UTC
+स्रोत: transcript: Lemonn [local qwen2.5:7b] · https://www.youtube.com/watch?v=ESuRiwdHbHw · Gemini ने पढ़ा 2026-12-16 10:23 UTC
 
 ## Point-by-point
 - Video discusses VWAP (Volume Weighted Average Price) and its use in intraday trading, focusing on late trading sessions from 2 PM to 3:30 PM. It mentions that 90% of trades are traps during this time. The video does not provide specific rules or setups for trading, but rather general observations and advice.

@@ -1,5 +1,5 @@
 # Secrets for intraday and swing trading / Stock market for beginners  use 200 EMA to Print Money
-स्रोत: transcript: BANKNIFTY NIFTY OPTION TECHNICAL GURU  [local qwen2.5:7b] · https://www.youtube.com/watch?v=xmIflGpQ-Zo · Gemini ने पढ़ा 2026-12-16 08:56 UTC
+स्रोत: transcript: BANKNIFTY NIFTY OPTION TECHNICAL GURU  [local qwen2.5:7b] · https://www.youtube.com/watch?v=xmIflGpQ-Zo · Gemini ने पढ़ा 2026-12-16 10:23 UTC
 
 ## Point-by-point
 - Video contains promotional content and personal anecdotes, not directly useful for rules.

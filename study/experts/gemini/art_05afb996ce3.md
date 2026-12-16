@@ -1,14 +1,13 @@
 # Nifty set for positive start; GDP data and RBI policy in focus
-स्रोत: transcript: BusinessLine markets (article) · https://www.thehindubusinessline.com/markets/nifty-set-for-positive-start-gdp-data-and-rbi-policy-in-focus/article71759596.ece · Gemini ने पढ़ा 2026-12-16 08:56 UTC
+स्रोत: transcript: BusinessLine markets (article) · https://www.thehindubusinessline.com/markets/nifty-set-for-positive-start-gdp-data-and-rbi-policy-in-focus/article71759596.ece · Gemini ने पढ़ा 2026-12-16 10:23 UTC
 
 ## Point-by-point
-- Gift Nifty at 25,870 indicates a positive opening of at least 120 points for Nifty 50.
-- Key domestic catalysts driving market sentiment are Q2 GDP growth numbers and the upcoming RBI monetary policy decision.
-- Market participants anticipate a potential 25-basis-point rate hike/decision from the RBI; an increase in interest rates poses headwinds for rate-sensitive sectors such as Banking, Realty, and Consumer businesses.
-- Strong GDP growth alone may not sustain an equity rally if interest rate hikes weigh on valuation multiples of rate-sensitive sectors.
-- FIIs have been aggressive buyers in November, prioritizing Financials (Private & PSU Banks), Telecommunications, FMCG, IT, and Consumer Services.
-- Global factors to track include Nikkei 225 (+1%) and KOSPI (+3%) momentum, crude oil price movements, West Asia geopolitics, US tariff policy, and US non-farm payrolls data.
-- Reliance Industries agreed to pay ₹16,371 crore to settle the KGD6 gas migration dispute with the government.
+- Indian equity markets open with mild positive cues, signaled by Gift Nifty indicating at least 120 points gain at open, while remaining in consolidation mode.
+- Key domestic triggers include second-quarter GDP data releases and RBI monetary policy decisions, with markets anticipating potential rate hikes.
+- Rate-sensitive sectors such as Banking, Realty, and Consumer businesses face potential weight and pressure from higher interest rate implications.
+- FII aggressive capital inflows have driven buying interest notably across financials (private and public sector banks), telecommunications, FMCG, IT, and consumer services.
+- Macroeconomic monitoring points include crude oil prices, West Asian geopolitical developments, US tariffs, and US non-farm payrolls data.
 
 ## Niyam
-- [new/partly] Avoid aggressive long positions or hedge exposure in rate-sensitive sectors (Banking, Realty, Consumer businesses) ahead of RBI monetary policy when a 25-bps rate hike is anticipated | entry: Reduce long exposure or buy put hedges ahead of RBI monetary policy meeting when market consensus expects a rate hike | exit: Post-policy announcement or upon clarity on rate trajectory | stop: number nahi diya
+- [new/yes] Avoid or underweight rate-sensitive sectors (Banking, Realty, Consumer businesses) when the RBI implements or anticipates a 25-basis-point interest rate hike. | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+- [new/yes] Go long/accumulate financials (private and public sector banks), telecommunications, FMCG, IT, and consumer services when FII net monthly capital inflows are strongly positive. | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya

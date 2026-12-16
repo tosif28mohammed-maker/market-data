@@ -1,5 +1,5 @@
 # 99.99% Winning Rate Swing Strategy - Vivek Singhal
-स्रोत: transcript: Trading With Vivek [local qwen2.5:7b] · https://www.youtube.com/watch?v=Cfwz2FO0Nlg · Gemini ने पढ़ा 2026-12-16 08:56 UTC
+स्रोत: transcript: Trading With Vivek [local qwen2.5:7b] · https://www.youtube.com/watch?v=Cfwz2FO0Nlg · Gemini ने पढ़ा 2026-12-16 10:23 UTC
 
 ## Point-by-point
 - Video mentions 80 stocks, but specific rules are not detailed.

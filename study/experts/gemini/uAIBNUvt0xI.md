@@ -1,5 +1,5 @@
 # Bank nifty option trading live profit booking- how to catch big move in expiry day trading
-स्रोत: transcript: Free Tips Trading [local qwen2.5:7b] · https://www.youtube.com/watch?v=uAIBNUvt0xI · Gemini ने पढ़ा 2026-12-16 08:56 UTC
+स्रोत: transcript: Free Tips Trading [local qwen2.5:7b] · https://www.youtube.com/watch?v=uAIBNUvt0xI · Gemini ने पढ़ा 2026-12-16 10:23 UTC
 
 ## Point-by-point
 - Video mentions multiple support and resistance levels, but does not provide specific rules or filters.

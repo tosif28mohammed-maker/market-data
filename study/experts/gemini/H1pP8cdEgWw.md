@@ -1,5 +1,5 @@
 # Nifty 50 Option Hedging Kaise Kre? | Always follow Risk management | Trade With Vikas
-स्रोत: transcript: Trade With Vikas [local qwen2.5:7b] · https://www.youtube.com/watch?v=H1pP8cdEgWw · Gemini ने पढ़ा 2026-12-16 08:56 UTC
+स्रोत: transcript: Trade With Vikas [local qwen2.5:7b] · https://www.youtube.com/watch?v=H1pP8cdEgWw · Gemini ने पढ़ा 2026-12-16 10:23 UTC
 
 ## Point-by-point
 - Video mein ek example diya gaya hai jisme 2 options strike price (24400, 24550) se trade kiya gaya hai.
