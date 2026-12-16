@@ -1,5 +1,5 @@
 # FII ₹84,000 Cr Investment in India: Good news for Indian Stock Market Explained by Ankit Avasthi Sir
-स्रोत: transcript: Apni Pathshala -Civil Services  [local qwen2.5:7b] · https://www.youtube.com/watch?v=ZKrpY5qyqHs · Gemini ने पढ़ा 2026-12-16 06:45 UTC
+स्रोत: transcript: Apni Pathshala -Civil Services  [local qwen2.5:7b] · https://www.youtube.com/watch?v=ZKrpY5qyqHs · Gemini ने पढ़ा 2026-12-16 08:56 UTC
 
 **काम का नहीं:** The video does not provide specific trading/investing rules but rather explains market trends and reasons for the current market performance.
 

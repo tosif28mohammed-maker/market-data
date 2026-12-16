@@ -1,5 +1,5 @@
 # FIIs Panic Buying का Secret Exposed:  Nifty 25,000 का असली खेल #bulltrack
-स्रोत: transcript: BullTrack [local qwen2.5:7b] · https://www.youtube.com/watch?v=ZrWJlVwpyfg · Gemini ने पढ़ा 2026-12-16 06:45 UTC
+स्रोत: transcript: BullTrack [local qwen2.5:7b] · https://www.youtube.com/watch?v=ZrWJlVwpyfg · Gemini ने पढ़ा 2026-12-16 08:56 UTC
 
 **काम का नहीं:** वीडियो में किसी विशिष्ट टेस्टेबल नियम या व्यापक उपलब्धियों की बात नहीं की गई है। यह एक व्यापक विश्लेषण और खबर है।
 

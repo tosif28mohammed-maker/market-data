@@ -1,5 +1,5 @@
 # How to Find Winning Stocks with US Investing Champion Mark Minervini
-स्रोत: transcript: Richard Moglen [local qwen2.5:7b] · https://www.youtube.com/watch?v=WF_k4xwiduY · Gemini ने पढ़ा 2026-12-16 06:45 UTC
+स्रोत: transcript: Richard Moglen [local qwen2.5:7b] · https://www.youtube.com/watch?v=WF_k4xwiduY · Gemini ने पढ़ा 2026-12-16 08:56 UTC
 
 **काम का नहीं:** The transcript does not contain specific trading/investing rules or setups.
 

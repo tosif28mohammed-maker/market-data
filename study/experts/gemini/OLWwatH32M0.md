@@ -1,5 +1,5 @@
 # How to Find Stocks Before the BIG MOVE – Volume Breakout Intraday Strategy | Rathod Darshan
-स्रोत: transcript: Rathod Darshan [local qwen2.5:7b] · https://www.youtube.com/watch?v=OLWwatH32M0 · Gemini ने पढ़ा 2026-12-16 06:45 UTC
+स्रोत: transcript: Rathod Darshan [local qwen2.5:7b] · https://www.youtube.com/watch?v=OLWwatH32M0 · Gemini ने पढ़ा 2026-12-16 08:56 UTC
 
 ## Point-by-point
 - Video mentions the scanner link for identifying stocks, but it's not a trading rule.

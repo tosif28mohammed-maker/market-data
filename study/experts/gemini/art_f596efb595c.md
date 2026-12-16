@@ -1,15 +1,13 @@
 # Gold price forecast: Can it recover after worst year since 2013? Kitco expert says patience is your best trade right now
-स्रोत: transcript: LiveMint markets (article) · https://www.livemint.com/market/commodities/gold-price-forecast-can-it-recover-after-worst-year-since-2013-kitco-expert-says-patience-is-your-best-trade-right-now-11797400211857.html · Gemini ने पढ़ा 2026-12-16 06:45 UTC
+स्रोत: transcript: LiveMint markets (article) · https://www.livemint.com/market/commodities/gold-price-forecast-can-it-recover-after-worst-year-since-2013-kitco-expert-says-patience-is-your-best-trade-right-now-11797400211857.html · Gemini ने पढ़ा 2026-12-16 08:56 UTC
 
 ## Point-by-point
-- Gold has declined around 14% in 2026 after a 60% surge in 2025, heading towards its first annual fall in four years and worst performance since 2013.
-- Spot gold fell 0.6% to $3,682.05 per ounce (~₹1,08,946 per 10 grams), US gold futures declined 0.9% to $3,702.60 per ounce (~₹1,09,554 per 10 grams), and MCX gold fell 1% to ₹1,26,006 per 10 grams.
-- Spot silver lost 0.6% to $42.58 per ounce (~₹1,260 per 10 grams) and MCX silver declined 2% to ₹1,48,922 per kg.
-- US Federal Reserve raised benchmark interest rate by 25 bps to 4.00%-4.25% with potential for two rate hikes in 2027; CME FedWatch Tool indicates an 83% probability of a rate hike in January.
-- Robert Gottlieb (Founder, WatchGold.org) advises patience instead of attempting to predict the market bottom or chasing momentum in precious metals during corrections.
-- Silver faces a challenging demand environment due to efforts to reduce silver consumption in solar panels, though expanding requirements from electronics, AI infrastructure, and data centres could compensate.
-- Silver downside risk identified by expert down to $30 per ounce (~₹88,800 per 1 kg), with a long-term recovery potential towards $60 per ounce (~₹1,77,500 per 1 kg).
+- Gold underwent a 14% correction in 2026 following a 60%+ rally in 2025, driven down by high US dollar (at 21-month highs), rising Treasury yields, and Fed rate hike expectations (83% probability priced for January hike).
+- Precious metals executive Robert Gottlieb states that gold can absorb measured 25 bps interest rate hikes if oil prices remain weak and the US labor market cools, but aggressive tightening cycles trigger severe selling pressure in non-yielding bullion.
+- Do not attempt to catch falling knives or predict the exact market bottom in gold and silver during rate hike cycles; patience and long-term asset allocation are preferred over chasing momentum.
+- Silver faces a structural industrial headwind due to thrifting/reduction of silver loadings in solar panel manufacturing; this requires compensatory demand growth from AI infrastructure, data centers, and advanced electronics.
+- Silver price parameters: In an industrial/economic slowdown, silver risks falling to $30/oz (~₹88,800/kg); longer-term structural recovery upside target is projected at $60/oz (~₹1,77,500/kg).
 
 ## Niyam
-- [new/no] Avoid attempting to catch falling knives or timing the exact bottom in gold/silver during corrections; maintain patience as the primary strategy | entry: avoid bottom fishing | exit: not specified | stop: not specified
-- [new/yes] Monitor silver long-term price targets: potential downside support at $30 per ounce (~₹88,800 per 1 kg) and long-term recovery target at $60 per ounce (~₹1,77,500 per 1 kg) | entry: near $30 support zone | exit: near $60 target | stop: not specified
+- [new/partly] Avoid aggressive gold longs or hedge exposure during monetary tightening; hold or accumulate only if Fed rate hikes are limited to measured 25 bps increments amid weak oil prices and slowing labor data, but reduce/exit bullion positions if the Fed signals an aggressive tightening cycle. | entry: Patience/wait for rate stabilization; initiate gradual accumulation only when US Fed rate hike trajectory slows to measured 25 bps steps with weakening crude oil and cooling labor data | exit: Exit or short bullion if Fed shifts to aggressive rate hikes (>25 bps or prolonged multi-hike guidance) | stop: Break below major support levels or continuation of aggressive monetary tightening guidance
+- [new/yes] Evaluate long-term silver positions based on the balance between solar panel silver thrifting (headwind) and demand from AI infrastructure, data centers, and electronics; set downside accumulation support at $30/oz and long-term recovery target at $60/oz. | entry: Accumulate spot silver on pullbacks towards the $30/oz support zone (~₹88,800/kg) | exit: Target long-term recovery at $60/oz (~₹1,77,500/kg) | stop: Sustained monthly close below $30/oz
