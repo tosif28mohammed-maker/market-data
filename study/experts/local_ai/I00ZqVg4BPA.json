@@ -1,0 +1,50 @@
+{
+ "video_id": "I00ZqVg4BPA",
+ "url": "https://www.youtube.com/watch?v=I00ZqVg4BPA",
+ "title": "How to Place a Trade at 9:15 AM | Scalping Strategy ",
+ "channel": "Stock Menthol",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-16 14:47",
+ "result": {
+  "title": "How to Place a Trade at 9:15 AM | Scalping Strategy",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions that the strategy is specific to the first 90 minutes of the market opening, from 9:15 AM to 10:05 AM.",
+   "The strategy relies on identifying a manipulation candle, a reversal candle pattern, and entering the trade at the break of the reversal candle."
+  ],
+  "steps": [
+   {
+    "step": 1,
+    "description": "Create an opening range box using the high and low of the first 15-minute candle.",
+    "time": "9:15 AM - 9:30 AM"
+   },
+   {
+    "step": 2,
+    "description": "Confirm that the opening candle is a manipulation candle (greater than 25% of the average range).",
+    "time": "9:30 AM"
+   },
+   {
+    "step": 3,
+    "description": "Wait for price to break out of the box. If price breaks above the box, look for a hammer or inverted hammer pattern. If price breaks below the box, look for a bullish or bearish angle pattern.",
+    "time": "9:45 AM - 10:05 AM"
+   },
+   {
+    "step": 4,
+    "description": "Enter the trade at the break of the reversal pattern candle. Set stop loss below the low of the reversal pattern candle. Set target at the opposite side of the opening range box.",
+    "time": "9:45 AM - 10:05 AM"
+   }
+  ],
+  "example": {
+   "entry": 22100,
+   "stop_loss": 22080,
+   "target": 22200,
+   "risk_reward_ratio": 1.5
+  },
+  "strategy": {
+   "name": "Quick Flip Scalping Strategy",
+   "description": "A strategy that follows the smart money game by identifying manipulation candles, confirming reversals, and entering trades at the break of reversal patterns."
+  }
+ }
+}
