@@ -1,0 +1,7 @@
+# r277 (16 Dec 2026) — office-PC local-AI batch (15-16 Dec reads)
+Rules written before results (see r277.py docstring). Scripts: r277.py (A-C stocks), r277b.py (D PTJ200, E HA/next-day), r277c.py (C follow-up).
+- A 52-week low buy → sell at new 52w high (Cfwz2FO0Nlg "99.99%"): 20d excess −0.62 (t −4.5), 60d −1.49, all eras negative. Hold-to-52wH: 95% reach, median 265d, 24.6%/yr vs RANDOM-day entry same exit 96.7%, 98d, 31.4%/yr. "99.99%" = survivor bias (panel = today's listed stocks) + every survivor eventually makes a high. Worst 10% −31%. **बेकार**
+- B Velez rising-20MA pullback: 60d +0.34 vs placebo +0.58. **बेकार**
+- C Dhan breakout (close>prev high, green, RSI14>65, vol>1.02×prev): 60d excess +0.53 (t 4.4) vs placebo −0.34, all eras +; median −3.4; 5-20d ~0. r277c: edge only when market EW >200DMA (+0.77 vs −0.21) and near 52wH (+1.65; not-near −0.73) = momentum overlap. Stop 8%/target 15%: target 41.1% vs placebo 39.1%, avg net +1.78 vs +1.39 (raw inflated by survivor bias). **अभी analysis में** (pure momentum overlap, not new).
+- D PTJ 200DMA on Nifty 2008-26: CAGR 8.2 vs buy-hold 11.0, maxDD −22 vs −45, Sharpe 0.67 vs 0.63; placebo (shuffled in/out runs) pctile 36 → no timing skill, DD cut only from 29% time out. **बेकार** (as return edge)
+- E Heikin Ashi colour flip at 15:25 → next 15:25: +4.4 pts, pctile 83, 2023-26 +1.0. **बेकार**. E2 follow 15:25 direction +5.1 pts t1.84 pctile 99 = ARX-01 repeat (already analysis).

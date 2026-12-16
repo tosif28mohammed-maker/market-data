@@ -467,3 +467,8 @@ Updated: 2026-12-15 (r273)
 ## 15 Dec (r273)
 - [ ] HMA50 60-min Nifty (r273, analysis): intraday 1-min data May 2026 par ruka — naya data (Kaggle update / Angel API pending) aaye to Jun-Dec 2026 out-of-sample; asli futures bhaav + slippage se dobara. Weekly forward note.
 - [ ] collector 1 fail (15 Dec 13:17) — kaun sa source, status file me naam nahi; collector_status.json me failed source ka naam likhwana (robot script)
+
+## 16 Dec 21:11 run
+- [x] r277 (52wL, Velez20, Dhan breakout, PTJ200, HA 3:25, green-day) — 5 बेकार/dohraav, Dhan BO analysis (r277c: momentum overlap)
+- [ ] r277 C (Dhan BO) survivorship-free dohrana: F&O stock list (nse_hist fo/ 2010-26, delisted bhi) par — robot script ban sakta hai
+- [ ] intraday_long 1-min data 15 May 2026 par ruka — Jun-Dec 2026 out-of-sample ke liye naya 1-min source (HMA50 r273, HA r277) — data_gaps me
