@@ -1,0 +1,53 @@
+{
+ "video_id": "HPX_7PfjFe8",
+ "url": "https://www.youtube.com/watch?v=HPX_7PfjFe8",
+ "title": "Simple & Powerful Options Selling Strategy | अब Gap Up & Gap Down की No Tension!",
+ "channel": "Nifty Learning with Brijesh",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-16 08:21",
+ "result": {
+  "strategy": "50-50 Trading Strategy",
+  "timeframe": "5 minutes",
+  "setup": {
+   "moving_average": "34-day Exponential Moving Average (EMA)",
+   "rsi": "50-period RSI",
+   "oversold_level": "50",
+   "overbought_level": "50"
+  },
+  "entry": {
+   "time": "9:20 AM - 3:00 PM",
+   "exit": "3:00 PM - 4:00 PM"
+  },
+  "rules": {
+   "exit_conditions": [
+    "RSI crosses below 50",
+    "Candle closes below EMA"
+   ],
+   "trade_conditions": [
+    "RSI above 50 and candle closes above EMA",
+    "EMA crosses above RSI"
+   ]
+  },
+  "example": {
+   "trade_1": {
+    "entry_time": "9:15 AM - 9:20 AM",
+    "exit_time": "12:30 PM",
+    "profit_loss": "Profit"
+   },
+   "trade_2": {
+    "entry_time": "1:25 PM - 1:30 PM",
+    "exit_time": "1:40 PM",
+    "profit_loss": "Loss"
+   },
+   "trade_3": {
+    "entry_time": "2:00 PM",
+    "exit_time": "3:00 PM",
+    "profit_loss": "Profit"
+   }
+  },
+  "risk_management": {
+   "stop_loss": "Exit when RSI crosses below 50 or candle closes below EMA"
+  }
+ }
+}
