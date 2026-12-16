@@ -1,0 +1,28 @@
+
+== SENSEX 2001-01-02..2026-12-16 : SIP one unit/month, XIRR % over rolling 1/3/5/10y windows (start month every month) ==
+ 1y n=300 1st_day XIRR 16.5% | diff vs 1st_day: last_day:+0.71(60%) td5:-0.02(59%) td10:+0.58(61%) td15:+1.42(68%) td_minus3:+1.27(67%) expiry:+1.13(69%)
+ 3y n=276 1st_day XIRR 15.4% | diff vs 1st_day: last_day:+0.17(65%) td5:-0.01(52%) td10:+0.20(72%) td15:+0.47(78%) td_minus3:+0.40(77%) expiry:+0.34(75%)
+ 5y n=252 1st_day XIRR 14.3% | diff vs 1st_day: last_day:+0.07(63%) td5:-0.00(54%) td10:+0.11(77%) td15:+0.26(88%) td_minus3:+0.21(87%) expiry:+0.17(83%)
+ 10y n=192 1st_day XIRR 11.9% | diff vs 1st_day: last_day:+0.01(65%) td5:+0.01(66%) td10:+0.05(93%) td15:+0.11(98%) td_minus3:+0.09(92%) expiry:+0.07(90%)
+ TSES-04 droop: expiry-3->expiry mean +0.212% (n310, t 1.74) vs any 3-day +0.170%
+   2001-2012: +0.273 n142
+   2013-2020: +0.384 n96
+   2021-2026: -0.140 n72
+ TSES-03 reversal: corr(M, last3) -0.050; M<=-3%: last3 +0.445 (n55); M>=+3%: +0.615 (n104); middle -0.151
+   2001-2012: corr +0.116, M<=-3 +0.067 n32, M>=3 +0.667 n56
+   2013-2026: corr -0.280, M<=-3 +0.970 n23, M>=3 +0.555 n48
+   placebo (td10 anchor): corr +0.109, M<=-3 -1.027 n54
+
+== NIFTY 2007-09-17..2026-12-15 : SIP one unit/month, XIRR % over rolling 1/3/5/10y windows (start month every month) ==
+ 1y n=220 1st_day XIRR 11.7% | diff vs 1st_day: last_day:+0.49(56%) td5:-0.02(62%) td10:+0.31(57%) td15:+0.79(60%) td_minus3:+1.08(66%) expiry:+0.97(68%)
+ 3y n=196 1st_day XIRR 11.3% | diff vs 1st_day: last_day:+0.09(62%) td5:-0.02(56%) td10:+0.10(63%) td15:+0.25(71%) td_minus3:+0.31(75%) expiry:+0.27(75%)
+ 5y n=172 1st_day XIRR 11.5% | diff vs 1st_day: last_day:+0.05(73%) td5:-0.02(55%) td10:+0.06(66%) td15:+0.15(81%) td_minus3:+0.18(88%) expiry:+0.15(90%)
+ 10y n=112 1st_day XIRR 11.5% | diff vs 1st_day: last_day:+0.03(80%) td5:+0.01(54%) td10:+0.05(91%) td15:+0.08(97%) td_minus3:+0.09(94%) expiry:+0.08(96%)
+ TSES-04 droop: expiry-3->expiry mean +0.071% (n229, t 0.51) vs any 3-day +0.136%
+   2001-2012: -0.221 n61
+   2013-2020: +0.363 n96
+   2021-2026: -0.070 n72
+ TSES-03 reversal: corr(M, last3) -0.034; M<=-3%: last3 +0.299 (n36); M>=+3%: +0.495 (n69); middle -0.230
+   2001-2012: corr +0.210, M<=-3 -0.549 n14, M>=3 +0.158 n19
+   2013-2026: corr -0.221, M<=-3 +0.839 n22, M>=3 +0.623 n50
+   placebo (td10 anchor): corr +0.029, M<=-3 -0.524 n38

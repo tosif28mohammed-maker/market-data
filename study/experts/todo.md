@@ -489,3 +489,11 @@ Updated: 2026-12-16 raat (r278+)
 - [x] r290 AS-02/i68 recent-performance selection → काम का (guardrail)
 - [x] r291 asli Smallcap250 par mausam → अभी analysis में
 - [ ] r284c: IPO panel coverage 81-92% (NSE past issues) — ghayab IPO (delisted/merged) ka bhaav source mile to dobara; edge 2021-26 boom me kendrit
+
+## 17 Dec raat (Budhvaar deep study, doosra hissa r292+) — kitabein: Reminiscences (LEF), Crump (TSES), Butler (SSS), Harper 1930 (AC29), Van Antwerp (SEFW), arXiv SIP/bubble
+- [x] r292 arXiv expiry-SIP + Crump TSES-03/04 → बेकार
+- [ ] LEF-01/02 round number pehli baar paar, LEF-12 laggard in strong group, LEF-16 strong index din kamzor share, LEF-09/SEFW-02 leaders breadth top warning, LEF-22 bonus/split, LEF-14 rebound character
+- [ ] TSES-01 Mar-Jun season, TSES-05 tez chadhai vs girawat fade speed, TSES-06 chhota 3% shakeout kharid, TSES-08 pre-dividend 20d (PREEX jaisa), TSES-10 +15%/5d volume 5x tip pump
+- [ ] SSS-01/02 volume extremes (index volume nahi — F&O/stock aggregate turnover proxy), SSS-03 failed recovery lower high, SSS-04 new listing fall (r284 IPO data), SSS-06 20d low stop-run reclaim, SSS-09 dividend payers chhoti girawat
+- [ ] AC29-02 crash ke baad pehli rally retest, AC29-03 3y high se 50% neeche sasta-fallacy, SEFW-01 capitulation volume, SEFW-03 F&O vs non-F&O girawat
+- [ ] data_gaps: Mumbai barish (TSES-12), IMD monsoon % LPA (SEFW-04), NSE MTF margin funding itihaas (AC29-04)
