@@ -480,3 +480,4 @@ Updated: 2026-12-16 raat (r278+)
 - [x] r281 HTF analysis / VCP बेकार\n- [ ] r281 HTF forward watch robot: har hafte HTF breakout list (liquidity A/B, 20d exit, stop 8%) → 30 saude ginna (script: study/research/r281_htf_vcp/r281.py ka htf() hissa)
 - [x] r282 test_queue candle (Open=Low, marubozu 52wH, marubozu+delivery) → 2 बेकार, C analysis\n- [ ] r282 C aage: delivery% + liquidity A/B par dohrana; r148 se overlap
 - [x] r283 sector rotation (20/60 RS, LowVol/HighBeta, Faber) → सब बेकार
+- [x] r284 FC daily batch (7 niyam): IPO listing-high analysis, VIX jump काम का, 5 बेकार\n- [ ] r284 IPO listing-high forward: naye IPO (BSE/chittorgarh list, NSE scraping nahi) listing-high breakout paper watch, liquidity A/B, stop 8%, 20d — 30 saude
