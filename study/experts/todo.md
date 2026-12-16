@@ -75,7 +75,7 @@ Updated: 2026-12-16 raat (r278+)
 - [x] MO-21 + MO-25 bear filter (r136): छोटा बचाव (Porter +0.64pp/माह, t1.8) → analysis
 - [x] robot fix (24 Nov): source_collector.yml अब ROBOT claim scripts से पहले universe500 data clone करता है (U500 env). अगले report में .out.txt देखना
 - [x] ET-02 stop/target + 200DMA (r063: close entry काम करता, next open पर नहीं)
-- [ ] ET-02c: 3:20 PM entry (intraday m5_all) पर Marubozu-जैसा candle — क्या gap edge पकड़ में आता है? + r063 mkt>200 filter bug (EW index) ठीक करना
+- [x] ET-02c → r285 (16 Dec raat): 3:20 entry बेकार (72 din m5). [ ] Feb 2027 me dohrana + r063 mkt>200 filter bug (EW index) ठीक करना
 - [ ] MO-23 promoter pledge data source (NSE pledge disclosures) → robot script
 - [x] ARX-02 असली Midcap150/Smallcap250 index (data/indices/index_valuation.csv 2016-26) + cash 6% (r152): DD आधा, CAGR 2-5pp कम → analysis
 - [ ] factor indices (Nifty500 Momentum 50, Low Vol, Quality, EW) का 2016-23 gap भरना (niftyindices static historical files, robot) → real momentum premium जाँच
@@ -481,3 +481,4 @@ Updated: 2026-12-16 raat (r278+)
 - [x] r282 test_queue candle (Open=Low, marubozu 52wH, marubozu+delivery) → 2 बेकार, C analysis\n- [ ] r282 C aage: delivery% + liquidity A/B par dohrana; r148 se overlap
 - [x] r283 sector rotation (20/60 RS, LowVol/HighBeta, Faber) → सब बेकार
 - [x] r284 FC daily batch (7 niyam): IPO listing-high analysis, VIX jump काम का, 5 बेकार\n- [ ] r284 IPO listing-high forward: naye IPO (BSE/chittorgarh list, NSE scraping nahi) listing-high breakout paper watch, liquidity A/B, stop 8%, 20d — 30 saude
+- [x] r285 ET-02c marubozu 3:20 entry → बेकार (chhota sample)
