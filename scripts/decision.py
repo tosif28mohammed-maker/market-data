@@ -65,7 +65,7 @@ _TTN = {'girvi': '⚠️ promoter girvi 10%+', 'promoter_bech': '⚠️ promoter
 def ttnote(s):
     if s not in TT.index: return ''
     r = TT.loc[s]; f = [v for k, v in _TTN.items() if k in r.index and int(r[k]) == 1]
-    return f' | Tickertape ({r['asof']}): ' + ', '.join(f) if f else ''
+    return f' | Tickertape ({r["asof"]}): ' + ', '.join(f) if f else ''
 dv = os.path.join(R, 'data', 'corp', 'div_candidates.csv'); DV = pd.read_csv(dv) if os.path.exists(dv) else pd.DataFrame(columns=['symbol'])
 bmf = os.path.join(R, 'data', 'corp', 'board_meetings.csv'); BM = pd.read_csv(bmf) if os.path.exists(bmf) else pd.DataFrame(columns=['symbol', 'date'])
 BM['d'] = pd.to_datetime(BM.date, errors='coerce', dayfirst=True)
