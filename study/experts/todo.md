@@ -89,7 +89,7 @@ Updated: 2026-12-16 raat (r278+)
 - [x] BF-01b आगे: episode-स्तर (r135) → बेकार
 - [ ] MO-01/MO-02 (सस्ता P/E, P/B, payback → wealth creator?) सभी शेयरों पर survivorship-free जाँच: 1) data/fund में P/E P/B इतिहास कितना है देखो 2) robot script 3) नतीजा
 - [x] DHAN-06 zones — r200: breakout+15:15 analysis (+5.5 pts, t3.1), rejection बेकार. [ ] paper ZONE_BO line (Tosif OK)
-- [ ] AS-01 India sector-implied inflation compass test
+- [x] AS-01 → r289 (16 Dec raat): अभी analysis में (कमज़ोर). [ ] forward har mahine (Dec 2026 state G+I− → IT+Bank); CPI-based version
 - [x] DHAN-12 Harmonic (Gartley/Bat) — r134 (2 Dec रात) बेकार
 - [ ] GOLD-01 forward: 20 Nov 2026 gold USD 3539 (-33.5%), silver 41.1 (-64%) — 60/120/250 दिन बाद देखना
 - [x] ET-01 + breadth/200DMA regime (r140) → बेकार (median −5)
@@ -485,3 +485,4 @@ Updated: 2026-12-16 raat (r278+)
 - [x] r286 TA batch (StochRSI/ADX, NR upthrust, FIB, BankNifty NR7) → सब बेकार
 - [x] r287 i331 budget vs mausam → मौसम (काम का, जानकारी)\n- [ ] r287 forward: 1 Dec 2026-15 Jan 2027 aur 16 Jan-27 Feb 2027 EW/Smallcap250 vs Nifty
 - [x] r288 index niyam (tight month, 13w RS, ATH+ratio) बेकार + 35 level-specific niyam nipte (test_queue waiting 3025)
+- [x] r289 AS-01 inflation compass → अभी analysis में (कमज़ोर)
