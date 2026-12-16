@@ -1,0 +1,38 @@
+{
+ "video_id": "pBQ1oVDVe3M",
+ "url": "https://www.youtube.com/watch?v=pBQ1oVDVe3M",
+ "title": "Explosive Breakout Trading Strategy with 7 Confirmations | FREE Stock Screener",
+ "channel": "Dhan ⚡",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-16 13:49",
+ "result": {
+  "title": "Explosive Breakout Trading Strategy with 7 Confirmations | FREE Stock Screener",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions 917 stocks, but only 90 meet the criteria of closing above the previous day's high and green candle today. Price should be above 20 EMA and 50 EMA, RSI above 65, and 2% daily volume increase.",
+   "The video does not provide specific rules for entry, exit, or stop-loss levels."
+  ],
+  "rules": [
+   {
+    "rule": "If a stock closes above the previous day's high and is green today, with RSI above 65 and 2% daily volume increase, consider it for further analysis.",
+    "type": "positional",
+    "market": "stocks",
+    "timeframe": "daily",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "price > 20 EMA, price > 50 EMA, RSI > 65, 2% daily volume increase",
+    "testable": "partly",
+    "data_needed": "daily OHLC, RSI",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "breakout",
+    "verified": ""
+   }
+  ]
+ }
+}
