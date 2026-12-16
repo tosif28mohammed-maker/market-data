@@ -503,3 +503,4 @@ Updated: 2026-12-16 raat (r278+)
 - [x] data_gaps me jode: G-MONSOON, G-MTF, G-CASHTO
 - [x] r298 Clews + Chronicles (subagent) → crash-retest/war jaankari, repo-tight top + repo-cut small-cap analysis (kamzor), baaki बेकार. [ ] next repo cut cycle par Smallcap250 forward; CLEWS-06 (turnover + IPO flood) G-CASHTO aane par
 - [x] r300 SSS-10 leverage (काम का), CHRON-04 बेकार, TSES-07 analysis kamzor
+- [x] r301 test_queue TA batch 8 niyam → सब बेकार (33/33/33 jaankari); test_queue waiting 3102
