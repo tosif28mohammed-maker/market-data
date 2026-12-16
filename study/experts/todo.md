@@ -486,3 +486,4 @@ Updated: 2026-12-16 raat (r278+)
 - [x] r287 i331 budget vs mausam → मौसम (काम का, जानकारी)\n- [ ] r287 forward: 1 Dec 2026-15 Jan 2027 aur 16 Jan-27 Feb 2027 EW/Smallcap250 vs Nifty
 - [x] r288 index niyam (tight month, 13w RS, ATH+ratio) बेकार + 35 level-specific niyam nipte (test_queue waiting 3025)
 - [x] r289 AS-01 inflation compass → अभी analysis में (कमज़ोर)
+- [x] r290 AS-02/i68 recent-performance selection → काम का (guardrail)
