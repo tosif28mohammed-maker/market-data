@@ -1,0 +1,39 @@
+{
+ "video_id": "H1pP8cdEgWw",
+ "url": "https://www.youtube.com/watch?v=H1pP8cdEgWw",
+ "title": "Nifty 50 Option Hedging Kaise Kre? | Always follow Risk management | Trade With Vikas",
+ "channel": "Trade With Vikas",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-16 08:15",
+ "result": {
+  "title": "Nifty 50 Option Hedging Kaise Kre? | Always follow Risk management | Trade With Vikas",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mein ek example diya gaya hai jisme 2 options strike price (24400, 24550) se trade kiya gaya hai.",
+   "Video mein market range aur strike price ke baare mein baat ki thi, lekin specific rules nahi diye gaye hain."
+  ],
+  "rules": [
+   {
+    "rule": "Nifty 50 options trade on 24400 and 24550 strike prices. Entry was at 24400 and 24550 put options. Exit was at 24450 and 24500. No stop-loss or target mentioned.",
+    "type": "positional",
+    "market": "Nifty 50 options",
+    "timeframe": "intraday",
+    "entry": "24400, 24550",
+    "exit": "24450, 24500",
+    "stop": "number nahi diya",
+    "target": "number nahi diya",
+    "conditions": "volume, open interest, price range",
+    "testable": "partly",
+    "data_needed": "daily OHLC, open interest, volume",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "low",
+    "kind": "positional",
+    "group": "options",
+    "verified": ""
+   }
+  ]
+ }
+}
