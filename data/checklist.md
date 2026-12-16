@@ -7,10 +7,10 @@
 - अगली monthly expiry: Tue 29 Dec → अगला दिन Wed 30 Dec (Up दिन). छुट्टियाँ: 25 Dec
 
 ## 2. बाज़ार की हालत (mode)
-- Nifty 25,932: 200 DMA 24,009 से +8.0% (ऊपर — पूरा size); 10 दिन -0.8%; 52w high से -1.5%; 10-महीने SMA ऊपर (ETF रखो)
-- VIX 15.0 → Nifty अगले 20 दिन ±5% में रहने का मौका ~88% (f29); असल हलचल VIX से कम ~79% बार (f30)
-- 🟢 Sensex 18-महीने ROC +1% (−10..+10 = लंबी खरीद का अच्छा zone: इतिहास में अगले 12 महीने औसत +20%, 89% बार ऊपर, f84) → core/ETF किश्तें जारी
-- Breadth (गहरे dip वाले शेयर) 3.4%; पिछले 5: 2%, 2%, 2%, 3%, 3%
+- Nifty 25,901: 200 DMA 24,011 से +7.9% (ऊपर — पूरा size); 10 दिन +0.0%; 52w high से -1.6%; 10-महीने SMA ऊपर (ETF रखो)
+- VIX 14.2 → Nifty अगले 20 दिन ±5% में रहने का मौका ~88% (f29); असल हलचल VIX से कम ~79% बार (f30)
+- 🟢 Sensex 18-महीने ROC -0% (−10..+10 = लंबी खरीद का अच्छा zone: इतिहास में अगले 12 महीने औसत +20%, 89% बार ऊपर, f84) → core/ETF किश्तें जारी
+- Breadth (गहरे dip वाले शेयर) 2.8%; पिछले 5: 2%, 2%, 3%, 3%, 3%
 
 ## 3. तेज़ी वाले शेयर (A/B liquidity, 200 DMA ऊपर)
 - **RS top 10% + 52w high के 5% अंदर (f62)** — 46 शेयर, सबसे मज़बूत 12: NELCAST (+95% 3m), QUICKHEAL (+92% 3m), GREAVESCOT (+84% 3m), STYLEBAAZA (+78% 3m), RATNAVEER (+77% 3m), SBC (+70% 3m), ONEPOINT (+67% 3m), ARIS (+64% 3m), CUPID (+61% 3m), MARSONS (+56% 3m), SYNCOMF (+56% 3m), ICIL (+55% 3m)
@@ -21,24 +21,24 @@
 - 52w trend 60%+ वाले 148 शेयर (अगले 6-12 महीने बाज़ार से +3..5%, f43/f58) — ऊपर की सूचियों को इनसे मिलाओ
 
 ## 3b. छोटे timeframe (1H / 2H / 3H / 4H) — अपने MA से बहुत नीचे = खरीद ज़ोन (f56)
-- अभी ज़ोन में (200 DMA ऊपर, 52w ≥0): 62 शेयर. सबसे ज़्यादा timeframe एक साथ:
-  - KAPSTON: 1H+2H+3H+4H | भाव 125.4 | बेच (MA) ~140.8 | 52w +212%
-  - SPECTRUM: 1H+2H+3H+4H | भाव 3474.0 | बेच (MA) ~3814.2 | 52w +196%
-  - NEOGEN: 1H+2H+3H+4H | भाव 2695.6 | बेच (MA) ~2919.97 | 52w +147%
-  - RAYMOND: 1H+2H+3H+4H | भाव 1092.0 | बेच (MA) ~1285.12 | 52w +141%
-  - AVADHSUGAR: 1H+2H+3H+4H | भाव 864.9 | बेच (MA) ~942.68 | 52w +121%
-  - GHCLTEXTIL: 1H+2H+3H+4H | भाव 146.0 | बेच (MA) ~155.79 | 52w +97%
-  - IOLCP: 1H+2H+3H+4H | भाव 165.03 | बेच (MA) ~173.13 | 52w +96%
-  - STLNETWORK: 1H+2H+3H+4H | भाव 42.12 | बेच (MA) ~45.54 | 52w +90%
-  - TDPOWERSYS: 1H+2H+3H+4H | भाव 618.0 | बेच (MA) ~662.46 | 52w +82%
-  - BHAGERIA: 1H+2H+3H+4H | भाव 313.95 | बेच (MA) ~340.21 | 52w +79%
-  - RACLGEAR: 1H+2H+3H+4H | भाव 1814.0 | बेच (MA) ~1936.45 | 52w +73%
-  - MAHABANK: 1H+2H+3H+4H | भाव 93.77 | बेच (MA) ~104.37 | 52w +63%
-- ज़ोन के पास (2% के अंदर) — यहाँ LIMIT BUY लगा सकते हो: BODALCHEM 4H SMA20 @131.98; DCBBANK 1H EMA50 @207.78; UFLEX 4H SMA20 @535.55; HINDOILEXP 4H EMA10 @209.59; WELCORP 1H SMA50 @2204.63; IOLCP 1H SMA50 @164.94; INDOBORAX 1H SMA50 @378.63; INDSWFTLAB 4H EMA10 @311.99; TATVA 1H EMA50 @1604.14; KTKBANK 4H EMA10 @306.73
+- अभी ज़ोन में (200 DMA ऊपर, 52w ≥0): 72 शेयर. सबसे ज़्यादा timeframe एक साथ:
+  - INDSWFTLAB: 1H+2H+3H+4H | भाव 308.85 | बेच (MA) ~326.41 | 52w +223%
+  - KAPSTON: 1H+2H+3H+4H | भाव 125.4 | बेच (MA) ~138.85 | 52w +212%
+  - LAURUSLABS: 1H+2H+3H+4H | भाव 2664.0 | बेच (MA) ~2752.83 | 52w +178%
+  - SHREEJISPG: 1H+2H+3H+4H | भाव 883.55 | बेच (MA) ~915.28 | 52w +171%
+  - BODALCHEM: 1H+2H+3H+4H | भाव 129.89 | बेच (MA) ~139.26 | 52w +152%
+  - NEOGEN: 1H+2H+3H+4H | भाव 2666.7 | बेच (MA) ~2904.12 | 52w +147%
+  - ROSSTECH: 1H+2H+3H+4H | भाव 1587.3 | बेच (MA) ~1665.04 | 52w +146%
+  - RAYMOND: 1H+2H+3H+4H | भाव 1087.3 | बेच (MA) ~1272.9 | 52w +141%
+  - SAKAR: 1H+2H+3H+4H | भाव 973.35 | बेच (MA) ~1053.86 | 52w +138%
+  - AVADHSUGAR: 1H+2H+3H+4H | भाव 846.5 | बेच (MA) ~933.28 | 52w +121%
+  - RPEL: 1H+2H+3H+4H | भाव 1980.0 | बेच (MA) ~2102.24 | 52w +115%
+  - GHCLTEXTIL: 1H+2H+3H+4H | भाव 144.76 | बेच (MA) ~154.6 | 52w +97%
+- ज़ोन के पास (2% के अंदर) — यहाँ LIMIT BUY लगा सकते हो: MAGADSUGAR 1H SMA50 @560.8; PNB 1H EMA50 @142.99; RACLGEAR 4H SMA20 @1770.27; DEEPAKFERT 1H SMA50 @1399.22; DHANBANK 1H EMA50 @40.03; VARROC 4H EMA10 @786.27; TALBROAUTO 1H SMA50 @398.99; GEOJITFSL 4H EMA10 @76.45; JLHL 4H EMA10 @303.16; UTTAMSUGAR 1H EMA50 @378.03
 - नियम: 4H SMA20 और 1H EMA50 पक्के (2021-26 + Nov23 दोनों में); 2H/3H अभी जाँच बाकी. बेच = उस MA पर, या 20 कारोबारी दिन; stop -8%. MA को ऊपर पार करना (cross) = फेल, उस पर नहीं खरीदना.
 
 ## 3c. Option / Future — सिर्फ़ सुरक्षित (defined-risk)
-- Weekly expiry Tue 22 Dec. VIX 15.0. 1 दिन का 1σ = ±245 अंक
+- Weekly expiry Tue 22 Dec. VIX 14.2. 1 दिन का 1σ = ±233 अंक
 - आज option का दिन नहीं — iron condor सिर्फ़ weekly expiry से ठीक पहले वाले दिन की closing पर (f75: 5 दिन पहले लेने पर घाटा)
 - नहीं करना: naked option बेचना, option खरीदना (study फेल), future (आपकी पूँजी के हिसाब से margin/जोखिम बड़ा). share के options (spread भी) नहीं — study में bull put/iron condor घाटे में. Paper में पुराना नियम (8-25 दिन): naked strangle -₹10.5k, iron condor -₹7.1k
 
@@ -46,7 +46,7 @@
 - RAYMOND (-14%), SAREGAMA (-9%), KARURVYSYA (-8%) — breadth <20%: छोटा size
 
 ## 6. Dividend run-up (f64)
-- आज कोई नहीं (yield 2%+ वाला dividend नहीं)
+- GAIL ₹5.0 (2.69%), ex 22-Dec-2026, खरीद 2026-12-14 से, बेच 2026-12-21, stop 175.04
 
 ## 6b. Bonus / Split (f71)
 - CHOICEIN BONUS ex 18-Dec-2026: खरीद 2026-12-04 से (ex से 10 दिन पहले), बेच 2026-12-17 (cum), stop 727.91; BOSCHLTD SPLIT ex 23-Dec-2026: खरीद 2026-12-09 से (ex से 10 दिन पहले), बेच 2026-12-22 (cum), stop 53912.1 — ex के बाद कभी मत खरीदो (20 दिन में ~-6%)

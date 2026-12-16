@@ -5,27 +5,25 @@
 - 🟢 हेमंत ऋतु (15 Nov-14 Jan) — मज़बूत मौसम (सब शेयर +0.2%/दिन, हर दौर, f79)
 - 🟢 इस महीने का पहला हफ़्ता (सब शेयर औसत) +0.6% ऊपर → बाकी महीना आम तौर पर +1.1% (61% बार ऊपर), mid/small cap के लिए ठीक (f82)
 - अगली monthly expiry: Tue 29 Dec → अगला दिन Wed 30 Dec (Up दिन). छुट्टियाँ: 25 Dec
-- Nifty 25,932: 200 DMA 24,009 से +8.0% (ऊपर — पूरा size); 10 दिन -0.8%; 52w high से -1.5%; 10-महीने SMA ऊपर (ETF रखो)
-- VIX 15.0 → Nifty अगले 20 दिन ±5% में रहने का मौका ~88% (f29); असल हलचल VIX से कम ~79% बार (f30)
-- 🟢 Sensex 18-महीने ROC +1% (−10..+10 = लंबी खरीद का अच्छा zone: इतिहास में अगले 12 महीने औसत +20%, 89% बार ऊपर, f84) → core/ETF किश्तें जारी
-- Breadth (गहरे dip वाले शेयर) 3.4%; पिछले 5: 2%, 2%, 2%, 3%, 3%
+- Nifty 25,901: 200 DMA 24,011 से +7.9% (ऊपर — पूरा size); 10 दिन +0.0%; 52w high से -1.6%; 10-महीने SMA ऊपर (ETF रखो)
+- VIX 14.2 → Nifty अगले 20 दिन ±5% में रहने का मौका ~88% (f29); असल हलचल VIX से कम ~79% बार (f30)
+- 🟢 Sensex 18-महीने ROC -0% (−10..+10 = लंबी खरीद का अच्छा zone: इतिहास में अगले 12 महीने औसत +20%, 89% बार ऊपर, f84) → core/ETF किश्तें जारी
+- Breadth (गहरे dip वाले शेयर) 2.8%; पिछले 5: 2%, 2%, 3%, 3%, 3%
 
 ## Khareed ke kaaran
-### RAYMOND — score 6, signal: uptrend में 2-3 दिन गिरावट, RSI2 1 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); daily 20 DMA से -14%; 52w +141% (f43/f58); (sirf jaankari, score nahi) | Tickertape (<bound method NDFrame.asof of asof             2026-12-14
-girvi                     0
-promoter_bech             0
-fii_bech                  0
-mf_khareed                1
-insider_bech              0
-analyst_kam               1
-roe5_15                   1
-karz_kam                  1
-bikri5_15                 1
-eps5_15                   0
-margin_minus              0
-dii_khareed               1
-quality                   1
-Name: RAYMOND, dtype: object>): analyst kam, ✅ MF khareed rahe (3m)
+### LAURUSLABS — score 6, signal: सबसे मज़बूत RS + 52w high पास (f62); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); steady riser (f48); 52w +178% (f43/f58)
+- **Plan**: dip: आधा entry पर, आधा 3% नीचे; बेच MA पर; 20 दिन
+- 200 DMA 1,680.4 se +68.9% (200 DMA khud chadh rahi)
+- 20 DMA se +9.8%
+- 52w high se -0.2%, 1 saal +178%
+- 3 mahine ki taakat (RS): 100 mein 99 (100 = sabse mazboot)
+- aaj volume 20 din ke ausat ka 0.3x
+- kaam: Drug Manufacturers - Specialty & Generic
+- munafa 1 saal +148%, pichhli timahi munafa +171%, ROE 18%, karz/equity 0.48, PE 110, quality 8/9
+- ⚠️ bahut mehnga (PE 80+)
+- aaj ki khabron mein naam nahi (koi bada jhatka nahi dikha)
+
+### RAYMOND — score 6, signal: uptrend में 2-3 दिन गिरावट, RSI2 1 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); daily 20 DMA से -14%; 52w +141% (f43/f58); (sirf jaankari, score nahi) | Tickertape (2026-12-14): analyst kam, ✅ MF khareed rahe (3m)
 - **Plan**: dip: आधा entry पर, आधा 3% नीचे; बेच MA पर; 20 दिन
 - 200 DMA 733.5 se +48.2% (200 DMA khud chadh rahi)
 - 20 DMA se -13.6% (tez giravat — dip zone, f41)
@@ -36,21 +34,7 @@ Name: RAYMOND, dtype: object>): analyst kam, ✅ MF khareed rahe (3m)
 - ⚠️ bahut mehnga (PE 80+), pichhli timahi munafa gira
 - khabar: Momentum Stocks: Vaibhav Global, Elgi Rubber, Raymond Lifestyle rise up to 7% on buying momentum - Moneycontrol.com
 
-### KAPSTON — score 5, signal: uptrend में 2-3 दिन गिरावट, RSI2 8 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); 52w +212% (f43/f58); (sirf jaankari, score nahi: kharcha ke baad 2017-26 mein +0.3..0.5%/m, t<2) is mahine ka apna mausam: pichhle 5 saal isi mahine bazaar se ausat +8.3%, 4/5 saal upar (f81); (sirf jaankari, score nahi) | Tickertape (<bound method NDFrame.asof of asof             2026-12-14
-girvi                     0
-promoter_bech             1
-fii_bech                  0
-mf_khareed                0
-insider_bech              0
-analyst_kam               1
-roe5_15                   0
-karz_kam                  0
-bikri5_15                 0
-eps5_15                   0
-margin_minus              0
-dii_khareed               0
-quality                   0
-Name: KAPSTON, dtype: object>): ⚠️ promoter bech raha (3m), analyst kam
+### KAPSTON — score 5, signal: uptrend में 2-3 दिन गिरावट, RSI2 8 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); 52w +212% (f43/f58); (sirf jaankari, score nahi: kharcha ke baad 2017-26 mein +0.3..0.5%/m, t<2) is mahine ka apna mausam: pichhle 5 saal isi mahine bazaar se ausat +8.3%, 4/5 saal upar (f81); (sirf jaankari, score nahi) | Tickertape (2026-12-14): ⚠️ promoter bech raha (3m), analyst kam
 - **Plan**: dip: आधा entry पर, आधा 3% नीचे; बेच MA पर; 20 दिन
 - 200 DMA 88.0 se +42.5% (200 DMA khud chadh rahi)
 - 20 DMA se +2.5%
@@ -62,21 +46,7 @@ Name: KAPSTON, dtype: object>): ⚠️ promoter bech raha (3m), analyst kam
 - ⚠️ karz zyada
 - aaj ki khabron mein naam nahi (koi bada jhatka nahi dikha)
 
-### SPECTRUM — score 5, signal: uptrend में 2-3 दिन गिरावट, RSI2 0 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); 52w +196% (f43/f58); (sirf jaankari, score nahi) | Tickertape (<bound method NDFrame.asof of asof             2026-12-14
-girvi                     0
-promoter_bech             1
-fii_bech                  0
-mf_khareed                1
-insider_bech              0
-analyst_kam               1
-roe5_15                   0
-karz_kam                  0
-bikri5_15                 1
-eps5_15                   1
-margin_minus              0
-dii_khareed               1
-quality                   0
-Name: SPECTRUM, dtype: object>): ⚠️ promoter bech raha (3m), analyst kam, ✅ MF khareed rahe (3m)
+### SPECTRUM — score 5, signal: uptrend में 2-3 दिन गिरावट, RSI2 0 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); 52w +196% (f43/f58); (sirf jaankari, score nahi) | Tickertape (2026-12-14): ⚠️ promoter bech raha (3m), analyst kam, ✅ MF khareed rahe (3m)
 - **Plan**: dip: आधा entry पर, आधा 3% नीचे; बेच MA पर; 20 दिन
 - 200 DMA 2,410.2 se +43.3% (200 DMA khud chadh rahi)
 - 20 DMA se -12.8% (tez giravat — dip zone, f41)
@@ -88,40 +58,16 @@ Name: SPECTRUM, dtype: object>): ⚠️ promoter bech raha (3m), analyst kam, �
 - ⚠️ bahut mehnga (PE 80+)
 - aaj ki khabron mein naam nahi (koi bada jhatka nahi dikha)
 
-### TDPOWERSYS — score 5, signal: uptrend में 2-3 दिन गिरावट, RSI2 6 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); 52w +82% (f43/f58); (sirf jaankari, score nahi) | Tickertape (<bound method NDFrame.asof of asof             2026-12-14
-girvi                     0
-promoter_bech             0
-fii_bech                  0
-mf_khareed                0
-insider_bech              0
-analyst_kam               1
-roe5_15                   1
-karz_kam                  1
-bikri5_15                 1
-eps5_15                   1
-margin_minus              0
-dii_khareed               0
-quality                   1
-Name: TDPOWERSYS, dtype: object>): analyst kam
+### SHREEJISPG — score 5, signal: सबसे मज़बूत RS + 52w high पास (f62); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); 52w +171% (f43/f58); (sirf jaankari, score nahi) | Tickertape (2026-12-14): ⚠️ promoter bech raha (3m), insider bikri (3m), analyst kam
 - **Plan**: dip: आधा entry पर, आधा 3% नीचे; बेच MA पर; 20 दिन
-- 200 DMA 617.8 se +0.0% (200 DMA khud chadh rahi)
-- 20 DMA se -4.1%
-- 52w high se -27.8%, 1 saal +82%
-- 3 mahine ki taakat (RS): 100 mein 11 (100 = sabse mazboot)
+- 200 DMA 602.5 se +50.0% (200 DMA khud chadh rahi)
+- 20 DMA se -1.4%
+- 52w high se -4.4%, 1 saal +171%
+- 3 mahine ki taakat (RS): 100 mein 96 (100 = sabse mazboot)
 - aaj volume 20 din ke ausat ka 0.2x
-- kaam: Specialty Industrial Machinery
-- munafa 1 saal +37%, pichhli timahi munafa +147%, ROE 25%, karz/equity 0.02, PE 61, quality 7/9
-- aaj ki khabron mein naam nahi (koi bada jhatka nahi dikha)
-
-### SAREGAMA — score 5, signal: uptrend में 2-3 दिन गिरावट, RSI2 6 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); daily 20 DMA से -9%
-- **Plan**: dip: आधा entry पर, आधा 3% नीचे; बेच MA पर; 20 दिन
-- 200 DMA 467.9 se +18.2% (200 DMA khud chadh rahi)
-- 20 DMA se -9.3% (tez giravat — dip zone, f41)
-- 52w high se -20.2%, 1 saal +51%
-- 3 mahine ki taakat (RS): 100 mein 81 (100 = sabse mazboot)
-- aaj volume 20 din ke ausat ka 0.2x
-- kaam: Entertainment
-- munafa 1 saal +1%, pichhli timahi munafa +76%, ROE 13%, karz/equity 0.04, PE 46, quality 7/9
+- kaam: Marine Shipping
+- munafa 1 saal +6%, pichhli timahi munafa -14%, ROE 30%, karz/equity 0.36, PE 98, quality 7/9
+- ⚠️ bahut mehnga (PE 80+)
 - aaj ki khabron mein naam nahi (koi bada jhatka nahi dikha)
 
 ## Holdings — rakhna ya bechna kyun
@@ -154,7 +100,9 @@ Name: TDPOWERSYS, dtype: object>): analyst kam
 - kaam: Auto Parts
 - munafa 1 saal +51%, pichhli timahi munafa +51%, ROE 11%, karz/equity 0.19, PE 85, quality 7/9
 - ⚠️ bahut mehnga (PE 80+)
-- aaj ki khabron mein naam nahi (koi bada jhatka nahi dikha)
+- khabar: Sansera Engineering block deal: Stock falls 4.2% after ₹1,660 crore worth equity shares change hands on Dec 16 - Upstox
+- khabar: Stocks to Watch Today: HDFC Bank, Sansera Engg, Maruti Suzuki, HG Infra, Nykaa, Saatvik Green Energy,... - Moneycontrol.com
+- khabar: Avalon, Sona Comstar, Sansera, LG Electronics: 4 stocks to buy after India-US trade deal - Business Today
 
 ### WELCORP 13 @2182.62 → 2201.50 (+0.9%) | stop 2090 | target 2434.0
 - 200 DMA 1,757.4 se +25.3% (200 DMA khud chadh rahi)

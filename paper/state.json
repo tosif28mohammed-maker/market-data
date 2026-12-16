@@ -1,20 +1,6 @@
 {
- "last": "2026-12-14",
+ "last": "2026-12-15",
  "open": [
-  {
-   "id": "T00570",
-   "strategy": "EQ_DIP",
-   "symbol": "TMPV",
-   "side": "Buy",
-   "qty": 381,
-   "signal_date": "2026-11-16",
-   "sl": 249.11,
-   "target": 281.96,
-   "note": "dist -6.9% (limit -5.5%)",
-   "entry_date": "2026-11-17",
-   "entry_price": 262.4,
-   "days": 19
-  },
   {
    "id": "T00599",
    "strategy": "EQ_FOCUS",
@@ -23,12 +9,12 @@
    "qty": 531,
    "signal_date": "2026-11-19",
    "sl": 171.68,
-   "target": 194.23,
+   "target": 193.76,
    "note": "SMA 56: दूरी -6.4% (सीमा -6.1%); 2021-26 जीत 71%; RSI 40; MACD नीचे (मुड़ रहा); BB %B 0.15; 50 SMA नीचे, 200 SMA नीचे; 52w high से -27%; support 185.3 / resistance 208.9, volume 1.1x",
    "entry_date": "2026-11-20",
    "entry_price": 188.05,
-   "days": 15,
-   "mark": -4296.0
+   "days": 16,
+   "mark": -5868.0
   },
   {
    "id": "T00617",
@@ -42,7 +28,7 @@
    "note": "dist -8.7% (limit -4.2%)",
    "entry_date": "2026-11-25",
    "entry_price": 163.17,
-   "days": 14
+   "days": 15
   },
   {
    "id": "T00618",
@@ -56,79 +42,7 @@
    "note": "dist -3.9% (limit -3.4%)",
    "entry_date": "2026-11-25",
    "entry_price": 384.25,
-   "days": 14
-  },
-  {
-   "id": "T00761",
-   "strategy": "OPT_SELL",
-   "symbol": "NIFTY 25400PE/26500CE",
-   "side": "Sell",
-   "qty": 65,
-   "entry_date": "2026-12-08",
-   "entry_price": 74.42,
-   "entry_val": -74.42334004778286,
-   "legs": [
-    [
-     "C",
-     26500,
-     -1,
-     "2026-12-15"
-    ],
-    [
-     "P",
-     25400,
-     -1,
-     "2026-12-15"
-    ]
-   ],
-   "expiry": "2026-12-15",
-   "days": 4,
-   "sl": null,
-   "target": null,
-   "note": "credit 74.4 pts, VIX 14.4",
-   "mark": 4694.0
-  },
-  {
-   "id": "T00762",
-   "strategy": "HEDGE_IC",
-   "symbol": "NIFTY 25400PE/26500CE +wings",
-   "side": "Sell",
-   "qty": 65,
-   "entry_date": "2026-12-08",
-   "entry_price": 51.02,
-   "entry_val": -51.02475297581486,
-   "legs": [
-    [
-     "C",
-     26500,
-     -1,
-     "2026-12-15"
-    ],
-    [
-     "P",
-     25400,
-     -1,
-     "2026-12-15"
-    ],
-    [
-     "C",
-     26800,
-     1,
-     "2026-12-15"
-    ],
-    [
-     "P",
-     25100,
-     1,
-     "2026-12-15"
-    ]
-   ],
-   "expiry": "2026-12-15",
-   "days": 4,
-   "sl": null,
-   "target": null,
-   "note": "credit 51.0 pts, VIX 14.4",
-   "mark": 3180.0
+   "days": 15
   },
   {
    "id": "T00774",
@@ -142,7 +56,7 @@
    "note": "dist -2.9% (limit -2.4%)",
    "entry_date": "2026-12-11",
    "entry_price": 1985.1,
-   "days": 2
+   "days": 3
   },
   {
    "id": "T00775",
@@ -156,95 +70,119 @@
    "note": "dist -4.0% (limit -3.5%)",
    "entry_date": "2026-12-11",
    "entry_price": 1274.0,
-   "days": 2
+   "days": 3
   },
   {
-   "id": "T00791",
-   "strategy": "WEEKLY_IC",
-   "symbol": "NIFTY 25700PE/26150CE +-500 wings",
-   "side": "Sell",
+   "id": "T00804",
+   "strategy": "FUT_EXP",
+   "symbol": "NIFTY",
+   "side": "Long",
    "qty": 65,
-   "entry_date": "2026-12-14",
-   "entry_price": 43.81,
-   "entry_val": -43.80976926637709,
+   "entry_date": "2026-12-15",
+   "entry_price": 25900.6,
+   "sl": null,
+   "target": null,
+   "days": 0,
+   "note": "expiry-day close"
+  },
+  {
+   "id": "T00805",
+   "strategy": "OPT_BUY_EXP",
+   "symbol": "NIFTY 25900 CE",
+   "side": "Buy",
+   "qty": 65,
+   "entry_date": "2026-12-15",
+   "entry_price": 219.14,
+   "entry_val": 219.14111777581275,
    "legs": [
     [
      "C",
-     26150,
-     -1,
-     "2026-12-15"
-    ],
-    [
-     "P",
-     25700,
-     -1,
-     "2026-12-15"
-    ],
-    [
-     "C",
-     26650,
+     25900,
      1,
-     "2026-12-15"
-    ],
-    [
-     "P",
-     25200,
-     1,
-     "2026-12-15"
+     "2026-12-22"
     ]
    ],
-   "expiry": "2026-12-15",
+   "expiry": "2026-12-22",
    "days": 0,
    "sl": null,
    "target": null,
-   "note": "credit 43.8 pts, VIX 15.0, f75 weekly (stop 2x)"
+   "note": "VIX 14.2"
   },
   {
-   "id": "T00792",
-   "strategy": "WEEKLY_IC_NS",
-   "symbol": "NIFTY 25700PE/26150CE +-500 wings",
+   "id": "T00806",
+   "strategy": "OPT_SELL",
+   "symbol": "NIFTY 25350PE/26450CE",
    "side": "Sell",
    "qty": 65,
-   "entry_date": "2026-12-14",
-   "entry_price": 43.81,
-   "entry_val": -43.80976926637709,
+   "entry_date": "2026-12-15",
+   "entry_price": 71.52,
+   "entry_val": -71.51587410263755,
    "legs": [
     [
      "C",
-     26150,
+     26450,
      -1,
-     "2026-12-15"
+     "2026-12-22"
     ],
     [
      "P",
-     25700,
+     25350,
      -1,
-     "2026-12-15"
-    ],
-    [
-     "C",
-     26650,
-     1,
-     "2026-12-15"
-    ],
-    [
-     "P",
-     25200,
-     1,
-     "2026-12-15"
+     "2026-12-22"
     ]
    ],
-   "expiry": "2026-12-15",
+   "expiry": "2026-12-22",
    "days": 0,
    "sl": null,
    "target": null,
-   "note": "credit 43.8 pts, VIX 15.0, f75 weekly (no stop)"
+   "note": "credit 71.5 pts, VIX 14.2"
+  },
+  {
+   "id": "T00807",
+   "strategy": "HEDGE_IC",
+   "symbol": "NIFTY 25350PE/26450CE +wings",
+   "side": "Sell",
+   "qty": 65,
+   "entry_date": "2026-12-15",
+   "entry_price": 49.93,
+   "entry_val": -49.933839765845846,
+   "legs": [
+    [
+     "C",
+     26450,
+     -1,
+     "2026-12-22"
+    ],
+    [
+     "P",
+     25350,
+     -1,
+     "2026-12-22"
+    ],
+    [
+     "C",
+     26750,
+     1,
+     "2026-12-22"
+    ],
+    [
+     "P",
+     25050,
+     1,
+     "2026-12-22"
+    ]
+   ],
+   "expiry": "2026-12-22",
+   "days": 0,
+   "sl": null,
+   "target": null,
+   "note": "credit 49.9 pts, VIX 14.2"
   }
  ],
  "pending": [],
- "seq": 802,
- "gap_last": "2026-12-15",
- "usfade_last_BANKNIFTY": "2026-12-14",
- "usfade_last_NIFTY": "2026-12-14",
- "usfadeopt_last": "2026-12-14"
+ "seq": 815,
+ "gap_last": "2026-12-16",
+ "usfade_last_BANKNIFTY": "2026-12-15",
+ "usfade_last_NIFTY": "2026-12-15",
+ "usfadeopt_last": "2026-12-15"
 }
