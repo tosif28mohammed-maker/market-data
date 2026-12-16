@@ -493,9 +493,10 @@ Updated: 2026-12-16 raat (r278+)
 ## 17 Dec raat (Budhvaar deep study, doosra hissa r292+) — kitabein: Reminiscences (LEF), Crump (TSES), Butler (SSS), Harper 1930 (AC29), Van Antwerp (SEFW), arXiv SIP/bubble
 - [x] r292 arXiv expiry-SIP + Crump TSES-03/04 → बेकार
 - [x] r293 LEF-01/02/12/14/16 → LEF-12 काम का (जानकारी), baaki बेकार. [ ] LEF-12 survivorship-free F&O par (kam priority)
-- [ ] LEF-09/SEFW-02 leaders breadth top warning, LEF-22 bonus/split
+- [x] r295 LEF-22 bonus/split → अभी analysis में (मज़बूत, 20d −3.6). [ ] r295 aage: ghoshna-din (board_meetings) se split; F&O survivorship-free futures par; forward paper watch bonus_upcoming.csv se (20d excess, 30 ghatna)
+- [ ] LEF-09/SEFW-02 leaders breadth top warning
 - [x] r294 TSES-01/05/06, SSS-03, AC29-02, LEF-19 → सब बेकार (TSES-06 = RSI2 dohraav)
 - [ ] TSES-08 pre-dividend 20d (PREEX jaisa), TSES-10 +15%/5d volume 5x tip pump
-- [ ] SSS-01/02 volume extremes (index volume nahi — F&O/stock aggregate turnover proxy), SSS-04 new listing fall (r284 IPO data), SSS-06 20d low stop-run reclaim, SSS-09 dividend payers chhoti girawat
+- [ ] SSS-01/02 volume extremes (index volume nahi — F&O/stock aggregate turnover proxy), SSS-04 new listing fall (r284 IPO data) [x r295: SSS-06 बेकार, SSS-09 काम का, TSES-10 बेकार, AC29-03 बेकार]
 - [ ] AC29-03 3y high se 50% neeche sasta-fallacy, SEFW-01 capitulation volume, SEFW-03 F&O vs non-F&O girawat
 - [ ] data_gaps: Mumbai barish (TSES-12), IMD monsoon % LPA (SEFW-04), NSE MTF margin funding itihaas (AC29-04)
