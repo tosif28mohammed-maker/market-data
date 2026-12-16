@@ -725,3 +725,37 @@
 {"rule_id": "AI-2FD74C", "spec": null, "partial": "Missing intrinsic value, cost of equity and expected dividend per share; cannot test with available fundamentals.", "model": "openai/gpt-oss-120b"}
 {"rule_id": "AI-4CC303", "spec": null, "partial": "Missing share‑buyback data; only dividend yield is available, insufficient to compute total cash returned to shareholders.", "model": "openai/gpt-oss-120b"}
 {"rule_id": "AI-395A73", "spec": null, "partial": "Missing market‑share, revenue‑rank and mature‑peer operating‑margin targets; cannot test with available fundamentals.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-5BDC11", "spec": null, "partial": "needs price‑selloff data and board‑meeting/share‑buyback announcement, which are not in the fundamental list", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-C61D19", "spec": null, "partial": "requires sector (two‑wheeler OEM) and regulatory announcement information not present in the fundamentals", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-D5B7C6", "spec": null, "partial": "relies on export‑growth figures and sector classification, both absent from the provided variables", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-897516", "spec": null, "partial": "centers on a new NCD issuance (size, terms) which cannot be derived from the listed fundamentals", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-8A2999", "spec": null, "partial": "depends on NCD oversubscription metrics and investor demand, not covered by the available data", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-27636D", "spec": null, "partial": "requires commodity price assumptions and EV/EBITDA valuation, neither of which are in the variable set", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-6D4F42", "spec": null, "partial": "based on announced capex expansion and IRR targets, data not included in the fundamentals list", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-559AAF", "spec": null, "partial": "focuses on planned capacity increase and capex amount, which are not part of the provided metrics", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-994F61", "spec": null, "partial": "uses consensus earnings‑upgrade forecasts for FY27, information not available among the listed fundamentals", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-FFD707", "spec": null, "partial": "relies on FY27 earnings‑upgrade consensus, a forward‑looking estimate absent from the given data", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-90F9B9", "spec": null, "partial": "requires consensus earnings upgrade data not present in the fundamentals list", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-94BFA7", "spec": null, "partial": "requires consensus earnings upgrade data not present in the fundamentals list", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-13948E", "spec": null, "partial": "requires consensus earnings upgrade data not present in the fundamentals list", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-376B4B", "spec": null, "partial": "requires consensus earnings upgrade data not present in the fundamentals list", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-AC59A5", "spec": null, "partial": "requires consensus earnings upgrade data not present in the fundamentals list", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-3D793C", "spec": null, "partial": "requires consensus earnings upgrade data not present in the fundamentals list", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-0C299A", "spec": null, "partial": "requires consensus earnings upgrade data not present in the fundamentals list", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-ABB240", "spec": null, "partial": "requires consensus earnings upgrade data not present in the fundamentals list", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-DEF32D", "spec": null, "partial": "requires consensus earnings upgrade data not present in the fundamentals list", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-17E875", "spec": null, "partial": "requires consensus earnings upgrade data not present in the fundamentals list", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-B9C1FC", "spec": null, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-196674", "spec": null, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-9F7A8D", "spec": null, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-6AA2F3", "spec": null, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-707451", "spec": {"entry": "(de==0)", "side": "long", "hold_months": 12}, "partial": "order funnel not testable", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-6079AF", "spec": null, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-C384C4", "spec": {"entry": "(cr>1)", "side": "long", "hold_months": 12}, "partial": "working capital nuances beyond current ratio not testable", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-1B97EE", "spec": {"entry": "(div_y>=2.06)", "side": "long", "hold_months": 12}, "partial": "share count requirement not testable", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-451F8D", "spec": null, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-40E91C", "spec": null, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-4BBAF6", "spec": {"entry": "(rev_g > 25) & (opm_chg > 0)", "side": "long", "hold_months": 12}, "partial": "Quarterly earnings YoY growth not available; margin guidance not available. Used revenue growth (>25%) and operating margin change (>0) as proxies.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-4A2093", "spec": {"entry": "(ocf_np > 1.5)", "side": "long", "hold_months": 12}, "partial": "Pricing arbitrage and capacity expansion not captured in fundamentals; used operating cash‑flow to net‑profit ratio (>1.5) as proxy for strong cash flow.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-BBDA52", "spec": null, "partial": "Rule depends on external regulatory mandate (MoRTH safety norms) which is not represented in the available fundamental variables.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-A0454C", "spec": {"entry": "(opm_chg > 0)", "side": "long", "hold_months": 12}, "partial": "Raw‑material price normalization not available; used operating margin improvement (>0) as indicator of margin recovery.", "model": "openai/gpt-oss-120b"}
