@@ -1,0 +1,38 @@
+{
+ "video_id": "IdfLK-sLjsA",
+ "url": "https://www.youtube.com/watch?v=IdfLK-sLjsA",
+ "title": "This VWAP + Pivot Strategy Works Every Single Day on Stocks",
+ "channel": "Lemonn",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-16 07:04",
+ "result": {
+  "title": "This VWAP + Pivot Strategy Works Every Single Day on Stocks",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions the use of VWAP and pivot points for daily stock trading.",
+   "No specific stop-loss or target levels are mentioned in the video."
+  ],
+  "rules": [
+   {
+    "rule": "If the price crosses R1, the first target is S1. If S1 breaks, the next target is S2. If S2 breaks, the next targets are S3, S4, S5. If the market moves below the pivot, S1, S2, R2, R1, etc., are used as support and resistance levels.",
+    "type": "positional",
+    "market": "stocks",
+    "timeframe": "5-min",
+    "entry": "R1",
+    "exit": "N/A",
+    "stop": "N/A",
+    "conditions": "price crosses R1, S1, S2, S3, S4, S5, R2, R3, etc.",
+    "testable": "yes",
+    "data_needed": "daily OHLC, 5-min OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "swing",
+    "verified": ""
+   }
+  ]
+ }
+}
