@@ -493,7 +493,7 @@ Updated: 2026-12-16 raat (r278+)
 ## 17 Dec raat (Budhvaar deep study, doosra hissa r292+) — kitabein: Reminiscences (LEF), Crump (TSES), Butler (SSS), Harper 1930 (AC29), Van Antwerp (SEFW), arXiv SIP/bubble
 - [x] r292 arXiv expiry-SIP + Crump TSES-03/04 → बेकार
 - [x] r293 LEF-01/02/12/14/16 → LEF-12 काम का (जानकारी), baaki बेकार. [ ] LEF-12 survivorship-free F&O par (kam priority)
-- [x] r295 LEF-22 bonus/split → अभी analysis में (मज़बूत, 20d −3.6). [ ] r295 aage: ghoshna-din (board_meetings) se split; F&O survivorship-free futures par; forward paper watch bonus_upcoming.csv se (20d excess, 30 ghatna)
+- [x] r295 LEF-22 bonus/split → अभी analysis में (मज़बूत, 20d −3.6). [x] r296 survivorship-free F&O: ~0 (madhyam kiya). [ ] r295 aage: ghoshna-din itihaas (BSE announcements) se split; forward paper watch bonus_upcoming.csv se (20d excess, 30 ghatna)
 - [ ] LEF-09/SEFW-02 leaders breadth top warning
 - [x] r294 TSES-01/05/06, SSS-03, AC29-02, LEF-19 → सब बेकार (TSES-06 = RSI2 dohraav)
 - [ ] TSES-08 pre-dividend 20d (PREEX jaisa), TSES-10 +15%/5d volume 5x tip pump
