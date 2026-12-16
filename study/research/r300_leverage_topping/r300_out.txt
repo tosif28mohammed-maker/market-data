@@ -1,0 +1,23 @@
+SSS-10 Sensex 1y: | L1: P(lose>=75%) 0% P(margin-call) 0% median CAGR +11.4% P(loss) 28% | L2: P(lose>=75%) 1% P(margin-call) 0% median CAGR +19.3% P(loss) 32% | L3.3: P(lose>=75%) 5% P(margin-call) 0% median CAGR +24.4% P(loss) 36% | L5: P(lose>=75%) 18% P(margin-call) 7% median CAGR +17.4% P(loss) 43%
+SSS-10 Sensex 3y: | L1: P(lose>=75%) 0% P(margin-call) 0% median CAGR +11.3% P(loss) 9% | L2: P(lose>=75%) 0% P(margin-call) 0% median CAGR +19.4% P(loss) 19% | L3.3: P(lose>=75%) 7% P(margin-call) 0% median CAGR +25.0% P(loss) 28% | L5: P(lose>=75%) 37% P(margin-call) 23% median CAGR +4.3% P(loss) 47%
+SSS-10 Sensex 5y: | L1: P(lose>=75%) 0% P(margin-call) 0% median CAGR +12.2% P(loss) 5% | L2: P(lose>=75%) 0% P(margin-call) 0% median CAGR +21.2% P(loss) 11% | L3.3: P(lose>=75%) 5% P(margin-call) 0% median CAGR +27.7% P(loss) 20% | L5: P(lose>=75%) 42% P(margin-call) 41% median CAGR -11.1% P(loss) 57%
+SSS-10 single liquid-A stocks (60 random) 1y: | L1: P(lose>=75%) 1% P(call) 0% P(loss) 37% | L2: P(lose>=75%) 8% P(call) 2% P(loss) 44% | L3.3: P(lose>=75%) 22% P(call) 7% P(loss) 53% | L5: P(lose>=75%) 39% P(call) 28% P(loss) 64%
+SSS-10 single liquid-A stocks (60 random) 3y: | L1: P(lose>=75%) 2% P(call) 0% P(loss) 25% | L2: P(lose>=75%) 17% P(call) 4% P(loss) 38% | L3.3: P(lose>=75%) 34% P(call) 18% P(loss) 54% | L5: P(lose>=75%) 55% P(call) 58% P(loss) 72%
+
+CHRON-04 Sensex 10-15% dips: n25 P(>=20% from peak in 6m) all 32% | boom+slow nan% (n0) | boom only nan% (n0)
+  stocks all: n11777 P(>=20% further from peak in 6m) 60%
+  stocks boom(>=2.5x/24m): n6454 P(>=20% further from peak in 6m) 64%
+  stocks boom+slow: n240 P(>=20% further from peak in 6m) 57%
+  stocks not boom: n5323 P(>=20% further from peak in 6m) 55%
+
+TSES-07 post-crisis triggers: [datetime.date(2008, 8, 1), datetime.date(2008, 8, 5), datetime.date(2008, 8, 20), datetime.date(2008, 9, 2), datetime.date(2008, 9, 8), datetime.date(2009, 5, 29), datetime.date(2009, 6, 26), datetime.date(2009, 7, 1), datetime.date(2009, 7, 17), datetime.date(2020, 5, 27)]
+  2008-08-01 -> 2010-08-18: top-yield quintile (n91) +103.0% vs EW all +71.2% vs payers +76.4% vs Sensex +24.6%
+  2008-08-05 -> 2010-08-20: top-yield quintile (n92) +100.2% vs EW all +67.6% vs payers +74.0% vs Sensex +23.0%
+  2008-08-20 -> 2010-09-03: top-yield quintile (n94) +107.9% vs EW all +70.6% vs payers +77.3% vs Sensex +24.1%
+  2008-09-02 -> 2010-09-17: top-yield quintile (n96) +114.0% vs EW all +77.3% vs payers +83.5% vs Sensex +30.2%
+  2008-09-08 -> 2010-09-22: top-yield quintile (n98) +111.4% vs EW all +75.3% vs payers +84.7% vs Sensex +33.4%
+  2009-05-29 -> 2011-05-31: top-yield quintile (n105) +112.7% vs EW all +75.8% vs payers +82.7% vs Sensex +26.5%
+  2009-06-26 -> 2011-06-28: top-yield quintile (n103) +119.2% vs EW all +77.2% vs payers +83.9% vs Sensex +25.2%
+  2009-07-01 -> 2011-07-01: top-yield quintile (n103) +124.8% vs EW all +82.1% vs payers +88.8% vs Sensex +28.1%
+  2009-07-17 -> 2011-07-19: top-yield quintile (n102) +146.1% vs EW all +89.8% vs payers +97.8% vs Sensex +26.5%
+  2020-05-27 -> 2022-05-27: top-yield quintile (n140) +203.8% vs EW all +261.2% vs payers +213.3% vs Sensex +73.7%

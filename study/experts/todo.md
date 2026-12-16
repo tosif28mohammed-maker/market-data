@@ -502,3 +502,4 @@ Updated: 2026-12-16 raat (r278+)
 - [ ] AC29-03 3y high se 50% neeche sasta-fallacy, [x r297 SEFW-01 ghatna nahi, SEFW-03 jaankari]
 - [x] data_gaps me jode: G-MONSOON, G-MTF, G-CASHTO
 - [x] r298 Clews + Chronicles (subagent) → crash-retest/war jaankari, repo-tight top + repo-cut small-cap analysis (kamzor), baaki बेकार. [ ] next repo cut cycle par Smallcap250 forward; CLEWS-06 (turnover + IPO flood) G-CASHTO aane par
+- [x] r300 SSS-10 leverage (काम का), CHRON-04 बेकार, TSES-07 analysis kamzor
