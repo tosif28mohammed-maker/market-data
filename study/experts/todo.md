@@ -483,7 +483,8 @@ Updated: 2026-12-16 raat (r278+)
 - [x] r284 FC daily batch (7 niyam): IPO listing-high analysis, VIX jump काम का, 5 बेकार\n- [ ] r284 IPO listing-high forward: naye IPO (BSE/chittorgarh list, NSE scraping nahi) listing-high breakout paper watch, liquidity A/B, stop 8%, 20d — 30 saude
 - [x] r285 ET-02c marubozu 3:20 entry → बेकार (chhota sample)
 - [x] r286 TA batch (StochRSI/ADX, NR upthrust, FIB, BankNifty NR7) → सब बेकार
-- [x] r287 i331 budget vs mausam → मौसम (काम का, जानकारी)\n- [ ] r287 forward: 1 Dec 2026-15 Jan 2027 aur 16 Jan-27 Feb 2027 EW/Smallcap250 vs Nifty
+- [x] r287 i331 budget vs mausam → मौसम (काम का, जानकारी)\n- [ ] r287/r291 forward: 1 Dec 2026-15 Jan 2027, 16 Jan-27 Feb, March, April 2027 — Smallcap250 − Nifty (asli index par 2017-26 disha same)
 - [x] r288 index niyam (tight month, 13w RS, ATH+ratio) बेकार + 35 level-specific niyam nipte (test_queue waiting 3025)
 - [x] r289 AS-01 inflation compass → अभी analysis में (कमज़ोर)
 - [x] r290 AS-02/i68 recent-performance selection → काम का (guardrail)
+- [x] r291 asli Smallcap250 par mausam → अभी analysis में
