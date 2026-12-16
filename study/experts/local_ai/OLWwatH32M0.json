@@ -1,0 +1,38 @@
+{
+ "video_id": "OLWwatH32M0",
+ "url": "https://www.youtube.com/watch?v=OLWwatH32M0",
+ "title": "How to Find Stocks Before the BIG MOVE – Volume Breakout Intraday Strategy | Rathod Darshan",
+ "channel": "Rathod Darshan",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-16 04:45",
+ "result": {
+  "title": "How to Find Stocks Before the BIG MOVE – Volume Breakout Intraday Strategy | Rathod Darshan",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions the scanner link for identifying stocks, but it's not a trading rule.",
+   "Video discusses scanner usage and past performance, which are not testable rules."
+  ],
+  "rules": [
+   {
+    "rule": "If the volume bar of today is larger than the volume bars of the previous three days, select the stock. The first rule is to check the volume of the previous three days.",
+    "type": "positional",
+    "market": "index",
+    "timeframe": "5-min",
+    "entry": "number nahi diya",
+    "exit": "3:15",
+    "stop": "number nahi diya",
+    "conditions": "volume",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "volume breakout",
+    "verified": ""
+   }
+  ]
+ }
+}
