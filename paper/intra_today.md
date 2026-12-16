@@ -1,6 +1,6 @@
-# Intraday paper — 2026-12-16 (update 11:35 IST)
+# Intraday paper — 2026-12-16 (update 12:00 IST)
 
 Paper hai, asli paisa/order nahi. Option bhaav Black-Scholes + India VIX se andaza (robot ke paas live option bhaav nahi).
 S&P raat -0.57%, Nifty 20 din +3.1%, gap watch 30 shares
 
-- **GAPBOUNCE** UJJIVANSFB BUY 863 @49.93 09:30 | stop 48.77 | KHULA | P&L Rs +596 — gap -5.3%, pehle 15 min hara, Nifty gap -0.57%
+- **GAPBOUNCE** UJJIVANSFB BUY 863 @49.93 09:30 | stop 48.77 | KHULA | P&L Rs +880 — gap -5.3%, pehle 15 min hara, Nifty gap -0.57%
