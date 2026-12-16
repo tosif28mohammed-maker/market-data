@@ -446,7 +446,7 @@ Updated: 2026-12-16 raat (r278+)
 - [x] r262 local-AI ke 3 Quantified Strategies niyam Nifty/BankNifty par → बेकार; RSI2 BankNifty placebo jaisa
 - [ ] collector: 'NSE circulars' feed fail (12 Dec 15:03 UTC) — agle run me dekhna, 2 din lagatar fail ho to URL badalna
 - [ ] local AI (qwen2.5:7b) quality: 90 me 22 'useful' par zyadatar aam salah / 'number nahi diya' — prompt me 'sirf number wale niyam' sakht karna (office-PC script, Tosif ke PC par)
-- [ ] VCP / High Tight Flag (dCP4wYqiXL4, 7fqtRfrOfAw) — HTF: 8 hafte me +100% phir <25% flag; u1000 data 26 Nov ke baad bharne par stocks par test
+- [x] VCP / HTF → r281 (16 Dec raat): VCP बेकार; HTF अभी analysis में (20d)
 
 ## 13 Dec 21:11 run
 - [x] r265 local-AI batch (219 reads, 49 'useful'): Minervini template analysis, '+8% din bacho' बेकार, Triple RSI बेकार
@@ -477,3 +477,4 @@ Updated: 2026-12-16 raat (r278+)
 - [x] r278 Dhan BO survivorship-free (F&O 2010-26) → बेकार (momentum dohraav)
 - [x] r279 Minervini template vs momentum 12-1 → बेकार
 - [x] r280 Damodaran swoon/January → बेकार; FY-end April small-cap मौसम अभी analysis में\n- [ ] r280 forward: 31 Mar 2027 → 30 Apr 2027 Nifty Smallcap250 − Nifty (r144 losers forward ke saath)
+- [x] r281 HTF analysis / VCP बेकार\n- [ ] r281 HTF forward watch robot: har hafte HTF breakout list (liquidity A/B, 20d exit, stop 8%) → 30 saude ginna (script: study/research/r281_htf_vcp/r281.py ka htf() hissa)
