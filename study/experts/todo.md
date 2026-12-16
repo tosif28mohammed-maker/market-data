@@ -1,5 +1,5 @@
 # Source study — todo (कुछ भी भूलना नहीं)
-Updated: 2026-12-15 (r273)
+Updated: 2026-12-16 raat (r278+)
 
 ## Robot (GitHub) — दिया हुआ
 - [x] 22 Nov 22:15 Tosif: **पहले किताबें, YouTube बाद में.** gemini_reader अब: Tosif links → books (हर run 8 हिस्से तक) → YouTube queue सिर्फ़ सारी किताबें ख़त्म होने के बाद. World scan reader के बाद.
@@ -470,5 +470,8 @@ Updated: 2026-12-15 (r273)
 
 ## 16 Dec 21:11 run
 - [x] r277 (52wL, Velez20, Dhan breakout, PTJ200, HA 3:25, green-day) — 5 बेकार/dohraav, Dhan BO analysis (r277c: momentum overlap)
-- [ ] r277 C (Dhan BO) survivorship-free dohrana: F&O stock list (nse_hist fo/ 2010-26, delisted bhi) par — robot script ban sakta hai
+- [x] r277 C (Dhan BO) survivorship-free → r278 (16 Dec raat): F&O 482 शेयर, edge = 52wH momentum, शर्त कुछ नहीं जोड़ती → बेकार
 - [ ] intraday_long 1-min data 15 May 2026 par ruka — Jun-Dec 2026 out-of-sample ke liye naya 1-min source (HMA50 r273, HA r277) — data_gaps me
+
+## 16 Dec raat — Wednesday deep study (r278+)
+- [x] r278 Dhan BO survivorship-free (F&O 2010-26) → बेकार (momentum dohraav)
