@@ -451,7 +451,7 @@ Updated: 2026-12-16 raat (r278+)
 ## 13 Dec 21:11 run
 - [x] r265 local-AI batch (219 reads, 49 'useful'): Minervini template analysis, '+8% din bacho' बेकार, Triple RSI बेकार
 - [x] local_prompt.txt: udaharan (GSR 90 SILVERBEES) placeholder kiya + known-list copy na karne ki line — 7b model ise galat videos me chipka raha tha. [ ] 14-15 Dec: naye reads me 'SILVERBEES'/'Nifty+sona' kitni baar aaya ginna (0 hona chahiye)
-- [ ] r265 A aage: trend template + momentum 12-1 (PASS) saath — template kuch jodta hai ya sirf momentum ka naam?
+- [x] r265 A aage → r279 (16 Dec raat): survivorship-free par template momentum ke upar kuch nahi jodta → बेकार
 - [ ] LAI-DAM-JAN: Damodaran midday swoon (India 11:30-13:30 dip?) Nifty 5-min intraday_hist par; Dec-end/January India smallcap (tax saal March — r144 se milao)
 
 ## 14 Dec 2026 — data galti
@@ -475,3 +475,4 @@ Updated: 2026-12-16 raat (r278+)
 
 ## 16 Dec raat — Wednesday deep study (r278+)
 - [x] r278 Dhan BO survivorship-free (F&O 2010-26) → बेकार (momentum dohraav)
+- [x] r279 Minervini template vs momentum 12-1 → बेकार
