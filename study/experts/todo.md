@@ -496,8 +496,9 @@ Updated: 2026-12-16 raat (r278+)
 - [x] r295 LEF-22 bonus/split → अभी analysis में (मज़बूत, 20d −3.6). [x] r296 survivorship-free F&O: ~0 (madhyam kiya). [ ] r295 aage: ghoshna-din itihaas (BSE announcements) se split; forward paper watch bonus_upcoming.csv se (20d excess, 30 ghatna)
 - [x] r297 LEF-09/SEFW-02 narrow breadth = BR-01 pushti (aaj ON); SSS-01 dull volume tal analysis (kamzor); SSS-02/SEFW-05 बेकार; capitulation ghatna nahi. [ ] SSS-01 asli NSE/BSE kul turnover (G-CASHTO) se dohrana
 - [x] r294 TSES-01/05/06, SSS-03, AC29-02, LEF-19 → सब बेकार (TSES-06 = RSI2 dohraav)
+- [x] r299 LEF-04 probe/pyramid (edge nahi), LEF-07 baithe raho (काम का), SSS-04 IPO 250d median −13 (काम का), SSS-05 बेकार
 - [ ] TSES-08 pre-dividend 20d (PREEX jaisa), TSES-10 +15%/5d volume 5x tip pump
-- [ ] SSS-04 new listing fall (r284 IPO data) [x r295: SSS-06 बेकार, SSS-09 काम का, TSES-10 बेकार, AC29-03 बेकार]
+- [ ] [x r299 SSS-04] [x r295: SSS-06 बेकार, SSS-09 काम का, TSES-10 बेकार, AC29-03 बेकार]
 - [ ] AC29-03 3y high se 50% neeche sasta-fallacy, [x r297 SEFW-01 ghatna nahi, SEFW-03 jaankari]
 - [x] data_gaps me jode: G-MONSOON, G-MTF, G-CASHTO
 - [x] r298 Clews + Chronicles (subagent) → crash-retest/war jaankari, repo-tight top + repo-cut small-cap analysis (kamzor), baaki बेकार. [ ] next repo cut cycle par Smallcap250 forward; CLEWS-06 (turnover + IPO flood) G-CASHTO aane par
