@@ -452,7 +452,7 @@ Updated: 2026-12-16 raat (r278+)
 - [x] r265 local-AI batch (219 reads, 49 'useful'): Minervini template analysis, '+8% din bacho' बेकार, Triple RSI बेकार
 - [x] local_prompt.txt: udaharan (GSR 90 SILVERBEES) placeholder kiya + known-list copy na karne ki line — 7b model ise galat videos me chipka raha tha. [ ] 14-15 Dec: naye reads me 'SILVERBEES'/'Nifty+sona' kitni baar aaya ginna (0 hona chahiye)
 - [x] r265 A aage → r279 (16 Dec raat): survivorship-free par template momentum ke upar kuch nahi jodta → बेकार
-- [ ] LAI-DAM-JAN: Damodaran midday swoon (India 11:30-13:30 dip?) Nifty 5-min intraday_hist par; Dec-end/January India smallcap (tax saal March — r144 se milao)
+- [x] LAI-DAM-JAN → r280 (16 Dec raat): swoon बेकार, January बेकार; April small-cap (FY-end) अभी analysis में
 
 ## 14 Dec 2026 — data galti
 - daily.yml cron (5 PM IST) GitHub par ~17 ghante late chalta; 11 Dec ko 10:17 IST par chala -> 11 Dec ki ADHOORI row bani (MAHABANK 102.87 vs asli 107.05, KARUR 336/322 vs asli 326.65). decision.md ne galat bhav se KARUR stop miss kiya.
@@ -476,3 +476,4 @@ Updated: 2026-12-16 raat (r278+)
 ## 16 Dec raat — Wednesday deep study (r278+)
 - [x] r278 Dhan BO survivorship-free (F&O 2010-26) → बेकार (momentum dohraav)
 - [x] r279 Minervini template vs momentum 12-1 → बेकार
+- [x] r280 Damodaran swoon/January → बेकार; FY-end April small-cap मौसम अभी analysis में\n- [ ] r280 forward: 31 Mar 2027 → 30 Apr 2027 Nifty Smallcap250 − Nifty (r144 losers forward ke saath)
