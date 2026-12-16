@@ -484,3 +484,4 @@ Updated: 2026-12-16 raat (r278+)
 - [x] r285 ET-02c marubozu 3:20 entry → बेकार (chhota sample)
 - [x] r286 TA batch (StochRSI/ADX, NR upthrust, FIB, BankNifty NR7) → सब बेकार
 - [x] r287 i331 budget vs mausam → मौसम (काम का, जानकारी)\n- [ ] r287 forward: 1 Dec 2026-15 Jan 2027 aur 16 Jan-27 Feb 2027 EW/Smallcap250 vs Nifty
+- [x] r288 index niyam (tight month, 13w RS, ATH+ratio) बेकार + 35 level-specific niyam nipte (test_queue waiting 3025)
