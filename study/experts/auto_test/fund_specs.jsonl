@@ -812,3 +812,26 @@
 {"rule_id": "AI-0E046F", "spec": {"entry": "(de > 0) & (de < 1)", "side": "long", "hold_months": 12}, "partial": "industry operating margin, 5-year revenue growth, sector PE, daily chart EMA not available", "model": "openai/gpt-oss-20b"}
 {"rule_id": "AI-10D5C5", "spec": null, "partial": "scenario analysis not available", "model": "openai/gpt-oss-20b"}
 {"rule_id": "AI-530A55", "spec": null, "partial": "market consensus not available", "model": "openai/gpt-oss-20b"}
+{"rule_id": "AI-0AB737", "spec": null, "partial": "Core variables overdue portfolio % and collection efficiency % are not in the provided fundamentals list.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-9FAF1B", "spec": null, "partial": "Metric required is commercial vehicle (Class 8 truck) order growth, which is not available in the fundamentals list.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-A2BE0D", "spec": null, "partial": "Requires Portfolio‑At‑Risk (PAR) % data, which is absent from the fundamentals list.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-4BC055", "spec": null, "partial": "Rule targets the Nifty 50 index level; no company‑level fundamentals apply.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-2E28A2", "spec": null, "partial": "Rule sets an index target based on earnings growth; no testable company fundamentals are specified.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-006CA0", "spec": {"entry": "(rev_cagr > 39)", "side": "long", "hold_months": 12}, "partial": "Revenue CAGR > 39% is testable; Nomura coverage initiation and FY27 revenue guidance (40‑45%) are not in the fundamentals list.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-186690", "spec": null, "partial": "Decision based on winning a specific project contract; no related fundamentals are provided.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-3E096C", "spec": null, "partial": "Decision based on securing a coal‑handling contract; not reflected in the fundamentals data.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-0A4922", "spec": null, "partial": "Joint investment amount is not part of the listed fundamentals.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-A284DC", "spec": null, "partial": "Order‑book growth in rail, metro, and defence segments is not captured in the available fundamentals.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-03318D", "spec": null, "partial": "Core criteria require EPS multiple and sector‑specific commercial/off‑highway growth which are not present in the available fundamentals list.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-2F1DBA", "spec": null, "partial": "Core criteria require EPS multiple and segment‑stress assessment which are not present in the available fundamentals list.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-13057A", "spec": {"entry": "(rev_g > 20)", "side": "long", "hold_months": 12}, "partial": "Original rule refers to monthly cargo‑volume growth and brokerage target prices; only revenue growth can be approximated with the available data.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-D96101", "spec": null, "partial": "Rule relies on institutional rating and capacity‑expansion information not included in the fundamentals list.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-409C87", "spec": null, "partial": "Rule mentions profit guidance versus Wall Street expectations and pipeline transition, which cannot be evaluated with the provided variables.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-0190E9", "spec": null, "partial": "Rule is based on acquisition activity and rare‑disease focus, data not available in the fundamentals list.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-820465", "spec": {"entry": "(div_y >= 4) & (div_y <= 7)", "side": "long", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-0802EE", "spec": {"entry": "(div_y > 5)", "side": "long", "hold_months": 12}, "partial": "Rule also mentions low P/E ratios, but no quantitative threshold is provided; only dividend yield is tested.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-BCBF2B", "spec": null, "partial": "Rule requires information on production‑site relocation and tariff environments, which are not part of the available fundamentals.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-39D187", "spec": null, "partial": "Rule depends on mutual‑fund holding percentages and loan‑growth figures, neither of which are in the provided dataset.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-786BFC", "spec": {"entry": "(fcf > 0)", "side": "long", "hold_months": 12}, "partial": "Mid‑cap fund holdings and management EBIT‑margin guidance are not in the available variables; only free‑cash‑flow positivity can be tested.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-8174BF", "spec": {"entry": "(opm_chg > 0) & (np_g > 0)", "side": "long", "hold_months": 12}, "partial": "Fund‑holding data and explicit EBITDA‑margin figures are missing; operating‑margin change and YoY net‑profit growth are used as proxies.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-FC327C", "spec": null, "partial": "The rule is based on sector (Textile, Gems & Jewellery, Leather, Seafood) and export‑tariff advantage, which are not represented in the provided fundamental variables.", "model": "openai/gpt-oss-120b"}
