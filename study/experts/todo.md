@@ -504,3 +504,4 @@ Updated: 2026-12-16 raat (r278+)
 - [x] r298 Clews + Chronicles (subagent) → crash-retest/war jaankari, repo-tight top + repo-cut small-cap analysis (kamzor), baaki बेकार. [ ] next repo cut cycle par Smallcap250 forward; CLEWS-06 (turnover + IPO flood) G-CASHTO aane par
 - [x] r300 SSS-10 leverage (काम का), CHRON-04 बेकार, TSES-07 analysis kamzor
 - [x] r301 test_queue TA batch 8 niyam → सब बेकार (33/33/33 jaankari); test_queue waiting 3102
+- [ ] (r296d) BONUS run-up paper line (f71, corp_actions.py): live saude 30 tak gino, r296d se milao (survivor panel +3.4, survivorship-free F&O ~0); sirf liquidity A/B
