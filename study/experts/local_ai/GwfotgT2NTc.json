@@ -1,0 +1,38 @@
+{
+ "video_id": "GwfotgT2NTc",
+ "url": "https://www.youtube.com/watch?v=GwfotgT2NTc",
+ "title": "Why I Trust the 20 Period MA",
+ "channel": "Oliver Velez Trading",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-16 09:07",
+ "result": {
+  "title": "Why I Trust the 20 Period MA",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mein ek baat nahi kiya gaya ki 20 period MA kisi specific share ya index ke liye use karna chahiye ya kya conditions hai.",
+   "Video mein kuch numbers nahi bola gaye, to 'number nahi diya' likha gaya hai."
+  ],
+  "rules": [
+   {
+    "rule": "If the 20 period moving average is rising, buy above the 20 period moving average on pullbacks and take profits away from the 20 period moving average. If the 20 period moving average is declining, sell short.",
+    "type": "positional",
+    "market": "any",
+    "timeframe": "daily, 15-min, 5-min",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "20 period MA, 200 period MA",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "moving averages",
+    "verified": ""
+   }
+  ]
+ }
+}
