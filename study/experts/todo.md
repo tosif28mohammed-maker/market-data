@@ -506,3 +506,4 @@ Updated: 2026-12-16 raat (r278+)
 - [x] r301 test_queue TA batch 8 niyam → सब बेकार (33/33/33 jaankari); test_queue waiting 3102
 - [ ] (r296d) BONUS run-up paper line (f71, corp_actions.py): live saude 30 tak gino, r296d se milao (survivor panel +3.4, survivorship-free F&O ~0); sirf liquidity A/B
 - [x] r302 CHRON-08 budget reversal analysis (kamzor), CLEWS-03/SEFW-04/RBI बेकार. [ ] forward: Budget 1 Feb 2027 — Nifty 22-29 Jan pre5 aur post5 note
+- [x] r303 Livermore batch 2: LEF-13 group confirmation (analysis), LEF-24 tang paisa (analysis), LEF-23 IPO baadh (analysis kamzor, aaj ON), baaki बेकार. [ ] LEF-12/13 survivorship-free F&O par ek saath
