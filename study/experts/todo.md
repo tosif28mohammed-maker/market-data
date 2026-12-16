@@ -494,9 +494,9 @@ Updated: 2026-12-16 raat (r278+)
 - [x] r292 arXiv expiry-SIP + Crump TSES-03/04 → बेकार
 - [x] r293 LEF-01/02/12/14/16 → LEF-12 काम का (जानकारी), baaki बेकार. [ ] LEF-12 survivorship-free F&O par (kam priority)
 - [x] r295 LEF-22 bonus/split → अभी analysis में (मज़बूत, 20d −3.6). [x] r296 survivorship-free F&O: ~0 (madhyam kiya). [ ] r295 aage: ghoshna-din itihaas (BSE announcements) se split; forward paper watch bonus_upcoming.csv se (20d excess, 30 ghatna)
-- [ ] LEF-09/SEFW-02 leaders breadth top warning
+- [x] r297 LEF-09/SEFW-02 narrow breadth = BR-01 pushti (aaj ON); SSS-01 dull volume tal analysis (kamzor); SSS-02/SEFW-05 बेकार; capitulation ghatna nahi. [ ] SSS-01 asli NSE/BSE kul turnover (G-CASHTO) se dohrana
 - [x] r294 TSES-01/05/06, SSS-03, AC29-02, LEF-19 → सब बेकार (TSES-06 = RSI2 dohraav)
 - [ ] TSES-08 pre-dividend 20d (PREEX jaisa), TSES-10 +15%/5d volume 5x tip pump
-- [ ] SSS-01/02 volume extremes (index volume nahi — F&O/stock aggregate turnover proxy), SSS-04 new listing fall (r284 IPO data) [x r295: SSS-06 बेकार, SSS-09 काम का, TSES-10 बेकार, AC29-03 बेकार]
-- [ ] AC29-03 3y high se 50% neeche sasta-fallacy, SEFW-01 capitulation volume, SEFW-03 F&O vs non-F&O girawat
-- [ ] data_gaps: Mumbai barish (TSES-12), IMD monsoon % LPA (SEFW-04), NSE MTF margin funding itihaas (AC29-04)
+- [ ] SSS-04 new listing fall (r284 IPO data) [x r295: SSS-06 बेकार, SSS-09 काम का, TSES-10 बेकार, AC29-03 बेकार]
+- [ ] AC29-03 3y high se 50% neeche sasta-fallacy, [x r297 SEFW-01 ghatna nahi, SEFW-03 jaankari]
+- [x] data_gaps me jode: G-MONSOON, G-MTF, G-CASHTO
