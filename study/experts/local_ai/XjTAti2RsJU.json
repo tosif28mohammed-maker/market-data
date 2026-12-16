@@ -1,0 +1,38 @@
+{
+ "video_id": "XjTAti2RsJU",
+ "url": "https://www.youtube.com/watch?v=XjTAti2RsJU",
+ "title": "I Tested Larry Connors' RSI(2) Over 14 Years (70% Win Rate)",
+ "channel": "Honest Tape",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-16 11:31",
+ "result": {
+  "title": "I Tested Larry Connors' RSI(2) Over 14 Years (70% Win Rate)",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mein ek 14 saal ke test diya gaya hai, lekin 200-day moving average ke upar index ke liye 2-day RSI 10 se chota ho jaane par buy ki signal di jati hai.",
+   "Stop loss nahi diya gaya hai, lekin 5-day moving average ke close ke parh jaane par exit ki signal di jati hai."
+  ],
+  "rules": [
+   {
+    "rule": "Wait for an index in a long-term uptrend above its 200-day moving average, then buy when the 2-day RSI drops below 10. Hold with no stop loss until price closes back above its 5-day moving average.",
+    "type": "positional",
+    "market": "index",
+    "timeframe": "daily",
+    "entry": "2-day RSI below 10",
+    "exit": "5-day moving average close above",
+    "stop": "number nahi diya",
+    "conditions": "200-day moving average above, 2-day RSI below 10",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high",
+    "kind": "positional",
+    "group": "mean reversion",
+    "verified": ""
+   }
+  ]
+ }
+}
