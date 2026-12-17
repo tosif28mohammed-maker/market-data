@@ -1,0 +1,19 @@
+# I Tested Mark Minervini's +334% Rules on 1,158 Stocks. 9 Are at the Pivot
+स्रोत: transcript: ChampionSetups · https://www.youtube.com/watch?v=5aO1Es_Lfh8 · Gemini ने पढ़ा 2026-12-17 22:21 UTC
+
+## Point-by-point
+- Universe filter: Stock price > $15 and minimum daily turnover of $50 million.
+- Minervini Trend Template: Stock must be in Stage 2 uptrend: Price > 150 DMA and 200 DMA; 150 DMA > 200 DMA; 200 DMA rising for at least 1 month; 50 DMA > 150 DMA and 200 DMA; Price > 50 DMA; Price at least +30% from 52-week low and within 25% of 52-week high; Relative Strength in top 30% (ranked by 1-year percentage gain).
+- Base setup filter: Stock must be within 10% of 52-week high, forming a Volatility Contraction Pattern (VCP) with consecutive shrinking pullbacks (e.g., 18% -> 9% -> 5%).
+- Volume dry-up filter: In the final contraction stage before the breakout, volume over the prior 2 weeks should drop at least 20% below its 50-day average volume.
+- Entry and Buy Zone: Entry is taken as price crosses above the pivot (the swing high of the last tightest contraction) on expanding volume. Stop loss is placed strictly under the low of the last contraction.
+- Max 7% Risk Cap: The maximum permissible planned loss from entry to stop is capped at 7%. The buy zone only extends from the pivot price up to the level where the stop distance reaches 7%. Any entry above this is classified as extended and rejected.
+- Sell into strength rule: If a stock extends 30% to 40%+ above its 50-day moving average in a vertical move, take profits / sell into strength on swing trades rather than waiting for momentum reversal.
+- Trailing stop on big winners: On mature winning trades, hold as long as daily close remains above the 50-day moving average; exit when the stock prints a daily close below the 50 DMA.
+- Group strength / Industry clustering: Prioritize setups when multiple stocks from the same industry group (e.g., lodging/hotels) consolidate and reach pivot points simultaneously.
+
+## Niyam
+- [twist/yes] Cap entry in a breakout to a maximum 7% stop-loss distance: calculate stop loss strictly at the low of the last VCP contraction; buy only between the pivot price and the price where the stop distance reaches 7%, rejecting entries beyond 7% as extended. | entry: As price breaks above the pivot (high of the tightest final contraction) with expanding volume, provided price has not exceeded 7% distance from the stop | exit: Trailing stop or profit target; exit immediately if price breaks below the stop | stop: Just under the swing low of the final tightest pullback/contraction (maximum 7% below entry)
+- [new/yes] Take profits / sell into strength on short-term swing trades when a stock becomes extended 30% to 40% or more above its 50-day moving average after a near-vertical advance. | entry: None (exit rule for existing long positions) | exit: Sell partially or fully into strength when price is >= 30% to 40% above the 50-day moving average | stop: number nahi diya
+- [new/yes] Trail profitable runners using the 50-day moving average: maintain long position while daily closes stay above the 50 DMA, and exit the entire position when the stock closes below the 50 DMA. | entry: Valid base breakout entry | exit: Daily close below the 50-day moving average | stop: Initial stop under base/pivot low, shifted to 50 DMA trailing once in substantial profit
+- [new/yes] Prioritize breakout setups that show industry group clustering: when screening, favor stocks where 3 or more peers from the exact same industry group are simultaneously forming tight VCP bases within 10% of highs. | entry: Enter the first stock in the industry group that breaks out through its pivot on high volume | exit: Follow standard stop loss (<7%) or 50 DMA trailing stop | stop: Below the final contraction low of the specific breaking stock
