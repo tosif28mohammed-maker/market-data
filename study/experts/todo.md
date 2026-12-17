@@ -492,7 +492,7 @@ Updated: 2026-12-16 raat (r278+)
 
 ## 17 Dec raat (Budhvaar deep study, doosra hissa r292+) — kitabein: Reminiscences (LEF), Crump (TSES), Butler (SSS), Harper 1930 (AC29), Van Antwerp (SEFW), arXiv SIP/bubble
 - [x] r292 arXiv expiry-SIP + Crump TSES-03/04 → बेकार
-- [x] r293 LEF-01/02/12/14/16 → LEF-12 काम का (जानकारी), baaki बेकार. [ ] LEF-12 survivorship-free F&O par (kam priority)
+- [x] r293 LEF-01/02/12/14/16 → LEF-12 काम का (जानकारी), baaki बेकार. [x] LEF-12 F&O par → r304 बेकार
 - [x] r295 LEF-22 bonus/split → अभी analysis में (मज़बूत, 20d −3.6). [x] r296 survivorship-free F&O: ~0 (madhyam kiya). [ ] r295 aage: ghoshna-din itihaas (BSE announcements) se split; forward paper watch bonus_upcoming.csv se (20d excess, 30 ghatna)
 - [x] r297 LEF-09/SEFW-02 narrow breadth = BR-01 pushti (aaj ON); SSS-01 dull volume tal analysis (kamzor); SSS-02/SEFW-05 बेकार; capitulation ghatna nahi. [ ] SSS-01 asli NSE/BSE kul turnover (G-CASHTO) se dohrana
 - [x] r294 TSES-01/05/06, SSS-03, AC29-02, LEF-19 → सब बेकार (TSES-06 = RSI2 dohraav)
@@ -506,4 +506,8 @@ Updated: 2026-12-16 raat (r278+)
 - [x] r301 test_queue TA batch 8 niyam → सब बेकार (33/33/33 jaankari); test_queue waiting 3102
 - [ ] (r296d) BONUS run-up paper line (f71, corp_actions.py): live saude 30 tak gino, r296d se milao (survivor panel +3.4, survivorship-free F&O ~0); sirf liquidity A/B
 - [x] r302 CHRON-08 budget reversal analysis (kamzor), CLEWS-03/SEFW-04/RBI बेकार. [ ] forward: Budget 1 Feb 2027 — Nifty 22-29 Jan pre5 aur post5 note
-- [x] r303 Livermore batch 2: LEF-13 group confirmation (analysis), LEF-24 tang paisa (analysis), LEF-23 IPO baadh (analysis kamzor, aaj ON), baaki बेकार. [ ] LEF-12/13 survivorship-free F&O par ek saath
+- [x] r303 Livermore batch 2: LEF-13 group confirmation (analysis), LEF-24 tang paisa (analysis), LEF-23 IPO baadh (analysis kamzor, aaj ON), baaki बेकार. [x] LEF-12/13 F&O par → r304 (17 Dec subah): dono बेकार
+
+
+## 17 Dec subah (Budhvaar deep study, teesra hissa r304+)
+- [x] r304 LEF-12/13 F&O liquid list → dono बेकार (industry sirf survivors ka — survivorship-free nahi)
