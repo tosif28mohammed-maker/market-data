@@ -478,7 +478,7 @@ Updated: 2026-12-16 raat (r278+)
 - [x] r279 Minervini template vs momentum 12-1 → बेकार
 - [x] r280 Damodaran swoon/January → बेकार; FY-end April small-cap मौसम अभी analysis में\n- [ ] r280 forward: 31 Mar 2027 → 30 Apr 2027 Nifty Smallcap250 − Nifty (r144 losers forward ke saath)
 - [x] r281 HTF analysis / VCP बेकार\n- [ ] r281 HTF forward watch robot: har hafte HTF breakout list (liquidity A/B, 20d exit, stop 8%) → 30 saude ginna (script: study/research/r281_htf_vcp/r281.py ka htf() hissa)
-- [x] r282 test_queue candle (Open=Low, marubozu 52wH, marubozu+delivery) → 2 बेकार, C analysis\n- [ ] r282 C aage: delivery% + liquidity A/B par dohrana; r148 se overlap
+- [x] r282 test_queue candle (Open=Low, marubozu 52wH, marubozu+delivery) → 2 बेकार, C analysis\n- [x] r282 C aage → r307 (17 Dec): delivery kuch nahi jodta (volume ka asar), liq A kamzor → बेकार
 - [x] r283 sector rotation (20/60 RS, LowVol/HighBeta, Faber) → सब बेकार
 - [x] r284 FC daily batch (7 niyam): IPO listing-high analysis, VIX jump काम का, 5 बेकार\n- [ ] r284 IPO listing-high forward: naye IPO (BSE/chittorgarh list, NSE scraping nahi) listing-high breakout paper watch, liquidity A/B, stop 8%, 20d — 30 saude
 - [x] r285 ET-02c marubozu 3:20 entry → बेकार (chhota sample)
@@ -513,3 +513,4 @@ Updated: 2026-12-16 raat (r278+)
 - [x] r304 LEF-12/13 F&O liquid list → dono बेकार (industry sirf survivors ka — survivorship-free nahi)
 - [x] r305 test_queue batch 13 niyam (IPO issue-price/drawdown, 10x/7x volume, 40wMA, NR13, delivery, breadth+VIX, Markov) → AI-974EC3 काम का (guardrail: IPO dip mat kharido), baaki बेकार
 - [x] r306 index niyam (Nifty/BankNifty 2007-26, placebo 500): turn-of-month TOM8 काम का (जानकारी, r209 pushti); WR2, 3 lower closes, Double5, RSI5 reversal, QS exit, TOMX बेकार
+- [x] r307 r282 C (marubozu+support+delivery) gehri jaanch → बेकार
