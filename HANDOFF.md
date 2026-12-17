@@ -1,3 +1,27 @@
+# 17 Dec 2026 — research stream (notebook notes/h-research)
+
+17 Dec 2026 handoff (research chat — Tosif ki narazgi ke baad DISHA BADLI). Pehle n00-hub, research/r00-plan (method_v2_datascience_17dec, rule_pass_keep_flex_17dec, rule_main_job_groups_17dec) aur repo study/experts/todo.md (CHAMPION / INDICATOR LAB / GROUP RETEST sections) padho.
+
+TOSIF KI SHARTEIN (17 Dec):
+- Roz ke update messages BAND; sirf jab wo maange, ya kuch bada/zaroori ho. (Research + Source-study tasks ke prompt badal diye: summary d10-research-today.last_run_summary / last_source_summary me.)
+- Mera MAIN kaam = khud naye trend/niyam dhoondhna (data scientist / analyst ki tarah, challenge); YouTube/books sirf sahayak.
+- Koi PASS kabhi delete nahi; shak ho to 'sandeh-jaanch' (parameter aage-peeche jaise 170..230, timeframe, group, holdout).
+- Har niyam: Nifty, Sensex, top-50, large/mid/small, har sector/category AUR har ek share par alag. Ek share/group par chale to bhi kaam ka. Success list + fail list alag.
+- Investment + baad me F&O/intraday bhi (jeetne wale 5% me jaana) — par pehle saabit.
+- Jawab chhote, simple Hindi.
+
+KAMI JO PAKDI: ~6,000 niyam sirf pooled (sab share ek saath)/Nifty/BankNifty par jaanche the; ~3,600 data-kami se jaanche hi nahi. 1,500 jaanchon me ~75 tukke se PASS lagte = multiple testing. Momentum paper book 3 Nov se nakad (month-end run chhoota) -> scripts/mom_paper.py FIX.
+
+ROBOTS BANAYE (sab chalu, push ho gaye):
+1. study/champion/champion_v1.py + champion.yml (Shanivaar): portfolio walk-forward 2008-26 CAGR 16.0%/DD -25% vs Sensex 9.2%/-49%; LOCKED holdout 2024H2-aaj -6.5% vs +4.1% (abhi FAIL). EW universe 25.8% vs Sensex 15% = survivorship ~10%/saal hawa.
+2. study/indicator_lab/lab.py + indicator_lab.yml (Jumme raat, 5 family x 1D/1W): 8 MA types, oscillators, bands, trend ind., Heikin-Ashi, Renko; groups; disc/val/holdout; plateau; per-share favourite MA. Pehli jaanch: Healthcare/Auto chhote breakout kharid = har daur ghaata (avoid).
+3. scripts/group_retest.py + group_retest.yml (roz 2:13 AM, 200 niyam/run): 487 STOCKS niyam har group + har share, placebo ke saath -> study/group_retest/summary.md (SUCCESS/FAIL).
+Aaj ke tests: r314 USFADE 50DMA (UNCLEAR, forward), r315 FII-divergence mahina (UNCLEAR-achha, forward Jan/Mar 2027), r316 nayi listing FAIL. Engine me USFADE note par S&P 50DMA tag.
+
+AGLA KAAM: group_retest/indicator_lab/champion ke nateeje padhna -> SUCCESS wale holdout + paper tak; champion v2 (survivorship-free index data, quality, tax); indicator lab v2 intraday timeframes (Angel API pending = sabse bada data gap); group_retest v2 (idea_factory 1,213 + rNNN niyam); khud naye niyam (data-mining) har run.
+
+---
+
 # >>> HANDOFF 15 Dec 2026 (share / 'aaj kya hai' chat) — notebook notes/h-share-1215 bhi
 - Holdings: AJANTPHARM 10 SL GTT 3240 par 9 Dec BIKA (-Rs817). Baaki: NAVINFLUOR 1, SHYAMMETL 8, SANSERA 2, WELCORP 13, KARURVYSYA 40, GCSL 40, MAHABANK 70. Cash ~Rs24k (Tosif). Asli P&L 9 Dec: +Rs8.7k (~5.7%); sujhav-matra par +6.5k (6.6%) — zyada matra (WELCORP/GCSL) is baar faydemand.
 - GTT (9 Dec screenshot): KARURVYSYA purana OCO REJECTED (RMS circuit: limit 313 < band 317.45) -> salaah naya OCO SL 330/326, T 500/495 — Tosif ne lagaya ya nahi, poochna. MAHABANK SL 95/95->95/94, SANSERA 4900/4900->4900/4850 salaah; MAHABANK BUY 70@91 cancel salaah. NIYAM: limit trigger se sirf 1-2% neeche.
