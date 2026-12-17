@@ -497,7 +497,7 @@ Updated: 2026-12-16 raat (r278+)
 - [x] r297 LEF-09/SEFW-02 narrow breadth = BR-01 pushti (aaj ON); SSS-01 dull volume tal analysis (kamzor); SSS-02/SEFW-05 बेकार; capitulation ghatna nahi. [ ] SSS-01 asli NSE/BSE kul turnover (G-CASHTO) se dohrana
 - [x] r294 TSES-01/05/06, SSS-03, AC29-02, LEF-19 → सब बेकार (TSES-06 = RSI2 dohraav)
 - [x] r299 LEF-04 probe/pyramid (edge nahi), LEF-07 baithe raho (काम का), SSS-04 IPO 250d median −13 (काम का), SSS-05 बेकार
-- [ ] TSES-08 pre-dividend 20d (PREEX jaisa), TSES-10 +15%/5d volume 5x tip pump
+- [x] TSES-08 pre-dividend 20d = r248 PREEX dohraav (17 Dec: naya test nahi); TSES-10 r295 me
 - [ ] [x r299 SSS-04] [x r295: SSS-06 बेकार, SSS-09 काम का, TSES-10 बेकार, AC29-03 बेकार]
 - [ ] AC29-03 3y high se 50% neeche sasta-fallacy, [x r297 SEFW-01 ghatna nahi, SEFW-03 jaankari]
 - [x] data_gaps me jode: G-MONSOON, G-MTF, G-CASHTO
@@ -511,3 +511,4 @@ Updated: 2026-12-16 raat (r278+)
 
 ## 17 Dec subah (Budhvaar deep study, teesra hissa r304+)
 - [x] r304 LEF-12/13 F&O liquid list → dono बेकार (industry sirf survivors ka — survivorship-free nahi)
+- [x] r305 test_queue batch 13 niyam (IPO issue-price/drawdown, 10x/7x volume, 40wMA, NR13, delivery, breadth+VIX, Markov) → AI-974EC3 काम का (guardrail: IPO dip mat kharido), baaki बेकार
