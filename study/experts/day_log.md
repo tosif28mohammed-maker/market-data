@@ -631,3 +631,8 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - r312 P26 insider 2007-26: Director/KMP ≥5cr bikri → 60d −2.53 (t −2.7) काम का guardrail; promoter buy 60d mean + par median − (analysis); promoter sell, smallcap bulk/block बेकार.
 - r313 P32 bonus/split ghoshna (91): ghoshna se pehle +4.85 teji; ghoshna par kharid बेकार; ex ke baad −2.21 (r295 pakka).
 - P21d fundamentals jode (104 naam).
+
+### 17 Dec 21:11 source run (chupchaap, report nahi bheji)
+- **r317:** auto_test PASS soochi (RSI2<10 >200DMA, RSI2<5, RSI3+EMA100, RSI5, 5-din low) F&O survivorship-free 2010-26 (delisted sahit) par: dev excess ~0 (t<1), 2021-24 sab ulte; 10-slot portfolio CAGR −1..+2% vs NIFTY fut 11%, DD −48..−63% → **बेकार pakka**, r260 RSI2<5 analysis hataya; holdout khola nahi (dev hi fail).
+- Office-PC local AI: aaj 129 item, 17 me niyam — sab pehle jaanche ya aspasht → naya testable 0. Queue top news: 2 naye vichar (ace-investor pick, farm-loan waiver→PSU bank) analysis/data gap (G-ACEINV, G-WAIVER).
+- Robot: source_collector theek (78 source, 72 kept), ai_manager/auto_test chal rahe; Capitalmind feed 404 → capitalmind.in/rss.xml. काम का: kuch naya nahi.
