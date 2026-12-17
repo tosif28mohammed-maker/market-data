@@ -1,0 +1,38 @@
+{
+ "video_id": "GvU6v5Ds18k",
+ "url": "https://www.youtube.com/watch?v=GvU6v5Ds18k",
+ "title": "",
+ "channel": "",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-17 11:29",
+ "result": {
+  "title": "Weekly Expiry Trade Strategy",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions the strategy is simple and involves using weekly expiry options trades.",
+   "The video does not provide specific numbers or filters for entry, exit, or stop-loss."
+  ],
+  "rules": [
+   {
+    "rule": "On March 4th, select the March 10th expiry put option and sell it at 24,000. Then, on March 17th, buy a put option at 23,900, 100 points below the March 10th expiry put. Similarly, sell a call option at 24,800 on March 10th and buy a call option at 24,000, 900 points below the March 10th expiry call.",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "Weekly",
+    "entry": "24,000 (put), 24,800 (call)",
+    "exit": "N/A",
+    "stop": "23,900 (put), 24,000 (call)",
+    "conditions": "Momentum 12-1, Nifty above 200 DMA, Tezi mode (Nifty +2% day or 10 days +5%)",
+    "testable": "partly",
+    "data_needed": "Weekly expiry options data",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "options",
+    "group": "Weekly Expiry Strategy",
+    "verified": ""
+   }
+  ]
+ }
+}
