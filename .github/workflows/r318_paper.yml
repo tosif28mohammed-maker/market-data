@@ -1,0 +1,27 @@
+name: r318_paper
+# Paper book R318 (17 Dec 2026): 52w breakout + sector mazboot, MID+SMALL. Har Shanivaar subah (Shukravaar close ke baad).
+on:
+  schedule:
+    - cron: '17 4 * * 6'   # Shanivaar 7:17 AM Kuwait
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: r318_paper, cancel-in-progress: false }
+jobs:
+  paper:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: pip install -q pandas numpy yfinance
+      - run: git clone -q --depth 1 --filter=blob:none --sparse --branch universe500 "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" /home/runner/u500 && (cd /home/runner/u500 && git sparse-checkout set u1000)
+      - env: { U500: '/home/runner/u500', SRC: 'yahoo' }
+        run: python scripts/r318_paper.py
+      - run: |
+          git config user.name "market-data-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add paper/r318_*
+          git commit -m "paper r318 $(date -u +%Y-%m-%d)" || echo "no change"
+          for i in 1 2 3 4 5; do git pull --rebase --autostash && git push && break; sleep $((RANDOM % 20 + 5)); done

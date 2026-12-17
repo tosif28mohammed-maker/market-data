@@ -553,3 +553,12 @@ Updated: 2026-12-16 raat (r278+)
 - [ ] v2: idea_factory ke 1,213 + research rNNN ke niyam bhi isi engine me; index niyam Sensex/Nifty/BankNifty/sector index par.
 - [ ] v3: data-kami wale ~3,600 niyam — fundamentals (data/fund), macro (data/global), intraday (intraday_hist / Angel API), options — data aate hi.
 - [ ] KHUD NAYE TREND (main kaam): indicator_lab + champion + group_retest ke nateejon se Claude naye niyam banaye (data-mining with discovery/val/holdout), YouTube/books sirf sahayak.
+
+## 17 Dec raat (r318 — robot nateeje padhe, khud ke niyam)
+- [x] r318: indicator_lab ke 2 theme ki sandeh-jaanch (Donchian 13..250, ROC 4..52, har group/industry/share, holdout). SUCCESS: breakout 26-250w MID+SMALL (plateau poora), N1 breakout+sector (naya), Chemicals 100/200w. FAIL: TOP50/LARGE breakout (holdout ulta). SANDEH: Realty RSI revert, FinServ 26w.
+- [x] r318b portfolio: B52+SECTOR K20 H13 2005-26 30.5%/-31.5% vs EW 24%/-71%; holdout +8.5% vs EW 4.4%.
+- [x] Paper: scripts/r318_paper.py + r318_paper.yml (Shanivaar 7:17 AM Kuwait), books A_H13, B_H26_SL15.
+- [ ] champion v2 me 'B52+SECTOR MID/SMALL' sleeve + LOWVOL core + gold mix jaanchna (drawdown kam).
+- [ ] Realty revert + FinServ breakout: forward sandeh list; Chemicals breakout ka per-share/holdout aur gehra.
+- [ ] group_retest engine me r318 niyam (B52+SECTOR) daalna taaki har raat naye data par dobara chale.
+- [ ] Survivorship-free data (delisted) aate hi r318 dobara.
