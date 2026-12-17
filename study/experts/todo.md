@@ -512,3 +512,4 @@ Updated: 2026-12-16 raat (r278+)
 ## 17 Dec subah (Budhvaar deep study, teesra hissa r304+)
 - [x] r304 LEF-12/13 F&O liquid list → dono बेकार (industry sirf survivors ka — survivorship-free nahi)
 - [x] r305 test_queue batch 13 niyam (IPO issue-price/drawdown, 10x/7x volume, 40wMA, NR13, delivery, breadth+VIX, Markov) → AI-974EC3 काम का (guardrail: IPO dip mat kharido), baaki बेकार
+- [x] r306 index niyam (Nifty/BankNifty 2007-26, placebo 500): turn-of-month TOM8 काम का (जानकारी, r209 pushti); WR2, 3 lower closes, Double5, RSI5 reversal, QS exit, TOMX बेकार
