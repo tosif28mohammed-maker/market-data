@@ -1,0 +1,56 @@
+{
+ "video_id": "C3cNQ99sL4E",
+ "url": "https://www.youtube.com/watch?v=C3cNQ99sL4E",
+ "title": "What is OPTION CHAIN? || Option Trading Basics",
+ "channel": "Booming Bulls",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-17 08:42",
+ "result": {
+  "title": "What is OPTION CHAIN? || Option Trading Basics",
+  "useful": false,
+  "why_not_useful": "The video does not provide specific trading rules or setups, but rather explains concepts and general trading ideas.",
+  "detailed_notes": [
+   "The video discusses concepts like smart money, order blocks, and fair value gaps but does not provide specific trading rules or setups.",
+   "The video emphasizes the importance of self-control and discipline but does not provide specific trading strategies."
+  ],
+  "rules": [
+   {
+    "rule": "In a trending market, a big green candle after a small candle indicates the involvement of smart money. After such a candle, another candle is formed, indicating an order block.",
+    "type": "positional",
+    "market": "Nifty, Bank Nifty",
+    "timeframe": "15 minutes, 1 hour, 4 hours",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "order block, big green candle after a small candle",
+    "testable": "partly",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "low",
+    "kind": "conceptual",
+    "group": "order block",
+    "verified": ""
+   },
+   {
+    "rule": "A fair value gap occurs when there is a significant gap between the closing price and the next day's opening price, indicating potential support or resistance levels.",
+    "type": "positional",
+    "market": "Nifty, Bank Nifty, Gold",
+    "timeframe": "15 minutes, 1 hour, 4 hours",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "fair value gap",
+    "testable": "partly",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "low",
+    "kind": "conceptual",
+    "group": "fair value gap",
+    "verified": ""
+   }
+  ]
+ }
+}
