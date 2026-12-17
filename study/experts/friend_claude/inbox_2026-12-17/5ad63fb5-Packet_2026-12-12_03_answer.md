@@ -1,0 +1,1596 @@
+# Packet_2026-12-12_03 - Answer
+
+**Notes on reading this file**
+
+- 61 items came as Gemini Notes and 1 (Video 56) as a filtered transcript. 25 are YouTube videos and 37 are web pages.
+- Notes are empty for Videos 3, 8, 32 and 42. Notes look wrong for Videos 57 and 60.
+- "number not given" = the source implied a value but gave none. "not stated" = the source did not cover it.
+- "rewritten by me", "corrected by me" or "my" marks my own change or suggestion. Claims are unverified. Dates given "by context" are my inference.
+
+### Video 1: International Diversification | Ben Felix | 1FXuMs6YRCY
+Useful: PARTLY
+
+**A. Key points**
+
+1. CLAIM: US stocks beat international stocks over the long term, but largely because valuations rose, not because the businesses did better.
+2. Principle: do not assume past US outperformance will repeat; hold international stocks too.
+
+**B. Rules**
+
+**Rule 1.1: Discount valuation-driven outperformance**
+
+- Type: investing
+- Market: US vs international equity
+- Timeframe: Multi-year
+- Entry: Keep international exposure when US outperformance came mainly from rising valuations
+- Stop: not stated
+- Exit: not stated
+- Conditions: Split return into earnings growth, dividends and valuation change; weights: number not given
+- Data needed: Index returns, P/E or CAPE by country
+- Testable: partly
+- Claim: US long-run lead is largely valuation expansion
+- Clarity: low
+
+**C. Forecasts to track**
+
+- None
+
+**D. Comment:** The notes marked this as useless, but the principle is testable by splitting returns. No weights or figures were kept.
+
+### Video 2: Stock Screening System: Minervini's 3-List Watch List Method | TraderLion Clips | 2BOd85w1j5o
+Useful: PARTLY
+
+**A. Key points**
+
+1. Three lists: buy alert (ready now), high on deck (nearly ready), and watch list (early stage).
+2. Market reading is light: price and volume of the main indices, plus how many stocks are forming setups.
+
+**B. Rules**
+
+**Rule 2.1: Number of setups as a market gauge**
+
+- Type: swing
+- Market: Stocks
+- Timeframe: Daily/weekly
+- Entry: Increase exposure when the number of valid setups is rising (rewritten by me)
+- Stop: not stated
+- Exit: Reduce when the number of setups falls
+- Conditions: Setup definition and count threshold: number not given
+- Data needed: Daily scan counts, index price and volume
+- Testable: partly
+- Claim: none
+- Clarity: low
+
+**C. Forecasts to track**
+
+- None
+
+**D. Comment:** A useful workflow, not a trade rule. To test it, define one setup exactly and compare index returns after high and low counts.
+
+### Video 3: Mark Minervini VCP & SEPA Strategy Hindi | Candle Backtest | 4Kd-GZOengw
+Useful: NO - The notes are empty in the file, so the VCP/SEPA method cannot be judged. Worth re-processing the video.
+
+### Video 4: I Tested Larry Connors' Famous Trading Strategy (Does It Still Work?) | Unbiased Trading | 4TTb0f9fk1U
+Useful: YES
+
+**A. Key points**
+
+1. Connors Double Seven: price above the 200-day average; buy at a 7-day closing low; sell at a 7-day closing high.
+2. The basic system uses no stop and no fixed target.
+3. Test setup: SPY, QQQ and gold; 5 years; $100,000; zero commission; 5 pips slippage per side.
+4. Equal sizing: split capital equally, for example $33,333 each for three symbols.
+5. Volatility sizing: risk $2,000 per trade with a stop of 3 times the 20-day ATR.
+6. Use at least 1.5 years of earlier data so the 200-day average is ready.
+7. Execution choices: just before the close (15:58), after hours, or next day's open.
+8. For live automation, trust the broker's position data after any restart.
+9. The test results are missing from the notes.
+
+**B. Rules**
+
+**Rule 4.1: Double Seven mean reversion**
+
+- Type: swing
+- Market: SPY, QQQ, gold; testable on Nifty ETFs
+- Timeframe: Daily
+- Entry: Close above 200 SMA and close is the lowest close of 7 days: buy at the close or next open
+- Stop: none in the basic version
+- Exit: Sell when the close is the highest close of 7 days
+- Conditions: Same-close entry needs a near-close order
+- Data needed: Daily close, 200 SMA
+- Testable: yes
+- Claim: Tested over 5 years; results not in notes
+- Clarity: high
+
+**Rule 4.2: 3 ATR volatility sizing**
+
+- Type: other
+- Market: Any instrument
+- Timeframe: Daily
+- Entry: Quantity = $2,000 / (3 x 20-day ATR)
+- Stop: 3 x ATR(20) below entry, fixed at entry
+- Exit: As per the main system
+- Conditions: 2% risk on $100,000 capital
+- Data needed: Daily OHLC, ATR(20)
+- Testable: yes
+- Claim: none
+- Clarity: high
+
+**C. Forecasts to track**
+
+- None
+
+**D. Comment:** Exact and ready to code. Adding a 3 ATR stop changes the original system, so test with and without it. Five years with zero commission is a weak test; use 15+ years and Indian costs.
+
+### Video 5: SEVEN (7-11) Stock Analysis | 100% Stock Dividend  Effect | The MoneyWise Engineer | 9Bz0p9unPUM
+Useful: YES
+
+**A. Key points**
+
+1. A 1:1 stock dividend halves the price and doubles the shares; total value is unchanged.
+2. PIECE: Profitability, Inflow of cash, Efficiency, Conservative debt, Economic moat.
+3. EPS positive and growing over 5 and 10 years; operating cash flow positive and growing.
+4. ROE 15% or more and above the industry average.
+5. Low debt/equity with good cash; limit: number not given.
+6. Moat: revenue, EPS, ROE, operating cash flow and ROIC growing 10% or more a year over 1, 5 and 10 years.
+7. Buy only with a 30% or larger margin of safety.
+
+**B. Rules**
+
+**Rule 5.1: PIECE quality screen**
+
+- Type: investing
+- Market: Stocks
+- Timeframe: 5 and 10 years
+- Entry: EPS positive and rising; operating cash flow positive and rising; ROE 15%+ and above industry; low D/E
+- Stop: not stated
+- Exit: not stated
+- Conditions: D/E limit: number not given
+- Data needed: 10 years of financial statements, industry ROE
+- Testable: yes
+- Claim: none
+- Clarity: medium
+
+**Rule 5.2: 10% growth moat test**
+
+- Type: investing
+- Market: Stocks
+- Timeframe: 1, 5 and 10 years
+- Entry: Revenue, EPS and operating cash flow each grow 10%+ a year in all three periods
+- Stop: not stated
+- Exit: not stated
+- Conditions: For ROE and ROIC, test a level of 10-15%+, not growth (corrected by me)
+- Data needed: 10 years of financial statements
+- Testable: yes
+- Claim: none
+- Clarity: medium
+
+**Rule 5.3: 30% margin of safety**
+
+- Type: investing
+- Market: Stocks
+- Timeframe: Multi-year
+- Entry: Buy when price is 30% or more below estimated value
+- Stop: not stated
+- Exit: not stated
+- Conditions: Valuation method: number not given
+- Data needed: Intrinsic value model, price
+- Testable: partly
+- Claim: none
+- Clarity: medium
+
+**C. Forecasts to track**
+
+- None
+
+**D. Comment:** ROE and ROIC cannot grow 10% a year for long; the original idea is probably a 10% level. The split 'rule' in the notes is a fact, not a trade, so it is left out of the CSV. 1-year growth of 10% will reject many good companies.
+
+### Video 6: Session 30 (of 42): Market Timing - Setting the Table | Aswath Damodaran | BNZYzfxVF3c
+Useful: NO - Lecture introduction on market timing and asset allocation; no rule or number survives.
+
+### Video 7: Trend Following, Market Volatility, and Portfolio Strategy: Meb Faber’s Guide for Financial Advisors | Adrenaline Advisor Consulting | CG7thxKSoN0
+Useful: PARTLY
+
+**A. Key points**
+
+1. Be neutral between asset classes; do not attach to one style.
+2. CLAIM: stocks beat bonds over the last 15 years, yet have lagged bonds for decades at times.
+3. The 10-month moving average is named as an important market level, without a rule.
+
+**B. Rules**
+
+**Rule 7.1: 10-month average trend filter**
+
+- Type: positional
+- Market: Equity index / asset classes
+- Timeframe: Monthly
+- Entry: Hold when the monthly close is above the 10-month average (rewritten by me; the notes name only the level)
+- Stop: not stated
+- Exit: Move to cash or bonds when the monthly close is below it
+- Conditions: Check once a month
+- Data needed: Monthly closes
+- Testable: yes
+- Claim: none
+- Clarity: low
+
+**C. Forecasts to track**
+
+- None
+
+**D. Comment:** A simple filter to test on Nifty 50 total return. It usually aims to reduce deep falls more than raise returns; sideways markets cause false signals.
+
+### Video 8: US Stocks meeting M. Minervini's trend template with VCPs marked | VCP sniper | Foo3Qi_6u_g
+Useful: NO - The notes are empty; the video marks VCP charts visually. Nothing can be extracted.
+
+### Video 9: David Varadi - "Managing Risk is Absolutely Critical" | The Meb Faber Show | H08NfUzNIfc
+Useful: NO - Interview on risk and discipline; stops and risk-reward are mentioned without any number.
+
+### Video 10: Ben Felix's Portfolio is HOT GARBAGE - Factor Investing is for NOOBS! | Strong Man Personal Finance | IBo_2HrUL28
+Useful: NO - Opinion piece criticising a factor portfolio; no rule or evidence in the notes.
+
+### Video 11: Why 2027 Interest Rates Could Move Gold and Silver | Wealth Mindset | N3eaS2c4h7Q
+Useful: YES
+
+**A. Key points**
+
+1. Fed December 2026 median for end-2027: 4.6%, up from 4.1% in September. 2027 PCE inflation 2.4% against a 2.0% goal.
+2. World Gold Council (WGC) base case: gold within +/-5% if Fed funds end 2027 at 4.5-4.75%, the 10-year yield stays at 4.75-5.0% and the dollar falls 1.5%.
+3. Bear case: rates and dollar rise more than expected, gold -10% to -15%.
+4. Bull case: weaker growth, lower yields, more stress, gold +10% to +20%.
+5. Central banks bought 675 tonnes through Q3 2026; gold still fell 16% through November 2026.
+6. Silver 2026: deficit 35 million oz, but total demand -5% to 1.08 billion oz and industrial demand -3% to 640 million oz.
+7. Watch gold: real yields, dollar index, central bank buying, ETF flows, geopolitics. Silver: PMIs, solar use, mine output, recycling, physical tightness.
+
+**B. Rules**
+
+**Rule 11.1: Gold regime by yield and dollar**
+
+- Type: macro
+- Market: Gold / MCX gold
+- Timeframe: Weekly to 12 months
+- Entry: Long gold when the US 10-year yield falls, growth slows and the dollar weakens
+- Stop: 10-year yield above 5.0% together with a rising dollar index
+- Exit: +10% to +20%, or when the yield trend turns up
+- Conditions: Exact yield fall and dollar fall: number not given
+- Data needed: US 10-year yield, DXY, gold price, growth data
+- Testable: partly
+- Claim: WGC: +10-20% bull, -10-15% bear, +/-5% base
+- Clarity: medium
+
+**Rule 11.2: Silver deficit needs demand growth**
+
+- Type: macro
+- Market: Silver
+- Timeframe: Yearly data
+- Entry: Long only if there is a deficit and total or industrial demand is growing (above 0% year on year)
+- Stop: Break of daily support (level: number not given)
+- Exit: Exit if total demand is falling 3% or more
+- Conditions: 2026 fails this filter: demand -5%, industrial -3%
+- Data needed: Silver Institute annual data, silver price
+- Testable: partly
+- Claim: Deficit alone does not ensure higher prices
+- Clarity: medium
+
+**C. Forecasts to track**
+
+- Gold over 2027: +/-5% base; +10-20% bull; -10-15% bear (WGC).
+- Fed funds about 4.6% at end-2027 (Fed median).
+
+**D. Comment:** The silver filter is good logic, but yearly data gives few test points, so I marked it 'partly', not 'yes'. The 5.0% yield stop is fragile: Video 34 reports 5.06% in early December, so it may already have been triggered.
+
+### Video 12: Session 25: Valuation Inputs | Aswath Damodaran | Qe8ni_Vjbz8
+Useful: NO - Valuation lecture examples (Deutsche Bank, Dole, Tata Motors, Disney); no rule or usable number in the notes.
+
+### Video 13: Silver Deficit, Inventories & The Fed: Are The Pieces In Place For $200? | American Finance Guy | RBfTdrUaHHU
+Useful: YES
+
+**A. Key points**
+
+1. $200 silver needs much higher gold, a sharp fall in the gold-silver ratio (example 18:1), or both. Current ratio about 85:1.
+2. 2026 deficit about 35 million oz; 2021-2026 total about 746 million oz.
+3. Only 26.1% of mined silver comes from primary silver mines (2025), so supply responds slowly to price.
+4. Recycling may rise 6% to its highest since 2012.
+5. Industrial demand -3% to 640 million oz; solar about 148 million oz; bars and coins 215 million oz.
+6. COMEX registered stock rose from 84.6 million oz in June to over 101 million oz by 19 November; registered plus eligible 330.7 million oz.
+7. Silver ETFs hold about 85.8 million oz after net selling this year (as given in the notes; looks low, so verify).
+8. Deutsche Bank and Metals Focus: the market may be balanced or in surplus in 2027.
+9. Fed rate expectations drive the short-term trend.
+
+**B. Rules**
+
+**Rule 13.1: Gold-silver ratio reversal**
+
+- Type: positional
+- Market: Silver vs gold
+- Timeframe: Weekly; multi-month
+- Entry: Long silver (or long silver/short gold) once the ratio turns down from 85 or higher
+- Stop: number not given
+- Exit: Ratio near 45 or lower
+- Conditions: Turn signal: number not given; suggested test: weekly close below the 10-week average
+- Data needed: Gold and silver prices
+- Testable: yes
+- Claim: Silver outperforms as the ratio falls
+- Clarity: medium
+
+**Rule 13.2: Buy metals at the end of rate hikes**
+
+- Type: macro
+- Market: Gold, silver
+- Timeframe: Months
+- Entry: Long when the Fed hiking cycle peaks and the market starts to expect cuts
+- Stop: number not given
+- Exit: Exit when tightening pressure returns
+- Conditions: Peak is clear only afterwards; use futures-implied rates
+- Data needed: Fed funds futures, metal prices
+- Testable: partly
+- Claim: Hawkish Fed news pressures metals
+- Clarity: medium
+
+**Rule 13.3: COMEX registered stock direction (corrected)**
+
+- Type: macro
+- Market: COMEX silver
+- Timeframe: Daily/weekly
+- Entry: Falling registered stock = tighter supply; rising stock = easier supply (the notes had this reversed)
+- Stop: not stated
+- Exit: not stated
+- Conditions: Confirm with premiums and lease rates; threshold: number not given
+- Data needed: COMEX daily stock report
+- Testable: partly
+- Claim: none
+- Clarity: medium
+
+**C. Forecasts to track**
+
+- Silver balanced or in surplus in 2027 (Deutsche Bank, Metals Focus).
+- $200 silver: no date; conditional.
+
+**D. Comment:** Arithmetic: at 18:1, $200 silver needs gold of only $3,600, so the whole case rests on an extreme ratio. The inventory rule in the notes was illogical: rising stock cannot be a sign of tightness. A move from 85 to 45 could take years.
+
+### Video 14: Linda Raschke shares trading tips from 45 years of trading and being a hedge fund trader | Edgewonk | WILZABEsY5w
+Useful: NO - Only general remarks on being technical and staying in the present; no setup or number.
+
+### Video 15: LINDA RASCHKE Interview - The New Market Wizard | Market Maker Podcast | Wt8qb6qmgzw
+Useful: NO - Interview on horse training, self-awareness and bias; no trading rule.
+
+### Video 16: THEY BROKE SILVER: Why Today's Price Is 100% Fake (EXPOSED). | Market Report | Z8ykDHMnBV4
+Useful: PARTLY
+
+**A. Key points**
+
+1. Silver peaked at $121 on 29 January 2026, then fell 30% in one session; later about $45.
+2. On 9-10 December 2026, spot silver fell over 4% to about $45 around the Fed move to 4-4.25%.
+3. CME raised silver margins repeatedly in January and February 2026, forcing leveraged holders to sell.
+4. Solar makers planned to cut silver use by up to 19% in 2026.
+5. JP Morgan paid $920.2 million in September 2020 over spoofing in metals and Treasury futures during an 8-year period.
+6. Paper volume is many times the physical market.
+7. Streaming deals, such as Rio Tinto and Franco Nevada at $2.75 billion, fix future supply at low prices.
+
+**B. Rules**
+
+**Rule 16.1: Exit leverage on margin hikes**
+
+- Type: futures
+- Market: Silver futures
+- Timeframe: Days
+- Entry: Not an entry rule
+- Stop: number not given
+- Exit: Exit leveraged longs when the exchange raises margins and price has broken sharply from a peak
+- Conditions: Size of margin rise and price drop: number not given
+- Data needed: CME/MCX margin circulars, daily price
+- Testable: yes
+- Claim: 30% one-session fall; margin hikes forced selling
+- Clarity: medium
+
+**Rule 16.2: Avoid bulls when users substitute**
+
+- Type: macro
+- Market: Silver and other industrial metals
+- Timeframe: Quarterly
+- Entry: Avoid a bullish position when reports show 15-20% less metal used per unit
+- Stop: not stated
+- Exit: not stated
+- Conditions: High input price together with substitution
+- Data needed: Industry reports, solar silver loading
+- Testable: partly
+- Claim: Solar makers planned up to 19% less silver
+- Clarity: low
+
+**C. Forecasts to track**
+
+- None
+
+**D. Comment:** The margin-hike exit is a strong, testable risk rule using public circulars. The title's '100% fake' price claim is not shown: a 2020 fine for past spoofing does not prove present manipulation.
+
+### Video 17: Stock Picking vs Indexing? Meb Faber on How to Maximize Returns and Reduce Risk | Anthony Pompliano | a_T72UwDne8
+Useful: PARTLY
+
+**A. Key points**
+
+1. Global market portfolio: about half stocks and half bonds; about half US and half foreign.
+2. Talmud portfolio: one third land, one third business, one third reserves.
+3. Value investing and trend following are named as pillars, without rules.
+
+**B. Rules**
+
+**Rule 17.1: Talmud equal-thirds portfolio**
+
+- Type: investing
+- Market: Real estate, equity, cash/bonds
+- Timeframe: Long term
+- Entry: One third real estate, one third stocks, one third reserves
+- Stop: not stated
+- Exit: Rebalancing: number not given
+- Conditions: Indian version needs REIT or property index, Nifty, and liquid/gilt fund (my mapping)
+- Data needed: Monthly index returns
+- Testable: yes
+- Claim: Idea is about 2,000 years old
+- Clarity: medium
+
+**C. Forecasts to track**
+
+- None
+
+**D. Comment:** The notes marked it useless, yet the allocation is exact and testable. Indian REIT history is short, which limits the test.
+
+### Video 18: Foreign Exchange Turnover Data: November 02, 2026 – November 06, 2026 | RBI press releases (article) | 64165
+Useful: NO - RBI daily forex turnover data for 2-6 November 2026; figures themselves are not in the notes.
+
+### Video 19: Investment in gold outside india | TradingQnA (article) | https://tradingqna.com/t/investment-in-gold-outside-india/199903
+Useful: NO - Discussion of RBI/FEMA rules on holding gold abroad; the notes do not say what the rules are.
+
+### Video 20: Federal Reserve Board releases results of the 2025 Survey of Consumer Finances, which provides the public and policymakers with detailed insights into | US Federal Reserve (article) | https://www.federalreserve.gov/newsevents/pressreleases/other20261009a.htm
+Useful: NO - US household survey results (income, wealth, debt); background data without figures or a rule.
+
+### Video 21: Buying iShares Bitcoin ETF (IBIT) on Interactive Brokers as an Indian resident? | TradingQnA (article) | https://tradingqna.com/t/buying-ishares-bitcoin-etf-ibit-on-interactive-brokers-as-an-indian-resident/199967
+Useful: NO - Access restriction, not a strategy: the notes say IBIT is unavailable to Indian residents through Interactive Brokers, citing an IFSC framework of 12 August 2025 that restricts crypto-linked products. Verify before acting.
+
+### Video 22: Foreign Exchange Turnover Data: November 09, 2026 – November 13, 2026 | RBI press releases (article) | 64166
+Useful: NO - RBI daily forex turnover data for 9-13 November 2026; no figures or rule in the notes.
+
+### Video 23: Benchmarks slide nearly 1% amid rising oil prices; Sensex declines 850 pts | Business Standard markets (article) | https://www.business-standard.com/markets/news/benchmarks-slide-nearly-1-amid-rising-oil-prices-sensex-declines-850-pts-126120201326_1.html
+Useful: NO - Daily market report: benchmarks fell nearly 1% (Sensex 850 points) on a Wednesday on higher oil and caution before RBI policy; IT and banks led. No setup.
+
+### Video 24: City Union Bank shares crash 6% despite Bank Nifty's big fly after RBI repo rate hike; what went wrong for the PSU bank? | LiveMint markets (article) | https://www.livemint.com/market/stock-market-news/city-union-bank-shares-crash-6-despite-bank-niftys-big-fly-after-rbi-repo-rate-hike-what-went-wrong-for-the-psu-bank-11796375008503.html
+Useful: YES
+
+**A. Key points**
+
+1. RBI raised the repo rate by 50 basis points to 6% and proposed allowing banks to raise money through general-purpose bonds.
+2. City Union Bank fell about 11% in two days while Bank Nifty rose.
+3. Reasons given: high deposit cost, margin pressure and slower gold lending. Small banks have fewer low-cost (CASA) deposits.
+4. Gold loans are about 15% of its loan book; slower gold lending could affect overall growth by 6-10% (wording unclear in the notes).
+5. System credit growth 19.31% against deposit growth 16.41%.
+
+**B. Rules**
+
+**Rule 24.1: Avoid small banks with high gold loans when gold falls**
+
+- Type: positional
+- Market: Regional bank stocks
+- Timeframe: Weeks
+- Entry: Avoid or short lenders with gold loans of 15%+ of the book while gold is falling
+- Stop: number not given
+- Exit: Exit when credit growth or gold lending recovers
+- Conditions: Gold fall size: number not given
+- Data needed: Bank loan mix, gold price, stock prices
+- Testable: partly
+- Claim: City Union Bank fell about 11% in 2 days
+- Clarity: medium
+
+**Rule 24.2: Low-CASA banks lag after a rate hike**
+
+- Type: positional
+- Market: Bank stocks
+- Timeframe: Days to weeks after an RBI hike
+- Entry: Avoid or short low-CASA banks after a surprise hike (rewritten by me)
+- Stop: number not given
+- Exit: number not given
+- Conditions: CASA cut-off: number not given
+- Data needed: CASA ratio by bank, RBI dates, prices
+- Testable: yes
+- Claim: none
+- Clarity: medium
+
+**C. Forecasts to track**
+
+- None
+
+**D. Comment:** Built from one stock and one event, so it is only a hypothesis. The headline calls City Union Bank a PSU bank, but it is a private bank. The CASA rule is broader and easier to test than the gold-loan rule.
+
+### Video 25: Bajaj Finance 3.0 : The Next Phase of Growth | Capitalmind (article) | https://premium.capitalmind.in/2025/05/bajaj-finance-analysis/
+Useful: PARTLY
+
+**A. Key points**
+
+1. Bajaj Finance keeps its cumulative gap ratio at 60-110% up to 1 month and 30-90% up to 1 year.
+2. Target: Rs 2,000 crore green finance book by FY26 (solar, EV).
+3. Uses a 5-year rolling plan with 12-24 month execution steps.
+4. Products per customer reached 6.10 in 9M FY25.
+
+**B. Rules**
+
+**Rule 25.1: NBFC liquidity buffer check**
+
+- Type: investing
+- Market: NBFC stocks
+- Timeframe: Quarterly
+- Entry: Prefer NBFCs whose up-to-1-month cumulative gap ratio stays within their own usual range (Bajaj Finance: 60-110%)
+- Stop: not stated
+- Exit: Review the holding if the buffer drops sharply; level: number not given
+- Conditions: 1-year bucket range 30-90%; not an industry standard
+- Data needed: Company liquidity disclosures
+- Testable: partly
+- Claim: none
+- Clarity: medium
+
+**Rule 25.2: Rising products per customer**
+
+- Type: investing
+- Market: NBFC / consumer lenders
+- Timeframe: Yearly
+- Entry: Prefer lenders with rising products per customer (Bajaj Finance: 6.10) (rewritten by me)
+- Stop: not stated
+- Exit: not stated
+- Conditions: Check that bad loans are not rising too
+- Data needed: Investor presentations
+- Testable: partly
+- Claim: none
+- Clarity: low
+
+**C. Forecasts to track**
+
+- None
+
+**D. Comment:** Good company-tracking metrics, not trade signals. The article is from May 2025, so the figures and FY26 target are old.
+
+### Video 26: Result of Underwriting Auction conducted on November 27, 2026 | RBI press releases (article) | 64053
+Useful: NO - Government bond underwriting auction result for 27 November 2026; no figures or rule in the notes.
+
+### Video 27: India's economy to grow 7.5% in FY27 and FY28; RBI need not rush rate hikes: BofA Global | CNBC-TV18 market (article) | https://www.cnbctv18.com/economy/india-gdp-growth-fy27-fy28-rbi-rate-hikes-bofa-rahul-bajoria-alpha-article-20045218.htm
+Useful: PARTLY
+
+**A. Key points**
+
+1. BofA: real GDP growth about 7.5% in FY27 and FY28. Q2 was 7.9%, helped by a low base.
+2. Second half may slow to 7.2-7.3% on weak farm output and normalising credit.
+3. RBI need not rush; a 'six-quarter terminal rate cycle' is mentioned but unclear.
+4. Fiscal deficit about 4.5% this year and 4.3-4.5% next; Pay Commission could add 0.50-0.70 percentage points.
+5. Earnings growth 12-13% next year, near nominal GDP growth of 11-12%; lower commodity prices help margins.
+6. Sector view: industrials to outperform; financials to slow.
+
+**B. Rules**
+
+**Rule 27.1: Industrials over financials**
+
+- Type: macro
+- Market: Nifty sector indices
+- Timeframe: 6-12 months
+- Entry: Overweight industrials and underweight financials when commodity prices fall and credit growth starts slowing
+- Stop: number not given
+- Exit: Exit when margin gains are fully reflected or rates peak; number not given
+- Conditions: Industrial investment must stay strong
+- Data needed: Commodity index, bank credit growth, sector index prices
+- Testable: partly
+- Claim: BofA expects industrials to outperform
+- Clarity: low
+
+**C. Forecasts to track**
+
+- India real GDP about 7.5% in FY27 and FY28; second half of FY27 at 7.2-7.3%.
+- India earnings growth 12-13% in FY28.
+- Fiscal deficit 4.5% in FY27, 4.3-4.5% in FY28.
+
+**D. Comment:** The notes marked this 'not testable', but a sector-ratio test is possible once 'slowing' is defined (for example, 3 straight months). It is one bank's view.
+
+### Video 28: Auction of State Government Securities | RBI press releases (article) | 64188
+Useful: NO - State bond auction procedure. Useful timing only: competitive bids 10:30-11:30 AM, non-competitive 10:30-11:00 AM through Retail Direct.
+
+### Video 29: India bonds seen rising as Treasury yields dip on weak US data | ET Markets (article) | https://economictimes.indiatimes.com/markets/bonds/india-bonds-seen-rising-as-treasury-yields-dip-on-weak-us-data/articleshow/136518040.cms
+Useful: NO - Daily bond commentary: 6.94% 2036 bond expected at 7.28-7.32% yield that day after weak US jobs data; repo 6%. No repeatable rule.
+
+### Video 30: Sensex Today | Stock Market Live Updates: Nifty may slip below 26,100 at open; Tata Group stocks in focus | CNBC-TV18 market (article) | https://www.cnbctv18.com/market/stock-market-live-updates-sensex-nifty-50-today-banks-record-high-auto-tata-steel-chemicals-apl-delta-sml-zee-share-price-liveblog-20044888.htm
+Useful: YES
+
+**A. Key points**
+
+1. TVS Motor and Bajaj Auto fell 6-7% after November sales missed poll estimates despite yearly growth. TVS: 5.81 lakh against 6.15 lakh expected, a miss of about 5.5%.
+2. Tata Investment +10% and Afcons +16% on the Tata Sons listing plan.
+3. Ruchit Jain buys: Apollo Hospitals stop 8,820, target 9,500; Data Patterns stop 4,240, target 4,760. Entry: number not given.
+4. Nifty PCR fell from 1.19 to 0.82 in the session, read as bearish.
+
+**B. Rules**
+
+**Rule 30.1: Monthly auto sales miss**
+
+- Type: swing
+- Market: Auto stocks
+- Timeframe: 1st of the month; intraday to 2 days
+- Entry: Short or exit when reported monthly sales are below the poll estimate
+- Stop: High of the announcement candle or 2%
+- Exit: Same-day close, or 1-2 days later
+- Conditions: Suggested miss of 5%+ (my threshold; TVS miss was 5.5%)
+- Data needed: Monthly sales, poll estimates with time stamps, intraday prices
+- Testable: yes
+- Claim: TVS Motor and Bajaj Auto fell 6-7%
+- Clarity: high
+
+**Rule 30.2: Apollo Hospitals buy**
+
+- Type: swing
+- Market: Apollo Hospitals (stock)
+- Timeframe: Not stated
+- Entry: number not given
+- Stop: 8,820
+- Exit: 9,500
+- Conditions: Analyst call (Motilal Oswal)
+- Data needed: Daily price
+- Testable: partly
+- Claim: none
+- Clarity: medium
+
+**Rule 30.3: Data Patterns buy**
+
+- Type: swing
+- Market: Data Patterns (stock)
+- Timeframe: Not stated
+- Entry: number not given
+- Stop: 4,240
+- Exit: 4,760
+- Conditions: Analyst call (Motilal Oswal)
+- Data needed: Daily price
+- Testable: partly
+- Claim: none
+- Clarity: medium
+
+**Rule 30.4: Intraday PCR drop**
+
+- Type: intraday
+- Market: Nifty
+- Timeframe: One session
+- Entry: Bearish bias when PCR falls from above 1.1 to below 0.9 in the day (rewritten by me)
+- Stop: number not given
+- Exit: number not given
+- Conditions: Seen on one session (1.19 to 0.82)
+- Data needed: Intraday PCR history
+- Testable: partly
+- Claim: none
+- Clarity: low
+
+**C. Forecasts to track**
+
+- Apollo Hospitals 9,500 and Data Patterns 4,760; time frame not given (by context, early December 2026).
+
+**D. Comment:** The auto-sales rule is one of the best in the packet: fixed date, clear surprise, quick result. The main problem is speed: the first drop may come before you can trade, and the 2% stop looks added by the note-writer.
+
+### Video 31: ECB publishes consolidated banking data for end-June 2026 | ECB press (article) | https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261106~356f2fc73a.en.html
+Useful: NO - European bank statistics for June 2026 (assets EUR 34.99 trillion, NPL 1.99%, ROE 5.31%, CET1 16.43%); no trading use given.
+
+### Video 32: Measure in respect of companies with high Promoter as well as non - Promoter 'Encumbrance' as per Reg. 28(3) of SEBI (SAST) Regulation 2011 | NSE circulars (article) | https://nsearchives.nseindia.com/content/circulars/SURV77833.zip
+Useful: NO - The notes are empty. The topic (exchange surveillance for companies with high pledged/encumbered holdings) matters for avoiding risky stocks, so fetch the circular again.
+
+### Video 33: Foreign Exchange Turnover Data: November 16, 2026 – November 20, 2026 | RBI press releases (article) | 64167
+Useful: NO - RBI daily forex turnover data for 16-20 November 2026; no figures or rule in the notes.
+
+### Video 34: Why are Sensex, Nifty 50 falling today? 3 key triggers behind D-Street sell-off |Titan, TCS among top laggards | LiveMint markets (article) | https://www.livemint.com/market/stock-market-news/why-are-sensex-nifty-50-falling-today-3-key-triggers-behind-d-street-sell-off-titan-tcs-among-top-laggards-11796184512740.html
+Useful: PARTLY
+
+**A. Key points**
+
+1. Nifty had rallied about 3,000 points in November; profit-booking followed.
+2. Triggers: Brent $95, US 10-year yield 5.06%, dollar index 104.7, and caution before RBI policy.
+3. US Q3 GDP growth of 4.3% kept fears of a hawkish Fed alive.
+4. Foreign money moved toward US and Korean AI stocks; Nifty IT fell 2%.
+5. Nifty support 25,500; supply zone 25,750-26,000.
+
+**B. Rules**
+
+**Rule 34.1: Triple macro pressure filter**
+
+- Type: macro
+- Market: Nifty
+- Timeframe: Daily
+- Entry: Avoid new longs when crude, US 10-year yield and dollar index all rise together (example: Brent $95, yield 5.06%, DXY 104.7) (rewritten by me)
+- Stop: not stated
+- Exit: Resume when at least one turns down (my condition)
+- Conditions: Rise size and window: number not given
+- Data needed: Brent, US 10-year, DXY, Nifty daily
+- Testable: yes
+- Claim: Cited as causes of one day's fall
+- Clarity: medium
+
+**C. Forecasts to track**
+
+- Nifty support 25,500; resistance 25,750-26,000 (for that session, by context about 2 December 2026).
+
+**D. Comment:** The notes rejected this, but the three-factor filter can be tested. News reasons for a one-day fall are usually fitted afterwards, so test before trusting.
+
+### Video 35: Monthly Data on India’s International Trade in Services for the Month of October 2026 | RBI press releases (article) | 64082
+Useful: NO - Services trade data for October 2026 (exports +2.2%, imports +6.7%). The notes say 'deficit' of $21,057 million vs $23,445 million; India normally runs a services surplus, so this label is probably wrong.
+
+### Video 36: Are Value and Momentum Still Everywhere? | Alpha Architect (article) | https://alphaarchitect.com/value-momentum-everywhere/
+Useful: PARTLY
+
+**A. Key points**
+
+1. Studies how value and momentum performed after the original research was published (2013-2026).
+2. Factor returns decayed; value lagged and momentum did better.
+3. A 50% value and 50% momentum portfolio, rebalanced monthly, is discussed. Results are not in the notes.
+
+**B. Rules**
+
+**Rule 36.1: 50/50 value and momentum**
+
+- Type: investing
+- Market: Stocks / asset classes
+- Timeframe: Monthly rebalance
+- Entry: Hold 50% in a value portfolio and 50% in a momentum portfolio
+- Stop: not stated
+- Exit: Monthly rebalance
+- Conditions: Ranking rules and number of holdings: number not given
+- Data needed: Monthly prices, valuation ratios
+- Testable: yes
+- Claim: Returns decayed after publication; momentum beat value
+- Clarity: medium
+
+**C. Forecasts to track**
+
+- None
+
+**D. Comment:** The notes wrongly call it non-testable. In India it can be tested simply with Nifty 200 Momentum 30 and Nifty 500 Value 50 index data (my suggestion). Factor decay is the key warning.
+
+### Video 37: MCX gold plunges ₹4,420/10g, silver sheds nearly ₹8,800/kg as PCE data fuels December Fed rate hike bets | LiveMint markets (article) | https://www.livemint.com/market/commodities/mcx-gold-plunges-rs-4-500-10g-silver-sheds-nearly-rs-8-800-kg-as-pce-data-fuels-december-fed-rate-hike-fears-11795621934097.html
+Useful: YES
+
+**A. Key points**
+
+1. US PCE inflation of 3.8% raised expectations of a Fed hike; gold and silver fell.
+2. Dollar index recovered to 104.
+3. MCX gold fell Rs 4,420 per 10 g and silver nearly Rs 8,800 per kg.
+4. A fall in AI stocks and tight cash added selling pressure.
+
+**B. Rules**
+
+**Rule 37.1: Hot PCE + rising dollar = short metals**
+
+- Type: swing
+- Market: MCX gold and silver
+- Timeframe: PCE release day to several days
+- Entry: Short, or exit longs, when PCE is above the forecast and DXY rises after the release (corrected by me; notes used PCE above 2%)
+- Stop: Swing high before the PCE release
+- Exit: Exit when DXY turns down or the Fed signals a pause
+- Conditions: Compare PCE with consensus, not with 2%
+- Data needed: PCE actual and consensus, DXY, MCX prices
+- Testable: yes
+- Claim: Gold -Rs 4,420/10 g, silver about -Rs 8,800/kg on the day
+- Clarity: medium
+
+**C. Forecasts to track**
+
+- None
+
+**D. Comment:** The rule in the notes was faulty: with inflation near 3.8%, 'PCE above 2%' is always true, so it filters nothing. The surprise against forecast is what can be tested.
+
+### Video 38: PSU bank stocks tumble up to 5% after five-day rally, Nifty PSU Bank index crashes 3.2%; what's behind the sell-off? | LiveMint markets (article) | https://www.livemint.com/market/stock-market-news/psu-bank-stocks-tumble-up-to-5-after-five-day-rally-nifty-psu-bank-index-crashes-3-2-whats-behind-the-selloff-11795427367855.html
+Useful: NO - One-day fall of 3.25% in Nifty PSU Bank after a five-day rise, plus sector data (H1 FY27 operating profit +13.9%, gross NPA 1.69%, net NPA 0.33%). No rule.
+
+### Video 39: US Fed meeting: Bets are high for a 25-bps rate hike! What does it mean for the US stock market, bonds and US dollar? | LiveMint markets (article) | https://www.livemint.com/market/stock-market-news/us-fed-meeting-bets-are-high-for-a-25-bps-rate-hike-what-does-it-mean-for-the-us-stock-market-bonds-and-us-dollar-11796729401909.html
+Useful: NO - General preview of the December Fed meeting (PCE 3.8%, GDP 4.3% in Q3, 25 basis point hike expected); no rule.
+
+### Video 40: Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, | US Federal Reserve (article) | https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm
+Useful: NO - Fed payment-service pricing for 2027; unrelated to trading.
+
+### Video 41: Coforge expects strong performance in the quarters ahead; analysts see stock testing ₹2,700 levels | CNBC-TV18 market (article) | https://www.cnbctv18.com/market/coforge-share-price-ai-day-strong-performance-in-quarters-ahead-analysts-see-stock-testing-2700-levels-20051858.htm
+Useful: PARTLY
+
+**A. Key points**
+
+1. EBIT margin targets: 16% for FY27 and 17% for FY28; March-quarter exit margin 17%.
+2. AI use in fixed-price contracts adds about 1 percentage point to margins.
+3. Outcome-based contracts are 6-7% of business with higher margins.
+4. Aims to grow revenue in Q3 FY27 even if headcount falls.
+5. Morgan Stanley: Overweight, target Rs 2,300. Other analysts see Rs 2,700.
+
+**B. Rules**
+
+**Rule 41.1: Coforge margin expansion**
+
+- Type: investing
+- Market: Coforge (stock)
+- Timeframe: To FY28
+- Entry: Buy on dips; entry price: number not given
+- Stop: number not given
+- Exit: 2,300 (Morgan Stanley) or 2,700 (other analysts)
+- Conditions: Quarterly EBIT margin moving toward 16% (FY27) and 17% (FY28)
+- Data needed: Quarterly results, price
+- Testable: partly
+- Claim: AI adds about 100 basis points to margin
+- Clarity: low
+
+**Rule 41.2: Revenue up, headcount flat or down**
+
+- Type: investing
+- Market: Indian IT stocks
+- Timeframe: Quarterly
+- Entry: Prefer IT companies with rising revenue per employee (rewritten by me)
+- Stop: not stated
+- Exit: Review if revenue per employee falls
+- Conditions: Growth limit: number not given
+- Data needed: Quarterly revenue and headcount
+- Testable: yes
+- Claim: none
+- Clarity: medium
+
+**C. Forecasts to track**
+
+- Coforge EBIT margin 16% in FY27, 17% in FY28; 17% in the March 2027 quarter.
+- Coforge share price 2,300 / 2,700; date not given.
+
+**D. Comment:** Revenue per employee is the reusable idea. The price call cannot be used without the current price: the two targets differ by 17%, and 2,300 could be above or below market.
+
+### Video 42: Applicability of Surveillance Measure in respect of companies with high 'Encumbrance' as per Reg. 28(3) of SEBI (SAST) Regulation 2011 | NSE circulars (article) | https://nsearchives.nseindia.com/content/circulars/SURV77722.zip
+Useful: NO - The notes are empty; same surveillance topic as Video 32 (earlier circular). Fetch it again.
+
+### Video 43: HDFC Bank shares climbs 1.1% as Bank Nifty rebounds ahead of RBI policy | BusinessLine markets (article) | https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-shares-climbs-11-as-bank-nifty-rebounds-ahead-of-rbi-policy/article71759799.ece
+Useful: PARTLY
+
+**A. Key points**
+
+1. HDFC Bank at Rs 866.70, +1.10%, at 10:20 AM on a Monday; up 25.04% in one month.
+2. Bank Nifty gapped up near 63,574 and traded at 63,789.95 (+1.19%); 11 of 12 stocks rose.
+3. Resistance 64,000-64,200; support 63,000.
+4. RBI decision on 4 December and Fed on 9 December; 25 basis point hikes expected. Rupee near 93.
+
+**B. Rules**
+
+**Rule 43.1: Bank Nifty policy-week range**
+
+- Type: swing
+- Market: Bank Nifty
+- Timeframe: Around 4 and 9 December 2026
+- Entry: Long on a close above 64,200, or short on a close below 63,000 (rewritten by me; the source gave only levels)
+- Stop: number not given
+- Exit: number not given
+- Conditions: No trade between 63,000 and 64,200
+- Data needed: Bank Nifty daily OHLC
+- Testable: yes
+- Claim: none
+- Clarity: low
+
+**C. Forecasts to track**
+
+- Bank Nifty: support 63,000, resistance 64,000-64,200 (by context, from Monday 30 November 2026).
+
+**D. Comment:** These are levels, not a setup. The expected hike was 25 basis points but the actual move was 50 (Videos 24 and 53), so levels set before the event had limited value.
+
+### Video 44: Stocks to buy: Hindalco, Axis Bank, Nykaa - Kotak Neo suggests 3 shares for short term; check targets, stop losses | LiveMint markets (article) | https://www.livemint.com/market/stock-market-news/stocks-to-buy-hindalco-axis-bank-nykaa-kotak-neo-suggests-3-shares-for-short-term-check-targets-stop-losses-11796372096931.html
+Useful: YES
+
+**A. Key points**
+
+1. Nifty support 25,500; below it 25,400-25,350. Sensex support 83,200; below it 83,000-82,700.
+2. Holding support: Nifty 25,750-25,800 and Sensex 83,800-84,000.
+3. Hindalco: price 921.4, target 990, stop 890. Reward/risk about 2.2.
+4. Axis Bank: price 1,408.8, target 1,510, stop 1,360. Reward/risk about 2.1.
+5. Nykaa: price 360.4, target 385, stop 345. Reward/risk about 1.6.
+6. Time frame for the three stocks: 1-2 weeks.
+
+**B. Rules**
+
+**Rule 44.1: Hindalco accumulation buy**
+
+- Type: swing
+- Market: Hindalco (stock)
+- Timeframe: 1-2 weeks
+- Entry: About 921.4
+- Stop: 890, on a close below
+- Exit: 990
+- Conditions: Accumulation range; breakout level not stated
+- Data needed: Daily OHLC
+- Testable: yes
+- Claim: none
+- Clarity: high
+
+**Rule 44.2: Axis Bank continuation buy**
+
+- Type: swing
+- Market: Axis Bank (stock)
+- Timeframe: 1-2 weeks
+- Entry: About 1,408.8
+- Stop: 1,360
+- Exit: 1,510
+- Conditions: Bullish continuation pattern
+- Data needed: Daily OHLC
+- Testable: yes
+- Claim: none
+- Clarity: high
+
+**Rule 44.3: Nykaa consolidation buy**
+
+- Type: swing
+- Market: Nykaa (stock)
+- Timeframe: 1-2 weeks
+- Entry: About 360.4
+- Stop: 345
+- Exit: 385
+- Conditions: Above its short-term moving average (length: number not given)
+- Data needed: Daily OHLC
+- Testable: yes
+- Claim: none
+- Clarity: high
+
+**Rule 44.4: Nifty 25,500 hold or break**
+
+- Type: intraday
+- Market: Nifty, Sensex
+- Timeframe: Intraday to short term
+- Entry: Long on a bounce from 25,500 (Sensex 83,200); short on a break below
+- Stop: Long: just under 25,500; buffer: number not given
+- Exit: Long: 25,750-25,800 (Sensex 83,800-84,000). Short: 25,400-25,350 (Sensex 83,000-82,700)
+- Conditions: One session to a few days
+- Data needed: Index OHLC
+- Testable: partly
+- Claim: none
+- Clarity: medium
+
+**C. Forecasts to track**
+
+- Hindalco 990, Axis Bank 1,510, Nykaa 385 within 1-2 weeks (by context, from about 4 December 2026, so ending about 18 December 2026).
+- Nifty 25,750-25,800 if 25,500 holds.
+
+**D. Comment:** The three stock trades are complete and can be scored now or within days. The Nifty rule in the notes had entry and stop at the same level (25,500); a buffer is needed. All three stocks need a win rate above roughly 31-39% to break even before costs.
+
+### Video 45: Stock market outlook today,23 Nov:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues | LiveMint markets (article) | https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-23-nov-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11795394068928.html
+Useful: YES
+
+**A. Key points**
+
+1. Nifty broke 25,500 after 7-8 sessions of consolidation; that level is now support.
+2. Targets 26,000 and 26,350 in 1-2 weeks; the 52-week high is 26,328.
+3. Sensex range 83,000-84,500; support 83,000-83,500.
+4. CLAIM: PSU Bank index gained over 40% during the 2022-23 rate-hike cycle.
+5. Prefer large caps and banks; be selective in mid and small caps during rate hikes.
+
+**B. Rules**
+
+**Rule 45.1: Breakout retest at 25,500**
+
+- Type: swing
+- Market: Nifty
+- Timeframe: 1-2 weeks
+- Entry: Buy a dip to about 25,500 after the breakout
+- Stop: Below 25,000
+- Exit: 26,000, then 26,350
+- Conditions: Breakout followed 7-8 sessions of consolidation
+- Data needed: Nifty daily OHLC
+- Testable: yes
+- Claim: none
+- Clarity: high
+
+**Rule 45.2: Sensex support-zone buy**
+
+- Type: swing
+- Market: Sensex
+- Timeframe: Days
+- Entry: Buy in 83,000-83,500
+- Stop: Decisive close below 83,000
+- Exit: 84,200-84,500
+- Conditions: Zone must hold on closing basis
+- Data needed: Sensex daily OHLC
+- Testable: yes
+- Claim: none
+- Clarity: medium
+
+**Rule 45.3: PSU banks in a hiking cycle**
+
+- Type: positional
+- Market: Nifty PSU Bank index
+- Timeframe: Full hiking cycle
+- Entry: Buy after an RBI rate-hike announcement
+- Stop: number not given
+- Exit: number not given
+- Conditions: Compare with Nifty and Bank Nifty, not only absolute return
+- Data needed: RBI dates, PSU Bank index
+- Testable: yes
+- Claim: Over 40% gain in the 2022-23 cycle
+- Clarity: medium
+
+**C. Forecasts to track**
+
+- Nifty 26,000 and 26,350 within 1-2 weeks of 23 November 2026 (by about 7 December). Video 30 shows Nifty near 26,100 in early December, so the first target appears to have been reached.
+- Sensex 83,000-84,500.
+
+**D. Comment:** The Nifty trade risks 500 points to make 500-850, so reward/risk is only 1.0 to 1.7. The PSU bank claim rests on one cycle, when those banks were also recovering from bad loans (my view).
+
+### Video 46: Gold, silver extend recovery from 15-month lows: Why the Fed’s next rate decision is crucial | LiveMint markets (article) | https://www.livemint.com/market/commodities/gold-silver-extend-recovery-from-15-month-lows-why-the-fed-s-next-rate-decision-is-crucial-11796477488744.html
+Useful: PARTLY
+
+**A. Key points**
+
+1. Gold and silver recovered from 15-month lows on safe-haven demand and weak US jobs data.
+2. 4 December: spot gold $3,793.40 (+1.6%), silver $46.24. That is a ratio of about 82.
+3. India: gold about Rs 1,30,250 per 10 g; silver about Rs 1,61,850 per kg.
+4. US payrolls -6,000 in November against +92,000 expected; earlier months cut by 78,000; unemployment 4%.
+5. $3,700 is called important gold support; buy dips above it.
+6. Events: Fed 8-9 December; US CPI 10 December.
+
+**B. Rules**
+
+**Rule 46.1: Gold dip above $3,700**
+
+- Type: swing
+- Market: Spot gold (XAUUSD)
+- Timeframe: Not stated
+- Entry: Buy dips while price stays above $3,700
+- Stop: Below $3,700; exact level: number not given
+- Exit: number not given
+- Conditions: Event risk: Fed and CPI
+- Data needed: XAUUSD OHLC
+- Testable: partly
+- Claim: none
+- Clarity: medium
+
+**Rule 46.2: Weak payrolls = long gold**
+
+- Type: macro
+- Market: Gold
+- Timeframe: Release day to a few days
+- Entry: Buy gold when payrolls miss badly (example -6,000 vs +92,000) (rewritten by me)
+- Stop: number not given
+- Exit: number not given
+- Conditions: Miss size threshold: number not given
+- Data needed: Payroll actual and consensus, gold price
+- Testable: yes
+- Claim: Gold rose about 1.6% that day
+- Clarity: medium
+
+**C. Forecasts to track**
+
+- Gold holds above $3,700; time frame not given.
+
+**D. Comment:** The dip rule has no target, and at $3,793 the support was about $93 away. The payroll-surprise rule is easier to test because dates and forecasts are public.
+
+### Video 47: Foreign Exchange Turnover Data: November 23, 2026 – November 27, 2026 | RBI press releases (article) | 64168
+Useful: NO - RBI daily forex turnover data for 23-27 November 2026; no figures or rule in the notes.
+
+### Video 48: Selecting TAA Strategies Based on Recent Performance, Part 2: Recent Sharpe Ratio | Allocate Smartly (article) | https://allocatesmartly.com/selecting-taa-strategies-based-on-recent-performance-part-2-recent-sharpe-ratio/
+Useful: PARTLY
+
+**A. Key points**
+
+1. Tracks over 100 tactical allocation strategies and picks the top few by Sharpe ratio over recent months.
+2. Sharpe = (return - risk-free rate) / volatility.
+3. Lookbacks shorter than 12 months worked less well.
+4. Removing the risk-free rate favours more conservative strategies.
+
+**B. Rules**
+
+**Rule 48.1: Select strategies by 12-month+ Sharpe**
+
+- Type: investing
+- Market: Tactical asset allocation strategies
+- Timeframe: 12 months or longer lookback
+- Entry: Hold the top Y strategies ranked by Sharpe ratio over the last X months, X at least 12
+- Stop: not stated
+- Exit: Re-rank; frequency: number not given
+- Conditions: Y (number held): number not given
+- Data needed: Monthly strategy returns, risk-free rate
+- Testable: yes
+- Claim: Lookbacks under 12 months were less effective
+- Clarity: medium
+
+**C. Forecasts to track**
+
+- None
+
+**D. Comment:** Useful for choosing between your own strategies or mutual funds. Testing many X and Y values invites overfitting, so keep a separate test period.
+
+### Video 49: Zepto Targets ₹11,000 Crore IPO Launch in July, May File Updated DRHP Soon | Zerodha Z-Connect (article) | https://zerodha.com/z-connect/news/zepto-targets-%e2%82%b911000-crore-ipo-launch-in-july-may-file-updated-drhp-soon
+Useful: NO - IPO news: Zepto planning a Rs 11,000 crore issue in July, fresh shares plus offer for sale. No valuation or rule; timing is likely out of date.
+
+### Video 50: Lower commodity prices could boost India Inc earnings by 12-13% in FY28: BofA Global | CNBC-TV18 market (article) | https://www.cnbctv18.com/videos/market/india-corporate-earnings-growth-12-13-percent-fy28-lower-commodity-prices-bofa-20045385.htm
+Useful: NO - Headline page repeating the BofA forecast in Video 27 (FY28 earnings +12-13% on lower commodity prices); no rule.
+
+### Video 51: Gold price prediction 2027: 10% downside or 20% rally for MCX gold rate as US Fed signals 50 bps rate hike in 2027? | LiveMint markets (article) | https://www.livemint.com/market/stock-market-news/gold-price-prediction-2027-10-downside-or-20-rally-for-mcx-gold-rate-as-us-fed-signals-50-bps-rate-hikes-in-2027-11796891039000.html
+Useful: YES
+
+**A. Key points**
+
+1. WGC base case: gold +/-5%. Bull: +10-20%, more in severe stress. Bear: -10-15%, cushioned by central bank buying above 700 tonnes a year.
+2. Augmont gold range: buy near $3,700 (MCX about 1,28,500), exit near $3,850 (MCX about 1,31,000).
+3. Augmont silver range: buy near $44.5 (MCX about 1,57,000), exit near $47 (MCX about 1,65,000).
+
+**B. Rules**
+
+**Rule 51.1: Gold range trade**
+
+- Type: swing
+- Market: XAUUSD / MCX gold
+- Timeframe: Not stated
+- Entry: Buy near $3,700 (MCX about 1,28,500)
+- Stop: Close below support; exact level: number not given
+- Exit: $3,850 (MCX about 1,31,000)
+- Conditions: Only while the market is range-bound
+- Data needed: Gold OHLC
+- Testable: partly
+- Claim: none
+- Clarity: medium
+
+**Rule 51.2: Silver range trade**
+
+- Type: swing
+- Market: XAGUSD / MCX silver
+- Timeframe: Not stated
+- Entry: Buy near $44.5 (MCX about 1,57,000)
+- Stop: Break of support; exact level: number not given
+- Exit: $47 (MCX about 1,65,000)
+- Conditions: Only while the market is range-bound
+- Data needed: Silver OHLC
+- Testable: partly
+- Claim: none
+- Clarity: medium
+
+**Rule 51.3: Gold as slowdown hedge**
+
+- Type: macro
+- Market: Gold
+- Timeframe: Months; 2027
+- Entry: Add gold when equities correct sharply, or rate cuts begin, or the dollar keeps weakening
+- Stop: 10-15% below entry
+- Exit: When the recovery is complete or Fed hikes restart
+- Conditions: Signal sizes: number not given
+- Data needed: Equity index, DXY, yields, gold
+- Testable: partly
+- Claim: +10-20% upside vs 10-15% downside
+- Clarity: medium
+
+**C. Forecasts to track**
+
+- Gold in 2027: +/-5% base, +10-20% bull, -10-15% bear (WGC).
+- Gold range $3,700-3,850; silver range $44.5-47; no dates.
+
+**D. Comment:** The gold range does not match: $3,700 to $3,850 is about 4.1%, but MCX 1,28,500 to 1,31,000 is only about 1.9%. Verify the MCX levels. Downside is not 'capped' at 10-15%; that is a scenario, not a limit.
+
+### Video 52: Cooling oil prices help Nifty defy global market rout; closes above 25,900 | Zerodha Aftermarket Report (article) | https://aftermarketreport.zerodha.com/p/cooling-oil-prices-help-nifty-defy
+Useful: YES
+
+**A. Key points**
+
+1. Nifty opened 129 points lower after a US fall of about 3%, touched 25,590 and closed at 25,921.80 (+0.8%). Brent fell below $85.
+2. The notes say 'nearly 400 points' recovered; from 25,590 to the close is about 332 points.
+3. Fear and Greed Index fell from 66 to 58. Nifty 500 was above its 125-day average.
+4. Breadth was weak: 954 advances, 1,441 declines. Turnover Rs 1.10 lakh crore, 10% below the 20-session median; delivery value 16% below normal.
+5. 11 of 15 sector indices were above their 20, 50, 100 and 200-day averages; healthcare, IT and PSU banks led.
+6. Put open interest +37.0%, call open interest -9.8%, PCR from 0.77 to 1.18, at-the-money IV from 13.3% to 12.9%.
+7. Swiggy rose about 13% after deciding to leave Instamart in 10 unviable cities.
+
+**B. Rules**
+
+**Rule 52.1: Sector breadth filter**
+
+- Type: swing
+- Market: Indian sector leaders
+- Timeframe: Daily
+- Entry: Buy breakouts in leading sectors when 11 or more of 15 sector indices are above their 20, 50, 100 and 200-day averages
+- Stop: Low of the breakout candle, or close below the 20-day average
+- Exit: Sector index closes below its 20-day average
+- Conditions: Breakout definition: number not given
+- Data needed: Sector index closes, stock OHLC
+- Testable: yes
+- Claim: none
+- Clarity: high
+
+**Rule 52.2: Gap-down recovery with falling crude**
+
+- Type: intraday
+- Market: Nifty
+- Timeframe: 15-minute; 10:00-10:45 AM entry
+- Entry: Nifty gaps down over 100 points; crude is down over 4%; buy the break of a 15-minute high after a low forms between 10:00 and 10:45 AM
+- Stop: Low of the day
+- Exit: 3:00-3:15 PM, or the day's high zone
+- Conditions: Brent below $85 in the example; drop this fixed level when testing
+- Data needed: Nifty 15-minute data, Brent intraday
+- Testable: yes
+- Claim: About 332 points recovered from the low to the close
+- Clarity: high
+
+**Rule 52.3: PCR jump with falling IV**
+
+- Type: options
+- Market: Nifty weekly options
+- Timeframe: Intraday to expiry
+- Entry: Bullish position or spread when put OI rises over 30%, call OI falls over 5%, PCR crosses 1.10 and IV falls
+- Stop: Break of the intraday swing low
+- Exit: Expiry or target strike
+- Conditions: Index must already be recovering
+- Data needed: Intraday option chain history
+- Testable: partly
+- Claim: One session: PCR 0.77 to 1.18
+- Clarity: medium
+
+**Rule 52.4: Loss-maker exits bad markets**
+
+- Type: investing
+- Market: Cash-burning platform stocks
+- Timeframe: 2-3 quarters
+- Entry: Buy a high-volume recovery candle after the company announces exit from unviable operations
+- Stop: Recent 52-week low
+- Exit: Exit if EBITDA margin is still negative after 2-3 quarters, or at fair value
+- Conditions: Volume threshold: number not given
+- Data needed: Announcements, OHLCV, quarterly EBITDA
+- Testable: partly
+- Claim: Swiggy rose about 13%
+- Clarity: low
+
+**C. Forecasts to track**
+
+- None
+
+**D. Comment:** The rules appear to be built by the note-writer from a single session, with entry times fitted to that day. Treat them as ideas until tested. Weak breadth that day also contradicts the 'broad strength' reading.
+
+### Video 53: How RBI MPC 50 bps rate hike impacted Bank Nifty: 600 points jump | Axis Bank, Kotak Mahindra Bank among top gainers | LiveMint markets (article) | https://www.livemint.com/market/stock-market-news/how-rbi-mpc-50-bps-rate-hike-impacted-bank-nifty-600-points-jump-axis-bank-kotak-mahindra-bank-among-top-gainers-11796361743129.html
+Useful: YES
+
+**A. Key points**
+
+1. RBI's 50 basis point hike lifted Bank Nifty by about 600 points.
+2. Logic: floating-rate loans reprice faster than deposits, helping margins in the near term.
+3. General-purpose bonds give banks another source of funds when credit grows faster than deposits.
+
+**B. Rules**
+
+**Rule 53.1: Buy banks after an RBI hike**
+
+- Type: swing
+- Market: Bank Nifty / large banks
+- Timeframe: Announcement day to a few days
+- Entry: Buy immediately after an RBI repo-rate hike
+- Stop: number not given
+- Exit: When near-term momentum fades; number not given
+- Conditions: Separate expected and surprise hikes; prefer high floating-rate loan share
+- Data needed: RBI decisions and forecasts, Bank Nifty intraday
+- Testable: yes
+- Claim: Bank Nifty rose about 600 points
+- Clarity: medium
+
+**C. Forecasts to track**
+
+- None
+
+**D. Comment:** Compare with Video 24: the same hike hurt a small bank. Part of the jump may be due to the bond permission, not the hike. Testable on past RBI hikes, but the sample is small.
+
+### Video 54: What review habit made the biggest difference to how you manage your trades on Kite? | TradingQnA (article) | https://tradingqna.com/t/what-review-habit-made-the-biggest-difference-to-how-you-manage-your-trades-on-kite/199828
+Useful: PARTLY
+
+**A. Key points**
+
+1. Record the reason, setup and market type (trend, range, event day) for every trade.
+2. Measure results in R (multiples of planned risk), not rupees.
+3. Write stop and target before entry; fix position size first.
+4. Count early exits each week; review the profit and loss report weekly.
+5. Check charges and taxes per trade; review long-term holdings every quarter.
+6. Remove the single biggest winner to see what the other trades earned.
+
+**B. Rules**
+
+**Rule 54.1: R-multiple review by setup tag**
+
+- Type: other
+- Market: Own trades
+- Timeframe: Weekly
+- Entry: Record planned risk, result in R, setup and market type for each trade
+- Stop: not stated
+- Exit: Stop or cut size on setups with negative average R (my condition)
+- Conditions: Minimum sample: number not given; I suggest 30 trades per setup
+- Data needed: Own tradebook with charges
+- Testable: yes
+- Claim: none
+- Clarity: high
+
+**Rule 54.2: Results without the biggest winner**
+
+- Type: other
+- Market: Own trades
+- Timeframe: Monthly
+- Entry: Recalculate profit after removing the largest winning trade
+- Stop: not stated
+- Exit: not stated
+- Conditions: If the result turns negative, the edge depends on one trade
+- Data needed: Own tradebook
+- Testable: yes
+- Claim: none
+- Clarity: high
+
+**C. Forecasts to track**
+
+- None
+
+**D. Comment:** Mostly common advice, so only the two measurable habits are kept as rules. They are useful for checking every other strategy in this packet.
+
+### Video 55: Masterclass with Linda Raschke - The Truth About Trading, Technical Analysis & Long-term Success! | Crowded Market Report | czdJYn9mCEg
+Useful: NO - Interview on volatility, ego and decision points; no level, setup or number.
+
+### Video 56: Silver & Gold Price UPDATE - December 10th 2026 | Good Morning Stackers! | gBAkkDfdp6Y
+Useful: PARTLY
+
+**A. Key points**
+
+1. This item is a transcript, not notes. Date: 10 December 2026.
+2. Silver: RSI has reset by more than half and stochastic RSI is oversold; one more fall is still possible.
+3. Bullish trigger: break $53.75. Other upside levels heard: $55.40 with good volume, and $57.60.
+4. Alternative: a drop to about $37 making a lower low in price with a higher low in daily RSI (bullish divergence).
+5. Risk sign: a lower high in price with a higher high in RSI (hidden bearish divergence).
+6. Gold: major support/resistance zone 3,880-3,950. Wait for a break, a retest as support and a weekly higher low.
+7. A false move followed the Fed news (6:00 AM speaker's time, 2:00 PM US time).
+8. Price bounced from the 0.5 Fibonacci level.
+
+**B. Rules**
+
+**Rule 56.1: Silver bullish divergence near 37**
+
+- Type: swing
+- Market: Silver (XAGUSD)
+- Timeframe: Daily
+- Entry: Buy when price makes a lower low (about $37) and RSI makes a higher low
+- Stop: number not given
+- Exit: $53.75 is the next major level (target use is my reading)
+- Conditions: RSI length: number not given; wait for the RSI low to be confirmed
+- Data needed: Silver daily OHLC, RSI
+- Testable: yes
+- Claim: none
+- Clarity: medium
+
+**Rule 56.2: Silver breakout with volume**
+
+- Type: swing
+- Market: Silver (XAGUSD)
+- Timeframe: Daily
+- Entry: Buy a break of $53.75, or $55.40 with good volume
+- Stop: number not given
+- Exit: $57.60 (as heard; role unclear)
+- Conditions: Volume threshold: number not given
+- Data needed: Silver daily OHLCV
+- Testable: partly
+- Claim: none
+- Clarity: low
+
+**Rule 56.3: Gold break and retest**
+
+- Type: swing
+- Market: Gold (XAUUSD)
+- Timeframe: Daily/weekly
+- Entry: After a break above 3,950, buy the retest of 3,880-3,950 as support with a higher low
+- Stop: number not given (logical level: below 3,880)
+- Exit: number not given
+- Conditions: Weekly higher low preferred
+- Data needed: XAUUSD daily and weekly OHLC
+- Testable: yes
+- Claim: none
+- Clarity: high
+
+**Rule 56.4: Skip the first Fed move**
+
+- Type: intraday
+- Market: Gold, silver
+- Timeframe: Fed release session
+- Entry: Do not follow the first move after the Fed decision; wait for the false break to show (rewritten by me)
+- Stop: not stated
+- Exit: not stated
+- Conditions: Waiting time: number not given
+- Data needed: Intraday gold and silver, Fed dates
+- Testable: yes
+- Claim: A false move was seen after this Fed decision
+- Clarity: medium
+
+**C. Forecasts to track**
+
+- Silver may fall to about $37 before a lasting low; date not given.
+- Gold must reclaim 3,880-3,950.
+
+**D. Comment:** Gold break-and-retest is clear and reusable. Both directions are covered for silver, so the view cannot fail. The silver levels are far above the roughly $45 price in Video 16, and captions may have errors.
+
+### Video 57: Session 12: Valuation | Aswath Damodaran | iqyAHpXZ0Ws
+Useful: NO - Valuation lecture. The two 'points' (gold/silver ratio above 90, copper +15% in 3 months) do not fit the topic and repeat word for word in Video 60, so they are probably an error by the note-writing AI. Not used.
+
+### Video 58: 20 Years of Backtesting the RSI Trading Strategy (Surprising Results) | Chantelle - Lach Quant | jTbj-InTvRw
+Useful: YES
+
+**A. Key points**
+
+1. RSI(14) on daily closes.
+2. Long: RSI closes at 30 or lower, enter next day's open; exit at the next open after RSI returns to 50.
+3. Short: RSI closes at 70 or higher, enter next open; exit at the next open after RSI returns to 50.
+4. Tested on 28 currency pairs, 2005-2025. The results are missing from the notes.
+
+**B. Rules**
+
+**Rule 58.1: RSI 30/50 long**
+
+- Type: swing
+- Market: 28 forex pairs; testable on Nifty and gold
+- Timeframe: Daily
+- Entry: RSI(14) close at or below 30: buy next open
+- Stop: none given
+- Exit: RSI closes at or above 50: exit next open
+- Conditions: none
+- Data needed: Daily OHLC, RSI(14)
+- Testable: yes
+- Claim: 'Surprising results'; figures not in notes
+- Clarity: high
+
+**Rule 58.2: RSI 70/50 short**
+
+- Type: swing
+- Market: 28 forex pairs
+- Timeframe: Daily
+- Entry: RSI(14) close at or above 70: short next open
+- Stop: none given
+- Exit: RSI closes at or below 50: cover next open
+- Conditions: Test separately from the long side
+- Data needed: Daily OHLC, RSI(14)
+- Testable: yes
+- Claim: 'Surprising results'; figures not in notes
+- Clarity: high
+
+**C. Forecasts to track**
+
+- None
+
+**D. Comment:** Fully exact, but the most important part, the result, is missing. Shorting RSI 70 is risky in trending markets such as indices and gold. Test long and short separately, with a stop and swap costs.
+
+### Video 59: Bogleheads University 501 2023 - The Case for Factor Investing with Paul Merriman | Bogleheads | oGFRB0T8j_o
+Useful: NO - Case for factor investing and small-cap value, but the notes keep no weights, returns or rules.
+
+### Video 60: Meb Faber's Simple Investing Rules to beat the markets | Lumida Wealth | r4PsBprHM4o
+Useful: NO - The only 'point' (gold/silver ratio above 90, copper +15% in 3 months) is identical to the one in Video 57 and does not match this title, so the notes look wrong. Re-process the video.
+
+### Video 61: Five risk factors I use to build my portfolio | TD | yHV4JfKV3_0
+Useful: NO - The notes contain no factor names, weights or numbers.
+
+### Video 62: Private Client Q&A with Mark Minervini at Minervini Private Access using Minervini Markets 360. | Mark Minervini | yz0tcIMDYC0
+Useful: YES
+
+**A. Key points**
+
+1. Buy stocks that break out first, or trade near 52-week or all-time highs, on big volume.
+2. He was lightly invested, with small test positions in MSGS and CWEN.
+3. Use tight stops on new small and mid-cap names; the notes say 14-15% or an obvious failure point.
+4. Move the stop to break-even and consider tightening it for new names.
+5. Avoid 'back and fill' conditions in volatile periods. Review trades to find common mistakes.
+
+**B. Rules**
+
+**Rule 62.1: First breakout near highs with volume**
+
+- Type: swing
+- Market: Stocks (US; testable in India)
+- Timeframe: Daily
+- Entry: Buy a breakout at or near the 52-week or all-time high on large volume
+- Stop: See next rule
+- Exit: number not given
+- Conditions: Suggested test: within 5% of the 52-week high and volume at least 1.5 times the 50-day average (my thresholds)
+- Data needed: Daily OHLCV
+- Testable: yes
+- Claim: none
+- Clarity: medium
+
+**Rule 62.2: Stop for new small/mid-cap positions**
+
+- Type: swing
+- Market: Small and mid-cap stocks
+- Timeframe: Daily
+- Entry: Not an entry rule
+- Stop: 14-15% below entry, or the clear failure point if nearer
+- Exit: Move stop to break-even; trigger: number not given
+- Conditions: The 14-15% figure is doubtful
+- Data needed: Daily OHLC
+- Testable: partly
+- Claim: none
+- Clarity: low
+
+**Rule 62.3: Test size first**
+
+- Type: swing
+- Market: Stocks
+- Timeframe: Days to weeks
+- Entry: Start with small positions in uncertain markets; add when they work (rewritten by me)
+- Stop: not stated
+- Exit: not stated
+- Conditions: Size: number not given
+- Data needed: Own trade records
+- Testable: partly
+- Claim: none
+- Clarity: low
+
+**C. Forecasts to track**
+
+- None
+
+**D. Comment:** 'Tight stop' and '14-15%' contradict each other; a stop that wide is not tight, so check it in the video. Breakout near highs with volume is simple to screen on NSE stocks.
+
+## Cross-item checks
+
+- **Rate hike and banks:** Video 53 says buy banks after a hike; Video 24 shows a small bank falling 11%. Together they suggest separating banks by CASA ratio.
+- **Gold levels agree:** $3,700 is support in Videos 46 and 51. Resistance is $3,850 in Video 51 and 3,880-3,950 in Video 56.
+- **Nifty levels agree:** 25,500 is support in Videos 34, 44 and 45.
+- **Silver demand figures agree:** Videos 11 and 13 both give a 35 million oz deficit and industrial demand of 640 million oz. They probably share one source, so this is not independent confirmation.
+
+## Top 10 most promising rules
+
+1. **Rule 30.1 Monthly auto sales miss** - fixed calendar date, measurable surprise, and a stop and exit window.
+2. **Rule 4.1 Double Seven mean reversion** - fully exact; test on Nifty ETFs with long history and Indian costs.
+3. **Rule 58.1 RSI 30/50 long** - exact oversold rule; the long side is easy to test on indices and gold.
+4. **Rule 52.1 Sector breadth filter** - clear breadth number, with entry, stop and exit all defined.
+5. **Rule 62.1 First breakout near highs with volume** - simple volume-and-high screen for NSE stocks.
+6. **Rule 56.3 Gold break and retest** - clear gold level with a break, retest and higher-low sequence.
+7. **Rule 16.1 Exit leverage on margin hikes** - risk rule based on public margin circulars; aims to avoid forced-selling crashes.
+8. **Rule 13.1 Gold-silver ratio reversal** - long price history exists; needs an exact turn signal.
+9. **Rule 24.2 Low-CASA banks lag after a rate hike** - explains why banks split after a hike; testable using CASA data.
+10. **Rule 37.1 Hot PCE + rising dollar = short metals** - event-based once corrected to use the surprise against forecast.
+
+## CSV
+
+```csv
+packet,video_id,title,rule,type,market,timeframe,entry,stop,exit,conditions,data_needed,testable,claim,clarity
+Packet_2026-12-12_03,1FXuMs6YRCY,International Diversification,Discount valuation-driven outperformance,investing,US vs international equity,Multi-year,Keep international exposure when US outperformance came mainly from rising valuations,not stated,not stated,"Split return into earnings growth, dividends and valuation change; weights: number not given","Index returns, P/E or CAPE by country",partly,US long-run lead is largely valuation expansion,low
+Packet_2026-12-12_03,2BOd85w1j5o,Stock Screening System: Minervini's 3-List Watch List Method,Number of setups as a market gauge,swing,Stocks,Daily/weekly,Increase exposure when the number of valid setups is rising (rewritten by me),not stated,Reduce when the number of setups falls,Setup definition and count threshold: number not given,"Daily scan counts, index price and volume",partly,none,low
+Packet_2026-12-12_03,4TTb0f9fk1U,I Tested Larry Connors' Famous Trading Strategy (Does It Still Work?),Double Seven mean reversion,swing,"SPY, QQQ, gold; testable on Nifty ETFs",Daily,Close above 200 SMA and close is the lowest close of 7 days: buy at the close or next open,none in the basic version,Sell when the close is the highest close of 7 days,Same-close entry needs a near-close order,"Daily close, 200 SMA",yes,Tested over 5 years; results not in notes,high
+Packet_2026-12-12_03,4TTb0f9fk1U,I Tested Larry Connors' Famous Trading Strategy (Does It Still Work?),3 ATR volatility sizing,other,Any instrument,Daily,"Quantity = $2,000 / (3 x 20-day ATR)","3 x ATR(20) below entry, fixed at entry",As per the main system,"2% risk on $100,000 capital","Daily OHLC, ATR(20)",yes,none,high
+Packet_2026-12-12_03,9Bz0p9unPUM,SEVEN (7-11) Stock Analysis | 100% Stock Dividend  Effect,PIECE quality screen,investing,Stocks,5 and 10 years,EPS positive and rising; operating cash flow positive and rising; ROE 15%+ and above industry; low D/E,not stated,not stated,D/E limit: number not given,"10 years of financial statements, industry ROE",yes,none,medium
+Packet_2026-12-12_03,9Bz0p9unPUM,SEVEN (7-11) Stock Analysis | 100% Stock Dividend  Effect,10% growth moat test,investing,Stocks,"1, 5 and 10 years","Revenue, EPS and operating cash flow each grow 10%+ a year in all three periods",not stated,not stated,"For ROE and ROIC, test a level of 10-15%+, not growth (corrected by me)",10 years of financial statements,yes,none,medium
+Packet_2026-12-12_03,9Bz0p9unPUM,SEVEN (7-11) Stock Analysis | 100% Stock Dividend  Effect,30% margin of safety,investing,Stocks,Multi-year,Buy when price is 30% or more below estimated value,not stated,not stated,Valuation method: number not given,"Intrinsic value model, price",partly,none,medium
+Packet_2026-12-12_03,CG7thxKSoN0,"Trend Following, Market Volatility, and Portfolio Strategy: Meb Faber’s Guide for Financial Advisors",10-month average trend filter,positional,Equity index / asset classes,Monthly,Hold when the monthly close is above the 10-month average (rewritten by me; the notes name only the level),not stated,Move to cash or bonds when the monthly close is below it,Check once a month,Monthly closes,yes,none,low
+Packet_2026-12-12_03,N3eaS2c4h7Q,Why 2027 Interest Rates Could Move Gold and Silver,Gold regime by yield and dollar,macro,Gold / MCX gold,Weekly to 12 months,"Long gold when the US 10-year yield falls, growth slows and the dollar weakens",10-year yield above 5.0% together with a rising dollar index,"+10% to +20%, or when the yield trend turns up",Exact yield fall and dollar fall: number not given,"US 10-year yield, DXY, gold price, growth data",partly,"WGC: +10-20% bull, -10-15% bear, +/-5% base",medium
+Packet_2026-12-12_03,N3eaS2c4h7Q,Why 2027 Interest Rates Could Move Gold and Silver,Silver deficit needs demand growth,macro,Silver,Yearly data,Long only if there is a deficit and total or industrial demand is growing (above 0% year on year),Break of daily support (level: number not given),Exit if total demand is falling 3% or more,"2026 fails this filter: demand -5%, industrial -3%","Silver Institute annual data, silver price",partly,Deficit alone does not ensure higher prices,medium
+Packet_2026-12-12_03,RBfTdrUaHHU,"Silver Deficit, Inventories & The Fed: Are The Pieces In Place For $200?",Gold-silver ratio reversal,positional,Silver vs gold,Weekly; multi-month,Long silver (or long silver/short gold) once the ratio turns down from 85 or higher,number not given,Ratio near 45 or lower,Turn signal: number not given; suggested test: weekly close below the 10-week average,Gold and silver prices,yes,Silver outperforms as the ratio falls,medium
+Packet_2026-12-12_03,RBfTdrUaHHU,"Silver Deficit, Inventories & The Fed: Are The Pieces In Place For $200?",Buy metals at the end of rate hikes,macro,"Gold, silver",Months,Long when the Fed hiking cycle peaks and the market starts to expect cuts,number not given,Exit when tightening pressure returns,Peak is clear only afterwards; use futures-implied rates,"Fed funds futures, metal prices",partly,Hawkish Fed news pressures metals,medium
+Packet_2026-12-12_03,RBfTdrUaHHU,"Silver Deficit, Inventories & The Fed: Are The Pieces In Place For $200?",COMEX registered stock direction (corrected),macro,COMEX silver,Daily/weekly,Falling registered stock = tighter supply; rising stock = easier supply (the notes had this reversed),not stated,not stated,Confirm with premiums and lease rates; threshold: number not given,COMEX daily stock report,partly,none,medium
+Packet_2026-12-12_03,Z8ykDHMnBV4,THEY BROKE SILVER: Why Today's Price Is 100% Fake (EXPOSED).,Exit leverage on margin hikes,futures,Silver futures,Days,Not an entry rule,number not given,Exit leveraged longs when the exchange raises margins and price has broken sharply from a peak,Size of margin rise and price drop: number not given,"CME/MCX margin circulars, daily price",yes,30% one-session fall; margin hikes forced selling,medium
+Packet_2026-12-12_03,Z8ykDHMnBV4,THEY BROKE SILVER: Why Today's Price Is 100% Fake (EXPOSED).,Avoid bulls when users substitute,macro,Silver and other industrial metals,Quarterly,Avoid a bullish position when reports show 15-20% less metal used per unit,not stated,not stated,High input price together with substitution,"Industry reports, solar silver loading",partly,Solar makers planned up to 19% less silver,low
+Packet_2026-12-12_03,a_T72UwDne8,Stock Picking vs Indexing? Meb Faber on How to Maximize Returns and Reduce Risk,Talmud equal-thirds portfolio,investing,"Real estate, equity, cash/bonds",Long term,"One third real estate, one third stocks, one third reserves",not stated,Rebalancing: number not given,"Indian version needs REIT or property index, Nifty, and liquid/gilt fund (my mapping)",Monthly index returns,yes,"Idea is about 2,000 years old",medium
+Packet_2026-12-12_03,https://www.livemint.com/market/stock-market-news/city-union-bank-shares-crash-6-despite-bank-niftys-big-fly-after-rbi-repo-rate-hike-what-went-wrong-for-the-psu-bank-11796375008503.html,City Union Bank shares crash 6% despite Bank Nifty's big fly after RBI repo rate hike; what went wrong for the PSU bank?,Avoid small banks with high gold loans when gold falls,positional,Regional bank stocks,Weeks,Avoid or short lenders with gold loans of 15%+ of the book while gold is falling,number not given,Exit when credit growth or gold lending recovers,Gold fall size: number not given,"Bank loan mix, gold price, stock prices",partly,City Union Bank fell about 11% in 2 days,medium
+Packet_2026-12-12_03,https://www.livemint.com/market/stock-market-news/city-union-bank-shares-crash-6-despite-bank-niftys-big-fly-after-rbi-repo-rate-hike-what-went-wrong-for-the-psu-bank-11796375008503.html,City Union Bank shares crash 6% despite Bank Nifty's big fly after RBI repo rate hike; what went wrong for the PSU bank?,Low-CASA banks lag after a rate hike,positional,Bank stocks,Days to weeks after an RBI hike,Avoid or short low-CASA banks after a surprise hike (rewritten by me),number not given,number not given,CASA cut-off: number not given,"CASA ratio by bank, RBI dates, prices",yes,none,medium
+Packet_2026-12-12_03,https://premium.capitalmind.in/2025/05/bajaj-finance-analysis/,Bajaj Finance 3.0 : The Next Phase of Growth,NBFC liquidity buffer check,investing,NBFC stocks,Quarterly,Prefer NBFCs whose up-to-1-month cumulative gap ratio stays within their own usual range (Bajaj Finance: 60-110%),not stated,Review the holding if the buffer drops sharply; level: number not given,1-year bucket range 30-90%; not an industry standard,Company liquidity disclosures,partly,none,medium
+Packet_2026-12-12_03,https://premium.capitalmind.in/2025/05/bajaj-finance-analysis/,Bajaj Finance 3.0 : The Next Phase of Growth,Rising products per customer,investing,NBFC / consumer lenders,Yearly,Prefer lenders with rising products per customer (Bajaj Finance: 6.10) (rewritten by me),not stated,not stated,Check that bad loans are not rising too,Investor presentations,partly,none,low
+Packet_2026-12-12_03,https://www.cnbctv18.com/economy/india-gdp-growth-fy27-fy28-rbi-rate-hikes-bofa-rahul-bajoria-alpha-article-20045218.htm,India's economy to grow 7.5% in FY27 and FY28; RBI need not rush rate hikes: BofA Global,Industrials over financials,macro,Nifty sector indices,6-12 months,Overweight industrials and underweight financials when commodity prices fall and credit growth starts slowing,number not given,Exit when margin gains are fully reflected or rates peak; number not given,Industrial investment must stay strong,"Commodity index, bank credit growth, sector index prices",partly,BofA expects industrials to outperform,low
+Packet_2026-12-12_03,https://www.cnbctv18.com/market/stock-market-live-updates-sensex-nifty-50-today-banks-record-high-auto-tata-steel-chemicals-apl-delta-sml-zee-share-price-liveblog-20044888.htm,"Sensex Today | Stock Market Live Updates: Nifty may slip below 26,100 at open; Tata Group stocks in focus",Monthly auto sales miss,swing,Auto stocks,1st of the month; intraday to 2 days,Short or exit when reported monthly sales are below the poll estimate,High of the announcement candle or 2%,"Same-day close, or 1-2 days later",Suggested miss of 5%+ (my threshold; TVS miss was 5.5%),"Monthly sales, poll estimates with time stamps, intraday prices",yes,TVS Motor and Bajaj Auto fell 6-7%,high
+Packet_2026-12-12_03,https://www.cnbctv18.com/market/stock-market-live-updates-sensex-nifty-50-today-banks-record-high-auto-tata-steel-chemicals-apl-delta-sml-zee-share-price-liveblog-20044888.htm,"Sensex Today | Stock Market Live Updates: Nifty may slip below 26,100 at open; Tata Group stocks in focus",Apollo Hospitals buy,swing,Apollo Hospitals (stock),Not stated,number not given,"8,820","9,500",Analyst call (Motilal Oswal),Daily price,partly,none,medium
+Packet_2026-12-12_03,https://www.cnbctv18.com/market/stock-market-live-updates-sensex-nifty-50-today-banks-record-high-auto-tata-steel-chemicals-apl-delta-sml-zee-share-price-liveblog-20044888.htm,"Sensex Today | Stock Market Live Updates: Nifty may slip below 26,100 at open; Tata Group stocks in focus",Data Patterns buy,swing,Data Patterns (stock),Not stated,number not given,"4,240","4,760",Analyst call (Motilal Oswal),Daily price,partly,none,medium
+Packet_2026-12-12_03,https://www.cnbctv18.com/market/stock-market-live-updates-sensex-nifty-50-today-banks-record-high-auto-tata-steel-chemicals-apl-delta-sml-zee-share-price-liveblog-20044888.htm,"Sensex Today | Stock Market Live Updates: Nifty may slip below 26,100 at open; Tata Group stocks in focus",Intraday PCR drop,intraday,Nifty,One session,Bearish bias when PCR falls from above 1.1 to below 0.9 in the day (rewritten by me),number not given,number not given,Seen on one session (1.19 to 0.82),Intraday PCR history,partly,none,low
+Packet_2026-12-12_03,https://www.livemint.com/market/stock-market-news/why-are-sensex-nifty-50-falling-today-3-key-triggers-behind-d-street-sell-off-titan-tcs-among-top-laggards-11796184512740.html,"Why are Sensex, Nifty 50 falling today? 3 key triggers behind D-Street sell-off |Titan, TCS among top laggards",Triple macro pressure filter,macro,Nifty,Daily,"Avoid new longs when crude, US 10-year yield and dollar index all rise together (example: Brent $95, yield 5.06%, DXY 104.7) (rewritten by me)",not stated,Resume when at least one turns down (my condition),Rise size and window: number not given,"Brent, US 10-year, DXY, Nifty daily",yes,Cited as causes of one day's fall,medium
+Packet_2026-12-12_03,https://alphaarchitect.com/value-momentum-everywhere/,Are Value and Momentum Still Everywhere?,50/50 value and momentum,investing,Stocks / asset classes,Monthly rebalance,Hold 50% in a value portfolio and 50% in a momentum portfolio,not stated,Monthly rebalance,Ranking rules and number of holdings: number not given,"Monthly prices, valuation ratios",yes,Returns decayed after publication; momentum beat value,medium
+Packet_2026-12-12_03,https://www.livemint.com/market/commodities/mcx-gold-plunges-rs-4-500-10g-silver-sheds-nearly-rs-8-800-kg-as-pce-data-fuels-december-fed-rate-hike-fears-11795621934097.html,"MCX gold plunges ₹4,420/10g, silver sheds nearly ₹8,800/kg as PCE data fuels December Fed rate hike bets",Hot PCE + rising dollar = short metals,swing,MCX gold and silver,PCE release day to several days,"Short, or exit longs, when PCE is above the forecast and DXY rises after the release (corrected by me; notes used PCE above 2%)",Swing high before the PCE release,Exit when DXY turns down or the Fed signals a pause,"Compare PCE with consensus, not with 2%","PCE actual and consensus, DXY, MCX prices",yes,"Gold -Rs 4,420/10 g, silver about -Rs 8,800/kg on the day",medium
+Packet_2026-12-12_03,https://www.cnbctv18.com/market/coforge-share-price-ai-day-strong-performance-in-quarters-ahead-analysts-see-stock-testing-2700-levels-20051858.htm,"Coforge expects strong performance in the quarters ahead; analysts see stock testing ₹2,700 levels",Coforge margin expansion,investing,Coforge (stock),To FY28,Buy on dips; entry price: number not given,number not given,"2,300 (Morgan Stanley) or 2,700 (other analysts)",Quarterly EBIT margin moving toward 16% (FY27) and 17% (FY28),"Quarterly results, price",partly,AI adds about 100 basis points to margin,low
+Packet_2026-12-12_03,https://www.cnbctv18.com/market/coforge-share-price-ai-day-strong-performance-in-quarters-ahead-analysts-see-stock-testing-2700-levels-20051858.htm,"Coforge expects strong performance in the quarters ahead; analysts see stock testing ₹2,700 levels","Revenue up, headcount flat or down",investing,Indian IT stocks,Quarterly,Prefer IT companies with rising revenue per employee (rewritten by me),not stated,Review if revenue per employee falls,Growth limit: number not given,Quarterly revenue and headcount,yes,none,medium
+Packet_2026-12-12_03,https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-shares-climbs-11-as-bank-nifty-rebounds-ahead-of-rbi-policy/article71759799.ece,HDFC Bank shares climbs 1.1% as Bank Nifty rebounds ahead of RBI policy,Bank Nifty policy-week range,swing,Bank Nifty,Around 4 and 9 December 2026,"Long on a close above 64,200, or short on a close below 63,000 (rewritten by me; the source gave only levels)",number not given,number not given,"No trade between 63,000 and 64,200",Bank Nifty daily OHLC,yes,none,low
+Packet_2026-12-12_03,https://www.livemint.com/market/stock-market-news/stocks-to-buy-hindalco-axis-bank-nykaa-kotak-neo-suggests-3-shares-for-short-term-check-targets-stop-losses-11796372096931.html,"Stocks to buy: Hindalco, Axis Bank, Nykaa - Kotak Neo suggests 3 shares for short term; check targets, stop losses",Hindalco accumulation buy,swing,Hindalco (stock),1-2 weeks,About 921.4,"890, on a close below",990,Accumulation range; breakout level not stated,Daily OHLC,yes,none,high
+Packet_2026-12-12_03,https://www.livemint.com/market/stock-market-news/stocks-to-buy-hindalco-axis-bank-nykaa-kotak-neo-suggests-3-shares-for-short-term-check-targets-stop-losses-11796372096931.html,"Stocks to buy: Hindalco, Axis Bank, Nykaa - Kotak Neo suggests 3 shares for short term; check targets, stop losses",Axis Bank continuation buy,swing,Axis Bank (stock),1-2 weeks,"About 1,408.8","1,360","1,510",Bullish continuation pattern,Daily OHLC,yes,none,high
+Packet_2026-12-12_03,https://www.livemint.com/market/stock-market-news/stocks-to-buy-hindalco-axis-bank-nykaa-kotak-neo-suggests-3-shares-for-short-term-check-targets-stop-losses-11796372096931.html,"Stocks to buy: Hindalco, Axis Bank, Nykaa - Kotak Neo suggests 3 shares for short term; check targets, stop losses",Nykaa consolidation buy,swing,Nykaa (stock),1-2 weeks,About 360.4,345,385,Above its short-term moving average (length: number not given),Daily OHLC,yes,none,high
+Packet_2026-12-12_03,https://www.livemint.com/market/stock-market-news/stocks-to-buy-hindalco-axis-bank-nykaa-kotak-neo-suggests-3-shares-for-short-term-check-targets-stop-losses-11796372096931.html,"Stocks to buy: Hindalco, Axis Bank, Nykaa - Kotak Neo suggests 3 shares for short term; check targets, stop losses","Nifty 25,500 hold or break",intraday,"Nifty, Sensex",Intraday to short term,"Long on a bounce from 25,500 (Sensex 83,200); short on a break below","Long: just under 25,500; buffer: number not given","Long: 25,750-25,800 (Sensex 83,800-84,000). Short: 25,400-25,350 (Sensex 83,000-82,700)",One session to a few days,Index OHLC,partly,none,medium
+Packet_2026-12-12_03,https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-23-nov-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11795394068928.html,"Stock market outlook today,23 Nov:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues","Breakout retest at 25,500",swing,Nifty,1-2 weeks,"Buy a dip to about 25,500 after the breakout","Below 25,000","26,000, then 26,350",Breakout followed 7-8 sessions of consolidation,Nifty daily OHLC,yes,none,high
+Packet_2026-12-12_03,https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-23-nov-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11795394068928.html,"Stock market outlook today,23 Nov:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",Sensex support-zone buy,swing,Sensex,Days,"Buy in 83,000-83,500","Decisive close below 83,000","84,200-84,500",Zone must hold on closing basis,Sensex daily OHLC,yes,none,medium
+Packet_2026-12-12_03,https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-23-nov-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11795394068928.html,"Stock market outlook today,23 Nov:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",PSU banks in a hiking cycle,positional,Nifty PSU Bank index,Full hiking cycle,Buy after an RBI rate-hike announcement,number not given,number not given,"Compare with Nifty and Bank Nifty, not only absolute return","RBI dates, PSU Bank index",yes,Over 40% gain in the 2022-23 cycle,medium
+Packet_2026-12-12_03,https://www.livemint.com/market/commodities/gold-silver-extend-recovery-from-15-month-lows-why-the-fed-s-next-rate-decision-is-crucial-11796477488744.html,"Gold, silver extend recovery from 15-month lows: Why the Fed’s next rate decision is crucial","Gold dip above $3,700",swing,Spot gold (XAUUSD),Not stated,"Buy dips while price stays above $3,700","Below $3,700; exact level: number not given",number not given,Event risk: Fed and CPI,XAUUSD OHLC,partly,none,medium
+Packet_2026-12-12_03,https://www.livemint.com/market/commodities/gold-silver-extend-recovery-from-15-month-lows-why-the-fed-s-next-rate-decision-is-crucial-11796477488744.html,"Gold, silver extend recovery from 15-month lows: Why the Fed’s next rate decision is crucial",Weak payrolls = long gold,macro,Gold,Release day to a few days,"Buy gold when payrolls miss badly (example -6,000 vs +92,000) (rewritten by me)",number not given,number not given,Miss size threshold: number not given,"Payroll actual and consensus, gold price",yes,Gold rose about 1.6% that day,medium
+Packet_2026-12-12_03,https://allocatesmartly.com/selecting-taa-strategies-based-on-recent-performance-part-2-recent-sharpe-ratio/,"Selecting TAA Strategies Based on Recent Performance, Part 2: Recent Sharpe Ratio",Select strategies by 12-month+ Sharpe,investing,Tactical asset allocation strategies,12 months or longer lookback,"Hold the top Y strategies ranked by Sharpe ratio over the last X months, X at least 12",not stated,Re-rank; frequency: number not given,Y (number held): number not given,"Monthly strategy returns, risk-free rate",yes,Lookbacks under 12 months were less effective,medium
+Packet_2026-12-12_03,https://www.livemint.com/market/stock-market-news/gold-price-prediction-2027-10-downside-or-20-rally-for-mcx-gold-rate-as-us-fed-signals-50-bps-rate-hikes-in-2027-11796891039000.html,Gold price prediction 2027: 10% downside or 20% rally for MCX gold rate as US Fed signals 50 bps rate hike in 2027?,Gold range trade,swing,XAUUSD / MCX gold,Not stated,"Buy near $3,700 (MCX about 1,28,500)",Close below support; exact level: number not given,"$3,850 (MCX about 1,31,000)",Only while the market is range-bound,Gold OHLC,partly,none,medium
+Packet_2026-12-12_03,https://www.livemint.com/market/stock-market-news/gold-price-prediction-2027-10-downside-or-20-rally-for-mcx-gold-rate-as-us-fed-signals-50-bps-rate-hikes-in-2027-11796891039000.html,Gold price prediction 2027: 10% downside or 20% rally for MCX gold rate as US Fed signals 50 bps rate hike in 2027?,Silver range trade,swing,XAGUSD / MCX silver,Not stated,"Buy near $44.5 (MCX about 1,57,000)",Break of support; exact level: number not given,"$47 (MCX about 1,65,000)",Only while the market is range-bound,Silver OHLC,partly,none,medium
+Packet_2026-12-12_03,https://www.livemint.com/market/stock-market-news/gold-price-prediction-2027-10-downside-or-20-rally-for-mcx-gold-rate-as-us-fed-signals-50-bps-rate-hikes-in-2027-11796891039000.html,Gold price prediction 2027: 10% downside or 20% rally for MCX gold rate as US Fed signals 50 bps rate hike in 2027?,Gold as slowdown hedge,macro,Gold,Months; 2027,"Add gold when equities correct sharply, or rate cuts begin, or the dollar keeps weakening",10-15% below entry,When the recovery is complete or Fed hikes restart,Signal sizes: number not given,"Equity index, DXY, yields, gold",partly,+10-20% upside vs 10-15% downside,medium
+Packet_2026-12-12_03,https://aftermarketreport.zerodha.com/p/cooling-oil-prices-help-nifty-defy,"Cooling oil prices help Nifty defy global market rout; closes above 25,900",Sector breadth filter,swing,Indian sector leaders,Daily,"Buy breakouts in leading sectors when 11 or more of 15 sector indices are above their 20, 50, 100 and 200-day averages","Low of the breakout candle, or close below the 20-day average",Sector index closes below its 20-day average,Breakout definition: number not given,"Sector index closes, stock OHLC",yes,none,high
+Packet_2026-12-12_03,https://aftermarketreport.zerodha.com/p/cooling-oil-prices-help-nifty-defy,"Cooling oil prices help Nifty defy global market rout; closes above 25,900",Gap-down recovery with falling crude,intraday,Nifty,15-minute; 10:00-10:45 AM entry,Nifty gaps down over 100 points; crude is down over 4%; buy the break of a 15-minute high after a low forms between 10:00 and 10:45 AM,Low of the day,"3:00-3:15 PM, or the day's high zone",Brent below $85 in the example; drop this fixed level when testing,"Nifty 15-minute data, Brent intraday",yes,About 332 points recovered from the low to the close,high
+Packet_2026-12-12_03,https://aftermarketreport.zerodha.com/p/cooling-oil-prices-help-nifty-defy,"Cooling oil prices help Nifty defy global market rout; closes above 25,900",PCR jump with falling IV,options,Nifty weekly options,Intraday to expiry,"Bullish position or spread when put OI rises over 30%, call OI falls over 5%, PCR crosses 1.10 and IV falls",Break of the intraday swing low,Expiry or target strike,Index must already be recovering,Intraday option chain history,partly,One session: PCR 0.77 to 1.18,medium
+Packet_2026-12-12_03,https://aftermarketreport.zerodha.com/p/cooling-oil-prices-help-nifty-defy,"Cooling oil prices help Nifty defy global market rout; closes above 25,900",Loss-maker exits bad markets,investing,Cash-burning platform stocks,2-3 quarters,Buy a high-volume recovery candle after the company announces exit from unviable operations,Recent 52-week low,"Exit if EBITDA margin is still negative after 2-3 quarters, or at fair value",Volume threshold: number not given,"Announcements, OHLCV, quarterly EBITDA",partly,Swiggy rose about 13%,low
+Packet_2026-12-12_03,https://www.livemint.com/market/stock-market-news/how-rbi-mpc-50-bps-rate-hike-impacted-bank-nifty-600-points-jump-axis-bank-kotak-mahindra-bank-among-top-gainers-11796361743129.html,"How RBI MPC 50 bps rate hike impacted Bank Nifty: 600 points jump | Axis Bank, Kotak Mahindra Bank among top gainers",Buy banks after an RBI hike,swing,Bank Nifty / large banks,Announcement day to a few days,Buy immediately after an RBI repo-rate hike,number not given,When near-term momentum fades; number not given,Separate expected and surprise hikes; prefer high floating-rate loan share,"RBI decisions and forecasts, Bank Nifty intraday",yes,Bank Nifty rose about 600 points,medium
+Packet_2026-12-12_03,https://tradingqna.com/t/what-review-habit-made-the-biggest-difference-to-how-you-manage-your-trades-on-kite/199828,What review habit made the biggest difference to how you manage your trades on Kite?,R-multiple review by setup tag,other,Own trades,Weekly,"Record planned risk, result in R, setup and market type for each trade",not stated,Stop or cut size on setups with negative average R (my condition),Minimum sample: number not given; I suggest 30 trades per setup,Own tradebook with charges,yes,none,high
+Packet_2026-12-12_03,https://tradingqna.com/t/what-review-habit-made-the-biggest-difference-to-how-you-manage-your-trades-on-kite/199828,What review habit made the biggest difference to how you manage your trades on Kite?,Results without the biggest winner,other,Own trades,Monthly,Recalculate profit after removing the largest winning trade,not stated,not stated,"If the result turns negative, the edge depends on one trade",Own tradebook,yes,none,high
+Packet_2026-12-12_03,gBAkkDfdp6Y,Silver & Gold Price UPDATE - December 10th 2026,Silver bullish divergence near 37,swing,Silver (XAGUSD),Daily,Buy when price makes a lower low (about $37) and RSI makes a higher low,number not given,$53.75 is the next major level (target use is my reading),RSI length: number not given; wait for the RSI low to be confirmed,"Silver daily OHLC, RSI",yes,none,medium
+Packet_2026-12-12_03,gBAkkDfdp6Y,Silver & Gold Price UPDATE - December 10th 2026,Silver breakout with volume,swing,Silver (XAGUSD),Daily,"Buy a break of $53.75, or $55.40 with good volume",number not given,$57.60 (as heard; role unclear),Volume threshold: number not given,Silver daily OHLCV,partly,none,low
+Packet_2026-12-12_03,gBAkkDfdp6Y,Silver & Gold Price UPDATE - December 10th 2026,Gold break and retest,swing,Gold (XAUUSD),Daily/weekly,"After a break above 3,950, buy the retest of 3,880-3,950 as support with a higher low","number not given (logical level: below 3,880)",number not given,Weekly higher low preferred,XAUUSD daily and weekly OHLC,yes,none,high
+Packet_2026-12-12_03,gBAkkDfdp6Y,Silver & Gold Price UPDATE - December 10th 2026,Skip the first Fed move,intraday,"Gold, silver",Fed release session,Do not follow the first move after the Fed decision; wait for the false break to show (rewritten by me),not stated,not stated,Waiting time: number not given,"Intraday gold and silver, Fed dates",yes,A false move was seen after this Fed decision,medium
+Packet_2026-12-12_03,jTbj-InTvRw,20 Years of Backtesting the RSI Trading Strategy (Surprising Results),RSI 30/50 long,swing,28 forex pairs; testable on Nifty and gold,Daily,RSI(14) close at or below 30: buy next open,none given,RSI closes at or above 50: exit next open,none,"Daily OHLC, RSI(14)",yes,'Surprising results'; figures not in notes,high
+Packet_2026-12-12_03,jTbj-InTvRw,20 Years of Backtesting the RSI Trading Strategy (Surprising Results),RSI 70/50 short,swing,28 forex pairs,Daily,RSI(14) close at or above 70: short next open,none given,RSI closes at or below 50: cover next open,Test separately from the long side,"Daily OHLC, RSI(14)",yes,'Surprising results'; figures not in notes,high
+Packet_2026-12-12_03,yz0tcIMDYC0,Private Client Q&A with Mark Minervini at Minervini Private Access using Minervini Markets 360.,First breakout near highs with volume,swing,Stocks (US; testable in India),Daily,Buy a breakout at or near the 52-week or all-time high on large volume,See next rule,number not given,Suggested test: within 5% of the 52-week high and volume at least 1.5 times the 50-day average (my thresholds),Daily OHLCV,yes,none,medium
+Packet_2026-12-12_03,yz0tcIMDYC0,Private Client Q&A with Mark Minervini at Minervini Private Access using Minervini Markets 360.,Stop for new small/mid-cap positions,swing,Small and mid-cap stocks,Daily,Not an entry rule,"14-15% below entry, or the clear failure point if nearer",Move stop to break-even; trigger: number not given,The 14-15% figure is doubtful,Daily OHLC,partly,none,low
+Packet_2026-12-12_03,yz0tcIMDYC0,Private Client Q&A with Mark Minervini at Minervini Private Access using Minervini Markets 360.,Test size first,swing,Stocks,Days to weeks,Start with small positions in uncertain markets; add when they work (rewritten by me),not stated,not stated,Size: number not given,Own trade records,partly,none,low
+```
+
+ALL VIDEOS DONE: 62
