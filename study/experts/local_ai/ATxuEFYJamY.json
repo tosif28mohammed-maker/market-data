@@ -1,0 +1,39 @@
+{
+ "video_id": "ATxuEFYJamY",
+ "url": "https://www.youtube.com/watch?v=ATxuEFYJamY",
+ "title": "Market Prediction For Tomorrow || Nifty Levels For Thrusday - Sensex Expiry",
+ "channel": "THE BENGAL TRADER",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-17 06:59",
+ "result": {
+  "title": "Market Prediction For Tomorrow || Nifty Levels For Thursday - Sensex Expiry",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions the importance of liquidity grab and setting up trades based on it.",
+   "Video discusses the importance of trend lines and divergence, but does not provide specific rules."
+  ],
+  "rules": [
+   {
+    "rule": "If daily basis is below 26000, and daily candle is a bearish one, then wait for SMA 50 divergence to confirm the trend change. If 15-minute timeframe shows price action below SMA 50, and market opens flat, and if there is a liquidity grab at 25628, then consider shorting. If price action goes above SMA 50, wait for support/resistance before exiting short position. If price action confirms above SMA 50, carry forward the trade until the end of the day. If gap up opens with a doji candle, there will be multiple liquidity hunts, but if a strong bullish candle appears, check for resistance at SMA 50. If SMA 50 resistance is confirmed, short. If SMA 50 bullish candle closes, carry it forward until the end of the day. If a large gap down opens above 1%, then expect a round number around 25500 or 25600.",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "daily, 15-min",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "630",
+    "target": "25740",
+    "conditions": "SMA 50 divergence, liquidity grab at 25628, price action above SMA 50, support/resistance levels",
+    "testable": "yes",
+    "data_needed": "daily OHLC, 15-min OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "Nifty",
+    "verified": ""
+   }
+  ]
+ }
+}
