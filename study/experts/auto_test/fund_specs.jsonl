@@ -868,3 +868,25 @@
 {"rule_id": "AI-54B521", "spec": null, "partial": "Collection efficiency metric is not included in the provided variables.", "model": "openai/gpt-oss-120b"}
 {"rule_id": "AI-04B9A9", "spec": {"entry": "(div_y > 4) & (pe < 15)", "side": "long", "hold_months": 12}, "partial": "Market risk appetite not captured; thresholds for dividend yield and P/E are illustrative.", "model": "openai/gpt-oss-120b"}
 {"rule_id": "AI-0BBAF5", "spec": null, "partial": "The rule relies on retail net flow data, which is not among the listed fundamental variables, so no testable expression can be generated. It suggests a long bias when extreme retail selling occurs, but this cannot be evaluated with the available fundamentals.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-E3E90F", "spec": {"entry": "(np_g>rev_g)", "side": "long", "hold_months": 12}, "partial": "EBITDA growth not in data; used net profit growth as proxy; focus‑category contribution >80% cannot be tested", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-BEB229", "spec": null, "partial": "No data on quarterly net institutional (FII) purchases", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-5F8573", "spec": null, "partial": "Requires price drop from all‑time high, forward P/E and projected revenue growth; not available in fundamentals", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-065377", "spec": null, "partial": "Relies on government customs‑duty announcements, not in company fundamentals", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-DEC7CC", "spec": null, "partial": "Depends on target price and broker recommendation, not in the provided variables", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-62C8BB", "spec": null, "partial": "Requires target price and valuation multiple cut information, not present", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-B8CD32", "spec": null, "partial": "Needs foreign portfolio investor inflow data and sector‑level liquidity metrics", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-1D2934", "spec": null, "partial": "Based on broker recommendation and stock correction; no quantitative fundamentals provided", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-D8F411", "spec": null, "partial": "Depends on defence‑ministry capital‑expenditure plans, not in company data", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-BDEAA9", "spec": null, "partial": "Requires information on awarded defence contracts; not captured in the listed fundamentals", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-F3C30E", "spec": null, "partial": "order book data not available", "model": "openai/gpt-oss-20b"}
+{"rule_id": "AI-8B8179", "spec": null, "partial": "price hike announcement data not available", "model": "openai/gpt-oss-20b"}
+{"rule_id": "AI-5C8EED", "spec": null, "partial": "capital investment data not available", "model": "openai/gpt-oss-20b"}
+{"rule_id": "AI-3EC3F1", "spec": null, "partial": "input cost data not available", "model": "openai/gpt-oss-20b"}
+{"rule_id": "AI-C100C9", "spec": {"entry": "(mcap_rank <= 10) & (rev_g > 5) & (pe < 15)", "side": "long", "hold_months": 12}, "partial": "loan extension growth data not available", "model": "openai/gpt-oss-20b"}
+{"rule_id": "AI-375991", "spec": null, "partial": "AUM growth, branch additions, LTV data not available", "model": "openai/gpt-oss-20b"}
+{"rule_id": "AI-14D33E", "spec": null, "partial": "quarterly net loss to profit transition data not available", "model": "openai/gpt-oss-20b"}
+{"rule_id": "AI-74BDA4", "spec": null, "partial": "industry AUM growth data not available", "model": "openai/gpt-oss-20b"}
+{"rule_id": "AI-F0961C", "spec": null, "partial": "GNPA, NNPA, RoA, RoE data not available", "model": "openai/gpt-oss-20b"}
+{"rule_id": "AI-363DE1", "spec": null, "partial": "DII holdings data not available", "model": "openai/gpt-oss-20b"}
+{"rule_id": "AI-37EB02", "spec": {"entry": "(div_y > 4.5)", "side": "long", "hold_months": 12}, "partial": "Energy sector filter and specific stock mentions (HPCL, BPCL, IOCL, Gulf Oil Lubricants) were omitted as sector data is not in the variable list.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "AI-D009F9", "spec": {"entry": "(mcap_rank <= 50)", "side": "long", "hold_months": 12}, "partial": "DII holding value and share are not available in the fundamental variables, proxied with top high-cap ranking (mcap_rank <= 50).", "model": "gemini-3.5-flash-lite"}
