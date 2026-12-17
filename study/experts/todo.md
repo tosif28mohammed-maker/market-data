@@ -546,3 +546,10 @@ Updated: 2026-12-16 raat (r278+)
 - [x] v1: study/indicator_lab/lab.py + workflow indicator_lab.yml (Jumme raat, 5 family x 1D/1W). Pehli chhoti jaanch (150 share, BAND): 'robust' nikle to sab AVOID wale — Healthcare/Auto me chhote breakout (BB/Donchian/Keltner) par kharid kharch ke baad teeno daur (holdout bhi) me ghaata.
 - [ ] v2: intraday timeframes (1m/2m/5m/15m/30m/40m/1H) intraday_hist branch + data/intraday/*_5m.csv; TA-Lib ke 150 indicators; Range/Kagi/P&F chart; per-share favourite parameter persistence (MA ke alawa sab family).
 - [ ] Har robust result -> champion system ya avoid-list (d07) me jodna; DOUBTFUL PASS kabhi delete nahi: 'sandeh-jaanch' (parameter aas-paas, timeframe, group, holdout).
+
+## GROUP + PER-SHARE RE-TEST (17 Dec 2026, Tosif: har niyam har group aur har ek share par)
+- KAMI MILI: auto_tester (4,884 niyam) aur idea_factory (1,213) sirf NIFTY / BANKNIFTY / sab-share-pooled jaanchte the; group (top50/large/mid/small/sector) aur ek-ek share par NAHI. Aur ~3,600 niyam data ki kami se jaanche hi nahi gaye (fundamentals 892, macro 727, intraday 400, options 319, 'test nahi ho sakta' 1,745).
+- [x] scripts/group_retest.py + workflow group_retest.yml (roz raat, 200 niyam/run, 487 STOCKS niyam ~3 raat me). Out: study/group_retest/summary.md (SUCCESS / FAIL list), groups.csv, shares_pass.csv (kaun sa niyam kis share par, placebo ke saath).
+- [ ] v2: idea_factory ke 1,213 + research rNNN ke niyam bhi isi engine me; index niyam Sensex/Nifty/BankNifty/sector index par.
+- [ ] v3: data-kami wale ~3,600 niyam — fundamentals (data/fund), macro (data/global), intraday (intraday_hist / Angel API), options — data aate hi.
+- [ ] KHUD NAYE TREND (main kaam): indicator_lab + champion + group_retest ke nateejon se Claude naye niyam banaye (data-mining with discovery/val/holdout), YouTube/books sirf sahayak.

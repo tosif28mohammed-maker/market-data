@@ -1,0 +1,31 @@
+name: group_retest
+# Tosif 17 Dec 2026: har niyam har group (top50/large/mid/small/sector) aur har ek share par alag se — scripts/group_retest.py
+on:
+  schedule:
+    - cron: '13 23 * * *'   # roz 2:13 AM Kuwait, jab tak sab niyam (done.txt) na ho jaayein
+  workflow_dispatch:
+    inputs:
+      only: { description: 'rule ids (comma)', required: false, default: '' }
+permissions:
+  contents: write
+concurrency: { group: group_retest, cancel-in-progress: false }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: pip install -q pandas numpy
+      - run: git clone -q --depth 1 --filter=blob:none --sparse --branch universe500 "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" /home/runner/u500 && (cd /home/runner/u500 && git sparse-checkout set u1000 u2000/daily)
+      - env: { U500: '/home/runner/u500', NI_CACHE: '/home/runner/ni_panel.pkl', MAX_RULES: '200', ONLY: '${{ github.event.inputs.only }}' }
+        timeout-minutes: 320
+        run: python scripts/group_retest.py
+      - if: always()
+        run: |
+          git config user.name "market-data-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add study/group_retest
+          git commit -m "group retest $(date -u +%Y-%m-%d_%H%M)" || echo "no change"
+          for i in 1 2 3 4 5; do git pull --rebase --autostash && git push && break; sleep 7; done
