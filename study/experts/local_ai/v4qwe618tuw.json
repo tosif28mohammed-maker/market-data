@@ -1,0 +1,56 @@
+{
+ "video_id": "v4qwe618tuw",
+ "url": "https://www.youtube.com/watch?v=v4qwe618tuw",
+ "title": "Copy This 5 Rule SMC Trading Strategy (Backtested Results)",
+ "channel": "Lewis Kelly",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-17 07:36",
+ "result": {
+  "title": "Copy This 5 Rule SMC Trading Strategy (Backtested Results)",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions the importance of understanding swing points and using them as directional anchors.",
+   "Timeframes and trading windows are discussed, but not explicitly stated as rules."
+  ],
+  "rules": [
+   {
+    "rule": "Identify swing highs and lows. Trade in the direction of the trend. Use the 15-minute timeframe to confirm the trend. If the 15-minute timeframe is bearish and the 1-minute timeframe is bullish, do not trade.",
+    "type": "positional",
+    "market": "index",
+    "timeframe": "15-minute, 1-minute",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "swing high, swing low, 1-minute bullish, 15-minute bearish",
+    "testable": "partly",
+    "data_needed": "15-minute and 1-minute OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "swing",
+    "verified": ""
+   },
+   {
+    "rule": "Trade only during specific time windows: 2 am to 5 am (London session) and 7 am to 10 am (New York session).",
+    "type": "positional",
+    "market": "index",
+    "timeframe": "intraday",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "time window",
+    "testable": "no",
+    "data_needed": "calendar",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high",
+    "kind": "positional",
+    "group": "timeframe",
+    "verified": ""
+   }
+  ]
+ }
+}
