@@ -1,0 +1,38 @@
+{
+ "video_id": "f9e8q2U-Ow4",
+ "url": "https://www.youtube.com/watch?v=f9e8q2U-Ow4",
+ "title": "RSI Trading Strategy - RSI and EMA Trading Strategy for Intraday",
+ "channel": "Apna Trader",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-17 11:07",
+ "result": {
+  "title": "RSI Trading Strategy - RSI and EMA Trading Strategy for Intraday",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions setting RSI length to 14 days, but no specific entry or exit points are given.",
+   "Video suggests using 3 or 5-minute candlesticks for intraday trading, but no specific RSI or EMA values are provided for entry or exit."
+  ],
+  "rules": [
+   {
+    "rule": "RSI 50-75 setup, entry when RSI crosses 50 from below, exit when RSI crosses 50 from above, stop loss at base level, target 2x from entry, daily timeframe, RSI 14, EMA 9 and 20, EMA 10 and 20, 50 EMA also suggested, use all three EMAs for clarity, testable: yes",
+    "type": "positional",
+    "market": "index",
+    "timeframe": "intraday",
+    "entry": "RSI crosses 50 from below",
+    "exit": "RSI crosses 50 from above",
+    "stop": "base level",
+    "conditions": "RSI 14, EMA 9 and 20, EMA 10 and 20, 50 EMA",
+    "testable": "yes",
+    "data_needed": "daily OHLC, 3-5 minute candlesticks",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "intraday",
+    "verified": ""
+   }
+  ]
+ }
+}
