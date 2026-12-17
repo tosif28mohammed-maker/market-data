@@ -542,3 +542,7 @@ Updated: 2026-12-16 raat (r278+)
 - [x] Capitalmind feed URL theek (capitalmind.in/rss.xml) — agle collector run me jaanchna
 - [ ] NEWS-ACE-01 (G-ACEINV) aur NEWS-WAIVER-01 (G-WAIVER) — data aane par test
 - [ ] SABAK list agla: GAPFADE/overnight (i193) F&O par — open price chahiye (fo/ me sirf close) → intraday_hist se
+## INDICATOR LAB (17 Dec 2026, Tosif: 200 hi nahi 170..230, har average/indicator/chart/timeframe/group robot se)
+- [x] v1: study/indicator_lab/lab.py + workflow indicator_lab.yml (Jumme raat, 5 family x 1D/1W). Pehli chhoti jaanch (150 share, BAND): 'robust' nikle to sab AVOID wale — Healthcare/Auto me chhote breakout (BB/Donchian/Keltner) par kharid kharch ke baad teeno daur (holdout bhi) me ghaata.
+- [ ] v2: intraday timeframes (1m/2m/5m/15m/30m/40m/1H) intraday_hist branch + data/intraday/*_5m.csv; TA-Lib ke 150 indicators; Range/Kagi/P&F chart; per-share favourite parameter persistence (MA ke alawa sab family).
+- [ ] Har robust result -> champion system ya avoid-list (d07) me jodna; DOUBTFUL PASS kabhi delete nahi: 'sandeh-jaanch' (parameter aas-paas, timeframe, group, holdout).
