@@ -515,3 +515,5 @@ Updated: 2026-12-16 raat (r278+)
 - [x] r306 index niyam (Nifty/BankNifty 2007-26, placebo 500): turn-of-month TOM8 काम का (जानकारी, r209 pushti); WR2, 3 lower closes, Double5, RSI5 reversal, QS exit, TOMX बेकार
 - [x] r307 r282 C (marubozu+support+delivery) gehri jaanch → बेकार
 - [x] r308 test_queue batch 2 (12 niyam): Nifty Shop survivor par +0.55 par F&O survivorship-free −0.14 → बेकार; 10d high + kamzor close jaankari; baaki बेकार
+- [x] r309 i199 FY-end losers F&O survivorship-free → kamzor/बेकार (+0.14, hit 50%); [ ] 31 Mar 2027 forward sirf note (2023-26 chaaron +)
+- [ ] SABAK (r308/r309): survivor panel par mile chhote-samay mean-reversion / losers niyam (paper lines bhi) ek-ek karke F&O survivorship-free par dohrao — agla: GAPFADE/overnight (i193), ARX-02 (i94), r171 10w low
