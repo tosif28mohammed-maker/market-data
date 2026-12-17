@@ -624,3 +624,10 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
   - **बेकार:** IPO issue-price support, 10x/7x volume breakout, 40wMA+7.5%, NR13 hafta, 52wH+delivery, Markov state (r305); WR2, 3 lower closes, Double-5, RSI5 reversal, QS exit (r306); Nifty Shop (survivor par +0.55, F&O par −0.14, CAGR −12%), deep value 6 laal mahine, doji, 20DMA bounce, MACD/200DMA band (r308).
   - **Sabak:** 'aaj ki liquidity A' se chhaanta panel bhi look-ahead hai; chhote-samay reversal/loser niyam pehle F&O survivorship-free (nse_hist fo/) par jaanchna. test_queue waiting 3250.
 - Tosif (17 Dec live) 'dost ke Claude ke liye do': 75 packet jawab baaki (6 purane bundle 10 Dec + 58 naye packet) → 20 naye bundle (Bundle_2026-12-17_22..41); naye prompt P31 (F&O se hate 139 share ka sector/fate — r304 ki seema hatane ke liye) aur P32 (bonus/split ghoshna-tareekh 2015-26); P21d aur P26 (8/7 Dec, abhi baaki) ke saath zip Dost_Claude_17Dec.zip diya.
+
+### 17 Dec raat — dost-Claude jawab process
+- 98 file inbox me (28 duplicate hataye); 72/75 packet ingest, +4172 rules, test_queue +2878. Missing: Bundle 10_20.
+- r311 LEF-12/13 + P31 sector (delisted shamil) → बेकार pakka.
+- r312 P26 insider 2007-26: Director/KMP ≥5cr bikri → 60d −2.53 (t −2.7) काम का guardrail; promoter buy 60d mean + par median − (analysis); promoter sell, smallcap bulk/block बेकार.
+- r313 P32 bonus/split ghoshna (91): ghoshna se pehle +4.85 teji; ghoshna par kharid बेकार; ex ke baad −2.21 (r295 pakka).
+- P21d fundamentals jode (104 naam).

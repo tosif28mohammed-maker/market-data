@@ -517,3 +517,15 @@ Updated: 2026-12-16 raat (r278+)
 - [x] r308 test_queue batch 2 (12 niyam): Nifty Shop survivor par +0.55 par F&O survivorship-free −0.14 → बेकार; 10d high + kamzor close jaankari; baaki बेकार
 - [x] r309 i199 FY-end losers F&O survivorship-free → kamzor/बेकार (+0.14, hit 50%); [ ] 31 Mar 2027 forward sirf note (2023-26 chaaron +)
 - [ ] SABAK (r308/r309): survivor panel par mile chhote-samay mean-reversion / losers niyam (paper lines bhi) ek-ek karke F&O survivorship-free par dohrao — agla: GAPFADE/overnight (i193), ARX-02 (i94); [x] 10w low i171 → r310 बेकार
+
+## 17 Dec raat (dost-Claude jawab aaye — Tosif: "study shuru karo")
+- [x] 72/75 packet jawab inbox_2026-12-17 me save + ingest: +4172 rules, test_queue +2878 (waiting 6128). Robot (rule_spec+auto_tester, din me 2 baar x120) inhe chhaantega ~12 din
+- [ ] Bundle_2026-12-10_20 (Packet 09_05, 09_08, 10_02) ka jawab ABHI NAHI aaya — Tosif se dost-Claude ko dobara
+- [x] P21d → data/fundamentals_nifty100.csv (28 naye naam, ab 104)
+- [x] P31 → data/fund/fo_exits_sector_fate.csv; r311 LEF-12/13 sector ke saath → बेकार pakka
+- [x] P26 → r312 insider: Director/KMP ≥5cr bikri ke baad 60d guardrail काम का; promoter buy analysis (kamzor); baaki बेकार
+- [ ] P26: insider data me mode (market purchase vs ESOP) nahi — NSE PIT data chahiye (data_gaps)
+- [x] P32 → r313 bonus/split ghoshna: kharid बेकार; ex-date guardrail pakka; split ghoshna→ex analysis (n37)
+- [ ] P32 agla hissa: 2015-22 announcement dates (dost-Claude 'next year 2022')
+- [ ] Chat me paste hue purane jawab (13_05,14_04,14_07,15_04,14_10,13_02,10_08,11_08, P26/P21d/P31/P32 answer.md) context-compaction me kho gaye; packet bundle files se aa chuke, sirf P2x notes missing (CSV hai)
+- [ ] auto_test PASS list (RSI2/200DMA family) survivor panel par hai — F&O survivorship-free par dohrao (r308 sabak)
