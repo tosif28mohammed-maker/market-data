@@ -1,44 +1,44 @@
 # छँटी हुई खबरें — 2026-12-17 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
 
-कुल headlines 1160, छँटी 1150, काम की (ताकत ≥3, fact, एक कहानी एक बार) 326, अफ़वाह/राय/clickbait 265
+कुल headlines 1160, छँटी 1142, काम की (ताकत ≥3, fact, एक कहानी एक बार) 380, अफ़वाह/राय/clickbait 257
 
-- [5/negative] Indices: Sensex tanks 1000 pts intraday, Nifty below 25,650: Top factors behind fall - Business Standard
-- [5/positive] Foreign Investment: FIIs pour record $17.3 billion into Indian stocks: What changed? - The Economic Times
-- [5/positive] BAJAJHE: Ace investor Vijay Kedia picks 3% stake in Bajaj Healthcare; stock rockets 11% - The Economic Times
-- [5/negative] US rates: US Fed raises benchmark interest rate by 25 bps to 4%-4.25% amid elevated inflation - SCC Online
-- [5/negative] : Iran halts oil tanker traffic through Strait of Hormuz after Israel strikes Lebanon - NST Online
-- [5/positive] energy: Oil Prices Jump 6% as Iran Sets UAE Oil Port Ablaze, Strikes Vessels in Strait of Hormuz - EnergyNow.com
+- [5/negative] Market: Sensex tanks 1000 pts intraday, Nifty below 25,650: Top factors behind fall - Business Standard
+- [5/positive] Trade: India-EU trade deal: ‘Mother of all deals’ opens $6.5 trillion market for 50 stocks across 6 sectors - The Economic Times
+- [5/positive] rubber: Gayatri Rubbers wins Rs 26.31 lakh order from Hindustan Shipyard Limited - scanx.trade
+- [5/positive] PSU: After 1,264% rally in 7 years, this PSU stock eyes eighth straight annual gain; Geojit sees more upside. Should you buy? - Livemint
+- [5/positive] defence: Apollo Micro Systems secures Make-II order for SAVIOR-ASW - scanx.trade
+- [5/positive] defence: Kavveri Defence & Wireless Technologies wins Rs 17.3 crore order from US multinational for RF product supply - scanx.trade
+- [5/negative] banking: Bank Nifty Index Falls 1% Below 63,500 Mark: PSU Bank Stocks Slide Up To 10% Amid Maharashtra Drought Concerns - Outlook Money
+- [5/negative] banking: PSU Banks Crash 3.6%: Buying Opportunity Amid Correction? Why Sharad Avasthi Pick This Bank - Business Today
+- [5/negative] index: Sensex Crashes 923 Points, Nifty Ends Below 25,700 As IT, PSU Bank Stocks Drag - News18
+- [5/positive] semiconductors: India To Buy GPUs, Data Centre Equipment Under The Trade Pact With The US - Electronics For You BUSINESS
+- [5/positive] semiconductors: India-US interim trade deal’s focus on chips, data centre equipment could bolster domestic AI push:... - Moneycontrol.com
+- [5/positive] semiconductors: India includes GPUs, data centre gear in proposed $500 billion US procurement plan - electronics.economictimes.indiatimes.com
+- [5/positive] trade: India, US agree to trade deal, targeting $500 billion in trade by 2030 - Reuters
+- [5/negative] US monetary policy / Rates: US Fed raises benchmark interest rate by 25 bps to 4%-4.25% amid elevated inflation - SCC Online
+- [5/mixed] energy: Oil Prices Jump 6% as Iran Sets UAE Oil Port Ablaze, Strikes Vessels in Strait of Hormuz - EnergyNow.com
 - [4/negative] HONASA: Stock Market Today: Sensex Down 300 Points, Nifty 50 Near 25,500; Patanjali Hits 52-Week Low, Honasa Hits Record - NDTV Profit
-- [4/negative] BANKM: Bank of Maharashtra shares crash 12%, drags NIFTY PSU Bank index down 3%: What investors need to know - Upstox
-- [4/none] Rates: RBI keeps repo rate unchanged at 5.25% in first policy of FY27 after ceasefire in West Asia conflict - DD News
+- [4/positive] Foreign Investment: FIIs pour record $17.3 billion into Indian stocks: What changed? - The Economic Times
+- [4/negative] Banking: Bank of Maharashtra shares crash 12%, drags NIFTY PSU Bank index down 3%: What investors need to know - Upstox
 - [4/negative] Indices: Sensex, Nifty Fall For Second Day After RBI Cuts Repo Rate By 25 Basis Points - NDTV Profit
+- [4/positive] HDFCBANK: HDFC Bank hikes deposit rates by up to 45 bps after SBI and ICICI moves - FlipItMoney
 - [4/negative] Rates: RBI Repo Rate Hiked to 6% After Three Years: Home, Car and Personal Loan EMIs May Increase - LiveChennai
-- [4/mixed] AXISBANK: India's FY28 growth pegged at 7.2%; RBI may raise rates by up to 50 bps: Axis Bank - The Economic Times
-- [4/mixed] GDP/Rates: Oxford Economics raises India’s 2027 growth forecast to 6.9%, sees another RBI rate hike - ThePrint
-- [4/positive] pharma: Marksans Pharma Q2FY27 Results: Revenue hits record ₹940 crore, EBITDA up 48% - scanx.trade
-- [4/positive] HDFCBANK: HDFC Bank share price target raised by Bernstein, retains lender as top pick among bank stocks - The Economic Times
-- [4/negative] food: Tarai Foods Revises Q2 FY27 Results, Audit Flags Going Concern - Multibagg AI
-- [4/mixed] trade: Interim India-US trade deal: India to face 17% tariff, but buys $500 billion US goods over five years - DW.com
-- [4/positive] Trade: India to buy $500bn of US goods under trade deal: How did they get here? - Al Jazeera
-- [4/positive] Trade: India signs FTA with EU, securing its third trade deal in four days - Forbes India
-- [4/positive] Trade: India and US sign interim trade deal, eyeing $500 billion target by 2030 - DW.com
-- [4/negative] Market: शेयर बाजार में खुलते ही धड़ाम! Sensex में 200 अंकों से ज्यादा की गिरावट, Nifty 25600 के नीचे फिसला - ETV Bharat
-- [4/negative] Market: स्टॉक मार्केट में बड़ी गिरावट! Sensex 688 अंक टूटा, Nifty 25,721 पर बंद; Bank Nifty में 843 अंकों की बड़ी गिरावट - ETV Bharat
-- [4/negative] HCLTECH: औंधे मुंह गिरा शेयर बाज़ार; 922 अंक टूटा सेंसेक्स, निफ्टी IT इंडेक्स में आया भूचाल | सेंसेक्स में लिस्टेड HCL टेक 4% की गिरावट... | Inshorts - Inshorts
+- [4/mixed] macro/economy: India's FY28 growth pegged at 7.2%; RBI may raise rates by up to 50 bps: Axis Bank - The Economic Times
+- [4/mixed] macro/economy: Oxford Economics raises India’s 2027 growth forecast to 6.9%, sees another RBI rate hike - ThePrint
+- [4/positive] macro/economy: India GDP Growth at 7.9% in Q2 FY27: What Does It Mean for the Economy? - Alice Blue
+- [4/positive] fintech: Moneyview Q2FY27 Results: Net profit up 169% YoY, guides FY27 PAT above ₹800 crore - scanx.trade
+- [4/negative] SIPIND: SIP Industries Limited Approves Q2 Results, Auditors Flag Going Concern - Multibagg AI
+- [4/negative] Manufacturing: Groarc Ind Standalone September 2026 Net Sales at Rs 8.36 crore, down 62.92% Y-o-Y - Moneycontrol.com
+- [4/positive] BAJAJHEALTH: Ace investor Vijay Kedia picks 3% stake in Bajaj Healthcare; stock rockets 11% - The Economic Times
+- [4/mixed] Trade: Interim India-US trade deal: India to face 17% tariff, but buys $500 billion US goods over five years - DW.com
+- [4/negative] index: शेयर बाजार में खुलते ही धड़ाम! Sensex में 200 अंकों से ज्यादा की गिरावट, Nifty 25600 के नीचे फिसला - ETV Bharat
+- [4/negative] banking: स्टॉक मार्केट में बड़ी गिरावट! Sensex 688 अंक टूटा, Nifty 25,721 पर बंद; Bank Nifty में 843 अंकों की बड़ी गिरावट - ETV Bharat
+- [4/negative] HCLTECH: बाजार में हाहाकार! Sensex 923 अंक धड़ाम, Nifty 25667 पर क्लोज; ये रहे आज के टॉप गेनर्स, लूजर्स - ETV Bharat
 - [4/negative] indices: धड़ाम से गिरा शेयर बाजार, सेंसेक्स 500 अंक से ज्यादा टूटा, निफ्टी 25,500 के नीचे फिसला - Navbharat Live
-- [4/mixed] copper: India weighs copper producers’ requests for import tariffs, source and documents say - Mining.com
+- [4/mixed] metals: India weighs copper producers’ requests for import tariffs, source and documents say - Mining.com
+- [4/negative] Gold: Gold Price Drops Over 2% as UBS Warns of Risks to Central Bank Demand - CoinCodex
 - [4/negative] Gold: Gold Down 16% This Year as Australia's RBA Sells Half Its Gold Reserves and South Korea's Central Bank Makes First Purchase in 13 Years - BigGo Finance
-- [4/positive] IT: AI drives Indian IT sector's M&A deal value to record $6.6 billion in 2026 - Business Standard
-- [4/positive] Macro: India-EU trade deal: ‘Mother of all deals’ opens $6.5 trillion market for 50 stocks across 6 sectors - The Economic Times
-- [4/negative] HCLTECH,INFY: Nifty IT falls 2.7% as HCL Tech, Infosys lead sell-off - The Economic Times
-- [4/positive] Defence: Defence Stocks Jump: Data Patterns, Astra Microwave, Paras Defence, Others Rally Up To 7% - NDTV Profit
-- [4/positive] Defence: Axiscades Engineering Technologies wins Rs 600 crore order from Defence Laboratories for Radar and Sonar Systems - scanx.trade
-- [4/positive] Semiconductors/Space: Rs 4,733 crore order book: Two cryogenic & gas giants powering India’s chip and space boom - The Financial Express
-- [4/positive] ONGC: Deep Industries Bags Major Three-Year ONGC Contract | Saatvik Green Energy Bags 100 MW Solar EPC Order | Top Buzzing Stocks Today - Equitymaster
-- [4/negative] Market: Sensex Crashes 923 Points, Nifty Ends Below 25,700 As IT, PSU Bank Stocks Drag - News18
-- [4/negative] ZYDIS: FDA presses Zydus for site remediation amid autoimmune drug rejection - Fierce Pharma
-- [4/negative] GLENMARK: Glenmark Receives US FDA Clearance for ISB 2301 Clinical Trial; Shares Fall 0.37% - HDFC Sky
-- [4/positive] semiconductors: STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips - electronics.economictimes.indiatimes.com
-- [4/positive] semiconductors: India To Buy GPUs, Data Centre Equipment Under The Trade Pact With The US - Electronics For You BUSINESS
-- [4/positive] semiconductors: India-US interim trade deal’s focus on chips, data centre equipment could bolster domestic AI push:... - Moneycontrol.com
-- [4/positive] semiconductors: India includes GPUs, data centre gear in proposed $500 billion US procurement plan - electronics.economictimes.indiatimes.com
+- [4/positive] Gold: Commerzbank forecasts gold price recovery, silver may increase more sharply in 2027 - Laodong.vn
+- [4/positive] Silver: Silver Price Forecast: XAG/USD recovers to near $42.70 due to weak US business data - Mitrade
+- [4/negative] Gold: Gold and Silver Price Forecast: Strong Dollar Keeps Sellers in Control - FXEmpire
+- [4/positive] Gold: Gold (XAUUSD) & Silver Price Forecast: Gold Holds $3,658.48 Pivot as Williams Backs Hikes - FXEmpire
