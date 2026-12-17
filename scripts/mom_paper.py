@@ -37,7 +37,9 @@ held = list(state['pos'])
 today = pd.Timestamp(now.date())
 nxt = today + pd.offsets.BDay(1)
 month_end = nxt.month != today.month
-need_rebal = state['last_rebal'] is None or (month_end and state['last_rebal'] != str(today.date()))
+prev_me = today.to_period('M').start_time - pd.offsets.BDay(1)   # pichhle mahine ka aakhiri kaam-din
+missed = state['last_rebal'] is not None and pd.Timestamp(state['last_rebal']) < prev_me   # fix 17 Dec: month-end run chhoot gaya to agle run par rebalance (Nov-30 chhoota, kitaab 6 hafte nakad rahi)
+need_rebal = state['last_rebal'] is None or missed or (month_end and state['last_rebal'] != str(today.date()))
 closes = download(syms if need_rebal else held, '15mo' if need_rebal else '5d') if (need_rebal or held) else pd.DataFrame()
 if len(closes):
     last_day = closes.index.max()
