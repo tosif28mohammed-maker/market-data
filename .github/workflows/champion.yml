@@ -1,0 +1,29 @@
+name: champion
+# Tosif 17 Dec 2026: Champion system (portfolio-star) robot — har Shanivaar + haath se. study/champion/*.py chalata hai.
+on:
+  schedule:
+    - cron: '17 6 * * 6'   # Shanivaar 9:17 AM Kuwait
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: champion, cancel-in-progress: false }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: pip install -q pandas numpy tabulate
+      - name: stock data (universe500 branch)
+        run: git clone -q --depth 1 --filter=blob:none --sparse --branch universe500 "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" /home/runner/u500 && (cd /home/runner/u500 && git sparse-checkout set u1000/daily u2000/daily)
+      - name: champion scripts
+        env: { U500: '/home/runner/u500' }
+        run: for f in study/champion/champion_*.py; do echo "== $f"; python "$f" || echo "FAILED $f"; done
+      - run: |
+          git config user.name "market-data-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add study/champion
+          git commit -m "champion $(date -u +%Y-%m-%d)" || echo "no change"
+          for i in 1 2 3; do git pull --rebase --autostash && git push && break; sleep 5; done

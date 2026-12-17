@@ -529,3 +529,9 @@ Updated: 2026-12-16 raat (r278+)
 - [ ] P32 agla hissa: 2015-22 announcement dates (dost-Claude 'next year 2022')
 - [ ] Chat me paste hue purane jawab (13_05,14_04,14_07,15_04,14_10,13_02,10_08,11_08, P26/P21d/P31/P32 answer.md) context-compaction me kho gaye; packet bundle files se aa chuke, sirf P2x notes missing (CSV hai)
 - [ ] auto_test PASS list (RSI2/200DMA family) survivor panel par hai — F&O survivorship-free par dohrao (r308 sabak)
+
+## CHAMPION SYSTEM (17 Dec 2026, Tosif: data scientist ki tarah, portfolio-star) — priority 1
+- [x] v1 robot: study/champion/champion_v1.py + .github/workflows/champion.yml (Shanivaar). Pehla nateeja: walk-forward 2008-26 CAGR 16.0% / DD −25% vs Sensex 9.2% / −49%; LOCKED holdout 2024H2-aaj −6.5% vs Sensex +4.1% (FAIL abhi). EW universe 25.8% vs Sensex 15% = survivorship ~10%/saal ki hawa.
+- [ ] v2: survivorship-free data — NSE index constituent history (Nifty 500/Smallcap, purane members incl. delisted) ya NSE index TRI series (Nifty200 Momentum30, Alpha LowVol30, LowVol50 — ETF mil jaate hain) se wahi test.
+- [ ] v2: quality factor (data/fund/raw.csv.gz RoE/debt) + valuation; rebalance cost/tax (STCG 20%, LTCG 12.5%) jodo.
+- [ ] v3 (F&O/intraday, Tosif: 5% jeetne walon me jaana hai): single-rule ki jagah features (gap, VIX, US raat, FII, OI, breadth, time) ka walk-forward model (logistic/GBM), cost+slippage ke baad expectancy; ek locked holdout.
