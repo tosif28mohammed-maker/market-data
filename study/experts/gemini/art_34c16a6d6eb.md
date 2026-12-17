@@ -1,11 +1,12 @@
-# Honasa Consumer block deal: Peak XV, Sequoia among investors likely to sell 10% stake
-स्रोत: transcript: LiveMint markets (article) · https://www.livemint.com/market/stock-market-news/honasa-consumer-block-deal-peak-xv-sequoia-among-investors-likely-to-sell-10-stake-report-11797434390378.html · Gemini ने पढ़ा 2026-12-16 21:00 UTC
+# Honasa Consumer block deal: Peak XV, Sequoia among investors likely to sell 10% stake: Report
+स्रोत: transcript: LiveMint markets (article) · https://www.livemint.com/market/stock-market-news/honasa-consumer-block-deal-peak-xv-sequoia-among-investors-likely-to-sell-10-stake-report-11797434390378.html · Gemini ने पढ़ा 2026-12-16 23:12 UTC
 
 ## Point-by-point
-- Block deals often create short-term price pressure due to the supply of shares at a discount (in this case, 5% below closing price).
-- The floor price of a block deal acts as a reference point for institutional valuation and can serve as a support or resistance level in the short term.
-- Fundamental turnaround in consumer stocks is often driven by EBITDA margin expansion and revenue growth in focus categories (e.g., beauty/personal care segment growing >40%).
+- Honasa Consumer (Mamaearth parent) block deal of 9.9% stake worth around ₹1,600 crore by Peak XV, Sequoia, and Redwood Trust.
+- Floor price set at ₹501 per share, representing a 5% discount to Wednesday's closing price of ₹527.
+- Stock performance context: Rebounded 167% from record low of ₹197 to ₹527, and up 84.4% in 2026 reaching a record high of ₹561.
+- Q2 FY27 Financials: Consolidated profit at ₹73.24 crore (up 86.72% YoY), revenue up 35.9% to ₹731.18 crore, and EBITDA nearly doubled to ₹93 crore.
+- Segment growth: Focus categories (beauty and personal care) grew over 40%, contributing >80% of business across general trade, modern trade, and e-commerce.
 
 ## Niyam
-- [known/yes] Monitor block deal floor price as a short-term support or resistance level for institutional stocks. | entry: N/A | exit: N/A | stop: N/A
-- [new/yes] Look for turnaround in FMCG/Consumer stocks when EBITDA growth significantly outpaces revenue growth and focus categories contribute >80% of business. | entry: Post-earnings confirmation of margin expansion | exit: When margin growth stagnates or revenue growth drops below mid-teens | stop: N/A
+- [known/partly] Monitor block deal floor price as a key reference level when early-stage institutional investors (PE/VC funds) execute large stake sales in newly listed consumer companies. | entry: Number not given | exit: Number not given | stop: Number not given
