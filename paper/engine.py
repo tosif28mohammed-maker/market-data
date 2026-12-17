@@ -324,6 +324,7 @@ if os.path.exists(USF) and 'BANKNIFTY' in DAY:
     us=pd.read_csv(USF,parse_dates=['date']).dropna(subset=['close']).drop_duplicates('date').set_index('date').sort_index().close
     mv=us.pct_change(); base=mv[(mv.index>='2013-01-01')&(mv.index<='2020-12-31')&~((mv.index>='2020-02-15')&(mv.index<='2020-06-30'))].dropna()
     lo_t,hi_t=base.quantile(0.1),base.quantile(0.9)
+    us_ab50=(us>us.rolling(50).mean()).to_dict()   # r314 (17 Dec): sirf tag/forward ginti ke liye, niyam nahi badla
     for sym,lot in (('BANKNIFTY',30),('NIFTY',65)):
         d=DAY[sym]; key=f'usfade_last_{sym}'; start=state.get(key) or '2025-12-31'
         for day in [x for x in d.index if str(x.date())>start]:
@@ -336,7 +337,7 @@ if os.path.exists(USF) and 'BANKNIFTY' in DAY:
                 hit=(side==1 and l<=stop) or (side==-1 and h>=stop); ex=stop if hit else c
                 pnl=side*(ex-o)*lot-100
                 j=dict(id=nid(),strategy='IDX_USFADE',symbol=f'{sym} FUT',side='Long' if side==1 else 'Short',qty=lot,entry_date=str(day.date()),entry_price=round(o,2),sl=round(stop,2),target=None,
-                       note=f"S&P {m*100:+.2f}% (सीमा {lo_t*100:.2f}/{hi_t*100:.2f}%)",exit_date=str(day.date()),exit_price=round(ex,2),exit_reason='SL 1%' if hit else '15:15 बंद',pnl_rs=round(pnl,0),
+                       note=f"S&P {m*100:+.2f}% (सीमा {lo_t*100:.2f}/{hi_t*100:.2f}%), S&P 50DMA {'ऊपर' if us_ab50.get(prev_us.index[-1],True) else 'नीचे'}",exit_date=str(day.date()),exit_price=round(ex,2),exit_reason='SL 1%' if hit else '15:15 बंद',pnl_rs=round(pnl,0),
                        mode='live' if str(day.date())>=LIVE_FROM else 'replay')
                 journal.append(j); USFADE_TODAY.setdefault(str(day.date()),[]).append(j)
             state[key]=str(day.date())
