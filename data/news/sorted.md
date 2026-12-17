@@ -1,48 +1,46 @@
-# छँटी हुई खबरें — 2026-12-16 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
+# छँटी हुई खबरें — 2026-12-17 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
 
-कुल headlines 1903, छँटी 1900, काम की (ताकत ≥3, fact, एक कहानी एक बार) 493, अफ़वाह/राय/clickbait 423
+कुल headlines 1160, छँटी 1110, काम की (ताकत ≥3, fact, एक कहानी एक बार) 346, अफ़वाह/राय/clickbait 199
 
-- [5/negative] index: Sensex settles 500 pts lower from day’s high, Nifty ends at 25,900: Key factors behind market decline - Moneycontrol.com
-- [5/negative] monetary policy: New York Fed President Williams points to more rate hikes, cites AI's impact - CNBC
-- [5/negative] monetary policy: The Federal Reserve Just Raised Rates For the Second Time in 2026, and It Expects 2 More Hikes in 2027. Here’s What History Says Happens Next. - Nasdaq
-- [5/negative] financial: Fed’s Musalem Says a ‘Few More’ Rate Hikes Needed to Tame Prices - Bloomberg
-- [5/negative] financial: Video Federal Reserve raises interest rates, ratcheting up inflation fight - ABC News - Breaking News, Latest News and Videos
-- [5/positive] crypto: Bitcoin Buyers Stack Over $250M In Orders Near $40K, Glassnode Warns A Retest Of Crypto Crash Low Is 'A Real Risk' - TradingView
-- [5/positive] FORTIS.NS: Fortis proposes 99.20% Gleneagles purchase, Rs 2,000 crore infusion - Multibagg AI
-- [5/negative] PSU Banks, IT: Sensex crashes over 800 points, Nifty sheds 215 points as PSU banks, IT stocks drag - BusinessLine
-- [5/mixed] Multi-sector: RBI keeps repo rate unchanged; Projects India’s real GDP growth for current fiscal at 6.9% | Akashvani News - News On AIR
-- [5/mixed] Multi-sector: RBI keeps repo rate unchanged at 5.25% in first policy of FY27 after ceasefire in West Asia conflict - DD News
-- [5/negative] Multi-sector: India's inflation stays above tolerance band, backing RBI’s steep rate hike - Reuters
-- [5/negative] Energy: Oil Prices Jump 6% as Iran Sets UAE Oil Port Ablaze, Strikes Vessels in Strait of Hormuz - EnergyNow.com
-- [4/none] rates: RBI’s MPC Decision: Repo Rate Kept Unchanged At 5.25% Once Again - Industry Odisha
-- [4/none] : India Budget 2027: All you need to know about India's economy ahead of Sitharaman's 10th consecutive Budge - The Economic Times
-- [4/positive] : India to buy $500bn of US goods under trade deal: How did they get here? - Al Jazeera
-- [4/positive] diamonds: US and India Agree to Trade Deal Granting ‘Preferential Access’ for Diamonds - Rapaport
-- [4/positive] : India and US sign interim trade deal, eyeing $500 billion target by 2030 - DW.com
-- [4/positive] index: द बोनस मार्केट अपडेट: अमेरिका के साथ ट्रेड डील के बाद बाजार में तेजी; सेंसेक्स 250 अंक चढ़ा, निफ्टी 26000 पार - Amar Ujala
-- [4/negative] commodity: Reserve Bank of Australia Governor Reveals Surprise Sale of 36 Tons of Gold, Raising $4.6 Billion, First in Nearly 30 Years - BigGo Finance
-- [4/positive] RICOAUTO: Why is Rico Auto Industries share price rising today? Auto ancillary stock zooms 12% - Check technical targets, outlook - Livemint
-- [4/positive] ATOM: Atomberg Technologies IPO subscribed 15.25 times so far on Day 2: 10 things to know from RHP - Upstox
-- [4/positive] BLACKBOX: Multibagger stock Black Box surges 8% on ₹5,000-crore data centre order - Business Standard  
-  जाँच: *   Headline: "Multibagger stock Black Box surges 8% on ₹5,000-crore data centre order - Business Standard"     *   Current Date: 2026-12-16     *   Task: Verify if this news is true (SACH), a rumor (AFWAH), old (PURANI), or unknown (PATA NAHI).     *   Constraint: One-line answer, include a short r
-- [4/negative] APOLLOMICRO: Apollo Micro Systems lists 1.4 crore shares at ₹114 following warrant conversion - scanx.trade  
-  जाँच: *   Headline: "Apollo Micro Systems lists 1.4 crore shares at ₹114 following warrant conversion - scanx.trade"     *   Date: 2026-12-16 (Today)     *   Task: Verify via Google Search.     *   Required Format: One line: [SACH / AFWAH / PURANI / PATA NAHI] + [short reason] + [source name].     *   Con
-- [4/positive] SAGARDEF: Sagar Defence likely to launch nearly Rs 3,400 crore IPO next week - The Economic Times  
-  जाँच: *   Headline: "Sagar Defence likely to launch nearly*   Headline: "Sagar Defence likely to launch nearly Rs 3,400 crore IPO next week - The Economic Times"     *   Current Date: 2026-12-16     *   Task: Verify if this news is true/false/old/unknown using Google Search.     *   Constraint: One-line a
-- [4/positive] VEDL: Vedanta Iron and Steel shares jump 5% as board approves merger of three companies. What shareholders must - The Economic Times
-- [4/positive] LT: Nvidia buys 14.04% stake in L&T’s LTN Compute for Rs 218.60 crore to expand AI infrastructure in India - Revoi.in
-- [4/positive] ABN: BlackRock fund to invest additional $162.7 million in India's Aditya Birla Renewables - The Economic Times
-- [4/negative] Solar: India solar module makers seek extension for imported cells, warn of severe shortage - Reuters
-- [4/positive] IOCL,AKASA: IndianOil, Akasa Air join hands to accelerate sustainable aviation fuel adoption in India - ET EnergyWorld
-- [4/positive] Trade: US concludes tariff agreement talks with Vietnam, India - Supply Chain Dive
-- [4/positive] Trade: Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways - CNBC
-- [4/positive] Trade: India, US sign joint statement wrapping up interim trade deal talks; Trump, Modi hail new chapter in ties | India News - Hindustan Times
-- [4/positive] Trade: US-India interim trade deal to open new opportunities for farmers, manufacturers: USTR - The New Indian Express
-- [4/negative] UNIONBANK,PNB,CANARA: Nifty PSU Bank index falls 2% after This Supreme Court order; Union Bank, PNB, Canara down up to 4%; Opportunity to buy? - Livemint
-- [4/negative] SPICEJET: SEBI to investigate resignation ‌of ‌auditors ⁠at ⁠SpiceJet; not to challenge ⁠court order in Jane Street case - BusinessLine  
-  जाँच: *   Task: Verify a specific news headline using Google Search.     *   Headline: "SEBI to investigate resignation of auditors at SpiceJet; not to challenge court order in Jane Street case - BusinessLine".     *   Current Date: 2026-12-16.     *   Required Output Format: One line: [SACH / AFWAH / PUR
-- [4/negative] SPICEJET: SEBI to examine SpiceJet auditor resignation - Moneycontrol.com
-- [4/negative] SPICEJET: Sebi examines SpiceJet auditor's exit over lack of supporting documents - Business Standard
-- [4/positive] : Vijay Kedia-backed stock surges 20% today - here’s the catalyst behind the rally - FlipItMoney
-- [4/mixed] Small-Cap: After 60% wealth erosion in last 1 year, ace investor Vijay Kedia sells 6 lk shares in this small-cap stock; up 5% today - Livemint
-- [4/positive] : Vijay Kedia Stock Hits 20% Upper Circuit in Today's Trading Session: Here's What's Driving the Rally - Trade Brains
+- [5/negative] Market: Sensex tanks 1000 pts intraday, Nifty below 25,650: Top factors behind fall - Business Standard
+- [5/negative] Currency: Rupee Ends At Record Low Of 72.98/$ - NDTV Profit
+- [5/negative] rates: The Federal Reserve Plans to Hike Interest Rates Again. What Does That Mean for the Crypto Market in 2027? - Nasdaq
+- [5/negative] rates: US Fed raises benchmark interest rate by 25 bps to 4%-4.25% amid elevated inflation - SCC Online
+- [5/positive] LT: Larsen & Toubro wins Rs 15,000 crore work order from Middle East client for offshore projects - scanx.trade
+- [4/positive] Foreign Investment: FIIs pour record $17.3 billion into Indian stocks: What changed? - The Economic Times
+- [4/negative] Banking: Bank of Maharashtra shares crash 12%, drags NIFTY PSU Bank index down 3%: What investors need to know - Upstox
+- [4/negative] Rates: RBI Repo Rate Hiked to 6% After Three Years: Home, Car and Personal Loan EMIs May Increase - LiveChennai
+- [4/positive] AXISBANK: India's FY28 growth pegged at 7.2%; RBI may raise rates by up to 50 bps: Axis Bank - The Economic Times
+- [4/positive] economy: Oxford Economics raises India’s 2027 growth forecast to 6.9%, sees another RBI rate hike - ThePrint
+- [4/positive] financial_services: Moneyview Q2FY27 Results: Net profit up 169% YoY, guides FY27 PAT above ₹800 crore - scanx.trade
+- [4/negative] SIPIND: SIP Industries Limited Approves Q2 Results, Auditors Flag Going Concern - Multibagg AI
+- [4/positive] BAJAHCST: Ace investor Vijay Kedia picks 3% stake in Bajaj Healthcare; stock rockets 11% - The Economic Times
+- [4/positive] Trade: India to buy $500bn of US goods under trade deal: How did they get here? - Al Jazeera
+- [4/positive] Trade: India signs FTA with EU, securing its third trade deal in four days - Forbes India
+- [4/positive] Trade: India, US finalise interim trade deal: what's in it for both sides? - Reuters
+- [4/positive] Trade: US, India sign trade deal on G20 summit sidelines - AFP.com
+- [4/positive] Trade: India and US sign interim trade deal, eyeing $500 billion target by 2030 - DW.com
+- [4/negative] indices: शेयर बाजार में चौतरफा बिकवाली, सेंसेक्स 923 अंक टूटा तो निफ्टी 25,700 के नीचे फिसला; निवेशकों के 5 लाख करोड - India TV Hindi
+- [4/negative] Gold: Gold Down 16% This Year as Australia's RBA Sells Half Its Gold Reserves and South Korea's Central Bank Makes First Purchase in 13 Years - BigGo Finance
+- [4/positive] IT: AI drives Indian IT sector's M&A deal value to record $6.6 billion in 2026 - Business Standard
+- [4/positive] AXISCADES: Axiscades Engineering Technologies wins Rs 600 crore order from Defence Laboratories for Radar and Sonar Systems - scanx.trade
+- [4/positive] Oil & Gas, Renewable Energy: Deep Industries Bags Major Three-Year ONGC Contract | Saatvik Green Energy Bags 100 MW Solar EPC Order | Top Buzzing Stocks Today - Equitymaster
+- [4/positive] APOLLO: Apollo Micro Systems secures Make-II order for SAVIOR-ASW - scanx.trade  
+  जाँच: *   Headline: "Apollo Micro Systems secures Make-II order for SAVIOR-ASW - scanx.trade"     *   Task: Verify if this news is true, false, old, or unknown using Google Search.     *   Current Date: 2026-12-17.     *   Output Format: One line: [SACH / AFWAH / PURANI / PATA NAHI] + [short reason] + [so
+- [4/negative] PSU banks: Maharashtra farm relief package, pension liabilities hit PSU bank stocks - Business Standard
+- [4/negative] ZYDZ: FDA presses Zydus for site remediation amid autoimmune drug rejection - Fierce Pharma  
+  जाँच: *   Headline: "FDA presses Zydus for site remediation amid autoimmune drug rejection - Fierce Pharma"     *   Current Date: 2026-12-17     *   Task: Verify if this news is true, fake, old, or unknown using Google Search.     *   Format: One line: [SACH / AFWAH / PURANI / PATA NAHI] + [short reason] 
+- [4/negative] GLENMARK: Glenmark Receives US FDA Clearance for ISB 2301 Clinical Trial; Shares Fall 0.37% - HDFC Sky
+- [4/mixed] pharma: Pharma Stocks Split as a Stroke Study Stumbles, a Reported Rhythm Deal Emerges and an FDA Letter Lands - Kalkine
+- [4/positive] NVDA: India-US trade deal chip math: Indian companies may spend up to $40 billion yearly on Nvidia, other US-made AI chips - Livemint
+- [4/none] IREN: Intel reports holding 1.3 million shares in Iren Limited - scanx.trade
+- [4/positive] : India agrees to spend $500 billion to buy American products: Trump - The Hindu
+- [4/positive] : India-US trade deal: From 17% tariffs to $500 billion purchases, 10 key things to know - Livemint
+- [4/mixed] : Trump says India to slash US tariffs, buy $500 billion in American goods; coal and automobiles in focus - SME Futures
+- [4/positive] Healthcare: Small-cap stock Bajaj Healthcare share price soars 13% after ace investor Vijay Kedia picks 3% stake; up 30% in 1 week - Livemint
+- [4/positive] Healthcare: Vijay Kedia Bajaj Healthcare Stake: 2.9% Buy, Stock Up 21% - Univest
+- [4/positive] HDFCBANK,AIRTEL,GROWW,ADANIENT: HDFC Bank, Airtel, Eternal, Groww, Adani Energy and more: Jefferies reveals top 10 stock picks for 2027; check full list - Livemint
+- [4/positive] AXISBANK,SUNPHARMA,BPCL,GROWW: Stock Picks Today: Axis Bank, Sun Pharma, BPCL, Groww, Nippon Life And More On Brokerages' Radar - NDTV Profit
+- [4/positive] COFORGE: HDFC Securities initiates coverage on Coforge with Buy rating. Check target price, upside potential - The Economic Times
+- [4/positive] POLYCAB,LODHA: M&M, Polycab, Lodha Developers among top stock picks; check fresh targets - Business Today
+- [4/positive] SBIN,HCLTECH,ICICIBANK: Sensex Stocks To Buy For 2027: SBI, HCLTech And ICICI Bank Lead Broker Picks As Morgan Stanley Sees 95,000 - International Business Times Australia
