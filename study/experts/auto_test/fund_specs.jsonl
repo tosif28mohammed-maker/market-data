@@ -847,3 +847,24 @@
 {"rule_id": "AI-6D6E1B", "spec": {"entry": "(rev_g>=15)&(loss==1)", "side": "long", "hold_months": 12}, "partial": "price <₹10 and upper‑circuit data not captured", "model": "openai/gpt-oss-120b"}
 {"rule_id": "AI-8408FD", "spec": {"entry": "(pe < 11) & (pb < 1.5)", "side": "long", "hold_months": 12}, "partial": "FY28E PE estimate, specific ROE improvement target, and expected re‑rating are not available in the provided fundamentals.", "model": "openai/gpt-oss-120b"}
 {"rule_id": "AI-B7C60D", "spec": null, "partial": "The rule relies on dark‑store count and strategic focus shift, which are not part of the listed fundamentals.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-53B474", "spec": null, "partial": "Core requires export order size for subsidiary; not available in fundamentals.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-3A75C6", "spec": null, "partial": "Core requires large order size relative to turnover; not available in fundamentals.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-1E3D1A", "spec": null, "partial": "Core requires client agreement renewal status; not available in fundamentals.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-B0EBA1", "spec": null, "partial": "Core requires NPA recovery data; not available in fundamentals.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-1F33CB", "spec": null, "partial": "Core requires IPO debut discount data; not available in fundamentals.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-28007D", "spec": null, "partial": "Core requires MoU signing data; not available in fundamentals.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-5C1AF0", "spec": null, "partial": "Core requires hyperscaler/OEM deal announcement data; not available in fundamentals.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-112D5A", "spec": null, "partial": "Core requires fund sector weighting; not applicable to single‑stock fundamentals.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-EA8D29", "spec": null, "partial": "Core requires portfolio allocation target; not applicable to per‑stock test.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-C90674", "spec": null, "partial": "Core compares two ETFs; not applicable to per‑stock fundamentals.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-6900E0", "spec": {"entry": "(mom12 > 0)", "side": "long", "hold_months": 12}, "partial": "Only return data available; cannot compare to defensive index or quantify significance.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-E54E31", "spec": null, "partial": "Rule refers to RoA target and qualitative factors (asset quality, leadership) not present in the variable list.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-D14D88", "spec": null, "partial": "Requires forward price‑to‑book multiple and its long‑term average, which are not provided.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-E26C08", "spec": null, "partial": "Requires forward price‑to‑book multiple and its long‑term average, which are not provided.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-F8B84D", "spec": null, "partial": "Needs sector price‑to‑book and its 5‑year average, not available in the dataset.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-1C99D3", "spec": {"entry": "(rev_g > 20) & (np_g > 50)", "side": "long", "hold_months": 12}, "partial": "Cannot test mutual‑fund holding changes; using annual revenue and profit growth as proxy.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-71A4F0", "spec": {"entry": "(np_g > 0) & (rev_g < 0)", "side": "long", "hold_months": 12}, "partial": "Cannot test mutual‑fund accumulation; using profit growth despite revenue dip as proxy.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-92E9D6", "spec": null, "partial": "Only P/B is available; peer‑group comparison required for valuation assessment.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-54B521", "spec": null, "partial": "Collection efficiency metric is not included in the provided variables.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-04B9A9", "spec": {"entry": "(div_y > 4) & (pe < 15)", "side": "long", "hold_months": 12}, "partial": "Market risk appetite not captured; thresholds for dividend yield and P/E are illustrative.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-0BBAF5", "spec": null, "partial": "The rule relies on retail net flow data, which is not among the listed fundamental variables, so no testable expression can be generated. It suggests a long bias when extreme retail selling occurs, but this cannot be evaluated with the available fundamentals.", "model": "openai/gpt-oss-120b"}
