@@ -1,36 +1,42 @@
-# Jhatka-watch — 16 Dec 2026 (f86)
+# Jhatka-watch — 17 Dec 2026 (f86)
 
 Seekh: bade gainer ka agle din peechha = fayda nahi; -10% volume wali giravat ke baad 60 din kamzori. Isliye ye list = 60 din AVOID.
 
 ## ⚠️ Hamari holdings mein jhatka
-- MAHABANK: 2026-12-16 GIRAVAT -10% vol 3x (-10.4%) → bechne par socho, stop jaancho
+- koi nahi ✅
 
-## Aaj naye (2)
-- INA (A) KAMZOR TREND mein +10% (peechha mat karo) +14.0%
-- MAHABANK (A) GIRAVAT -10% vol 3x -10.4%
+## Aaj naye (4)
+- HIMATSEIDE (B) KAMZOR TREND mein +10% (peechha mat karo) +11.0%
+- ORIENTELEC (B) KAMZOR TREND mein +10% (peechha mat karo) +14.7%
+- AWHCL (B) KAMZOR TREND mein +10% (peechha mat karo) +20.0%
+- RAYMONDLSL (A) KAMZOR TREND mein +10% (peechha mat karo) +12.3%
 
-## AVOID list (pichhle 60 din, 230 share) — data/shock_avoid.csv
-INA, MAHABANK, APEX, RICOAUTO, IXIGO, RAYMONDLSL, ADFFOODS, AVANTIFEED, HPL, SWIGGY, PATANJALI, PIIND, BUILDPRO, CMLL, SEPC, HIMATSEIDE, LAXMIDENTL, NIITLTD, NIITMTS, KELLTONTEC, AURIONPRO, TEMBO, ACI, VIKRAMSOLR, SOLARWORLD, INTELLECT, NACLIND, CARRARO, QUICKHEAL, SAKSOFT, OLAELEC, MARSONS, EXICOM, SKMEGGPROD, SOLEX, ANDHRSUGAR, HEGAM, DENTA, AFCONS, TEJASNET, INDOBORAX, HARDWYN, CENTENKA, KITEX, UNITECH, WAAREERTL, PRAJIND, GEOJITFSL, RENUKA, HUBTOWN, WINDMACHIN, TCIEXP, APLAPOLLO, JWL, KALAMANDIR, FISCHER, HITECH, INDIAGLYCO, ITI, TINNARUBR
+## AVOID list (pichhle 60 din, 229 share) — data/shock_avoid.csv
+HIMATSEIDE, ORIENTELEC, AWHCL, RAYMONDLSL, INA, WAKEFIT, JAIBALAJI, HPL, SINDHUTRAD, APEX, RICOAUTO, IXIGO, ADFFOODS, AVANTIFEED, SWIGGY, PIIND, PATANJALI, BUILDPRO, CMLL, SEPC, NIITMTS, KELLTONTEC, NIITLTD, LAXMIDENTL, SOLARWORLD, VIKRAMSOLR, ACI, TEMBO, AURIONPRO, NACLIND, INTELLECT, QUICKHEAL, OLAELEC, SAKSOFT, CARRARO, SOLEX, MARSONS, EXICOM, SKMEGGPROD, ANDHRSUGAR, HEGAM, DENTA, AFCONS, TEJASNET, HARDWYN, CENTENKA, KITEX, INDOBORAX, PRAJIND, UNITECH, WAAREERTL, GEOJITFSL, RENUKA, FISCHER, KALAMANDIR, JWL, HUBTOWN, TCIEXP, WINDMACHIN, APLAPOLLO
 
 ## Paper jaanch: list mein aane ke baad bazaar se kitna aage(+)/peeche(-) — minus = niyam sahi
-- GIRAVAT: 56 share, ausat -1.9%
-- KAMZOR : 172 share, ausat -4.9%
+- GIRAVAT: 55 share, ausat -2.2%
+- KAMZOR : 170 share, ausat -5.0%
 
-## Halchal alert — kuch bada ho sakta hai (disha PATA NAHI), 11 share
-- BAJAJHCARE (B) score 4: kal_+5%, RS_top10%, vol_5d_1.8x, 52w_high_paas
-- APLLTD (A) score 3: RS_top10%, vol_5d_1.8x, 52w_high_paas
+## Halchal alert — kuch bada ho sakta hai (disha PATA NAHI), 22 share
+- BLS (A) score 4: kal_+5%, RS_top10%, vol_5d_1.8x, nateeje_10din
+- INOXINDIA (A) score 4: kal_+5%, RS_top10%, vol_5d_1.8x, 52w_high_paas
+- HONASA (A) score 4: kal_+5%, RS_top10%, vol_5d_1.8x, 52w_high_paas
+- HLEGLAS (A) score 4: kal_+5%, RS_top10%, vol_5d_1.8x, 52w_high_paas
+- HUBTOWN (A) score 4: kal_+5%, RS_top10%, vol_5d_1.8x, 52w_high_paas ⚠️AVOID list
+- GLENMARK (A) score 4: kal_+5%, RS_top10%, vol_5d_1.8x, 52w_high_paas
+- SHREEJISPG (A) score 3: RS_top10%, vol_5d_1.8x, 52w_high_paas
+- UNIMECH (A) score 3: kal_+5%, RS_top10%, 52w_high_paas
+- QPOWER (A) score 3: kal_+5%, RS_top10%, 52w_high_paas
+- ATHERENERG (A) score 3: kal_+5%, RS_top10%, 52w_high_paas
+- INDOMIM (A) score 3: kal_+5%, RS_top10%, 52w_high_paas
 - KOTAKBANK (A) score 3: RS_top10%, 52w_high_paas, nateeje_10din
-- JUNIPER (B) score 3: kal_+5%, vol_5d_1.8x, nateeje_10din
-- GALAPREC (B) score 3: RS_top10%, vol_5d_1.8x, 52w_high_paas
-- QUICKHEAL (B) score 3: RS_top10%, vol_5d_1.8x, 52w_high_paas ⚠️AVOID list
-- ROTO (B) score 3: RS_top10%, vol_5d_1.8x, 52w_high_paas
-- INA (A) score 3: kal_+5%, vol_5d_1.8x, nateeje_10din ⚠️AVOID list
-- NELCAST (B) score 3: RS_top10%, vol_5d_1.8x, 52w_high_paas
-- HLEGLAS (A) score 3: RS_top10%, vol_5d_1.8x, 52w_high_paas
-- MANAKCOAT (B) score 3: RS_top10%, vol_5d_1.8x, 52w_high_paas
+- GREAVESCOT (A) score 3: kal_+5%, RS_top10%, 52w_high_paas
+- GOKEX (A) score 3: RS_top10%, vol_5d_1.8x, 52w_high_paas
+- APLLTD (A) score 3: RS_top10%, vol_5d_1.8x, 52w_high_paas
 - Live jaanch (151 purane alert): agle 5 din ki chaal aam share se 1.4x (1.0 = kuch khaas nahi)
 
 ## Mahine (21 din) ka hisaab — A/B
-Top 10 chadhe: QUICKHEAL +96%, EMUDHRA +83%, GREAVESCOT +55%, HMAAGRO +47%, HUBTOWN +45%, BAJAJHCARE +45%, SYNCOMF +43%, RATNAVEER +41%, NELCAST +41%, ARIS +40%
-Top 10 gire: VERANDA -42%, APLAPOLLO -30%, SEPC -28%, SPECTRUM -26%, EBGNG -25%, TRUALT -23%, PIIND -22%, SSWL -22%, TMB -22%, GKSL -21%
+Top 10 chadhe: QUICKHEAL +121%, EMUDHRA +70%, HUBTOWN +63%, GREAVESCOT +56%, SYNCOMF +49%, RATNAVEER +43%, BAJAJHCARE +42%, HMAAGRO +42%, NELCAST +42%, ARIS +40%
+Top 10 gire: VERANDA -43%, SEPC -33%, TCIEXP -26%, TRUALT -25%, SPECTRUM -24%, APLAPOLLO -24%, TMB -24%, SHANTIGOLD -23%, AYE -23%, SALASAR -23%
 (gire hue agle 3 mahine bhi aksar peeche — f86; chadhe hue mein aage koi khaas fayda nahi)

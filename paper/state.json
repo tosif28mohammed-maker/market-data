@@ -1,5 +1,5 @@
 {
- "last": "2026-12-15",
+ "last": "2026-12-17",
  "open": [
   {
    "id": "T00599",
@@ -9,12 +9,12 @@
    "qty": 531,
    "signal_date": "2026-11-19",
    "sl": 171.68,
-   "target": 193.76,
+   "target": 192.88,
    "note": "SMA 56: दूरी -6.4% (सीमा -6.1%); 2021-26 जीत 71%; RSI 40; MACD नीचे (मुड़ रहा); BB %B 0.15; 50 SMA नीचे, 200 SMA नीचे; 52w high से -27%; support 185.3 / resistance 208.9, volume 1.1x",
    "entry_date": "2026-11-20",
    "entry_price": 188.05,
-   "days": 16,
-   "mark": -5868.0
+   "days": 18,
+   "mark": -4620.0
   },
   {
    "id": "T00617",
@@ -28,7 +28,7 @@
    "note": "dist -8.7% (limit -4.2%)",
    "entry_date": "2026-11-25",
    "entry_price": 163.17,
-   "days": 15
+   "days": 17
   },
   {
    "id": "T00618",
@@ -42,7 +42,7 @@
    "note": "dist -3.9% (limit -3.4%)",
    "entry_date": "2026-11-25",
    "entry_price": 384.25,
-   "days": 15
+   "days": 17
   },
   {
    "id": "T00774",
@@ -56,57 +56,7 @@
    "note": "dist -2.9% (limit -2.4%)",
    "entry_date": "2026-12-11",
    "entry_price": 1985.1,
-   "days": 3
-  },
-  {
-   "id": "T00775",
-   "strategy": "EQ_DIP",
-   "symbol": "RELIANCE",
-   "side": "Buy",
-   "qty": 78,
-   "signal_date": "2026-12-10",
-   "sl": 1232.99,
-   "target": 1331.83,
-   "note": "dist -4.0% (limit -3.5%)",
-   "entry_date": "2026-12-11",
-   "entry_price": 1274.0,
-   "days": 3
-  },
-  {
-   "id": "T00804",
-   "strategy": "FUT_EXP",
-   "symbol": "NIFTY",
-   "side": "Long",
-   "qty": 65,
-   "entry_date": "2026-12-15",
-   "entry_price": 25900.6,
-   "sl": null,
-   "target": null,
-   "days": 0,
-   "note": "expiry-day close"
-  },
-  {
-   "id": "T00805",
-   "strategy": "OPT_BUY_EXP",
-   "symbol": "NIFTY 25900 CE",
-   "side": "Buy",
-   "qty": 65,
-   "entry_date": "2026-12-15",
-   "entry_price": 219.14,
-   "entry_val": 219.14111777581275,
-   "legs": [
-    [
-     "C",
-     25900,
-     1,
-     "2026-12-22"
-    ]
-   ],
-   "expiry": "2026-12-22",
-   "days": 0,
-   "sl": null,
-   "target": null,
-   "note": "VIX 14.2"
+   "days": 5
   },
   {
    "id": "T00806",
@@ -132,10 +82,11 @@
     ]
    ],
    "expiry": "2026-12-22",
-   "days": 0,
+   "days": 2,
    "sl": null,
    "target": null,
-   "note": "credit 71.5 pts, VIX 14.2"
+   "note": "credit 71.5 pts, VIX 14.2",
+   "mark": 1424.0
   },
   {
    "id": "T00807",
@@ -173,16 +124,84 @@
     ]
    ],
    "expiry": "2026-12-22",
-   "days": 0,
+   "days": 2,
    "sl": null,
    "target": null,
-   "note": "credit 49.9 pts, VIX 14.2"
+   "note": "credit 49.9 pts, VIX 14.2",
+   "mark": 924.0
+  },
+  {
+   "id": "T00817",
+   "strategy": "EQ_DIP",
+   "symbol": "SBIN",
+   "side": "Buy",
+   "qty": 93,
+   "signal_date": "2026-12-16",
+   "sl": 1038.02,
+   "target": 1111.67,
+   "note": "dist -3.4% (limit -3.4%)",
+   "entry_date": "2026-12-17",
+   "entry_price": 1074.0,
+   "days": 1
+  },
+  {
+   "id": "T00818",
+   "strategy": "EQ_FOCUS",
+   "symbol": "MAHABANK",
+   "side": "Buy",
+   "qty": 1054,
+   "signal_date": "2026-12-16",
+   "sl": 81.46,
+   "target": 103.26,
+   "note": "HMA 19: दूरी -9.7% (सीमा -4.0%); 2021-26 जीत 77%; RSI 46; MACD नीचे (मुड़ रहा); BB %B 0.17; 50 SMA ऊपर, 200 SMA ऊपर; 52w high से -12%; support 91.3 / resistance 107.6, volume 7.5x",
+   "entry_date": "2026-12-17",
+   "entry_price": 94.8,
+   "days": 1,
+   "mark": -1307.0
+  },
+  {
+   "id": "T00819",
+   "strategy": "EQ_FOCUS",
+   "symbol": "HUBTOWN",
+   "side": "Buy",
+   "qty": 393,
+   "signal_date": "2026-12-16",
+   "sl": 212.18,
+   "target": 282.19,
+   "note": "HMA 2: दूरी -1.8% (सीमा -1.6%); 2021-26 जीत 47%; RSI 74 (overbought); MACD ऊपर; BB %B 0.84; 50 SMA ऊपर, 200 SMA ऊपर; 52w high से -12%; support 165.4 / resistance 258.6, volume 3.0x",
+   "entry_date": "2026-12-17",
+   "entry_price": 254.0,
+   "days": 1,
+   "mark": 8316.0
   }
  ],
- "pending": [],
- "seq": 815,
- "gap_last": "2026-12-16",
- "usfade_last_BANKNIFTY": "2026-12-15",
- "usfade_last_NIFTY": "2026-12-15",
- "usfadeopt_last": "2026-12-15"
+ "pending": [
+  {
+   "id": "T00821",
+   "strategy": "EQ_DIP",
+   "symbol": "INFY",
+   "side": "Buy",
+   "qty": 0,
+   "signal_date": "2026-12-17",
+   "sl": 1042.36,
+   "target": 1165.48,
+   "note": "dist -6.0% (limit -4.9%)"
+  },
+  {
+   "id": "T00822",
+   "strategy": "EQ_DIP",
+   "symbol": "SHRIRAMFIN",
+   "side": "Buy",
+   "qty": 0,
+   "signal_date": "2026-12-17",
+   "sl": 835.85,
+   "target": 913.92,
+   "note": "dist -4.6% (limit -4.2%)"
+  }
+ ],
+ "seq": 830,
+ "gap_last": "2026-12-17",
+ "usfade_last_BANKNIFTY": "2026-12-17",
+ "usfade_last_NIFTY": "2026-12-17",
+ "usfadeopt_last": "2026-12-17"
 }
