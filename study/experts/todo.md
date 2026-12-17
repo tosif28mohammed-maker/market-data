@@ -514,3 +514,4 @@ Updated: 2026-12-16 raat (r278+)
 - [x] r305 test_queue batch 13 niyam (IPO issue-price/drawdown, 10x/7x volume, 40wMA, NR13, delivery, breadth+VIX, Markov) → AI-974EC3 काम का (guardrail: IPO dip mat kharido), baaki बेकार
 - [x] r306 index niyam (Nifty/BankNifty 2007-26, placebo 500): turn-of-month TOM8 काम का (जानकारी, r209 pushti); WR2, 3 lower closes, Double5, RSI5 reversal, QS exit, TOMX बेकार
 - [x] r307 r282 C (marubozu+support+delivery) gehri jaanch → बेकार
+- [x] r308 test_queue batch 2 (12 niyam): Nifty Shop survivor par +0.55 par F&O survivorship-free −0.14 → बेकार; 10d high + kamzor close jaankari; baaki बेकार
