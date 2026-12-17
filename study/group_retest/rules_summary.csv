@@ -2,3 +2,203 @@ rule_id,key,groups_pass,shares_pass,placebo,verdict
 AI-D8C5D0,relative strength stock holding during nifty correction buy,,0,0.0,FAIL
 AI-28ADEC,triple dma alignment 200 dma distance filter,,4,2.3,FAIL
 AI-CA3390,close above 20 sma buy,,3,0.7,FAIL
+AI-FC6627,50 ema cross above 200 ema buy,,0,0.7,FAIL
+AI-E7E7BD,50 ema cross below 200 ema sell,MID(V+4.32/H0.362),3,2.7,SUCCESS
+AI-22455F,ema crossover wait for retest entry,,0,0.0,FAIL
+AI-97A6AE,stop loss at retest candle extreme,,0,0.7,FAIL
+AI-3AF399,hold position until opposite crossover exit,,0,0.0,FAIL
+AI-D58D6A,buy gold after 20 percent weekly drop,IND:Chemicals(V+0.49/H0.582),5,6.0,SUCCESS
+AI-7290A3,buy dip below recent swing high,IND:Construction Materials(V+0.43/H-0.082);IND:Chemicals(V+0.69/H0.309),20,5.0,SUCCESS
+AI-2789E2,higher timeframe trend confirmation filter,,5,2.0,FAIL
+AI-F67D46,inverse head and shoulders neckline breakout buy,,8,3.7,FAIL
+AI-512952,silver breakout above long term support level,,5,4.3,FAIL
+AI-7A53BA,five sessions higher high higher low long entry,SMALL(V+6.71/H1.477),1,3.0,SUCCESS
+AI-A7FEFA,avoid trade if daily resistance too close,,2,6.3,FAIL
+AI-68BAF0,etf swing strategy 5 percent target,IND:Chemicals(V+0.63/H0.008),38,41.7,SUCCESS
+AI-1E8F89,etf step averaging minus 5 percent drop,,4,4.0,FAIL
+AI-05696F,etf fast rotation minus 2 percent drop,SMALL(V+0.35/H0.579),2,2.7,SUCCESS
+AI-06C048,ema 20 crosses 50 above sma 200,,1,0.3,FAIL
+AI-C05656,williamr 280 below minus 50 buy,,7,5.3,FAIL
+AI-E1AB7F,sma 20 above sma 50 long,SMALL(V+0.22/H0.053),8,3.3,SUCCESS
+AI-6C50C3,50 sma consolidation breakout buy,,0,0.0,ERROR name 'true' is not defined
+AI-E01025,resistance neckline breakout close buy,,0,0.0,FAIL
+AI-3BBDEB,index close below support level reversal,,0,0.0,FAIL
+AI-3B01BE,do not short above 200 sma,TOP50(V+0.68/H0.147);LARGE(V+0.71/H0.085);MID(V+0.65/H0.091);IND:Healthcare(V+0.54/H-0.293),15,16.3,SUCCESS
+AI-74C124,symmetrical triangle breakout high delivery volume buy,,1,9.7,FAIL
+AI-C63129,higher low and reclaim 200 dma buy,,4,2.0,FAIL
+AI-80F496,breakout neckline retest reversal buy,,6,5.7,FAIL
+AI-CB62F0,breakout above 3 day support base buy,,3,6.7,FAIL
+AI-8C6A46,stocks making new 52‑week highs,,12,2.0,SUCCESS
+AI-DEC2D6,gap scenario long trade,SMALL(V+0.04/H-0.005);IND:Consumer Durables(V+0.23/H0.124),6,9.3,SUCCESS
+AI-6E51F2,shriraam finance support reversal at 850,,0,0.0,FAIL
+AI-22E2E8,ipo price zone base buy with 750 stop 930 target,,0,0.3,FAIL
+AI-B45B7D,oversold pullback demand zone long,IND:Consumer Durables(V+0.45/H-0.631),57,42.7,SUCCESS
+AI-068BF9,sector downturn support reversal buy,IND:Consumer Durables(V+0.51/H-0.258),23,17.0,SUCCESS
+AI-077707,Aurobindo Pharma consolidation breakout buy,,0,0.3,FAIL
+AI-A0B521,BEML breakout pattern buy,,0,0.0,FAIL
+AI-7B3C2A,Canara Bank 20 DMA bounce buy,,1,0.3,FAIL
+AI-8A1F7F,rsi cross above 50 buy,,0,1.7,FAIL
+AI-18DC1F,50 dma 200 dma consolidation buy,,1,3.7,FAIL
+AI-715F1D,monthly rebalance top 20 relative strength stocks,SMALL(V+0.22/H-0.069);IND:Consumer Durables(V+0.03/H0.293),1,4.0,SUCCESS
+AI-2EA3CB,buy sharp crash with fundamental thesis,SMALL(V+0.14/H0.066),3,2.3,SUCCESS
+AI-CEC693,low volume volatility filter for microcaps,,0,0.0,FAIL
+AI-B2CCD5,swing trading take profit 1pct,,10,16.0,FAIL
+AI-08728F,post crisis two year expansion window,,0,0.0,FAIL
+AI-37AF12,short parabolic rally top rate of change,,63,25.0,FAIL
+AI-2178D8,trade only high win rate weekdays,,18,10.3,FAIL
+AI-79C49C,market structure 50 ema trend confirmation buy,,8,3.7,FAIL
+AI-F24954,ema bounce and support resistance sniper setup,,2,3.0,FAIL
+AI-EEE3A6,add to long only on profit,,5,3.7,FAIL
+AI-159529,Buy at open after 1.5% prior close drop,SMALL(V+0.06/H-0.148),12,9.7,SUCCESS
+AI-001B5F,spot gold close above 3800 bullish breakout,MID(V+0.34/H0.011);IND:Automobile and Auto Comp(V+0.44/H0.56),2,1.3,SUCCESS
+AI-A80B4F,spot silver close above 46.5 confirms uptrend,MID(V+0.02/H-0.033);SMALL(V+0.19/H-0.004);IND:Oil Gas & Consumable Fue(V+0.05/H-0.076);IND:Information Technology(V+0.47/H-0.128);IND:Automobile and Auto Comp(V+0.21/H0.294);IND:Construction(V+0.23/H-0.585);IND:Fast Moving Consumer Goo(V+0.02/H0.193);IND:Consumer Durables(V+0.35/H0.033);IND:Chemicals(V+0.36/H0.057),18,17.7,SUCCESS
+AI-515025,52-week high breakout with high volume,,10,2.7,SUCCESS
+AI-134F34,Finviz breakout >50 SMA >200 SMA avg vol >500k rv >1.5,,2,4.0,FAIL
+AI-F7D3A2,buy stock on 50 percent drawdown from high,IND:Automobile and Auto Comp(V+38.65/H-2.76),1,0.3,SUCCESS
+AI-F85CD2,buy on price breakout from sideways range,,5,5.3,FAIL
+AI-0790BE,52 week high with 10x average volume,,0,0.3,FAIL
+AI-35AEED,volume 30x average with price increase buy,,0,0.0,FAIL
+AI-0AE913,waaree renewable drop upper circuit buy,,5,3.0,FAIL
+AI-BDEEBF,rising 20 ma pullback bounce long,SMALL(V+0.14/H0.069),13,4.7,SUCCESS
+AI-1672A0,declining 20 ma pullback rejection short,MID(V+0.57/H0.564);IND:Services(V+0.42/H-1.957),26,14.0,SUCCESS
+AI-0B8EDB,200 sma support bounce long setup,,3,3.7,FAIL
+AI-435261,200 sma resistance rejection short setup,TOP50(V+6.05/H5.725);IND:Healthcare(V+1.07/H-3.154);IND:Realty(V+1.80/H1.622),19,19.7,SUCCESS
+AI-A7C7A6,short position fail to drop exit loss,,6,2.7,FAIL
+AI-E1CFF8,short on shooting star near resistance,,31,14.7,FAIL
+AI-586282,rising 50 ema breakout volume dry up,SMALL(V+1.92/H-1.313),8,7.0,SUCCESS
+AI-BE9CB6,failed breakout trap short strategy,TOP50(V+0.38/H-1.367);SMALL(V+0.61/H0.884);IND:Automobile and Auto Comp(V+0.21/H-0.706);IND:Fast Moving Consumer Goo(V+1.02/H0.597),36,20.3,SUCCESS
+AI-2D411D,consolidation near 20 ema volume dry up buy,IND:Consumer Durables(V+0.21/H1.553),17,13.3,SUCCESS
+FC-FB26D8,RIL buy reversal at 200 DMA,,0,0.0,FAIL
+FC-C7C96E,triangle and range breakout buy,,7,12.0,FAIL
+FC-A99243,200 dma reclaim with higher lows,,2,9.3,FAIL
+FC-2F672A,neckline retest pullback reversal buy,IND:Services(V+0.28/H-0.324),25,20.3,SUCCESS
+FC-FE5C40,3 day base breakout buy,,10,16.7,FAIL
+FC-22E590,vcp breakout above dmas consolidating volatility,,9,6.0,FAIL
+FC-C919EA,close above ipo listing day high,,2,7.0,FAIL
+FC-CBE54C,close above 50 sma buy,SMALL(V+3.19/H-0.517);IND:Capital Goods(V+3.22/H-0.072),7,3.0,SUCCESS
+AI-54B59D,sector etf momentum strategy above 200 sma,SMALL(V+0.18/H-0.022),8,7.7,SUCCESS
+AI-A3A52E,rsi drop scale in and close above high exit,IND:Consumer Services(V+0.37/H0.013);IND:Automobile and Auto Comp(V+0.10/H0.099);IND:Consumer Durables(V+0.20/H0.044);IND:Capital Goods(V+0.30/H-0.047),55,22.3,SUCCESS
+AI-0902FB,close above previous high exit,IND:Fast Moving Consumer Goo(V+0.95/H0.095),48,14.3,SUCCESS
+AI-EE9E12,first trading day of month buy,,26,3.0,SUCCESS
+AI-693259,turn of the month window hold,,10,12.0,FAIL
+AI-10B7D6,pullback buy above 200 sma,,17,2.0,SUCCESS
+AI-8EECAF,qqq short term mean reversion dip buy,LARGE(V+0.31/H0.196);MID(V+0.38/H-0.532);IND:Financial Services(V+0.30/H0.055);IND:Oil Gas & Consumable Fue(V+0.26/H-0.311);IND:Information Technology(V+0.21/H0.228);IND:Consumer Services(V+0.85/H0.727);IND:Automobile and Auto Comp(V+0.35/H-0.037);IND:Fast Moving Consumer Goo(V+0.31/H0.394);IND:Metals & Mining(V+0.36/H0.418);IND:Consumer Durables(V+0.66/H-0.461);IND:Healthcare(V+0.33/H0.185);IND:Capital Goods(V+0.45/H-0.137);IND:Services(V+0.27/H0.1),77,8.7,SUCCESS
+AI-695C4B,spy mean reversion scaling in rsi exit,IND:Construction(V+0.30/H0.153);IND:Consumer Durables(V+0.58/H0.767),85,21.7,SUCCESS
+AI-8F5DD6,buy rsi weakness exit on higher close,IND:Fast Moving Consumer Goo(V+0.95/H0.095),48,16.0,SUCCESS
+AI-B0777E,fdom spy long strategy,,26,3.7,SUCCESS
+AI-9CF148,turn of the month stock holding,,1,0.0,FAIL
+AI-E452D7,pullback long above 200 dma,IND:Consumer Durables(V+0.36/H-0.229),4,2.3,SUCCESS
+AI-CC4A9E,triple rsi pullback above 200dma,IND:Oil Gas & Consumable Fue(V+1.43/H-1.664);IND:Metals & Mining(V+0.10/H2.972),30,6.3,SUCCESS
+AI-3048EC,santa claus rally december buy,,7,2.3,FAIL
+AI-113908,russell annual rebalancing june july,,0,0.0,FAIL
+AI-316B87,turn of the month buy and hold,,9,6.7,FAIL
+AI-0540E0,williams r 2 cross below -90 buy,IND:Oil Gas & Consumable Fue(V+0.18/H0.944);IND:Fast Moving Consumer Goo(V+0.01/H-0.061);IND:Consumer Durables(V+0.11/H-0.669),39,32.7,SUCCESS
+AI-E9F771,third consecutive lower close overnight buy,,22,1.7,SUCCESS
+AI-65D674,third consecutive lower close next day exit,,23,8.3,SUCCESS
+AI-80FAE6,2 day rsi oversold overnight buy,,38,1.7,SUCCESS
+AI-87D6A7,2 day rsi oversold next day exit,,20,13.0,FAIL
+AI-6D5FAC,double 5 mean reversion buy above 200 sma,IND:Construction(V+1.04/H-0.835),12,5.7,SUCCESS
+AI-6DA550,multiple days down pullback buy setup,IND:Consumer Durables(V+0.48/H0.923),16,5.3,SUCCESS
+AI-47E1BB,bollinger band percent b oversold buy,SMALL(V+0.73/H-0.051);IND:Consumer Durables(V+0.12/H-0.256),19,4.0,SUCCESS
+AI-B48A16,r3 strategy 2 day rsi oversold buy,SMALL(V+0.34/H0.09);IND:Oil Gas & Consumable Fue(V+0.27/H-0.361),14,4.3,SUCCESS
+AI-9C75D9,rsi 30 and rsi 50 strategy buy,,2,8.0,FAIL
+AI-17DBD8,three day consecutive lower high lower low buy,,19,8.3,FAIL
+AI-0702B9,mean reversion rubber band sma 200 above 50,,8,9.3,FAIL
+AI-109612,bullish reversal rsi 35 lower low higher close,,4,4.0,FAIL
+AI-265529,bearish reversal rsi 65 higher high lower close,LARGE(V+0.19/H-0.456),27,15.0,SUCCESS
+AI-23D472,rsi drops below 35 exit above previous high,SMALL(V+0.08/H-0.046);IND:Automobile and Auto Comp(V+0.28/H-0.287);IND:Chemicals(V+0.41/H0.107),51,20.7,SUCCESS
+AI-4F20A9,averaging down rsi 50 entry and drop,,12,7.7,FAIL
+AI-09335A,russell rebalancing seasonal trade june to july,,0,0.0,FAIL
+AI-922235,weekly rsi mean reversion consumer staples,,0,0.0,FAIL
+AI-02912F,100 day high close breakout long entry,SMALL(V+8.53/H-0.089),10,2.3,SUCCESS
+AI-FB6E7F,25 day high close breakout volatile assets,,9,2.3,SUCCESS
+AI-E59255,rsi 2 oversold buy and overbought exit,IND:Financial Services(V+0.53/H-0.113);IND:Fast Moving Consumer Goo(V+0.87/H0.491);IND:Construction Materials(V+0.81/H-0.086),60,22.0,SUCCESS
+AI-54E0BA,growth vs value index moving average crossover,,1,0.7,FAIL
+AI-974EC3,ipo drawdown 30 to 50 percent buy,,2,3.3,FAIL
+AI-998510,lstm based one day ahead price prediction,,5,1.3,FAIL
+FC-771EDD,close above 200 sma buy,,4,2.7,FAIL
+FC-A63267,hindalco breakout buy daily,,5,7.7,FAIL
+FC-5EDDD6,bhel momentum buy daily,,5,4.0,FAIL
+FC-28027D,shalimar paints breakout reverse merger,,0,1.0,FAIL
+FC-CAC5A9,gap down open strong rebound close buy,,1,5.0,FAIL
+FC-D66C52,triangle breakout volume oi buy,,4,10.7,FAIL
+FC-9FCA5E,mean reversion 30 percent below 200 sma rsi oversold,SMALL(V+58.02/H3.758);IND:Financial Services(V+3.11/H1.139);IND:Automobile and Auto Comp(V+15.79/H3.865),0,0.0,SUCCESS
+FC-162887,close above 3300 breakout buy,,0,0.0,FAIL
+FC-3D9586,50 sma cross below 200 sma exit,,5,0.3,SUCCESS
+FC-B8EC7C,death cross gap resistance bearish candle short,TOP50(V+2.07/H-1.291);MID(V+1.56/H-2.55);IND:Consumer Services(V+0.98/H-0.316),23,20.0,SUCCESS
+FC-47D19B,consecutive higher high and higher low buy,,8,8.0,FAIL
+FC-6883DA,all time high breakout buy,,9,2.7,SUCCESS
+FC-F1E5F6,buy quality compounders after deep drawdown,SMALL(V+31.34/H1.055);IND:Automobile and Auto Comp(V+19.01/H16.653),0,0.3,SUCCESS
+FC-B15047,tight base higher low consolidation buy,,13,14.0,FAIL
+FC-15BBB1,pause then breakout with pullback add,,3,7.0,FAIL
+FC-F7F430,defence order win volume momentum buy,,1,3.3,FAIL
+FC-B54B2E,block deal volume surge price drop short,,0,0.0,FAIL
+FC-CE6660,10x volume at 52 week high buy,,0,0.0,FAIL
+FC-828729,parent block sale volume surge test,,5,3.0,FAIL
+FC-864880,30x volume sector momentum buy,,0,0.7,FAIL
+FC-750D65,skip indecision doji candles,IND:Consumer Durables(V+0.08/H0.025),3,2.0,SUCCESS
+FC-312037,daily rectangle breakout with pullback entry,TOP50(V+0.74/H0.634);LARGE(V+0.21/H1.001),0,0.0,SUCCESS
+FC-FCA5AD,buy stocks making new 52 week high,,2,0.7,FAIL
+FC-61D3D1,RS rank >=96 and RSI>50 long entry,,3,3.3,FAIL
+FC-9E0574,outperform during flat index,,0,0.0,FAIL
+FC-1E2C31,sell when close below 200-DMA,SMALL(V+0.34/H0.157),6,9.3,SUCCESS
+FC-84CE59,silver close above 21-dma long bias,,25,12.3,FAIL
+FC-D7A972,neckline patience long after sustain above neckline,,0,0.0,FAIL
+FC-21CEE4,horizontal support with 100/200 DMA confluence long,,0,0.0,FAIL
+FC-8C4619,Leaders after market bottom,,0,0.0,FAIL
+FC-7BBE87,Defence basket after deep correction,,0,0.0,FAIL
+FC-3DE91B,50-WEMA pharma bounce entry,IND:Construction(V+0.28/H-0.208),19,8.3,SUCCESS
+FC-7F3ACD,Stage-2 52-week-high sector entry,,15,5.7,FAIL
+FC-81DDE6,buy new ath after market fall,,1,3.7,FAIL
+FC-BAA911,rotate into lagging segments after large cap rally,,3,1.3,FAIL
+FC-8A134F,pre budget railway momentum long,IND:Automobile and Auto Comp(V+0.76/H0.328);IND:Healthcare(V+0.77/H0.604);IND:Construction Materials(V+1.76/H-3.682),18,1.0,SUCCESS
+FC-4E5C7D,breakout after 5 to 6 day consolidation,,2,9.3,FAIL
+FC-C1D2BB,volatility contraction base breakout near mas,,3,8.3,FAIL
+FC-7F545E,unfilled gap edges as support resistance,,6,8.0,FAIL
+FC-FFC4A4,double top breakdown on gap down day,LARGE(V+1.74/H-1.224),16,16.3,SUCCESS
+FC-2C5A78,six consecutive red weekly candles bearish,,15,19.3,FAIL
+FC-61E4A8,close above breakout at multi year high,,0,0.3,FAIL
+FC-26E3D9,four session higher highs and higher lows,,6,4.3,FAIL
+FC-751315,weekly bullish engulfing buy setup,,0,0.3,FAIL
+FC-6D11F3,etf minus 1.5 percent dip buy,,48,39.7,FAIL
+FC-AFD783,weekly lower highs daily close below 20-dma short,,18,18.7,FAIL
+FC-6EADBC,life high stock buy dip to 20-dema,,0,0.0,FAIL
+FC-EC14C9,buy at 61.8 percent retracement close,IND:Oil Gas & Consumable Fue(V+0.06/H-0.007);IND:Healthcare(V+0.32/H0.37);IND:Chemicals(V+0.15/H0.305),55,14.3,SUCCESS
+FC-B2F8FE,sector rs trendline breakout stock at 200-dma,,1,3.7,FAIL
+FC-F0B774,bullish marubozu at trendline support volume buy,,8,4.0,FAIL
+FC-E7029E,close above swing high after fall,,9,4.0,FAIL
+FC-92D03D,ipo price support zone buy,,11,13.3,FAIL
+FC-2604F4,fall 14 percent in 15 sessions bounce,IND:Consumer Services(V+0.40/H0.556);IND:Automobile and Auto Comp(V+0.48/H0.136),65,16.7,SUCCESS
+FC-6C59CA,multi touch annual support buy,,3,4.7,FAIL
+FC-E80AEB,20 dma bounce close near high,,15,11.7,FAIL
+FC-57EB93,one day pullback green follow through,,22,45.7,FAIL
+FC-1D680D,margin hike flush bottom high volume buy,,3,2.7,FAIL
+FC-0E0A71,long when close above doji high,SMALL(V+4.74/H0.953);IND:Automobile and Auto Comp(V+0.98/H-0.879),18,2.7,SUCCESS
+FC-85D9C9,buy narrow range consolidation near ema,,1,5.0,FAIL
+FC-869290,new 52 week high while index in drawdown,,0,0.0,FAIL
+FC-4334EF,smallcap 100 support at 100 dema buy,,0,6.0,FAIL
+FC-1944D9,buy near 200 ema support daily,,4,3.0,FAIL
+FC-B7E02A,open equals low closing near high buy next day,,18,13.0,FAIL
+FC-AF4563,triple timeframe multi week range breakout,,5,4.0,FAIL
+FC-9C323B,skip entry when entry stop gap large,,11,3.0,SUCCESS
+FC-9671DC,breakout pullback to moving average buy,,5,4.7,FAIL
+FC-8882CC,after down days strong up day reversal,,0,0.0,FAIL
+FC-5089B6,three rule bullish candle trend continuation,SMALL(V+0.77/H0.147),19,6.7,SUCCESS
+FC-2F5353,three rule bearish candle trend continuation,,35,14.7,FAIL
+FC-CD78BB,breakout from 8 day consolidation buy,,0,0.3,FAIL
+FC-EEC94A,monthly uptrend fresh daily breakout buy,,5,8.3,FAIL
+FC-8C8977,breakout continuation buy targets set,,1,3.0,FAIL
+FC-F7E6CA,two week turnaround buy levels,,4,3.7,FAIL
+FC-D82C3B,bullish candle at day high after fall,IND:Fast Moving Consumer Goo(V+0.88/H-2.38),0,0.7,SUCCESS
+FC-69366B,within 5 percent of 52 week high buy,,7,2.7,FAIL
+FC-010649,break of 20 ma target 50 ma,LARGE(V+0.64/H0.925),43,31.7,SUCCESS
+FC-4BFC4C,ath breakout day follow through buy day 2,,0,0.0,FAIL
+FC-73458A,move sl to breakeven at 1r profit,,5,3.3,FAIL
+FC-89FCBC,range breakout after sideways sessions,,8,7.7,FAIL
+FC-C001A3,sector momentum follow through buy,,1,10.0,FAIL
+FC-D58653,consumption momentum follow through buy,,1,6.3,FAIL
+FC-A6D26D,relative strength breakout buy weak market,,13,5.3,FAIL
+FC-DD2A02,relative strength buy weak market,IND:Fast Moving Consumer Goo(V+0.33/H0.478);IND:Healthcare(V+0.08/H0.623),19,14.3,SUCCESS
+FC-CD6203,breakout above two week resistance buy,,9,13.0,FAIL
+FC-F8A56E,buy pullback to 20 dma uptrend,,4,4.7,FAIL
+FC-9E1BCA,bounce off 200 dma above all mas buy,,6,4.0,FAIL

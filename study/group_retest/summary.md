@@ -1,12 +1,211 @@
 # Group + per-share re-test — robot (2026-12-17)
 
-Niyam jaanche: 3 | SUCCESS (koi group ya kai shares par, placebo se zyada): 0 | FAIL: 3
+Niyam jaanche: 203 | SUCCESS (koi group ya kai shares par, placebo se zyada): 70 | FAIL: 132
 
 ## SUCCESS list (aage Claude judge kare; holdout column dekho)
 
+- AI-E7E7BD 50 ema cross below 200 ema sell: groups [MID(V+4.32/H0.362)] | shares 3 (tukke se ~2.7)
+- AI-D58D6A buy gold after 20 percent weekly drop: groups [IND:Chemicals(V+0.49/H0.582)] | shares 5 (tukke se ~6.0)
+- AI-7290A3 buy dip below recent swing high: groups [IND:Construction Materials(V+0.43/H-0.082);IND:Chemicals(V+0.69/H0.309)] | shares 20 (tukke se ~5.0)
+- AI-7A53BA five sessions higher high higher low long entry: groups [SMALL(V+6.71/H1.477)] | shares 1 (tukke se ~3.0)
+- AI-68BAF0 etf swing strategy 5 percent target: groups [IND:Chemicals(V+0.63/H0.008)] | shares 38 (tukke se ~41.7)
+- AI-05696F etf fast rotation minus 2 percent drop: groups [SMALL(V+0.35/H0.579)] | shares 2 (tukke se ~2.7)
+- AI-E1AB7F sma 20 above sma 50 long: groups [SMALL(V+0.22/H0.053)] | shares 8 (tukke se ~3.3)
+- AI-3B01BE do not short above 200 sma: groups [TOP50(V+0.68/H0.147);LARGE(V+0.71/H0.085);MID(V+0.65/H0.091);IND:Healthcare(V+0.54/H-0.293)] | shares 15 (tukke se ~16.3)
+- AI-8C6A46 stocks making new 52‑week highs: groups [nan] | shares 12 (tukke se ~2.0)
+- AI-DEC2D6 gap scenario long trade: groups [SMALL(V+0.04/H-0.005);IND:Consumer Durables(V+0.23/H0.124)] | shares 6 (tukke se ~9.3)
+- AI-B45B7D oversold pullback demand zone long: groups [IND:Consumer Durables(V+0.45/H-0.631)] | shares 57 (tukke se ~42.7)
+- AI-068BF9 sector downturn support reversal buy: groups [IND:Consumer Durables(V+0.51/H-0.258)] | shares 23 (tukke se ~17.0)
+- AI-715F1D monthly rebalance top 20 relative strength stocks: groups [SMALL(V+0.22/H-0.069);IND:Consumer Durables(V+0.03/H0.293)] | shares 1 (tukke se ~4.0)
+- AI-2EA3CB buy sharp crash with fundamental thesis: groups [SMALL(V+0.14/H0.066)] | shares 3 (tukke se ~2.3)
+- AI-159529 Buy at open after 1.5% prior close drop: groups [SMALL(V+0.06/H-0.148)] | shares 12 (tukke se ~9.7)
+- AI-001B5F spot gold close above 3800 bullish breakout: groups [MID(V+0.34/H0.011);IND:Automobile and Auto Comp(V+0.44/H0.56)] | shares 2 (tukke se ~1.3)
+- AI-A80B4F spot silver close above 46.5 confirms uptrend: groups [MID(V+0.02/H-0.033);SMALL(V+0.19/H-0.004);IND:Oil Gas & Consumable Fue(V+0.05/H-0.076);IND:Information Technology(V+0.47/H-0.128);IND:Automobile and Auto Comp(V+0.21/H0.294);IND:Construction(V+0.23/H-0.585);IND:Fast Moving Consumer Goo(V+0.02/H0.193);IND:Consumer Durables(V+0.35/H0.033);IND:Chemicals(V+0.36/H0.057)] | shares 18 (tukke se ~17.7)
+- AI-515025 52-week high breakout with high volume: groups [nan] | shares 10 (tukke se ~2.7)
+- AI-F7D3A2 buy stock on 50 percent drawdown from high: groups [IND:Automobile and Auto Comp(V+38.65/H-2.76)] | shares 1 (tukke se ~0.3)
+- AI-BDEEBF rising 20 ma pullback bounce long: groups [SMALL(V+0.14/H0.069)] | shares 13 (tukke se ~4.7)
+- AI-1672A0 declining 20 ma pullback rejection short: groups [MID(V+0.57/H0.564);IND:Services(V+0.42/H-1.957)] | shares 26 (tukke se ~14.0)
+- AI-435261 200 sma resistance rejection short setup: groups [TOP50(V+6.05/H5.725);IND:Healthcare(V+1.07/H-3.154);IND:Realty(V+1.80/H1.622)] | shares 19 (tukke se ~19.7)
+- AI-586282 rising 50 ema breakout volume dry up: groups [SMALL(V+1.92/H-1.313)] | shares 8 (tukke se ~7.0)
+- AI-BE9CB6 failed breakout trap short strategy: groups [TOP50(V+0.38/H-1.367);SMALL(V+0.61/H0.884);IND:Automobile and Auto Comp(V+0.21/H-0.706);IND:Fast Moving Consumer Goo(V+1.02/H0.597)] | shares 36 (tukke se ~20.3)
+- AI-2D411D consolidation near 20 ema volume dry up buy: groups [IND:Consumer Durables(V+0.21/H1.553)] | shares 17 (tukke se ~13.3)
+- FC-2F672A neckline retest pullback reversal buy: groups [IND:Services(V+0.28/H-0.324)] | shares 25 (tukke se ~20.3)
+- FC-CBE54C close above 50 sma buy: groups [SMALL(V+3.19/H-0.517);IND:Capital Goods(V+3.22/H-0.072)] | shares 7 (tukke se ~3.0)
+- AI-54B59D sector etf momentum strategy above 200 sma: groups [SMALL(V+0.18/H-0.022)] | shares 8 (tukke se ~7.7)
+- AI-A3A52E rsi drop scale in and close above high exit: groups [IND:Consumer Services(V+0.37/H0.013);IND:Automobile and Auto Comp(V+0.10/H0.099);IND:Consumer Durables(V+0.20/H0.044);IND:Capital Goods(V+0.30/H-0.047)] | shares 55 (tukke se ~22.3)
+- AI-0902FB close above previous high exit: groups [IND:Fast Moving Consumer Goo(V+0.95/H0.095)] | shares 48 (tukke se ~14.3)
+- AI-EE9E12 first trading day of month buy: groups [nan] | shares 26 (tukke se ~3.0)
+- AI-10B7D6 pullback buy above 200 sma: groups [nan] | shares 17 (tukke se ~2.0)
+- AI-8EECAF qqq short term mean reversion dip buy: groups [LARGE(V+0.31/H0.196);MID(V+0.38/H-0.532);IND:Financial Services(V+0.30/H0.055);IND:Oil Gas & Consumable Fue(V+0.26/H-0.311);IND:Information Technology(V+0.21/H0.228);IND:Consumer Services(V+0.85/H0.727);IND:Automobile and Auto Comp(V+0.35/H-0.037);IND:Fast Moving Consumer Goo(V+0.31/H0.394);IND:Metals & Mining(V+0.36/H0.418);IND:Consumer Durables(V+0.66/H-0.461);IND:Healthcare(V+0.33/H0.185);IND:Capital Goods(V+0.45/H-0.137);IND:Services(V+0.27/H0.1)] | shares 77 (tukke se ~8.7)
+- AI-695C4B spy mean reversion scaling in rsi exit: groups [IND:Construction(V+0.30/H0.153);IND:Consumer Durables(V+0.58/H0.767)] | shares 85 (tukke se ~21.7)
+- AI-8F5DD6 buy rsi weakness exit on higher close: groups [IND:Fast Moving Consumer Goo(V+0.95/H0.095)] | shares 48 (tukke se ~16.0)
+- AI-B0777E fdom spy long strategy: groups [nan] | shares 26 (tukke se ~3.7)
+- AI-E452D7 pullback long above 200 dma: groups [IND:Consumer Durables(V+0.36/H-0.229)] | shares 4 (tukke se ~2.3)
+- AI-CC4A9E triple rsi pullback above 200dma: groups [IND:Oil Gas & Consumable Fue(V+1.43/H-1.664);IND:Metals & Mining(V+0.10/H2.972)] | shares 30 (tukke se ~6.3)
+- AI-0540E0 williams r 2 cross below -90 buy: groups [IND:Oil Gas & Consumable Fue(V+0.18/H0.944);IND:Fast Moving Consumer Goo(V+0.01/H-0.061);IND:Consumer Durables(V+0.11/H-0.669)] | shares 39 (tukke se ~32.7)
+- AI-E9F771 third consecutive lower close overnight buy: groups [nan] | shares 22 (tukke se ~1.7)
+- AI-65D674 third consecutive lower close next day exit: groups [nan] | shares 23 (tukke se ~8.3)
+- AI-80FAE6 2 day rsi oversold overnight buy: groups [nan] | shares 38 (tukke se ~1.7)
+- AI-6D5FAC double 5 mean reversion buy above 200 sma: groups [IND:Construction(V+1.04/H-0.835)] | shares 12 (tukke se ~5.7)
+- AI-6DA550 multiple days down pullback buy setup: groups [IND:Consumer Durables(V+0.48/H0.923)] | shares 16 (tukke se ~5.3)
+- AI-47E1BB bollinger band percent b oversold buy: groups [SMALL(V+0.73/H-0.051);IND:Consumer Durables(V+0.12/H-0.256)] | shares 19 (tukke se ~4.0)
+- AI-B48A16 r3 strategy 2 day rsi oversold buy: groups [SMALL(V+0.34/H0.09);IND:Oil Gas & Consumable Fue(V+0.27/H-0.361)] | shares 14 (tukke se ~4.3)
+- AI-265529 bearish reversal rsi 65 higher high lower close: groups [LARGE(V+0.19/H-0.456)] | shares 27 (tukke se ~15.0)
+- AI-23D472 rsi drops below 35 exit above previous high: groups [SMALL(V+0.08/H-0.046);IND:Automobile and Auto Comp(V+0.28/H-0.287);IND:Chemicals(V+0.41/H0.107)] | shares 51 (tukke se ~20.7)
+- AI-02912F 100 day high close breakout long entry: groups [SMALL(V+8.53/H-0.089)] | shares 10 (tukke se ~2.3)
+- AI-FB6E7F 25 day high close breakout volatile assets: groups [nan] | shares 9 (tukke se ~2.3)
+- AI-E59255 rsi 2 oversold buy and overbought exit: groups [IND:Financial Services(V+0.53/H-0.113);IND:Fast Moving Consumer Goo(V+0.87/H0.491);IND:Construction Materials(V+0.81/H-0.086)] | shares 60 (tukke se ~22.0)
+- FC-9FCA5E mean reversion 30 percent below 200 sma rsi oversold: groups [SMALL(V+58.02/H3.758);IND:Financial Services(V+3.11/H1.139);IND:Automobile and Auto Comp(V+15.79/H3.865)] | shares 0 (tukke se ~0.0)
+- FC-3D9586 50 sma cross below 200 sma exit: groups [nan] | shares 5 (tukke se ~0.3)
+- FC-B8EC7C death cross gap resistance bearish candle short: groups [TOP50(V+2.07/H-1.291);MID(V+1.56/H-2.55);IND:Consumer Services(V+0.98/H-0.316)] | shares 23 (tukke se ~20.0)
+- FC-6883DA all time high breakout buy: groups [nan] | shares 9 (tukke se ~2.7)
+- FC-F1E5F6 buy quality compounders after deep drawdown: groups [SMALL(V+31.34/H1.055);IND:Automobile and Auto Comp(V+19.01/H16.653)] | shares 0 (tukke se ~0.3)
+- FC-750D65 skip indecision doji candles: groups [IND:Consumer Durables(V+0.08/H0.025)] | shares 3 (tukke se ~2.0)
+- FC-312037 daily rectangle breakout with pullback entry: groups [TOP50(V+0.74/H0.634);LARGE(V+0.21/H1.001)] | shares 0 (tukke se ~0.0)
+- FC-1E2C31 sell when close below 200-DMA: groups [SMALL(V+0.34/H0.157)] | shares 6 (tukke se ~9.3)
+- FC-3DE91B 50-WEMA pharma bounce entry: groups [IND:Construction(V+0.28/H-0.208)] | shares 19 (tukke se ~8.3)
+- FC-8A134F pre budget railway momentum long: groups [IND:Automobile and Auto Comp(V+0.76/H0.328);IND:Healthcare(V+0.77/H0.604);IND:Construction Materials(V+1.76/H-3.682)] | shares 18 (tukke se ~1.0)
+- FC-FFC4A4 double top breakdown on gap down day: groups [LARGE(V+1.74/H-1.224)] | shares 16 (tukke se ~16.3)
+- FC-EC14C9 buy at 61.8 percent retracement close: groups [IND:Oil Gas & Consumable Fue(V+0.06/H-0.007);IND:Healthcare(V+0.32/H0.37);IND:Chemicals(V+0.15/H0.305)] | shares 55 (tukke se ~14.3)
+- FC-2604F4 fall 14 percent in 15 sessions bounce: groups [IND:Consumer Services(V+0.40/H0.556);IND:Automobile and Auto Comp(V+0.48/H0.136)] | shares 65 (tukke se ~16.7)
+- FC-0E0A71 long when close above doji high: groups [SMALL(V+4.74/H0.953);IND:Automobile and Auto Comp(V+0.98/H-0.879)] | shares 18 (tukke se ~2.7)
+- FC-9C323B skip entry when entry stop gap large: groups [nan] | shares 11 (tukke se ~3.0)
+- FC-5089B6 three rule bullish candle trend continuation: groups [SMALL(V+0.77/H0.147)] | shares 19 (tukke se ~6.7)
+- FC-D82C3B bullish candle at day high after fall: groups [IND:Fast Moving Consumer Goo(V+0.88/H-2.38)] | shares 0 (tukke se ~0.7)
+- FC-010649 break of 20 ma target 50 ma: groups [LARGE(V+0.64/H0.925)] | shares 43 (tukke se ~31.7)
+- FC-DD2A02 relative strength buy weak market: groups [IND:Fast Moving Consumer Goo(V+0.33/H0.478);IND:Healthcare(V+0.08/H0.623)] | shares 19 (tukke se ~14.3)
 
 ## FAIL list (kahin nahi chala — kisi group me bhi nahi, shares placebo jitne)
 
 - AI-D8C5D0 relative strength stock holding during nifty correction buy
 - AI-28ADEC triple dma alignment 200 dma distance filter
 - AI-CA3390 close above 20 sma buy
+- AI-FC6627 50 ema cross above 200 ema buy
+- AI-22455F ema crossover wait for retest entry
+- AI-97A6AE stop loss at retest candle extreme
+- AI-3AF399 hold position until opposite crossover exit
+- AI-2789E2 higher timeframe trend confirmation filter
+- AI-F67D46 inverse head and shoulders neckline breakout buy
+- AI-512952 silver breakout above long term support level
+- AI-A7FEFA avoid trade if daily resistance too close
+- AI-1E8F89 etf step averaging minus 5 percent drop
+- AI-06C048 ema 20 crosses 50 above sma 200
+- AI-C05656 williamr 280 below minus 50 buy
+- AI-E01025 resistance neckline breakout close buy
+- AI-3BBDEB index close below support level reversal
+- AI-74C124 symmetrical triangle breakout high delivery volume buy
+- AI-C63129 higher low and reclaim 200 dma buy
+- AI-80F496 breakout neckline retest reversal buy
+- AI-CB62F0 breakout above 3 day support base buy
+- AI-6E51F2 shriraam finance support reversal at 850
+- AI-22E2E8 ipo price zone base buy with 750 stop 930 target
+- AI-077707 Aurobindo Pharma consolidation breakout buy
+- AI-A0B521 BEML breakout pattern buy
+- AI-7B3C2A Canara Bank 20 DMA bounce buy
+- AI-8A1F7F rsi cross above 50 buy
+- AI-18DC1F 50 dma 200 dma consolidation buy
+- AI-CEC693 low volume volatility filter for microcaps
+- AI-B2CCD5 swing trading take profit 1pct
+- AI-08728F post crisis two year expansion window
+- AI-37AF12 short parabolic rally top rate of change
+- AI-2178D8 trade only high win rate weekdays
+- AI-79C49C market structure 50 ema trend confirmation buy
+- AI-F24954 ema bounce and support resistance sniper setup
+- AI-EEE3A6 add to long only on profit
+- AI-134F34 Finviz breakout >50 SMA >200 SMA avg vol >500k rv >1.5
+- AI-F85CD2 buy on price breakout from sideways range
+- AI-0790BE 52 week high with 10x average volume
+- AI-35AEED volume 30x average with price increase buy
+- AI-0AE913 waaree renewable drop upper circuit buy
+- AI-0B8EDB 200 sma support bounce long setup
+- AI-A7C7A6 short position fail to drop exit loss
+- AI-E1CFF8 short on shooting star near resistance
+- FC-FB26D8 RIL buy reversal at 200 DMA
+- FC-C7C96E triangle and range breakout buy
+- FC-A99243 200 dma reclaim with higher lows
+- FC-FE5C40 3 day base breakout buy
+- FC-22E590 vcp breakout above dmas consolidating volatility
+- FC-C919EA close above ipo listing day high
+- AI-693259 turn of the month window hold
+- AI-9CF148 turn of the month stock holding
+- AI-3048EC santa claus rally december buy
+- AI-113908 russell annual rebalancing june july
+- AI-316B87 turn of the month buy and hold
+- AI-87D6A7 2 day rsi oversold next day exit
+- AI-9C75D9 rsi 30 and rsi 50 strategy buy
+- AI-17DBD8 three day consecutive lower high lower low buy
+- AI-0702B9 mean reversion rubber band sma 200 above 50
+- AI-109612 bullish reversal rsi 35 lower low higher close
+- AI-4F20A9 averaging down rsi 50 entry and drop
+- AI-09335A russell rebalancing seasonal trade june to july
+- AI-922235 weekly rsi mean reversion consumer staples
+- AI-54E0BA growth vs value index moving average crossover
+- AI-974EC3 ipo drawdown 30 to 50 percent buy
+- AI-998510 lstm based one day ahead price prediction
+- FC-771EDD close above 200 sma buy
+- FC-A63267 hindalco breakout buy daily
+- FC-5EDDD6 bhel momentum buy daily
+- FC-28027D shalimar paints breakout reverse merger
+- FC-CAC5A9 gap down open strong rebound close buy
+- FC-D66C52 triangle breakout volume oi buy
+- FC-162887 close above 3300 breakout buy
+- FC-47D19B consecutive higher high and higher low buy
+- FC-B15047 tight base higher low consolidation buy
+- FC-15BBB1 pause then breakout with pullback add
+- FC-F7F430 defence order win volume momentum buy
+- FC-B54B2E block deal volume surge price drop short
+- FC-CE6660 10x volume at 52 week high buy
+- FC-828729 parent block sale volume surge test
+- FC-864880 30x volume sector momentum buy
+- FC-FCA5AD buy stocks making new 52 week high
+- FC-61D3D1 RS rank >=96 and RSI>50 long entry
+- FC-9E0574 outperform during flat index
+- FC-84CE59 silver close above 21-dma long bias
+- FC-D7A972 neckline patience long after sustain above neckline
+- FC-21CEE4 horizontal support with 100/200 DMA confluence long
+- FC-8C4619 Leaders after market bottom
+- FC-7BBE87 Defence basket after deep correction
+- FC-7F3ACD Stage-2 52-week-high sector entry
+- FC-81DDE6 buy new ath after market fall
+- FC-BAA911 rotate into lagging segments after large cap rally
+- FC-4E5C7D breakout after 5 to 6 day consolidation
+- FC-C1D2BB volatility contraction base breakout near mas
+- FC-7F545E unfilled gap edges as support resistance
+- FC-2C5A78 six consecutive red weekly candles bearish
+- FC-61E4A8 close above breakout at multi year high
+- FC-26E3D9 four session higher highs and higher lows
+- FC-751315 weekly bullish engulfing buy setup
+- FC-6D11F3 etf minus 1.5 percent dip buy
+- FC-AFD783 weekly lower highs daily close below 20-dma short
+- FC-6EADBC life high stock buy dip to 20-dema
+- FC-B2F8FE sector rs trendline breakout stock at 200-dma
+- FC-F0B774 bullish marubozu at trendline support volume buy
+- FC-E7029E close above swing high after fall
+- FC-92D03D ipo price support zone buy
+- FC-6C59CA multi touch annual support buy
+- FC-E80AEB 20 dma bounce close near high
+- FC-57EB93 one day pullback green follow through
+- FC-1D680D margin hike flush bottom high volume buy
+- FC-85D9C9 buy narrow range consolidation near ema
+- FC-869290 new 52 week high while index in drawdown
+- FC-4334EF smallcap 100 support at 100 dema buy
+- FC-1944D9 buy near 200 ema support daily
+- FC-B7E02A open equals low closing near high buy next day
+- FC-AF4563 triple timeframe multi week range breakout
+- FC-9671DC breakout pullback to moving average buy
+- FC-8882CC after down days strong up day reversal
+- FC-2F5353 three rule bearish candle trend continuation
+- FC-CD78BB breakout from 8 day consolidation buy
+- FC-EEC94A monthly uptrend fresh daily breakout buy
+- FC-8C8977 breakout continuation buy targets set
+- FC-F7E6CA two week turnaround buy levels
+- FC-69366B within 5 percent of 52 week high buy
+- FC-4BFC4C ath breakout day follow through buy day 2
+- FC-73458A move sl to breakeven at 1r profit
+- FC-89FCBC range breakout after sideways sessions
+- FC-C001A3 sector momentum follow through buy
+- FC-D58653 consumption momentum follow through buy
+- FC-A6D26D relative strength breakout buy weak market
+- FC-CD6203 breakout above two week resistance buy
+- FC-F8A56E buy pullback to 20 dma uptrend
+- FC-9E1BCA bounce off 200 dma above all mas buy
