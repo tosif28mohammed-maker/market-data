@@ -1,0 +1,51 @@
+{
+ "video_id": "b4eCe9SdVBY",
+ "url": "https://www.youtube.com/watch?v=b4eCe9SdVBY",
+ "title": "2 Period RSI Trick for Mean Reversion Trading",
+ "channel": "The Transparent Trader",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-17 06:06",
+ "result": {
+  "strategy": "RSI Breakdown Strategy",
+  "description": "A strategy that involves entering a position when the RSI falls below 10 and exiting when it rises above 70. Multiple entries are made if the RSI bounces between 5 and 20.",
+  "parameters": {
+   "rsi_length": 2,
+   "entry_level": 10,
+   "exit_level": 70
+  },
+  "entry_conditions": [
+   "Close > 200-period moving average",
+   "RSI (2-period) falls below 10",
+   "RSI (2-period) crosses below 10",
+   "RSI (2-period) bounces between 5 and 20"
+  ],
+  "exit_conditions": [
+   "RSI (2-period) crosses above 70",
+   "Close or next open after RSI crosses above 70"
+  ],
+  "backtest_period": "January 2005 - August 2023",
+  "backtest_results": {
+   "drawdown": 10000,
+   "net_profit": 82000,
+   "profit_factor": 8.2,
+   "winning_percentage": 78,
+   "average_trade": 636
+  },
+  "performance": {
+   "strategy_performance": "The strategy has shown a net profit of 82,000 with a drawdown of 10,000, resulting in a profit factor of 8.2. The winning percentage is 78% and the average trade is 636.",
+   "backtest_period_performance": "The strategy performed well from 2005 to 2023, with a significant profit factor and a high winning percentage."
+  },
+  "strategy_variations": [
+   {
+    "name": "RSI Breakdown Strategy with Multiple Entries",
+    "description": "A variation of the strategy that allows multiple entries if the RSI bounces between 5 and 20."
+   },
+   {
+    "name": "RSI Breakdown Strategy with Delayed Exit",
+    "description": "A variation of the strategy that delays the exit until the RSI crosses above 70."
+   }
+  ],
+  "conclusion": "The RSI breakdown strategy has shown promising results, with a high winning percentage and a significant profit factor. The strategy can be further optimized by testing different RSI levels and entry/exit conditions."
+ }
+}
