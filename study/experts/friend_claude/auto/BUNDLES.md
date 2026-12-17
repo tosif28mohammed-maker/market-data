@@ -1,5 +1,5 @@
 # Dost ke Claude ke BUNDLE (3 packet ek file me)
-Updated 2026-12-10 12:49 UTC
+Updated 2026-12-17 06:46 UTC
 
 Kaise: link se file download -> dost ke Claude me NAYI chat -> file attach -> likho "file padho aur kaam karo" -> har packet ke baad sirf "continue" likho -> aakhir me <Bundle>_ALL_ANSWERS.md download karke Claude ko do.
 
@@ -9,3 +9,23 @@ Kaise: link se file download -> dost ke Claude me NAYI chat -> file attach -> li
 - [Bundle_2026-12-10_19.txt](https://raw.githubusercontent.com/tosif28mohammed-maker/market-data/main/study/experts/friend_claude/auto/bundles/Bundle_2026-12-10_19.txt) — Packet_2026-12-08_07, Packet_2026-12-08_13, Packet_2026-12-09_02
 - [Bundle_2026-12-10_20.txt](https://raw.githubusercontent.com/tosif28mohammed-maker/market-data/main/study/experts/friend_claude/auto/bundles/Bundle_2026-12-10_20.txt) — Packet_2026-12-09_05, Packet_2026-12-09_08, Packet_2026-12-10_02
 - [Bundle_2026-12-10_21.txt](https://raw.githubusercontent.com/tosif28mohammed-maker/market-data/main/study/experts/friend_claude/auto/bundles/Bundle_2026-12-10_21.txt) — Packet_2026-12-10_05, Packet_2026-12-10_06
+- [Bundle_2026-12-17_22.txt](https://raw.githubusercontent.com/tosif28mohammed-maker/market-data/main/study/experts/friend_claude/auto/bundles/Bundle_2026-12-17_22.txt) — Packet_2026-12-10_07, Packet_2026-12-10_08, Packet_2026-12-10_09
+- [Bundle_2026-12-17_23.txt](https://raw.githubusercontent.com/tosif28mohammed-maker/market-data/main/study/experts/friend_claude/auto/bundles/Bundle_2026-12-17_23.txt) — Packet_2026-12-10_10, Packet_2026-12-11_01, Packet_2026-12-11_02
+- [Bundle_2026-12-17_24.txt](https://raw.githubusercontent.com/tosif28mohammed-maker/market-data/main/study/experts/friend_claude/auto/bundles/Bundle_2026-12-17_24.txt) — Packet_2026-12-11_03, Packet_2026-12-11_04, Packet_2026-12-11_05
+- [Bundle_2026-12-17_25.txt](https://raw.githubusercontent.com/tosif28mohammed-maker/market-data/main/study/experts/friend_claude/auto/bundles/Bundle_2026-12-17_25.txt) — Packet_2026-12-11_06, Packet_2026-12-11_07, Packet_2026-12-11_08
+- [Bundle_2026-12-17_26.txt](https://raw.githubusercontent.com/tosif28mohammed-maker/market-data/main/study/experts/friend_claude/auto/bundles/Bundle_2026-12-17_26.txt) — Packet_2026-12-12_01, Packet_2026-12-12_02, Packet_2026-12-12_03
+- [Bundle_2026-12-17_27.txt](https://raw.githubusercontent.com/tosif28mohammed-maker/market-data/main/study/experts/friend_claude/auto/bundles/Bundle_2026-12-17_27.txt) — Packet_2026-12-12_04, Packet_2026-12-12_05, Packet_2026-12-12_06
+- [Bundle_2026-12-17_28.txt](https://raw.githubusercontent.com/tosif28mohammed-maker/market-data/main/study/experts/friend_claude/auto/bundles/Bundle_2026-12-17_28.txt) — Packet_2026-12-12_07, Packet_2026-12-12_08, Packet_2026-12-12_09
+- [Bundle_2026-12-17_29.txt](https://raw.githubusercontent.com/tosif28mohammed-maker/market-data/main/study/experts/friend_claude/auto/bundles/Bundle_2026-12-17_29.txt) — Packet_2026-12-12_10, Packet_2026-12-12_11, Packet_2026-12-13_01
+- [Bundle_2026-12-17_30.txt](https://raw.githubusercontent.com/tosif28mohammed-maker/market-data/main/study/experts/friend_claude/auto/bundles/Bundle_2026-12-17_30.txt) — Packet_2026-12-13_02, Packet_2026-12-13_03, Packet_2026-12-13_04
+- [Bundle_2026-12-17_31.txt](https://raw.githubusercontent.com/tosif28mohammed-maker/market-data/main/study/experts/friend_claude/auto/bundles/Bundle_2026-12-17_31.txt) — Packet_2026-12-13_05, Packet_2026-12-13_06, Packet_2026-12-13_07
+- [Bundle_2026-12-17_32.txt](https://raw.githubusercontent.com/tosif28mohammed-maker/market-data/main/study/experts/friend_claude/auto/bundles/Bundle_2026-12-17_32.txt) — Packet_2026-12-13_08, Packet_2026-12-13_09, Packet_2026-12-13_10
+- [Bundle_2026-12-17_33.txt](https://raw.githubusercontent.com/tosif28mohammed-maker/market-data/main/study/experts/friend_claude/auto/bundles/Bundle_2026-12-17_33.txt) — Packet_2026-12-13_11, Packet_2026-12-14_01, Packet_2026-12-14_02
+- [Bundle_2026-12-17_34.txt](https://raw.githubusercontent.com/tosif28mohammed-maker/market-data/main/study/experts/friend_claude/auto/bundles/Bundle_2026-12-17_34.txt) — Packet_2026-12-14_03, Packet_2026-12-14_04, Packet_2026-12-14_05
+- [Bundle_2026-12-17_35.txt](https://raw.githubusercontent.com/tosif28mohammed-maker/market-data/main/study/experts/friend_claude/auto/bundles/Bundle_2026-12-17_35.txt) — Packet_2026-12-14_06, Packet_2026-12-14_07, Packet_2026-12-14_08
+- [Bundle_2026-12-17_36.txt](https://raw.githubusercontent.com/tosif28mohammed-maker/market-data/main/study/experts/friend_claude/auto/bundles/Bundle_2026-12-17_36.txt) — Packet_2026-12-14_09, Packet_2026-12-14_10, Packet_2026-12-14_11
+- [Bundle_2026-12-17_37.txt](https://raw.githubusercontent.com/tosif28mohammed-maker/market-data/main/study/experts/friend_claude/auto/bundles/Bundle_2026-12-17_37.txt) — Packet_2026-12-15_01, Packet_2026-12-15_02, Packet_2026-12-15_03
+- [Bundle_2026-12-17_38.txt](https://raw.githubusercontent.com/tosif28mohammed-maker/market-data/main/study/experts/friend_claude/auto/bundles/Bundle_2026-12-17_38.txt) — Packet_2026-12-15_04, Packet_2026-12-15_05, Packet_2026-12-15_06
+- [Bundle_2026-12-17_39.txt](https://raw.githubusercontent.com/tosif28mohammed-maker/market-data/main/study/experts/friend_claude/auto/bundles/Bundle_2026-12-17_39.txt) — Packet_2026-12-15_07, Packet_2026-12-16_01, Packet_2026-12-16_02
+- [Bundle_2026-12-17_40.txt](https://raw.githubusercontent.com/tosif28mohammed-maker/market-data/main/study/experts/friend_claude/auto/bundles/Bundle_2026-12-17_40.txt) — Packet_2026-12-16_03, Packet_2026-12-16_04, Packet_2026-12-17_01
+- [Bundle_2026-12-17_41.txt](https://raw.githubusercontent.com/tosif28mohammed-maker/market-data/main/study/experts/friend_claude/auto/bundles/Bundle_2026-12-17_41.txt) — Packet_2026-12-17_02

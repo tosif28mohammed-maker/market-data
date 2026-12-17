@@ -1,0 +1,13 @@
+===== Prompt 17Dec_P32 — BONUS and SPLIT announcement dates 2015-2026 (board-meeting day vs ex-date) =====
+CHAT RULE: Do NOT write the answer in the chat. Create the downloadable files named below. In chat write only: "File ready". Web search ON (BSE corporate announcements / corporate actions, NSE corporate actions, company filings, moneycontrol/chittorgarh bonus & split lists). Never invent dates. No buy/sell advice. Do not ask what to do — start now.
+PURPOSE: Our study (r295/r296) found that after bonus/split EX-dates Indian stocks lag the market for ~20 days, and that stocks run up BEFORE the ex-date. We now need the ANNOUNCEMENT date (board meeting approving bonus/split, and the time of the BSE/NSE filing) so we can test what happens from announcement day to ex-date without look-ahead.
+TASK: For every BONUS issue and STOCK SPLIT (sub-division) of NSE mainboard companies with ex-date between 1-Jan-2015 and today:
+1. symbol, company, action (BONUS ratio like 1:1 / SPLIT face value like 10->2),
+2. board_meeting_date (when board approved), announcement_filing_datetime (BSE/NSE filing time, IST, if shown; say if filed after 3:30 PM),
+3. record_date, ex_date,
+4. shareholder approval date (postal ballot/AGM/EGM) if needed,
+5. source_url for the announcement and for the ex-date.
+Priority: if you cannot do all, do in this order: (a) Nifty 500 companies 2020-2026, (b) Nifty 500 2015-2019, (c) the rest. Say clearly where you stopped.
+Labels: CONFIRMED (exchange filing) / REPORTED (news/aggregator) / UNSURE.
+OUTPUT FILES: 17Dec_P32_bonus_split.csv columns: symbol,company,action,ratio_or_fv,board_meeting_date,filing_datetime_ist,filed_after_close(yes/no/unsure),record_date,ex_date,approval_date,confidence,source_announcement,source_exdate ; 17Dec_P32_answer.md (rows per year, coverage %, typical gap announcement->ex-date in days, what you could not find).
+Work in parts (one year per part; say 'year x done, type continue').
