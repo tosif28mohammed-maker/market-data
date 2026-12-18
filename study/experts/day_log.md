@@ -638,3 +638,11 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - Robot: source_collector theek (78 source, 72 kept), ai_manager/auto_test chal rahe; Capitalmind feed 404 → capitalmind.in/rss.xml. काम का: kuch naya nahi.
 
 - **18 Dec 20:41 research run:** r320 champion v2 (delisted sahit, net tax) COMBO20 2011–Jun24 18.9% vs Nifty ~13%, par Jul24 se −1.4% vs +2.8% → UNCLEAR; r321 1/3 Nifty+COMBO+gold 13.8%/−21% (2011-26) → PAPER robot CHAMPION-3 chalu; r322 index intraday ML FAIL (t<1); r323 PSU bank uchhal 5d +1.4 UNCLEAR. F&O safai ki galti theek (fo_clean.py). d07 #36. scan-data push fail theek kiya.
+
+### 18 Dec 21:11 source run: (1) बड़ी कमी दूर — Kaggle से सभी NSE शेयर (बंद/delisted समेत) का 2001-26 रोज़ का भाव मिला, branch `survfree`; अब शेयर-स्तर की हर जाँच इसी पर. साथ में नतीजों का surprise, insider, और 2020-26 के असली option भाव.
+- (2) r327: r318 वाला 52-हफ़्ते breakout (mid/small, paper चालू) साफ़ data पर भी बचा — 2005-Jun24 23.8%/साल, गिरावट −32% बनाम वही शेयर बराबर-बराबर 13.6%/−76%; पर बढ़त का t 1.2 और sector label अधूरे → analysis, paper जारी.
+- (3) r327: momentum + कम-उतार-चढ़ाव (COMBO), rank 101-500: tax के बाद 22.5% बनाम Nifty 10.3% (t 3.1), holdout 7.7% बनाम −1.5%; पर गिरावट −59% और अपने ही शेयर-समूह से बढ़त पक्की नहीं (t 0.9) → नया paper book COMBO-MID, पहला signal 31 Dec. बड़े 200 शेयरों में यही holdout में −5%.
+- (4) बेकार: तिमाही rebalance (r324); पहले घंटे का झूठा breakout और 9/21 EMA+Supertrend pullback (r325, जीत 30-34%, हर सौदे घाटा); अच्छे नतीजे पर ख़रीद (r328).
+- (5) analysis: top-3 sector momentum; ख़राब नतीजे के बाद 60 दिन −2.8% (median −5.0, t −2.1); असली option भाव पर weekly condor ≈ 0, volatility filter सिर्फ़ BankNifty में थोड़ा.
+- (6) 150 नए AI-नियम + 130 ख़बर-शीर्षक देखे, ज़्यादातर stock-tip/पहले जाँचे. नए source 5 (सब data).
+- (7) Robot ठीक; PIB और Alpha Architect feed एक बार fail. काम का: कुछ नहीं (असली पैसे लायक़ कुछ साबित नहीं).

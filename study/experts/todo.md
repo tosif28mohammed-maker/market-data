@@ -558,18 +558,32 @@ Updated: 2026-12-16 raat (r278+)
 - [x] r318: indicator_lab ke 2 theme ki sandeh-jaanch (Donchian 13..250, ROC 4..52, har group/industry/share, holdout). SUCCESS: breakout 26-250w MID+SMALL (plateau poora), N1 breakout+sector (naya), Chemicals 100/200w. FAIL: TOP50/LARGE breakout (holdout ulta). SANDEH: Realty RSI revert, FinServ 26w.
 - [x] r318b portfolio: B52+SECTOR K20 H13 2005-26 30.5%/-31.5% vs EW 24%/-71%; holdout +8.5% vs EW 4.4%.
 - [x] Paper: scripts/r318_paper.py + r318_paper.yml (Shanivaar 7:17 AM Kuwait), books A_H13, B_H26_SL15.
-- [ ] champion v2 me 'B52+SECTOR MID/SMALL' sleeve + LOWVOL core + gold mix jaanchna (drawdown kam).
+- [x] B52+SECTOR sleeve + gold mix (r327b): N+B+G dev 15.7/-26, hold 15.2/-10 — par holdout gold se; naya paper nahi, r318 book jaari
 - [ ] Realty revert + FinServ breakout: forward sandeh list; Chemicals breakout ka per-share/holdout aur gehra.
 - [ ] group_retest engine me r318 niyam (B52+SECTOR) daalna taaki har raat naye data par dobara chale.
-- [ ] Survivorship-free data (delisted) aate hi r318 dobara.
+- [x] Survivorship-free r318 dobara (r327): zinda bacha (23.8% vs EW 13.6%), par t<3 → paper jaari
 
 ## 18 Dec raat (r320-r323)
 - [x] r320 champion v2 survivorship-free net tax → UNCLEAR; fo_clean.py = ab se F&O panel ka SAHI loader (purani |r|>25%→0 safai asli crash mitati thi)
 - [x] r321 CHAMPION-3 paper robot (champion_paper.yml, som-shukra). Roz dekhna: champion_history.csv badh raha? 21 Dec ko 20 share + Nifty + gold khareede?
 - [ ] Purane F&O test jinme crash mayne rakhte hain (r151 deep-fall, r278, r309, r310, r317) fo_clean.py se dobara — nateeja aur kharab ho sakta hai
-- [ ] i378 volatility model (condor kab bechein), i379 timahi rebalance, i380 sector-leader momentum
+- [x] i378 (r326/r326b), i379, i380 (r324) — 18 Dec raat: i379 बेकार, baaki analysis
 - [ ] r322 me PCR/futures OI features jodna (nse_hist fo/) aur 9:45 ke baad ka roop (intraday_long)
 - [ ] Quality factor: fundamentals itihaas sirf ~4 saal → lamba source chahiye (data_gaps)
 - [ ] forward 2026-11-20-decouple: 21 Dec close bharna; psubank-fdi: 28 Dec
 - [x] scan-data robot push fail (16:29 UTC) → retry loop lagaya; agla run jaanchna
 - [ ] champion.yml me ab sirf v1 chalta hai (v2 ko nse_hist branch chahiye) — chahe to jodna
+
+## 18 Dec 21:11 source run (r324-r328) — SABSE BADI KAMI DOOR: branch `survfree`
+- [x] G-SURV: sab-NSE delisted-sahit daily panel 2001-26 (scripts/kaggle_surv.py). Loader study/champion/surv_panel.py -> (return, turnover, trade hua). AB SE share-star ki HAR jaanch ISI par, u1000 survivor panel par nahi.
+- [ ] surv_panel seema: 2003-15 hissa zinda share me bhi asli adj se ausat ~2.6%/saal neeche (dividend ~1.3% + chhote bonus chhoote; median 2.0) → nateeje thode kam dikhte hain. Chhote bonus (1:5..1:3) pakadna.
+- [ ] Panel 13 Oct 2026 par khatam → har 2-3 mahine FORCE=1 se kaggle_surv dobara.
+- [ ] HISSA 1 (agla run): dead_sector robot (data/fund/dead_sector_ai.csv) ke sector label se r318 B52+SECTOR dobara — abhi 52w signal ke 60% share ka sector nahi pata; shuffle-sector placebo ke saath.
+- [ ] HISSA 2: purane survivor-panel 'kaam ka/analysis' niyam survfree par ek saath (r089 MOM top-500, r123 ATH re-break, r137 ath_base, r070 hi-yield bear, r305 IPO guardrail, r312 insider guardrail [insider_trades 329k rows], i371) → robot script.
+- [ ] HISSA 3: auto_tester/group_retest ko survfree panel par chalana (u1000 ki jagah).
+- [ ] HISSA 4: 892 fundamentals-blocked niyam: results_financials (2015-26 timahi PAT/sales/EPS, ghoshna tareekh sahit) se RoE/EPS-growth/PE wale jaanchna.
+- [ ] PEAD-NEG (kharab nateeja → 60 din kharid nahi) ko sirf result-filing PIT + sector-mukable dobara; pass ho to d06 guardrail prastaav.
+- [ ] Condor: pawanmali asli bhaav (robot me) par i42 '1 din pehle' roop + Sensex/Nifty ke abhi ke niyam (weekly Tuesday expiry daur).
+- [ ] COMBO-MID paper (combo_mid_paper.yml): pehla signal 31 Dec 2026, kharid agle din — 2-6 Jan ko jaanchna ki 30 share khareede.
+- [ ] IPO dataset (rohandeogaonkar, CC BY) se r164 IPO-01 issue-price wala test dobara.
+- [ ] PIB + Alpha Architect feed 18 Dec 17:54 fail (usi din 05:50/13:46 theek the) → lagataar 3 baar fail ho to URL badlo.
