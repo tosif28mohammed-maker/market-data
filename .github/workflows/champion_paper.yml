@@ -1,0 +1,26 @@
+name: champion_paper
+# r321 (18 Dec 2026): CHAMPION-3 paper book (1/3 Nifty + 1/3 COMBO20 + 1/3 gold). Roz baazaar band hone ke baad.
+on:
+  schedule:
+    - cron: '43 12 * * 1-5'   # 3:43 PM Kuwait, 6:13 PM India
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: champion_paper, cancel-in-progress: false }
+jobs:
+  paper:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: pip install -q pandas numpy yfinance
+      - run: python scripts/champion_paper.py
+      - run: |
+          git config user.name "market-data-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add paper/champion_*
+          git commit -m "paper champion $(date -u +%Y-%m-%d)" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase --autostash && git push && exit 0; sleep $((RANDOM % 20 + 5)); done
+          exit 1

@@ -1,0 +1,75 @@
+COMBO20 net dev {'CAGR': 18.9, 'DD': -30.7, 'Sh': 0.82, 'worstY': -5.7} hold {'CAGR': -1.4, 'DD': -24.3, 'Sh': -0.47, 'worstY': -5.0} turn 1.95
+COMBO20 bina tax dev {'CAGR': 19.7, 'DD': -30.7, 'Sh': 0.86, 'worstY': -2.8} hold {'CAGR': 0.7, 'DD': -21.6, 'Sh': -0.33, 'worstY': -3.8}
+net vs Nifty DEV alpha +7.3%/yr t 3.18 beta 0.70 | excess +5.0 t 1.87 || HOLD alpha -3.4%/yr t -0.67 beta 1.09 | excess -3.6 t -0.70
+  bina tax alpha +8.0%/yr t 3.50 beta 0.70 | excess +5.6 t 2.11
+net vs EW F&O DEV alpha +9.0%/yr t 3.40 beta 0.46 | excess +4.5 t 1.06 || HOLD alpha -4.7%/yr t -0.98 beta 0.86 | excess -4.5 t -0.90
+  bina tax alpha +9.6%/yr t 3.68 beta 0.46 | excess +5.1 t 1.20
+placebo net (random N, poora turnover) median {'cagr': 7.5, 'sh': 0.17, 'dd': -54.55, 'hcagr': -0.55} pct95 {'cagr': 10.9, 'sh': 0.31, 'dd': -46.29, 'hcagr': 4.7}
+placebo sthir-random median {'cagr': 11.8, 'sh': 0.36, 'dd': -50.35, 'hcagr': 2.5, 'turn': 0.51} 95 {'cagr': 15.4, 'sh': 0.51, 'dd': -40.27, 'hcagr': 8.01, 'turn': 0.59}
+COMBO pctile CAGR 1.0 Sharpe 1.0 DD 1.0 HOLD CAGR 0.135
+--plateau: lookback x N x skip (dev net CAGR/Sharpe/DD | hold CAGR)
+vol120 mom125: N10 11.7/0.40/-42|1.5 N15 13.8/0.53/-37|-0.8 N20 14.5/0.57/-31|1.1 N30 14.7/0.59/-35|2.6 N50 15.5/0.63/-34|1.8
+vol120 mom188: N10 17.5/0.72/-32|0.1 N15 16.5/0.69/-30|1.9 N20 15.5/0.63/-31|1.1 N30 16.3/0.68/-31|1.7 N50 15.9/0.65/-34|0.8
+vol120 mom250: N10 18.2/0.75/-35|-0.6 N15 18.6/0.80/-31|-1.4 N20 18.2/0.79/-31|1.3 N30 17.4/0.75/-30|1.4 N50 15.5/0.63/-34|1.4
+vol250 mom125: N10 11.5/0.39/-34|0.3 N15 13.2/0.49/-30|-2.4 N20 14.6/0.58/-31|-2.1 N30 15.8/0.65/-33|0.4 N50 16.2/0.67/-33|0.3
+vol250 mom188: N10 15.9/0.64/-30|-3.8 N15 17.5/0.74/-28|-0.6 N20 18.4/0.79/-30|-2.3 N30 17.0/0.72/-32|0.2 N50 16.6/0.69/-34|0.3
+vol250 mom250: N10 17.8/0.73/-31|-2.9 N15 19.5/0.85/-29|-3.2 N20 18.9/0.82/-31|-1.4 N30 18.0/0.77/-33|-1.1 N50 15.9/0.65/-33|2.4
+--saal-war
+            COMBO net  Nifty    EW  Gold
+2011-12-31        NaN    NaN   NaN   NaN
+2012-12-31       34.3   29.2  40.1  10.5
+2013-12-31       19.4    8.0  -5.4 -19.0
+2014-12-31       32.2   32.9  42.5   1.1
+2015-12-31        4.7   -2.9  -3.3  -6.1
+2016-12-31        4.8    4.2   5.0  10.9
+2017-12-31       36.0   30.2  44.4   7.1
+2018-12-31        6.8    4.4 -14.9   6.8
+2019-12-31       10.9   13.3  -4.7  21.2
+2020-12-31       17.6   16.3  22.1  27.9
+2021-12-31       39.4   25.6  38.1  -1.8
+2022-12-31       -5.7    5.6   1.0  11.1
+2023-12-31       38.8   21.4  39.6  12.7
+2024-12-31       21.5   10.1  18.7  32.9
+2025-12-31        0.9   11.8   7.8  72.0
+2026-12-31       -5.0   -3.2   1.2  -1.2
+--haalat (bina tax, maasik excess vs Nifty %)
+dev Nifty <=-3 n 27 vsNifty 1.97 t 4.3 vsEW 3.87 t 5.2
+dev -3..+3 n 76 vsNifty 0.97 t 3.6 vsEW 0.99 t 2.6
+dev Nifty >=+3 n 57 vsNifty -0.93 t -2.4 vsEW -1.96 t -3.0
+dev pichhla VIX<15 n 55 vsNifty 0.68 t 2.0 vsEW 0.96 t 1.9
+dev VIX15-20 n 65 vsNifty 0.77 t 2.8 vsEW 1.17 t 2.6
+dev VIX>20 n 39 vsNifty -0.31 t -0.5 vsEW -1.53 t -1.6
+dev Nifty>200DMA n 118 vsNifty 0.58 t 2.4 vsEW 0.59 t 1.5
+dev <200DMA n 41 vsNifty 0.17 t 0.4 vsEW -0.03 t -0.0
+hold Nifty <=-3 n 5 vsNifty -1.38 t -1.8 vsEW 0.13 t 0.2
+hold -3..+3 n 17 vsNifty -0.00 t -0.0 vsEW 0.00 t 0.0
+hold Nifty >=+3 n 7 vsNifty 0.39 t 0.5 vsEW -1.01 t -0.9
+hold pichhla VIX<15 n 21 vsNifty 0.02 t 0.1 vsEW 0.24 t 0.7
+hold VIX15-20 n 7 vsNifty -0.58 t -0.8 vsEW -0.60 t -0.7
+hold VIX>20 n 1 vsNifty -0.62 t 0.0 vsEW -7.17 t 0.0
+hold Nifty>200DMA n 16 vsNifty 0.25 t 0.5 vsEW -0.07 t -0.1
+hold <200DMA n 13 vsNifty -0.63 t -1.1 vsEW -0.41 t -0.6
+--purani safai (|r|>25%->0) vs nayi, dono net
+MOM12 purani {'CAGR': 17.1, 'DD': -39.8, 'Sh': 0.57, 'worstY': -15.7} | nayi {'CAGR': 17.1, 'DD': -41.8, 'Sh': 0.56, 'worstY': -13.8}
+LOWVOL purani {'CAGR': 13.9, 'DD': -27.8, 'Sh': 0.61, 'worstY': 0.3} | nayi {'CAGR': 14.9, 'DD': -27.3, 'Sh': 0.66, 'worstY': 0.8}
+COMBO purani {'CAGR': 18.8, 'DD': -30.1, 'Sh': 0.83, 'worstY': -5.6} | nayi {'CAGR': 18.9, 'DD': -30.7, 'Sh': 0.82, 'worstY': -5.7}
+EW purani {'CAGR': 11.6, 'DD': -51.4, 'Sh': 0.35, 'worstY': -14.9} nayi {'CAGR': 11.8, 'DD': -51.5, 'Sh': 0.36, 'worstY': -14.9}
+--NSE ke apne factor index (price, investable ETF; live data)
+NIFTY Alpha Low-Volatility 30              2017-07-17 gap5.0 {'CAGR': 16.3, 'DD': -31.3, 'Sh': 0.68, 'worstY': -4.2} N50 {'CAGR': 13.6, 'DD': -38.4, 'Sh': 0.48, 'worstY': 3.2} |HOLD {'CAGR': -1.5, 'DD': -24.9, 'Sh': -0.52, 'worstY': -0.8} N50 {'CAGR': 2.5, 'DD': -15.8, 'Sh': -0.2, 'worstY': -1.8}
+     alpha +4.0%/yr t 1.44 beta 0.76 | excess +2.0 t 0.64 || HOLD alpha -3.8%/yr t -0.94 beta 1.00 | excess -3.8 t -0.95
+NIFTY Quality Low-Volatility 30            2017-07-17 gap5.0 {'CAGR': 13.0, 'DD': -30.0, 'Sh': 0.51, 'worstY': -1.5} N50 {'CAGR': 13.6, 'DD': -38.4, 'Sh': 0.48, 'worstY': 3.2} |HOLD {'CAGR': 0.5, 'DD': -22.5, 'Sh': -0.4, 'worstY': -0.8} N50 {'CAGR': 2.5, 'DD': -15.8, 'Sh': -0.2, 'worstY': -1.8}
+     alpha +1.5%/yr t 0.61 beta 0.69 | excess -1.0 t -0.32 || HOLD alpha -1.9%/yr t -0.53 beta 0.96 | excess -1.8 t -0.51
+NIFTY Alpha Quality Low-Volatility 30      2017-07-17 gap5.0 {'CAGR': 16.1, 'DD': -29.9, 'Sh': 0.68, 'worstY': -6.2} N50 {'CAGR': 13.6, 'DD': -38.4, 'Sh': 0.48, 'worstY': 3.2} |HOLD {'CAGR': -0.1, 'DD': -24.5, 'Sh': -0.42, 'worstY': 0.6} N50 {'CAGR': 2.5, 'DD': -15.8, 'Sh': -0.2, 'worstY': -1.8}
+     alpha +4.2%/yr t 1.45 beta 0.72 | excess +1.9 t 0.57 || HOLD alpha -2.3%/yr t -0.54 beta 0.97 | excess -2.3 t -0.53
+NIFTY Alpha Quality Value Low-Volatility 30 2017-07-17 gap5.0 {'CAGR': 18.7, 'DD': -29.0, 'Sh': 0.82, 'worstY': 0.6} N50 {'CAGR': 13.6, 'DD': -38.4, 'Sh': 0.48, 'worstY': 3.2} |HOLD {'CAGR': -1.3, 'DD': -21.4, 'Sh': -0.52, 'worstY': -5.8} N50 {'CAGR': 2.5, 'DD': -15.8, 'Sh': -0.2, 'worstY': -1.8}
+     alpha +6.4%/yr t 2.42 beta 0.71 | excess +4.0 t 1.24 || HOLD alpha -3.7%/yr t -0.99 beta 0.92 | excess -3.5 t -0.94
+LowVol50full                               2012-11-19 gap6.0 {'CAGR': 15.8, 'DD': -29.3, 'Sh': 0.74, 'worstY': -0.5} N50 {'CAGR': 13.4, 'DD': -38.4, 'Sh': 0.5, 'worstY': -4.1} |HOLD {'CAGR': 2.4, 'DD': -17.0, 'Sh': -0.25, 'worstY': -1.7} N50 {'CAGR': 2.5, 'DD': -15.8, 'Sh': -0.2, 'worstY': -1.8}
+     alpha +3.5%/yr t 2.06 beta 0.78 | excess +1.9 t 0.96 || HOLD alpha -0.4%/yr t -0.16 beta 0.90 | excess -0.2 t -0.08
+Alpha50full                                2012-12-31 gap6.0 {'CAGR': 23.9, 'DD': -67.7, 'Sh': 0.45, 'worstY': -14.5} N50 {'CAGR': 13.0, 'DD': -38.4, 'Sh': 0.47, 'worstY': -4.1} |HOLD {'CAGR': -1.2, 'DD': -31.5, 'Sh': -0.23, 'worstY': -10.6} N50 {'CAGR': 2.5, 'DD': -15.8, 'Sh': -0.2, 'worstY': -1.8}
+     alpha +10.0%/yr t 2.45 beta 1.07 | excess +10.5 t 2.60 || HOLD alpha -2.3%/yr t -0.24 beta 1.04 | excess -2.4 t -0.25
+Nifty200 Momentum 30                       2020-08-25 gap5.0 {'CAGR': 32.1, 'DD': -28.4, 'Sh': 1.24, 'worstY': -6.4} N50 {'CAGR': 21.2, 'DD': -17.2, 'Sh': 0.98, 'worstY': 4.3} |HOLD {'CAGR': -6.3, 'DD': -31.8, 'Sh': -0.58, 'worstY': -5.1} N50 {'CAGR': 2.5, 'DD': -15.8, 'Sh': -0.2, 'worstY': -1.8}
+     alpha +11.9%/yr t 1.90 beta 0.87 | excess +10.1 t 1.68 || HOLD alpha -7.9%/yr t -1.21 beta 1.03 | excess -8.0 t -1.24
+NIFTY200 Quality 30                        2018-04-20 gap5.0 {'CAGR': 13.6, 'DD': -29.5, 'Sh': 0.52, 'worstY': -6.3} N50 {'CAGR': 14.2, 'DD': -38.4, 'Sh': 0.5, 'worstY': 4.3} |HOLD {'CAGR': -1.8, 'DD': -23.0, 'Sh': -0.51, 'worstY': -6.6} N50 {'CAGR': 2.5, 'DD': -15.8, 'Sh': -0.2, 'worstY': -1.8}
+     alpha +1.5%/yr t 0.48 beta 0.72 | excess -1.0 t -0.26 || HOLD alpha -3.8%/yr t -0.71 beta 0.97 | excess -3.7 t -0.71
+NIFTY500 Value 50                          2018-10-25 gap5.0 {'CAGR': 25.6, 'DD': -54.5, 'Sh': 0.82, 'worstY': -15.6} N50 {'CAGR': 16.4, 'DD': -38.4, 'Sh': 0.6, 'worstY': 4.3} |HOLD {'CAGR': 1.2, 'DD': -23.1, 'Sh': -0.18, 'worstY': -1.8} N50 {'CAGR': 2.5, 'DD': -15.8, 'Sh': -0.2, 'worstY': -1.8}
+     alpha +7.2%/yr t 1.08 beta 1.21 | excess +9.4 t 1.41 || HOLD alpha -1.0%/yr t -0.13 beta 0.94 | excess -0.8 t -0.12
