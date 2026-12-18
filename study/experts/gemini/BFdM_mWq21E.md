@@ -1,0 +1,15 @@
+# GOLD OWNERS: THE FED JUST GAVE YOU A GIFT! (MOST PEOPLE MISSED IT) | GOLD PRICE AFTER FED RATE HIKE
+स्रोत: transcript: AG & AU Explained · https://www.youtube.com/watch?v=BFdM_mWq21E · Gemini ने पढ़ा 2026-12-18 01:51 UTC
+
+## Point-by-point
+- Nominal interest rate badhne se gold nahi girta; gold ka asali connection 'Real Interest Rate' (nominal bond yield minus core inflation) se hota hai.
+- Agar market Fed ke rate hike ko pehle se price-in kar chuka ho aur meeting ke baad Fed Chair ka tone ummeed se kam aggressive (dovish/less hawkish) lage, toh Treasury yields girte hain, jisse real yields kam ho jate hain aur gold me sharp upside reversal (+2%) aata hai.
+- Gold me lambi mandi (secular bear market) tabhi aati hai jab central bank Paul Volcker (1980) ki tarah real rates ko aggressively aur powerfully positive kar de jisse inflation expectations poori tarah toot jayein.
+- Jab policy rate (~4.00-4.25%) aur core inflation (~3.3%) ke beech ka farq bohot chota ho (modestly positive real rate), tab gold par 1980s jaisi badi giravat ka pressure nahi banta, balki sovereign debt aur fiscal dominance ki wajah se gold ko support milta hai.
+- Silver gold ke comparison me roughly 2x beta/volatility dikhata hai (gold +2% par silver +4%), kyunki silver monetary metal ke sath industrial metal bhi hai.
+- Central banks ka saal me 1,000+ tons gold khareedna (2022-2024 World Gold Council data) sovereign debt aur reserve freezing risks ke khilaaf long-term allocation dikhata hai.
+
+## Niyam
+- [new/yes] Gold me long positions ya allocation tab badhayein jab real interest rates (Treasury yield / policy rate minus core inflation) negative ya bohot mamooli positive (narrow spread) hon, aur gold se exit karein/short karein jab central bank real interest rates ko powerfully positive kar de. | entry: Jab Fed policy rate minus core inflation < 1-1.5% ho ya Treasury real yields gir rahe hon | exit: Jab real interest rates tezi se badhkar strongly positive ho jayein (jaise Volcker era) | stop: Real yields me continuous breakout aur dollar index me aggressive tezi
+- [new/yes] Fed interest rate hike ke turant baad agar 10-year Treasury yields girne lagein (less hawkish tone), toh gold me immediate intraday/swing long trade lein kyunki paper assets ki real return girne se gold safe haven ke roop me bounce karta hai. | entry: FOMC statement/press conference ke baad agar Treasury yield gire aur gold reversal candle banaye | exit: Next 24-48 hours me profit book karein ya agle central bank decisions (ECB etc.) aane se pehle | stop: FOMC announcement ke samay bana session low
+- [new/yes] Precious metals trade setup me silver ko gold ke 2x beta proxy ke roop me trade karein: jab gold me tezi expected ho toh silver me leverage kiye bina high beta upside (~2x) target karein, par downside par bhi 2x sharp drawdown ke liye ready rahein. | entry: Gold breakout/reversal trigger hone par silver me buy setup lein | exit: Jab gold resistance hit kare ya Fed projections hawkish ho jayein | stop: Gold setup ke invalid hone par silver trade exit

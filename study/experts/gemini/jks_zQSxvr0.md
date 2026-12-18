@@ -1,0 +1,18 @@
+# Session 17: More Excursions on the Dark Side of Valuation
+स्रोत: transcript: Aswath Damodaran · https://www.youtube.com/watch?v=jks_zQSxvr0 · Gemini ने पढ़ा 2026-12-18 01:51 UTC
+
+## Point-by-point
+- Weak Corporate Governance: Do not automatically fix poor margins and returns to industry averages in DCF for companies with poor governance (e.g., family-run, dual-class shares, or in regions like Russia/China), as minority shareholders cannot force management changes; leave margins and returns depressed permanently.
+- R&D Capitalization: Capitalizing R&D treats it as a capital budgeting project rather than an operating expense, which can increase, decrease, or have no effect on the valuation depending on whether the company's R&D generates productive new products or destroys value.
+- Revenue Growth Fade: Young, high-growth public companies typically see their revenue growth rates fade rapidly towards industry levels within 5 years due to rising competition, so prolonged high growth rates should not be assumed without a sustainable competitive advantage.
+- Sales-to-Capital Ratio: Use sales-to-capital ratio as a lever to manage reinvestment; higher ratio means more efficient growth. For companies with excess capacity (e.g., new plants), use a higher sales-to-capital ratio initially, reverting to industry averages later.
+- Invested Capital Feedback Loop: Check the implied return on capital at terminal/stable state by dividing after-tax operating income (NOPAT) by invested capital (updated annually by adding reinvestment); if the implied return on capital is unrealistically high or low, adjust the sales-to-capital ratio (reinvestment lever) accordingly.
+- Dilution and Stock Options in DCF: Do not manually adjust the share count denominator for expected future share issuances or options overhang if negative free cash flows are already being discounted in the valuation, to avoid double-counting dilution effects (alternatively, value options separately and subtract from equity value).
+- Break-even Valuation Tables: Instead of picking a single point estimate, create a two-variable break-even matrix combining revenue growth and operating margins against current stock price to find combinations where the stock is overvalued or undervalued (Expectations Investing framework).
+- Active Portfolio Management on Valuation: Valuation is not a one-time exercise; re-evaluate companies periodically (e.g., annually) because a stock that is overvalued today may become undervalued later due to market corrections or business changes, and vice-versa.
+- Mature Companies and Restructuring: Mature companies caught in rigid habits often need restructuring (cost-cutting, global expansion, or optimal leverage); evaluate them under both status quo and restructured scenarios, assigning subjective probabilities to activism or management change.
+- Optimal Capital Structure (Leverage): Do not assume higher debt always lowers cost of capital; calculate synthetic ratings based on interest coverage ratios across different debt-to-capital ratios to find the exact debt ratio where cost of capital is minimized.
+- Declining Companies: For shrinking businesses with negative revenue growth, explicitly model negative revenue growth and declining margins rather than forcing optimistic positive growth, and treat the business as a liquidating project if terminal survival is unlikely.
+- Truncation / Distress Risk in DCF: Traditional DCF assumes survival and overvalues distressed/high-debt companies; use bond ratings historical default lookup tables (e.g., Altman tables) or distressed bond prices to estimate the probability of failure/default and weigh the DCF value against zero (liquidation value).
+
+## Niyam
