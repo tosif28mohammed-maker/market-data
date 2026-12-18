@@ -1,17 +1,40 @@
-"""G-SURV robot (18 Dec 2026): Kaggle ke delisted-sahit NSE daily panel + asli option bhaav. Mode: meta = licence/vivaran/namoona (study/ai/kaggle_surv_meta.md); build = kaggle_surv_build.py."""
-import subprocess, os, glob, json, shutil
-ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));TMP=os.environ.get('RUNNER_TEMP','/tmp')+'/ks';os.makedirs(TMP,exist_ok=True);rep=['# Kaggle G-SURV meta']
-def run(c): r=subprocess.run(c,shell=True,capture_output=True,text=True);return (r.stdout+r.stderr).strip()
-S=['timontunes/nse-india-adjusted-equity-panel','akshaypawar7/nse-daily-bhavcopy','mayookhlad/nsecashmarketbhavcopies2010','prashanthrv/nse-stock-market-data-20102020','vedsirdeshmukh/nseeoddata','pawanmali/nifty-banknifty-options-eod-2020-2026','npartha/nifty-50-weekly-options-1-minute-ohlcv-oi','financebroski/survivorship-free-indian-equity-data-nsebse','ishan2608/20-years-indian-stock-market-data','rohandeogaonkar/india-mainboard-ipos-20yr']
-for s in S:
-    d=f"{TMP}/{s.split('/')[1]}";os.makedirs(d,exist_ok=True);run(f'kaggle datasets metadata {s} -p {d}');rep.append(f'\n## {s}')
-    try:
-        j=json.load(open(d+'/dataset-metadata.json'));j=json.loads(j) if isinstance(j,str) else j;i=j.get('info',j);rep+=['licence: '+str(i.get('licenses')),str(i.get('subtitle')),'```',str(i.get('description'))[:3500],'```']
-    except Exception as e: rep.append('meta fail '+str(e)[:200])
-    if 'timontunes' in s or 'pawanmali' in s or 'npartha' in s:
-        for pg in range(1): rep+=['```',run(f'kaggle datasets files {s} --page-size 60')[:5000],'```']
-rep.append('\n## mayookhlad saare saal');rep+=['```',run('kaggle datasets list --user mayookhlad --csv; kaggle datasets list --user mayookhlad --csv -p 2'),'```']
-for s in ['akshaypawar7/nse-daily-bhavcopy','prashanthrv/nse-stock-market-data-20102020']:
-    d=f'{TMP}/dl';shutil.rmtree(d,ignore_errors=True);run(f'kaggle datasets download -d {s} -p {d} --unzip')
-    for f in glob.glob(d+'/*'): rep+=[f'\n### {s} {os.path.basename(f)}','```',run(f'head -3 "{f}"; tail -2 "{f}"; wc -l "{f}"')[:1500],'```']
-open(ROOT+'/study/ai/kaggle_surv_meta.md','w').write('\n'.join(rep)+'\n')
+"""G-SURV robot (18 Dec 2026): delisted-sahit NSE daily panel -> branch `survfree`.
+ - timontunes/nse-india-adjusted-equity-panel (CC BY-NC 4.0, sirf niji study, attribution): prices_2016..26.parquet (adj), price_events, corporate_actions, results_sue, results_financials, participant OI, deals, FPI, insider.
+ - mayookhlad/nsecashmarketbhavcopies2001..2015 (CC0): kachcha (bina adjust) bhaav -> raw/<year>.parquet (EQ/BE).
+Phir asli option bhaav (pawanmali, licence 'other' -> raw repo me NAHI, sirf nateeje) par study/research/r326b_condor_real/r326b.py.
+Dobara chalane par panel tabhi banta hai jab branch na ho ya FORCE=1."""
+import subprocess, os, glob, shutil, gzip, sys, pandas as pd
+ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));TMP=os.environ.get('RUNNER_TEMP','/tmp')+'/ks';os.makedirs(TMP,exist_ok=True)
+def run(c,show=True):
+    r=subprocess.run(c,shell=True,capture_output=True,text=True);o=(r.stdout+r.stderr).strip()
+    if show: print('$',c[:150],'->',r.returncode,o[-1500:],flush=True)
+    return r.returncode,o
+have=run('git ls-remote --heads origin survfree')[1].strip()
+if 'survfree' not in have or os.environ.get('FORCE')=='1':
+    B=TMP+'/br';shutil.rmtree(B,ignore_errors=True);os.makedirs(B+'/adj');os.makedirs(B+'/raw')
+    d=TMP+'/tt';run(f'kaggle datasets download -d timontunes/nse-india-adjusted-equity-panel -p {d} --unzip | tail -2')
+    for f in glob.glob(d+'/prices_*.parquet'): shutil.copy(f,B+'/adj/')
+    for n in ['price_events','corporate_actions','results_sue','results_financials','fo_participant_oi','bulk_block_deals','fpi_daily_nsdl','insider_trades']:
+        with open(f'{d}/{n}.csv','rb') as a,gzip.open(f'{B}/adj/{n}.csv.gz','wb',6) as b: shutil.copyfileobj(a,b)
+    info=[]
+    for f in sorted(glob.glob(d+'/*')):
+        if f.endswith('.parquet'):
+            x=pd.read_parquet(f);info.append(f"{os.path.basename(f)} {x.shape} {list(x.columns)}") if '2016' in f or '2026' in f else None
+    for y in range(2001,2016):
+        q=f'{TMP}/m{y}';run(f'kaggle datasets download -d mayookhlad/nsecashmarketbhavcopies{y} -p {q} --unzip | tail -1',False);L=[]
+        for f in glob.glob(q+'/**/*.csv',recursive=True):
+            try:
+                x=pd.read_csv(f);x.columns=[c.strip() for c in x.columns];x=x[x.SERIES.astype(str).str.strip().isin(['EQ','BE'])]
+                L.append(x[[c for c in ['SYMBOL','SERIES','OPEN','HIGH','LOW','CLOSE','PREVCLOSE','TOTTRDQTY','TOTTRDVAL','TIMESTAMP','ISIN'] if c in x]])
+            except Exception as e: print('bad',f,str(e)[:80])
+        if not L: info.append(f'raw {y} KHALI');continue
+        x=pd.concat(L);x['TIMESTAMP']=pd.to_datetime(x.TIMESTAMP,dayfirst=True,errors='coerce');x.columns=[c.lower() for c in x.columns];x=x.rename(columns={'timestamp':'date'}).dropna(subset=['date']).sort_values(['date','symbol'])
+        x.to_parquet(f'{B}/raw/{y}.parquet',index=False,compression='zstd');info.append(f'raw {y} {x.shape} din {x.date.nunique()} share {x.symbol.nunique()}')
+    run(f'cp {d}/*.md {B}/ 2>/dev/null',False)
+    open(B+'/README.md','w').write("# survfree — delisted sahit NSE daily panel (study ke liye, vyavsayik nahi)\nadj/: 'NSE India Stocks 2016-2026: Adjusted Panel' by timontunes (Kaggle), CC BY-NC 4.0; bina badlaav (csv gzip).\nraw/: mayookhlad NSE-Cash.Market-Bhavcopies (Kaggle), CC0; EQ/BE, bhaav split/bonus ke liye ADJUST NAHI.\n\n```\n"+'\n'.join(info)+'\n```\n')
+    url=run('git config --get remote.origin.url',False)[1];hdr=run('git config --get http.https://github.com/.extraheader',False)[1]
+    run(f'cd {B} && git init -q -b survfree && git config user.name market-data-bot && git config user.email actions@users.noreply.github.com && git add -A && git commit -qm "survfree panel"')
+    r=subprocess.run(['git','-C',B]+(['-c',f'http.https://github.com/.extraheader={hdr}'] if hdr else [])+['-c','http.postBuffer=524288000','push','-f',url,'survfree'],capture_output=True,text=True);print('push',r.returncode,r.stderr[-400:])
+    open(ROOT+'/study/ai/kaggle_surv_build.md','w').write('\n'.join(info)+f'\npush rc {r.returncode}\n')
+run(f'kaggle datasets download -d pawanmali/nifty-banknifty-options-eod-2020-2026 -p {TMP}/opt --unzip | tail -1')
+c,o=run(f'OPT={TMP}/opt python {ROOT}/study/research/r326b_condor_real/r326b.py');open(ROOT+'/study/research/r326b_condor_real/out.txt','w').write(o+'\n')
