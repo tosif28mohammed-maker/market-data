@@ -533,9 +533,9 @@ Updated: 2026-12-16 raat (r278+)
 
 ## CHAMPION SYSTEM (17 Dec 2026, Tosif: data scientist ki tarah, portfolio-star) — priority 1
 - [x] v1 robot: study/champion/champion_v1.py + .github/workflows/champion.yml (Shanivaar). Pehla nateeja: walk-forward 2008-26 CAGR 16.0% / DD −25% vs Sensex 9.2% / −49%; LOCKED holdout 2024H2-aaj −6.5% vs Sensex +4.1% (FAIL abhi). EW universe 25.8% vs Sensex 15% = survivorship ~10%/saal ki hawa.
-- [ ] v2: survivorship-free data — NSE index constituent history (Nifty 500/Smallcap, purane members incl. delisted) ya NSE index TRI series (Nifty200 Momentum30, Alpha LowVol30, LowVol50 — ETF mil jaate hain) se wahi test.
+- [x] v2 (18 Dec, r320: F&O 476 share delisted sahit + NSE factor index; UNCLEAR, holdout ulta): survivorship-free data — NSE index constituent history (Nifty 500/Smallcap, purane members incl. delisted) ya NSE index TRI series (Nifty200 Momentum30, Alpha LowVol30, LowVol50 — ETF mil jaate hain) se wahi test.
 - [ ] v2: quality factor (data/fund/raw.csv.gz RoE/debt) + valuation; rebalance cost/tax (STCG 20%, LTCG 12.5%) jodo.
-- [ ] v3 (F&O/intraday, Tosif: 5% jeetne walon me jaana hai): single-rule ki jagah features (gap, VIX, US raat, FII, OI, breadth, time) ka walk-forward model (logistic/GBM), cost+slippage ke baad expectancy; ek locked holdout.
+- [~] v3 (pehla model r322 FAIL; agla volatility model i378 + 1-min data) (F&O/intraday, Tosif: 5% jeetne walon me jaana hai): single-rule ki jagah features (gap, VIX, US raat, FII, OI, breadth, time) ka walk-forward model (logistic/GBM), cost+slippage ke baad expectancy; ek locked holdout.
 
 ## 17 Dec 21:11 run
 - [x] r317 RSI2 parivar F&O survivorship-free → बेकार
@@ -562,3 +562,14 @@ Updated: 2026-12-16 raat (r278+)
 - [ ] Realty revert + FinServ breakout: forward sandeh list; Chemicals breakout ka per-share/holdout aur gehra.
 - [ ] group_retest engine me r318 niyam (B52+SECTOR) daalna taaki har raat naye data par dobara chale.
 - [ ] Survivorship-free data (delisted) aate hi r318 dobara.
+
+## 18 Dec raat (r320-r323)
+- [x] r320 champion v2 survivorship-free net tax → UNCLEAR; fo_clean.py = ab se F&O panel ka SAHI loader (purani |r|>25%→0 safai asli crash mitati thi)
+- [x] r321 CHAMPION-3 paper robot (champion_paper.yml, som-shukra). Roz dekhna: champion_history.csv badh raha? 21 Dec ko 20 share + Nifty + gold khareede?
+- [ ] Purane F&O test jinme crash mayne rakhte hain (r151 deep-fall, r278, r309, r310, r317) fo_clean.py se dobara — nateeja aur kharab ho sakta hai
+- [ ] i378 volatility model (condor kab bechein), i379 timahi rebalance, i380 sector-leader momentum
+- [ ] r322 me PCR/futures OI features jodna (nse_hist fo/) aur 9:45 ke baad ka roop (intraday_long)
+- [ ] Quality factor: fundamentals itihaas sirf ~4 saal → lamba source chahiye (data_gaps)
+- [ ] forward 2026-11-20-decouple: 21 Dec close bharna; psubank-fdi: 28 Dec
+- [x] scan-data robot push fail (16:29 UTC) → retry loop lagaya; agla run jaanchna
+- [ ] champion.yml me ab sirf v1 chalta hai (v2 ko nse_hist branch chahiye) — chahe to jodna

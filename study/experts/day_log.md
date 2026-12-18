@@ -636,3 +636,5 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - **r317:** auto_test PASS soochi (RSI2<10 >200DMA, RSI2<5, RSI3+EMA100, RSI5, 5-din low) F&O survivorship-free 2010-26 (delisted sahit) par: dev excess ~0 (t<1), 2021-24 sab ulte; 10-slot portfolio CAGR −1..+2% vs NIFTY fut 11%, DD −48..−63% → **बेकार pakka**, r260 RSI2<5 analysis hataya; holdout khola nahi (dev hi fail).
 - Office-PC local AI: aaj 129 item, 17 me niyam — sab pehle jaanche ya aspasht → naya testable 0. Queue top news: 2 naye vichar (ace-investor pick, farm-loan waiver→PSU bank) analysis/data gap (G-ACEINV, G-WAIVER).
 - Robot: source_collector theek (78 source, 72 kept), ai_manager/auto_test chal rahe; Capitalmind feed 404 → capitalmind.in/rss.xml. काम का: kuch naya nahi.
+
+- **18 Dec 20:41 research run:** r320 champion v2 (delisted sahit, net tax) COMBO20 2011–Jun24 18.9% vs Nifty ~13%, par Jul24 se −1.4% vs +2.8% → UNCLEAR; r321 1/3 Nifty+COMBO+gold 13.8%/−21% (2011-26) → PAPER robot CHAMPION-3 chalu; r322 index intraday ML FAIL (t<1); r323 PSU bank uchhal 5d +1.4 UNCLEAR. F&O safai ki galti theek (fo_clean.py). d07 #36. scan-data push fail theek kiya.

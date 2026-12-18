@@ -26,3 +26,9 @@ Sources: Outlook Money 4 Dec 2026 (RBI hike sector moves); RBI press releases (d
 - Sector tilt (u1000 top-500, 2004/2015/2022): कोई sector तीनों बार chance-band के बाहर नहीं; IT 2022 −15.7 (60d) पर 2004 +9.7 → दिशा पक्की नहीं.
 - UNVERIFIED: n बहुत छोटा (4-6) — सिर्फ़ जानकारी, trade नियम नहीं.
 Sources: data/macro/fed_changes_approx.csv, data/global/*; Chase Dec 2026 Fed note (event_log 9 Dec).
+
+## PSU bank: विदेशी निवेश सीमा → पूँजी → कर्ज़ (जोड़ा 18 Dec 2026, r323)
+- कड़ी: विदेशी सीमा 20% → 49% (REPORTED, सरकार ने 49% पक्का नहीं किया) → index (MSCI/FTSE) में free-float वज़न की गुंजाइश → passive पैसा → सस्ती पूँजी → ज़्यादा loan. Voting 10% पर ही रहने की बात है.
+- सबूत r323: PSU Bank एक दिन में Nifty Bank से ≥2.5% आगे → 5 दिन +1.40% (n59, t 2.5), 20 दिन t 1.8, 60 दिन t 1.6; Jul 2024 से 8 घटनाएँ: +0.94 / +0.43 / +0.01. यानी उछाल तुरंत पलटती नहीं, पर लंबी बढ़त पक्की नहीं.
+- UNVERIFIED: किस bank में विदेशी हिस्सा सीमा के पास है (headroom) — NSDL data से देखना. Bill Winter Session (21 Dec से) में.
+Source: Upstox 18 Dec 2026 (CNBC-TV18 के हवाले से).
