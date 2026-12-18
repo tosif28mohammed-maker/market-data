@@ -5,24 +5,12 @@
 - 🟢 हेमंत ऋतु (15 Nov-14 Jan) — मज़बूत मौसम (सब शेयर +0.2%/दिन, हर दौर, f79)
 - 🟢 इस महीने का पहला हफ़्ता (सब शेयर औसत) +0.6% ऊपर → बाकी महीना आम तौर पर +1.1% (61% बार ऊपर), mid/small cap के लिए ठीक (f82)
 - अगली monthly expiry: Tue 29 Dec → अगला दिन Wed 30 Dec (Up दिन). छुट्टियाँ: 25 Dec
-- Nifty 25,660: 200 DMA 24,011 से +6.9% (ऊपर — पूरा size); 10 दिन +0.0%; 52w high से -2.5%; 10-महीने SMA ऊपर (ETF रखो)
-- VIX 14.2 → Nifty अगले 20 दिन ±5% में रहने का मौका ~88% (f29); असल हलचल VIX से कम ~79% बार (f30)
-- 🟢 Sensex 18-महीने ROC -0% (−10..+10 = लंबी खरीद का अच्छा zone: इतिहास में अगले 12 महीने औसत +20%, 89% बार ऊपर, f84) → core/ETF किश्तें जारी
-- Breadth (गहरे dip वाले शेयर) 3.6%; पिछले 5: 2%, 3%, 3%, 3%, 4%
+- Nifty 25,729: 200 DMA 24,013 से +7.1% (ऊपर — पूरा size); 10 दिन +0.1%; 52w high से -2.3%; 10-महीने SMA ऊपर (ETF रखो)
+- VIX 13.4 → Nifty अगले 20 दिन ±5% में रहने का मौका ~83% (f29); असल हलचल VIX से कम ~79% बार (f30)
+- 🟢 Sensex 18-महीने ROC +0% (−10..+10 = लंबी खरीद का अच्छा zone: इतिहास में अगले 12 महीने औसत +20%, 89% बार ऊपर, f84) → core/ETF किश्तें जारी
+- Breadth (गहरे dip वाले शेयर) 3.5%; पिछले 5: 3%, 3%, 3%, 4%, 4%
 
 ## Khareed ke kaaran
-### SPECTRUM — score 6, signal: uptrend में 2-3 दिन गिरावट, RSI2 0 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); daily 20 DMA से -11%; 52w +186% (f43/f58); (sirf jaankari, score nahi) | Tickertape (2026-12-14): ⚠️ promoter bech raha (3m), analyst kam, ✅ MF khareed rahe (3m)
-- **Plan**: dip: आधा entry पर, आधा 3% नीचे; बेच MA पर; 20 दिन
-- 200 DMA 2,420.5 se +43.2% (200 DMA khud chadh rahi)
-- 20 DMA se -11.2% (tez giravat — dip zone, f41)
-- 52w high se -28.3%, 1 saal +186%
-- 3 mahine ki taakat (RS): 100 mein 77 (100 = sabse mazboot)
-- aaj volume 20 din ke ausat ka 0.4x
-- kaam: Electrical Equipment & Parts
-- munafa 1 saal +73%, pichhli timahi munafa +133%, ROE 20%, karz/equity 1.02, PE 88, quality 7/9
-- ⚠️ bahut mehnga (PE 80+)
-- aaj ki khabron mein naam nahi (koi bada jhatka nahi dikha)
-
 ### BODALCHEM — score 6, signal: uptrend में 2-3 दिन गिरावट, RSI2 2 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); daily 20 DMA से -11%; 52w +138% (f43/f58); (sirf jaankari, score nahi) | Tickertape (2026-12-14): analyst kam
 - **Plan**: dip: आधा entry पर, आधा 3% नीचे; बेच MA पर; 20 दिन
 - 200 DMA 100.5 se +24.3% (200 DMA khud chadh rahi)
@@ -44,27 +32,35 @@
 - ⚠️ bahut mehnga (PE 80+), pichhli timahi munafa gira
 - aaj ki khabron mein naam nahi (koi bada jhatka nahi dikha)
 
-### SAKAR — score 5, signal: uptrend में 2-3 दिन गिरावट, RSI2 1 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); 52w +125% (f43/f58); (sirf jaankari, score nahi) | Tickertape (2026-12-14): analyst kam
+### GNA — score 5, signal: uptrend में 2-3 दिन गिरावट, RSI2 2 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); 52w +64% (f43/f58); (sirf jaankari, score nahi) | Tickertape (2026-12-14): ⚠️ promoter bech raha (3m), analyst kam, ✅ MF khareed rahe (3m)
 - **Plan**: dip: आधा entry पर, आधा 3% नीचे; बेच MA पर; 20 दिन
-- 200 DMA 838.7 se +13.5% (200 DMA khud chadh rahi)
-- 20 DMA se -5.9%
-- 52w high se -22.6%, 1 saal +125%
-- 3 mahine ki taakat (RS): 100 mein 21 (100 = sabse mazboot)
-- aaj volume 20 din ke ausat ka 2.3x
-- kaam: Drug Manufacturers - Specialty & Generic
-- munafa 1 saal +74%, pichhli timahi munafa +149%, ROE 10%, karz/equity 0.22, PE 56, quality 7/9
+- 200 DMA 483.4 se +2.9% (200 DMA khud chadh rahi)
+- 20 DMA se -6.0%
+- 52w high se -23.2%, 1 saal +64%
+- 3 mahine ki taakat (RS): 100 mein 46 (100 = sabse mazboot)
+- kaam: Auto Parts
+- munafa 1 saal +9%, pichhli timahi munafa +41%, ROE 12%, karz/equity 0.22, PE 15, quality 8/9
 - aaj ki khabron mein naam nahi (koi bada jhatka nahi dikha)
 
-### NAZARA — score 5, signal: uptrend में 2-3 दिन गिरावट, RSI2 2 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); 52w +61% (f43/f58); (sirf jaankari, score nahi) | Tickertape (2026-12-14): ⚠️ promoter girvi 10%+, ⚠️ promoter bech raha (3m)
+### RPEL — score 4, signal: uptrend में 2-3 दिन गिरावट, RSI2 4 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); 52w +95% (f43/f58); ⚠️ 5 दिन में volume 2x के साथ -5%+ गिरा = खबर वाली गिरावट, खबर जाँचो (f41); (sirf jaankari, score nahi) | Tickertape (2026-12-14): analyst kam
 - **Plan**: dip: आधा entry पर, आधा 3% नीचे; बेच MA पर; 20 दिन
-- 200 DMA 325.3 se +11.6% (200 DMA khud chadh rahi)
-- 20 DMA se -6.1%
-- 52w high se -16.6%, 1 saal +61%
-- 3 mahine ki taakat (RS): 100 mein 64 (100 = sabse mazboot)
-- aaj volume 20 din ke ausat ka 0.4x
-- kaam: Electronic Gaming & Multimedia
-- munafa 1 saal +26%, ROE 3%, karz/equity 0.06, PE 1032, quality 5/9
+- 200 DMA 1,315.9 se +47.7% (200 DMA khud chadh rahi)
+- 20 DMA se -3.2%
+- 52w high se -10.7%, 1 saal +95%
+- 3 mahine ki taakat (RS): 100 mein 88 (100 = sabse mazboot)
+- kaam: Chemicals
+- munafa 1 saal +48%, pichhli timahi munafa +85%, ROE 25%, karz/equity 0.02, PE 140, quality 8/9
 - ⚠️ bahut mehnga (PE 80+)
+- aaj ki khabron mein naam nahi (koi bada jhatka nahi dikha)
+
+### MAHABANK — score 4, signal: uptrend में 2-3 दिन गिरावट, RSI2 4 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); 52w +64% (f43/f58); ⚠️ 5 दिन में volume 2x के साथ -5%+ गिरा = खबर वाली गिरावट, खबर जाँचो (f41)
+- **Plan**: dip: आधा entry पर, आधा 3% नीचे; बेच MA पर; 20 दिन
+- 200 DMA 81.6 se +14.6% (200 DMA khud chadh rahi)
+- 20 DMA se -6.1%
+- 52w high se -13.0%, 1 saal +64%
+- 3 mahine ki taakat (RS): 100 mein 86 (100 = sabse mazboot)
+- kaam: Banks - Regional
+- munafa 1 saal +27%, pichhli timahi munafa +42%, ROE 23%, karz/equity 1.06, PE 10, quality 5/9
 - aaj ki khabron mein naam nahi (koi bada jhatka nahi dikha)
 
 ## Holdings — rakhna ya bechna kyun
@@ -95,7 +91,7 @@
 - kaam: Auto Parts
 - munafa 1 saal +51%, pichhli timahi munafa +51%, ROE 11%, karz/equity 0.19, PE 85, quality 7/9
 - ⚠️ bahut mehnga (PE 80+)
-- khabar: Stocks to Watch Today: HDFC Bank, Sansera Engg, Maruti Suzuki, HG Infra, Nykaa, Saatvik Green Energy,... - Moneycontrol.com
+- aaj ki khabron mein naam nahi (koi bada jhatka nahi dikha)
 
 ### WELCORP 13 @2182.62 → 2228.80 (+2.1%) | stop 2090 | target 2434.0
 - 200 DMA 1,764.8 se +26.3% (200 DMA khud chadh rahi)
@@ -132,8 +128,7 @@
 - 3 mahine ki taakat (RS): 100 mein 50 (100 = sabse mazboot)
 - kaam: Auto Parts
 - munafa 1 saal +23%, pichhli timahi munafa +22%, ROE 20%, karz/equity 0.01, PE 44, quality 8/9
-- khabar: Schaeffler Ind Standalone September 2026 Net Sales at Rs 3,005.79 crore, up 27.36% Y-o-Y - Moneycontrol.com
-- khabar: Schaeffler Ind Consolidated September 2026 Net Sales at Rs 3,089.42 crore, up 26.89% Y-o-Y - Moneycontrol.com
+- aaj ki khabron mein naam nahi (koi bada jhatka nahi dikha)
 
 
 # Sasta + achha + trend — 11 Dec 2026

@@ -18,22 +18,22 @@ HIMATSEIDE, ORIENTELEC, AWHCL, RAYMONDLSL, INA, WAKEFIT, JAIBALAJI, HPL, SINDHUT
 - GIRAVAT: 55 share, ausat -2.2%
 - KAMZOR : 170 share, ausat -5.0%
 
-## Halchal alert — kuch bada ho sakta hai (disha PATA NAHI), 22 share
+## Halchal alert — kuch bada ho sakta hai (disha PATA NAHI), 23 share
 - BLS (A) score 4: kal_+5%, RS_top10%, vol_5d_1.8x, nateeje_10din
 - INOXINDIA (A) score 4: kal_+5%, RS_top10%, vol_5d_1.8x, 52w_high_paas
+- GLENMARK (A) score 4: kal_+5%, RS_top10%, vol_5d_1.8x, 52w_high_paas
 - HONASA (A) score 4: kal_+5%, RS_top10%, vol_5d_1.8x, 52w_high_paas
 - HLEGLAS (A) score 4: kal_+5%, RS_top10%, vol_5d_1.8x, 52w_high_paas
 - HUBTOWN (A) score 4: kal_+5%, RS_top10%, vol_5d_1.8x, 52w_high_paas ⚠️AVOID list
-- GLENMARK (A) score 4: kal_+5%, RS_top10%, vol_5d_1.8x, 52w_high_paas
+- ATHERENERG (A) score 3: kal_+5%, RS_top10%, 52w_high_paas
+- SAMBHV (A) score 3: RS_top10%, 52w_high_paas, nateeje_10din
 - SHREEJISPG (A) score 3: RS_top10%, vol_5d_1.8x, 52w_high_paas
 - UNIMECH (A) score 3: kal_+5%, RS_top10%, 52w_high_paas
 - QPOWER (A) score 3: kal_+5%, RS_top10%, 52w_high_paas
-- ATHERENERG (A) score 3: kal_+5%, RS_top10%, 52w_high_paas
 - INDOMIM (A) score 3: kal_+5%, RS_top10%, 52w_high_paas
 - KOTAKBANK (A) score 3: RS_top10%, 52w_high_paas, nateeje_10din
 - GREAVESCOT (A) score 3: kal_+5%, RS_top10%, 52w_high_paas
 - GOKEX (A) score 3: RS_top10%, vol_5d_1.8x, 52w_high_paas
-- APLLTD (A) score 3: RS_top10%, vol_5d_1.8x, 52w_high_paas
 - Live jaanch (151 purane alert): agle 5 din ki chaal aam share se 1.4x (1.0 = kuch khaas nahi)
 
 ## Mahine (21 din) ka hisaab — A/B
