@@ -1,44 +1,44 @@
-# छँटी हुई खबरें — 2026-12-17 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
+# छँटी हुई खबरें — 2026-12-18 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
 
-कुल headlines 1160, छँटी 1142, काम की (ताकत ≥3, fact, एक कहानी एक बार) 380, अफ़वाह/राय/clickbait 257
+कुल headlines 1142, छँटी 1102, काम की (ताकत ≥3, fact, एक कहानी एक बार) 319, अफ़वाह/राय/clickbait 314
 
-- [5/negative] Market: Sensex tanks 1000 pts intraday, Nifty below 25,650: Top factors behind fall - Business Standard
-- [5/positive] Trade: India-EU trade deal: ‘Mother of all deals’ opens $6.5 trillion market for 50 stocks across 6 sectors - The Economic Times
-- [5/positive] rubber: Gayatri Rubbers wins Rs 26.31 lakh order from Hindustan Shipyard Limited - scanx.trade
-- [5/positive] PSU: After 1,264% rally in 7 years, this PSU stock eyes eighth straight annual gain; Geojit sees more upside. Should you buy? - Livemint
-- [5/positive] defence: Apollo Micro Systems secures Make-II order for SAVIOR-ASW - scanx.trade
-- [5/positive] defence: Kavveri Defence & Wireless Technologies wins Rs 17.3 crore order from US multinational for RF product supply - scanx.trade
-- [5/negative] banking: Bank Nifty Index Falls 1% Below 63,500 Mark: PSU Bank Stocks Slide Up To 10% Amid Maharashtra Drought Concerns - Outlook Money
-- [5/negative] banking: PSU Banks Crash 3.6%: Buying Opportunity Amid Correction? Why Sharad Avasthi Pick This Bank - Business Today
-- [5/negative] index: Sensex Crashes 923 Points, Nifty Ends Below 25,700 As IT, PSU Bank Stocks Drag - News18
-- [5/positive] semiconductors: India To Buy GPUs, Data Centre Equipment Under The Trade Pact With The US - Electronics For You BUSINESS
-- [5/positive] semiconductors: India-US interim trade deal’s focus on chips, data centre equipment could bolster domestic AI push:... - Moneycontrol.com
-- [5/positive] semiconductors: India includes GPUs, data centre gear in proposed $500 billion US procurement plan - electronics.economictimes.indiatimes.com
-- [5/positive] trade: India, US agree to trade deal, targeting $500 billion in trade by 2030 - Reuters
-- [5/negative] US monetary policy / Rates: US Fed raises benchmark interest rate by 25 bps to 4%-4.25% amid elevated inflation - SCC Online
-- [5/mixed] energy: Oil Prices Jump 6% as Iran Sets UAE Oil Port Ablaze, Strikes Vessels in Strait of Hormuz - EnergyNow.com
-- [4/negative] HONASA: Stock Market Today: Sensex Down 300 Points, Nifty 50 Near 25,500; Patanjali Hits 52-Week Low, Honasa Hits Record - NDTV Profit
-- [4/positive] Foreign Investment: FIIs pour record $17.3 billion into Indian stocks: What changed? - The Economic Times
-- [4/negative] Banking: Bank of Maharashtra shares crash 12%, drags NIFTY PSU Bank index down 3%: What investors need to know - Upstox
-- [4/negative] Indices: Sensex, Nifty Fall For Second Day After RBI Cuts Repo Rate By 25 Basis Points - NDTV Profit
-- [4/positive] HDFCBANK: HDFC Bank hikes deposit rates by up to 45 bps after SBI and ICICI moves - FlipItMoney
-- [4/negative] Rates: RBI Repo Rate Hiked to 6% After Three Years: Home, Car and Personal Loan EMIs May Increase - LiveChennai
-- [4/mixed] macro/economy: India's FY28 growth pegged at 7.2%; RBI may raise rates by up to 50 bps: Axis Bank - The Economic Times
-- [4/mixed] macro/economy: Oxford Economics raises India’s 2027 growth forecast to 6.9%, sees another RBI rate hike - ThePrint
-- [4/positive] macro/economy: India GDP Growth at 7.9% in Q2 FY27: What Does It Mean for the Economy? - Alice Blue
-- [4/positive] fintech: Moneyview Q2FY27 Results: Net profit up 169% YoY, guides FY27 PAT above ₹800 crore - scanx.trade
-- [4/negative] SIPIND: SIP Industries Limited Approves Q2 Results, Auditors Flag Going Concern - Multibagg AI
-- [4/negative] Manufacturing: Groarc Ind Standalone September 2026 Net Sales at Rs 8.36 crore, down 62.92% Y-o-Y - Moneycontrol.com
+- [5/positive] trade: Modi’s mega trade deals could turn India into a $2 trillion export powerhouse - CNBC
+- [5/positive] : Trump, Modi announce substantial conclusion of India-US interim trade pact negotiations - BusinessLine
+- [5/positive] : Trump says India to slash US tariffs, buy $500 billion in American goods; coal and automobiles in focus - SME Futures
+- [5/positive] RELIANCE: Reliance, ONGC Videsh, Repsol sign $7.5 bn Venezuela oil deal - Rediff.com
+- [5/positive] RELIANCE: India's Reliance joins Repsol, ONGC in heavy oil project in Venezuela - Reuters
+- [4/negative] : Sensex plunges over 300 points, Nifty slips below 25,600 amid mixed global, domestic cues - ChiniMandi
+- [4/positive] BSE,MOFSL: Options repricing boost: BSE shares zoom 6%, MOFSL ups TP; NSE at new high - Business Standard
+- [4/positive] BSE,NSE: BSE, NSE Shares Rally Up To 6% After Transaction Charge Changes, Brokerages Reassess Earnings Outlook - NDTV Profit
+- [4/negative] : Sensex falls 350 pts, Nifty near 25,550: Elevated crude prices among key factors behind market decline - Moneycontrol.com
+- [4/negative] index: Sensex, Nifty Fall For Second Day After RBI Cuts Repo Rate By 25 Basis Points - NDTV Profit
+- [4/negative] banking: Indias banking system faces Rs 2.5 lakh crore liquidity deficit as corporate advance tax payments drain cash - The Tribune
 - [4/positive] BAJAJHEALTH: Ace investor Vijay Kedia picks 3% stake in Bajaj Healthcare; stock rockets 11% - The Economic Times
+- [4/positive] Finance/Policy: Column | How Budget 2027–28 Can End The Invisible Squeeze On Salaried Indians - Outlook India
+- [4/positive] Manufacturing/FDI: Government Says Eased FDI Norms To Boost Manufacturing, Create Jobs - NDTV Profit
+- [4/mixed] Tax: Income Tax slabs Budget 2027: Check latest rates under new vs old tax regimes, capital gains tax expectati - The Economic Times
+- [4/mixed] Pharma: India reviews patent opposition rules amid pharma concerns; proposed changes may affect generic drugmakers - The Economic Times
+- [4/positive] Trade: India-US trade deal: Govt sources take critics head-on with a fine print defence - The Economic Times
 - [4/mixed] Trade: Interim India-US trade deal: India to face 17% tariff, but buys $500 billion US goods over five years - DW.com
-- [4/negative] index: शेयर बाजार में खुलते ही धड़ाम! Sensex में 200 अंकों से ज्यादा की गिरावट, Nifty 25600 के नीचे फिसला - ETV Bharat
-- [4/negative] banking: स्टॉक मार्केट में बड़ी गिरावट! Sensex 688 अंक टूटा, Nifty 25,721 पर बंद; Bank Nifty में 843 अंकों की बड़ी गिरावट - ETV Bharat
-- [4/negative] HCLTECH: बाजार में हाहाकार! Sensex 923 अंक धड़ाम, Nifty 25667 पर क्लोज; ये रहे आज के टॉप गेनर्स, लूजर्स - ETV Bharat
+- [4/negative] Trade: US and India sign joint statement setting 17% tariff rate in interim trade deal - CEO Economy
+- [4/positive] Trade: India-United States Interim Bilateral Trade Agreement - Press Information Bureau
+- [4/positive] aerospace/auto: India-US trade deal: Aerospace gets tariff relief, auto parts preferential access - India Today
 - [4/negative] indices: धड़ाम से गिरा शेयर बाजार, सेंसेक्स 500 अंक से ज्यादा टूटा, निफ्टी 25,500 के नीचे फिसला - Navbharat Live
-- [4/mixed] metals: India weighs copper producers’ requests for import tariffs, source and documents say - Mining.com
-- [4/negative] Gold: Gold Price Drops Over 2% as UBS Warns of Risks to Central Bank Demand - CoinCodex
-- [4/negative] Gold: Gold Down 16% This Year as Australia's RBA Sells Half Its Gold Reserves and South Korea's Central Bank Makes First Purchase in 13 Years - BigGo Finance
-- [4/positive] Gold: Commerzbank forecasts gold price recovery, silver may increase more sharply in 2027 - Laodong.vn
-- [4/positive] Silver: Silver Price Forecast: XAG/USD recovers to near $42.70 due to weak US business data - Mitrade
-- [4/negative] Gold: Gold and Silver Price Forecast: Strong Dollar Keeps Sellers in Control - FXEmpire
-- [4/positive] Gold: Gold (XAUUSD) & Silver Price Forecast: Gold Holds $3,658.48 Pivot as Williams Backs Hikes - FXEmpire
+- [4/mixed] Energy: [MARKET ANALYSIS] Oil futures take a breather after surging nearly 4% on Thursday amid risk-on trade and further attacks on tankers in the Strait of Hormuz - Ne
+- [4/positive] IT: AI drives Indian IT sector's M&A deal value to record $6.6 billion in 2026 - Business Standard
+- [4/positive] Pharma: Indian Pharma Stocks Outshine Market in 2026 on Weight-Loss Drug Boom - Bloomberg.com
+- [4/positive] Real Estate: Real estate sector of India at top for AIF investments in 2026; data centres, AI and cloud computing platforms fuel growth: Report | Real Estate News - Hindusta
+- [4/positive] Defense: Rs 4,033 cr order book. One stock won a BrahMos order. The other sells parts for chipmaking - The Financial Express
+- [4/positive] SAGAR: Sagar Defence IPO Opens on 22 December at ₹93-98 Price Band; 185% Profit Growth Puts Defence Stock in Focus - Kotak Neo
+- [4/positive] Defense: Defence Stocks Jump: Data Patterns, Astra Microwave, Paras Defence, Others Rally Up To 7% - NDTV Profit
+- [4/positive] INOX: INOX India soars 12%, stock hits new high on healthy business outlook - Business Standard
+- [4/positive] Defense: Data Patterns, Paras Defence, Astra Microwave: Defence stocks rally up to 7%; lead gains - Business Today
+- [4/positive] RICO: Rico Auto Industries Share Price Surges 7%; Auto Ancillary Stock Gains Nearly 20% in Two Sessions - Kotak Neo
+- [4/positive] Defense: BEL, Siemens, HAL, BHEL, Hitachi, Solar Industries, Cummins: Fresh targets for CG & defence stocks - Business Today
+- [4/negative] SBIN,BOB,BOI: PSU bank stocks tumble up to 11% as rally fades. Why do brokerages favour large private lenders? - The Economic Times
+- [4/negative] Banking: Bank Nifty Index Falls 1% Below 63,500 Mark: PSU Bank Stocks Slide Up To 10% Amid Maharashtra Drought Concerns - Outlook Money
+- [4/negative] SBIN,BOB,BOI: Maharashtra farm relief package, pension liabilities hit PSU bank stocks - Business Standard
+- [4/negative] IT & Banking: Sensex Crashes 923 Points, Nifty Ends Below 25,700 As IT, PSU Bank Stocks Drag - News18
+- [4/negative] Banking: F&O Buildup Report Dec 16: 96 Stocks See Long Unwinding, 78 Add Shorts as PSU Banks Slide - NiftyTrader
+- [4/positive] POONAWALLA: Poonawalla Fincorp jumps 3% to 52-week high after Jefferies raises target - Business Standard
+- [4/positive] ZYDUS: Zydus Lifesciences surges 8% on huge volumes; here's why - Business Standard
