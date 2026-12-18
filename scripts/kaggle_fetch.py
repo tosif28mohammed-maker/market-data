@@ -18,11 +18,22 @@ for q in ['nifty minute', 'nifty 1 minute', 'banknifty minute', 'nifty options i
     c, o = run(f'kaggle datasets list -s "{q}" --csv --max-size 3000000000 2>&1 | head -12')
     rep.append(f'### "{q}"'); rep.append('```'); rep.append(o[:2500]); rep.append('```')
 
+# 1b) G-SURV (18 Dec 2026): delisted sahit sab-share NSE/BSE daily bhaav? sirf search + file list (download nahi; Claude licence/size dekhkar chunega)
+rep.append('## G-SURV search (delisted sahit daily panel)'); seen = []
+for q in ['nse bhavcopy', 'bhavcopy', 'nse delisted', 'bse bhavcopy', 'indian stocks daily all', 'nse stocks historical data', 'nse eod']:
+    c, o = run(f'kaggle datasets list -s "{q}" --csv 2>&1 | head -12')
+    rep.append(f'### "{q}"'); rep.append('```'); rep.append(o[:2500]); rep.append('```')
+    seen += [l.split(',')[0] for l in o.splitlines()[1:6] if '/' in l.split(',')[0]]
+for slug in list(dict.fromkeys(seen))[:25]:
+    c, o = run(f'kaggle datasets files {slug} --page-size 8 2>&1 | head -11')
+    rep.append(f'- files {slug}'); rep.append('```'); rep.append(o[:900]); rep.append('```')
+
 # 2) download candidates
 WANT = ['debashis74017/nifty-50-minute-data']
 KEEP = {'NIFTY 50_minute.csv': 'NIFTY50', 'NIFTY BANK_minute.csv': 'BANKNIFTY', 'INDIA VIX_minute.csv': 'INDIAVIX', 'NIFTY FIN SERVICE_minute.csv': 'FINNIFTY'}
 rep.append('## Download')
 for slug in WANT:
+    if all(os.path.exists(os.path.join(OUT, v + '_1min_2015_2026.csv.gz')) for v in KEEP.values()): rep.append('pehle se hai -> download chhoda'); continue
     d = os.path.join(TMP, slug.replace('/', '_')); os.makedirs(d, exist_ok=True)
     c, o = run(f'kaggle datasets files {slug} 2>&1 | head -40')
     rep.append(f'### {slug}'); rep.append('```'); rep.append(o[:2000]); rep.append('```')
