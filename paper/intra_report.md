@@ -2,15 +2,15 @@
 
 Asli paisa nahi. Stocks kharcha 0.1%, options Rs 60/leg + 0.5 pt. Option bhaav andaza (BS + VIX).
 
-## LIVE (asli din, robot ne us din chalaya): 21 din
+## LIVE (asli din, robot ne us din chalaya): 22 din
 ```
            trades  win_pct  total_rs  avg_rs  avg_R
 strat                                              
-GAPBOUNCE      18       50    5080.0  282.22   0.54
+GAPBOUNCE      19       53    5918.0  311.47   0.56
 GAPFADE         5       40   -1039.0 -207.80  -0.17
 TRENDDAY        5       60    1252.0  250.40   0.33
-USNIGHT         9       33    1718.0  190.89  -0.17
-KUL            37       46    7011.0  189.49   0.24
+USNIGHT        10       30   -2600.0 -260.00  -0.19
+KUL            39       46    3531.0   90.54   0.24
 ```
 Galtiyon ki ginti:
 ```
@@ -25,13 +25,13 @@ Discipline niyam ki jaanch (base vs har niyam; jo base se behtar ho wahi rakheng
 ```
                                                  trades  total_rs  win_pct  sabse_bura
 niyam                                                                                 
-Bina niyam (base)                                    37    7011.0     46.0     -4226.0
-D1 din mein 2 haar ya -Rs2,000 -> band (akela)       37    7011.0     46.0     -4226.0
-D2 R:R >= 1.5 warna skip (akela)                     31    9884.0     52.0     -4226.0
-D3 +1R ke baad stop entry par (akela)                37    5015.0     43.0     -4226.0
-D4 Nifty ki disha ke khilaaf entry nahi (akela)      35    7211.0     49.0     -4226.0
-D5 din +Rs3,000 -> band (lalach nahi) (akela)        37    7011.0     46.0     -4226.0
-SAB niyam ek saath                                   29    8088.0     52.0     -4226.0
+Bina niyam (base)                                    39    3531.0     46.0     -4318.0
+D1 din mein 2 haar ya -Rs2,000 -> band (akela)       39    3531.0     46.0     -4318.0
+D2 R:R >= 1.5 warna skip (akela)                     32    5566.0     50.0     -4318.0
+D3 +1R ke baad stop entry par (akela)                39    1535.0     44.0     -4318.0
+D4 Nifty ki disha ke khilaaf entry nahi (akela)      36    2893.0     47.0     -4318.0
+D5 din +Rs3,000 -> band (lalach nahi) (akela)        39    3531.0     46.0     -4318.0
+SAB niyam ek saath                                   30    3770.0     50.0     -4318.0
 ```
 ## REPLAY (pichhle data par wahi niyam — shuruaati andaza): 59 din
 ```
@@ -63,6 +63,7 @@ D4 Nifty ki disha ke khilaaf entry nahi (akela)      91   26856.0     57.0     -
 D5 din +Rs3,000 -> band (lalach nahi) (akela)       110   27756.0     55.0     -3229.0
 SAB niyam ek saath                                   60   21633.0     48.0     -3229.0
 ```
-## Aakhri din 2026-12-17
+## Aakhri din 2026-12-18
 
-- GAPBOUNCE RAYMOND 09:30->09:30 STOP: Rs -318 (-1.00R). gap -3.5%, pehle 15 min hara, Nifty gap -0.21%. Seekh: stop 15 min mein = entry jaldi/galat jagah; target ke 75% tak gaya phir palta = trailing stop chahiye tha
+- GAPBOUNCE WAKEFIT 09:30->13:15 TARGET: Rs +838 (+0.88R). gap -4.9%, pehle 15 min hara, Nifty gap +0.18%. 
+- USNIGHT NIFTY 25600PE 22Dec 09:20->10:50 STOP: Rs -4,318 (-0.42R). S&P raat +3.2% -> India subah kamzor (f54). 
