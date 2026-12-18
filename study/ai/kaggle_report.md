@@ -1,788 +1,422 @@
-# Kaggle report 2026-12-05 11:07 UTC
+# Kaggle report 2026-12-18 18:18 UTC
 
 ## Search (asli Kaggle)
 ### "nifty minute"
 ```
 ref,title,size,lastUpdated,downloadCount,voteCount,usabilityRating
-debashis74017/nifty-50-minute-data,NSE - Nifty 50 Index Minute data (2015 to 2026),874033380,2026-05-20 12:38:39.540000,63622,641,0.8235294
-hk7797/stock-market-india,Stock Market India,1597491345,2021-01-02 03:44:23.887000,18203,393,0.8125
-debashis74017/nifty-bank-minute-data,Nifty Bank Index Minute Data (2015 to 2022),516245858,2022-10-31 06:51:47.910000,3241,38,0.8235294
-aaditya555/nifty-50-minute-data,Nifty 50 Stocks: Minute-Level Data,995019846,2025-09-11 14:53:51.863000,1230,15,0.7647059
-nishanthsalian/indian-stock-index-1minute-data-2008-2020,Indian Stock Market Index Intraday Data(2008-2020),51477589,2021-07-12 17:10:41.060000,15390,107,0.8235294
-zafaraliii/nse-bse-nifty-sensex-stocks-securities-minute-data,Daily Minute stock/Index data-NSE BSE Nifty Sensex,1220825,2024-12-06 13:21:48.197000,421,19,1
-ramamet4/nse-stocks-database,NSE India stocks (Indices),8500181,2017-05-11 18:21:22.263000,6347,107,0.8235294
-mavrick136/10-years-of-nifty-50-1-minute-data-20152025,NIFTY 50 1-Minute Data (2015–2025),12935889,2026-05-03 09:51:01.640000,301,10,0.7058824
-debashis74017/nifty-fmcg-data-1-minute-5-minute-daily-data,NIFTY FMCG DATA 1 MINUTE 5 MINUTE DAILY DATA,205802288,2023-06-05 07:30:20.813000,767,14,0.9411765
-tomtillo/nse-nifty50-index-daily-minute-level-data,"Indian Stock market Minute, DAILY data",132139793,2024-02-24 16:17:24.293000,2257,27,0.8235294
-debashis74017/stock-market-data-nifty-100-stocks-5-min-data,Stock Market Data - Nifty 100 stocks (5 min) data,249791371,2026-04-10 06:42:55.947000,12280,107,0.8235294
+debashis74017/nifty-50-minute-data,NSE - Nifty 50 Index Minute data (2015 to 2026),874033380,2026-05-20 12:38:39.540000,64924,653,0.8235294
+hk7797/stock-market-india,Stock Market India,1597491345,2021-01-02 03:44:23.887000,18570,393,0.8125
+debashis74017/nifty-bank-minute-data,Nifty Bank Index Minute Data (2015 to 2022),516245858,2022-10-31 06:51:47.910000,3302,38,0.8235294
+aaditya555/nifty-50-minute-data,Nifty 50 Stocks: Minute-Level Data,995019846,2025-09-11 14:53:51.863000,1283,15,0.7647059
+zafaraliii/nse-bse-nifty-sensex-stocks-securities-minute-data,Daily Minute stock/Index data-NSE BSE Nifty Sensex,1220825,2024-12-06 13:21:48.197000,434,19,1
+nishanthsalian/indian-stock-index-1minute-data-2008-2020,Indian Stock Market Index Intraday Data(2008-2020),51477589,2021-07-12 17:10:41.060000,15479,107,0.8235294
+ramamet4/nse-stocks-database,NSE India stocks (Indices),8500181,2017-05-11 18:21:22.263000,6378,107,0.8235294
+mavrick136/10-years-of-nifty-50-1-minute-data-20152025,NIFTY 50 1-Minute Data (2015–2025),12935889,2026-05-03 09:51:01.640000,372,11,0.7058824
+debashis74017/nifty-fmcg-data-1-minute-5-minute-daily-data,NIFTY FMCG DATA 1 MINUTE 5 MINUTE DAILY DATA,205802288,2023-06-05 07:30:20.813000,795,14,0.9411765
+tomtillo/nse-nifty50-index-daily-minute-level-data,"Indian Stock market Minute, DAILY data",132139793,2024-02-24 16:17:24.293000,2293,27,0.8235294
+debashis74017/stock-market-data-nifty-100-stocks-5-min-data,Stock Market Data - Nifty 100 stocks (5 min) data,249791371,2026-04-10 06:42:55.947000,12747,109,0.8235294
 ```
 ### "nifty 1 minute"
 ```
 ref,title,size,lastUpdated,downloadCount,voteCount,usabilityRating
-debashis74017/nifty-50-minute-data,NSE - Nifty 50 Index Minute data (2015 to 2026),874033380,2026-05-20 12:38:39.540000,63622,641,0.8235294
-hk7797/stock-market-india,Stock Market India,1597491345,2021-01-02 03:44:23.887000,18203,393,0.8125
-nishanthsalian/indian-stock-index-1minute-data-2008-2020,Indian Stock Market Index Intraday Data(2008-2020),51477589,2021-07-12 17:10:41.060000,15390,107,0.8235294
-mavrick136/10-years-of-nifty-50-1-minute-data-20152025,NIFTY 50 1-Minute Data (2015–2025),12935889,2026-05-03 09:51:01.640000,301,10,0.7058824
-ramamet4/nse-stocks-database,NSE India stocks (Indices),8500181,2017-05-11 18:21:22.263000,6347,107,0.8235294
-debashis74017/nifty-fmcg-data-1-minute-5-minute-daily-data,NIFTY FMCG DATA 1 MINUTE 5 MINUTE DAILY DATA,205802288,2023-06-05 07:30:20.813000,767,14,0.9411765
-debashis74017/nifty-it-1-5-15-minute-and-daily-data,"NIFTY IT 1, 5, 15 Minute and Daily Data",126222052,2023-06-05 07:30:07.607000,410,13,0.8235294
-tomtillo/nse-nifty50-index-daily-minute-level-data,"Indian Stock market Minute, DAILY data",132139793,2024-02-24 16:17:24.293000,2257,27,0.8235294
-npartha/nifty-50-weekly-options-1-minute-ohlcv-oi,NIFTY 50 weekly options: 1-minute OHLCV + OI,47970678,2026-11-07 19:45:45.857000,394,10,0.9375
-sandeepkapri/banknifty-data-upto-2024,BankNifty data  1-minute till April 2026,18302293,2026-04-23 07:54:54.080000,3307,29,1
-debashis74017/nifty-bank-minute-data,Nifty Bank Index Minute Data (2015 to 2022),516245858,2022-10-31 06:51:47.910000,3241,38,0.8235294
+debashis74017/nifty-50-minute-data,NSE - Nifty 50 Index Minute data (2015 to 2026),874033380,2026-05-20 12:38:39.540000,64924,653,0.8235294
+hk7797/stock-market-india,Stock Market India,1597491345,2021-01-02 03:44:23.887000,18570,393,0.8125
+nishanthsalian/indian-stock-index-1minute-data-2008-2020,Indian Stock Market Index Intraday Data(2008-2020),51477589,2021-07-12 17:10:41.060000,15479,107,0.8235294
+mavrick136/10-years-of-nifty-50-1-minute-data-20152025,NIFTY 50 1-Minute Data (2015–2025),12935889,2026-05-03 09:51:01.640000,372,11,0.7058824
+ramamet4/nse-stocks-database,NSE India stocks (Indices),8500181,2017-05-11 18:21:22.263000,6378,107,0.8235294
+debashis74017/nifty-fmcg-data-1-minute-5-minute-daily-data,NIFTY FMCG DATA 1 MINUTE 5 MINUTE DAILY DATA,205802288,2023-06-05 07:30:20.813000,795,14,0.9411765
+debashis74017/nifty-it-1-5-15-minute-and-daily-data,"NIFTY IT 1, 5, 15 Minute and Daily Data",126222052,2023-06-05 07:30:07.607000,513,13,0.8235294
+npartha/nifty-50-weekly-options-1-minute-ohlcv-oi,NIFTY 50 weekly options: 1-minute OHLCV + OI,47970678,2026-11-07 19:45:45.857000,631,11,0.9375
+tomtillo/nse-nifty50-index-daily-minute-level-data,"Indian Stock market Minute, DAILY data",132139793,2024-02-24 16:17:24.293000,2293,27,0.8235294
+sandeepkapri/banknifty-data-upto-2024,BankNifty data  1-minute till April 2026,18302293,2026-04-23 07:54:54.080000,3399,30,1
+debashis74017/nifty-bank-minute-data,Nifty Bank Index Minute Data (2015 to 2022),516245858,2022-10-31 06:51:47.910000,3302,38,0.8235294
 ```
 ### "banknifty minute"
 ```
 ref,title,size,lastUpdated,downloadCount,voteCount,usabilityRating
-sandeepkapri/banknifty-data-upto-2024,BankNifty data  1-minute till April 2026,18302293,2026-04-23 07:54:54.080000,3307,29,1
-nishanthsalian/indian-stock-index-1minute-data-2008-2020,Indian Stock Market Index Intraday Data(2008-2020),51477589,2021-07-12 17:10:41.060000,15390,107,0.8235294
-sankalpsthakur/banknifty,BANKNIFTY Minute Level Dataset,13638548,2023-07-12 07:20:47.777000,209,5,0.9375
-sandeepkapri/banknifty-minute-data-09-jan-2015-to-22-mar-2024,BankNifty Minute Data: 09-Jan-2015 to 22-Mar-2024,11523244,2024-03-28 06:13:33.860000,149,5,1
-djjain21/nse-bse-and-mcx-f-and-o-historical-data-1-min-and-tick,NSE MCX Futures and options Historical Data ,330980,2026-11-09 17:43:57.517000,219,4,0.5882353
-anshbhardwaj2992004/bank-nifty-1-min-ohlcv-2-year-time-series-dataset,Bank Nifty 1-Min OHLCV: 2-Year Time Series Dataset,2650704,2026-04-23 17:47:12.713000,134,1,0.7647059
-faizmullaa/banknifty-dataset,BankNifty Morning Range Trades(Entry+Exit+Outcome),1148,2025-10-29 13:41:04.323000,15,1,0.5882353
+sandeepkapri/banknifty-data-upto-2024,BankNifty data  1-minute till April 2026,18302293,2026-04-23 07:54:54.080000,3399,30,1
+nishanthsalian/indian-stock-index-1minute-data-2008-2020,Indian Stock Market Index Intraday Data(2008-2020),51477589,2021-07-12 17:10:41.060000,15479,107,0.8235294
+sankalpsthakur/banknifty,BANKNIFTY Minute Level Dataset,13638548,2023-07-12 07:20:47.777000,223,5,0.9375
+sandeepkapri/banknifty-minute-data-09-jan-2015-to-22-mar-2024,BankNifty Minute Data: 09-Jan-2015 to 22-Mar-2024,11523244,2024-03-28 06:13:33.860000,152,5,1
+djjain21/nse-bse-and-mcx-f-and-o-historical-data-1-min-and-tick,NSE MCX Futures and options Historical Data ,330980,2026-11-09 17:43:57.517000,312,5,0.5882353
+anshbhardwaj2992004/bank-nifty-1-min-ohlcv-2-year-time-series-dataset,Bank Nifty 1-Min OHLCV: 2-Year Time Series Dataset,2650704,2026-04-23 17:47:12.713000,157,2,0.7647059
+faizmullaa/banknifty-dataset,BankNifty Morning Range Trades(Entry+Exit+Outcome),1148,2025-10-29 13:41:04.323000,16,1,0.5882353
+mvignesh2k19/dhan-rolling-options-r33,Dhan rolling index options 1-min (r33),269203473,2026-12-16 16:21:18.460000,41,0,0.5882353
+mvignesh2k19/upstox-banknifty-options-2026-r33,Upstox BANKNIFTY expired options 1-min 2026 (r33),48898130,2026-12-15 18:00:47.160000,16,0,0.5882353
+mvignesh2k19/nifty-banknifty-options-1min-2020-2024-mirror,NIFTY BANKNIFTY options 1-min 2020-2024 mirror,896356163,2026-12-16 16:35:24.553000,242,0,0.47058824
 sanchaykasturey/2022-1-minute-custom-indicators-ohlcv-dataset,2022-1-minute OHLC custom dataset with indicators,5899181,2024-04-06 04:57:12.400000,22,0,0.5882353
-bobirajdhanwal/banknifty-intraday-data,BankNifty Intraday data,6242,2022-12-26 11:29:23.283000,129,1,0.375
 ```
 ### "nifty options intraday"
 ```
 ref,title,size,lastUpdated,downloadCount,voteCount,usabilityRating
-djjain21/nse-bse-and-mcx-f-and-o-historical-data-1-min-and-tick,NSE MCX Futures and options Historical Data ,330980,2026-11-09 17:43:57.517000,219,4,0.5882353
-kalyan197/nifty50-stocks1999-2026-daily-ohlcv-and-fundamentals,Nifty50 Stocks(1999-2026) Daily OHLCV&Fundamentals,24409673,2026-01-31 08:06:11.753000,1231,7,0.5882353
-mvignesh2k19/nifty50-swing-research-panel,Nifty 50 Swing Research Panel (2015-2026),196911514,2026-11-10 14:33:41.243000,45,0,0.5882353
+djjain21/nse-bse-and-mcx-f-and-o-historical-data-1-min-and-tick,NSE MCX Futures and options Historical Data ,330980,2026-11-09 17:43:57.517000,312,5,0.5882353
+pawanmali/nifty-banknifty-index-history-india-vix,NIFTY & BANKNIFTY Index History + India VIX,10226935,2026-12-13 14:21:57.047000,72,3,1
+kalyan197/nifty50-stocks1999-2026-daily-ohlcv-and-fundamentals,Nifty50 Stocks(1999-2026) Daily OHLCV&Fundamentals,24409673,2026-01-31 08:06:11.753000,1282,7,0.5882353
+mvignesh2k19/nifty50-swing-research-panel,Nifty 50 Swing Research Panel (2015-2026),196911514,2026-11-10 14:33:41.243000,64,0,0.5882353
+pawanmali/nifty-banknifty-options-eod-2020-2026,NIFTY & BANKNIFTY Options EOD 2020-2026,79776792,2026-12-13 14:21:05.083000,59,4,0.9411765
 ```
 ### "nse intraday"
 ```
 ref,title,size,lastUpdated,downloadCount,voteCount,usabilityRating
-atulanandjha/national-stock-exchange-time-series,National Stock Exchange : Time Series,29901,2019-12-02 23:49:29.210000,8089,62,1
-iamsouravbanerjee/nifty500-stocks-dataset,Stock Market Dataset (NIFTY-500),35684,2023-06-10 07:25:33.557000,7873,155,1
-prthmgoyl/infosys-limited-intraday-price-from-2010-nse,Infosys Limited Intraday Price from 2010 NSE,86830,2023-12-20 15:29:40.447000,117,37,0.5882353
-nishanthsalian/indian-stock-index-eod-data1990-onwards,Indian Stock Market EOD Data(1990 onwards),173068806,2021-01-14 11:40:22.927000,7582,47,0.875
-ramamet4/nse-stocks-database,NSE India stocks (Indices),8500181,2017-05-11 18:21:22.263000,6347,107,0.8235294
-nabojyotipandey/nse500-daily-and-intraday-stock-data,📈 NSE500 Daily and Intraday Stock Data,536440368,2024-07-21 09:42:03.183000,524,4,0.5294118
-ramamet4/nse-company-stocks,NSE India stocks (companies),360208246,2017-05-16 19:56:07.827000,1643,39,0.8235294
-automon/nifty-500-stocks-multi-timeframe-ohlcv-data,Nifty 500 (NSE) Stocks Multi-Timeframe Dataset,249877487,2026-02-23 20:58:48.717000,669,6,1
-aparnamadathil/nifty-50-1999-2026-full-27-years-data,NIFTY 50 Historical Data (1999–2026),119231,2026-03-04 16:52:48.337000,803,6,0.5294118
-manavanghan/nse-india-stock-market-data-2015-2024,NSE India Stock Market Data (2015-2024),5968429,2026-03-17 14:41:31.957000,256,6,0.64705884
-djjain21/nse-bse-and-mcx-f-and-o-historical-data-1-min-and-tick,NSE MCX Futures and options Historical Data ,330980,2026-11-09 17:43:57.517000,219,4,0.5882353
+atulanandjha/national-stock-exchange-time-series,National Stock Exchange : Time Series,29901,2019-12-02 23:49:29.210000,8154,62,1
+iamsouravbanerjee/nifty500-stocks-dataset,Stock Market Dataset (NIFTY-500),35684,2023-06-10 07:25:33.557000,7907,155,1
+prthmgoyl/infosys-limited-intraday-price-from-2010-nse,Infosys Limited Intraday Price from 2010 NSE,86830,2023-12-20 15:29:40.447000,124,37,0.5882353
+nishanthsalian/indian-stock-index-eod-data1990-onwards,Indian Stock Market EOD Data(1990 onwards),173068806,2021-01-14 11:40:22.927000,7602,47,0.875
+ramamet4/nse-stocks-database,NSE India stocks (Indices),8500181,2017-05-11 18:21:22.263000,6378,107,0.8235294
+nabojyotipandey/nse500-daily-and-intraday-stock-data,📈 NSE500 Daily and Intraday Stock Data,536440368,2024-07-21 09:42:03.183000,547,4,0.5294118
+ramamet4/nse-company-stocks,NSE India stocks (companies),360208246,2017-05-16 19:56:07.827000,1685,39,0.8235294
+automon/nifty-500-stocks-multi-timeframe-ohlcv-data,Nifty 500 (NSE) Stocks Multi-Timeframe Dataset,249877487,2026-02-23 20:58:48.717000,785,7,1
+aparnamadathil/nifty-50-1999-2026-full-27-years-data,NIFTY 50 Historical Data (1999–2026),119231,2026-03-04 16:52:48.337000,835,6,0.5294118
+manavanghan/nse-india-stock-market-data-2015-2024,NSE India Stock Market Data (2015-2024),5968429,2026-03-17 14:41:31.957000,263,6,0.64705884
+djjain21/nse-bse-and-mcx-f-and-o-historical-data-1-min-and-tick,NSE MCX Futures and options Historical Data ,330980,2026-11-09 17:43:57.517000,312,5,0.5882353
+```
+## G-SURV search (delisted sahit daily panel)
+### "nse bhavcopy"
+```
+ref,title,size,lastUpdated,downloadCount,voteCount,usabilityRating
+akshaypawar7/nse-daily-bhavcopy,NSE Stock Market Daily Update Bhavcopy,179222891,2022-08-21 10:13:12.067000,1066,54,0.9411765
+mayookhlad/nsecashmarketbhavcopies2010,NSE-Cash.Market-Bhavcopies-2010,10382902,2021-12-24 18:27:01.453000,341,2,0.7647059
+mayookhlad/nsecashmarketbhavcopies2001,NSE-Cash.Market-Bhavcopies-2001,6004727,2021-12-24 17:32:38.790000,299,1,0.8235294
+mayookhlad/nsecashmarketbhavcopies2002,NSE-Cash.Market-Bhavcopies-2002,5192383,2021-12-24 18:07:31.350000,268,1,0.7647059
+mayookhlad/nsecashmarketbhavcopies2003,NSE-Cash.Market-Bhavcopies-2003,5079283,2021-12-24 18:11:41.073000,284,1,0.7647059
+mayookhlad/nsecashmarketbhavcopies2004,NSE-Cash.Market-Bhavcopies-2004,5634679,2021-12-24 18:14:09.377000,289,1,0.7647059
+mayookhlad/nsecashmarketbhavcopies2005,NSE-Cash.Market-Bhavcopies-2005,6322339,2021-12-24 18:16:53.580000,289,1,0.7647059
+mayookhlad/nsecashmarketbhavcopies2006,NSE-Cash.Market-Bhavcopies-2006,6888327,2021-12-24 18:18:18.480000,280,1,0.7647059
+mayookhlad/nsecashmarketbhavcopies2007,NSE-Cash.Market-Bhavcopies-2007,8137176,2021-12-24 18:21:50.373000,319,1,0.7647059
+mayookhlad/nsecashmarketbhavcopies2008,NSE-Cash.Market-Bhavcopies-2008,8579743,2021-12-24 18:23:02.373000,334,1,0.7647059
+mayookhlad/nsecashmarketbhavcopies2009,NSE-Cash.Market-Bhavcopies-2009,8740072,2021-12-24 18:25:23.967000,335,1,0.7647059
+```
+### "bhavcopy"
+```
+ref,title,size,lastUpdated,downloadCount,voteCount,usabilityRating
+akshaypawar7/nse-daily-bhavcopy,NSE Stock Market Daily Update Bhavcopy,179222891,2022-08-21 10:13:12.067000,1066,54,0.9411765
+mayookhlad/nsecashmarketbhavcopies2010,NSE-Cash.Market-Bhavcopies-2010,10382902,2021-12-24 18:27:01.453000,341,2,0.7647059
+mayookhlad/nsecashmarketbhavcopies2001,NSE-Cash.Market-Bhavcopies-2001,6004727,2021-12-24 17:32:38.790000,299,1,0.8235294
+mayookhlad/nsecashmarketbhavcopies2002,NSE-Cash.Market-Bhavcopies-2002,5192383,2021-12-24 18:07:31.350000,268,1,0.7647059
+mayookhlad/nsecashmarketbhavcopies2003,NSE-Cash.Market-Bhavcopies-2003,5079283,2021-12-24 18:11:41.073000,284,1,0.7647059
+mayookhlad/nsecashmarketbhavcopies2004,NSE-Cash.Market-Bhavcopies-2004,5634679,2021-12-24 18:14:09.377000,289,1,0.7647059
+mayookhlad/nsecashmarketbhavcopies2005,NSE-Cash.Market-Bhavcopies-2005,6322339,2021-12-24 18:16:53.580000,289,1,0.7647059
+mayookhlad/nsecashmarketbhavcopies2006,NSE-Cash.Market-Bhavcopies-2006,6888327,2021-12-24 18:18:18.480000,280,1,0.7647059
+mayookhlad/nsecashmarketbhavcopies2007,NSE-Cash.Market-Bhavcopies-2007,8137176,2021-12-24 18:21:50.373000,319,1,0.7647059
+mayookhlad/nsecashmarketbhavcopies2008,NSE-Cash.Market-Bhavcopies-2008,8579743,2021-12-24 18:23:02.373000,334,1,0.7647059
+mayookhlad/nsecashmarketbhavcopies2009,NSE-Cash.Market-Bhavcopies-2009,8740072,2021-12-24 18:25:23.967000,335,1,0.7647059
+```
+### "nse delisted"
+```
+ref,title,size,lastUpdated,downloadCount,voteCount,usabilityRating
+ishan2608/20-years-indian-stock-market-data,FY-2000-2026 Indian Stock Market Data,95505249,2026-04-20 12:41:46.550000,341,7,0.88235295
+tilak123/nse-india-stock-prices,NSE India Stock Prices,137994099,2024-06-11 07:36:27.040000,163,2,0.7647059
+financebroski/survivorship-free-indian-equity-data-nsebse,Survivorship-Free Indian Equity Data (NSE/BSE),5534813,2026-06-23 08:36:36.933000,123,1,1
+ishans474/nse-large-and-midcap-pulse-20092026,NSE Large & Midcap Pulse 2009–2026,9859888,2026-10-05 16:09:20.643000,35,1,1
+rohandeogaonkar/india-mainboard-ipos-20yr,India Mainboard IPOs: 20 Years of Data,1245476,2026-12-18 14:37:58.483000,480,1,1
+timontunes/nse-india-adjusted-equity-panel,NSE India Stocks 2016-2026: Adjusted Panel,0,2026-10-13 20:51:58.773000,5288,1,1
+```
+### "bse bhavcopy"
+```
+ref,title,size,lastUpdated,downloadCount,voteCount,usabilityRating
+timontunes/nse-india-adjusted-equity-panel,NSE India Stocks 2016-2026: Adjusted Panel,0,2026-10-13 20:51:58.773000,5288,1,1
+subu411/bse-bhavcopy-19sep22,BSE StockPriceList 19Sep22,159866,2022-09-19 13:21:20.637000,24,0,0.3529412
+```
+### "indian stocks daily all"
+```
+ref,title,size,lastUpdated,downloadCount,voteCount,usabilityRating
+shreyashautomation/nifty500-companies-5-years-stock-market-data,Nifty500 companies 5 years stock market data,30884542,2026-06-23 16:10:44.133000,831,33,1
+andrewmvd/india-stock-market,India Stock Market (daily updated),72359394,2022-01-31 12:03:52.113000,6539,56,0.9117647
+sathyanarayanrao89/banknifty-historical-from-2000-to-2022,BANKNIFTY Historical from 2000 to 2022,143184,2022-06-27 07:42:35.170000,1670,59,0.8235294
+tomtillo/nse-nifty50-index-daily-minute-level-data,"Indian Stock market Minute, DAILY data",132139793,2024-02-24 16:17:24.293000,2293,27,0.8235294
+krishchaudhary14/indian-stock-market-full-5-year-history,Indian Stock Market: Full 5-Year History,84802521,2026-05-01 18:23:35.257000,618,27,0.88235295
+bhaktij/nse-stock-market-historical-data,NSE-stock-market-historical-data,196545087,2023-11-01 10:43:45.943000,1587,25,0.9411765
+shivanair1/nifty-popular-indices,NIFTY Popular Indices,1456779,2023-04-08 13:31:25.137000,314,13,0.9411765
+kavyadhyani/gold-price-drivers-daily-macro-data,Gold Price Drivers: Daily Macro Data (2000-2026),812383,2026-10-31 13:16:33.813000,888,20,1
+yogesh239/nse-nifty-indices-data,NSE NIFTY Indices Data,61765,2023-03-01 13:21:25.497000,251,15,1
+kalyan197/nifty50-stocks1999-2026-daily-ohlcv-and-fundamentals,Nifty50 Stocks(1999-2026) Daily OHLCV&Fundamentals,24409673,2026-01-31 08:06:11.753000,1282,7,0.5882353
+muzaddidafaque/global-and-indian-financial-markets-dataset-2025,Global & Indian Financial Markets Dataset 2025,395094,2026-01-13 21:42:49.370000,368,3,1
+```
+### "nse stocks historical data"
+```
+ref,title,size,lastUpdated,downloadCount,voteCount,usabilityRating
+paramamithra/historical-data-of-stocks-listed-on-nse,Historical Data of Stocks Listed on NSE,22,2024-12-23 07:22:37.153000,668,16,0.75
+stacknishant/nse-stock-historical-price-data,NSE Stock Historical price data,21490351,2024-07-11 10:58:10.747000,3268,37,1
+stoicstatic/india-stock-data-nse-1990-2020,NSE India Stock Data (1990 - 2021),183513620,2021-07-06 15:47:14.183000,11297,81,0.8235294
+debashis74017/algo-trading-data-nifty-100-data-with-indicators,ALGO TRADING DATA - Nifty 500 intraday data (2026),4134880719,2026-04-09 04:17:11.107000,47643,204,1
+nishanthsalian/indian-stock-index-eod-data1990-onwards,Indian Stock Market EOD Data(1990 onwards),173068806,2021-01-14 11:40:22.927000,7602,47,0.875
+bhaktij/nse-stock-market-historical-data,NSE-stock-market-historical-data,196545087,2023-11-01 10:43:45.943000,1587,25,0.9411765
+swaptr/adani-stocks,Adani Stocks Dataset,952507,2026-12-13 11:48:06.060000,2714,55,1
+sanyamgoyal401/itc-nse-24-year-stock-data,ITC - NSE - 24 Year Stock Data📈,202214,2024-05-05 10:15:46.887000,995,30,1
+akshaypawar7/nse-daily-bhavcopy,NSE Stock Market Daily Update Bhavcopy,179222891,2022-08-21 10:13:12.067000,1066,54,0.9411765
+kalilurrahman/national-stock-exchange-nifty-50-index-values,National Stock Exchange NIFTY-50 Index Values,78828,2023-12-03 16:35:49.180000,382,18,1
+yogesh239/nse-stocks-datasets-adani-group-of-companies,Adani Group of Companies : NSE Stocks Datasets,27390,2023-05-09 06:02:15.593000,1155,38,1
+```
+### "nse eod"
+```
+ref,title,size,lastUpdated,downloadCount,voteCount,usabilityRating
+nishanthsalian/indian-stock-index-eod-data1990-onwards,Indian Stock Market EOD Data(1990 onwards),173068806,2021-01-14 11:40:22.927000,7602,47,0.875
+vedsirdeshmukh/nseeoddata,NSE-EOD-Data,262651803,2021-08-30 09:08:22.227000,73,2,0.23529412
+ujjvalpatel1003/nse-historical-data-1990-2023,NSE Historical data 1990-2025,425194681,2026-02-03 09:08:42.170000,3819,17,0.7647059
+prashanthrv/nse-stock-market-data-20102020,NSE Stock Market Data 2010-2020,37998278,2021-08-13 13:44:06.833000,51,1,0.8235294
+financebroski/survivorship-free-indian-equity-data-nsebse,Survivorship-Free Indian Equity Data (NSE/BSE),5534813,2026-06-23 08:36:36.933000,123,1,1
+nikhilkop/nse-750-clean-1min,NSE_750_clean_1min,0,2026-10-10 07:34:28.373000,594,0,0.47058824
+pawanmali/nifty-banknifty-options-eod-2020-2026,NIFTY & BANKNIFTY Options EOD 2020-2026,79776792,2026-12-13 14:21:05.083000,59,4,0.9411765
+vaibhavnifm/nse-derivatives-stocks-138-sept19-to-aug20-eod,NSE_derivatives_stocks_138_sept19_to_aug20_eod,92471,2020-09-08 10:34:40.093000,25,1,0.11764706
+```
+- files akshaypawar7/nse-daily-bhavcopy
+```
+name                size  creationDate                
+------------  ----------  --------------------------  
+bhavcopy.csv  1515032636  2022-08-21 10:13:50.654000
+```
+- files mayookhlad/nsecashmarketbhavcopies2010
+```
+Next Page Token = CfDJ8IOYr4PxUotNmf-UNhdNTTTchQus2B9fb91g9DmxTf-PjxPo_8kgHRGIj7Kbzb1vAIdzWDZ_NhEhvvWZr68ep0vNvQIkJE0zaelh3Fnul9o9Fk18dOEzBi71Nu9kTKGJ7lqZKfiH3LfVK58
+name                   size  creationDate                
+-------------------  ------  --------------------------  
+cm01APR2010bhav.csv  102069  2021-12-24 18:27:39.265000  
+cm01DEC2010bhav.csv  107758  2021-12-24 18:27:39.288000  
+cm01FEB2010bhav.csv   99678  2021-12-24 18:27:39.264000  
+cm01JUL2010bhav.csv  103804  2021-12-24 18:27:39.341000  
+cm01JUN2010bhav.csv  100929  2021-12-24 18:27:39.278000  
+cm01NOV2010bhav.csv  109092  2021-12-24 18:27:39.310000  
+cm01OCT2010bhav.csv  107808  2021-12-24 18:27:39.325000  
+cm01SEP2010bhav.csv  106040  2021-12-24 18:27:39.330000
+```
+- files mayookhlad/nsecashmarketbhavcopies2001
+```
+Next Page Token = CfDJ8IOYr4PxUotNmf-UNhdNTTT01TWMi1NSsw2pe7tGZiW_pYqOO-KpCTLP4TiRyyrxqbwBbCQdUCAhBN3xtTQ2pS8z_gQDtOMIAN1KCXMoEpSgamOpFeLQipI_OHvt2y7MM2Sw-TbxTwFaTHA
+name                  size  creationDate                
+-------------------  -----  --------------------------  
+cm01AUG2001bhav.csv  67432  2021-12-24 17:33:16.197000  
+cm01FEB2001bhav.csv  59844  2021-12-24 17:33:17.268000  
+cm01JAN2001bhav.csv  56956  2021-12-24 17:33:17.180000  
+cm01JUN2001bhav.csv  59723  2021-12-24 17:33:17.191000  
+cm01MAR2001bhav.csv  60088  2021-12-24 17:33:17.156000  
+cm01NOV2001bhav.csv  72048  2021-12-24 17:33:17.156000  
+cm01OCT2001bhav.csv  63088  2021-12-24 17:33:17.957000  
+cm02APR2001bhav.csv  54268  2021-12-24 17:33:17.910000
+```
+- files mayookhlad/nsecashmarketbhavcopies2002
+```
+Next Page Token = CfDJ8IOYr4PxUotNmf-UNhdNTTTKNL-yx1litalwZ__msdIgL1Q_hIHWLCDMureronpA5EHTW6R5d7bY8p8hKq8kt3tTg1KXd29AWD9qpNcSe8Yui7TPgaKEqAbxd1byAxH7Z34PHf668wLL06A
+name                  size  creationDate                
+-------------------  -----  --------------------------  
+cm01APR2002bhav.csv  51195  2021-12-24 18:08:13.320000  
+cm01AUG2002bhav.csv  53226  2021-12-24 18:08:12.950000  
+cm01FEB2002bhav.csv  51753  2021-12-24 18:08:13.677000  
+cm01JAN2002bhav.csv  52560  2021-12-24 18:08:13.384000  
+cm01JUL2002bhav.csv  55879  2021-12-24 18:08:13.396000  
+cm01MAR2002bhav.csv  49292  2021-12-24 18:08:13.549000  
+cm01NOV2002bhav.csv  49088  2021-12-24 18:08:13.722000  
+cm01OCT2002bhav.csv  50043  2021-12-24 18:08:13.384000
+```
+- files mayookhlad/nsecashmarketbhavcopies2003
+```
+Next Page Token = CfDJ8IOYr4PxUotNmf-UNhdNTTTwVL8TSJBniyjEk0zQFKTh0TL28G65YCDSLtpxUJnYZMeGMHBTY0Ra8E8JLCWAvrONinl7tm2xjbrdIs1aXzPVO3rAkwYOb24uthEhGamym6B9BAhfKpWGfZc
+name                  size  creationDate                
+-------------------  -----  --------------------------  
+cm01APR2003bhav.csv  45547  2021-12-24 18:12:18.696000  
+cm01AUG2003bhav.csv  52445  2021-12-24 18:12:19.185000  
+cm01DEC2003bhav.csv  52439  2021-12-24 18:12:19.190000  
+cm01JAN2003bhav.csv  48858  2021-12-24 18:12:19.190000  
+cm01JUL2003bhav.csv  51996  2021-12-24 18:12:19.193000  
+cm01OCT2003bhav.csv  47751  2021-12-24 18:12:19.215000  
+cm01SEP2003bhav.csv  52861  2021-12-24 18:12:19.199000  
+cm02APR2003bhav.csv  44824  2021-12-24 18:12:19.216000
+```
+- files ishan2608/20-years-indian-stock-market-data
+```
+name                                   size  creationDate                
+--------------------------------  ---------  --------------------------  
+26YRS_closes_20260420_171303.csv   75998863  2026-04-20 12:41:50.586000  
+26YRS_volume_20260420_171303.csv   91234787  2026-04-20 12:41:51.544000  
+INDIA_LIST.csv                       357209  2026-04-20 12:41:49.320000  
+all_20_yrs_data.csv                34696217  2026-04-20 12:41:50.076000  
+combined_stock_data.csv           103042731  2026-04-20 12:41:51.240000  
+gt_10_yrs_data.csv                 64045555  2026-04-20 12:41:50.801000
+```
+- files tilak123/nse-india-stock-prices
+```
+Next Page Token = CfDJ8IOYr4PxUotNmf-UNhdNTTTBLxv6i3KzaSDdGGLnYj2HGmXEgLuwchUB3D2lmyZFoIdegvC4Oo9HsyTqrakIHIBEiIHhVTORfjE5U-C01rPUWaw8gW4qjhuih_LA3Piv8Aj67QM8wE-t3D526JixcWPRBAHX6DCC3QxU
+name                                     size  creationDate                
+-------------------------------------  ------  --------------------------  
+nse_stock_data/20MICRONS_history.csv   362311  2024-06-11 07:36:29.423000  
+nse_stock_data/21STCENMGM_history.csv  149595  2024-06-11 07:36:29.497000  
+nse_stock_data/360ONE_history.csv      104038  2024-06-11 07:36:29.491000  
+nse_stock_data/3IINFOLTD_history.csv   262688  2024-06-11 07:36:29.503000  
+nse_stock_data/3MINDIA_history.csv     413356  2024-06-11 07:36:29.541000  
+nse_stock_data/3PLAND_history.csv      361473  2024-06-11 07:36:29.536000  
+nse_stock_data/5PAISA_history.csv      152075  2024-06-11 07:36:29.558000  
+nse_stock_data/63MOONS_histor
+```
+- files financebroski/survivorship-free-indian-equity-data-nsebse
+```
+name                           size  creationDate                
+-------------------------  --------  --------------------------  
+fundamentals_sample.csv       31366  2026-06-23 08:36:38.205000  
+prices_sample.csv          21489968  2026-06-23 08:36:39.013000  
+survivorship_universe.csv    326328  2026-06-23 08:36:38.483000
+```
+- files ishans474/nse-large-and-midcap-pulse-20092026
+```
+name                           size  creationDate                
+-------------------------  --------  --------------------------  
+nifty200_daily_prices.csv  33224316  2026-10-05 16:09:26.060000
+```
+- files rohandeogaonkar/india-mainboard-ipos-20yr
+```
+Next Page Token = CfDJ8IOYr4PxUotNmf-UNhdNTTT3W1lzU3ShXkwIRILJBlHBUmPozu698YmOIZouIggRQsUKyUIaxjFIjGZgBECwhQY5ZITECTWVL9wIKseWKxbi8JYHEg7bGnQ3ZwBSGXX5CwKSqeviNre_RkGe9k2mZPU6J4HBFWjm7w
+name                 size  creationDate                
+-----------------  ------  --------------------------  
+README.md            3570  2026-12-18 14:38:00.598000  
+cg_details.csv      35898  2026-12-18 14:38:00.911000  
+cg_gmp.csv           3995  2026-12-18 14:38:00.902000  
+cg_issue.csv       497735  2026-12-18 14:38:00.989000  
+cg_listing.csv     237132  2026-12-18 14:38:00.846000  
+cg_subs.csv        229843  2026-12-18 14:38:00.803000  
+finalipodata.csv   296215  2026-12-18 14:38:00.877000  
+finalipodata.xlsx  507597  2026-12-18 14:38:00.862000
+```
+- files timontunes/nse-india-adjusted-equity-panel
+```
+Next Page Token = CfDJ8IOYr4PxUotNmf-UNhdNTTQEb5Mo_aiFOfY7IZefnErq6tQPY4-afFxRaFg4-GYcqVsDUAyVG8Vrp-UTDuxqt1T6a_3UDFXBxr_ONEkVALVbK78HMDT331ATkHFxnfz4EzS8xTFzp-NCGBOTzBXArGPX
+name                          size  creationDate                
+------------------------  --------  --------------------------  
+bulk_block_deals.csv      16266773  2026-10-13 20:52:05.048000  
+corporate_actions.csv      2583210  2026-10-13 20:52:04.810000  
+fo_participant_oi.csv      1860164  2026-10-13 20:52:04.755000  
+fo_participant_vol.csv     1884807  2026-10-13 20:52:04.750000  
+fpi_daily_nsdl.csv         2441248  2026-10-13 20:52:04.801000  
+insider_trades.csv        87610117  2026-10-13 20:52:07.161000  
+ml_features_2017.parquet  22929535  2026-10-13 20:52:06.834000  
+ml_features_2018.parquet  25557817  2026-10-13 20:52:06.093000
+```
+- files subu411/bse-bhavcopy-19sep22
+```
+name                      size  creationDate                
+----------------------  ------  --------------------------  
+EQ_ISINCODE_190922.CSV  439610  2022-09-19 13:21:22.004000
+```
+- files shreyashautomation/nifty500-companies-5-years-stock-market-data
+```
+name                                  size  creationDate                
+--------------------------------  --------  --------------------------  
+nifty500_5yr_data.csv             54678684  2026-06-23 16:10:47.477000  
+nifty500_complete_daily_data.csv  49182229  2026-06-23 16:10:47.081000
+```
+- files andrewmvd/india-stock-market
+```
+name                  size  creationDate                
+---------------  ---------  --------------------------  
+indexes_df.csv         887  2022-01-31 12:03:53.582000  
+nse_indexes.csv    5678289  2022-01-31 12:03:53.582000  
+stocks_df.csv    228772099  2022-01-31 12:04:00.241000
+```
+- files sathyanarayanrao89/banknifty-historical-from-2000-to-2022
+```
+name                  size  creationDate                
+------------------  ------  --------------------------  
+banknifty_data.csv  562669  2022-06-27 07:42:36.312000
+```
+- files tomtillo/nse-nifty50-index-daily-minute-level-data
+```
+Next Page Token = CfDJ8IOYr4PxUotNmf-UNhdNTTRSBZyR6GBRaLefm-FBnoQTIwR9taubCq0CKqk4TexBotM-GNYEkazx1Pgi5RYi0JuJ_CIatX6E-24wu3DqJ0qNLMIye-KmPG7PMBMrPCCT8OHDc4Ihqnmm9mE8VliV3Ghr
+name                          size  creationDate                
+---------------------------  -----  --------------------------  
+2022/day/ADANIENT_day.csv    22883  2024-02-24 16:18:03.009000  
+2022/day/ADANIPORTS_day.csv  21978  2024-02-24 16:18:03.319000  
+2022/day/APOLLOHOSP_day.csv  22733  2024-02-24 16:18:05.298000  
+2022/day/ASIANPAINT_day.csv  22828  2024-02-24 16:18:05.561000  
+2022/day/AXISBANK_day.csv    22066  2024-02-24 16:18:05.555000  
+2022/day/BAJAJ-AUTO_day.csv  22716  2024-02-24 16:18:05.583000  
+2022/day/BAJAJFINSV_day.csv  22881  2024-02-24 16:18:05.537000  
+2022/day/BAJFINANCE_day.csv  22768  2024-02-24 16:18:05.559000
+```
+- files krishchaudhary14/indian-stock-market-full-5-year-history
+```
+name                                       size  creationDate                
+------------------------------------  ---------  --------------------------  
+indian_stocks_all_history.csv         260454662  2026-05-01 18:23:42.222000  
+indian_stocks_time_series_matrix.csv   31016245  2026-05-01 18:23:38.860000
+```
+- files paramamithra/historical-data-of-stocks-listed-on-nse
+```
+
+```
+- files stacknishant/nse-stock-historical-price-data
+```
+name                            size  creationDate                
+--------------------------  --------  --------------------------  
+nse_all_stock_data (1).csv  82801152  2024-07-11 10:58:15.484000
+```
+- files stoicstatic/india-stock-data-nse-1990-2020
+```
+Next Page Token = CfDJ8IOYr4PxUotNmf-UNhdNTTQHlgAF9y9c0qHljk81PhMCgxM3Z2glK-O4MXqdtjSHnRLFQuWKOn_mEiTjM58eD4Q7lVz_trii3Z9oD5BEniFXimoZX9CvC5sli07iXHzEC-su2hu0USJYOkS_f2vFY-vS3UR_QKyt2U8N
+name                                 size  creationDate                
+---------------------------------  ------  --------------------------  
+Datasets/INDEX/INDIA VIX.csv       102190  2021-07-06 15:47:17.595000  
+Datasets/INDEX/NIFTY 100.csv       296091  2021-07-06 15:47:17.594000  
+Datasets/INDEX/NIFTY 200.csv       216395  2021-07-06 15:47:17.595000  
+Datasets/INDEX/NIFTY 50.csv        467433  2021-07-06 15:47:17.594000  
+Datasets/INDEX/NIFTY 500.csv       376521  2021-07-06 15:47:17.594000  
+Datasets/INDEX/NIFTY ALPHA 50.csv  173857  2021-07-06 15:47:17.594000  
+Datasets/INDEX/NIFTY AUTO.csv      213452  2021-07-06 15:47:17.594000  
+Datasets/INDEX/NIFTY BANK.csv      322708  2021-07-06 15:47:17.59
+```
+- files debashis74017/algo-trading-data-nifty-100-data-with-indicators
+```
+Next Page Token = CfDJ8IOYr4PxUotNmf-UNhdNTTRPQEAxA7CYIfm40xNCOO49cj6qEDBVTQN0enSXPvBsoDHliw9h7cbdo6ZFC7yfxMeHOdOANw870ROd_0g1WAMiReKihZEG0HypkrhkTpV72HY5STyovBk
+name                       size  creationDate                
+---------------------  --------  --------------------------  
+360ONE_minute.csv      32934945  2026-04-09 04:18:29.744000  
+3MINDIA_minute.csv     56058938  2026-04-09 04:18:49.901000  
+AADHARHFC_minute.csv    8776311  2026-04-09 04:19:04.498000  
+AARTIIND_minute.csv    51204713  2026-04-09 04:18:57.281000  
+AAVAS_minute.csv       36000532  2026-04-09 04:18:57.079000  
+ABBOTINDIA_minute.csv  55496010  2026-04-09 04:18:55.183000  
+ABB_minute.csv         53881183  2026-04-09 04:18:55.214000  
+ABCAPITAL_minute.csv   39786969  2026-04-09 04:18:54.943000
+```
+- files nishanthsalian/indian-stock-index-eod-data1990-onwards
+```
+Next Page Token = CfDJ8IOYr4PxUotNmf-UNhdNTTTRxws0idnP40j2Rw4Y-uY5cRgn660FZcrK2Z2a7LMXSGdefX-g3y7x1Gv4iJe1algpA6-ETsqfaOevV34ANgWitlgfJ-kTbDEcbl8YU8UgLr5KNgNpdZcf7jTPxizidha8D51k6qaCIfx9AqV2TADvC6Mlzeua
+name                                               size  creationDate                
+-----------------------------------------------  ------  --------------------------  
+data_1990_2020/index_data/INDIA_VIX.csv           94988  2021-01-14 11:40:46.220000  
+data_1990_2020/index_data/NIFTY100_EQL_WGT.csv    74985  2021-01-14 11:40:46.182000  
+data_1990_2020/index_data/NIFTY100_LIQ_15.csv    150413  2021-01-14 11:40:46.239000  
+data_1990_2020/index_data/NIFTY100_LOWVOL30.csv  133750  2021-01-14 11:40:46.229000  
+data_1990_2020/index_data/NIFTY100_QUALTY30.csv   26238  2021-01-14 11:40:46.147000  
+data_1990_2020/index_data/NIFTY200_QUALTY30.csv   21593  2021-01-14 11:40:46.239000  
+data_1990
+```
+- files vedsirdeshmukh/nseeoddata
+```
+Next Page Token = CfDJ8IOYr4PxUotNmf-UNhdNTTRjPv63qHkLXpQL1rrOkCZhzhFGcJiWcTeMbK6i0T0vaQddoaxAxSV_cWyTQipVjarWdZr2UmfozXPwNFgpetrrUzAoBmGivGTxsF6y73gMMSXdVunTOdtQxJ6nvaPK7fq5L0G2ukpON7GeiVeqDXuRFDDySydaiEmHzehGdqzfEQ
+name                                                             size  creationDate                
+-------------------------------------------------------------  ------  --------------------------  
+India VIX Historical Data.csv                                  228500  2021-08-30 09:08:24.989000  
+Industry classfication - Full.csv                               58894  2021-08-30 09:08:24.970000  
+Industry classfication - MkCap.csv                              13138  2021-08-30 09:08:24.890000  
+MW-ETF-17-Aug-2021.csv                                          18199  2021-08-30 09:08:24.943000  
+NSE EoD - 24-12-2020/NSE EoD - 24-12-2020 copy/20MICRONS.csv   245132  2021-08-30 0
+```
+- files ujjvalpatel1003/nse-historical-data-1990-2023
+```
+Next Page Token = CfDJ8IOYr4PxUotNmf-UNhdNTTT8F6Kq8yBMYUyfJYNemFN7Is6JX7FfGrcZ9u8vAlsIetcz18f44sLnBnbdnm8X7Y77oMiekBXNmoRIl3M9egLCsH_6PBkhcvXfJgiS_qzVTpab6CTPksldo-bRnViw7151QyKaf9WhZoaYJZufwQPgkE8HH7Bj4ZYIdnPr9tU
+name                                                         size  creationDate                
+---------------------------------------------------------  ------  --------------------------  
+data till 2024-DEC/data till 2024-DEC/data/20MICRONS.csv   436653  2026-02-03 09:08:44.896000  
+data till 2024-DEC/data till 2024-DEC/data/21STCENMGM.csv  175767  2026-02-03 09:08:44.990000  
+data till 2024-DEC/data till 2024-DEC/data/360ONE.csv      140465  2026-02-03 09:08:45.003000  
+data till 2024-DEC/data till 2024-DEC/data/3IINFOLTD.csv   489968  2026-02-03 09:08:45.056000  
+data till 2024-DEC/data till 2024-DEC/data/3MINDIA.csv     742959  2026-02-03 09:08:45.078000  
+data till 2024
+```
+- files prashanthrv/nse-stock-market-data-20102020
+```
+name                                   size  creationDate                
+--------------------------------  ---------  --------------------------  
+StockMarketData_202108131856.csv  274614357  2021-08-13 13:44:15.742000
 ```
 ## Download
-### debashis74017/nifty-50-minute-data
-```
-Next Page Token = CfDJ8DXPm6Y-hepMoQLWDOQfJcn7ce6GE8rJaOPpOptSZUnljBVrelAK2qyEwpsn8tTao-qJ4iOv8noEppS_28cYWVkyuZgGpY5Sjh98Zel99ISrhEDmnWsC5rRvHREXb6UOxOUZyrNGHTgijMNcNU7ZzZp1cWH9doA
-name                              size  creationDate                
------------------------------  -------  --------------------------  
-BHARATBOND-APR30_15minute.csv   132780  2026-05-20 12:40:11.616000  
-BHARATBOND-APR30_5minute.csv    397652  2026-05-20 12:40:11.569000  
-BHARATBOND-APR30_60minute.csv    37410  2026-05-20 12:40:11.571000  
-BHARATBOND-APR30_day.csv         89144  2026-05-20 12:40:12.284000  
-BHARATBOND-APR30_minute.csv    1986755  2026-05-20 12:40:12.277000  
-BHARATBOND-APR31_15minute.csv   133272  2026-05-20 12:40:12.291000  
-BHARATBOND-APR31_5minute.csv    399224  2026-05-20 12:40:12.262000  
-BHARATBOND-APR31_60minute.csv    37534  2026-05-20 12:40:12.383000  
-BHARATBOND-APR31_day.csv         77882  2026-05-20 12:40:12.613000  
-BHARATBOND-APR31_minute.csv    1994757  2026-05-20 12:40:12.618000  
-BHARATBOND-APR32_15minute.csv   133042  2026-05-20 12:40:12.624000  
-BHARATBOND-APR32_5minute.csv    398518  2026-05-20 12:40:12.592000  
-BHARATBOND-APR32_60minute.csv    37444  2026-05-20 12:40:12.924000  
-BHARATBOND-APR32_day.csv         58309  2026-05-20 12:40:12.920000  
-BHARATBOND-APR32_minute.csv    1991160  2026-05-20 12:40:12.946000  
-BHARATBOND-APR33_15minute.csv   133348  2026-05-20 12:40:12.910000  
-BHARATBOND-APR33_5minute.csv    399432  2026-05-20 12:40:12.978000  
-BHARATBOND-APR33_60minute.csv    37542  2026-05-20 12:40:12.911000  
-BHARATBOND-APR33_day.csv         45737  2026-05-20 12:40:12.934000  
-BHARATBOND-APR33_minute.csv    1995762  2026-05-20 12:40:12.859000
-```
-download rc=0: 
- 87%|████████▋ | 729M/834M [00:06<00:00, 155MB/s]
- 90%|████████▉ | 747M/834M [00:06<00:00, 161MB/s]
- 93%|█████████▎| 772M/834M [00:06<00:00, 185MB/s]
- 95%|█████████▌| 792M/834M [00:07<00:00, 122MB/s]
- 99%|█████████▉| 824M/834M [00:07<00:00, 161MB/s]
-100%|██████████| 834M/834M [00:07<00:00, 117MB/s]
-- NIFTY TOP 15 EW_5minute.csv 1.1 MB -> chhoda
-- NIFTY GS 10YR_5minute.csv 9.7 MB -> chhoda
-- NIFTY MIDCAP 50_15minute.csv 3.7 MB -> chhoda
-- NIFTY ENERGY_minute.csv 58.0 MB -> chhoda
-- NIFTY METAL_5minute.csv 11.0 MB -> chhoda
-- NIFTY ALPHALOWVOL_5minute.csv 5.5 MB -> chhoda
-- NIFTY MICROCAP250_15minute.csv 1.3 MB -> chhoda
-- NIFTY50 TR 2X LEV_day.csv 0.2 MB -> chhoda
-- NIFTY MIDSML 400_minute.csv 34.6 MB -> chhoda
-- NIFTY SME EMERGE_5minute.csv 0.5 MB -> chhoda
-- NIFTY MID SELECT_60minute.csv 0.4 MB -> chhoda
-- NIFTY50 PR 2X LEV_day.csv 0.3 MB -> chhoda
-- NIFTY CORE HOUSING_5minute.csv 0.1 MB -> chhoda
-- NIFTY100 LIQ 15_15minute.csv 3.2 MB -> chhoda
-- NIFTY500 EQUAL WEIGHT_5minute.csv 0.1 MB -> chhoda
-- NIFTY50 TR 1X INV_day.csv 0.2 MB -> chhoda
-- NIFTY 500_minute.csv 35.1 MB -> chhoda
-- NIFTY SMLCAP 100_15minute.csv 2.3 MB -> chhoda
-- NIFTY 50_minute.csv 57.6 MB -> RAKHA
-  saved 12.5 MB gz
-- NIFTY MID SELECT_15minute.csv 1.4 MB -> chhoda
-- NIFTY NEXT 50_60minute.csv 0.9 MB -> chhoda
-- NIFTY MS IND CONS_15minute.csv 0.4 MB -> chhoda
-- NIFTY 50_15minute.csv 3.8 MB -> chhoda
-- NIFTY INFRALOG_5minute.csv 0.5 MB -> chhoda
-- NIFTY FINSEREXBNK_15minute.csv 0.4 MB -> chhoda
-- NIFTY FPI 150_minute.csv 0.4 MB -> chhoda
-- NIFTY CONSUMPTION_15minute.csv 2.7 MB -> chhoda
-- NIFTY MIDCAP 100_minute.csv 43.9 MB -> chhoda
-- NIFTY100 EQL WGT_day.csv 0.3 MB -> chhoda
-- NIFTY TOTAL MKT_minute.csv 18.8 MB -> chhoda
-- NIFTY PHARMA_minute.csv 57.6 MB -> chhoda
-- NIFTY INFRA_5minute.csv 10.9 MB -> chhoda
-- NIFTY500 MQVLV50_day.csv 0.3 MB -> chhoda
-- NIFTY GS 10YR_60minute.csv 0.9 MB -> chhoda
-- NIFTY50 USD_5minute.csv 0.6 MB -> chhoda
-- NIFTY SML250 Q50_minute.csv 5.8 MB -> chhoda
-- NIFTY TRANS LOGIS_minute.csv 5.8 MB -> chhoda
-- NIFTY500 LOWVOL50_15minute.csv 0.0 MB -> chhoda
-- NIFTY100 QUALTY30_5minute.csv 7.0 MB -> chhoda
-- NIFTY ALPHA 50_15minute.csv 2.4 MB -> chhoda
-- NIFTY PHARMA_15minute.csv 3.8 MB -> chhoda
-- NIFTY MID SELECT_5minute.csv 4.3 MB -> chhoda
-- NIFTY GS 10YR CLN_5minute.csv 6.3 MB -> chhoda
-- NIFTY CORP MAATR_minute.csv 5.8 MB -> chhoda
-- NIFTY GS 15YRPLUS_day.csv 0.1 MB -> chhoda
-- NIFTY RURAL_60minute.csv 0.1 MB -> chhoda
-- NIFTY GROWSECT 15_5minute.csv 9.8 MB -> chhoda
-- NIFTY MIDCAP 50_5minute.csv 11.1 MB -> chhoda
-- NIFTY50 SHARIAH_day.csv 0.3 MB -> chhoda
-- NIFTY50 VALUE 20_15minute.csv 2.3 MB -> chhoda
-- NIFTY100ESGSECLDR_minute.csv 17.9 MB -> chhoda
-- NIFTY HIGHBETA 50_5minute.csv 1.1 MB -> chhoda
-- NIFTY GS 4 8YR_15minute.csv 3.3 MB -> chhoda
-- BHARATBOND-APR32_15minute.csv 0.1 MB -> chhoda
-- NIFTY CONSR DURBL_60minute.csv 0.4 MB -> chhoda
-- NIFTY GS 15YRPLUS_5minute.csv 6.5 MB -> chhoda
-- NIFTY PHARMA_day.csv 0.3 MB -> chhoda
-- NIFTY50 PR 2X LEV_60minute.csv 1.0 MB -> chhoda
-- NIFTY100 ALPHA 30_15minute.csv 0.4 MB -> chhoda
-- NIFTY HOUSING_5minute.csv 1.2 MB -> chhoda
-- NIFTY100ESGSECLDR_60minute.csv 0.3 MB -> chhoda
-- NIFTY TRANS LOGIS_15minute.csv 0.4 MB -> chhoda
-- NIFTY MOBILITY_day.csv 0.3 MB -> chhoda
-- NIFTYMS400 MQ 100_60minute.csv 0.1 MB -> chhoda
-- NIFTY LOW VOL 50_5minute.csv 1.2 MB -> chhoda
-- NIFTY PSU BANK_5minute.csv 10.9 MB -> chhoda
-- NIFTY100 LOWVOL30_minute.csv 38.5 MB -> chhoda
-- NIFTY MID LIQ 15_5minute.csv 10.0 MB -> chhoda
-- NIFTY TMMQ 50_5minute.csv 0.1 MB -> chhoda
-- NIFTY METAL_15minute.csv 3.7 MB -> chhoda
-- NIFTY OIL AND GAS_60minute.csv 0.3 MB -> chhoda
-- NIFTY AQLV 30_minute.csv 5.9 MB -> chhoda
-- NIFTY PSE_15minute.csv 3.7 MB -> chhoda
-- NIFTY MS IND CONS_minute.csv 5.8 MB -> chhoda
-- NIFTY MICROCAP250_5minute.csv 3.8 MB -> chhoda
-- NIFTY CPSE_day.csv 0.3 MB -> chhoda
-- NIFTY100 QUALTY30_minute.csv 35.0 MB -> chhoda
-- NIFTY500 MQVLV50_minute.csv 0.4 MB -> chhoda
-- NIFTY SHARIAH 25_minute.csv 5.4 MB -> chhoda
-- NIFTY IPO_day.csv 0.1 MB -> chhoda
-- NIFTY500 SHARIAH_60minute.csv 0.1 MB -> chhoda
-- NIFTY MEDIA_60minute.csv 1.0 MB -> chhoda
-- NIFTY100 LOWVOL30_60minute.csv 0.7 MB -> chhoda
-- NIFTY MEDIA_day.csv 0.3 MB -> chhoda
-- NIFTY500 LOWVOL50_day.csv 0.3 MB -> chhoda
-- NIFTY MIDSML HLTH_60minute.csv 0.2 MB -> chhoda
-- NIFTY DIV OPPS 50_5minute.csv 10.9 MB -> chhoda
-- NIFTY MS IND CONS_5minute.csv 1.2 MB -> chhoda
-- NIFTY GS 10YR_minute.csv 48.1 MB -> chhoda
-- NIFTY50 USD_15minute.csv 0.2 MB -> chhoda
-- NIFTY MICROCAP250_day.csv 0.3 MB -> chhoda
-- NIFTY50 VALUE 20_minute.csv 34.1 MB -> chhoda
-- NIFTY AQL 30_minute.csv 5.9 MB -> chhoda
-- NIFTY SMLCAP 100_60minute.csv 0.6 MB -> chhoda
-- NIFTY INFRALOG_15minute.csv 0.2 MB -> chhoda
-- NIFTY50 EQL WGT_15minute.csv 2.6 MB -> chhoda
-- NIFTY GS 10YR CLN_day.csv 0.1 MB -> chhoda
-- NIFTY100 ESG_15minute.csv 1.2 MB -> chhoda
-- NIFTY MIDSML HLTH_5minute.csv 2.1 MB -> chhoda
-- NIFTY500 HEALTH_60minute.csv 0.0 MB -> chhoda
-- NIFTY FINSEREXBNK_day.csv 0.3 MB -> chhoda
-- NIFTY SML250 Q50_5minute.csv 1.2 MB -> chhoda
-- NIFTY COMMODITIES_minute.csv 51.4 MB -> chhoda
-- NIFTY 100_15minute.csv 3.9 MB -> chhoda
-- NIFTY500 MULTICAP_60minute.csv 0.4 MB -> chhoda
-- NIFTY500 LMS EQL_day.csv 0.3 MB -> chhoda
-- NIFTY50 PR 1X INV_60minute.csv 0.9 MB -> chhoda
-- NIFTY BANK_minute.csv 58.7 MB -> RAKHA
-  saved 13.9 MB gz
-- NIFTY FINSRV25 50_15minute.csv 1.3 MB -> chhoda
-- NIFTY MIDCAP 150_day.csv 0.3 MB -> chhoda
-- NIFTY TOP 15 EW_60minute.csv 0.1 MB -> chhoda
-- NIFTY500 VALUE 50_60minute.csv 0.1 MB -> chhoda
-- NIFTY GS 15YRPLUS_60minute.csv 0.6 MB -> chhoda
-- BHARATBOND-APR32_5minute.csv 0.4 MB -> chhoda
-- NIFTY AQL 30_60minute.csv 0.1 MB -> chhoda
-- NIFTY M150 QLTY50_15minute.csv 1.3 MB -> chhoda
-- NIFTY SMLCAP 100_5minute.csv 6.9 MB -> chhoda
-- NIFTY REALTY_minute.csv 50.6 MB -> chhoda
-- NIFTY GS 8 13YR_day.csv 0.1 MB -> chhoda
-- NIFTY 200_minute.csv 55.6 MB -> chhoda
-- NIFTY500MOMENTM50_60minute.csv 0.1 MB -> chhoda
-- NIFTY TOP 20 EW_minute.csv 5.4 MB -> chhoda
-- NIFTY100 EQL WGT_15minute.csv 2.4 MB -> chhoda
-- HANGSENG BEES-NAV_minute.csv 48.6 MB -> chhoda
-- NIFTY IND DIGITAL_60minute.csv 0.3 MB -> chhoda
-- NIFTY HOUSING_15minute.csv 0.4 MB -> chhoda
-- NIFTY MNC_day.csv 0.4 MB -> chhoda
-- NIFTY200 ALPHA 30_day.csv 0.3 MB -> chhoda
-- NIFTY FIN SERVICE_day.csv 0.3 MB -> chhoda
-- NIFTY FINSEREXBNK_5minute.csv 1.2 MB -> chhoda
-- NIFTY CORP MAATR_day.csv 0.3 MB -> chhoda
-- NIFTY MS IT TELCM_15minute.csv 0.4 MB -> chhoda
-- NIFTY IND TOURISM_15minute.csv 0.4 MB -> chhoda
-- NIFTY HIGHBETA 50_15minute.csv 0.4 MB -> chhoda
-- BHARATBOND-APR31_15minute.csv 0.1 MB -> chhoda
-- NIFTY200 ALPHA 30_minute.csv 10.7 MB -> chhoda
-- NIFTY AUTO_day.csv 0.3 MB -> chhoda
-- NIFTY TATA 25 CAP_15minute.csv 0.7 MB -> chhoda
-- INDIA VIX_60minute.csv 0.9 MB -> chhoda
-- NIFTY MIDCAP 50_minute.csv 55.6 MB -> chhoda
-- NIFTY500 VALUE 50_5minute.csv 1.2 MB -> chhoda
-- BHARATBOND-APR31_day.csv 0.1 MB -> chhoda
-- NIFTY GS 4 8YR_5minute.csv 9.7 MB -> chhoda
-- NIFTY SME EMERGE_day.csv 0.0 MB -> chhoda
-- NIFTYM150MOMNTM50_5minute.csv 2.1 MB -> chhoda
-- HANGSENG BEES-NAV_60minute.csv 0.9 MB -> chhoda
-- NIFTY MIDCAP 50_day.csv 0.3 MB -> chhoda
-- NIFTY HIGHBETA 50_day.csv 0.3 MB -> chhoda
-- NIFTY MS IT TELCM_5minute.csv 1.1 MB -> chhoda
-- NIFTY 200_day.csv 0.4 MB -> chhoda
-- NIFTY MULTI MFG_minute.csv 10.7 MB -> chhoda
-- NIFTY TMMQ 50_15minute.csv 0.0 MB -> chhoda
-- NIFTY100 QUALTY30_60minute.csv 0.7 MB -> chhoda
-- NIFTY ALPHA 50_day.csv 0.3 MB -> chhoda
-- NIFTY500 LMS EQL_60minute.csv 0.1 MB -> chhoda
-- NIFTY50 SHARIAH_60minute.csv 0.1 MB -> chhoda
-- NIFTY LOW VOL 50_day.csv 0.3 MB -> chhoda
-- NIFTY SMLCAP 250_15minute.csv 2.3 MB -> chhoda
-- NIFTY50 DIV POINT_5minute.csv 9.1 MB -> chhoda
-- NIFTY TMMQ 50_60minute.csv 0.0 MB -> chhoda
-- NIFTY EV_day.csv 0.1 MB -> chhoda
-- NIFTY ENERGY_day.csv 0.3 MB -> chhoda
-- NIFTY SMLCAP 50_60minute.csv 0.6 MB -> chhoda
-- NIFTY TOP 15 EW_15minute.csv 0.4 MB -> chhoda
-- NIFTY REALTY_60minute.csv 0.9 MB -> chhoda
-- NIFTY MIDCAP 150_minute.csv 34.8 MB -> chhoda
-- NIFTY INFRA_day.csv 0.3 MB -> chhoda
-- NIFTY BANK_60minute.csv 1.1 MB -> chhoda
-- NIFTY AQL 30_5minute.csv 1.2 MB -> chhoda
-- NIFTY500 LMS EQL_5minute.csv 1.2 MB -> chhoda
-- HANGSENG BEES-NAV_15minute.csv 3.2 MB -> chhoda
-- NIFTY RAILWAYS PSU_day.csv 0.0 MB -> chhoda
-- NIFTY MIDSML HLTH_minute.csv 10.7 MB -> chhoda
-- NIFTY SME EMERGE_15minute.csv 0.2 MB -> chhoda
-- NIFTY TOTAL MKT_60minute.csv 0.4 MB -> chhoda
-- NIFTY CHEMICALS_60minute.csv 0.0 MB -> chhoda
-- NIFTY500 SHARIAH_15minute.csv 0.4 MB -> chhoda
-- NIFTY FMCG_5minute.csv 11.7 MB -> chhoda
-- NIFTY IPO_15minute.csv 0.4 MB -> chhoda
-- NIFTY MIDCAP 100_day.csv 0.3 MB -> chhoda
-- NIFTY CAPITAL MKT_minute.csv 5.4 MB -> chhoda
-- NIFTYM150MOMNTM50_minute.csv 10.7 MB -> chhoda
-- NIFTY LARGEMID250_day.csv 0.3 MB -> chhoda
-- NIFTY CAPITAL MKT_60minute.csv 0.1 MB -> chhoda
-- NIFTY PVT BANK_15minute.csv 3.3 MB -> chhoda
-- NIFTY SMLCAP 250_day.csv 0.3 MB -> chhoda
-- NIFTY500MOMENTM50_15minute.csv 0.4 MB -> chhoda
-- NIFTY500 EQUAL WEIGHT_day.csv 0.3 MB -> chhoda
-- NIFTY 50_60minute.csv 1.1 MB -> chhoda
-- NIFTY TATA 25 CAP_5minute.csv 2.1 MB -> chhoda
-- NIFTY50 USD_minute.csv 2.8 MB -> chhoda
-- NIFTY TATA 25 CAP_60minute.csv 0.2 MB -> chhoda
-- NIFTY AUTO_60minute.csv 1.1 MB -> chhoda
-- NIFTY SMLCAP 50_minute.csv 32.9 MB -> chhoda
-- NIFTY OIL AND GAS_5minute.csv 3.7 MB -> chhoda
-- NIFTY500 FLEXICAP_day.csv 0.0 MB -> chhoda
-- NIFTYCONGLOMERATE_day.csv 0.0 MB -> chhoda
-- NIFTY EV_minute.csv 5.0 MB -> chhoda
-- NIFTY METAL_minute.csv 54.8 MB -> chhoda
-- NIFTY100 EQL WGT_60minute.csv 0.7 MB -> chhoda
-- NIFTY FINSEREXBNK_60minute.csv 0.1 MB -> chhoda
-- NIFTY GS 10YR_day.csv 0.4 MB -> chhoda
-- NIFTY GS 10YR CLN_60minute.csv 0.6 MB -> chhoda
-- INDIA VIX_15minute.csv 3.2 MB -> chhoda
-- NIFTY100 ESG_5minute.csv 3.6 MB -> chhoda
-- NIFTY50 PR 1X INV_minute.csv 50.3 MB -> chhoda
-- NIFTY TOTAL MKT_15minute.csv 1.3 MB -> chhoda
-- NIFTY CORE HOUSING_15minute.csv 0.0 MB -> chhoda
-- NIFTY50 EQL WGT_5minute.csv 7.9 MB -> chhoda
-- NIFTY PVT BANK_60minute.csv 0.9 MB -> chhoda
-- NIFTY HIGHBETA 50_minute.csv 5.4 MB -> chhoda
-- NIFTY M150 QLTY50_5minute.csv 3.8 MB -> chhoda
-- NIFTY PSU BANK_day.csv 0.3 MB -> chhoda
-- NIFTY100 ENHANCED ESG_day.csv 0.2 MB -> chhoda
-- NIFTY GS COMPSITE_minute.csv 33.4 MB -> chhoda
-- NIFTY CPSE_5minute.csv 6.6 MB -> chhoda
-- NIFTY SMLCAP 250_5minute.csv 6.8 MB -> chhoda
-- NIFTY IND DEFENCE_minute.csv 5.4 MB -> chhoda
-- NIFTY MS FIN SERV_5minute.csv 1.2 MB -> chhoda
-- NIFTY200 ALPHA 30_60minute.csv 0.2 MB -> chhoda
-- NIFTY50 SHARIAH_minute.csv 5.4 MB -> chhoda
-- NIFTY IND DIGITAL_minute.csv 17.4 MB -> chhoda
-- NIFTY MIDCAP 150_60minute.csv 0.6 MB -> chhoda
-- NIFTY100 ALPHA 30_5minute.csv 1.2 MB -> chhoda
-- NIFTY IND DIGITAL_5minute.csv 3.6 MB -> chhoda
-- NIFTY50 PR 1X INV_day.csv 0.2 MB -> chhoda
-- NIFTY CPSE_60minute.csv 0.6 MB -> chhoda
-- NIFTY500 LMS EQL_15minute.csv 0.4 MB -> chhoda
-- NIFTYSML250MQ 100_5minute.csv 1.2 MB -> chhoda
-- NIFTY MULTI MFG_day.csv 0.3 MB -> chhoda
-- NIFTY MULTI INFRA_minute.csv 10.7 MB -> chhoda
-- NIFTY GS 11 15YR_5minute.csv 6.6 MB -> chhoda
-- NIFTY REALTY_5minute.csv 10.1 MB -> chhoda
-- NIFTY AUTO_minute.csv 57.0 MB -> chhoda
-- NIFTY500 QLTY50_minute.csv 0.4 MB -> chhoda
-- NIFTY MULTI MQ 50_day.csv 0.3 MB -> chhoda
-- NIFTY CONSUMPTION_60minute.csv 0.8 MB -> chhoda
-- NIFTY MULTI MQ 50_minute.csv 5.8 MB -> chhoda
-- NIFTY CAPITAL MKT_15minute.csv 0.4 MB -> chhoda
-- NIFTY100 LOWVOL30_5minute.csv 7.7 MB -> chhoda
-- NIFTY CHEMICALS_5minute.csv 0.5 MB -> chhoda
-- NIFTY INTERNET_15minute.csv 0.0 MB -> chhoda
-- NIFTY PVT BANK_day.csv 0.3 MB -> chhoda
-- NIFTY FIN SERVICE_60minute.csv 1.1 MB -> chhoda
-- NIFTY IT_day.csv 0.4 MB -> chhoda
-- NIFTY50 SHARIAH_15minute.csv 0.4 MB -> chhoda
-- NIFTY CORP MAATR_60minute.csv 0.1 MB -> chhoda
-- NIFTY100 LIQ 15_minute.csv 47.9 MB -> chhoda
-- NIFTY GS 15YRPLUS_15minute.csv 2.2 MB -> chhoda
-- BHARATBOND-APR32_day.csv 0.1 MB -> chhoda
-- NIFTY TOP 10 EW_15minute.csv 0.4 MB -> chhoda
-- NIFTY200 ALPHA 30_15minute.csv 0.7 MB -> chhoda
-- NIFTY RAILWAYS PSU_minute.csv 0.4 MB -> chhoda
-- NIFTY200 VALUE 30_5minute.csv 1.2 MB -> chhoda
-- NIFTY 200_5minute.csv 11.1 MB -> chhoda
-- NIFTY PSU BANK_60minute.csv 1.0 MB -> chhoda
-- NIFTY LARGEMID250_15minute.csv 1.3 MB -> chhoda
-- NIFTYSML250MQ 100_minute.csv 5.8 MB -> chhoda
-- HANGSENG BEES-NAV_day.csv 0.0 MB -> chhoda
-- NIFTY INFRA_minute.csv 54.5 MB -> chhoda
-- NIFTY TOP 15 EW_minute.csv 5.7 MB -> chhoda
-- NIFTY IND DIGITAL_15minute.csv 1.2 MB -> chhoda
-- NIFTY500 QLTY50_15minute.csv 0.0 MB -> chhoda
-- NIFTY OIL AND GAS_minute.csv 18.7 MB -> chhoda
-- NIFTY500 MQVLV50_60minute.csv 0.0 MB -> chhoda
-- NIFTY CORE HOUSING_minute.csv 0.4 MB -> chhoda
-- NIFTY IND DIGITAL_day.csv 0.3 MB -> chhoda
-- NIFTY SMLCAP 50_15minute.csv 2.2 MB -> chhoda
-- NIFTY MIDSML HLTH_15minute.csv 0.7 MB -> chhoda
-- NIFTY HIGHBETA 50_60minute.csv 0.1 MB -> chhoda
-- NIFTY CONSUMPTION_minute.csv 40.5 MB -> chhoda
-- NIFTY50 PR 1X INV_5minute.csv 10.1 MB -> chhoda
-- NIFTY MICROCAP250_minute.csv 19.2 MB -> chhoda
-- BHARATBOND-APR30_day.csv 0.1 MB -> chhoda
-- NIFTY M150 QLTY50_day.csv 0.3 MB -> chhoda
-- NIFTY INTERNET_60minute.csv 0.0 MB -> chhoda
-- NIFTY SML250 Q50_day.csv 0.3 MB -> chhoda
-- NIFTY50 EQL WGT_minute.csv 39.6 MB -> chhoda
-- NIFTY500 EQUAL WEIGHT_minute.csv 0.4 MB -> chhoda
-- NIFTY TOP 20 EW_60minute.csv 0.1 MB -> chhoda
-- NIFTY100 ENHANCED ESG_minute.csv 0.4 MB -> chhoda
-- NIFTY RAILWAYS PSU_5minute.csv 0.1 MB -> chhoda
-- NIFTY50 TR 1X INV_15minute.csv 3.4 MB -> chhoda
-- NIFTY500 MULTICAP_15minute.csv 1.3 MB -> chhoda
-- NIFTY INDIA MFG_15minute.csv 1.3 MB -> chhoda
-- NIFTY OIL AND GAS_day.csv 0.3 MB -> chhoda
-- NIFTY200 VALUE 30_60minute.csv 0.1 MB -> chhoda
-- NIFTY TOP 15 EW_day.csv 0.3 MB -> chhoda
-- NIFTY TOP 10 EW_5minute.csv 1.1 MB -> chhoda
-- NIFTY LOW VOL 50_minute.csv 5.8 MB -> chhoda
-- NIFTY TATA 25 CAP_day.csv 0.3 MB -> chhoda
-- NIFTY500 LOWVOL50_minute.csv 0.4 MB -> chhoda
-- NIFTY50 DIV POINT_minute.csv 45.4 MB -> chhoda
-- NIFTY IPO_5minute.csv 1.1 MB -> chhoda
-- BHARATBOND-APR31_5minute.csv 0.4 MB -> chhoda
-- NIFTY FIN SERVICE_15minute.csv 3.8 MB -> chhoda
-- NIFTY PSU BANK_15minute.csv 3.6 MB -> chhoda
-- NIFTY TOP 20 EW_day.csv 0.3 MB -> chhoda
-- NIFTY SHARIAH 25_5minute.csv 1.1 MB -> chhoda
-- NIFTY100 EQL WGT_5minute.csv 7.1 MB -> chhoda
-- NIFTY INDIA MFG_60minute.csv 0.4 MB -> chhoda
-- NIFTY MICROCAP250_60minute.csv 0.4 MB -> chhoda
-- NIFTY INDIA MFG_5minute.csv 3.8 MB -> chhoda
-- NIFTY MID SELECT_day.csv 0.3 MB -> chhoda
-- NIFTY FPI 150_5minute.csv 0.1 MB -> chhoda
-- NIFTY IND TOURISM_minute.csv 5.4 MB -> chhoda
-- NIFTY50 PR 2X LEV_minute.csv 55.5 MB -> chhoda
-- NIFTY AQLV 30_60minute.csv 0.1 MB -> chhoda
-- NIFTY NEW CONSUMP_15minute.csv 0.4 MB -> chhoda
-- NIFTY OIL AND GAS_15minute.csv 1.2 MB -> chhoda
-- BHARATBOND-APR30_15minute.csv 0.1 MB -> chhoda
-- NIFTY IT_minute.csv 58.7 MB -> chhoda
-- NIFTY INTERNET_5minute.csv 0.1 MB -> chhoda
-- NIFTY SMLCAP 50_5minute.csv 6.6 MB -> chhoda
-- INDIA VIX_day.csv 0.2 MB -> chhoda
-- NIFTY CONSR DURBL_day.csv 0.3 MB -> chhoda
-- NIFTY HOUSING_60minute.csv 0.1 MB -> chhoda
-- NIFTY50 VALUE 20_5minute.csv 6.8 MB -> chhoda
-- NIFTY TMMQ 50_day.csv 0.0 MB -> chhoda
-- NIFTY PSE_minute.csv 54.9 MB -> chhoda
-- BHARATBOND-APR32_60minute.csv 0.0 MB -> chhoda
-- NIFTYCONGLOMERATE_15minute.csv 0.0 MB -> chhoda
-- NIFTYMS400 MQ 100_minute.csv 5.9 MB -> chhoda
-- NIFTY MNC_60minute.csv 1.1 MB -> chhoda
-- NIFTY AQLV 30_day.csv 0.3 MB -> chhoda
-- NIFTY500 MULTICAP_day.csv 0.3 MB -> chhoda
-- NIFTY50 USD_60minute.csv 0.1 MB -> chhoda
-- NIFTY GS 4 8YR_minute.csv 47.7 MB -> chhoda
-- NIFTY SMLCAP 50_day.csv 0.3 MB -> chhoda
-- NIFTY500 VALUE 50_15minute.csv 0.4 MB -> chhoda
-- NIFTY NONCYC CONS_minute.csv 5.8 MB -> chhoda
-- NIFTY ENERGY_5minute.csv 11.6 MB -> chhoda
-- NIFTY FPI 150_60minute.csv 0.0 MB -> chhoda
-- NIFTY SERV SECTOR_minute.csv 58.6 MB -> chhoda
-- NIFTY WAVES_60minute.csv 0.0 MB -> chhoda
-- NIFTY 100_5minute.csv 11.6 MB -> chhoda
-- NIFTY NEW CONSUMP_day.csv 0.3 MB -> chhoda
-- NIFTY EV_5minute.csv 1.0 MB -> chhoda
-- NIFTY 500_5minute.csv 7.0 MB -> chhoda
-- NIFTY AUTO_5minute.csv 11.4 MB -> chhoda
-- NIFTY RURAL_day.csv 0.3 MB -> chhoda
-- NIFTY MIDCAP 100_5minute.csv 8.8 MB -> chhoda
-- NIFTY MULTI INFRA_5minute.csv 2.1 MB -> chhoda
-- NIFTY COMMODITIES_15minute.csv 3.4 MB -> chhoda
-- NIFTY GROWSECT 15_minute.csv 48.8 MB -> chhoda
-- NIFTY500MOMENTM50_minute.csv 5.8 MB -> chhoda
-- NIFTY TOP 10 EW_day.csv 0.3 MB -> chhoda
-- NIFTY CHEMICALS_minute.csv 2.5 MB -> chhoda
-- BHARATBOND-APR33_60minute.csv 0.0 MB -> chhoda
-- NIFTY500 HEALTH_minute.csv 0.5 MB -> chhoda
-- NIFTY AQLV 30_5minute.csv 1.2 MB -> chhoda
-- NIFTY500 MQVLV50_15minute.csv 0.0 MB -> chhoda
-- NIFTY50 TR 1X INV_minute.csv 50.3 MB -> chhoda
-- NIFTY MULTI INFRA_day.csv 0.3 MB -> chhoda
-- NIFTYSML250MQ 100_15minute.csv 0.4 MB -> chhoda
-- NIFTY500 MULTICAP_minute.csv 19.1 MB -> chhoda
-- NIFTYSML250MQ 100_day.csv 0.3 MB -> chhoda
-- NIFTY MS IT TELCM_day.csv 0.3 MB -> chhoda
-- NIFTY SHARIAH 25_60minute.csv 0.1 MB -> chhoda
-- NIFTY SML250 Q50_15minute.csv 0.4 MB -> chhoda
-- NIFTY CAPITAL MKT_5minute.csv 1.1 MB -> chhoda
-- NIFTY50 DIV POINT_60minute.csv 0.9 MB -> chhoda
-- NIFTY ENERGY_15minute.csv 3.9 MB -> chhoda
-- NIFTY50 TR 1X INV_5minute.csv 10.1 MB -> chhoda
-- NIFTY NEXT 50_5minute.csv 9.8 MB -> chhoda
-- NIFTY PVT BANK_minute.csv 49.0 MB -> chhoda
-- NIFTY 100_day.csv 0.5 MB -> chhoda
-- NIFTY AQL 30_day.csv 0.3 MB -> chhoda
-- NIFTY500 LMS EQL_minute.csv 5.8 MB -> chhoda
-- NIFTY COMMODITIES_5minute.csv 10.3 MB -> chhoda
-- NIFTY MIDCAP 100_15minute.csv 2.9 MB -> chhoda
-- NIFTY50 DIV POINT_15minute.csv 3.0 MB -> chhoda
-- NIFTY DIV OPPS 50_day.csv 0.2 MB -> chhoda
-- NIFTY RAILWAYS PSU_15minute.csv 0.0 MB -> chhoda
-- NIFTY MIDCAP 150_15minute.csv 2.3 MB -> chhoda
-- BHARATBOND-APR33_15minute.csv 0.1 MB -> chhoda
-- NIFTY 100_60minute.csv 1.1 MB -> chhoda
-- NIFTY INDIA MFG_minute.csv 18.8 MB -> chhoda
-- NIFTY100 ALPHA 30_day.csv 0.3 MB -> chhoda
-- NIFTYMS400 MQ 100_day.csv 0.3 MB -> chhoda
-- NIFTY TOP 10 EW_60minute.csv 0.1 MB -> chhoda
-- NIFTY SMLCAP 100_day.csv 0.3 MB -> chhoda
-- NIFTY500 VALUE 50_minute.csv 5.8 MB -> chhoda
-- INDIA VIX_5minute.csv 9.6 MB -> chhoda
-- NIFTY PSE_60minute.csv 1.0 MB -> chhoda
-- NIFTY GS 15YRPLUS_minute.csv 32.4 MB -> chhoda
-- NIFTY MIDSML 400_15minute.csv 2.3 MB -> chhoda
-- NIFTY SME EMERGE_minute.csv 2.5 MB -> chhoda
-- NIFTY MULTI MFG_5minute.csv 2.1 MB -> chhoda
-- NIFTY WAVES_day.csv 0.0 MB -> chhoda
-- NIFTY CORE HOUSING_60minute.csv 0.0 MB -> chhoda
-- NIFTY MS IT TELCM_minute.csv 5.5 MB -> chhoda
-- NIFTY TRANS LOGIS_day.csv 0.3 MB -> chhoda
-- NIFTY500 FLEXICAP_5minute.csv 0.1 MB -> chhoda
-- NIFTY LARGEMID250_5minute.csv 3.8 MB -> chhoda
-- NIFTY CONSUMPTION_5minute.csv 8.1 MB -> chhoda
-- NIFTY COMMODITIES_day.csv 0.3 MB -> chhoda
-- NIFTY MS IND CONS_day.csv 0.3 MB -> chhoda
-- NIFTY 50_5minute.csv 11.5 MB -> chhoda
-- NIFTY GS 10YR_15minute.csv 3.3 MB -> chhoda
-- NIFTY INTERNET_day.csv 0.1 MB -> chhoda
-- NIFTY100ESGSECLDR_day.csv 0.1 MB -> chhoda
-- NIFTYM150MOMNTM50_day.csv 0.3 MB -> chhoda
-- NIFTY MULTI INFRA_15minute.csv 0.7 MB -> chhoda
-- NIFTY MULTI MQ 50_15minute.csv 0.4 MB -> chhoda
-- NIFTY IND TOURISM_60minute.csv 0.1 MB -> chhoda
-- NIFTY TOP 10 EW_minute.csv 5.4 MB -> chhoda
-- NIFTY200 QUALTY30_60minute.csv 0.7 MB -> chhoda
-- NIFTY500 HEALTH_5minute.csv 0.1 MB -> chhoda
-- NIFTY INFRALOG_minute.csv 2.5 MB -> chhoda
-- NIFTY100 EQL WGT_minute.csv 35.6 MB -> chhoda
-- NIFTY EV_15minute.csv 0.3 MB -> chhoda
-- NIFTY SML250 Q50_60minute.csv 0.1 MB -> chhoda
-- NIFTY 50_day.csv 0.5 MB -> chhoda
-- NIFTY ALPHALOWVOL_60minute.csv 0.5 MB -> chhoda
-- BHARATBOND-APR32_minute.csv 2.0 MB -> chhoda
-- NIFTY ALPHALOWVOL_minute.csv 27.5 MB -> chhoda
-- NIFTY RURAL_5minute.csv 1.2 MB -> chhoda
-- NIFTY ALPHA 50_5minute.csv 7.1 MB -> chhoda
-- NIFTY SMLCAP 250_minute.csv 34.1 MB -> chhoda
-- NIFTY GS 4 8YR_day.csv 0.1 MB -> chhoda
-- NIFTY500MOMENTM50_5minute.csv 1.2 MB -> chhoda
-- NIFTY HOUSING_day.csv 0.3 MB -> chhoda
-- NIFTY PHARMA_5minute.csv 11.5 MB -> chhoda
-- NIFTY EV_60minute.csv 0.1 MB -> chhoda
-- NIFTY50 SHARIAH_5minute.csv 1.1 MB -> chhoda
-- NIFTY FMCG_15minute.csv 3.9 MB -> chhoda
-- NIFTY 200_60minute.csv 1.0 MB -> chhoda
-- NIFTY 500_60minute.csv 0.7 MB -> chhoda
-- NIFTY QLTY LV 30_5minute.csv 1.2 MB -> chhoda
-- NIFTY INFRALOG_60minute.csv 0.0 MB -> chhoda
-- NIFTY HEALTHCARE_15minute.csv 1.3 MB -> chhoda
-- NIFTY AQLV 30_15minute.csv 0.4 MB -> chhoda
-- NIFTY BANK_day.csv 0.4 MB -> chhoda
-- NIFTY INFRALOG_day.csv 0.0 MB -> chhoda
-- BHARATBOND-APR33_day.csv 0.0 MB -> chhoda
-- NIFTYMS400 MQ 100_15minute.csv 0.4 MB -> chhoda
-- BHARATBOND-APR31_minute.csv 2.0 MB -> chhoda
-- NIFTY MIDSML 400_day.csv 0.3 MB -> chhoda
-- NIFTY NEW CONSUMP_5minute.csv 1.1 MB -> chhoda
-- NIFTY MOBILITY_60minute.csv 0.1 MB -> chhoda
-- NIFTY AUTO_15minute.csv 3.8 MB -> chhoda
-- NIFTY ALPHA 50_60minute.csv 0.7 MB -> chhoda
-- NIFTY CHEMICALS_day.csv 0.0 MB -> chhoda
-- NIFTY QLTY LV 30_day.csv 0.3 MB -> chhoda
-- NIFTY100 QUALTY30_15minute.csv 2.3 MB -> chhoda
-- NIFTYSML250MQ 100_60minute.csv 0.1 MB -> chhoda
-- NIFTY MEDIA_minute.csv 54.5 MB -> chhoda
-- NIFTY DIV OPPS 50_60minute.csv 1.0 MB -> chhoda
-- NIFTYM150MOMNTM50_60minute.csv 0.2 MB -> chhoda
-- NIFTYM150MOMNTM50_15minute.csv 0.7 MB -> chhoda
-- NIFTY100 ESG_day.csv 0.2 MB -> chhoda
-- NIFTY REALTY_15minute.csv 3.4 MB -> chhoda
-- NIFTY WAVES_minute.csv 2.3 MB -> chhoda
-- NIFTY MIDCAP 150_5minute.csv 7.0 MB -> chhoda
-- NIFTY MEDIA_5minute.csv 10.9 MB -> chhoda
-- NIFTY200 QUALTY30_day.csv 0.3 MB -> chhoda
-- NIFTYCONGLOMERATE_60minute.csv 0.0 MB -> chhoda
-- NIFTY IT_15minute.csv 3.9 MB -> chhoda
-- NIFTY LOW VOL 50_60minute.csv 0.1 MB -> chhoda
-- NIFTY MS FIN SERV_day.csv 0.3 MB -> chhoda
-- NIFTY SHARIAH 25_15minute.csv 0.4 MB -> chhoda
-- NIFTY 200_15minute.csv 3.7 MB -> chhoda
-- NIFTY COMMODITIES_60minute.csv 1.0 MB -> chhoda
-- NIFTY500 EQUAL WEIGHT_60minute.csv 0.0 MB -> chhoda
-- NIFTY FMCG_day.csv 0.4 MB -> chhoda
-- NIFTY100ESGSECLDR_15minute.csv 1.2 MB -> chhoda
-- NIFTY200 ALPHA 30_5minute.csv 2.1 MB -> chhoda
-- NIFTY SMLCAP 100_minute.csv 34.4 MB -> chhoda
-- NIFTY HEALTHCARE_minute.csv 18.8 MB -> chhoda
-- NIFTY200MOMENTM30_day.csv 0.3 MB -> chhoda
-- NIFTY CPSE_15minute.csv 2.2 MB -> chhoda
-- NIFTY QLTY LV 30_60minute.csv 0.1 MB -> chhoda
-- NIFTY HEALTHCARE_5minute.csv 3.8 MB -> chhoda
-- NIFTY MIDSML 400_60minute.csv 0.6 MB -> chhoda
-- NIFTY GS 8 13YR_60minute.csv 0.9 MB -> chhoda
-- NIFTY M150 QLTY50_minute.csv 19.2 MB -> chhoda
-- NIFTYCONGLOMERATE_minute.csv 0.5 MB -> chhoda
-- NIFTY500 LOWVOL50_60minute.csv 0.0 MB -> chhoda
-- NIFTY100 LOWVOL30_15minute.csv 2.6 MB -> chhoda
-- NIFTY GS COMPSITE_15minute.csv 2.3 MB -> chhoda
-- NIFTY IND DEFENCE_15minute.csv 0.4 MB -> chhoda
-- NIFTY TATA 25 CAP_minute.csv 10.7 MB -> chhoda
-- BHARATBOND-APR30_5minute.csv 0.4 MB -> chhoda
-- NIFTY MOBILITY_5minute.csv 1.2 MB -> chhoda
-- NIFTY METAL_day.csv 0.3 MB -> chhoda
-- NIFTY100ESGSECLDR_5minute.csv 3.6 MB -> chhoda
-- NIFTY IT_5minute.csv 11.7 MB -> chhoda
-- NIFTY MID SELECT_minute.csv 21.6 MB -> chhoda
-- NIFTY CAPITAL MKT_day.csv 0.1 MB -> chhoda
-- NIFTY QLTY LV 30_15minute.csv 0.4 MB -> chhoda
-- NIFTY HEALTHCARE_60minute.csv 0.4 MB -> chhoda
-- NIFTY NEW CONSUMP_minute.csv 5.6 MB -> chhoda
-- NIFTY SMLCAP 250_60minute.csv 0.6 MB -> chhoda
-- NIFTY500 FLEXICAP_60minute.csv 0.0 MB -> chhoda
-- NIFTY WAVES_15minute.csv 0.2 MB -> chhoda
-- NIFTY AQL 30_15minute.csv 0.4 MB -> chhoda
-- NIFTY50 PR 2X LEV_5minute.csv 11.1 MB -> chhoda
-- NIFTY METAL_60minute.csv 1.0 MB -> chhoda
-- NIFTY500MOMENTM50_day.csv 0.3 MB -> chhoda
-- NIFTY NEXT 50_day.csv 0.4 MB -> chhoda
-- NIFTY IPO_60minute.csv 0.1 MB -> chhoda
-- NIFTY FPI 150_15minute.csv 0.0 MB -> chhoda
-- NIFTY500 EQUAL WEIGHT_15minute.csv 0.0 MB -> chhoda
-- NIFTY GS 11 15YR_60minute.csv 0.6 MB -> chhoda
-- NIFTY GROWSECT 15_day.csv 0.3 MB -> chhoda
-- NIFTY50 TR 2X LEV_15minute.csv 3.8 MB -> chhoda
-- NIFTY MULTI MFG_60minute.csv 0.2 MB -> chhoda
-- NIFTY CONSR DURBL_5minute.csv 3.9 MB -> chhoda
-- NIFTY CONSR DURBL_15minute.csv 1.3 MB -> chhoda
-- NIFTY100 QUALTY30_day.csv 0.2 MB -> chhoda
-- NIFTY100 ESG_60minute.csv 0.3 MB -> chhoda
-- NIFTY200 QUALTY30_minute.csv 35.1 MB -> chhoda
-- NIFTY DIV OPPS 50_15minute.csv 3.6 MB -> chhoda
-- NIFTY GS COMPSITE_5minute.csv 6.8 MB -> chhoda
-- NIFTY FINSRV25 50_minute.csv 19.2 MB -> chhoda
-- NIFTY100 LOWVOL30_day.csv 0.3 MB -> chhoda
-- NIFTY GROWSECT 15_60minute.csv 0.9 MB -> chhoda
-- NIFTY TOTAL MKT_day.csv 0.3 MB -> chhoda
-- NIFTY TRANS LOGIS_5minute.csv 1.2 MB -> chhoda
-- NIFTY FINSRV25 50_60minute.csv 0.4 MB -> chhoda
-- NIFTY FPI 150_day.csv 0.0 MB -> chhoda
-- NIFTY ENERGY_60minute.csv 1.1 MB -> chhoda
-- NIFTY FINSRV25 50_day.csv 0.3 MB -> chhoda
-- NIFTY50 EQL WGT_day.csv 0.1 MB -> chhoda
-- NIFTY INTERNET_minute.csv 0.5 MB -> chhoda
-- NIFTY MULTI INFRA_60minute.csv 0.2 MB -> chhoda
-- NIFTY IND DEFENCE_60minute.csv 0.1 MB -> chhoda
-- NIFTY500 QLTY50_day.csv 0.3 MB -> chhoda
-- NIFTY NONCYC CONS_day.csv 0.3 MB -> chhoda
-- NIFTY500 FLEXICAP_minute.csv 0.5 MB -> chhoda
-- NIFTY MID LIQ 15_minute.csv 50.0 MB -> chhoda
-- NIFTY PVT BANK_5minute.csv 9.8 MB -> chhoda
-- NIFTY100 ALPHA 30_60minute.csv 0.1 MB -> chhoda
-- NIFTY50 TR 1X INV_60minute.csv 0.9 MB -> chhoda
-- NIFTY SME EMERGE_60minute.csv 0.0 MB -> chhoda
-- NIFTY CHEMICALS_15minute.csv 0.2 MB -> chhoda
-- NIFTY100 ENHANCED ESG_15minute.csv 0.0 MB -> chhoda
-- NIFTY GS 4 8YR_60minute.csv 0.9 MB -> chhoda
-- NIFTY GS 8 13YR_minute.csv 48.2 MB -> chhoda
-- NIFTY50 PR 2X LEV_15minute.csv 3.7 MB -> chhoda
-- NIFTY INFRA_60minute.csv 1.0 MB -> chhoda
-- NIFTY 100_minute.csv 57.7 MB -> chhoda
-- NIFTY NONCYC CONS_60minute.csv 0.1 MB -> chhoda
-- NIFTY50 DIV POINT_day.csv 0.2 MB -> chhoda
-- NIFTY INDIA MFG_day.csv 0.3 MB -> chhoda
-- NIFTY MS FIN SERV_60minute.csv 0.1 MB -> chhoda
-- NIFTY TOP 20 EW_15minute.csv 0.4 MB -> chhoda
-- BHARATBOND-APR30_minute.csv 2.0 MB -> chhoda
-- NIFTY SERV SECTOR_5minute.csv 11.7 MB -> chhoda
-- NIFTY TOP 20 EW_5minute.csv 1.1 MB -> chhoda
-- NIFTY CONSUMPTION_day.csv 0.3 MB -> chhoda
-- NIFTY200 VALUE 30_15minute.csv 0.4 MB -> chhoda
-- NIFTY REALTY_day.csv 0.2 MB -> chhoda
-- NIFTY SHARIAH 25_day.csv 0.2 MB -> chhoda
-- NIFTY RURAL_minute.csv 5.8 MB -> chhoda
-- NIFTY IND DEFENCE_5minute.csv 1.1 MB -> chhoda
-- NIFTY500 SHARIAH_5minute.csv 1.1 MB -> chhoda
-- NIFTY100 ALPHA 30_minute.csv 5.8 MB -> chhoda
-- NIFTY LARGEMID250_60minute.csv 0.4 MB -> chhoda
-- NIFTY GS COMPSITE_60minute.csv 0.6 MB -> chhoda
-- NIFTY BANK_15minute.csv 3.9 MB -> chhoda
-- NIFTY500 HEALTH_15minute.csv 0.0 MB -> chhoda
-- NIFTY100 LIQ 15_day.csv 0.3 MB -> chhoda
-- NIFTY MULTI MQ 50_60minute.csv 0.1 MB -> chhoda
-- NIFTY MNC_minute.csv 58.2 MB -> chhoda
-- NIFTY100 ENHANCED ESG_5minute.csv 0.1 MB -> chhoda
-- NIFTY50 TR 2X LEV_minute.csv 56.3 MB -> chhoda
-- NIFTY MULTI MFG_15minute.csv 0.7 MB -> chhoda
-- NIFTY GS 8 13YR_15minute.csv 3.3 MB -> chhoda
-- NIFTY GROWSECT 15_15minute.csv 3.3 MB -> chhoda
-- NIFTY50 VALUE 20_60minute.csv 0.6 MB -> chhoda
-- BHARATBOND-APR30_60minute.csv 0.0 MB -> chhoda
-- NIFTY LARGEMID250_minute.csv 19.1 MB -> chhoda
-- NIFTY ALPHALOWVOL_15minute.csv 1.8 MB -> chhoda
-- NIFTY50 PR 1X INV_15minute.csv 3.4 MB -> chhoda
-- NIFTY GS 10YR CLN_minute.csv 30.7 MB -> chhoda
-- NIFTY ALPHA 50_minute.csv 35.6 MB -> chhoda
-- NIFTY50 EQL WGT_60minute.csv 0.7 MB -> chhoda
-- NIFTY500 SHARIAH_minute.csv 5.4 MB -> chhoda
-- NIFTY200 VALUE 30_minute.csv 5.8 MB -> chhoda
-- NIFTY PSE_day.csv 0.4 MB -> chhoda
-- NIFTY MS IT TELCM_60minute.csv 0.1 MB -> chhoda
-- NIFTY500 LOWVOL50_5minute.csv 0.1 MB -> chhoda
-- NIFTY ALPHALOWVOL_day.csv 0.3 MB -> chhoda
-- NIFTY HOUSING_minute.csv 5.8 MB -> chhoda
-- NIFTY MOBILITY_15minute.csv 0.4 MB -> chhoda
-- NIFTY LOW VOL 50_15minute.csv 0.4 MB -> chhoda
-- NIFTY500 MQVLV50_5minute.csv 0.1 MB -> chhoda
-- NIFTY GS 10YR CLN_15minute.csv 2.1 MB -> chhoda
-- NIFTY NEXT 50_minute.csv 49.1 MB -> chhoda
-- NIFTY CONSR DURBL_minute.csv 19.2 MB -> chhoda
-- NIFTY NEXT 50_15minute.csv 3.3 MB -> chhoda
-- NIFTY RURAL_15minute.csv 0.4 MB -> chhoda
-- NIFTY CPSE_minute.csv 33.1 MB -> chhoda
-- NIFTY200MOMENTM30_5minute.csv 3.8 MB -> chhoda
-- NIFTY INFRA_15minute.csv 3.6 MB -> chhoda
-- HANGSENG BEES-NAV_5minute.csv 9.7 MB -> chhoda
-- NIFTY MIDCAP 100_60minute.csv 0.8 MB -> chhoda
-- NIFTY100 LIQ 15_5minute.csv 9.6 MB -> chhoda
-- NIFTY WAVES_5minute.csv 0.5 MB -> chhoda
-- NIFTY TRANS LOGIS_60minute.csv 0.1 MB -> chhoda
-- NIFTY FMCG_60minute.csv 1.1 MB -> chhoda
-- NIFTY500 HEALTH_day.csv 0.0 MB -> chhoda
-- NIFTY NONCYC CONS_15minute.csv 0.4 MB -> chhoda
-- NIFTY CORE HOUSING_day.csv 0.0 MB -> chhoda
-- NIFTY CORP MAATR_5minute.csv 1.2 MB -> chhoda
-- NIFTY500 QLTY50_5minute.csv 0.1 MB -> chhoda
-- BHARATBOND-APR33_5minute.csv 0.4 MB -> chhoda
-- NIFTY IND DEFENCE_day.csv 0.1 MB -> chhoda
-- NIFTY MULTI MQ 50_5minute.csv 1.2 MB -> chhoda
-- NIFTY50 TR 2X LEV_5minute.csv 11.3 MB -> chhoda
-- NIFTY IT_60minute.csv 1.1 MB -> chhoda
-- NIFTY200MOMENTM30_60minute.csv 0.4 MB -> chhoda
-- NIFTY500 FLEXICAP_15minute.csv 0.0 MB -> chhoda
-- NIFTY500 QLTY50_60minute.csv 0.0 MB -> chhoda
-- NIFTY200MOMENTM30_minute.csv 19.2 MB -> chhoda
-- BHARATBOND-APR31_60minute.csv 0.0 MB -> chhoda
-- NIFTY SERV SECTOR_day.csv 0.4 MB -> chhoda
-- NIFTY MIDSML 400_5minute.csv 6.9 MB -> chhoda
-- NIFTY MIDCAP 50_60minute.csv 1.0 MB -> chhoda
-- NIFTY500 VALUE 50_day.csv 0.3 MB -> chhoda
-- NIFTY MOBILITY_minute.csv 5.8 MB -> chhoda
-- INDIA VIX_minute.csv 47.8 MB -> RAKHA
-  saved 7.1 MB gz
-- NIFTY100 ENHANCED ESG_60minute.csv 0.0 MB -> chhoda
-- NIFTY TOTAL MKT_5minute.csv 3.8 MB -> chhoda
-- NIFTY HEALTHCARE_day.csv 0.3 MB -> chhoda
-- NIFTY500 SHARIAH_day.csv 0.3 MB -> chhoda
-- NIFTY MS FIN SERV_minute.csv 5.8 MB -> chhoda
-- NIFTY 500_day.csv 0.4 MB -> chhoda
-- NIFTY50 TR 2X LEV_60minute.csv 1.1 MB -> chhoda
-- NIFTY IPO_minute.csv 5.5 MB -> chhoda
-- NIFTY RAILWAYS PSU_60minute.csv 0.0 MB -> chhoda
-- NIFTY GS 11 15YR_day.csv 0.1 MB -> chhoda
-- NIFTY FINSEREXBNK_minute.csv 5.8 MB -> chhoda
-- NIFTY GS 11 15YR_15minute.csv 2.2 MB -> chhoda
-- NIFTY100 LIQ 15_60minute.csv 0.9 MB -> chhoda
-- NIFTY MS IND CONS_60minute.csv 0.1 MB -> chhoda
-- NIFTY TMMQ 50_minute.csv 0.5 MB -> chhoda
-- NIFTY MEDIA_15minute.csv 3.6 MB -> chhoda
-- NIFTY50 VALUE 20_day.csv 0.2 MB -> chhoda
-- NIFTY QLTY LV 30_minute.csv 5.8 MB -> chhoda
-- NIFTY IND TOURISM_5minute.csv 1.1 MB -> chhoda
-- NIFTY MS FIN SERV_15minute.csv 0.4 MB -> chhoda
-- NIFTY FIN SERVICE_minute.csv 57.7 MB -> RAKHA
-  saved 12.8 MB gz
-- BHARATBOND-APR33_minute.csv 2.0 MB -> chhoda
-- NIFTY50 USD_day.csv 0.4 MB -> chhoda
-- NIFTY NONCYC CONS_5minute.csv 1.2 MB -> chhoda
-- NIFTY FMCG_minute.csv 58.7 MB -> chhoda
-- NIFTY FIN SERVICE_5minute.csv 11.5 MB -> chhoda
-- NIFTY500 MULTICAP_5minute.csv 3.8 MB -> chhoda
-- NIFTY MIDSML HLTH_day.csv 0.3 MB -> chhoda
-- NIFTY CORP MAATR_15minute.csv 0.4 MB -> chhoda
-- NIFTY FINSRV25 50_5minute.csv 3.8 MB -> chhoda
-- NIFTY BANK_5minute.csv 11.8 MB -> chhoda
-- NIFTY SERV SECTOR_15minute.csv 3.9 MB -> chhoda
-- NIFTY M150 QLTY50_60minute.csv 0.4 MB -> chhoda
-- NIFTY MID LIQ 15_15minute.csv 3.3 MB -> chhoda
-- NIFTY 500_15minute.csv 2.3 MB -> chhoda
-- NIFTY200 VALUE 30_day.csv 0.3 MB -> chhoda
-- NIFTY SERV SECTOR_60minute.csv 1.1 MB -> chhoda
-- NIFTY GS 11 15YR_minute.csv 32.6 MB -> chhoda
-- NIFTYCONGLOMERATE_5minute.csv 0.1 MB -> chhoda
-- NIFTY IND TOURISM_day.csv 0.3 MB -> chhoda
-- NIFTY GS COMPSITE_day.csv 0.1 MB -> chhoda
-- NIFTY GS 8 13YR_5minute.csv 9.8 MB -> chhoda
-- NIFTY NEW CONSUMP_60minute.csv 0.1 MB -> chhoda
-- NIFTY MNC_5minute.csv 11.6 MB -> chhoda
-- NIFTYMS400 MQ 100_5minute.csv 1.2 MB -> chhoda
-- NIFTY PHARMA_60minute.csv 1.1 MB -> chhoda
-- NIFTY200MOMENTM30_15minute.csv 1.3 MB -> chhoda
-- NIFTY MID LIQ 15_day.csv 0.3 MB -> chhoda
-- NIFTY PSE_5minute.csv 11.0 MB -> chhoda
-- NIFTY PSU BANK_minute.csv 54.5 MB -> chhoda
-- NIFTY100 ESG_minute.csv 17.9 MB -> chhoda
-- NIFTY MNC_15minute.csv 3.9 MB -> chhoda
-- NIFTY DIV OPPS 50_minute.csv 54.5 MB -> chhoda
-- NIFTY200 QUALTY30_5minute.csv 7.0 MB -> chhoda
-- NIFTY MID LIQ 15_60minute.csv 0.9 MB -> chhoda
-- NIFTY200 QUALTY30_15minute.csv 2.3 MB -> chhoda
+pehle se hai -> download chhoda
 
 Attribution: Kaggle datasets by debashis74017 (licence dataset page par).
