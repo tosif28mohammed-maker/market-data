@@ -587,3 +587,4 @@ Updated: 2026-12-16 raat (r278+)
 - [ ] COMBO-MID paper (combo_mid_paper.yml): pehla signal 31 Dec 2026, kharid agle din — 2-6 Jan ko jaanchna ki 30 share khareede.
 - [ ] IPO dataset (rohandeogaonkar, CC BY) se r164 IPO-01 issue-price wala test dobara.
 - [ ] PIB + Alpha Architect feed 18 Dec 17:54 fail (usi din 05:50/13:46 theek the) → lagataar 3 baar fail ho to URL badlo.
+- [~] dead_sector robot: 18 Dec 225/2,082 label (61 UNKNOWN), free quota khatam; ab roz 5:37 AM Kuwait 20-20 ke batch. ~1,200+ label hone par HISSA 1 chalao; AI label = andaza, 20 namoone haath se jaanchna.

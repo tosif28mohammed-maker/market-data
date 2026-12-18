@@ -2,6 +2,8 @@ name: dead_sector
 on:
   push:
     paths: ['scripts/dead_sector.py']
+  schedule:
+    - cron: '37 2 * * *'   # roz subah, free quota lautne par; sab ho jaye to turant khatam
   workflow_dispatch:
 permissions:
   contents: write
