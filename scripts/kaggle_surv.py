@@ -37,7 +37,10 @@ if 'survfree' not in have or os.environ.get('FORCE')=='1':
                 L.append(x[[c for c in ['SYMBOL','SERIES','OPEN','HIGH','LOW','CLOSE','PREVCLOSE','TOTTRDQTY','TOTTRDVAL','TIMESTAMP','ISIN'] if c in x]])
             except Exception as e: print('bad',f,str(e)[:80])
         if not L: info.append(f'raw {y} KHALI');continue
-        x=pd.concat(L);x['TIMESTAMP']=pd.to_datetime(x.TIMESTAMP,dayfirst=True,errors='coerce');x.columns=[c.lower() for c in x.columns];x=x.rename(columns={'timestamp':'date'}).dropna(subset=['date']).sort_values(['date','symbol'])
+        x=pd.concat(L)
+        for c in ['OPEN','HIGH','LOW','CLOSE','PREVCLOSE','TOTTRDQTY','TOTTRDVAL']: x[c]=pd.to_numeric(x[c],errors='coerce').astype('float32' if c in ('OPEN','HIGH','LOW','CLOSE','PREVCLOSE') else 'float64')
+        for c in [c for c in ('SYMBOL','SERIES','ISIN') if c in x]: x[c]=x[c].astype(str).str.strip()
+        x['TIMESTAMP']=pd.to_datetime(x.TIMESTAMP,dayfirst=True,errors='coerce');x.columns=[c.lower() for c in x.columns];x=x.rename(columns={'timestamp':'date'}).dropna(subset=['date']).sort_values(['date','symbol'])
         x.to_parquet(f'{B}/raw/{y}.parquet',index=False,compression='zstd');info.append(f'raw {y} {x.shape} din {x.date.nunique()} share {x.symbol.nunique()}')
     run(f'cp {d}/*.md {B}/ 2>/dev/null',False)
     open(B+'/README.md','w').write("# survfree — delisted sahit NSE daily panel (study ke liye, vyavsayik nahi)\nadj/: 'NSE India Stocks 2016-2026: Adjusted Panel' by timontunes (Kaggle), CC BY-NC 4.0; bina badlaav (csv gzip).\nraw/: mayookhlad NSE-Cash.Market-Bhavcopies (Kaggle), CC0; EQ/BE, bhaav split/bonus ke liye ADJUST NAHI.\n\n```\n"+'\n'.join(info)+'\n```\n')
