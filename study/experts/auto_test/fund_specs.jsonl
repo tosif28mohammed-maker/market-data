@@ -890,3 +890,23 @@
 {"rule_id": "AI-363DE1", "spec": null, "partial": "DII holdings data not available", "model": "openai/gpt-oss-20b"}
 {"rule_id": "AI-37EB02", "spec": {"entry": "(div_y > 4.5)", "side": "long", "hold_months": 12}, "partial": "Energy sector filter and specific stock mentions (HPCL, BPCL, IOCL, Gulf Oil Lubricants) were omitted as sector data is not in the variable list.", "model": "gemini-3.5-flash-lite"}
 {"rule_id": "AI-D009F9", "spec": {"entry": "(mcap_rank <= 50)", "side": "long", "hold_months": 12}, "partial": "DII holding value and share are not available in the fundamental variables, proxied with top high-cap ranking (mcap_rank <= 50).", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "AI-D330C8", "spec": {"entry": "(div_y >= 10.30)", "side": "long", "hold_months": 12}, "partial": "price per share condition not testable with available data", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-FB13AC", "spec": {"entry": "(div_y >= 9.7)", "side": "long", "hold_months": 12}, "partial": "price per share condition not testable with available data", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-3BC349", "spec": {"entry": "(div_y >= 4.6)", "side": "long", "hold_months": 12}, "partial": "price per share condition not testable with available data", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-861762", "spec": {"entry": "(div_y > 15)", "side": "long", "hold_months": 12}, "partial": "price < ₹100 condition not testable with available data", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-635465", "spec": {"entry": "(div_y >= 6) & (div_y <= 10)", "side": "long", "hold_months": 12}, "partial": "price < ₹100 condition not testable with available data", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-A62E97", "spec": null, "partial": "sector demand growth data not available in provided variables", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-7654EC", "spec": {"entry": "(peg > 2)", "side": "avoid", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-83A646", "spec": null, "partial": "capacity expansion information not available in provided variables", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-96BDA7", "spec": null, "partial": "market access information not available in provided variables", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-64D7CB", "spec": null, "partial": "company and sector data not available in provided variables", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-D4981D", "spec": null, "partial": "requires data on global chipmaker investment commitments (e.g., $100B+ fab expansions) which is not in the provided fundamentals", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-73CDBA", "spec": null, "partial": "requires USFDA inspection outcome (VAI) data which is not in the provided fundamentals", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-F019E3", "spec": null, "partial": "requires order‑book size data (e.g., ₹50,000 cr) which is not in the provided fundamentals", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-3B703D", "spec": null, "partial": "requires state‑level delinquency concentration and legislative risk data which is not in the provided fundamentals", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-E5D465", "spec": null, "partial": "requires index‑level earnings‑growth data (compound >16% p.a.) which is not in the provided fundamentals", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-D19418", "spec": null, "partial": "requires quarterly revenue beat and pre‑market gap data which is not in the provided fundamentals", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-A40484", "spec": {"entry": "(roce>30)&(opm<5)", "side": "long", "hold_months": 12}, "partial": "capital‑turnover data not available; using ROCE>30% and low operating margin as proxy", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-9FACA1", "spec": null, "partial": "requires customer‑relationship tenure and repeat‑revenue‑share data which is not in the provided fundamentals", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-3690B5", "spec": null, "partial": "requires gross‑profit‑per‑unit and customer‑retention metrics which are not in the provided fundamentals", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-ED79CD", "spec": null, "partial": "requires quantitative measure of rural‑demand exposure and weather‑risk data which is not in the provided fundamentals", "model": "openai/gpt-oss-120b"}
