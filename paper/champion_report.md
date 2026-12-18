@@ -1,0 +1,6 @@
+# CHAMPION-3 paper — 2026-12-18 (asli paisa nahi)
+- Kitaab Rs 1,000,000 (shuru Rs 10,00,000) | sirf Nifty Rs 1,000,000 | 2/3 Nifty+1/3 gold Rs 1,000,000
+- Hisse: Nifty 0, COMBO20 0 (nakad 0), gold 0
+- COMBO share: 
+- Agle din ka sauda: ANANDRATHI, MARICO, APOLLOHOSP, TORNTPHARM, AUROPHARMA, DIVISLAB, ICICIBANK, ZYDUSLIFE, FEDERALBNK, TITAN, NYKAA, KOTAKBANK, SBIN, BAJAJ-AUTO, JSWSTEEL, INDHOTEL, SUNPHARMA, GRASIM, BHARTIARTL, NTPC
+- Aaj: koi sauda nahi
