@@ -1,17 +1,17 @@
-# Auto test — saar (2026-12-18 10:41 UTC)
+# Auto test — saar (2026-12-18 20:14 UTC)
 
-test_queue me waiting: 3499 | AI ne chhaante (specs): 4277 | is run me naye: 164 (test 16)
+test_queue me waiting: 3582 | AI ne chhaante (specs): 4393 | is run me naye: 116 (test 5)
 
 | nateeja | ginti |
 |---|---|
-| TEST NAHI HO SAKTA | 1883 |
-| DATA: macro_cross | 786 |
-| FAIL | 653 |
-| DATA: intraday | 420 |
-| DATA: options | 326 |
-| KAM DATA | 88 |
-| DATA: fundamentals | 46 |
-| WEAK | 39 |
+| TEST NAHI HO SAKTA | 1961 |
+| DATA: macro_cross | 813 |
+| FAIL | 664 |
+| DATA: intraday | 429 |
+| DATA: options | 333 |
+| KAM DATA | 95 |
+| WEAK | 40 |
+| DATA: fundamentals | 22 |
 | PASS | 17 |
 | ERROR | 11 |
 | DATA: daily_price | 8 |
@@ -61,4 +61,4 @@ PASS = sirf umeedwar: Claude jaanch -> forward/paper. WEAK = kuch ishara, pakka 
 | AI-A2B579 | FUND avoid | `(rev_g > 10)` | 12 | 32 | 0.928 | 53.125 | 0.928 | 1.913 | 1.0 | WEAK |
 | FC-CD3C43 | NIFTY long | `(ret(252) < 0) & (dom == 1)` | 252 | 23 | 6.347 | 82.609 | 4.05 | 1.911 | 0.667 | WEAK |
 | AI-265529 | STOCKS short | `(rsi(5) > 65) & (high > prev(high, 1)) & (close < prev(close, 1))` | 10 | 598 | -0.729 | 42.642 | 0.32 | 1.901 | 0.5 | WEAK |
-| FC-F79650 | FUND long | `(np_g >= 10) & (np_g <= 12) & (pe > 0) & (pe < 25)` | 12 | 23 | 3.024 | 73.913 | 1.263 | 1.871 | 0.6 | WEAK |
+| AI-F7BB74 | FUND avoid | `(rev_g < 0) | (np_g < 0)` | 12 | 29 | 0.892 | 75.862 | 0.892 | 1.893 | 1.0 | WEAK |

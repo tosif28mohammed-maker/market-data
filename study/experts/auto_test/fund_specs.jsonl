@@ -910,3 +910,48 @@
 {"rule_id": "AI-9FACA1", "spec": null, "partial": "requires customer‑relationship tenure and repeat‑revenue‑share data which is not in the provided fundamentals", "model": "openai/gpt-oss-120b"}
 {"rule_id": "AI-3690B5", "spec": null, "partial": "requires gross‑profit‑per‑unit and customer‑retention metrics which are not in the provided fundamentals", "model": "openai/gpt-oss-120b"}
 {"rule_id": "AI-ED79CD", "spec": null, "partial": "requires quantitative measure of rural‑demand exposure and weather‑risk data which is not in the provided fundamentals", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-ACD4C3", "spec": null, "partial": "cannot test garmenting capacity expansion or advanced materials growth with available fundamentals", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-1F78A3", "spec": null, "partial": "percentage of revenue from target foreign market, duty‑saving retention and duty‑cut date are not in the data set", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-022B32", "spec": null, "partial": "rolling returns, information ratio and sortino ratio are not available in the fundamentals list", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-7716F2", "spec": null, "partial": "revenue concentration by product type and diversification into EV/hybrid/non‑automotive sectors are not captured in the variables", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-371D11", "spec": null, "partial": "percentage of output from fully machined components is not represented in the data", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-2386F2", "spec": null, "partial": "per‑ton realization data is missing; only EBITDA margins are available but no specific threshold is defined", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-EE5081", "spec": null, "partial": "green‑energy power‑cost reduction details are not part of the listed fundamentals", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-F15CD7", "spec": {"entry": "(pe < 9)", "side": "long", "hold_months": 12}, "partial": "cannot verify one‑year forward PE vs two‑year average and cannot assess tech‑led revenue share", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-E9BC97", "spec": {"entry": "(opm_chg > 3)", "side": "long", "hold_months": 12}, "partial": "jewelry‑segment revenue growth >40% cannot be measured with available data", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-912379", "spec": null, "partial": "quarterly revenue growth and sequential order‑book growth are not included in the fundamentals", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-06AD61", "spec": {"entry": "(rev_g <= -50)", "side": "avoid", "hold_months": 12}, "partial": "loss amount >300 crore not available; using rev_g <= -50 as core", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-9B078F", "spec": {"entry": "(rev_g > 25)", "side": "long", "hold_months": 12}, "partial": "EBITDA growth and order‑book composition not in data; only rev_g > 25 tested", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-3D961D", "spec": null, "partial": "contract wins (SECI/BESS) not represented in fundamentals data", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-DE3FE9", "spec": {"entry": "(rev_g > 20)", "side": "long", "hold_months": 12}, "partial": "EBITDA jump and capacity commissioning not available; only rev_g > 20 tested", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-A65A3E", "spec": {"entry": "(rev_g > 35) & (opm_chg > 1)", "side": "long", "hold_months": 12}, "partial": "capex approval not in dataset", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-C0994A", "spec": null, "partial": "analyst rating, target price, market‑share and penetration data not present", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-9D72D4", "spec": {"entry": "(rev_g > 40)", "side": "long", "hold_months": 12}, "partial": "analyst rating and target price not available; only rev_g > 40 tested", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-D2B931", "spec": null, "partial": "price‑to‑net‑asset‑value (PNAV) not provided in variables", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-A52628", "spec": null, "partial": "historical median P/E not known; valuation condition cannot be evaluated", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-174DFD", "spec": null, "partial": "credit‑growth projections and NPA provisioning data not in the list", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-5229D5", "spec": null, "partial": "region and capacity utilization not available in dataset", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-C7568F", "spec": null, "partial": "region and capacity utilization not available in dataset", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-18167D", "spec": null, "partial": "cost‑efficiency metrics (WHRS, TSR, split‑grinding) not available in dataset", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-B57940", "spec": {"entry": "(div_y>3)", "side": "long", "hold_months": 12}, "partial": "dividend amount (₹1000 cr) not available in dataset", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-BAE9FB", "spec": {"entry": "(pb>=1.5)&(pb<=1.7)&(roe>=14)&(roe<=15)", "side": "long", "hold_months": 12}, "partial": "forward P/B and large‑cap filter not applied", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-DD63EE", "spec": null, "partial": "market‑level Nifty CAGR and forward P/E not available in dataset", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-85126E", "spec": null, "partial": "commodity futures data not applicable to Indian stock fundamentals", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-987F66", "spec": null, "partial": "terminal growth‑rate parameter not available in dataset", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-E1289D", "spec": null, "partial": "ROC and WACC not available in dataset", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-CB41C6", "spec": null, "partial": "Requires reinvestment rate, terminal growth rate and terminal ROC which are not among the listed fundamentals.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-F3C85B", "spec": null, "partial": "Needs assessment of sustainable competitive advantage and explicit projection period length, data not available in the fundamentals list.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-574872", "spec": {"entry": "(mom3>0)", "side": "long", "hold_months": 12}, "partial": "Sector equal‑weight toggle cannot be evaluated; no specific momentum threshold provided, using positive 3‑month price return as a proxy.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-895AE0", "spec": null, "partial": "Requires identification of banks/financial institutions and analysis of asset‑liability duration mismatch, which are not captured by the available variables.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-1B0E46", "spec": null, "partial": "Needs projected 10‑year revenue and industry TAM figures, both absent from the provided dataset.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-C9B8FA", "spec": null, "partial": "Involves projected revenue growth and reinvestment rates (CAPEX/working‑capital) not present in the fundamentals list.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-E0C9CA", "spec": null, "partial": "Requires aggregate 10‑year revenue forecasts for competing firms and TAM data, which are unavailable.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-76F9E3", "spec": null, "partial": "Needs sector classification (private‑sector banks/NBFCs), NPA levels and credit‑growth metrics relative to peers; these are not in the variable set.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-43B9F8", "spec": null, "partial": "Requires sector (pharma/healthcare) and qualitative factors like generic pricing pressure and cash‑flow consistency, not captured by the listed fundamentals.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-17BD81", "spec": null, "partial": "Needs data on capacity expansion, interest/depreciation expense trends and export tailwinds for EMS firms, none of which are included.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-65312E", "spec": null, "partial": "not testable with available variables", "model": "openai/gpt-oss-20b"}
+{"rule_id": "AI-308538", "spec": null, "partial": "not testable with available variables", "model": "openai/gpt-oss-20b"}
+{"rule_id": "AI-B20FAB", "spec": null, "partial": "not testable with available variables", "model": "openai/gpt-oss-20b"}
+{"rule_id": "AI-F7BB74", "spec": {"entry": "(rev_g < 0) | (np_g < 0)", "side": "avoid", "hold_months": 12}, "partial": "cannot test terminal value usage", "model": "openai/gpt-oss-20b"}
+{"rule_id": "AI-340320", "spec": null, "partial": "not testable with available variables", "model": "openai/gpt-oss-20b"}
+{"rule_id": "AI-DB7EB7", "spec": null, "partial": "not testable with available variables", "model": "openai/gpt-oss-20b"}
