@@ -26,6 +26,9 @@ if nb is not None: TV=TV.drop(columns='NIFTYBEES',errors='ignore')
 if len(C.columns)<600: print('bhaav adhoore',C.shape);sys.exit(1)
 D=C.index;px=C.ffill(limit=5);st=json.load(open(P+'state.json')) if os.path.exists(P+'state.json') else dict(cash=CAP,pos={},last_signal=None,start=None)
 me=[i for i in range(len(D)-1) if D[i].month!=D[i+1].month];i=me[-1];sig=str(D[i].date());tr=[]
+for s,p in st['pos'].items():   # bonus/split/dividend: aaj ki adj series me kharid-din ka bhaav -> qty dobara
+    d=pd.Timestamp(p['date'])
+    if s in px and d in px.index and px.at[d,s]==px.at[d,s]: p['buy']=float(px.at[d,s]);p['qty']=p['amt']/p['buy']
 # shuru: sirf 2026-12-31 ke signal se (peeche ka sauda nahi)
 if sig>='2026-12-31' and st['last_signal']!=sig and len(D)-1-i<=6:   # der se chala to bhi i+1 ke close ka bhaav
     ok=C.iloc[i].notna()&(C.iloc[i-250:i+1].notna().sum()>=235);k=TV.iloc[i-124:i+1].median()[ok].rank(ascending=False);c=k.index[(k>100)&(k<=500)]
@@ -37,12 +40,12 @@ if sig>='2026-12-31' and st['last_signal']!=sig and len(D)-1-i<=6:   # der se ch
     for s in new:
         x=e.get(s);amt=min(tot/N,st['cash'])
         if x!=x or amt<tot/N*.5: continue
-        st['cash']-=amt;st['pos'][s]=dict(qty=float(amt*(1-COST)/x),buy=float(x),last=float(x),date=str(D[i+1].date()));tr.append(dict(date=str(D[i+1].date()),symbol=s,side='KHARIDA',price=round(float(x),2),ret_pct=None))
+        st['cash']-=amt;st['pos'][s]=dict(amt=float(amt*(1-COST)),qty=float(amt*(1-COST)/x),buy=float(x),last=float(x),date=str(D[i+1].date()));tr.append(dict(date=str(D[i+1].date()),symbol=s,side='KHARIDA',price=round(float(x),2),ret_pct=None))
     st['last_signal']=sig
     if st['start'] is None: st['start']=str(D[i+1].date())
 for s,p in st['pos'].items():
     x=px.iloc[-1].get(s)
-    if x is not None and x==x: p['last']=float(x)   # Yahoo adj: bonus/split ke baad bhaav badalta -> mahine ke report me jaanchna
+    if x is not None and x==x: p['last']=float(x)
 eq=st['cash']+sum(p['qty']*p['last'] for p in st['pos'].values());b=float(nb.dropna().iloc[-1]/nb.dropna().loc[st['start']:].iloc[0]*CAP) if nb is not None and st['start'] and len(nb.dropna().loc[st['start']:]) else CAP
 json.dump(st,open(P+'state.json','w'),indent=1);h=pd.read_csv(P+'history.csv') if os.path.exists(P+'history.csv') else pd.DataFrame(columns=['date','combo_mid','niftybees']);h=h[h.date!=str(D[-1].date())];h.loc[len(h)+1000]=[str(D[-1].date()),round(eq),round(b)];h.to_csv(P+'history.csv',index=False)
 if tr: q=P+'trades.csv';pd.DataFrame(tr).to_csv(q,mode='a',header=not os.path.exists(q),index=False)
