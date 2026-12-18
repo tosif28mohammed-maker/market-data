@@ -12,11 +12,20 @@ def run(c,show=True):
 have=run('git ls-remote --heads origin survfree')[1].strip()
 if 'survfree' not in have or os.environ.get('FORCE')=='1':
     B=TMP+'/br';shutil.rmtree(B,ignore_errors=True);os.makedirs(B+'/adj');os.makedirs(B+'/raw')
-    d=TMP+'/tt';run(f'kaggle datasets download -d timontunes/nse-india-adjusted-equity-panel -p {d} --unzip | tail -2')
+    d=TMP+'/tt';os.makedirs(d,exist_ok=True)   # poori zip 404 deti hai (18 Dec) -> file-file
+    N=['price_events','corporate_actions','results_sue','results_financials','fo_participant_oi','bulk_block_deals','fpi_daily_nsdl','insider_trades']
+    for f in [f'prices_{y}.parquet' for y in range(2016,2027)]+[n+'.csv' for n in N]:
+        for a in range(3):
+            run(f'kaggle datasets download -d timontunes/nse-india-adjusted-equity-panel -f {f} -p {d} 2>&1 | tail -1')
+            z=f'{d}/{f}.zip'
+            if os.path.exists(z): run(f'cd {d} && unzip -oq {f}.zip && rm {f}.zip')
+            if os.path.exists(f'{d}/{f}'): break
     for f in glob.glob(d+'/prices_*.parquet'): shutil.copy(f,B+'/adj/')
-    for n in ['price_events','corporate_actions','results_sue','results_financials','fo_participant_oi','bulk_block_deals','fpi_daily_nsdl','insider_trades']:
+    for n in N:
+        if not os.path.exists(f'{d}/{n}.csv'): continue
         with open(f'{d}/{n}.csv','rb') as a,gzip.open(f'{B}/adj/{n}.csv.gz','wb',6) as b: shutil.copyfileobj(a,b)
-    info=[]
+    info=['adj files '+str(len(glob.glob(B+'/adj/*')))]
+    if len(glob.glob(B+'/adj/prices_*'))<11: print('ADJ PANEL ADHOORA')
     for f in sorted(glob.glob(d+'/*')):
         if f.endswith('.parquet'):
             x=pd.read_parquet(f);info.append(f"{os.path.basename(f)} {x.shape} {list(x.columns)}") if '2016' in f or '2026' in f else None
