@@ -1,0 +1,26 @@
+# Don't Invest in 2027 Before Watching This | Sanjay Kathuria Podcast
+स्रोत: transcript: Sanjay Kathuria  · https://www.youtube.com/watch?v=yN2TouYMqJw · Gemini ने पढ़ा 2026-12-19 15:43 UTC
+
+## Point-by-point
+- Large-cap and flexi-cap funds are projected to outperform in 2027 as global AI infrastructure spending slows down and liquidity rotates back to emerging markets like India.
+- Crude oil price movements heavily impact India: every $10 per barrel decline in crude reduces the current account deficit by 0.3-0.4%, lowers inflation by 0.5%, and increases corporate earnings by 2%.
+- MSCI India weight dropped below 10% in October 2026 due to underperformance, but has started recovering toward 12%, with City Bank estimating every 1% increase in MSCI weight brings $12 million in FII inflows.
+- Mid-cap and small-cap stocks currently trade close to their 10-year median P/E ratios, lacking valuation expansion upside compared to large caps, but remain supported by robust domestic monthly SIP inflows.
+- Avoid leverage (MTF) and direct stock picking in small-caps if lacking proper research; maintain a diversified core portfolio of 10-15 stocks instead of concentrated bets.
+- Sectoral investing requires timing the market twice (entry and exit) due to cyclicality; avoid trend-chasing via thematic NFOs and instead use a contrarian value approach by accumulating sectors that have underperformed for the past 3-4 years.
+- Factor/Smart-Beta investing (momentum, value, quality, low volatility) should be restricted to a 10-15% tactical allocation after establishing a solid core portfolio, rather than over-diversifying across multiple factor funds.
+- Portfolio rationalization rule: If holding 20-30 overlapping/underperforming funds, exit them immediately; the resulting short-term capital gains tax impact (typically 2-3% of total portfolio value) is easily recovered within a year by avoiding ongoing underperformance lag.
+- Mutual Fund Selection Criteria 1: Check if the current fund manager has a minimum tenure of 5 years managing that specific scheme; otherwise, historical data is irrelevant.
+- Mutual Fund Selection Criteria 2: Verify if the fund has consistently beaten its benchmark across 3, 5, 7, and 10-year horizons (ignore 1-year data).
+- Mutual Fund Selection Criteria 3: Check the Information Ratio on factsheets or platforms to evaluate if the fund manager beats the benchmark consistently with lower risk (prefer IR > 0.5).
+- Fund of Funds (FoF) investing in multiple small-cap schemes is a decent alternative for retail investors wanting diversification, provided overlap and concentration risk are managed.
+- Ideal core mutual fund portfolio construction for a 10-year+ horizon (e.g., Rs 25,000 monthly SIP): 1 Flexi Cap Fund (large cap exposure), 1 Mid Cap Fund, 1 Small Cap Fund, 1 Gold allocation, and 1 Nasdaq-tracking fund for global diversification and currency depreciation hedge.
+- Long-term equity return expectations should be anchored to nominal GDP growth (GDP growth + inflation), which translates to a fair baseline expectation of 11-12% for large caps and up to 14% for blended portfolios.
+- Sectoral outlook for the upcoming period: Banking/Financials are expected to perform well as potential early beneficiaries of returning FII flows and attractive relative valuations; IT services is expected to benefit from upcoming demand for applied AI enterprise integration; and Manufacturing/Sub-domains (textiles, precision engineering, green energy, battery storage) offer strong 3-5 year structural opportunities backed by Free Trade Agreements (FTAs).
+
+## Niyam
+- [new/yes] Sector rotational entry: Invest in sectors/industries that have underperformed for the last 3-4 years as a contrarian value play rather than chasing current momentum sectors via new thematic NFOs. | entry: Accumulate beaten-down/neglected sectors with cheap valuations | exit: Exit when sector reaches cyclical peak after 3-4 years of outperformance | stop: number nahi diya
+- [new/yes] Mutual Fund Manager Tenure Filter: Reject any mutual fund scheme where the current fund manager has served for less than 5 years. | entry: Check fund factsheet to confirm fund manager tenure >= 5 years before investing | exit: number nahi diya | stop: number nahi diya
+- [new/yes] Mutual Fund Benchmark Performance Filter: Retain or invest only in mutual funds that consistently beat their benchmark across 3, 5, 7, and 10-year timeframes (ignore 1-year performance). | entry: Select funds outperforming benchmark across multi-year horizons | exit: Exit funds underperforming benchmark across 3+ year horizons | stop: number nahi diya
+- [new/yes] Mutual Fund Information Ratio Filter: Prioritize mutual funds with an Information Ratio greater than 0.5 to ensure benchmark outperformance is achieved with controlled risk. | entry: Select funds with Information Ratio > 0.5 | exit: number nahi diya | stop: number nahi diya
+- [new/yes] Portfolio Rationalization: Clean up bloated portfolios of 20-30 overlapping/underperforming funds down to 4-5 core funds immediately, accepting a one-time 2-3% tax hit which is recovered within a year. | entry: Sell redundant/underperforming funds and consolidate into 4-5 core funds | exit: number nahi diya | stop: number nahi diya

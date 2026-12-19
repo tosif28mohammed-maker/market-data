@@ -1,0 +1,15 @@
+# The Boring Trading Strategy that Actually Works
+स्रोत: transcript: Trading Titans by InCred Money · https://www.youtube.com/watch?v=TXG4FAHKZrk · Gemini ने पढ़ा 2026-12-19 15:43 UTC
+
+## Point-by-point
+- Scalping strategy using Bollinger Bands (without middle moving average) and Volume Weighted Average Price (VWAP) on low timeframes (1-minute for Nifty indices, 3-minute for MCX Gold Mini/Petal commodities).
+- Rule for trend separation: Do not take trades when the upper and lower Bollinger Bands are intermingling (squeezing/consolidating); wait for the bands to expand away from each other.
+- Directional bias: Only take buy/long trades below VWAP (at the lower Bollinger Band extreme) and only take sell/short trades above VWAP (at the upper Bollinger Band extreme).
+- Signal candles: Look for reversal candlestick patterns (Hammer, Morning Star, Bullish Engulfing for longs; Inverted Hammer, Evening Star, Bearish Engulfing for shorts) forming outside or near the extreme Bollinger Band.
+- Entry and Stop Loss buffers: Apply a buffer of 0.01% (aggressive) to 0.03% (conservative) beyond the signal candle's high/low for entry and opposite extreme for stop-loss.
+- Target and Position Management: Set initial profit target at 1:1 risk-reward ratio, book 50% profit, and move stop-loss to cost (breakeven) for the remaining 50% position while targeting 1:2 or trailing via swing highs/lows.
+
+## Niyam
+- [new/yes] Nifty par 1-minute chart par Bollinger Band (no middle line) aur VWAP ka use karke reversal scalping: VWAP ke niche Bollinger Band ke lower extreme par bullish reversal pattern (Hammer/Morning Star/Engulfing) banne par buy karein jab bands expand hone lagein. | entry: Signal candle ke high ke upar 0.01% se 0.03% buffer lagakar buy karein. | exit: 1:1 risk-reward par 50% quantity book karein, baaki ke liye 1:2 target ya swing trailing use kareين. | stop: Signal candle ke low ke niche 0.01% se 0.03% buffer lagakar stop-loss rakhein.
+- [new/yes] Nifty par 1-minute chart par Bollinger Band aur VWAP ka use karke short scalping: VWAP ke upar Bollinger Band ke upper extreme par bearish reversal pattern (Inverted Hammer/Evening Star/Engulfing) banne par sell karein jab bands expand hone lagein. | entry: Signal candle ke low ke niche 0.01% se 0.03% buffer lagakar sell/short karein. | exit: 1:1 risk-reward par 50% quantity book karein, baaki ke liye 1:2 target ya swing trailing use karein. | stop: Signal candle ke high ke upar 0.01% se 0.03% buffer lagakar stop-loss rakhein.
+- [new/yes] MCX Gold Mini / Gold Petal commodities par 3-minute chart par Bollinger Band (no middle line) aur VWAP ka use karke reversal scalping karein (kyunki 15-ghante ki trading hours aur volatility ke chalye timeframe 3 min kiya jata hai). | entry: VWAP ke niche lower Bollinger Band par bullish reversal ya VWAP ke upar upper Bollinger Band par bearish reversal par entry lein. | exit: 1:1 par half quantity book karke baki position 1:2 ya swing trailing par exit karein. | stop: Signal candle ke extreme low/high par 0.01% se 0.03% buffer ke sath stop-loss rakhein.

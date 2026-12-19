@@ -1,0 +1,14 @@
+# Bullish Option Strategy and Adjustment when Market Moves Down
+स्रोत: transcript: Tosif laptop · https://www.youtube.com/watch?v=oDsf-e_UmQ8 · Gemini ने पढ़ा 2026-12-19 15:43 UTC
+
+## Point-by-point
+- Initial bullish options spread creation: Buy a lower strike Call and sell a higher strike Call, combined with another Call spread (e.g., selling 26,450-26,600 and 26,800-26,850 strikes) to create a defined-risk bullish structure with an initial 1:1.7 profit potential.
+- Risk reduction adjustment when market moves in favor temporarily: As the market moves up and the trade enters a profit zone, book the initial leg and shift the long call strike higher (e.g., from 26,450 to 26,500) to significantly lower the maximum initial loss (e.g., down to 1,631).
+- Defensive adjustment on adverse market movement: When the market drastically reverses and trends downward against the bullish bias, square off the lower profit-making long call legs and shift the purchase strike further up or down to minimize overall position max loss to a negligible amount (e.g., 624 rupees).
+- Capital and margin management during adjustments: When squaring off option legs increases margin requirements, purchase a far OTM weekly expiry option at a nominal cost (e.g., 2 to 3 rupees) to keep margin requirements in check without severely distorting the payoff structure.
+
+## Niyam
+- [new/yes] Create a bullish option spread using specific call strikes (buy lower call, sell higher call, sell another higher call, buy a further OTM call) to cap initial risk while maintaining upside participation | entry: Buy 26450 Call, Sell 26600 Call, Sell 26800 Call, Buy 26850 Call | exit: Square off or adjust legs dynamically based on market movement | stop: Max defined risk limited initially by spread structure (~3,197 rupees)
+- [new/yes] Shift long call strike upward after initial favorable move to lock in lower maximum loss | entry: Book profit on 26450 long call and buy 26500 call when market moves in favor | exit: Exit position at expiry or upon trend reversal | stop: Reduced maximum loss limit (~1,631 rupees)
+- [new/yes] Execute defensive adjustment during severe adverse market drop by squaring off intermediate legs and shifting long strikes to reduce max loss below ~650 rupees | entry: Square off 26500 long call and adjust lower purchase call to 26000 when market drops significantly | exit: Square off remaining legs when trade reaches small profit or expiry | stop: Defined maximum loss of ~624 rupees
+- [new/yes] Buy cheap far OTM weekly expiry options (costing 2-3 rupees) when option adjustments increase margin requirements, thereby controlling margin without breaking the payoff graph | entry: Buy far OTM weekly expiry call/put costing 2-3 rupees | exit: Hold until expiry along with main spread | stop: Cost of the OTM option
