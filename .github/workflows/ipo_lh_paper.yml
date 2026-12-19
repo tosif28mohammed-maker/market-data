@@ -1,0 +1,25 @@
+name: ipo_lh_paper
+# r335 IPO-LH paper book: har kaarobaari din bazaar band hone ke baad
+on:
+  schedule:
+    - cron: '23 13 * * 1-5'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: ipo_lh_paper, cancel-in-progress: false }
+jobs:
+  paper:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: pip install -q pandas numpy yfinance
+      - run: python scripts/ipo_lh_paper.py
+      - run: |
+          git config user.name "market-data-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add paper/ipo_lh_*
+          git commit -m "paper ipo_lh $(date -u +%Y-%m-%d)" || echo "no change"
+          for i in 1 2 3 4 5; do git pull --rebase --autostash && git push && break; sleep $((RANDOM % 20 + 5)); done

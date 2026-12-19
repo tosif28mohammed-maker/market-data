@@ -579,7 +579,7 @@ Updated: 2026-12-16 raat (r278+)
 - [ ] surv_panel seema: 2003-15 hissa zinda share me bhi asli adj se ausat ~2.6%/saal neeche (dividend ~1.3% + chhote bonus chhoote; median 2.0) → nateeje thode kam dikhte hain. Chhote bonus (1:5..1:3) pakadna.
 - [ ] Panel 13 Oct 2026 par khatam → har 2-3 mahine FORCE=1 se kaggle_surv dobara.
 - [ ] HISSA 1 (agla run): dead_sector robot (data/fund/dead_sector_ai.csv) ke sector label se r318 B52+SECTOR dobara — abhi 52w signal ke 60% share ka sector nahi pata; shuffle-sector placebo ke saath.
-- [ ] HISSA 2: purane survivor-panel 'kaam ka/analysis' niyam survfree par ek saath (r089 MOM top-500, r123 ATH re-break, r137 ath_base, r070 hi-yield bear, r305 IPO guardrail, r312 insider guardrail [insider_trades 329k rows], i371) → robot script.
+- [~] (r335/r336, 19 Dec: r123/r137, r305, r312 ho gaye; BAAKI r089, r070, i371 ke alawa purane) HISSA 2: purane survivor-panel 'kaam ka/analysis' niyam survfree par ek saath (r089 MOM top-500, r123 ATH re-break, r137 ath_base, r070 hi-yield bear, r305 IPO guardrail, r312 insider guardrail [insider_trades 329k rows], i371) → robot script.
 - [ ] HISSA 3: auto_tester/group_retest ko survfree panel par chalana (u1000 ki jagah).
 - [ ] HISSA 4: 892 fundamentals-blocked niyam: results_financials (2015-26 timahi PAT/sales/EPS, ghoshna tareekh sahit) se RoE/EPS-growth/PE wale jaanchna.
 - [ ] PEAD-NEG (kharab nateeja → 60 din kharid nahi) ko sirf result-filing PIT + sector-mukable dobara; pass ho to d06 guardrail prastaav.
@@ -596,4 +596,14 @@ Updated: 2026-12-16 raat (r278+)
 - [ ] i391 tyre waapsi, i392 FDI-seema ghatnayen; natural rubber bhaav data
 - [ ] GAPFADE: live 35 din = 0.00%/sauda; 100 live din par rakho/band karo faisla (+0.2% chahiye), stop C roop (barabar risk) saath me
 - [x] indicator_lab MA 1W crash (min_periods 60 > window 52) theek — agle Jumme ke run me jaanchna ki lab_MA_1W.csv bana
-- [ ] u1000 bhaav 26 Nov par ruke hain (NATIONALUM/VEDL/HINDZINC/HINDCOPPER) → universe500 robot dekhna
+- [x] (19 Dec 21:11: ab 18 Dec tak taaza) u1000 bhaav 26 Nov par ruke hain (NATIONALUM/VEDL/HINDZINC/HINDCOPPER) → universe500 robot dekhna
+
+## 19 Dec 21:11 source run (r334-r336)
+- [x] study/champion/ev_lib.py = ghatna-jaanch ka saanjha auzaar (survfree panel, size-tercile benchmark, portfolio me khaali paisa Nifty) — aage ke sab event test isi se.
+- [x] r334 demerger child/parent → kharid बेकार; child pehle 20 din / parent 120 din kamzor = analysis. [ ] forward: naye demerger (HEGAM, KMSUGAR, VERANDA, BHAGYANGR Sep-Oct 2026) 120 din
+- [x] r335 IPO: 3-12 mah base breakout बेकार; listing-close breakout analysis → paper IPO-LH (ipo_lh_paper.yml, som-shukra 4:23 PM Kuwait). [ ] 22-24 Dec ko jaanchna: chala? signal/kharid sahi? 30 band saude ya 12 mah par faisla.
+- [ ] SAAF BAAT (IPO-LH holdout): robot ke code ki jaanch karte hue galti se Feb-Oct 2026 ka nateeja dikh gaya (kitaab +62% vs Nifty -9%, code-jaanch roop). Isliye 2026 ka hissa ab holdout nahi gina jayega; Jul24-Jan26 abhi band. Sabut sirf aage ke paper se.
+- [x] r336: 5-saal base ATH = taaza ATH jaisa; insider bikri asar chhota (holdout usi disha, t -1.0), COMBO-MID me fayda nahi → kitaab me nahi joda; loss-maker hatana chhota.
+- [ ] HISSA 1 abhi bhi ruka: dead_sector 543/2,082 label (~300/din) → ~22-23 Dec tak 1,200.
+- [ ] HISSA 2 baaki: r089 MOM top-500, r070 hi-yield bear (survfree DIV_AMOUNT se). HISSA 3: auto_tester/group_retest ko surv_panel par. HISSA 4: results_financials se EPS-growth/PE niyam.
+- [ ] indicator_lab 18 Dec raat fail tha (MA 1W, fix 19 Dec) → 19 Dec ko dobara chalaya; lab_MA_1W.csv bana ya nahi dekhna.

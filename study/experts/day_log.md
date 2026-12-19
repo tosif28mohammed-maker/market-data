@@ -648,3 +648,13 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - (7) Robot ठीक; PIB और Alpha Architect feed एक बार fail. काम का: कुछ नहीं (असली पैसे लायक़ कुछ साबित नहीं).
 
 - **19 Dec 20:41 research run:** r329 quality/value champion me: UNCLEAR (bade 200 me bigda; mid/small return badha par DD -29→-50), GROW mid/small t 3.6 analysis; r330 vol-target FAIL (fayda sirf 2008); r331 S&P relief-rally BankNifty short n16 +0.83 UNCLEAR; r332 Brent→tyre margin 1-2 timahi baad t -3.9, copper→cable ~0 (jaankari); r333 GAPFADE live 0.00%/sauda, stop nahi badla. d07 #37. indicator_lab MA-1W theek (min_periods). Do website page nahi khule (Navia, GitHub commodity issue).
+
+
+### 19 Dec 21:11 source run (सब जाँच बंद/delisted शेयर समेत साफ़ data पर)
+(1) r335 नया IPO जो 120 दिन में पहली बार listing-दिन के close के ऊपर बंद हो: 2016-Jun24 में 10 शेयर की किताब 35.8%/साल, गिरावट −41% बनाम NIFTYBEES 15.8%/−38%; उसी उम्र के कोई भी IPO 24.9%. पर आम (median) सौदा 120 दिन में साथियों से −1.8, 30 शेयर रखने पर बढ़त कमज़ोर → analysis. नया paper book IPO-LH, 21 Dec से.
+(2) साफ़ बात: उस paper robot का code जाँचते समय ग़लती से Feb-Oct 2026 का नतीजा दिख गया; इसलिए 2026 अब "छुपा हुआ" data नहीं गिना जाएगा, सबूत आगे के paper से ही.
+(3) बेकार: demerger वाली नई कंपनी 6-12 महीने बाद ख़रीदना (r334, कमाई सिर्फ़ Adani Green जैसे 2-3 शेयर से; median −26%); IPO का 3-12 महीने base breakout.
+(4) पुराने नियम दोबारा (r336): 5+ साल पुराने high का breakout सामान्य नए high जैसा ही; IPO 30% गिरे तो न ख़रीदो — असर सिर्फ़ 2021-24 में, अब analysis.
+(5) Director/KMP की ≥1 करोड़ बिक्री के बाद 60 दिन −2.1% (t −3.4), बाद के data में भी उसी दिशा पर कमज़ोर; momentum किताब में लगाने से फ़ायदा शून्य → सिर्फ़ जानकारी.
+(6) 110 नए AI-नियम और ~90 ख़बर-शीर्षक देखे, 11 claim दर्ज; 19 stock/level tip हटाए. नए source 0.
+(7) Robot: collector, AI पढ़ाई, dead_sector चालू; Kaggle data अब ग़लती से fail नहीं गिनेगा; indicator_lab दोबारा चलाया. असली पैसे लायक़ नया: कुछ नहीं.
