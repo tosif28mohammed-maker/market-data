@@ -92,7 +92,7 @@ def specs():
             for n in ll:
                 m=fn(C,n); dist=C/m-1
                 yield ('MA_'+t,f'{n}',n,'TREND',cross_up(C,m))
-                thr=dist.rolling(250 if TF=='1D' else 52,min_periods=60).quantile(0.1)
+                thr=dist.rolling(250 if TF=='1D' else 52,min_periods=60 if TF=='1D' else 40).quantile(0.1)
                 yield ('MA_'+t,f'{n}',n,'REVERT',(dist<thr)&(dist.shift()>=thr.shift()))
     if FAM in('OSC','ALL'):
         for n in [2,3,5,7,9,14,21,28]:

@@ -646,3 +646,5 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - (5) analysis: top-3 sector momentum; ख़राब नतीजे के बाद 60 दिन −2.8% (median −5.0, t −2.1); असली option भाव पर weekly condor ≈ 0, volatility filter सिर्फ़ BankNifty में थोड़ा.
 - (6) 150 नए AI-नियम + 130 ख़बर-शीर्षक देखे, ज़्यादातर stock-tip/पहले जाँचे. नए source 5 (सब data).
 - (7) Robot ठीक; PIB और Alpha Architect feed एक बार fail. काम का: कुछ नहीं (असली पैसे लायक़ कुछ साबित नहीं).
+
+- **19 Dec 20:41 research run:** r329 quality/value champion me: UNCLEAR (bade 200 me bigda; mid/small return badha par DD -29→-50), GROW mid/small t 3.6 analysis; r330 vol-target FAIL (fayda sirf 2008); r331 S&P relief-rally BankNifty short n16 +0.83 UNCLEAR; r332 Brent→tyre margin 1-2 timahi baad t -3.9, copper→cable ~0 (jaankari); r333 GAPFADE live 0.00%/sauda, stop nahi badla. d07 #37. indicator_lab MA-1W theek (min_periods). Do website page nahi khule (Navia, GitHub commodity issue).

@@ -534,7 +534,7 @@ Updated: 2026-12-16 raat (r278+)
 ## CHAMPION SYSTEM (17 Dec 2026, Tosif: data scientist ki tarah, portfolio-star) — priority 1
 - [x] v1 robot: study/champion/champion_v1.py + .github/workflows/champion.yml (Shanivaar). Pehla nateeja: walk-forward 2008-26 CAGR 16.0% / DD −25% vs Sensex 9.2% / −49%; LOCKED holdout 2024H2-aaj −6.5% vs Sensex +4.1% (FAIL abhi). EW universe 25.8% vs Sensex 15% = survivorship ~10%/saal ki hawa.
 - [x] v2 (18 Dec, r320: F&O 476 share delisted sahit + NSE factor index; UNCLEAR, holdout ulta): survivorship-free data — NSE index constituent history (Nifty 500/Smallcap, purane members incl. delisted) ya NSE index TRI series (Nifty200 Momentum30, Alpha LowVol30, LowVol50 — ETF mil jaate hain) se wahi test.
-- [ ] v2: quality factor (data/fund/raw.csv.gz RoE/debt) + valuation; rebalance cost/tax (STCG 20%, LTCG 12.5%) jodo.
+- [~] v2: quality + valuation + kharch/tax → r329 (19 Dec): UNCLEAR, champion nahi badla. Asli RoE/debt ka lamba itihaas abhi bhi nahi.
 - [~] v3 (pehla model r322 FAIL; agla volatility model i378 + 1-min data) (F&O/intraday, Tosif: 5% jeetne walon me jaana hai): single-rule ki jagah features (gap, VIX, US raat, FII, OI, breadth, time) ka walk-forward model (logistic/GBM), cost+slippage ke baad expectancy; ek locked holdout.
 
 ## 17 Dec 21:11 run
@@ -588,3 +588,12 @@ Updated: 2026-12-16 raat (r278+)
 - [ ] IPO dataset (rohandeogaonkar, CC BY) se r164 IPO-01 issue-price wala test dobara.
 - [ ] PIB + Alpha Architect feed 18 Dec 17:54 fail (usi din 05:50/13:46 theek the) → lagataar 3 baar fail ho to URL badlo.
 - [~] dead_sector robot: 18 Dec 225/2,082 label (61 UNKNOWN), free quota khatam; ab roz 5:37 AM Kuwait 20-20 ke batch. ~1,200+ label hone par HISSA 1 chalao; AI label = andaza, 20 namoone haath se jaanchna.
+
+## 19 Dec raat (r329-r333)
+- [ ] results_financials me 2018-20 ki gayab timahi (coverage 54-69%) bharna (NSE/BSE filing ya Kaggle) → phir i390 COMBO+GROW rank 101-500, EK hi pehle se likha roop; PASS ho to hi holdout
+- [x] r330 volatility-target → champion me NAHI (fayda sirf 2008)
+- [ ] 21 Dec: CHAMPION-3 ne 20 share + Nifty + gold khareede? r318 paper ne hafte ki kharid ki? forward decouple 20va din bharna
+- [ ] i391 tyre waapsi, i392 FDI-seema ghatnayen; natural rubber bhaav data
+- [ ] GAPFADE: live 35 din = 0.00%/sauda; 100 live din par rakho/band karo faisla (+0.2% chahiye), stop C roop (barabar risk) saath me
+- [x] indicator_lab MA 1W crash (min_periods 60 > window 52) theek — agle Jumme ke run me jaanchna ki lab_MA_1W.csv bana
+- [ ] u1000 bhaav 26 Nov par ruke hain (NATIONALUM/VEDL/HINDZINC/HINDCOPPER) → universe500 robot dekhna

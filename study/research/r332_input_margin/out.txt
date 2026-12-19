@@ -1,0 +1,45 @@
+
+copper->cable/wire [POLYCAB, KEI, FINCABLES, RRKABEL, HAVELLS, APARINDS, UNIVCABLES, PRECWIRE, RAMRAT]
+  margin(ank) ~ dC usi timahi: corr -0.06 t-0.5 n39 (+10% par -0.04)
+  margin ~ dC 1 timahi pehle: corr -0.04 t-0.4 n39 (+10% par -0.03)
+  margin ~ dC 2 timahi pehle: corr +0.05 t+0.3 n39 (+10% par +0.03)
+  share usi timahi(60d) ~ dq: corr -0.03 t-0.2 n46 (+10% par -0.25)
+  share AGLE 60d ~ dq: dev corr -0.13 t-1.3 n37 (+10% par -1.18)
+  share AGLE 60d ~ dC yoy: dev corr -0.05 t-0.4 n37 (+10% par -0.19)
+  dC abhi (yoy, 2026Q4 ab tak): 24%; q/q -8%
+
+Brent->paint [ASIANPAINT, BERGEPAINT, KANSAINER, INDIGOPNTS, SHALPAINTS]
+  margin(ank) ~ dC usi timahi: corr -0.16 t-0.8 n39 (+10% par -0.20)
+  margin ~ dC 1 timahi pehle: corr -0.18 t-1.2 n39 (+10% par -0.22)
+  margin ~ dC 2 timahi pehle: corr -0.02 t-0.2 n39 (+10% par -0.03)
+  share usi timahi(60d) ~ dq: corr -0.19 t-1.8 n46 (+10% par -1.30)
+  share AGLE 60d ~ dq: dev corr +0.18 t+1.4 n37 (+10% par +1.17)
+  share AGLE 60d ~ dC yoy: dev corr -0.08 t-0.8 n37 (+10% par -0.23)
+  dC abhi (yoy, 2026Q4 ab tak): 66%; q/q 6%
+
+Brent->tyre [MRF, APOLLOTYRE, CEATLTD, JKTYRE, BALKRISIND, TVSSRICHAK]
+  margin(ank) ~ dC usi timahi: corr -0.05 t-0.3 n40 (+10% par -0.06)
+  margin ~ dC 1 timahi pehle: corr -0.41 t-3.9 n40 (+10% par -0.46)
+  margin ~ dC 2 timahi pehle: corr -0.49 t-3.6 n40 (+10% par -0.53)
+  share usi timahi(60d) ~ dq: corr -0.35 t-3.3 n46 (+10% par -2.24)
+  share AGLE 60d ~ dq: dev corr +0.44 t+2.0 n37 (+10% par +2.82)
+  share AGLE 60d ~ dC yoy: dev corr +0.01 t+0.0 n37 (+10% par +0.02)
+  dC abhi (yoy, 2026Q4 ab tak): 66%; q/q 6%
+
+aluminium->utpaadak [NATIONALUM, HINDALCO, VEDL]
+  margin(ank) ~ dC usi timahi: corr +0.51 t+4.9 n36 (+10% par +1.83)
+  margin ~ dC 1 timahi pehle: corr +0.24 t+2.0 n36 (+10% par +0.88)
+  margin ~ dC 2 timahi pehle: corr -0.15 t-1.3 n36 (+10% par -0.55)
+  share usi timahi(60d) ~ dq: corr +0.49 t+3.7 n46 (+10% par +7.93)
+  share AGLE 60d ~ dq: dev corr +0.01 t+0.1 n37 (+10% par +0.25)
+  share AGLE 60d ~ dC yoy: dev corr -0.05 t-0.3 n36 (+10% par -0.33)
+  dC abhi (yoy, 2026Q4 ab tak): 17%; q/q -12%
+
+copper->utpaadak [HINDCOPPER]
+  margin(ank) ~ dC usi timahi: corr +0.55 t+4.9 n37 (+10% par +4.01)
+  margin ~ dC 1 timahi pehle: corr +0.44 t+3.7 n37 (+10% par +3.16)
+  margin ~ dC 2 timahi pehle: corr +0.27 t+3.2 n37 (+10% par +1.87)
+  share usi timahi(60d) ~ dq: corr +0.23 t+1.7 n46 (+10% par +5.73)
+  share AGLE 60d ~ dq: dev corr +0.06 t+0.4 n37 (+10% par +1.57)
+  share AGLE 60d ~ dC yoy: dev corr +0.03 t+0.3 n37 (+10% par +0.36)
+  dC abhi (yoy, 2026Q4 ab tak): 24%; q/q -8%
