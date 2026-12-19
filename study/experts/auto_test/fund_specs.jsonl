@@ -977,3 +977,19 @@
 {"rule_id": "AI-126777", "spec": null, "partial": "Dividend payout ratio relative to profit or net worth not available", "model": "openai/gpt-oss-120b"}
 {"rule_id": "AI-0D4638", "spec": null, "partial": "Rule requires 5‑session price rally (~18%+) which is not available in the provided fundamentals (mom12/mom6/mom3 only). Core cannot be tested.", "model": "openai/gpt-oss-120b"}
 {"rule_id": "AI-6FB35A", "spec": null, "partial": "Rule targets the Nifty IT index and projected cumulative EPS growth (45‑70%) – data not present for individual stocks or in the given variables.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-02D9B4", "spec": {"entry": "(mcap >= 1000) & (mcap <= 50000) & (de < 2.5)", "side": "long", "hold_months": 12}, "partial": "net block and ROC not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-BBFCDB", "spec": null, "partial": "bed capacity, ARPOB, and government revenue mix not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-84E9C1", "spec": {"entry": "(pe > 80) & (np_cagr >= 50)", "side": "long", "hold_months": 12}, "partial": "future PE derating and absolute market cap expansion not testable", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-B523D9", "spec": {"entry": "(pe > 100) & (np_g >= 15) & (np_g <= 20)", "side": "avoid", "hold_months": 12}, "partial": "CDMO sector identification not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-7F1204", "spec": null, "partial": "FDA warning letters, inspection failures, and customer concentration not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-6F1532", "spec": null, "partial": "DCF valuation and margin of safety not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-F772EB", "spec": null, "partial": "policy event (Banking Corporate Governance Reform Bill) not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-68F68B", "spec": null, "partial": "non-Indian stock (Kroger) and required variables not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-0B0019", "spec": {"entry": "(roe > 12)", "side": "long", "hold_months": 12}, "partial": "sector consistency not testable", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-B43E02", "spec": null, "partial": "asset quality metrics across economy not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-FBC2D8", "spec": null, "partial": "Cannot test absolute/relative valuation thresholds or discretionary demand indicator (auto sales) with the provided variables.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-E22778", "spec": null, "partial": "Sector or theme underperformance and market‑cycle favorability are not represented in the available fundamentals.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-64DD33", "spec": {"entry": "(mcap < 500) & (loss == 1)", "side": "long", "hold_months": 12}, "partial": "Promoter skin‑in‑the‑game and exact valuation cheapness thresholds are missing.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-35BB42", "spec": {"entry": "(loss == 1) & (ocf_np < 0)", "side": "long", "hold_months": 12}, "partial": "Specific cause of loss (capex, depreciation, capacity creation) cannot be identified from the data.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-7A44AB", "spec": {"entry": "(loss == 0) & (rev_cagr > 20) & (np_cagr > 20)", "side": "long", "hold_months": 12}, "partial": "IPO premium (upper‑circuit/freeze) and NPA levels are not available.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-E334BA", "spec": {"entry": "(opm_chg < 0)", "side": "avoid", "hold_months": 12}, "partial": "Quarter‑on‑quarter earnings/sales growth data not present; using operating‑margin change as a proxy.", "model": "openai/gpt-oss-120b"}
