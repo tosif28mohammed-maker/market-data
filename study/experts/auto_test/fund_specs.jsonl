@@ -955,3 +955,25 @@
 {"rule_id": "AI-F7BB74", "spec": {"entry": "(rev_g < 0) | (np_g < 0)", "side": "avoid", "hold_months": 12}, "partial": "cannot test terminal value usage", "model": "openai/gpt-oss-20b"}
 {"rule_id": "AI-340320", "spec": null, "partial": "not testable with available variables", "model": "openai/gpt-oss-20b"}
 {"rule_id": "AI-DB7EB7", "spec": null, "partial": "not testable with available variables", "model": "openai/gpt-oss-20b"}
+{"rule_id": "AI-5504F9", "spec": {"entry": "(rev_g<0)|(np_g<0)|(opm_chg<0)", "side": "avoid", "hold_months": 12}, "partial": "technical moving average condition not testable", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-DC6079", "spec": null, "partial": "no testable fundamentals (relative strength not in data)", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-BA6B88", "spec": {"entry": "(np_cagr>0)", "side": "long", "hold_months": 12}, "partial": "transaction fee change not testable", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-057273", "spec": null, "partial": "broker rating and FII limit increase not testable", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-382BFB", "spec": null, "partial": "fee structure shift not testable", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-BF7EB7", "spec": null, "partial": "policy change not testable", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-FAA6EC", "spec": null, "partial": "broker rating and target price not testable", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-0F96B1", "spec": null, "partial": "CDMO revenue contribution not testable", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-4B85CF", "spec": null, "partial": "reactor capacity and integration not testable", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-53DFD6", "spec": {"entry": "(rev_g<0)|(np_g<0)", "side": "avoid", "hold_months": 12}, "partial": "capex-to-revenue ratio not testable", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-F7B2F4", "spec": {"entry": "(mcap_rank>=10)&(mcap_rank<=15)&(rev_g>=15)&(rev_g<=20)", "side": "long", "hold_months": 12}, "partial": "Sector weakness not testable", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-3DC9B7", "spec": null, "partial": "Dividend growth history, 5-year dividend growth rate, outperformance vs S&P 500, payout ratio not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-CE85A7", "spec": {"entry": "(opm>40)", "side": "long", "hold_months": 12}, "partial": "Export volume comparison and vertical integration not testable", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-198489", "spec": {"entry": "(peg<1)&(pe<np_cagr)", "side": "long", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-910F0E", "spec": {"entry": "(peg>=0.10)&(peg<=0.12)&(pe>=25)&(pe<=26)", "side": "long", "hold_months": 12}, "partial": "Market share data not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-222A2B", "spec": {"entry": "(pe>=15)&(pe<=17)&(peg>=0.10)&(peg<=0.12)", "side": "long", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-03868D", "spec": {"entry": "(pe>=8)&(pe<=9)&(peg>=0.34)&(peg<=0.36)", "side": "long", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-603B0E", "spec": {"entry": "(pe>=18)&(pe<=19)&(peg>=0.60)&(peg<=0.70)", "side": "long", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-9A96B1", "spec": {"entry": "(pe>=19)&(pe<=20)&(peg>=0.85)&(peg<=0.91)", "side": "long", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-126777", "spec": null, "partial": "Dividend payout ratio relative to profit or net worth not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-0D4638", "spec": null, "partial": "Rule requires 5‑session price rally (~18%+) which is not available in the provided fundamentals (mom12/mom6/mom3 only). Core cannot be tested.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-6FB35A", "spec": null, "partial": "Rule targets the Nifty IT index and projected cumulative EPS growth (45‑70%) – data not present for individual stocks or in the given variables.", "model": "openai/gpt-oss-120b"}
