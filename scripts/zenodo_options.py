@@ -10,32 +10,53 @@ ZP = '/tmp/nifty_opt.zip'
 os.makedirs(OUT, exist_ok=True)
 if not os.path.exists(ZP):
     print('downloading...', flush=True); urllib.request.urlretrieve(URL, ZP)
-z = zipfile.ZipFile(ZP); names = [n for n in z.namelist() if not n.endswith('/')]
-st = [f'files: {len(names)}', *names[:40]]
-def read(n):
-    b = z.read(n)
+def walk(zf, pre=''):
+    """Zip ke andar zip (saal-war) bhi kholta hai -> (naam, bytes)."""
+    for n in zf.namelist():
+        if n.endswith('/'): continue
+        b = zf.read(n)
+        if n.lower().endswith('.zip'):
+            yield from walk(zipfile.ZipFile(io.BytesIO(b)), pre + n + '!')
+        else:
+            yield pre + n, b
+def read(n, b):
     if n.lower().endswith(('.xlsx', '.xls')): return pd.read_excel(io.BytesIO(b))
-    return pd.read_csv(io.BytesIO(b))
-for n in names[:3]:
-    try: st += ['', f'== {n}', read(n).head(5).to_string()]
-    except Exception as e: st += [f'== {n} read fail {e}']
-open(os.path.join(OUT, 'zenodo_structure.txt'), 'w').write('\n'.join(st))
-rows = []; bad = 0
-for n in names:
-    m = re.search(r'(\d{4,6})\s*(CE|PE)', os.path.basename(n), re.I)
-    if not m: continue
-    try: d = read(n)
-    except Exception: bad += 1; continue
+    for enc in ('utf-8', 'latin-1'):
+        try: return pd.read_csv(io.BytesIO(b), encoding=enc)
+        except UnicodeDecodeError: continue
+    raise ValueError('decode fail')
+TK = re.compile(r'(\d{4,6})\s*(CE|PE)', re.I)
+rows = []; bad = 0; names = []; st = []
+def day_rows(d, n, strike_cp):
     cols = {c.lower().strip(): c for c in d.columns}
     g = lambda *k: next((cols[c] for c in cols if any(x in c for x in k)), None)
     dc, tc = g('date'), g('time'); o, h, l, c = g('open'), g('high'), g('low'), g('close')
-    if not (dc and o and c): bad += 1; continue
+    if not (dc and o and c): return False
+    tk = g('ticker', 'symbol', 'instrument', 'scrip', 'name')
     ts = pd.to_datetime(d[dc].astype(str) + (' ' + d[tc].astype(str) if tc and tc != dc else ''), errors='coerce', dayfirst=True)
     d = d.assign(ts=ts).dropna(subset=['ts']); d['day'] = d.ts.dt.date; d['hm'] = d.ts.dt.strftime('%H:%M')
-    for day, x in d.groupby('day'):
+    if strike_cp: d['_k'] = strike_cp[0]; d['_cp'] = strike_cp[1]
+    elif tk:
+        m = d[tk].astype(str).str.extract(r'(\d{4,6})\s*(CE|PE)$', flags=re.I)
+        d['_k'] = pd.to_numeric(m[0], errors='coerce'); d['_cp'] = m[1].str.upper().str[0]
+        d = d.dropna(subset=['_k'])
+    else: return False
+    for (day, k, cp), x in d.groupby(['day', '_k', '_cp']):
         x = x.sort_values('ts'); a1515 = x[x.hm <= '15:15']
-        rows.append(dict(date=str(day), folder=os.path.dirname(n), file=os.path.basename(n), strike=int(m.group(1)), cp=m.group(2).upper()[0],
+        rows.append(dict(date=str(day), folder=os.path.dirname(n), file=os.path.basename(n), strike=int(k), cp=cp,
                          o_0915=x[o].iloc[0], h=x[h].max() if h else None, l=x[l].min() if l else None,
                          c_1515=a1515[c].iloc[-1] if len(a1515) else None, c_last=x[c].iloc[-1], rows=len(x)))
+    return True
+for n, b in walk(zipfile.ZipFile(ZP)):
+    names.append(n)
+    if len(names) <= 3:
+        try: st += ['', f'== {n}', read(n, b).head(5).to_string()]
+        except Exception as e: st += [f'== {n} read fail {e}']
+    m = TK.search(os.path.basename(n))
+    try: d = read(n, b)
+    except Exception: bad += 1; continue
+    if not day_rows(d, n, (int(m.group(1)), m.group(2).upper()[0]) if m else None): bad += 1
+st = [f'files: {len(names)}', *names[:40], *st, '', f'option-days {len(rows)} bad files {bad}']
+open(os.path.join(OUT, 'zenodo_structure.txt'), 'w').write('\n'.join(st))
 pd.DataFrame(rows).to_csv(os.path.join(OUT, 'nifty_opt_daily_2017_2020.csv.gz'), index=False)
 print('option-days', len(rows), 'bad files', bad)
