@@ -1,0 +1,37 @@
+{
+ "video_id": "FOar0njGedk",
+ "url": "https://www.youtube.com/watch?v=FOar0njGedk",
+ "title": "Your Profit Is Shrinking. Does Your Rule Say Exit?",
+ "channel": "Malkansview clips ",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-20 22:15",
+ "result": {
+  "title": "Your Profit Is Shrinking. Does Your Rule Say Exit?",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mein ek example diya gaya hai, jisme ek trade options mein kia gaya aur usse intraday se exit ki koshish ki thi. Video mein ek specific rule diya gaya hai jo exit strategy ke liye kaam karta hai."
+  ],
+  "rules": [
+   {
+    "rule": "If the 15-minute low broke, keep the futures and cancel the options. If the RSI broke 40 on 15-minute chart, exit the options.",
+    "type": "positional",
+    "market": "options",
+    "timeframe": "15-minute",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "RSI broke 40 on 15-minute chart",
+    "testable": "yes",
+    "data_needed": "daily OHLC, RSI",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "exit strategy",
+    "verified": ""
+   }
+  ]
+ }
+}
