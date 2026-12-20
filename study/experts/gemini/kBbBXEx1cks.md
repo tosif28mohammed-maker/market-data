@@ -1,0 +1,18 @@
+# Aerospace, GLP-1, Chemicals, Textiles: Gurmeet Chadha's Playbook for Exporters
+स्रोत: transcript: moneycontrol · https://www.youtube.com/watch?v=kBbBXEx1cks · Gemini ने पढ़ा 2026-12-20 14:42 UTC
+
+## Point-by-point
+- Chemical sector: Europe me pichle kuch saalon me 9% chemical capacity band ho chuki hai, aur China me 2-3 dashakon me pehli baar chemical sector ko priority nahi di ja rahi hai (subsidies kam hai). Chinese currency rupee ke mukable 20% se zyada strong hui hai. Pure sector ne lagbhag 1.5 lakh crore ka capex kiya hai, market cap 9 lakh crore hai, aur profit pool lagbhag 30,000 crore hai jo kai guna badh sakta hai.
+- Textile sector: EU me tariff hatne aur supply chain me 'China plus one' ke baad 'Bangladesh plus one' shift hone se Bharat ko market share mil sakta hai. US aur EU bade markets hain, aur Bangladesh me wages badhkar lagbhag 25,000 INR (Taka equivalent) ho gaye hain.
+- Tactical vs Structural Plays: Tactical play ke roop me textile aur chemicals ko dekhein (kai stocks apne peak se 40-50% niche hain jaise Aarti Industries, Deepak Nitrite, JJ Chemical jo zinc/zinc recycling aur tyres/pharma me hai). Structural play ke roop me precision engineering, aerospace, robotics, auto components, aur defence me invest karein.
+- Precision Engineering & R&D: India me pehli company 2 micron se kam ki 5-axis CNC machine bana rahi hai, expandable jet turbo engines ban rahe hain, aur anti-drone swarm systems ke commercial version aa rahe hain.
+- Auto EV & Auto Components: Aether jaise EV players aur auto components me invest karein kyunki 5 me se 1 two-wheeler EV ban raha hai aur har teesri bikne wali gaadi EV ban rahi hai. Global auto companies India ko innovation hub ki tarah use kar rahi hain.
+- Aerospace & Defence Stocks: Azad Engineering (plant 5th phase commercialized, Mitsubishi ke sath tie-up, precision aerospace engineering) aur Data Patterns ko portfolio me shamil kiya gaya hai.
+- Solar Industries & GLP-1 CDMO: Solar Industries jaisi companies me acquisition ke baad agle 4 saal me EPS 3 guna badh sakti hai, PAT 3,000 crore se badhkar 8-9,000 crore ho sakta hai. Pharma me GLP-1 (weight loss drugs) ki $100 billion ki bikri ke chalte peptide aur CDMO manufacturers ki top line 2-3 guna badh sakti hai.
+
+## Niyam
+- [new/yes] Chemical sector tactical investment: Invest in beaten-down chemical stocks trading 40-50% below peak where European capacity (9%) is shut and Chinese support has declined | entry: Current depressed levels (-40% to -50% from peak) | exit: Profit pool expansion / target multiples | stop: number nahi diya
+- [new/no] Textile export tactical play: Accumulate Indian textile exporters due to EU tariff removal and Bangladesh wage inflation (25,000 INR) | entry: On supply chain shift (China+1 / Bangladesh+1 triggers) | exit: Market share expansion in US and EU markets | stop: number nahi diya
+- [new/no] Precision engineering & aerospace structural investment: Invest in R&D driven engineering and defence/aerospace firms moving up the value chain from parts to propulsion systems | entry: Companies scaling up capacity phases (e.g. Azad Engineering 5th phase) | exit: Long-term structural growth realization | stop: number nahi diya
+- [new/yes] EV and Auto Component investment: Invest in EV 2-wheeler OEMs and auto component makers as 1 in 5 (moving towards 1 in 3) two-wheelers transition to EV | entry: As EV adoption rate crosses 20% to 33% penetration | exit: Secular EV adoption peak | stop: number nahi diya
+- [new/no] GLP-1 Peptide CDMO investment: Invest in peptide and CDMO manufacturers capitalizing on the $100 billion GLP-1 sales boom | entry: During high global adoption phase of anti-obesity/GLP-1 drugs | exit: Top-line saturation (2-3x projection) | stop: number nahi diya
