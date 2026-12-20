@@ -21,7 +21,7 @@ def walk(zf, pre=''):
             yield pre + n, b
 def read(n, b):
     if n.lower().endswith(('.xlsx', '.xls')): return pd.read_excel(io.BytesIO(b))
-    if n.lower().endswith('.txt'):  # Zenodo: 'CE 10550,2017/11/15,09:26,o,h,l,c,vol' (comma), header nahi
+    if n.lower().endswith('.txt') or re.match(rb'\s*(CE|PE)\s*\d', b[:20]):  # Zenodo: 'CE 10550,2017/11/15,09:26,o,h,l,c,vol' (comma), header nahi
         d = pd.read_csv(io.BytesIO(b), header=None, encoding='latin-1', sep=None, engine='python')
         nm = ['name', 'date', 'time', 'open', 'high', 'low', 'close', 'volume', 'oi']
         d.columns = nm[:d.shape[1]] + [f'x{i}' for i in range(d.shape[1] - len(nm))]
@@ -70,5 +70,11 @@ for n, b in walk(zipfile.ZipFile(ZP)):
         if not badlog or not badlog[-1].startswith(n): badlog.append(f'{n} | cols {list(d.columns)[:10]} | {b[:80]!r}')
 st = [f'files: {len(names)}', *names[:40], *st, '', f'option-days {len(rows)} bad files {bad}', '', 'bad sample:', *badlog[:25]]
 open(os.path.join(OUT, 'zenodo_structure.txt'), 'w').write('\n'.join(st))
+MON = re.compile(r'(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\s*(\d{4})', re.I)
+out = pd.DataFrame(rows)
+if len(out):  # expiry mahina folder se; .txt aur CSV dono me same file ho to ek hi rakho
+    out.insert(1, 'expiry', out.folder.map(lambda f: ' '.join(MON.findall(f)[-1]) if MON.findall(f) else ''))
+    n0 = len(out); out = out.drop_duplicates(['date', 'expiry', 'strike', 'cp']); print('duplicates dropped', n0 - len(out))
+rows = out.to_dict('records')
 pd.DataFrame(rows).to_csv(os.path.join(OUT, 'nifty_opt_daily_2017_2020.csv.gz'), index=False)
 print('option-days', len(rows), 'bad files', bad)
