@@ -21,11 +21,14 @@ def walk(zf, pre=''):
             yield pre + n, b
 def read(n, b):
     if n.lower().endswith(('.xlsx', '.xls')): return pd.read_excel(io.BytesIO(b))
+    if n.lower().endswith('.txt'):  # Zenodo: 'CE 10550  2017/11/15  09:26  o h l c vol', header nahi
+        return pd.read_csv(io.BytesIO(b), sep=r'\s+', header=None, encoding='latin-1',
+                           names=['cp', 'strike', 'date', 'time', 'open', 'high', 'low', 'close', 'volume'], usecols=range(9))
     for enc in ('utf-8', 'latin-1'):
         try: return pd.read_csv(io.BytesIO(b), encoding=enc)
         except UnicodeDecodeError: continue
     raise ValueError('decode fail')
-TK = re.compile(r'(\d{4,6})\s*(CE|PE)', re.I)
+TK = re.compile(r'(?:(\d{4,6})\s*(CE|PE)|(CE|PE)\s*(\d{4,6}))', re.I)
 rows = []; bad = 0; names = []; st = []
 def day_rows(d, n, strike_cp):
     cols = {c.lower().strip(): c for c in d.columns}
@@ -33,7 +36,8 @@ def day_rows(d, n, strike_cp):
     dc, tc = g('date'), g('time'); o, h, l, c = g('open'), g('high'), g('low'), g('close')
     if not (dc and o and c): return False
     tk = g('ticker', 'symbol', 'instrument', 'scrip', 'name')
-    ts = pd.to_datetime(d[dc].astype(str) + (' ' + d[tc].astype(str) if tc and tc != dc else ''), errors='coerce', dayfirst=True)
+    dt = d[dc].astype(str) + (' ' + d[tc].astype(str) if tc and tc != dc else '')
+    ts = pd.to_datetime(dt, errors='coerce', format='%Y/%m/%d %H:%M') if dt.str.match(r'\d{4}/').all() else pd.to_datetime(dt, errors='coerce', dayfirst=True)
     d = d.assign(ts=ts).dropna(subset=['ts']); d['day'] = d.ts.dt.date; d['hm'] = d.ts.dt.strftime('%H:%M')
     if strike_cp: d['_k'] = strike_cp[0]; d['_cp'] = strike_cp[1]
     elif tk:
@@ -43,7 +47,7 @@ def day_rows(d, n, strike_cp):
     else: return False
     for (day, k, cp), x in d.groupby(['day', '_k', '_cp']):
         x = x.sort_values('ts'); a1515 = x[x.hm <= '15:15']
-        rows.append(dict(date=str(day), folder=os.path.dirname(n), file=os.path.basename(n), strike=int(k), cp=cp,
+        rows.append(dict(date=str(day), folder=n.rsplit('!', 1)[0] if '!' in n else os.path.dirname(n), file=os.path.basename(n.rsplit('!', 1)[-1]), strike=int(k), cp=cp,
                          o_0915=x[o].iloc[0], h=x[h].max() if h else None, l=x[l].min() if l else None,
                          c_1515=a1515[c].iloc[-1] if len(a1515) else None, c_last=x[c].iloc[-1], rows=len(x)))
     return True
@@ -55,7 +59,8 @@ for n, b in walk(zipfile.ZipFile(ZP)):
     m = TK.search(os.path.basename(n))
     try: d = read(n, b)
     except Exception: bad += 1; continue
-    if not day_rows(d, n, (int(m.group(1)), m.group(2).upper()[0]) if m else None): bad += 1
+    sc = ((int(m.group(1)), m.group(2).upper()[0]) if m.group(1) else (int(m.group(4)), m.group(3).upper()[0])) if m else None
+    if not day_rows(d, n, sc): bad += 1
 st = [f'files: {len(names)}', *names[:40], *st, '', f'option-days {len(rows)} bad files {bad}']
 open(os.path.join(OUT, 'zenodo_structure.txt'), 'w').write('\n'.join(st))
 pd.DataFrame(rows).to_csv(os.path.join(OUT, 'nifty_opt_daily_2017_2020.csv.gz'), index=False)
