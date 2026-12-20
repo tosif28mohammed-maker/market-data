@@ -1,7 +1,7 @@
 name: kaggle_surv
 on:
   push:
-    paths: ['scripts/kaggle_surv.py', 'study/research/r326b_condor_real/r326b.py']
+    paths: ['scripts/kaggle_surv.py', 'study/research/r326b_condor_real/r326b.py', 'study/research/r353_monthly_opt/r353.py']
   workflow_dispatch: {}
 permissions:
   contents: write
@@ -30,6 +30,6 @@ jobs:
       - run: |
           git config user.name "market-data-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add study/ai study/research/r326b_condor_real
+          git add study/ai study/research
           git commit -m "Kaggle survivorship meta" || echo "no change"
           for i in 1 2 3 4 5; do git pull --rebase -X theirs && git push && break; sleep $((i*15)); done

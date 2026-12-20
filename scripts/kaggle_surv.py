@@ -49,4 +49,7 @@ if 'survfree' not in have or os.environ.get('FORCE')=='1':
     r=subprocess.run(['git','-C',B]+(['-c',f'http.https://github.com/.extraheader={hdr}'] if hdr else [])+['-c','http.postBuffer=524288000','push','-f',url,'survfree'],capture_output=True,text=True);print('push',r.returncode,r.stderr[-400:])
     open(ROOT+'/study/ai/kaggle_surv_build.md','w').write('\n'.join(info)+f'\npush rc {r.returncode}\n')
 run(f'kaggle datasets download -d pawanmali/nifty-banknifty-options-eod-2020-2026 -p {TMP}/opt --unzip | tail -1')
-c,o=run(f'OPT={TMP}/opt python {ROOT}/study/research/r326b_condor_real/r326b.py');open(ROOT+'/study/research/r326b_condor_real/out.txt','w').write(o+'\n')
+for q in ('r326b_condor_real/r326b.py','r353_monthly_opt/r353.py'):   # asli option bhaav wali jaanch; out.txt bhara ho to dobara nahi
+    D=f'{ROOT}/study/research/{q.split("/")[0]}'
+    if os.path.exists(D+'/out.txt') and os.environ.get('FORCE')!='1': continue
+    c,o=run(f'OPT={TMP}/opt python {ROOT}/study/research/{q}');open(D+'/out.txt','w').write(o+'\n')

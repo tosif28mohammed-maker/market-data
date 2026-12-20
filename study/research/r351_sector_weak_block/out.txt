@@ -1,0 +1,27 @@
+band sector ka hissa (-2.5,12): 30%
+base       MID   off 0 {'C': 25.3, 'DD': -33.0, 'Sh': 1.02, 'bura': 2.0} turn 5.9 roke 0/334
+base       MID   off 5 {'C': 25.7, 'DD': -29.0, 'Sh': 1.06, 'bura': -7.0} turn 6.1 roke 0/358
+base       MID   off10 {'C': 28.5, 'DD': -31.0, 'Sh': 1.14, 'bura': -6.0} turn 6.3 roke 0/365
+base       MID   off15 {'C': 26.9, 'DD': -32.0, 'Sh': 1.07, 'bura': -6.0} turn 6.0 roke 0/349
+base       SMALL off 0 {'C': 30.9, 'DD': -38.0, 'Sh': 1.15, 'bura': -5.0} turn 6.7 roke 0/377
+base       SMALL off 5 {'C': 33.5, 'DD': -40.0, 'Sh': 1.2, 'bura': -5.0} turn 6.9 roke 0/388
+base       SMALL off10 {'C': 30.2, 'DD': -39.0, 'Sh': 1.11, 'bura': -8.0} turn 6.6 roke 0/375
+base       SMALL off15 {'C': 28.7, 'DD': -41.0, 'Sh': 1.03, 'bura': -13.0} turn 6.5 roke 0/372
+b2.5_12    MID   off 0 {'C': 26.2, 'DD': -33.0, 'Sh': 1.04, 'bura': -4.0} turn 6.0 roke 91/432
+b2.5_12    MID   off 5 {'C': 26.2, 'DD': -29.0, 'Sh': 1.07, 'bura': -4.0} turn 6.2 roke 136/502
+b2.5_12    MID   off10 {'C': 27.7, 'DD': -31.0, 'Sh': 1.09, 'bura': -9.0} turn 6.2 roke 119/481
+b2.5_12    MID   off15 {'C': 25.9, 'DD': -32.0, 'Sh': 1.02, 'bura': -6.0} turn 6.1 roke 94/449
+b2.5_12    SMALL off 0 {'C': 31.6, 'DD': -36.0, 'Sh': 1.16, 'bura': -3.0} turn 6.8 roke 87/470
+b2.5_12    SMALL off 5 {'C': 32.8, 'DD': -39.0, 'Sh': 1.19, 'bura': -3.0} turn 7.1 roke 74/476
+b2.5_12    SMALL off10 {'C': 32.3, 'DD': -39.0, 'Sh': 1.18, 'bura': -8.0} turn 6.7 roke 72/453
+b2.5_12    SMALL off15 {'C': 29.6, 'DD': -41.0, 'Sh': 1.07, 'bura': -12.0} turn 6.7 roke 81/459
+MILI b2.5_12: farq +0.30%/saal t 0.44 | CAGR farq +0.4 | Sharpe behtar {'MID': np.int64(2), 'SMALL': np.int64(3)} /4 | DD farq {'MID': np.float64(0.0), 'SMALL': np.float64(0.75)} | 17-19 +0.4 20-21 +0.7 22-24 -0.2
+MILI b2_12: farq +0.66%/saal t 0.63 | CAGR farq +0.7 | Sharpe behtar {'MID': np.int64(3), 'SMALL': np.int64(0)} /4 | DD farq {'MID': np.float64(-0.5), 'SMALL': np.float64(-1.75)} | 17-19 +1.0 20-21 -0.1 22-24 +0.9
+MILI b3_12: farq +0.29%/saal t 0.62 | CAGR farq +0.3 | Sharpe behtar {'MID': np.int64(1), 'SMALL': np.int64(4)} /4 | DD farq {'MID': np.float64(0.0), 'SMALL': np.float64(1.0)} | 17-19 +0.3 20-21 +0.6 22-24 +0.1
+MILI b2.5_8: farq -0.23%/saal t -0.40 | CAGR farq -0.3 | Sharpe behtar {'MID': np.int64(0), 'SMALL': np.int64(2)} /4 | DD farq {'MID': np.float64(0.0), 'SMALL': np.float64(0.5)} | 17-19 +0.3 20-21 -1.1 22-24 -0.1
+MILI b2.5_4: farq -0.05%/saal t -0.13 | CAGR farq -0.0 | Sharpe behtar {'MID': np.int64(1), 'SMALL': np.int64(2)} /4 | DD farq {'MID': np.float64(0.0), 'SMALL': np.float64(0.25)} | 17-19 -0.1 20-21 +0.3 22-24 -0.2
+placebo off0 farq ausat 0.28, 5-95% -1.2..1.6 | asli off0 0.70
+
+real	0m48.700s
+user	0m41.537s
+sys	0m6.831s
