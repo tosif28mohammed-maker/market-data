@@ -1,0 +1,38 @@
+{
+ "video_id": "H6snDCl6iR0",
+ "url": "https://www.youtube.com/watch?v=H6snDCl6iR0",
+ "title": "7+ Years Backtested Data || Nifty Intraday Algo Strategy || English Subtitle",
+ "channel": "TradBuilder",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-20 12:05",
+ "result": {
+  "title": "7+ Years Backtested Data || Nifty Intraday Algo Strategy || English Subtitle",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions backtesting data from 2019 to present, but specific rules and filters are not detailed.",
+   "No specific entry, exit, or stop-loss levels are provided."
+  ],
+  "rules": [
+   {
+    "rule": "Entry at 9:25 AM, Exit at 3:25 PM, Stop-loss at points, Target not mentioned",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "intraday",
+    "entry": "9:25 AM",
+    "exit": "3:25 PM",
+    "stop": "points",
+    "conditions": "Call options sell at ₹30, Put options sell at ₹40, Re-enter at cost",
+    "testable": "partly",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "intraday",
+    "verified": ""
+   }
+  ]
+ }
+}
