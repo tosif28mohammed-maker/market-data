@@ -4,7 +4,7 @@ Do hisse (sleeve), mahine me ek baar (mahine ka aakhri din signal, agle kaarobaa
  SMALL (turnover rank 501-1000, Rs 5 lakh): wahi CR, par apne group ke neeche 20% delivery% (63 din) wale bahar (r341/r342) -> top 15, buffer 30.
  Bechna: sirf mahine ke rebalance par jab share buffer (rank 30) se bahar. Har share barabar paisa. Kharch 0.40% (MID) / 0.80% (SMALL) har taraf.
 Sabut (survfree, delisted sahit, kharch+tax): r339 101-500 CR 2007-24H1 20.9%/DD-65 vs Nifty 11.4%; r342 2017-24H1 MID CR 27.5%/DD-33, SMALL CR_G 27.6%/DD-47 vs NIFTYBEES 16.9%/DD-38.
- Seema: COMBO se farq t<2 (umeedwar, pakka nahi); backtest N30, yahan N15. ISLIYE PAPER. Niyam d06 guardrail ke bina nahi badlega.
+ Seema: COMBO se farq t<2 (umeedwar, pakka nahi); N15 theek-waisa roop r346 me jaancha: 50/50 kitaab 2017-24H1 28.3%/DD-35, Nifty se t1.9; 2007-24H1 DD-67. ISLIYE PAPER. Niyam d06 guardrail ke bina nahi badlega.
 Out: paper/playbook_{state.json,history.csv,trades.csv,report.md}. Shuru: 31 Dec 2026 ka signal."""
 import os,sys,json,numpy as np,pandas as pd
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));P=R+'/paper/playbook_';N=15

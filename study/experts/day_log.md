@@ -658,3 +658,6 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 (5) Director/KMP की ≥1 करोड़ बिक्री के बाद 60 दिन −2.1% (t −3.4), बाद के data में भी उसी दिशा पर कमज़ोर; momentum किताब में लगाने से फ़ायदा शून्य → सिर्फ़ जानकारी.
 (6) 110 नए AI-नियम और ~90 ख़बर-शीर्षक देखे, 11 claim दर्ज; 19 stock/level tip हटाए. नए source 0.
 (7) Robot: collector, AI पढ़ाई, dead_sector चालू; Kaggle data अब ग़लती से fail नहीं गिनेगा; indicator_lab दोबारा चलाया. असली पैसे लायक़ नया: कुछ नहीं.
+
+
+- **20 Dec 20:41 research run:** r346 PLAYBOOK theek N15 roop 28.3%/-35 vs Nifty 16.9/-38, t1.9 (2008 ke saath -67; 1/3 gold se -40), N aur rebalance-din nahi badle, holdout band; r347 CHAMPION-3 badlav nahi (t1.7); r348 FPI roz FAIL; r349 sector-seema FAIL; r350 sector ka <=-3% hafta -> 12 hafte -2.5% (analysis, d07 #38). Chain pharma-us.md. 2 page nahi khule (Canadian Mining Report, Liquide).

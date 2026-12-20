@@ -1,0 +1,23 @@
+report-din milaan: corr(flow[T], Nifty ret[T-k]) {-1: np.float64(0.02), 0: np.float64(0.06), 1: np.float64(0.29), 2: np.float64(0.24)} gayab din 65
+flow report T = sauda T-1
+flow autocorr [np.float64(0.4), np.float64(0.31), np.float64(0.23), np.float64(0.09)]
+          idx   h       sig    n  farq     t                  daur  ek_disha
+56  BANKNIFTY  20  kharid5+  231  1.75  2.36     [0.4, 3.11, 0.26]      True
+52  BANKNIFTY  20     Z5>=1  306  1.65  2.30    [0.58, 2.81, 0.02]      True
+26      NIFTY  20  kharid5+  231  1.12  1.92   [-0.54, 1.92, 0.86]     False
+38  BANKNIFTY   1    RES>=1  192  0.16  1.75   [-0.02, 0.28, 0.08]     False
+22      NIFTY  20     Z5>=1  306  0.98  1.73   [-0.08, 1.75, 0.16]     False
+31  BANKNIFTY   1    Z1<=-1  269 -0.22 -1.59   [-0.13, -0.6, 0.13]     False
+51  BANKNIFTY  20    Z1<=-1  265 -1.60 -1.58  [-0.46, -4.19, 0.47]     False
+46  BANKNIFTY   5  kharid5+  235  0.42  1.55    [0.04, 0.43, 0.58]      True
+44  BANKNIFTY   5    Z20>=1  314  0.43  1.53   [-0.05, 0.79, 0.19]     False
+28      NIFTY  20    RES>=1  191  0.78  1.52   [-0.84, 1.54, 0.42]     False
+34  BANKNIFTY   1    Z20>=1  314  0.10  1.44    [-0.03, 0.2, 0.04]     False
+14      NIFTY   5    Z20>=1  314  0.27  1.35   [-0.13, 0.33, 0.33]     False
+30  BANKNIFTY   1     Z1>=1  228  0.11  1.35  [-0.01, 0.22, -0.01]     False
+39  BANKNIFTY   1   RES<=-1  236 -0.18 -1.33  [-0.11, -0.75, 0.28]     False
+|t|>=2: 2 / 60  |t|>=3: 0
+Z20>0 13.0%/DD-10/Sh0.74 badlaav 73 | NIFTYBEES 15.9%/DD-38/Sh0.62
+Z20<=0 (ulta) 6.2%/DD-41/Sh0.08 badlaav 72 | NIFTYBEES 15.9%/DD-38/Sh0.62
+Z5>0 8.6%/DD-16/Sh0.30 badlaav 231 | NIFTYBEES 15.9%/DD-38/Sh0.62
+Z20>0 Sharpe [0.74 0.64] placebo se upar % [89, 67] | Nifty Sharpe (poora, 2020-crash hata kar) 0.6 0.91

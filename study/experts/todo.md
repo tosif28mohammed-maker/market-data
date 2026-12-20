@@ -638,3 +638,12 @@ Updated: 2026-12-16 raat (r278+)
 - [x] news_edge.py + news_edge.yml (Shanivaar): shuruati — achhi khabar ke baad 5d -0.39% (t -2.4, 19 din)
 - [ ] 1 Jan 2027: PLAYBOOK ne 30 share khareede? delivery guard laga? report sahi?
 - [ ] mar 2027: news_edge 3 mahine ke data par faisla; andaza_log calibration
+
+## 20 Dec raat (r346-r350)
+- [x] r346 PLAYBOOK theek N15 roop + din ki kismat: N15 rahega, tranche nahi; holdout band (t 1.9 < 2)
+- [x] r347 CHAMPION-3 me PLAYBOOK: badlav nahi (t 1.7); 2/3 PLAYBOOK + 1/3 gold 2007-24H1 20.4%/-40 = aage ka umeedwar, playbook_history + gold bhaav se shadow hisaab mahine me ek baar
+- [x] r348 FPI roz (i80) FAIL; r349 sector-seema FAIL
+- [ ] i396: sector jiska hafta <=-2.5% (EW top-500 se) -> 12 hafte us sector me nayi kharid rokna: PLAYBOOK/COMBO/EQ_DIP me portfolio-star jaanch (r350)
+- [ ] forward 2026-12-20-it-weakweek: 15 Jan aur 12 Mar 2027
+- [ ] fpi_daily_nsdl data 13 Oct 2026 par khatam (survfree) -> kaggle_surv ke saath taaza
+- [ ] 21-22 Dec: CHAMPION-3, r318, IPO-LH ki pehli kharid hui? 1 Jan: PLAYBOOK
