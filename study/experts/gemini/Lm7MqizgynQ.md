@@ -1,0 +1,24 @@
+# Works in Backtest, Fails Live: The Tests Every Strategy Must Pass
+स्रोत: transcript: Rational Edge · https://www.youtube.com/watch?v=Lm7MqizgynQ · Gemini ने पढ़ा 2026-12-20 21:50 UTC
+
+## Point-by-point
+- Market edge (Alpha) hamesha kisi na kisi market mechanism (rebalancing, risk limits, forced selling) par aadharit hona chahiye aur ye pata hona chahiye ki samne wala trader apko kyu paise de raha hai.
+- SSRN ya research papers se milne wale edges public hone ke baad decay ho jate hain; McLean & Pontiff ki study ke mutabiq out-of-sample returns 26% aur publication ke baad 58% tak gir jate hain.
+- Data mining bias se bachne ke liye Harvey, Liu & Zhu ke mutabiq naye factor ya strategy ka t-statistic 2 ke bajay kam se kam 3 (t-stat > 3) hona chahiye.
+- Gold par 200-day moving average (ya Meb Faber ka 10-month SMA) trend filter check kiya gaya: Daily close > 200 DMA hone par Long, warna Flat. 25 saal me 8% annual return aur 38% max drawdown raha (jabki buy-and-hold me 44% drawdown tha).
+- Parameter optimization karte waqt sabse unche peak (spike) ke bajay plateau (chauda flat zone) chunna chahiye, taaki parameter me chhota badlav (+/-10 din) performance ko barbaad na kare.
+- Monte Carlo simulation me 10,000 baar trade order ko reshuffle/resample karke tail risk check karein. Agar median Monte Carlo drawdown backtest drawdown se 3 guna bada ho, toh backtest luck hai.
+- Prop firm trading ya real money risk management ke liye position size Monte Carlo 95th percentile drawdown ke hisab se tay karein, na ki sirf historical backtest drawdown par.
+- Walk-Forward Analysis me Walk-Forward Efficiency (WFE = Out-of-Sample Return / In-Sample Return) kam se kam 50% honi chahiye.
+- Null Hypothesis Testing me signals ko thousands of times randomly shift karke backtest karein; agar random signals 5-10% se zyada baar real strategy ko beat kar dein toh strategy edge nahi hai.
+- Nayi strategy ko portfolio me tabhi shaamil karein jab woh rolling correlation aur tail correlation ke basis par portfolio ka Max Drawdown ghataye ya Sharpe ratio badhaye.
+
+## Niyam
+- [new/yes] Gold Trend Filter Strategy: Gold me jab daily price close 200-day simple moving average (200 DMA) ya 10-month moving average ke upar ho toh Long position banayein, aur jab price 200 DMA ke neeche close ho toh Exit karke Cash/Flat rahein. | entry: Daily close > 200 DMA | exit: Daily close < 200 DMA | stop: Daily close below 200 DMA
+- [new/partly] Academic Paper Edge Discounting Rule: Research paper ya SSRN se uthai gayi kisi bhi strategy ke historical backtest return ko expected live trading me out-of-sample ke liye 26% aur post-publication period ke liye 58% discount (ghata) karke risk modeling karein. | entry: N/A | exit: N/A | stop: N/A
+- [new/yes] Statistical Significance Threshold (t-stat > 3): Parameter search ya Multiple Strategy Backtesting ke dauran overfitting se bachne ke liye kisi bhi naye factor ya edge ko tabhi valid maanein jab uska statistical t-statistic 3.0 se adhik ho (standard 2.0 ki jagah). | entry: N/A | exit: N/A | stop: N/A
+- [new/yes] Parameter Robustness Plateau Selection: Backtest parameter grid search (jaise moving average period 10 to 300) me sabse unche Sharpe ratio wale single peak parameter ko reject karein, aur us wide flat region (plateau) ke center parameter ko chunein jahan padosi parameters (+/- 10-20%) ka Sharpe ratio lagbhag samaan rahe. | entry: Plateau region ke selected parameter rule par entry | exit: Plateau region ke selected parameter rule par exit | stop: Parameter based stop
+- [new/yes] Monte Carlo Resampling Drawdown & Position Sizing Test: Backtest trades ko 10,000 baar randomly reshuffle/resample karein. Agar Median Monte Carlo Drawdown > 3x Backtest Drawdown ho toh strategy reject karein. Real position sizing aur capital allocation 95th Percentile Monte Carlo Drawdown ke hisab se karein. | entry: N/A | exit: N/A | stop: N/A
+- [new/yes] Walk-Forward Efficiency (WFE) Minimum Threshold: Strategy data ko In-Sample aur Out-of-Sample rolling/anchored windows me baantein. Out-of-Sample Performance / In-Sample Performance (WFE) kam se kam 50% (0.50) hona chahiye; 50% se kam WFE par strategy curve-fitted mani jayegi. | entry: N/A | exit: N/A | stop: N/A
+- [new/yes] Null Signal Permutation Test for Edge Validation: Strategy ke entry signals ko timing me 1000+ baar randomly shift (permute) karein. Agar random signals me se > 5% signals real backtest Sharpe ratio ke barabar ya usse behtar perform karte hain, toh strategy ko 'No Edge / Random Luck' ke roop me reject karein. | entry: N/A | exit: N/A | stop: N/A
+- [new/yes] Portfolio Addition Tail Correlation Test: Kisi nayi strategy ko existing trading portfolio me tabhi jagah dein jab woh overall portfolio ka Max Drawdown kam kare (jaise 24% se 16%) ya Sharpe Ratio ko badhaye (jaise 0.70 se 0.89), aur market crash ke dino me uski Tail Correlation existing strategies ke saath kam/negative ho. | entry: N/A | exit: N/A | stop: N/A
