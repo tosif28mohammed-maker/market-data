@@ -607,3 +607,12 @@ Updated: 2026-12-16 raat (r278+)
 - [ ] HISSA 1 abhi bhi ruka: dead_sector 543/2,082 label (~300/din) → ~22-23 Dec tak 1,200.
 - [ ] HISSA 2 baaki: r089 MOM top-500, r070 hi-yield bear (survfree DIV_AMOUNT se). HISSA 3: auto_tester/group_retest ko surv_panel par. HISSA 4: results_financials se EPS-growth/PE niyam.
 - [ ] indicator_lab 18 Dec raat fail tha (MA 1W, fix 19 Dec) → 19 Dec ko dobara chalaya; lab_MA_1W.csv bana ya nahi dekhna.
+
+## 20 Dec 2026 (r337-r338, deep study thread — Tosif: 'abhi se poori taakat se')
+- [x] r337 factor battery survfree G1-G5: MOM, RESMOM (naya, PASS G2-5), SEAS share-mausam (naya, dev PASS G3/G4, holdout chhota), FIP/MOMNOMAX/LOWMAX FAIL. Dekho study/research/r337_factor_battery/RESULT.md
+- [x] r337c mausam soochi bahar-namoona: ACHHA +1.05%/mah t3.1, BURA -1.06% t-3.7, holdout same disha -> r337c_mausam_soochi.csv (aaj ke top-500)
+- [x] r337d BURA-mausam guardrail MOM par: koi farq nahi -> sirf jaankari
+- [x] r338 RSI2+200SMA parivar (robot ka top SUCCESS) survfree+kharch: 0/24 roop PASS, har group/sector -> AVOID
+- [ ] MR (MOM+RESMOM) champion/r318 sim me (tax+kharch), phir paper
+- [ ] mausam soochi forward score (har mahine) + 'aaj kya hai' me jaankari line
+- [ ] group_retest ko survfree + kharch par (HISSA 3) — abhi ki SUCCESS list me hawa (group-PASS holdout+ sirf 55%)
