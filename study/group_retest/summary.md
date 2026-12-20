@@ -1,6 +1,6 @@
-# Group + per-share re-test — robot (2026-12-19)
+# Group + per-share re-test — robot (2026-12-20)
 
-Niyam jaanche: 523 | SUCCESS (koi group ya kai shares par, placebo se zyada): 169 | FAIL: 344
+Niyam jaanche: 551 | SUCCESS (koi group ya kai shares par, placebo se zyada): 178 | FAIL: 363
 
 ## SUCCESS list (aage Claude judge kare; holdout column dekho)
 
@@ -173,6 +173,15 @@ Niyam jaanche: 523 | SUCCESS (koi group ya kai shares par, placebo se zyada): 16
 - AI-4CE06E breakout entry 7% stop: groups [SMALL(V+0.09/H-0.177)] | shares 7 (tukke se ~7.7)
 - AI-3C2CB9 trail long with 50 SMA: groups [SMALL(V+3.09/H-0.538);IND:Capital Goods(V+3.19/H0.242);IND:Chemicals(V+1.31/H-1.735)] | shares 7 (tukke se ~3.7)
 - AI-627010 short indian bank with stop loss target: groups [TOP50(V+0.42/H0.094);LARGE(V+0.41/H0.046)] | shares 16 (tukke se ~22.7)
+- AI-DCC5AD post-earnings announcement drift: groups [SMALL(V+0.06/H-0.181)] | shares 8 (tukke se ~6.0)
+- AI-DA6C10 Tata Steel consolidation buy: groups [nan] | shares 8 (tukke se ~2.3)
+- AI-D40A3C Bharti Airtel buy near 2031: groups [TOP50(V+0.14/H-0.049)] | shares 2 (tukke se ~1.7)
+- AI-DB29FE daily candle color trade: groups [nan] | shares 5 (tukke se ~0.0)
+- AI-8199CD buy monday close lower than friday close: groups [nan] | shares 74 (tukke se ~12.0)
+- AI-DF2B39 rebalance Jan 33% TQQQ 67% BTAL: groups [TOP50(V+0.71/H7.486);IND:Oil Gas & Consumable Fue(V+5.61/H10.776);IND:Consumer Services(V+2.76/H-1.124);IND:Fast Moving Consumer Goo(V+0.80/H7.719);IND:Consumer Durables(V+5.00/H3.8);IND:Healthcare(V+1.56/H8.795);IND:Construction Materials(V+3.15/H7.753)] | shares 42 (tukke se ~5.7)
+- AI-83C4ED Monday close below Friday low buy: groups [IND:Consumer Services(V+0.11/H0.029);IND:Automobile and Auto Comp(V+0.17/H-0.068);IND:Consumer Durables(V+0.17/H0.091)] | shares 80 (tukke se ~9.0)
+- AI-C22F4C Bitcoin close cross above 25-day high: groups [SMALL(V+0.56/H0.26)] | shares 79 (tukke se ~4.0)
+- AI-41306A pyramiding momentum winning positions buy: groups [nan] | shares 11 (tukke se ~3.3)
 
 ## FAIL list (kahin nahi chala — kisi group me bhi nahi, shares placebo jitne)
 
@@ -520,3 +529,22 @@ Niyam jaanche: 523 | SUCCESS (koi group ya kai shares par, placebo se zyada): 16
 - AI-532735 avoid airline longs until RSI above signal and break 5800
 - AI-A88786 buy RR Kabel 1600-1610 target 2280
 - AI-5AA2A5 close above 20 ema and 200 ema buy
+- AI-DC34A0 buy Crude Oil futures near 8000 with stop 7900 target 8300-8400
+- AI-E50A83 short spot Gold near 143000 with stop 144000 target 141000
+- AI-CA63E9 short spot Silver near 219000 with stop 222000 target 216000
+- AI-D8FAE7 accumulate HDFC Bank dip to 725-735 support
+- AI-DA4AB8 buy Borosil Renewables near 200dma support
+- AI-EEB8FE long high-momentum pullback to multi-edge zone
+- AI-C98B7F long midcap/smallcap testing 100 DMA during correction
+- AI-3348DC Ambuja Exports trend reversal buy
+- AI-507EED SBIN buy near 1090
+- AI-B7759F Urban Company buy near 200
+- AI-6B6519 Ather Energy buy near 2227
+- AI-022CB9 IT index support 32k long
+- AI-096269 Santa Claus rally long entry
+- AI-457B05 Santa Claus rally long entry
+- AI-698B2F Silver breakout trade below 40 short above 47 long
+- AI-A6C495 long outperforming sectors, short underperforming
+- AI-3B19FB overnight drift long favor
+- AI-8E7E06 Stock consolidates near 52-week high, breakout long swing
+- AI-C7BA4C Multi-year resistance breakout with high volume
