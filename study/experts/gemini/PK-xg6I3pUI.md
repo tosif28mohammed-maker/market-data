@@ -1,0 +1,13 @@
+# NIFTY Moved 12%, Yet Triple Calendar Stayed Profitable! | Oct–Nov 2026 Backtest
+स्रोत: transcript: Edge Over Tips · https://www.youtube.com/watch?v=PK-xg6I3pUI · Gemini ने पढ़ा 2026-12-20 01:32 UTC
+
+## Point-by-point
+- Nifty Monthly Options par Non-Directional Triple Calendar Spread Strategy ka mahina-dar-mahina backtest aur setup detail.
+- Entry Timing: Har mahine ke pehle trading day par subah 10:15 AM se 11:15 AM ke beech position open ki jaati hai.
+- Strategy Construction: Pehle ATM strike par Current Month CE Sell aur Next Month CE Buy karke Center Calendar banaya jata hai. Uske lower break-even strike par Put Calendar (Sell current month PE, Buy next month PE) aur upper break-even strike par Call Calendar (Sell current month CE, Buy next month CE) add kiye jaate hain.
+- Option Selection Logic: Center aur upper calendar Call options se banaye jaate hain kyunki Futures spot se premium par trade hote hain, jisse Call premiums Put se zyada hote hain aur wider range milti hai. Lower side par Put options use kiye jaate hain taaki illiquid ITM calls se bacha ja sake.
+- Target & Profit Trailing: Monthly target capital ka 3% se 4% hota hai. Agar profit target achieve hone ke baad bhi trade open rahe, toh peak profit ka 70% lock karke baaki 30% risk par profit trail kiya jata hai.
+- Adjustment Rules: Jab price kisi bhi break-even point ko breach kare, toh opposite side ke pehle wale calendar ko square off karke current ATM strike par naya Call Calendar banaya jata hai. Severe directional move me max 2.5% se 3% loss limit rakhi jaati hai.
+
+## Niyam
+- [new/yes] Nifty monthly options par har mahine ke pehle trading day subah 10:15-11:15 AM ke beech 3-layer Triple Calendar Spread banayein: ATM Call calendar + lower break-even Put calendar + upper break-even Call calendar; target 3-4% monthly return aur break-even breach par opposite calendar ko current ATM par shift karein. | entry: Har mahine ke pehle trading day subah 10:15 AM se 11:15 AM ke beech: Step 1 - Current month ATM CE sell karein aur Next month ATM CE buy karein. Step 2 - Is center calendar ke lower aur upper break-even points note karein. Step 3 - Lower break-even strike par current month PE sell + next month PE buy karein. Step 4 - Upper break-even strike par current month CE sell + next month CE buy karein. | exit: Monthly capital par 3% se 4% profit aane par exit karein. Agar profit 4% se zyada badh jaye, toh max unrealized profit ka 70% trail SL ke roop me lock karein (30% risk margin ke saath trail karein). | stop: Adjustment ke baad bhi worst-case scenario me agar capital par 2.5% se 3% ka loss ho jaye toh position poori exit kar dein.
