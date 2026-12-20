@@ -16,3 +16,8 @@
 - Group-PASS sirf 7 / 6,175 (0.1%) — purane robot me ~3.5%. SUCCESS 32 (zyadatar sirf kuch share), purane ke 22 SUCCESS bache, 10 naye.
 - Do theme dohraye: Metals & Mining me 52-hafta high breakout (AI-8C6A46, FC-7F3ACD; holdout +0.3%) -> sandeh list (r318 breakout+sector se mel).
   MICRO/SMALL me 'lagatar higher high/low' aur 'doji high ke upar close' (dev +4.5..+6.8%, holdout +1.5..+2.7%) -> circuit/illiquid ka shak; circuit din hata ke jaanch baaki.
+
+## r345 (20 Dec raat) circuit din hata ke saaf robot dobara (5 niyam)
+- Micro/small 'lagatar higher high/low' (AI-7A53BA, FC-26E3D9) aur 'doji high ke upar close' (FC-0E0A71): upper-circuit jaise din (close=high, +4.5%+) par kharid hata di -> teeno FAIL. Pehle ka PASS = circuit ki hawa (asli me us din kharid hi nahi milti).
+- Metals & Mining 52-hafta high (AI-8C6A46) bacha: V +2.36% / H +0.35% -> sandeh list (Metals breakout).
+- group_retest_clean me ab circuit din par entry band (LOCK) — aage ki har run par lagu.

@@ -53,6 +53,20 @@ try:
         DZ = (_d.iloc[-1] - _d.iloc[-61:-1].mean()) / _d.iloc[-61:-1].std()
 except Exception as e:
     print('delivery file', e)
+# r341/r342 (20 Dec 2026): SMALL/MICRO (turnover rank >500) me apne group ke neeche 20% delivery% (63 din ausat) wale share group se ~0.6-0.9%/mahina peeche
+# (survfree 2017-26, holdout bhi); momentum chunav se hatane par small-cap portfolio +2..+5.5%/saal (t~1.9) -> penalty
+LOWDLV = {}
+try:
+    _l = pd.read_csv(os.path.join(R, 'study', 'results', 'liq_all.csv')).set_index('symbol').turnover_cr.rank(ascending=False)
+    _dd = pd.read_csv(os.path.join(R, 'data', 'deliv_recent.csv.gz'), parse_dates=['date']).pivot_table(index='date', columns='symbol', values='deliv_pct')
+    _m63 = _dd.iloc[-63:].mean().where(_dd.iloc[-63:].notna().sum() >= 40)
+    for _lo, _hi in ((500, 1000), (1000, 99999)):
+        _g = _m63[_m63.index.isin(_l[(_l > _lo) & (_l <= _hi)].index)].dropna()
+        if len(_g) >= 30:
+            _q = _g.rank(pct=True)
+            LOWDLV.update({k: float(_g[k]) for k in _q[_q <= 0.2].index})
+except Exception as e:
+    print('lowdlv', e)
 STEADY = {'TVSMOTOR', 'EICHERMOT', 'LAURUSLABS', 'UNIONBANK', 'FEDERALBNK', 'TORNTPHARM', 'RBLBANK', 'NYKAA', 'AUBANK',
           'MANAPPURAM', 'NAVINFLUOR', 'KARURVYSYA', 'CUB', 'DCBBANK', 'TMB'}
 rs_ok = r63[up200].dropna(); rs_cut = rs_ok.quantile(0.9)
@@ -101,6 +115,8 @@ for s in AB:
         sc -= 1; why.append('⚠️ 5 दिन में volume 2x के साथ -5%+ गिरा = खबर वाली गिरावट, खबर जाँचो (f41)')
     if r1.get(s, 0) >= 1.5 and DZ.get(s, 0) <= -1:
         sc -= 1; why.append(f'⚠️ आज की चढ़ाई कम delivery पर (z {DZ[s]:.1f}) = सट्टा, आगे बाज़ार से पीछे (f72)')
+    if s in LOWDLV:
+        sc -= 1; why.append(f'⚠️ small-cap me kam delivery ({LOWDLV[s]:.0f}%, apne group ke neeche 20%) = satta share; aise share group se ~0.6-0.9%/mahina peeche (r341)')
     if s in FQ.index and (FQ.get(s, 9) <= 3 or FL.get(s, 0) >= 2):  # 9 Nov: weak business (quality <=3/9 or 2+ loss years) -> penalty
         sc -= 2; why.append(f'⚠️ fundamentals kamzor (quality {FQ.get(s, 0):.0f}/9, ghaate ke saal {FL.get(s, 0):.0f})')
     if s in COLD:
@@ -165,6 +181,13 @@ else:
     L.append('- आज कोई शेयर 2+ signal वाला नहीं — नई खरीद नहीं')
 if len(wait_res):
     L.append('- नतीजे पास होने से रुको: ' + ', '.join(f'{r.symbol} (नतीजे {r.results})' for r in wait_res.head(8).itertuples()))
+# 20 Dec 2026: PLAYBOOK (sirf saabit niyam, mahine me ek baar) + news edge — 'aaj kya hai' ek jagah se
+for _f, _h in (('paper/playbook_report.md', '## Playbook (mahine ka momentum hissa, paper)'), ('data/news_edge.md', '## Khabar ka asar (shuruati jaanch)')):
+    try:
+        _t = open(os.path.join(R, _f)).read().strip().splitlines()
+        L += ['', _h] + [x for x in _t[1:] if x.strip()][:12]
+    except Exception:
+        pass
 L += ['', '## याद रहे', '- हर खरीद से पहले खबर देखो (Claude से पूछो तो वह जाँचेगा); D liquidity कभी नहीं; एक दिन में ज़्यादा से ज़्यादा 5 नए शेयर',
       '- पूरी checklist: data/checklist.md; सभी score: data/decision.csv', '- Study है, पक्की सलाह नहीं.']
 out = '\n'.join(L) + '\n'

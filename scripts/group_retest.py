@@ -16,7 +16,7 @@ import os,sys,json,time,numpy as np,pandas as pd,warnings; warnings.filterwarnin
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0,os.path.join(ROOT,'scripts'))
 import auto_tester as at
 CLEAN=os.environ.get('PANEL')=='survfree'   # 20 Dec 2026 r340: saaf (delisted sahit) panel + group-war kharch + holdout shart
-OUT=os.path.join(ROOT,'study','group_retest_clean' if CLEAN else 'group_retest'); os.makedirs(OUT,exist_ok=True)
+OUT=os.environ.get('OUTDIR') or os.path.join(ROOT,'study','group_retest_clean' if CLEAN else 'group_retest'); os.makedirs(OUT,exist_ok=True)
 MAXR=int(os.environ.get('MAX_RULES','60')); ONLY=set(filter(None,os.environ.get('ONLY','').split(',')))
 U=os.environ.get('U500','/home/claude/u500'); rng=np.random.default_rng(17)
 PER=[('DISC','2003-01-01','2016-12-31'),('VAL','2017-01-01','2024-06-30'),('HOLD','2024-07-01','2030-01-01')]
@@ -35,6 +35,7 @@ if CLEAN:   # list1000 me sirf aaj ke share; band share ke liye info.csv / dead_
 GM={'TOP50':rk<=50,'LARGE':rk<=100,'MID':(rk>100)&(rk<=250),'SMALL':rk>250} if not CLEAN else {'TOP50':rk<=50,'LARGE':rk<=100,'MID':(rk>100)&(rk<=250),'SMALL':(rk>250)&(rk<=1000),'MICRO':rk>1000}
 COSTM=np.where(rk<=100,0.30,np.where(rk<=250,0.50,0.80)) if CLEAN else 0.25   # round-trip %, size ke hisaab se
 ONM=D['on'].values if CLEAN else None
+LOCK=((D['c']>=D['h']*0.999)&(D['c'].pct_change()>=0.045)).values if CLEAN else None
 EWCUM=[]
 if CLEAN:
     _r=(C.pct_change().where(D['on'])).values
@@ -72,7 +73,7 @@ for k,s in enumerate(specs):
         R,hold=at.simulate(D,ns,sp); 
         if sp.get('side')=='short': pass
         S=S&np.isfinite(R)
-        if CLEAN: S=S&ONM&(np.nan_to_num(rk,nan=1e9)<=2000)
+        if CLEAN: S=S&ONM&(np.nan_to_num(rk,nan=1e9)<=2000)&~LOCK   # r345: upper-circuit jaisa din (close=high, +4.5%+) par close me kharid mumkin nahi
         if CLEAN:   # r340: benchmark = usi share ke size-group ka EW buy&hold usi daur (t -> t+nikas din); purana 'random share par wahi nikas' benchmark ~0.1% hawa deta tha
             KX=at.simulate.last_kx.astype(int); ti=np.arange(len(ix))[:,None]; xi=np.clip(ti+np.maximum(KX,1),0,len(ix)-1)
             B=np.full(R.shape,np.nan)

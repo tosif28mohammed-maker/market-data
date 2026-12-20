@@ -631,3 +631,10 @@ Updated: 2026-12-16 raat (r278+)
 - [ ] DATA: data/NIFTY.csv 2007-2010 OPEN kharab (open~pichhla close) -> sahi source (Yahoo ^NSEI open / NSE index archive) se bharna; purani Nifty-gap jaanch (2011 se pehle) par shak
 - [ ] paper me IDX_USFADE_SHORT (sirf US chadha -> BankNifty short) alag line, live forward
 - [ ] group_retest_clean: circuit din (close=high, >=4.9% badhat) hata ke MICRO/SMALL continuation dobara; Metals 52w breakout sandeh-jaanch
+- [x] paper: IDX_USFADE_SHORT (engine.py) 21 Dec se live; 2026 replay me short hissa ghaate me (-45k/27) -> forward dekhna
+- [x] decision.py: small-cap kam-delivery penalty (r341) + Playbook aur news-edge section
+- [x] r345: circuit din hata ke micro continuation FAIL; group_retest_clean me LOCK filter
+- [x] PLAYBOOK: study/PLAYBOOK.md + scripts/playbook_paper.py + playbook_paper.yml (31 Dec signal se)
+- [x] news_edge.py + news_edge.yml (Shanivaar): shuruati — achhi khabar ke baad 5d -0.39% (t -2.4, 19 din)
+- [ ] 1 Jan 2027: PLAYBOOK ne 30 share khareede? delivery guard laga? report sahi?
+- [ ] mar 2027: news_edge 3 mahine ke data par faisla; andaza_log calibration

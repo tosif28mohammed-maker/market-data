@@ -341,6 +341,22 @@ if os.path.exists(USF) and 'BANKNIFTY' in DAY:
                        mode='live' if str(day.date())>=LIVE_FROM else 'replay')
                 journal.append(j); USFADE_TODAY.setdefault(str(day.date()),[]).append(j)
             state[key]=str(day.date())
+# ---------- IDX_USFADE_SHORT (20 Dec 2026, r344 walk-forward: edge sirf 'US chadha -> short' hisse me, BankNifty 2011+ +0.19%/sauda) ----------
+# Wahi signal/quantile/stop/nikas jaisa IDX_USFADE, par sirf SHORT (S&P >= 90% quantile) aur sirf BANKNIFTY, 1 lot (30). Alag line taaki asli niyam se tulna ho.
+if os.path.exists(USF) and 'BANKNIFTY' in DAY:
+    d=DAY['BANKNIFTY']; key='usfadeS_last_BANKNIFTY'; start=state.get(key) or '2025-12-31'
+    for day in [x for x in d.index if str(x.date())>start]:
+        if dates and day>dates[-1]: break
+        prev_us=mv[mv.index<day]
+        if not len(prev_us) or (day-prev_us.index[-1]).days>4: state[key]=str(day.date()); continue
+        m=float(prev_us.iloc[-1])
+        if m>=hi_t:
+            o,h,l,c=(float(d.loc[day,k]) for k in ('open','high','low','close')); stop=o*1.01
+            hit=h>=stop; ex=stop if hit else c; pnl=-(ex-o)*30-100
+            journal.append(dict(id=nid(),strategy='IDX_USFADE_SHORT',symbol='BANKNIFTY FUT',side='Short',qty=30,entry_date=str(day.date()),entry_price=round(o,2),sl=round(stop,2),target=None,
+                note=f"S&P {m*100:+.2f}% (seema {hi_t*100:.2f}%), r344 short-only",exit_date=str(day.date()),exit_price=round(ex,2),exit_reason='SL 1%' if hit else '15:15 बंद',pnl_rs=round(pnl,0),
+                mode='live' if str(day.date())>='2026-12-21' else 'replay'))
+        state[key]=str(day.date())
 # ---------- IDX_USFADE_OPT (27 Nov 2026, Tosif: 'jackpot' option chhoti rakam, stop ke saath) ----------
 # Same US-fade signal, but Nifty ATM weekly option (CE if long, PE if short) bought at 9:15 open, budget Rs 50k,
 # stop = premium 50% down (intraday extreme se jaancha), warna 15:15 close. Expiry kam se kam ~4 din door.
@@ -375,7 +391,7 @@ if os.path.exists(USF) and 'NIFTY' in DAY and 'INDIAVIX' in DAY:
 J=pd.DataFrame(journal); J.to_csv(JF,index=False)
 json.dump(state,open(SF,'w'),ensure_ascii=False,indent=1,default=str)
 NAME={'EQ_DIP':'Equity swing (dip)','EQ_FOCUS':'Focus शेयर (Top-1000 नियम)','FUT_DIP':'Nifty future (dip)','FUT_EXP':'Nifty future (expiry के बाद)','INTRA_ORB':'Intraday Nifty ORB',
-      'OPT_SELL':'Option sell (naked strangle)','HEDGE_IC':'Hedge: Iron condor','WEEKLY_IC':'Weekly iron condor (expiry se pehle din, f75)','WEEKLY_IC_NS':'Weekly iron condor bina stop (wings tak risk)','OPT_BUY_EXP':'Option buy (expiry के बाद CE)','OPT_BUY_DIP':'Option buy (dip CE)','INTRA_GAPFADE':'Intraday gap-up 2%+ short (9:20)','IDX_USFADE':'Index: America के बड़े दिन के बाद उल्टा','IDX_USFADE_OPT':'US-fade दिशा में Nifty ATM option ख़रीद (₹50k, stop 50%)'}
+      'OPT_SELL':'Option sell (naked strangle)','HEDGE_IC':'Hedge: Iron condor','WEEKLY_IC':'Weekly iron condor (expiry se pehle din, f75)','WEEKLY_IC_NS':'Weekly iron condor bina stop (wings tak risk)','OPT_BUY_EXP':'Option buy (expiry के बाद CE)','OPT_BUY_DIP':'Option buy (dip CE)','INTRA_GAPFADE':'Intraday gap-up 2%+ short (9:20)','IDX_USFADE':'Index: America के बड़े दिन के बाद उल्टा','IDX_USFADE_SHORT':'BankNifty: America चढ़ा तो सिर्फ़ short (r344)','IDX_USFADE_OPT':'US-fade दिशा में Nifty ATM option ख़रीद (₹50k, stop 50%)'}
 def summary(J):
     rows=[]
     for st in NAME:
