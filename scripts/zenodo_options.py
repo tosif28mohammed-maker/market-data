@@ -21,9 +21,11 @@ def walk(zf, pre=''):
             yield pre + n, b
 def read(n, b):
     if n.lower().endswith(('.xlsx', '.xls')): return pd.read_excel(io.BytesIO(b))
-    if n.lower().endswith('.txt'):  # Zenodo: 'CE 10550  2017/11/15  09:26  o h l c vol', header nahi
-        return pd.read_csv(io.BytesIO(b), sep=r'\s+', header=None, encoding='latin-1',
-                           names=['cp', 'strike', 'date', 'time', 'open', 'high', 'low', 'close', 'volume'], usecols=range(9))
+    if n.lower().endswith('.txt'):  # Zenodo: 'CE 10550,2017/11/15,09:26,o,h,l,c,vol' (comma), header nahi
+        d = pd.read_csv(io.BytesIO(b), header=None, encoding='latin-1', sep=None, engine='python')
+        nm = ['name', 'date', 'time', 'open', 'high', 'low', 'close', 'volume', 'oi']
+        d.columns = nm[:d.shape[1]] + [f'x{i}' for i in range(d.shape[1] - len(nm))]
+        return d
     for enc in ('utf-8', 'latin-1'):
         try: return pd.read_csv(io.BytesIO(b), encoding=enc)
         except UnicodeDecodeError: continue
