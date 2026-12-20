@@ -1,0 +1,38 @@
+{
+ "video_id": "wptZZ1MydW0",
+ "url": "https://www.youtube.com/watch?v=wptZZ1MydW0",
+ "title": "Moving Average Crossover Strategy for Intraday Trading | Learn Technical Analysis Malayalam Ep 28",
+ "channel": "Sharique Samsudheen",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-20 13:11",
+ "result": {
+  "title": "Moving Average Crossover Strategy for Intraday Trading | Learn Technical Analysis Malayalam Ep 28",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions that the moving average crossover strategy is simple and involves comparing the closing price of a stock with a 200-day moving average.",
+   "The video suggests keeping the daily moving average at 269 and comparing it with the previous evening's cement compare, which is more important than changing delivery rates."
+  ],
+  "rules": [
+   {
+    "rule": "When the screen type is normal, use a simple moving average and an exponential moving average. When the simple moving average is taken and divided by the stones, the volume increases.",
+    "type": "positional",
+    "market": "index",
+    "timeframe": "daily",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "volume, 200-day SMA, previous evening's cement compare",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "moving average crossover",
+    "verified": ""
+   }
+  ]
+ }
+}
