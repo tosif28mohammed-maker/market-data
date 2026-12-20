@@ -621,3 +621,8 @@ Updated: 2026-12-16 raat (r278+)
 - [x] ROBOT saaf roop: group_retest PANEL=survfree + group_retest_clean.yml (roz 3:13 AM Kuwait), surv_ohlc.py
 - [ ] group_retest_clean ke nateeje aane par purani SUCCESS list (178) se milaan: jo dono me PASS wahi aage
 - [ ] 'close above doji high' SMALL/MICRO: circuit/illiquid din hata ke dobara (shak)
+- [x] r341 delivery% factor: KAM delivery small/micro = AVOID (G4 -0.59%/mah t-3.5, holdout -0.84 t-3.0)
+- [x] r341b/r342 guardrail: MOM/COMBO me kam-delivery hatao -> small-cap portfolio +2..+5.5%/saal (t~1.9) = kaam ka (guardrail)
+- [ ] champion/r318 paper ke saath SHADOW book: CR_G (COMBO+RESMOM, kam-delivery bahar), 501-1000 universe
+- [ ] 'aaj kya hai' / decision.py: kharid sujhav me delivery% (63 din) group ke neeche 20% ho to chetavni
+- [ ] gold/silver + paper niyam walk-forward (agla daur)
