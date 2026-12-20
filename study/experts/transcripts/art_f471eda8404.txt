@@ -1,0 +1,51 @@
+video: https://quantindia.substack.com/p/alpha-2-evaluating-the-quality-factor
+title: Alpha #2: Evaluating the Quality Factor in India
+channel: Quant India (Substack) (article)
+
+Alpha #2: Evaluating the Quality Factor in India
+Systematic strategies based on the quality factor that generate a Sharpe Ratio of up to 0.93 and Information Ratio of 0.95
+Raj Mehta Aug 08, 2025 4 Share ** Views are personal and do not represent those of my employer or any of its subsidiaries **
+** I am NOT a SEBI registered RIA and this is NOT investment advice.
+The quality factor has been explored comprehensively by researchers especially in developed markets like the U.S. with enough evidence for it’s ability to produce alpha. Personally, I have found these papers most interesting that give great insights on the quality factor:
+Asness, Cliff S. and Frazzini, Andrea and Pedersen, Lasse Heje, Quality Minus Junk (June 5, 2017). Available at SSRN: https://ssrn.com/abstract=2312432 or http://dx.doi.org/10.2139/ssrn.2312432
+Describes the Quality Minus Junk factor and tests its performance
+Frazzini, Andrea and Kabiller, David and Pedersen, Lasse Heje, Buffett's Alpha (January 9, 2019). Financial Analysts Journal, 2018, 74 (4): 35-55, Available at SSRN: https://ssrn.com/abstract=3197185 or http://dx.doi.org/10.2139/ssrn.3197185
+Attributes Berkshire Hathaway’s portfolio returns to the quality minus junk factor
+Fama, Eugene F. and French, Kenneth R., A Five-Factor Asset Pricing Model (September 2014). Fama-Miller Working Paper, Available at SSRN: https://ssrn.com/abstract=2287202 or http://dx.doi.org/10.2139/ssrn.2287202
+Introduces two new factors - RMW (quality) and CMA (conservative investment) to the original 3 factor model.
+https://blogs.cfainstitute.org/investor/2022/01/10/fama-and-french-the-five-factor-model-revisited/
+Explains how the RMW (quality) factor is effective in making up for the low returns for HML (value) in recent history
+https://alphaarchitect.com/whats-the-story-behind-ebit-tev/
+Use of EBIT / TEV as an effective screener for quality stocks.
+The quality factor focuses on different aspects of a firm’s profitability - net profit margins, earnings volatility, earnings growth, return on equity, return on assets, operating profit - the list goes on.
+Different definitions of the quality factor have been tested in developed markets by researchers and most of them have performed fairly well.
+It has gained more acceptance as a replacement of the traditional value factor that focused on book value.
+Keeping these things in mind, I tested a few different variations of the quality factor for the Indian market. Let’s start with looking at the data I used:
+All stocks listed on the NSE (including non-surviving companies to eliminate survivorship bias)
+Debt to Capital TTM, Return on Equity TTM, Quarterly Normalized Net Profit Margin
+Earnings variability is calculates as standard deviation of Quarterly Normalized Net Profit Margin for last 4, 8, and 12 quarters
+Returns History: April 2015 to June 2025 (11 years)
+Figure 1: Histograms of fundamental metrics (extreme values removed)
+Figure 2: Histograms for Earnings Variability metrics
+We will test 4 strategies. The following strategy related parameters stay the same across all of them:
+Long-only portfolios that buy the top decile of stocks ranked by the factor value
+Strategies that combine multiple metrics use the average of the z-scores of those metrics to calculate a composite factor
+Following assumptions are used to evaluate performance:
+Keeping these things in mind, we define the following strategies:
+Strategy 3: Only Low Earnings Variability
+Strategy 4 : Return on equity + Low Earnings Variability
+Strategy 5: Composite Quality: Return on equity + Low Earnings Variability + Low Debt / Equity
+Table 1: Performance Evaluation of the strategies
+Figure 2: Growth of INR 1 Invested in Each Strategy
+All quality strategies generate excess returns, higher Sharpe ratios and Information ratios
+Return on Equity Only generates the highest Sharpe and Annualized Returns
+Net Profit Margin Only produces the highest Information Ratio
+Earnings Variability and Debt/Equity when combined with ROE don’t add much value - as is evident by the performance on the composite quality factor’s performance
+Find the Github repo and my Linked In profile below.
+Github : https://github.com/rajmehta982/quality-factor-india
+Linked In: https://www.linkedin.com/in/rajmehta982/
+Chan, E. P. (2009). Quantitative Trading: How to Build Your Own Algorithmic Trading Business . John Wiley & Sons.
+Tulchinsky, I., & Wohl, J. (2019). Finding Alphas: A Quantitative Approach to Building Trading Strategies . Wiley.
+Asness, Cliff S. and Frazzini, Andrea and Pedersen, Lasse Heje, Quality Minus Junk (June 5, 2017)
+Frazzini, Andrea and Kabiller, David and Pedersen, Lasse Heje, Buffett's Alpha (January 9, 2019)
+Fama, Eugene F. and French, Kenneth R., A Five-Factor Asset Pricing Model (September 2014)
