@@ -626,3 +626,8 @@ Updated: 2026-12-16 raat (r278+)
 - [ ] champion/r318 paper ke saath SHADOW book: CR_G (COMBO+RESMOM, kam-delivery bahar), 501-1000 universe
 - [ ] 'aaj kya hai' / decision.py: kharid sujhav me delivery% (63 din) group ke neeche 20% ho to chetavni
 - [ ] gold/silver + paper niyam walk-forward (agla daur)
+- [x] r343 gold/silver trend plateau+walk-forward: FAIL (buy&hold se behtar nahi) — kist/allocation hi theek
+- [x] r344 USFADE walk-forward: BankNifty 2011+ +0.10%/sauda t2.3, edge SHORT hisse me; Nifty kamzor -> analysis
+- [ ] DATA: data/NIFTY.csv 2007-2010 OPEN kharab (open~pichhla close) -> sahi source (Yahoo ^NSEI open / NSE index archive) se bharna; purani Nifty-gap jaanch (2011 se pehle) par shak
+- [ ] paper me IDX_USFADE_SHORT (sirf US chadha -> BankNifty short) alag line, live forward
+- [ ] group_retest_clean: circuit din (close=high, >=4.9% badhat) hata ke MICRO/SMALL continuation dobara; Metals 52w breakout sandeh-jaanch
