@@ -21,7 +21,7 @@ def walk(zf, pre=''):
             yield pre + n, b
 def read(n, b):
     if n.lower().endswith(('.xlsx', '.xls')): return pd.read_excel(io.BytesIO(b))
-    if n.lower().endswith('.txt') or re.match(rb'\s*(CE|PE)\s*\d', b[:20]):  # Zenodo: 'CE 10550,2017/11/15,09:26,o,h,l,c,vol' (comma), header nahi
+    if n.lower().endswith('.txt') or re.match(rb'\s*(NIFTY\s*)?(CE|PE)?\s*\d{4,6}\s*(CE|PE)?\s*[,\t]\s*\d{2,4}[/-]', b[:40], re.I):  # Zenodo: 'CE 10550,2017/11/15,09:26,o,h,l,c,vol' (comma), header nahi
         d = pd.read_csv(io.BytesIO(b), header=None, encoding='latin-1', sep=None, engine='python')
         nm = ['name', 'date', 'time', 'open', 'high', 'low', 'close', 'volume', 'oi']
         d.columns = nm[:d.shape[1]] + [f'x{i}' for i in range(d.shape[1] - len(nm))]
@@ -62,12 +62,12 @@ for n, b in walk(zipfile.ZipFile(ZP)):
     sc = ((int(m.group(1)), m.group(2).upper()[0]) if m.group(1) else (int(m.group(4)), m.group(3).upper()[0])) if m else None
     try: d = read(n, b)
     except Exception as e:
-        bad += 1; badlog.append(f'{n} | read: {str(e)[:120]} | {b[:80]!r}'); continue
+        bad += 1; (badlog.append(f'{n} | read: {str(e)[:120]} | {b[:80]!r}') if not badlog or not badlog[-1].startswith(n.rsplit('!', 1)[0]) else None); continue
     try: ok = day_rows(d, n, sc)
     except Exception as e: ok = False; badlog.append(f'{n} | rows: {str(e)[:120]}')
     if not ok:
         bad += 1
-        if not badlog or not badlog[-1].startswith(n): badlog.append(f'{n} | cols {list(d.columns)[:10]} | {b[:80]!r}')
+        if not badlog or not badlog[-1].startswith(n.rsplit('!', 1)[0]): badlog.append(f'{n} | cols {list(d.columns)[:10]} | {b[:80]!r}')
 st = [f'files: {len(names)}', *names[:40], *st, '', f'option-days {len(rows)} bad files {bad}', '', 'bad sample:', *badlog[:25]]
 open(os.path.join(OUT, 'zenodo_structure.txt'), 'w').write('\n'.join(st))
 MON = re.compile(r'(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\s*(\d{4})', re.I)
