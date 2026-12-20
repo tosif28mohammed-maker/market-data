@@ -1,0 +1,38 @@
+{
+ "video_id": "fBzl0oEzUUU",
+ "url": "https://www.youtube.com/watch?v=fBzl0oEzUUU",
+ "title": "Stop Using Default Streak Settings: Try This Swing Setup",
+ "channel": "Trading Chanakya",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-20 07:12",
+ "result": {
+  "title": "Stop Using Default Streak Settings: Try This Swing Setup",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions using a combination of volume, volume-weighted average price (VWAP), and other technical indicators, but specific numbers are not provided.",
+   "The video suggests using a 1:2 risk-reward ratio, but does not specify exact stop-loss or target levels."
+  ],
+  "rules": [
+   {
+    "rule": "If the close is higher than 50 EMA, 20 EMA, and 10-day ROC, then enter the trade. Exit the trade when the close is lower than 50 EMA, 20 EMA, and 10-day ROC. Stop loss is 10% and target is 10%.",
+    "type": "positional",
+    "market": "Nifty 500",
+    "timeframe": "daily",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "10%",
+    "conditions": "close > 50 EMA, 20 EMA, 10-day ROC",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "numerical",
+    "group": "swing",
+    "verified": ""
+   }
+  ]
+ }
+}
