@@ -31,7 +31,7 @@ def read(n, b):
         except UnicodeDecodeError: continue
     raise ValueError('decode fail')
 TK = re.compile(r'(?:(\d{4,6})\s*(CE|PE)|(CE|PE)\s*(\d{4,6}))', re.I)
-rows = []; bad = 0; names = []; st = []
+rows = []; bad = 0; names = []; st = []; badlog = []
 def day_rows(d, n, strike_cp):
     cols = {c.lower().strip(): c for c in d.columns}
     g = lambda *k: next((cols[c] for c in cols if any(x in c for x in k)), None)
@@ -59,11 +59,16 @@ for n, b in walk(zipfile.ZipFile(ZP)):
         try: st += ['', f'== {n}', read(n, b).head(5).to_string()]
         except Exception as e: st += [f'== {n} read fail {e}']
     m = TK.search(os.path.basename(n))
-    try: d = read(n, b)
-    except Exception: bad += 1; continue
     sc = ((int(m.group(1)), m.group(2).upper()[0]) if m.group(1) else (int(m.group(4)), m.group(3).upper()[0])) if m else None
-    if not day_rows(d, n, sc): bad += 1
-st = [f'files: {len(names)}', *names[:40], *st, '', f'option-days {len(rows)} bad files {bad}']
+    try: d = read(n, b)
+    except Exception as e:
+        bad += 1; badlog.append(f'{n} | read: {str(e)[:120]} | {b[:80]!r}'); continue
+    try: ok = day_rows(d, n, sc)
+    except Exception as e: ok = False; badlog.append(f'{n} | rows: {str(e)[:120]}')
+    if not ok:
+        bad += 1
+        if not badlog or not badlog[-1].startswith(n): badlog.append(f'{n} | cols {list(d.columns)[:10]} | {b[:80]!r}')
+st = [f'files: {len(names)}', *names[:40], *st, '', f'option-days {len(rows)} bad files {bad}', '', 'bad sample:', *badlog[:25]]
 open(os.path.join(OUT, 'zenodo_structure.txt'), 'w').write('\n'.join(st))
 pd.DataFrame(rows).to_csv(os.path.join(OUT, 'nifty_opt_daily_2017_2020.csv.gz'), index=False)
 print('option-days', len(rows), 'bad files', bad)
