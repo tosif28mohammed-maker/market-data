@@ -34,7 +34,11 @@ def idx_frame(name):
 _cache = {}
 def data(target):
     if target in _cache: return _cache[target]
-    if target == 'STOCKS':
+    if target == 'STOCKS' and os.environ.get('PANEL') == 'survfree':   # 20 Dec 2026 r340: survivorship-free sab-NSE panel (delisted sahit)
+        sys.path.insert(0, os.path.join(ROOT, 'study', 'champion'))
+        import surv_ohlc
+        P = surv_ohlc.load(); D = {k: P[k] for k in ('o', 'h', 'l', 'c', 'v')}; D['on'] = P['on']
+    elif target == 'STOCKS':
         sys.path.insert(0, os.path.join(ROOT, 'study'))
         import ni_common as c
         if not os.path.isdir(c.U) and not os.path.exists(c.CACHE): raise RuntimeError('stock panel (universe500) nahi mila')
@@ -96,7 +100,7 @@ def simulate(D, ns, sp):
     X = ev(sp.get('exit'), ns, D['c']); X = X.values if X is not None else None
     st = float(sp['stop_pct']) if sp.get('stop_pct') not in (None, '', 0) else None
     tg = float(sp['target_pct']) if sp.get('target_pct') not in (None, '', 0) else None
-    R = np.full(C.shape, np.nan); alive = np.isfinite(E0) & (E0 > 0)
+    R = np.full(C.shape, np.nan); alive = np.isfinite(E0) & (E0 > 0); KX = np.zeros(C.shape, dtype=np.int16)   # KX: kitne din baad nikle (r340)
     def sh(A, k): return np.vstack([A[k:], np.full((k, A.shape[1]), np.nan)])
     with np.errstate(invalid='ignore', divide='ignore'):
         for k in range(1, hold + 1):
@@ -106,20 +110,21 @@ def simulate(D, ns, sp):
             cr = s * (ck / E0 - 1) * 100
             miss = alive & ~np.isfinite(ck); alive &= ~miss                      # data khatam -> trade NaN
             if st is not None:
-                hit = alive & (worst <= -st); R[hit] = -st; alive &= ~hit
+                hit = alive & (worst <= -st); R[hit] = -st; KX[hit] = k; alive &= ~hit
             if tg is not None:
-                hit = alive & (best >= tg); R[hit] = tg; alive &= ~hit
+                hit = alive & (best >= tg); R[hit] = tg; KX[hit] = k; alive &= ~hit
             if X is not None:
-                hit = alive & sh(X.astype(float), k).astype(bool) & np.isfinite(cr); R[hit] = cr[hit]; alive &= ~hit
+                hit = alive & sh(X.astype(float), k).astype(bool) & np.isfinite(cr); R[hit] = cr[hit]; KX[hit] = k; alive &= ~hit
             if k == hold:
-                R[alive] = cr[alive]
-    if C.shape[1] > 1:                                                          # STOCKS: split/bonus galti wale trade hatao
+                R[alive] = cr[alive]; KX[alive] = k
+    if C.shape[1] > 1 and 'on' not in D:                                       # STOCKS: split/bonus galti wale trade hatao (survfree panel pehle se saaf: asli crash rakho)
         with np.errstate(invalid='ignore', divide='ignore'):
             d1 = np.abs(np.vstack([np.full((1, C.shape[1]), np.nan), C[1:] / C[:-1] - 1]))
         big = np.nan_to_num(d1, nan=0) > 0.35
         cnt = np.cumsum(big, axis=0)
         win = cnt - np.vstack([cnt[hold:], np.full((hold, C.shape[1]), cnt[-1])])   # (t, t+hold] me koi bada jhatka?
         R[win != 0] = np.nan
+    simulate.last_kx = KX
     return R, hold
 
 

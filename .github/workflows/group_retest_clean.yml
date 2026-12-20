@@ -1,0 +1,37 @@
+name: group_retest_clean
+# r340 (20 Dec 2026): wahi group + per-share robot, par SAAF data par — survfree (delisted sahit) panel, size-group kharch (0.3/0.5/0.8%),
+# benchmark = size-group EW buy&hold usi daur me, group-PASS ke liye holdout bhi +. Out: study/group_retest_clean/
+on:
+  schedule:
+    - cron: '13 0 * * *'   # roz 3:13 AM Kuwait, jab tak sab niyam (done.txt) na ho jaayein
+  workflow_dispatch:
+    inputs:
+      only: { description: 'rule ids (comma)', required: false, default: '' }
+permissions:
+  contents: write
+concurrency: { group: group_retest_clean, cancel-in-progress: false }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: pip install -q pandas numpy pyarrow
+      - name: data branches
+        run: |
+          R="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
+          git clone -q --depth 1 --single-branch --branch survfree "$R" /home/runner/survfree
+          git clone -q --depth 1 --single-branch --branch nse_hist "$R" /home/runner/nse_hist
+          git clone -q --depth 1 --filter=blob:none --sparse --branch universe500 "$R" /home/runner/u500 && (cd /home/runner/u500 && git sparse-checkout set u1000 u2000/daily)
+      - env: { PANEL: survfree, SURV: '/home/runner/survfree', NSEH: '/home/runner/nse_hist', U500: '/home/runner/u500', MAX_RULES: '200', ONLY: '${{ github.event.inputs.only }}' }
+        timeout-minutes: 320
+        run: python scripts/group_retest.py
+      - if: always()
+        run: |
+          git config user.name "market-data-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add study/group_retest_clean
+          git commit -m "group retest CLEAN $(date -u +%Y-%m-%d_%H%M)" || echo "no change"
+          for i in 1 2 3 4 5; do git pull --rebase --autostash && git push && break; sleep 7; done

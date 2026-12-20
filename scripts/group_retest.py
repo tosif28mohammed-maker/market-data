@@ -15,7 +15,8 @@ env: U500, NI_CACHE, MAX_RULES (default 60 per run), ONLY (rule ids)"""
 import os,sys,json,time,numpy as np,pandas as pd,warnings; warnings.filterwarnings('ignore')
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0,os.path.join(ROOT,'scripts'))
 import auto_tester as at
-OUT=os.path.join(ROOT,'study','group_retest'); os.makedirs(OUT,exist_ok=True)
+CLEAN=os.environ.get('PANEL')=='survfree'   # 20 Dec 2026 r340: saaf (delisted sahit) panel + group-war kharch + holdout shart
+OUT=os.path.join(ROOT,'study','group_retest_clean' if CLEAN else 'group_retest'); os.makedirs(OUT,exist_ok=True)
 MAXR=int(os.environ.get('MAX_RULES','60')); ONLY=set(filter(None,os.environ.get('ONLY','').split(',')))
 U=os.environ.get('U500','/home/claude/u500'); rng=np.random.default_rng(17)
 PER=[('DISC','2003-01-01','2016-12-31'),('VAL','2017-01-01','2024-06-30'),('HOLD','2024-07-01','2030-01-01')]
@@ -28,7 +29,17 @@ print('rules this run',len(specs))
 D=at.data('STOCKS'); ns=at.namespace(D); C=D['c']; ix=C.index; cols=list(C.columns)
 turn=(D['c']*D['v']).rolling(120,min_periods=60).median(); rk=turn.rank(axis=1,ascending=False).values
 L=pd.read_csv(f'{U}/u1000/list1000.csv').set_index('symbol').industry if os.path.exists(f'{U}/u1000/list1000.csv') else pd.Series(dtype=str)
-GM={'TOP50':rk<=50,'LARGE':rk<=100,'MID':(rk>100)&(rk<=250),'SMALL':rk>250}
+if CLEAN:   # list1000 me sirf aaj ke share; band share ke liye info.csv / dead_sector_ai
+    _x=pd.concat([pd.read_csv(f'{ROOT}/data/fund/dead_sector_ai.csv')[['symbol','sector']],pd.read_csv(f'{ROOT}/data/fund/info.csv')[['symbol','sector']]]).dropna().drop_duplicates('symbol',keep='last').set_index('symbol').sector
+    L=pd.concat([L.dropna(),_x[~_x.index.isin(L.dropna().index)]])
+GM={'TOP50':rk<=50,'LARGE':rk<=100,'MID':(rk>100)&(rk<=250),'SMALL':rk>250} if not CLEAN else {'TOP50':rk<=50,'LARGE':rk<=100,'MID':(rk>100)&(rk<=250),'SMALL':(rk>250)&(rk<=1000),'MICRO':rk>1000}
+COSTM=np.where(rk<=100,0.30,np.where(rk<=250,0.50,0.80)) if CLEAN else 0.25   # round-trip %, size ke hisaab se
+ONM=D['on'].values if CLEAN else None
+EWCUM=[]
+if CLEAN:
+    _r=(C.pct_change().where(D['on'])).values
+    for _g in (rk<=100,(rk>100)&(rk<=250),(rk>250)&(rk<=1000),rk>1000):
+        _e=np.nan_to_num(np.nanmean(np.where(_g,_r,np.nan),axis=1)); EWCUM.append((_g,np.cumprod(1+_e)))
 for ind in L.dropna().unique():
     m=np.array([L.get(c)==ind for c in cols]); 
     if m.sum()>=8: GM['IND:'+ind[:24]]=np.repeat(m[None,:],len(ix),0)
@@ -60,8 +71,15 @@ for k,s in enumerate(specs):
         S=at.ev(sp['entry'],ns,C).values
         R,hold=at.simulate(D,ns,sp); 
         if sp.get('side')=='short': pass
-        S=S&np.isfinite(R); R=R-0.25
-        allm=np.nanmean(R,axis=1)
+        S=S&np.isfinite(R)
+        if CLEAN: S=S&ONM&(np.nan_to_num(rk,nan=1e9)<=2000)
+        if CLEAN:   # r340: benchmark = usi share ke size-group ka EW buy&hold usi daur (t -> t+nikas din); purana 'random share par wahi nikas' benchmark ~0.1% hawa deta tha
+            KX=at.simulate.last_kx.astype(int); ti=np.arange(len(ix))[:,None]; xi=np.clip(ti+np.maximum(KX,1),0,len(ix)-1)
+            B=np.full(R.shape,np.nan)
+            for gm_,cu in EWCUM: B=np.where(gm_,(cu[xi]/cu[ti]-1)*100,B)
+            R=R-B
+        R=R-COSTM
+        allm=np.zeros(len(ix)) if CLEAN else np.nanmean(R,axis=1)   # CLEAN: benchmark aur kharch pehle hi R me (purane me kharch allm se kat jata tha)
         # groups
         gpass=[]
         for g,gm in GM.items():
@@ -73,6 +91,7 @@ for k,s in enumerate(specs):
                 m=pidx[p][tk]; x=ed[m]; row[f'{p}_n']=int(m.sum()); row[f'{p}_edge']=round(float(np.nanmean(x)),3) if m.sum() else np.nan; row[f'{p}_t']=round(tstat(x[np.isfinite(x)]),2)
             row['GROUP_PASS']=bool((row['DISC_edge'] or 0)>=0.3 and row['DISC_t']>=2 and (row['VAL_edge'] or -1)>0)
             G.append(row); 
+            if row['GROUP_PASS'] and CLEAN and not (row['HOLD_n']>=10 and (row['HOLD_edge'] or -1)>0): row['GROUP_PASS']=False   # saaf robot: holdout bhi + chahiye
             if row['GROUP_PASS']: gpass.append(f"{g}(V{row['VAL_edge']:+.2f}/H{row['HOLD_edge'] if row['HOLD_n'] else 'na'})")
         # per share + placebo
         res=share_scan(S,R,allm,hold); real=[c for c,r in res.items() if passes(r)]
@@ -96,7 +115,7 @@ def app(df,fn):
 app(pd.DataFrame(G),'groups.csv'); app(pd.DataFrame(SP),'shares_pass.csv'); app(pd.DataFrame(SUMM),'rules_summary.csv')
 open(f'{OUT}/done.txt','w').write('\n'.join(sorted(done)))
 A=pd.read_csv(f'{OUT}/rules_summary.csv')
-lines=['# Group + per-share re-test — robot ('+time.strftime('%Y-%m-%d')+')','',f'Niyam jaanche: {len(A)} | SUCCESS (koi group ya kai shares par, placebo se zyada): {(A.verdict=="SUCCESS").sum()} | FAIL: {(A.verdict=="FAIL").sum()}','',
+lines=['# Group + per-share re-test — robot ('+time.strftime('%Y-%m-%d')+')'+(' — SAAF data (survfree, delisted sahit, size-kharch, group-EW benchmark, holdout shart)' if CLEAN else ''),'',f'Niyam jaanche: {len(A)} | SUCCESS (koi group ya kai shares par, placebo se zyada): {(A.verdict=="SUCCESS").sum()} | FAIL: {(A.verdict=="FAIL").sum()}','',
        '## SUCCESS list (aage Claude judge kare; holdout column dekho)','']+[f"- {r.rule_id} {r.key}: groups [{r.groups_pass}] | shares {r.shares_pass} (tukke se ~{r.placebo})" for r in A[A.verdict=='SUCCESS'].itertuples()]+\
       ['','## FAIL list (kahin nahi chala — kisi group me bhi nahi, shares placebo jitne)','']+[f"- {r.rule_id} {r.key}" for r in A[A.verdict=='FAIL'].itertuples()]
 open(f'{OUT}/summary.md','w').write('\n'.join(lines)+'\n'); print('\n'.join(lines[:30]))

@@ -616,3 +616,8 @@ Updated: 2026-12-16 raat (r278+)
 - [ ] MR (MOM+RESMOM) champion/r318 sim me (tax+kharch), phir paper
 - [ ] mausam soochi forward score (har mahine) + 'aaj kya hai' me jaankari line
 - [ ] group_retest ko survfree + kharch par (HISSA 3) — abhi ki SUCCESS list me hawa (group-PASS holdout+ sirf 55%)
+- [x] r339 RESMOM portfolio (tax+kharch): mid/small me CR > COMBO har roop (+1..+3.8%/saal) par t<2 -> analysis, holdout band
+- [x] r340 RSI2 jhagda: purane group_retest me 3 galti (benchmark hawa, kharch cancel, jhund) -> asli portfolio FAIL
+- [x] ROBOT saaf roop: group_retest PANEL=survfree + group_retest_clean.yml (roz 3:13 AM Kuwait), surv_ohlc.py
+- [ ] group_retest_clean ke nateeje aane par purani SUCCESS list (178) se milaan: jo dono me PASS wahi aage
+- [ ] 'close above doji high' SMALL/MICRO: circuit/illiquid din hata ke dobara (shak)
