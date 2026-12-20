@@ -993,3 +993,21 @@
 {"rule_id": "AI-35BB42", "spec": {"entry": "(loss == 1) & (ocf_np < 0)", "side": "long", "hold_months": 12}, "partial": "Specific cause of loss (capex, depreciation, capacity creation) cannot be identified from the data.", "model": "openai/gpt-oss-120b"}
 {"rule_id": "AI-7A44AB", "spec": {"entry": "(loss == 0) & (rev_cagr > 20) & (np_cagr > 20)", "side": "long", "hold_months": 12}, "partial": "IPO premium (upper‑circuit/freeze) and NPA levels are not available.", "model": "openai/gpt-oss-120b"}
 {"rule_id": "AI-E334BA", "spec": {"entry": "(opm_chg < 0)", "side": "avoid", "hold_months": 12}, "partial": "Quarter‑on‑quarter earnings/sales growth data not present; using operating‑margin change as a proxy.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-94EA23", "spec": null, "partial": "Requires data on GLP-1 portfolio exposure (generic pharma/formulation companies) which is not present in the provided fundamentals.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-E4D42A", "spec": {"entry": "(pe > 40)", "side": "avoid", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-E04230", "spec": {"entry": "(pe >= 15) & (pe <= 20)", "side": "long", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-CBC04E", "spec": {"entry": "(rev_g >= 2) & (rev_g <= 3)", "side": "avoid", "hold_months": 12}, "partial": "Sector (traditional IT services) information is not available in the variable list.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-6D0CB3", "spec": {"entry": "(de <= 0.5) & (opm >= 15) & (opm <= 20)", "side": "long", "hold_months": 12}, "partial": "Working‑capital days, capex‑cycle completion, and capacity‑doubling/tripling data are not available.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-8AF244", "spec": null, "partial": "Gross Profitability (Gross Profits / Total Assets) is not among the listed variables.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-78A3FF", "spec": {"entry": "(np_g >= 20)", "side": "long", "hold_months": 12}, "partial": "Price‑breakout information is not available; only earnings‑momentum (net profit growth) is used.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-22C4B8", "spec": null, "partial": "Sector (silver mining) and market‑depression timing data are not present in the variable list.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-21B758", "spec": {"entry": "(np_cagr > 0) & (div_y > 0)", "side": "long", "hold_months": 12}, "partial": "Ten‑year consistency of earnings growth cannot be verified with the available 3‑year CAGR data.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-278DDE", "spec": {"entry": "(np_g >= 20) & (np_g <= 25)", "side": "long", "hold_months": 12}, "partial": "Recurring‑purchase business‑model information is not available.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-7ED6EC", "spec": null, "partial": "Requires insider buying data within 1-2 months; not available in fundamentals list.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-B55CD7", "spec": {"entry": "(mom12 >= 30) & (mom12 <= 50) | (np_g < 0) | (opm_chg < 0)", "side": "avoid", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-F731C1", "spec": null, "partial": "Requires sector underperformance data over 3-4 years; not available.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-82C54F", "spec": {"entry": "(rev_cagr > 0)", "side": "long", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-66D33C", "spec": {"entry": "(rev_g > 0) & (np_g > 0) & (opm_chg > 0)", "side": "long", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-194BC4", "spec": null, "partial": "Requires peer‑group ROCE comparison within the same sector; not available.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-6493B1", "spec": {"entry": "(de < 1) & (ocf_np > 1)", "side": "long", "hold_months": 12}, "partial": "Interest‑payment‑capacity metric not available; core debt‑to‑equity and cash‑flow conversion tested.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-2D6898", "spec": {"entry": "(pe < 5) | (pe > 30) | (pb < 0.5) | (pb > 5) | (peg > 2)", "side": "avoid", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
