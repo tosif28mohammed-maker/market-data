@@ -7,6 +7,7 @@ import os, re, io, sys, zipfile, urllib.request, pandas as pd
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); OUT = os.path.join(ROOT, 'data', 'options_hist')
 URL = 'https://zenodo.org/records/10899828/files/Nifty%20Options%20Data.zip?download=1'
 ZP = '/tmp/nifty_opt.zip'
+os.makedirs(OUT, exist_ok=True)
 if not os.path.exists(ZP):
     print('downloading...', flush=True); urllib.request.urlretrieve(URL, ZP)
 z = zipfile.ZipFile(ZP); names = [n for n in z.namelist() if not n.endswith('/')]
