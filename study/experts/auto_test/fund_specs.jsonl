@@ -1011,3 +1011,10 @@
 {"rule_id": "AI-194BC4", "spec": null, "partial": "Requires peer‑group ROCE comparison within the same sector; not available.", "model": "openai/gpt-oss-120b"}
 {"rule_id": "AI-6493B1", "spec": {"entry": "(de < 1) & (ocf_np > 1)", "side": "long", "hold_months": 12}, "partial": "Interest‑payment‑capacity metric not available; core debt‑to‑equity and cash‑flow conversion tested.", "model": "openai/gpt-oss-120b"}
 {"rule_id": "AI-2D6898", "spec": {"entry": "(pe < 5) | (pe > 30) | (pb < 0.5) | (pb > 5) | (peg > 2)", "side": "avoid", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-D97E24", "spec": null, "partial": "order inflow rate vs revenue and capacity utilization (<35%) not available in data", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-52EB3F", "spec": null, "partial": "sector PE, order book news, demand/profit/price gap tests not available; only company PE present", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-013032", "spec": null, "partial": "monthly capex disbursals and PLI payout data not in list", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-C0B6E8", "spec": {"entry": "(pe <= 20) & (opm_chg > 0)", "side": "long", "hold_months": 12}, "partial": "AI-driven revenue proportion not available; only valuation and margin expansion tested", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-5429CA", "spec": {"entry": "(roe > 15) & (roce > 15) & (np_cagr > 15)", "side": "long", "hold_months": 12}, "partial": "consistency over multiple years assumed; no explicit reinvestment rate metric beyond profit CAGR", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-3BECF6", "spec": null, "partial": "company type (AMC/Exchange) and benefit from financialization not captured in fundamentals list", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-BF574F", "spec": null, "partial": "post‑IPO age or years since listing not provided in data", "model": "openai/gpt-oss-120b"}
