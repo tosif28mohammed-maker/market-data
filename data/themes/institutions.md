@@ -1,76 +1,76 @@
-# Badi sansthayein — 2026-12-19 (pichhle 7 din)
+# Badi sansthayein — 2026-12-20 (pichhle 7 din)
 
 ## IMF World Economic Outlook
-- Fiscal headwinds create challenges for advanced economies - Deloitte (Wed, 16 Dec 2026)
-- Another $1.2 billion from IMF, but Pakistan's economic troubles are far from over - Telegraph India (Sat, 12 Dec 2026)
 - Poland offers a good example for Central and Eastern Europe’s future, IMF economist says - EU Perspectives (Fri, 18 Dec 2026)
 - IMF approves release of $900 million for Argentina, urges global debt market return - Reuters (Wed, 16 Dec 2026)
+- The $150 Trillion Global Economy in 2030 – Visual Capitalist - EnergyNow.com (Fri, 18 Dec 2026)
+- Sovereign debt: how to counter a coming crisis - OMFIF (Thu, 17 Dec 2026)
 
 ## World Bank report growth
 - Libya: Report Outlines Potential for Diversified Growth and Productive Jobs - World Bank Group (Thu, 17 Dec 2026)
+- World Bank raises India’s growth forecast from 6.3 to 6.6 percent for current financial year - News On AIR (Sun, 20 Dec 2026)
 - Tajikistan Economic Update 2026 - World Bank Group (Wed, 16 Dec 2026)
 - Libya’s Oil Wealth Has Yet to Deliver Jobs for Young People: World Bank Report - Devdiscourse (Thu, 17 Dec 2026)
-- Togo growth to slow to 5.2% in 2026, World Bank says - DNE Africa (Sat, 12 Dec 2026)
 
 ## World Economic Forum Davos
+- Timeline of the WEFs Annual Meeting in Davos - World Economic Forum (Thu, 17 Dec 2026)
 - Some of the trending terms you might hear at Davos 2027 - World Economic Forum (Wed, 16 Dec 2026)
 - Davos 2027: Five Indian CMs, over 100 CEOs expected as WEF asks ‘Can India have it all?’ - Moneycontrol.com (Sun, 13 Dec 2026)
-- Davos History: 8 Key Milestones That Shaped the Forum - World Economic Forum (Thu, 17 Dec 2026)
 - Davos Debrief: Insights on the 2027 World Economic Forum - Chicago Council on Global Affairs (Wed, 16 Dec 2026)
 
 ## OECD economic outlook
 - International trade at the OECD in 2026: Three analytical puzzles - OECD (Fri, 18 Dec 2026)
 - What’s happening this week in economics? - Deloitte (Wed, 16 Dec 2026)
-- The story behind a product doesn’t stop at the border - OECD (Thu, 17 Dec 2026)
 - 50% of workers use AI, but only 20% use it for core tasks - HR Katha (Wed, 16 Dec 2026)
+- The story behind a product doesn’t stop at the border - OECD (Thu, 17 Dec 2026)
 
 ## IEA report energy
 - Electricity jobs surge even as global energy employment growth slows amid economic and geopolitical uncertainty - IEA - International Energy Agency (Tue, 15 Dec 2026)
 - Global coal demand rises in 2026 as Hormuz crisis pushes up natural gas prices - IEA - International Energy Agency (Thu, 17 Dec 2026)
 - Photo Album - Press Information Bureau (Thu, 17 Dec 2026)
-- Electricity Jobs Drive Global Energy Employment Growth; India Records 7.7% Rise in 2025: IEA - Saur Energy (Tue, 15 Dec 2026)
+- IEA: 2027 Global Oil Demand to Remain Below 2025 Levels - Energy Digital (Mon, 14 Dec 2026)
 
 ## WTO trade forecast
 - 4 trade and investment trends that shaped 2026 - World Economic Forum (Fri, 18 Dec 2026)
-- WTO hikes 2026 trade growth forecast on AI boom - New Age BD (Sat, 12 Dec 2026)
-- AI Chip Demand Keeps World Goods Trade Strong Despite West Asia Conflict: WTO - Industry Odisha (Sat, 12 Dec 2026)
 - Global trade chases AI demand with Suez transits nearing normal - The Economic Times (Mon, 14 Dec 2026)
+- What’s happening this week in economics? - Deloitte (Wed, 16 Dec 2026)
+- Global air cargo growth to slow to 3.1% in 2027: IATA - Fibre2Fashion (Tue, 15 Dec 2026)
 
 ## G20 summit agreement
 - US, India sign trade deal on G20 summit sidelines - AFP.com (Tue, 15 Dec 2026)
 - US and India announce trade deal at G20 summit - Al Jazeera (Tue, 15 Dec 2026)
 - US, Vietnam Conclude Trade Agreement on Sidelines of G20 Summit - The Diplomat – Asia-Pacific Current Affairs Magazine (Tue, 15 Dec 2026)
-- India-US Interim Trade Deal Announced At G20 Summit As Trump Says He Would Endorse Modi For Re-Election - Brut (Tue, 15 Dec 2026)
+- WATCH: U.S. and India sign trade deal at G20 summit, but details are scarce - PBS (Mon, 14 Dec 2026)
 
 ## Federal Reserve Powell
-- Fed holds interest rates steady in 1st move since Iran war spiked oil prices - ABC News - Breaking News, Latest News and Videos (Fri, 18 Dec 2026)
+- Fed chair Jerome Powell says he will stay on central bank's board after term expires next month - ABC News - Breaking News, Latest News and Videos (Fri, 18 Dec 2026)
+- Federal Reserve independence triumphs over Donald Trump - Financial Times (Tue, 15 Dec 2026)
+- Justice Department Closes Inquiry of Federal Reserve Pushed by Trump - The New York Times (Tue, 15 Dec 2026)
 - US Senate Committee On Banking, Housing & Urban Affairs Holds Nomination Hearing Of Jerome Powell - Legal 500 (Thu, 17 Dec 2026)
-- Justice Department Still Open to Investigating Fed Chair Powell - The New York Times (Mon, 14 Dec 2026)
-- Forget the Trump vs. Powell Feud: The Next 2 Years of Donald Trump vs. Kevin Warsh Will Be a Doozy for Wall Street - The Motley Fool (Sun, 13 Dec 2026)
 
 ## ECB Lagarde rates
-- Lagarde defends ECB rate hike but warns of 'cloud of uncertainty' - Euronews.com (Thu, 17 Dec 2026)
-- ECB hikes interest rates again and brings deposit rate to 2.75% - ing think (Thu, 17 Dec 2026)
+- Lagarde defends ECB hike, warns of 'cloud of uncertainty' - Euronews.com (Thu, 17 Dec 2026)
+- ECB hikes interest rates again and brings deposit rate to 2.75% - ING Think (Thu, 17 Dec 2026)
 - ECB Hikes Rates as BoE Remains Firm - Global Finance Magazine (Thu, 17 Dec 2026)
 - ECB raises interest rates a quarter point to 2.75% - Financial Times (Thu, 17 Dec 2026)
 
 ## RBI governor policy
-- Rate cut off the table for now but no 'preset path': RBI Governor Malhotra - Business Standard (Fri, 18 Dec 2026)
 - RBI chief presses pause button on rate cuts - bfsi.economictimes.indiatimes.com (Fri, 18 Dec 2026)
+- Rate cut off the table for now but no 'preset path': RBI Governor Malhotra - Business Standard (Fri, 18 Dec 2026)
 - RBI keeps repo rate unchanged at 5.25% in first policy of FY27 after ceasefire in West Asia conflict - DD News (Tue, 15 Dec 2026)
 - RBI Governor Sanjay Malhotra rules out rate cuts for now, says inflation to remain above 4% target - The Economic Times (Fri, 18 Dec 2026)
 
 ## Union Cabinet approves
+- Cabinet approves Rs 1,491 crore scheme to modernise India Post Infrastructure - DD News (Sun, 20 Dec 2026)
 - Union Cabinet approves Integrated Transport and Logistics Authority - News On AIR (Thu, 17 Dec 2026)
-- Cabinet Approves Rs 30,000 Crore for Northeast Development Schemes During 2026-31 - DD News (Mon, 14 Dec 2026)
 - VISTAR Scheme - Press Information Bureau (Fri, 18 Dec 2026)
-- Union Cabinet approves Sagarmala 2.0 for ports and island development - PropNewsTime (Sat, 12 Dec 2026)
+- Union Cabinet approves Sagarmala 2.0 with Rs 8,872.85 Cr outlay for the period of 10 years - AgroSpectrum India (Fri, 18 Dec 2026)
 
 ## NITI Aayog report
 - NMP 2.0 could add ₹40 lakh crore to GDP over next decade: NITI Aayog report - DD News (Thu, 17 Dec 2026)
-- India’s chemical trade gap widens as imports outpace export gains: NITI Aayog report - ET Chemicals (Mon, 14 Dec 2026)
-- India’s Government Think Tank, NITI Aayog, Releases a Quantum Risk Assessment Framework - PostQuantum.com (Sat, 12 Dec 2026)
 - NITI Aayog India Launches report on Role & Future of Dredging in Maritime Infrastructure - DredgeWire (Fri, 18 Dec 2026)
+- India’s chemical trade gap widens as imports outpace export gains: NITI Aayog report - ET Chemicals (Mon, 14 Dec 2026)
+- NITI Aayog organises the first National Service Sector Conclave in Ahmedabad, in partnership with the Government of Gujarat - Press Information Bureau (Mon, 14 Dec 2026)
 
 ## China State Council stimulus
 - China has moved five times to steady its stocks. The CSI 300 is back where it started - TradingView (Wed, 16 Dec 2026)
@@ -90,16 +90,16 @@
 - Jefferies sees Indian equities outperforming EM peers in 2027, sets Nifty target at 29,500 - Reuters (Wed, 16 Dec 2026)
 
 ## McKinsey report industry
-- How to build business meaning so AI agents act - McKinsey & Company (Fri, 18 Dec 2026)
-- AI could unlock $12 trillion in economic value by 2035, innovation to drive biggest gains: McKinsey - Firstpost (Sat, 12 Dec 2026)
-- AI could put $12 trillion in economic value up for grabs by 2035: Report - The Times of India (Sat, 12 Dec 2026)
-- AI could unlock $12 trillion by 2035, innovation to drive bulk of gains: Report - The Economic Times (Sun, 13 Dec 2026)
+- Southeast Asia quarterly economic review: A stronger growth pulse, an uneven recovery - McKinsey & Company (Tue, 15 Dec 2026)
+- Europe’s Industrial Crisis Is Not a Labour Cost Problem - Social Europe (Wed, 16 Dec 2026)
+- Airlines earn barely more than a cup of coffee per passenger as premium travel reshapes profits: McKinsey - The Economic Times (Sun, 20 Dec 2026)
+- Why Most OEM Aftermarket Revenue Stays Invisible to the CFO - Nasscom (Wed, 16 Dec 2026)
 
 ## Morgan Stanley India strategy
 - The Signals Shaping 2027 - Morgan Stanley (Mon, 14 Dec 2026)
 - India Was The World's Favourite Underweight. Morgan Stanley Sees Six Triggers For A 2027 Comeback - NDTV Profit (Tue, 15 Dec 2026)
-- Beyond the Headlines: A Fresh Look at Direct Lending - Morgan Stanley (Sat, 19 Dec 2026)
 - Morgan Stanley (MS) Makes Preferred Equity Investment in Colovore - TradingView (Thu, 17 Dec 2026)
+- Lenskart block deal: Societe Generale, Morgan Stanley unit, others buy shares worth Rs 901 crore. Who were - The Economic Times (Fri, 18 Dec 2026)
 
 ## Nvidia TSMC capex guidance
 - TSMC: 1 AI Chip Stock to Hold Through 2030, Fool Says - shattered.io (Thu, 17 Dec 2026)
@@ -110,12 +110,12 @@
 ## sovereign wealth fund invests India
 - QUESTION NO-1483 INVESTMENT IN INDIA - Ministry of External Affairs (Thu, 17 Dec 2026)
 - Fewer sovereign funds among registered FPIs, though assets resilient - Business Standard (Thu, 17 Dec 2026)
-- Small and Medium Enterprises Growth Fund - Press Information Bureau (Wed, 16 Dec 2026)
+- Small and Medium Enterprises Growth Fund - Press Information Bureau (Sat, 19 Dec 2026)
 - Weekly market commentary - BlackRock (Sun, 13 Dec 2026)
 
 ## PLI scheme approval
 - Manufacturing Momentum:Building a Self-Reliant India - Press Information Bureau (Mon, 14 Dec 2026)
 - From Affordable Medicines to Medical Devices: India Strengthens Pharmaceutical Manufacturing in 2026 - DD News (Wed, 16 Dec 2026)
-- Infra scheme with a difference - Business Standard (Fri, 18 Dec 2026)
-- Shish Industries shareholders approve amalgamation with 100% votes - scanx.trade (Tue, 15 Dec 2026)
+- Cabinet approves Rs 1,491 crore scheme to modernise India Post Infrastructure - DD News (Sun, 20 Dec 2026)
+- Electronics Components Manufacturing Scheme - Press Information Bureau (Sun, 20 Dec 2026)
 
