@@ -1,0 +1,39 @@
+{
+ "video_id": "AgDZVDuxrec",
+ "url": "https://www.youtube.com/watch?v=AgDZVDuxrec",
+ "title": "Perfect Entry & Exit with 5-20 EMA Strategy (Intraday Reversal Mastery)",
+ "channel": "AbhishekXTrades",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-20 14:11",
+ "result": {
+  "title": "Perfect Entry & Exit with 5-20 EMA Strategy (Intraday Reversal Mastery)",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions the use of 5 and 20 EMA for intraday trading, but no specific setup, entry, exit, stop-loss, or target is provided.",
+   "The video emphasizes the importance of a minimum 1:2 risk-reward ratio, but does not provide specific numbers or conditions."
+  ],
+  "rules": [
+   {
+    "rule": "Use 5 and 20 EMA for intraday trading. Enter when 5 EMA crosses above 20 EMA. Exit when 5 EMA crosses below 20 EMA. No specific stop-loss or target mentioned.",
+    "type": "positional",
+    "market": "index",
+    "timeframe": "5-min",
+    "entry": "5 EMA crosses above 20 EMA",
+    "exit": "5 EMA crosses below 20 EMA",
+    "stop": "number nahi diya",
+    "target": "number nahi diya",
+    "conditions": "5 and 20 EMA",
+    "testable": "partly",
+    "data_needed": "5-min OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "low",
+    "kind": "positional",
+    "group": "5-20 EMA strategy",
+    "verified": ""
+   }
+  ]
+ }
+}
