@@ -1,0 +1,38 @@
+{
+ "video_id": "Xa2fB097ajs",
+ "url": "https://www.youtube.com/watch?v=Xa2fB097ajs",
+ "title": "The BEST Volume Profile Trading Guide You'll EVER FIND",
+ "channel": "Data Trader",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-20 08:28",
+ "result": {
+  "title": "The BEST Volume Profile Trading Guide You'll EVER FIND",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Fixed range volume profile should be applied on the session of the previous day, not the current day.",
+   "Stop loss can be placed at POC (Point of Control) or swing low, and take profit can be set at 2R (2 risk-reward)."
+  ],
+  "rules": [
+   {
+    "rule": "Fixed range volume profile should be applied on the session of the previous day, not the current day. Swing low can be used as stop loss, and take profit can be set at 2R.",
+    "type": "positional",
+    "market": "any share/index",
+    "timeframe": "15-min/1-day",
+    "entry": "swing low",
+    "exit": "2R take profit",
+    "stop": "POC or swing low",
+    "conditions": "volume profile, fixed range",
+    "testable": "yes",
+    "data_needed": "daily OHLC, volume profile",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "volume profile trading",
+    "verified": ""
+   }
+  ]
+ }
+}
