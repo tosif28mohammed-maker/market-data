@@ -661,3 +661,13 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 
 
 - **20 Dec 20:41 research run:** r346 PLAYBOOK theek N15 roop 28.3%/-35 vs Nifty 16.9/-38, t1.9 (2008 ke saath -67; 1/3 gold se -40), N aur rebalance-din nahi badle, holdout band; r347 CHAMPION-3 badlav nahi (t1.7); r348 FPI roz FAIL; r349 sector-seema FAIL; r350 sector ka <=-3% hafta -> 12 hafte -2.5% (analysis, d07 #38). Chain pharma-us.md. 2 page nahi khule (Canadian Mining Report, Liquide).
+
+
+### 20 Dec 21:11 source run ( delisted शेयर समेत data, 2024-07 के बाद का हिस्सा इन नियमों के चुनाव में इस्तेमाल नहीं)
+(1) r353: आपके laptop वाले videos के monthly Nifty option ढाँचे (bear put spread, 1-3-2 put ratio, call butterfly) और triple calendar, असली भाव पर 2020-Jun24, 52 महीने: ख़र्च के बाद किसी में भरोसे लायक़ कमाई नहीं. Put ratio का सबसे बुरा महीना margin का −22%, triple calendar (expiry तक) −27%. बीच के adjustment नहीं जाँचे (सिर्फ़ दिन के अंत का भाव है) → बेकार.
+(2) r355: "momentum में कम-turnover वाला आधा हिस्सा बेहतर" (freefincal: 19.4% बनाम 8.5%) हमारी PLAYBOOK में नहीं चला: −1.7%/साल (t −1.2). ज़्यादा-turnover वाले आधे की गिरावट 12.5 अंक गहरी → सिर्फ़ जोखिम की जानकारी.
+(3) r351: पिटे sector में 12 हफ़्ते ख़रीद रोकना: PLAYBOOK में +0.3%/साल (t 0.4) → बेकार.
+(4) r352: 3-4 साल से पिछड़े sector ख़रीदना: −0.4 से +1.0%/साल, 2019-24 में घाटा → बेकार.
+(5) r354: Gold 15 Dec से 25 Jan: 2001-24 में औसत +3.85% (आम 1.2%), पर साल की बाक़ी खिड़कियों से तुलना में संयोग हो सकता है (p 0.20) और 1975-2000 में कमज़ोर → analysis, सौदा नहीं. ग़लती: पहली गिनती में 2025-26 भी जुड़ गए थे (t 3.9); ठीक करके t 3.6.
+(6) क़रीब 300 नए AI-नियम और 110 ख़बर-शीर्षक देखे, 13 claim दर्ज. नए source 2: freefincal, Quant India. एक page (Thuztra) नहीं पढ़ा गया.
+(7) Robot: collector 83 source, 0 fail; असली option भाव वाला robot अब नई जाँच भी चला सकता है. Gemini के कुछ model 503 दे रहे हैं. काम का: कुछ नहीं; PLAYBOOK नहीं बदली.

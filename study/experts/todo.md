@@ -643,7 +643,18 @@ Updated: 2026-12-16 raat (r278+)
 - [x] r346 PLAYBOOK theek N15 roop + din ki kismat: N15 rahega, tranche nahi; holdout band (t 1.9 < 2)
 - [x] r347 CHAMPION-3 me PLAYBOOK: badlav nahi (t 1.7); 2/3 PLAYBOOK + 1/3 gold 2007-24H1 20.4%/-40 = aage ka umeedwar, playbook_history + gold bhaav se shadow hisaab mahine me ek baar
 - [x] r348 FPI roz (i80) FAIL; r349 sector-seema FAIL
-- [ ] i396: sector jiska hafta <=-2.5% (EW top-500 se) -> 12 hafte us sector me nayi kharid rokna: PLAYBOOK/COMBO/EQ_DIP me portfolio-star jaanch (r350)
+- [x] (r351: FAIL t 0.4) i396: sector jiska hafta <=-2.5% (EW top-500 se) -> 12 hafte us sector me nayi kharid rokna: PLAYBOOK/COMBO/EQ_DIP me portfolio-star jaanch (r350)
 - [ ] forward 2026-12-20-it-weakweek: 15 Jan aur 12 Mar 2027
 - [ ] fpi_daily_nsdl data 13 Oct 2026 par khatam (survfree) -> kaggle_surv ke saath taaza
 - [ ] 21-22 Dec: CHAMPION-3, r318, IPO-LH ki pehli kharid hui? 1 Jan: PLAYBOOK
+
+## 20 Dec 21:11 source run (r351-r355)
+- [x] r351 i396 pite sector me kharid rok -> FAIL; r352 3-4 saal pichhde sector -> FAIL; r353 mahina-wale option dhaanche (asli bhaav, robot) -> 14/14 FAIL; r355 kam-turnover momentum (freefincal) -> FAIL (sirf girawat kam, return nahi)
+- [x] r354 gold 15 Dec-25 Jan: analysis (2001-24 t 3.6, par saal bhar ki khidkiyon me p 0.20, 1975-2000 t 0.65)
+- [x] kaggle_surv.yml ab kai option-jaanch chala sakta hai: nayi jaanch = scripts/kaggle_surv.py ki list me path jodo (out.txt ho to dobara nahi chalta)
+- [ ] forward: gold 15 Dec 2026 -> 25 Jan 2027 (r354), 25 Jan ko bharna
+- [ ] Nifty500 Momentum 50 / Value 20 index 2016-23 backfill (NSE) -> AI-7872D2 50:50 jaanch
+- [ ] quality/value me kam-turnover roop (FF-02): HISSA 4 (results_financials) ke saath; mcap ab r355 me bana hua (SHARES filing + split-theek) -> PE/EY niyam ke liye wahi code lo
+- [ ] thuztra.com/research/momentum-investing-honest-backtest padhna (aaj page redirect hua)
+- [ ] freefincal, Quant India feed jode: agle run me collector_status me fail to nahi
+- [ ] HISSA 1: dead_sector ab ~683 label

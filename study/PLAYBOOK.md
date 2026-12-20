@@ -12,7 +12,7 @@ Robot: scripts/playbook_paper.py (paper, roz), scripts/decision.py ('aaj kya hai
 - KITNA: har share = hisse ka 1/15. Asli paisa aaye to: kul ka zyada se zyada ~60-70% isme, baaki cash/gold.
 - SABUT (r346, theek yahi N15 roop, 2017-Jun 2024, kharch+tax): MID 25%/saal, girawat -33%; SMALL 31%/saal, girawat -38%; dono mila kar 28%/-35%; NIFTYBEES 17%/-38%. Nifty se farq +9.6%/saal, t 1.9 = umeedwar, pakka nahi. (Pehle yahan likhe 27/28% 30-share wale roop ke the.)
 - JOKHIM: 2008 jaise saal me yahi tareeka -67% gira (Nifty -59%). 1/3 gold saath ho to -40% (2007-24: 20%/saal). Isliye paper pehle, phir chhoti rakam, aur gold hissa saath.
-- JAANCHA, ZAROORAT NAHI: share 10/20/30 karna, mahine ke beech rebalance ya paisa kai hafton me baantna (r346), sector-seema (r349).
+- JAANCHA, ZAROORAT NAHI: share 10/20/30 karna, mahine ke beech rebalance ya paisa kai hafton me baantna (r346), sector-seema (r349), pite sector me kharid rokna (r351), kam-turnover wale hi lena (r355: girawat thodi kam, par return bhi kam).
 
 ## 2. Roz ke shares (decision.py) — chetavni niyam
 - Small-cap me kam delivery% = -1 score (r341). Is mahine ka 'bura mausam' = -1 (f81/r337c). Kamzor fundamentals, kamzor industry = minus.
@@ -21,6 +21,7 @@ Robot: scripts/playbook_paper.py (paper, roz), scripts/decision.py ('aaj kya hai
 ## 3. F&O (sirf paper, chhota)
 - IDX_USFADE_SHORT: America (S&P) apne 90% quantile se zyada chadha -> agle din BankNifty future 9:15 open par short, 1% stop, 3:15 band. 2011-26 walk-forward +0.19%/sauda. 2026 me ab tak ghaata — forward dekhna.
 - 'US gira -> long' hissa: edge nahi (r344).
+- Mahine wale Nifty dhaanche (bear put spread, put ratio 1-3-2, call butterfly, triple calendar): asli bhaav par 2020-24 me kharch ke baad koi edge nahi (r353).
 
 ## 4. Gold/silver
 - Trend dekh ke kharidna bekaar (r343). Allocation/kist (d11) se; trend ka intezaar nahi.
