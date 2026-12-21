@@ -678,3 +678,11 @@ Updated: 2026-12-16 raat (r278+)
 - [ ] SABAK: intraday/short ki har purani jaanch (r107, r129, r173, r177, r196, r256) me upper-circuit jam share gine gaye the -> un nateejon ko ooncha maano; dobara tabhi jab koi un par tike
 - [ ] r366 bade share (T60>=25 cr) GAPFADE: +0.33% t 1.7 -> forward 2026-12-06-gapfade-big ke saath ginna
 - [ ] r367: US10Y 20 satra me >=+0.40 -> forward 2026-12-21-us10y; world robot me chetavni line jodna. HF minute data: study/research/r366_gapfade_minute/cand.py ~8 min me nikalta hai (stock ORB dobara isi se)
+
+## 21 Dec 21:11 source run (r368-r373)
+- [x] r368 IBS index FAIL; r369 rebalance band = saalana jaisa (PLAYBOOK me -40 -> -46 sudhaar); r370 7-hafte LL FAIL; r371 PSU bank ek-din crash FAIL; r372 ET scan ulta; r373 PE raftar FAIL
+- [ ] forward 2026-12-21-psubank-crash: 22 Dec 2026 ke band se PSU bank tokri minus top-500 EW -> 20 satra (~20 Jan 2027) aur 60 satra bharna (r371.py)
+- [ ] SABAK: har portfolio jo saal me ek baar rebalance hota hai uski girawat 12 mahino par ginna (champion_v1/v2/v3, CHAMPION-3 ke purane DD ank abhi December/January wale hain) -> CHAMPION-3 ke liye r369 sim se dobara
+- [ ] Padhna baaki (21 Dec ko web anumati nahi mili): Quantpedia "Earnings-Calendar Seasonality in SPY", "Don't Mix Value & Momentum", "Crude Oil Futures Expiration"; TradingQnA short straddle Day 2. article_fetcher ke text (transcripts/art_*) me aaye to wahin se.
+- [ ] Value+momentum: ek mila hua score vs do alag kitaab (Quantpedia) -> HISSA 4 (results_financials) ke saath
+- [ ] Quant India feed robot ko HTTP 403 (21 Dec); 3 run aur fail ho to type off

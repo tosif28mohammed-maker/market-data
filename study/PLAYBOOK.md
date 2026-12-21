@@ -11,10 +11,11 @@ Robot: scripts/playbook_paper.py (paper, roz), scripts/decision.py ('aaj kya hai
 - KAB BECHO: sirf mahine ke rebalance par, jab share rank 30 se bahar ho jaye. Beech me koi target nahi.
 - KITNA: har share = hisse ka 1/15. Asli paisa aaye to: kul ka zyada se zyada ~60-70% isme, baaki cash/gold.
 - SABUT (r346, theek yahi N15 roop, 2017-Jun 2024, kharch+tax): MID 25%/saal, girawat -33%; SMALL 31%/saal, girawat -38%; dono mila kar 28%/-35%; NIFTYBEES 17%/-38%. Nifty se farq +9.6%/saal, t 1.9 = umeedwar, pakka nahi. (Pehle yahan likhe 27/28% 30-share wale roop ke the.)
-- JOKHIM: 2008 jaise saal me yahi tareeka -67% gira (Nifty -59%). 1/3 gold saath ho to -40% (2007-24: 20%/saal). Isliye paper pehle, phir chhoti rakam, aur gold hissa saath.
+- JOKHIM: 2008 jaise saal me yahi tareeka -67% gira (Nifty -59%). 1/3 gold saath ho to -46% ke aas-paas (2007-24: ~19%/saal). SUDHAAR 21 Dec (r369): pehle -40% likha tha, wo sirf December ant me barabar karne ki kismat thi; 12 alag mahino me -40 se -48. Isliye paper pehle, phir chhoti rakam, aur gold hissa saath.
 - JAANCHA, ZAROORAT NAHI: share 10/20/30 karna, mahine ke beech rebalance ya paisa kai hafton me baantna (r346), sector-seema (r349), pite sector me kharid rokna (r351), kam-turnover wale hi lena (r355: girawat thodi kam, par return bhi kam).
 
-- MANDI ME BAHAR NIKALNA (r364, 21 Dec): Nifty<200DMA par kitaab bech kar gold/cash me jaana 8 roop me jaancha — sthir gold hisse se behtar nahi, isliye nahi lagaya. Gold hissa (r365): gold sirf 5%/saal de tab bhi 1/3 hissa girawat -67 se -42% karta hai, keemat ~3.7%/saal; 20% hissa -51%, keemat ~2%.
+- MANDI ME BAHAR NIKALNA (r364, 21 Dec): Nifty<200DMA par kitaab bech kar gold/cash me jaana 8 roop me jaancha — sthir gold hisse se behtar nahi, isliye nahi lagaya. Gold hissa (r365): gold sirf 5%/saal de tab bhi 1/3 hissa girawat -67 se -42% (December rebalance; dusre mahino me ~5-7 ank zyada gehri, r369) karta hai, keemat ~3.7%/saal; 20% hissa -51% (aam mahine me -54/-55), keemat ~2%.
+- GOLD HISSA KAB BARABAR KAREIN (r369): saal me ek baar kaafi. 5/10/15-ank band ya chhamahi se koi pakka fayda nahi; kabhi na karna sabse kamzor.
 
 ## 2. Roz ke shares (decision.py) — chetavni niyam
 - Small-cap me kam delivery% = -1 score (r341). Is mahine ka 'bura mausam' = -1 (f81/r337c). Kamzor fundamentals, kamzor industry = minus.

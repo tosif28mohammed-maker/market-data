@@ -4,7 +4,7 @@
   - N10/15/20/30 me koi pakka vijeta nahi -> N15 rahega.
 - Rebalance din (mahine ka ant +0/5/10/15 din): kitaab CAGR 27.9..29.8 (phailav 1.9pp < 3) -> tranche ki zaroorat nahi.
 - Holdout NAHI khola: shart t>=2 thi, mila 1.9.
-- 2008 ke saath (2007-24H1, bina delivery guard): 21.5%/saal par girawat -67% (Nifty 11.4/-59). 2/3 PLAYBOOK + 1/3 gold: 20.4%/-40.
+- 2008 ke saath (2007-24H1, bina delivery guard): 21.5%/saal par girawat -67% (Nifty 11.4/-59). 2/3 PLAYBOOK + 1/3 gold: 20.4%/-40. [SUDHAAR 21 Dec, r369: -40 December-ant rebalance ki kismat; 12 mahino ka ausat 19.1%/-46]
 - r347: CHAMPION-3 me COMBO20 ki jagah PLAYBOOK: +2.6%/saal t1.7 (2017-), +2.4 t2.0 (2012-) -> shart (t>=2 mukhya daur me) poori nahi, badlav nahi.
 - r349 sector-seema 3/4/5 of 15: farq -1.0..+0.6%/saal, |t|<1.4 -> FAIL, nahi lagayi. Abhi MID top-15 me 7 healthcare.
 - Tanaav: gayab share par -30%/-60% maano -> MID 24.6/23.7, SMALL 28.2/25.2 %/saal.

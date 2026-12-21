@@ -673,3 +673,16 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 (7) Robot: collector 83 source, 0 fail; असली option भाव वाला robot अब नई जाँच भी चला सकता है. Gemini के कुछ model 503 दे रहे हैं. काम का: कुछ नहीं; PLAYBOOK नहीं बदली.
 
 - **21 Dec 20:41 research run:** r364 PLAYBOOK mausam-switch (8 roop) FAIL, sthir gold hi theek; r365 gold hissa UNCLEAR; r366 GAPFADE asli 1-min 2022-24: kaagaz +0.30% t5.3, par 18% saude upper circuit me band -> karne layak +0.10% t1.0 = FAIL, holdout band, engine.py me circuit-jam theek; r367 US10Y +0.40/20 din -> BankNifty 20d 13/15 neeche (analysis, holdout band, abhi sanket band). CHAMPION-3 ne pehli kharid ki. d07 #39. thehawk aur Kitco page nahi khule.
+
+
+### 21 Dec 21:11 source run (ख़र्च के बाद; 2024-07 के बाद का data नहीं खोला)
+(1) ग़लती पकड़ी और ठीक की (r369): PLAYBOOK में लिखा था कि 1/3 gold साथ हो तो सबसे बड़ी गिरावट −40%. वह सिर्फ़ December अंत में बराबर करने की क़िस्मत थी. 12 अलग महीनों का औसत −46% है (−40 से −48), कमाई ~19%/साल. Gold से बचाव फिर भी बड़ा है (बिना gold −67%).
+(2) Gold का हिस्सा कब बराबर करें: साल में एक बार काफ़ी. 5/10/15 अंक वाला band पक्का बेहतर नहीं.
+(3) r368 "दिन के सबसे नीचे band हो तो ख़रीदो" (Quantpedia): Nifty −0.10%, BankNifty −0.18% प्रति सौदा → बेकार.
+(4) r370 "7 हफ़्ते लगातार गिरा share छोड़ो": उतने ही गिरे दूसरे shares जैसा ही → बेकार.
+(5) r371 PSU bank आज −4.3%: पुराने ऐसे दिनों (≤−3%, 22 बार) के बाद 20 दिन में औसत −1.0% (t −0.8). वापसी का सबूत नहीं, और गिरने का भी पक्का नहीं.
+(6) r372 ET के scan (VWAP से 2% ऊपर; RSI 50 पार + 3.5% तेज़ी): अगले 20 दिन अपने group से 0.5-0.9% पीछे → एक दिन की तेज़ी के पीछे न भागो.
+(7) r373 P/E की रफ़्तार से अगला महीना: असर नहीं → बेकार.
+(8) क़रीब 330 नए AI-नियम और 130 ख़बर-शीर्षक देखे, 12 claim दर्ज. नए source 0; Moneycontrol feed बंद किया.
+(9) दिक़्क़त: 8 web page की अनुमति नहीं मिली, इसलिए 5 लेख robot के लाए text से पढ़े, 3 Quantpedia लेख और TradingQnA वाला बाकी. Quant India feed robot को 403 दे रहा है. बाकी robot चालू.
+काम का नया: कुछ नहीं; ख़रीद-बिक्री का कोई नियम नहीं बदला.
