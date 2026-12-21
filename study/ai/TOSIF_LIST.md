@@ -47,3 +47,9 @@ Updated: 2026-12-09 23:59 Kuwait. Tosif poochhein "kya pending hai" -> ye list (
 - [ ] (optional) Laptop/office PC robot par Ollama + chhota model (qwen/llama 7-8B): raat bhar transcripts padhe, koi quota nahi. Claude script likh dega.
 - Claude ne khud kiya (9 Dec): reader me model rotation (Gemini lite/gemma + Groq 5 models, quota per-model), Groq ko transcript ka "ghana" hissa, Groq cap 15->40/run, priority order.
 - [ ] (9 Dec) PC par AI padhne wala robot: Ollama install + ai_reader_robot.zip (YouTube robot wale folder me) + AI_PADHNE_WALA.bat. WiFi par (2-5 GB model download). Office PC behtar.
+
+## 21 Dec 2026 — data ke liye Tosif ke steps (pending tak yahin rahega)
+1. Network access me jodo (jahan huggingface.co joda tha): dbie.rbi.org.in, mausam.imd.gov.in, fpi.nsdl.co.in, portwatch.imf.org, en.wikipedia.org
+2. (Ichha ho to) Nifty PE/PB/Div-yield CSV khud download: https://www.niftyindices.com/reports/historical-data
+3. Fundamentals: kuch nahi karna — Bigdata.com se candidate shares ki 5-saal jaanch Claude karega.
+4. Angel API (G8): pehle jaisa pending.
