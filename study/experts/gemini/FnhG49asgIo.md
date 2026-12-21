@@ -1,5 +1,5 @@
 # Moving Averages Secrets  I Tried 30 Days of 39 & 93 MA Strategy by VisidhaeTech
-स्रोत: transcript: Visidhae Tech Pvt Ltd [local qwen2.5:7b] · https://www.youtube.com/watch?v=FnhG49asgIo · Gemini ने पढ़ा 2026-12-21 11:38 UTC
+स्रोत: transcript: Visidhae Tech Pvt Ltd [local qwen2.5:7b] · https://www.youtube.com/watch?v=FnhG49asgIo · Gemini ने पढ़ा 2026-12-21 13:49 UTC
 
 ## Point-by-point
 - Video mentions 39 and 93 MA strategy, but no specific numbers are provided for entry, exit, or stop-loss.

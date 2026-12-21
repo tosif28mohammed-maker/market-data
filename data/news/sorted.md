@@ -1,44 +1,4 @@
-# छँटी हुई खबरें — 2026-12-18 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
+# छँटी हुई खबरें — 2026-12-21 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
 
-कुल headlines 1142, छँटी 1122, काम की (ताकत ≥3, fact, एक कहानी एक बार) 316, अफ़वाह/राय/clickbait 304
+कुल headlines 0, छँटी 0, काम की (ताकत ≥3, fact, एक कहानी एक बार) 0, अफ़वाह/राय/clickbait 0
 
-- [5/negative] Indices: Stock market crash: Nifty near 25,500, Sensex tanks 1500 points in two days; why is market down today? 5 reasons - Livemint
-- [5/positive] BAJAHC: Ace investor Vijay Kedia picks 3% stake in Bajaj Healthcare; stock rockets 11% - The Economic Times
-- [5/positive] : Trump, Modi announce substantial conclusion of India-US interim trade pact negotiations - BusinessLine
-- [5/positive] RELIANCE: Reliance, ONGC Videsh, Repsol sign $7.5 bn Venezuela oil deal - Rediff.com
-- [5/positive] RELIANCE: India's Reliance joins Repsol, ONGC in heavy oil project in Venezuela - Reuters
-- [5/positive] SUNPHARMA: Sun Pharma completes $11.75B deal for Organon - ROI-NJ
-- [5/positive] SUNPHARMA: Sun Pharma seals $18.35bn Organon takeover - Health Services Daily
-- [4/negative] Indices: Sensex plunges over 300 points, Nifty slips below 25,600 amid mixed global, domestic cues - ChiniMandi
-- [4/negative] WAAREEIND,PREM: Stock Market Today: Sensex Down 200 Points, Nifty 50 Near 25,600; Waaree Energies, Premier Energies Tanks Over 4% Each - NDTV Profit
-- [4/positive] BSE,NSE: Options repricing boost: BSE shares zoom 6%, MOFSL ups TP; NSE at new high - Business Standard
-- [4/positive] BSE,NSE: BSE, NSE Shares Rally Up To 6% After Transaction Charge Changes, Brokerages Reassess Earnings Outlook - NDTV Profit
-- [4/negative] Indices: Sensex falls 350 pts, Nifty near 25,550: Elevated crude prices among key factors behind market decline - Moneycontrol.com
-- [4/negative] banking: Indias banking system faces Rs 2.5 lakh crore liquidity deficit as corporate advance tax payments drain cash - The Tribune
-- [4/negative] rates: RBI Repo Rate Hiked to 6% After Three Years: Home, Car and Personal Loan EMIs May Increase - LiveChennai
-- [4/negative] SIPIND: SIP Industries Limited Approves Q2 Results, Auditors Flag Going Concern - Multibagg AI
-- [4/positive] Manufacturing: Government Says Eased FDI Norms To Boost Manufacturing, Create Jobs - NDTV Profit
-- [4/negative] exports: Only 30% exports to face 17% additional US tariff: Comm secretary Rajesh Agrawal - The Times of India
-- [4/negative] Commodities: Gold down 8%, silver loses shine as steel, zinc, crude oil defy broader selloff – How did top commodities perform in 2026? - Upstox
-- [4/negative] TATAMOTORS: Tata Motors PV to increase prices by up to ₹35,000 across cars and SUVs from January 2027; shares fall 31% YTD - Upstox
-- [4/negative] Commodities: Gold Down 16% This Year as Australia's RBA Sells Half Its Gold Reserves and South Korea's Central Bank Makes First Purchase in 13 Years - BigGo Finance
-- [4/positive] ACC: Accenture Rides AI and Cybersecurity Boom to 32 $100 Mn+ Deals - Analytics India Magazine
-- [4/positive] Pharma: Indian Pharma Stocks Outshine Market in 2026 on Weight-Loss Drug Boom - Bloomberg.com
-- [4/positive] Real Estate: Real estate sector of India at top for AIF investments in 2026; data centres, AI and cloud computing platforms fuel growth: Report | Real Estate News - Hindusta
-- [4/positive] Defence: Rs 4,033 cr order book. One stock won a BrahMos order. The other sells parts for chipmaking - The Financial Express
-- [4/positive] SAGAR: Sagar Defence IPO Opens on 22 December at ₹93-98 Price Band; 185% Profit Growth Puts Defence Stock in Focus - Kotak Neo
-- [4/positive] Defence: Defence Stocks Jump: Data Patterns, Astra Microwave, Paras Defence, Others Rally Up To 7% - NDTV Profit
-- [4/positive] Defence: 90% return in 2026: This smallcap defence stock rises 7.5% in weak market; Buy, Sell or Hold? Analyst strategy - Livemint
-- [4/positive] Telecom: Railtel wins Rs 35 crore work order from Kerala State Information Technology Mission - scanx.trade
-- [4/positive] INOX: INOX India soars 12%, stock hits new high on healthy business outlook - Business Standard
-- [4/positive] Defence: Data Patterns, Paras Defence, Astra Microwave: Defence stocks rally up to 7%; lead gains - Business Today
-- [4/positive] KEC: KEC International shares rally 3% after securing orders worth Rs 2,135 crore across multiple segments - The Economic Times
-- [4/positive] SAGAR: Sagar Defence gets 96.83% of Fiscal 2026 sales from India - Multibagg AI
-- [4/positive] Aerospace: Nuvama Initiates Buy on this Aero Play with 8x surge in Order Book; sees 27% upside - The Financial Express
-- [4/positive] RICO: Rico Auto Industries Share Price Surges 7%; Auto Ancillary Stock Gains Nearly 20% in Two Sessions - Kotak Neo
-- [4/positive] Engineering: Axiscades Engineering Technologies wins Rs 600 crore order from Defence Laboratories for Radar and Sonar Systems - scanx.trade
-- [4/positive] BEML: BEML Secures Rs 330-Crore Order From Defence Ministry - NDTV Profit
-- [4/positive] Defence: BEL, Siemens, HAL, BHEL, Hitachi, Solar Industries, Cummins: Fresh targets for CG & defence stocks - Business Today
-- [4/negative] PSU Banks: PSU bank stocks tumble up to 11% as rally fades. Why do brokerages favour large private lenders? - The Economic Times
-- [4/negative] PSU Banks: Bank Nifty Index Falls 1% Below 63,500 Mark: PSU Bank Stocks Slide Up To 10% Amid Maharashtra Drought Concerns - Outlook Money
-- [4/negative] PSU Banks: Maharashtra farm relief package, pension liabilities hit PSU bank stocks - Business Standard

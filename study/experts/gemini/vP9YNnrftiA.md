@@ -1,5 +1,5 @@
 # A Viewer Built a Day Trading Strategy I Couldn't Break
-स्रोत: transcript: Algovibes [local qwen2.5:7b] · https://www.youtube.com/watch?v=vP9YNnrftiA · Gemini ने पढ़ा 2026-12-21 11:38 UTC
+स्रोत: transcript: Algovibes [local qwen2.5:7b] · https://www.youtube.com/watch?v=vP9YNnrftiA · Gemini ने पढ़ा 2026-12-21 13:49 UTC
 
 ## Point-by-point
 - Video mentions that the strategy is for intraday trading on NASDAQ, using 5-minute candles.

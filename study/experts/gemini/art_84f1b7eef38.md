@@ -1,11 +1,13 @@
 # Rupee rises 14 paise to 92.24 against US dollar in early trade
-स्रोत: transcript: ET Markets (article) · https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-14-paise-to-92-24-against-us-dollar-in-early-trade/articleshow/136910574.cms · Gemini ने पढ़ा 2026-12-21 11:38 UTC
+स्रोत: transcript: ET Markets (article) · https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-14-paise-to-92-24-against-us-dollar-in-early-trade/articleshow/136910574.cms · Gemini ने पढ़ा 2026-12-21 13:49 UTC
 
-**काम का नहीं:** Ye video/article sirf macro news aur forex update (rupee vs dollar, Brent crude prices, aur FII inflow data) ke baare mein hai. Isme koi bhi actionable trading setup, entry, exit, stop-loss, ya testable program trading rules nahi diye gaye hain.
+**काम का नहीं:** Yeh video/article sirf ek general macro news update hai (Rupee, Dollar index, Crude oil, Sensex/Nifty levels, aur FII data). Isme koi bhi actionable trading setup, entry, exit, stop-loss, ya testable programmatic trading niyam nahi diya gaya hai.
 
 ## Point-by-point
-- Rupee vs US Dollar movement (92.24 level) par early trade update diya gaya hai.
-- Brent crude prices ($90.54 per barrel) aur dollar index (106.30) ki sthiti par charcha ki gayi hai.
-- FII inflows aur RBI forex reserves data ($702.042 billion) ki jankari di gayi hai.
+- Rupee opened at 92.32 and touched 92.24 against the US dollar in early trade, gaining 14 paise.
+- Dollar index was trading at 106.30, up 0.02%.
+- Brent crude traded higher at USD 90.54 per barrel.
+- FIIs bought equities worth Rs 4,126.17 crore on Friday.
+- India's foreign exchange reserves increased by USD 3.454 billion to USD 702.042 billion.
 
 ## Niyam

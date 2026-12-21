@@ -1,5 +1,5 @@
 # 10X Multibagger Stocks Ka Secret! | Heikin Ashi | Tanishagarg101
-स्रोत: transcript: Tanisha Garg [local qwen2.5:7b] · https://www.youtube.com/watch?v=GXJSwA-lFaE · Gemini ने पढ़ा 2026-12-21 11:38 UTC
+स्रोत: transcript: Tanisha Garg [local qwen2.5:7b] · https://www.youtube.com/watch?v=GXJSwA-lFaE · Gemini ने पढ़ा 2026-12-21 13:49 UTC
 
 ## Point-by-point
 - Video mein numbers nahi diye gaye hain, to entry/exit/stop/target numbers 'number nahi diya' likhe hain.

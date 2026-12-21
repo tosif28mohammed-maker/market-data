@@ -1,5 +1,5 @@
 # I Backtested This Market Structure Strategy 100 Times… Here’s What Happened 😱
-स्रोत: transcript: CapMint Trading [local qwen2.5:7b] · https://www.youtube.com/watch?v=Q5J7Xs1K9Uc · Gemini ने पढ़ा 2026-12-21 11:38 UTC
+स्रोत: transcript: CapMint Trading [local qwen2.5:7b] · https://www.youtube.com/watch?v=Q5J7Xs1K9Uc · Gemini ने पढ़ा 2026-12-21 13:49 UTC
 
 ## Point-by-point
 - Video mentions the importance of understanding market structure but does not provide specific rules or setups.

@@ -1,5 +1,5 @@
 # Market Open होते ही First Candle पर Trade करो | Best Intraday Trading Strategy for Beginners
-स्रोत: transcript: EQUITY STAR [local qwen2.5:7b] · https://www.youtube.com/watch?v=a1jxM8ZA5I0 · Gemini ने पढ़ा 2026-12-21 11:38 UTC
+स्रोत: transcript: EQUITY STAR [local qwen2.5:7b] · https://www.youtube.com/watch?v=a1jxM8ZA5I0 · Gemini ने पढ़ा 2026-12-21 13:49 UTC
 
 ## Point-by-point
 - वीडियो में नियमों की विस्तारित व्याख्या दी गई है, लेकिन नियमों के लिए विशिष्ट नंबर या वर्णन नहीं मिला है।

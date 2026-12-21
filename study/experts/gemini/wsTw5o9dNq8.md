@@ -1,5 +1,5 @@
 # Stock Market Long Term Investing Secrets ( 17 Year Experience in Just 18 Minutes )✅
-स्रोत: transcript: Let's Learn Stock Market & Finance [local qwen2.5:7b] · https://www.youtube.com/watch?v=wsTw5o9dNq8 · Gemini ने पढ़ा 2026-12-21 11:38 UTC
+स्रोत: transcript: Let's Learn Stock Market & Finance [local qwen2.5:7b] · https://www.youtube.com/watch?v=wsTw5o9dNq8 · Gemini ने पढ़ा 2026-12-21 13:49 UTC
 
 ## Point-by-point
 - Video mentions long-term investing but does not provide specific rules or setups.

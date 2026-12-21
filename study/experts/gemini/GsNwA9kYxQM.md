@@ -1,5 +1,5 @@
 # Why I Used XSP for This Wide 0DTE Iron Condor
-स्रोत: transcript: Stock Market Options Trading [local qwen2.5:7b] · https://www.youtube.com/watch?v=GsNwA9kYxQM · Gemini ने पढ़ा 2026-12-21 11:38 UTC
+स्रोत: transcript: Stock Market Options Trading [local qwen2.5:7b] · https://www.youtube.com/watch?v=GsNwA9kYxQM · Gemini ने पढ़ा 2026-12-21 13:49 UTC
 
 ## Point-by-point
 - Video discusses the use of XSP for trading wide 0DTE Iron Condors, focusing on risk-reward and strike selection.

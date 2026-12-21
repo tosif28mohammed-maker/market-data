@@ -1,5 +1,5 @@
 # Opportunity in Volatile Market
-स्रोत: transcript: Tosif laptop [local qwen2.5:7b] · https://www.youtube.com/watch?v=QWG-taeiTcc · Gemini ने पढ़ा 2026-12-21 11:38 UTC
+स्रोत: transcript: Tosif laptop [local qwen2.5:7b] · https://www.youtube.com/watch?v=QWG-taeiTcc · Gemini ने पढ़ा 2026-12-21 13:49 UTC
 
 ## Point-by-point
 - Video discusses trading opportunities in a volatile market, focusing on options trading strategies.

@@ -1,14 +1,13 @@
-# Devina Mehra’s 2027 Market Outlook: Why Indian Stocks Could Have A Better Year
-स्रोत: transcript: ET Now · https://www.youtube.com/watch?v=ntkPfdN9Zo4 · Gemini ने पढ़ा 2026-12-21 11:38 UTC
+# Devina Mehra’s Market Outlook and Asset Allocation
+स्रोत: transcript: ET Now · https://www.youtube.com/watch?v=ntkPfdN9Zo4 · Gemini ने पढ़ा 2026-12-21 13:49 UTC
 
 ## Point-by-point
-- Asset allocation is the cornerstone of investing; maintain geographical diversification by allocating 30% to 40% of the portfolio to global markets rather than 100% domestic exposure.
-- Do not keep 100% of wealth in equity, but whatever equity allocation is chosen, remain invested and avoid market timing based on short-term index levels.
-- Allocate capital to sectors where systematic systems are currently overweight, specifically Pharmaceuticals/Healthcare, Auto Components, Two-Wheelers, and Capital Goods/Industrial Machinery.
-- Keep gold and silver allocations strictly in single digits (under 10%) within the overall asset allocation framework.
-- Avoid real estate as a pure investment asset class due to low real inflation-adjusted compounding returns (~4-4.5%) and high illiquidity.
-- Evaluate portfolio allocations and rebalance on a quarterly basis by questioning whether fresh capital would be deployed into the exact same themes.
+- Asset allocation between Indian and global markets is essential; target moving 30% to 40% of the portfolio to global markets over time.
+- Do not keep 100% of money in equity at any age, but ensure whatever is allocated to equity remains invested and is not needed for the next 7 to 8 years.
+- Maintain single-digit percentage allocation to gold and silver in the overall asset allocation.
+- Avoid real estate as a pure investment asset due to low real compounding returns (around 4-4.5%) and high illiquidity.
+- Portfolio rebalancing and sector review should be conducted periodically (e.g., quarterly) to assess whether core investment themes remain active.
 
 ## Niyam
-- [new/yes] Allocate 30% to 40% of overall investment portfolio to international/global markets for geographical diversification. | entry: Staggered global asset allocation | exit: Periodic rebalancing | stop: none
-- [new/yes] Maintain single-digit percentage allocation (under 10%) for precious metals like gold and silver in the portfolio. | entry: Single-digit percentage threshold | exit: Rebalancing when threshold exceeds | stop: none
+- [known/no] Maintain multi-geography asset allocation with 30% to 40% of total portfolio allocated to international/global markets over time. | entry: Staggered or periodic allocation across global markets | exit: Rebalancing based on long-term personal goals | stop: none
+- [known/no] Keep gold and silver allocation strictly in single digits as part of the overall asset allocation mix. | entry: Single-digit percentage capital deployment | exit: Portfolio rebalancing | stop: none

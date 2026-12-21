@@ -1,5 +1,5 @@
 # Weekly options strategy | iron condor asymmetrical | hedged Option Selling | Jeep strategy nifty p1
-स्रोत: transcript: Neu Markets [local qwen2.5:7b] · https://www.youtube.com/watch?v=XN8s1SqzxI4 · Gemini ने पढ़ा 2026-12-21 11:38 UTC
+स्रोत: transcript: Neu Markets [local qwen2.5:7b] · https://www.youtube.com/watch?v=XN8s1SqzxI4 · Gemini ने पढ़ा 2026-12-21 13:49 UTC
 
 ## Point-by-point
 - Video mentions various market structures and conditions, but these are not specific rules.

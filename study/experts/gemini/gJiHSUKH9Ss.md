@@ -1,5 +1,5 @@
 # ऐसे सीखें Fundamentals Analysis करना किसी भी Stock का | Fundamentals Analysis In Groww App
-स्रोत: transcript: Demat Manish [local qwen2.5:7b] · https://www.youtube.com/watch?v=gJiHSUKH9Ss · Gemini ने पढ़ा 2026-12-21 11:38 UTC
+स्रोत: transcript: Demat Manish [local qwen2.5:7b] · https://www.youtube.com/watch?v=gJiHSUKH9Ss · Gemini ने पढ़ा 2026-12-21 13:49 UTC
 
 **काम का नहीं:** वीडियो में ट्रेडिंग या इनवेस्टिंग के नियम नहीं बताए गए हैं। यह एक फंडामेंटल एनालाइज़ेशन के बारे में है।
 

@@ -1,5 +1,5 @@
 # Put Call Ratio Explained 🔥 | OI Interpretation & Market Sentiment Analysis (Full Guide)
-स्रोत: transcript: Ganesh Sharma [local qwen2.5:7b] · https://www.youtube.com/watch?v=SGWHxBdi1xE · Gemini ने पढ़ा 2026-12-21 11:38 UTC
+स्रोत: transcript: Ganesh Sharma [local qwen2.5:7b] · https://www.youtube.com/watch?v=SGWHxBdi1xE · Gemini ने पढ़ा 2026-12-21 13:49 UTC
 
 ## Point-by-point
 - 19 November 2025 PCR value is 0.95, indicating bearish market direction.

@@ -1,5 +1,5 @@
 # Crisis Alpha and Market Trends
-स्रोत: transcript: Tosif laptop [local qwen2.5:7b] · https://www.youtube.com/watch?v=qu7MlOA-2Bk · Gemini ने पढ़ा 2026-12-21 11:38 UTC
+स्रोत: transcript: Tosif laptop [local qwen2.5:7b] · https://www.youtube.com/watch?v=qu7MlOA-2Bk · Gemini ने पढ़ा 2026-12-21 13:49 UTC
 
 **काम का नहीं:** The video does not provide specific trading/investing rules or setups.
 

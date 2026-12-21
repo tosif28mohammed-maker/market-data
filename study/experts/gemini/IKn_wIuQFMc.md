@@ -1,5 +1,5 @@
 # 9.45 से पहले Entry मत लेना |30 MIN OPTION TRADING STRATEGY|DEEPAK WADHWA| #optionstrading #youtube
-स्रोत: transcript: The Millionaires Mind [local qwen2.5:7b] · https://www.youtube.com/watch?v=IKn_wIuQFMc · Gemini ने पढ़ा 2026-12-21 11:38 UTC
+स्रोत: transcript: The Millionaires Mind [local qwen2.5:7b] · https://www.youtube.com/watch?v=IKn_wIuQFMc · Gemini ने पढ़ा 2026-12-21 13:49 UTC
 
 ## Point-by-point
 - वीडियो में नियमों का वर्णन अच्छा था, लेकिन नंबर नहीं दिए गए हैं।

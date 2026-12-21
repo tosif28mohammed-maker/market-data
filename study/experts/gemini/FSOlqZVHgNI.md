@@ -1,13 +1,11 @@
 # Trend Following & Manager Selection | Systematic Investor 194 | feat. Alan Dunne
-स्रोत: transcript: Top Traders Unplugged · https://www.youtube.com/watch?v=FSOlqZVHgNI · Gemini ने पढ़ा 2026-12-21 11:38 UTC
+स्रोत: transcript: Top Traders Unplugged · https://www.youtube.com/watch?v=FSOlqZVHgNI · Gemini ने पढ़ा 2026-12-21 13:49 UTC
 
-**काम का नहीं:** Yeh video systematic investing, trend following, fund manager selection, aur global macro themes (inflation, bond yields, demographics) par ek general podcast/discussion hai. Isme koi bhi specific testable trading setup, entry, exit, stop-loss, ya technical/fundamental indicator ke niyam nahi diye gaye hain jo ek computer program par test kiye ja saken.
+**काम का नहीं:** Ye podcast systematic trend following, manager selection ke behavioral biases (recency bias, narrative fallacy, randomness), aur global macro discussion par aadharit hai. Isme koi bhi computer program par test karne yogya ya trading me seedhe kaam aane wala niyam (jaise entry, exit, stop-loss, indicators, ya specific technical/fundamental setup) nahi diya gaya hai.
 
 ## Point-by-point
-- Podcast discussion on trend following strategies, global macro conditions, bond yields, and inflation.
-- Manager selection biases: narrative fallacy, randomness in returns, recency bias, and representativeness.
-- Five strategies for overcoming biases in manager selection: looking at long-term performance data across multiple cycles, factoring in past failures/closed programs, cultivating skepticism towards narratives, prioritizing process over outcome, and conducting pre-mortems and independent research.
-- Discussion on the 60/40 portfolio and alternative allocations like KKR's 40/30/30 model.
-- Trend barometer tracking and performance metrics of managed futures and CTA indices.
+- Podcast me manager selection process ke dauran recency bias aur narrative fallacy se bachne ke liye long-term performance data use karne ki baat ki gayi hai.
+- Manager allocation ya portfolio management ke liye pre-mortem analysis karne ki salah di gayi hai jisme pehle se hi socha jata hai ki kya galat ho sakta hai.
+- Decision making me group bias se bachne ke liye alag-alag team members ko independent research karne ko kaha gaya hai.
 
 ## Niyam

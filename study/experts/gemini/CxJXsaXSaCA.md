@@ -1,5 +1,5 @@
 # Pivot /VWAP Strategy Exposed | Intraday Stock Trading | Mukul Choudhary
-स्रोत: transcript: Wise Stock Research [local qwen2.5:7b] · https://www.youtube.com/watch?v=CxJXsaXSaCA · Gemini ने पढ़ा 2026-12-21 11:38 UTC
+स्रोत: transcript: Wise Stock Research [local qwen2.5:7b] · https://www.youtube.com/watch?v=CxJXsaXSaCA · Gemini ने पढ़ा 2026-12-21 13:49 UTC
 
 ## Point-by-point
 - Video mentions using 5-minute charts, but no specific timeframe is given.

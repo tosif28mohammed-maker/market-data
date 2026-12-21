@@ -1,19 +1,16 @@
-# AI Market Data: Friday Recovery और VIX में गिरावट, क्या अब दौड़ेगा Nifty?
-स्रोत: transcript: Zee Business · https://www.youtube.com/watch?v=D8teMMhaQaI · Gemini ने पढ़ा 2026-12-21 11:38 UTC
+# AI Market Data: Friday Recovery aur VIX me Giravat, kya ab daudega Nifty?
+स्रोत: transcript: Zee Business · https://www.youtube.com/watch?v=D8teMMhaQaI · Gemini ने पढ़ा 2026-12-21 13:49 UTC
 
 ## Point-by-point
-- MidCap Select index 100 DMA aur support level 14,350 ke paas aane par bina dare khareedari karein, kyunki yeh ek majboot support zone hai.
-- Small Cap index ka 100 DMA support 19,400 - 19,500 ke aas-paas hai, yahan aane par khareedari ka mauka dekhein.
-- India VIX me 100 DMA ka tootna (breakdown) bazaar ke liye tezi ka bada sanket hai, kyunki VIX ki kamzori bazaar ko girne nahi deti.
-- Sun Pharma me tezi ka rukh ban sakta hai aur yeh 2500 ke level tak jaane ki taiyari kar raha hai, ismein long position rakh sakte hain.
-- International market me Gold agar $3500 ke aas-paas ya uske neeche mile toh wahan khareedna chahiye (us samay ke bharatiya bazaar ki keemat ke anusaar).
-- International market me Silver agar $39 - $41 ($40-$41) ke paas ya uske neeche mil jaye toh khareedari ke liye accha mauka hai.
-- Zinc lagataar chauthe din majboot hua hai, jiske chalte Hindustan Zinc me tezi ki taraf kaam kiya ja sakta hai.
+- Midcap Select index 14,350 ke breakout support level ke upar lagataar 16we din close hua hai; intraday me 100 DMA (14,300) aur 14,350 ke paas support lekar ghumta hai.
+- Smallcap index 19,400 - 19,500 ke range (100 DMA ke paas) se bounce karta hai; agar is range me mile toh khareedari karni chahiye.
+- India VIX me 5.5% ki badi giravat aayi hai aur isne 3 mahine (29 September ke baad) me pehli baar 100 DMA toda hai, jo ki bazar ke liye bullish/acha sanket hai.
+- Sun Pharma me tezi ka rukh hai aur ye 2500 ke level tak jaane ki tayari kar raha hai, ise portfolio me rakh sakte hain.
+- International market me gold agar $3500 ke paas ya uske neeche mile toh khareedna chahiye, aur silver $39 - $41 ke paas ya uske neeche milne par acchi kharidari ka mauka hai.
 
 ## Niyam
-- [new/partly] MidCap Select index me 14,350 ke support zone ya 100 DMA ke paas aane par long position banayein. | entry: 14,350 support / 100 DMA zone | exit: Number nahi diya | stop: Number nahi diya
-- [new/partly] Small Cap index me 19,400 - 19,500 ke 100 DMA support zone ke aas-paas aane par long position banayein. | entry: 19,400 - 19,500 support zone | exit: Number nahi diya | stop: Number nahi diya
-- [new/partly] Sun Pharma me target 2500 ke liye long position rakhein. | entry: Current market price / dips | exit: 2500 target | stop: Number nahi diya
-- [new/partly] International Gold me $3500 ya uske aas-paas ke level par staggered buying karein. | entry: $3500 or below | exit: Number nahi diya | stop: Number nahi diya
-- [new/partly] International Silver me $39 - $41 ke range ya uske neeche ke level par long position banayein. | entry: $39 - $41 or below | exit: Number nahi diya | stop: Number nahi diya
-- [new/no] Hindustan Zinc me tezi (long) ki taraf trade karein jab base metals me zinc lagataar majboot ho. | entry: Zinc strength confirmation par | exit: Number nahi diya | stop: Number nahi diya
+- [new/partly] Midcap Select index ko 14,300 - 14,350 (100 DMA / support level) ke paas aane par buy karein. | entry: 14,300 - 14,350 support zone | exit: number nahi diya | stop: number nahi diya
+- [new/partly] Smallcap index ko 19,400 - 19,500 (100 DMA support) ke paas aane par accumulate karein. | entry: 19,400 - 19,500 support zone | exit: number nahi diya | stop: number nahi diya
+- [new/partly] Sun Pharma me long position banayein, target 2500 level ka rakhein. | entry: current levels / dips | exit: 2500 target | stop: number nahi diya
+- [new/partly] International Gold me $3500 ke paas ya uske neeche staggered buying karein. | entry: $3500 or below | exit: number nahi diya | stop: number nahi diya
+- [new/partly] International Silver me $39 - $41 ke paas ya uske neeche khareedari karein. | entry: $39 - $41 or below | exit: number nahi diya | stop: number nahi diya

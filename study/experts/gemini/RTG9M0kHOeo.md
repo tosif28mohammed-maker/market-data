@@ -1,5 +1,5 @@
 # Stock Insights: Eternal vs Swiggy में कौन बहतर? RIL, HDFC Bank और IT में क्या करें?
-स्रोत: transcript: Zee Business [local qwen2.5:7b] · https://www.youtube.com/watch?v=RTG9M0kHOeo · Gemini ने पढ़ा 2026-12-21 11:38 UTC
+स्रोत: transcript: Zee Business [local qwen2.5:7b] · https://www.youtube.com/watch?v=RTG9M0kHOeo · Gemini ने पढ़ा 2026-12-21 13:49 UTC
 
 ## Point-by-point
 - Swiggy का इंडेक्स पर बंद करने से लाभ लेने की राय दी गई है।

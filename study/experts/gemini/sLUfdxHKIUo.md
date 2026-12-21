@@ -1,5 +1,5 @@
 # Massive Fed's Silver Revaluation Incoming! Silver and Miners Prices Are About to SHOCK THE WORLD!
-स्रोत: transcript: Hot Commodities  [local qwen2.5:7b] · https://www.youtube.com/watch?v=sLUfdxHKIUo · Gemini ने पढ़ा 2026-12-21 11:38 UTC
+स्रोत: transcript: Hot Commodities  [local qwen2.5:7b] · https://www.youtube.com/watch?v=sLUfdxHKIUo · Gemini ने पढ़ा 2026-12-21 13:49 UTC
 
 **काम का नहीं:** Video is focused on commodity prices and does not provide trading/investing rules.
 

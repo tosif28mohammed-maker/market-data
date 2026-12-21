@@ -1,5 +1,5 @@
 # Nifty at 26,000: Breakout or Trap? IT, Realty & PSU Banks Set for a Massive Rally? Business News
-स्रोत: transcript: ET Now [local qwen2.5:7b] · https://www.youtube.com/watch?v=g-Ui3A4EuIU · Gemini ने पढ़ा 2026-12-21 11:38 UTC
+स्रोत: transcript: ET Now [local qwen2.5:7b] · https://www.youtube.com/watch?v=g-Ui3A4EuIU · Gemini ने पढ़ा 2026-12-21 13:49 UTC
 
 ## Point-by-point
 - Video mentions various market indicators and sectors without providing specific rules.

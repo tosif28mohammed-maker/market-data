@@ -1,5 +1,5 @@
 # The 5-Minute 9 EMA + VWAP Strategy That Catches Big Crypto Moves
-स्रोत: transcript: CoinSwitch  [local qwen2.5:7b] · https://www.youtube.com/watch?v=MJ9ul6CdycY · Gemini ने पढ़ा 2026-12-21 11:38 UTC
+स्रोत: transcript: CoinSwitch  [local qwen2.5:7b] · https://www.youtube.com/watch?v=MJ9ul6CdycY · Gemini ने पढ़ा 2026-12-21 13:49 UTC
 
 ## Point-by-point
 - Video focuses on a 5-minute EMA + VWAP strategy for catching big crypto moves, no specific share/index mentioned.

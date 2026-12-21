@@ -1,5 +1,5 @@
 # Ex Dividend Date, Book Closure, Record Date, Spot Date in PSX
-स्रोत: transcript: Easy Stock Exchange [local qwen2.5:7b] · https://www.youtube.com/watch?v=SDWY2jAoyxo · Gemini ने पढ़ा 2026-12-21 11:38 UTC
+स्रोत: transcript: Easy Stock Exchange [local qwen2.5:7b] · https://www.youtube.com/watch?v=SDWY2jAoyxo · Gemini ने पढ़ा 2026-12-21 13:49 UTC
 
 **काम का नहीं:** Video mein testable rules nahi hai, sirf khabar aur raay di gayi hain.
 

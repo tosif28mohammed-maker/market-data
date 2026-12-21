@@ -1,13 +1,13 @@
 # Gold rises as markets await US inflation data for Fed rate clues
-स्रोत: transcript: ET Markets (article) · https://economictimes.indiatimes.com/markets/commodities/news/gold-rises-as-markets-await-us-inflation-data-for-fed-rate-clues/articleshow/136908124.cms · Gemini ने पढ़ा 2026-12-21 11:38 UTC
+स्रोत: transcript: ET Markets (article) · https://economictimes.indiatimes.com/markets/commodities/news/gold-rises-as-markets-await-us-inflation-data-for-fed-rate-clues/articleshow/136908124.cms · Gemini ने पढ़ा 2026-12-21 13:49 UTC
 
-**काम का नहीं:** Yeh text sirf ek rozana ka market news wrap-up/commentary hai jismein spot gold prices, US PCE inflation expectations, aur Fed interest rate probability ki report di gayi hai. Isme koi bhi actionable, quantitative ya testable trading setup, entry/exit ya specific investment rule nahi bataya gaya hai.
+**काम का नहीं:** Yeh ek aam daily commodities market news update hai jismein spot gold ke price movement, US PCE inflation data ki pratiksha aur Fed interest rate hike ki probabilities ka samachar diya gaya hai. Isme koi testable trading setup, entry/exit niyam ya actionable strategy nahi di gayi hai.
 
 ## Point-by-point
-- Spot gold Asian trade me 0.6% badhkar $3,677.09 per ounce hua pichle session ke 1% giravat ke baad.
-- US Federal Reserve aur Bank of Japan ki taraf se tighter monetary policy / rate hike expectations ke karan bullion pichle hafte 2% gira.
-- CME FedWatch Tool ke mutabiq traders January rate hike ka 84% chance dekh rahe the.
-- Aam macro concept: Higher interest rates non-yielding asset (jaise gold) ki appeal ko kam karte hain kyunki interest-bearing assets ka return badh jata hai.
-- India me lower prices par physical buying dekhi gayi jabki China aur Japan me demand holiday aur volatility ke karan subdued rahi.
+- Spot gold pichle session ke 1% giravat ke baad early Asian trade me 0.6% badhkar $3,677.09 per ounce par trade kar raha tha.
+- US Federal Reserve aur Bank of Japan dwara aage dar badhane ke sanket aur US PCE price index data ke intezar ke beech bazaar cautious hai.
+- CME FedWatch Tool ke mutabik traders January me rate hike ki 84% sambhavna dekh rahe hain.
+- Macro observation: Gold inflation ke khilaf hedge mana jata hai, lekin badhti byaaj darein (interest rates) non-yielding gold ki maang ko kamzor karti hain kyunki interest-bearing assets ka return badh jata hai.
+- Bhartiya bazaar me daam girne par physical khareedari me halka sudhar dekha gaya jabki China aur Japan me chhuttiyon aur uthal-puthal ke chalte demand sust rahi.
 
 ## Niyam

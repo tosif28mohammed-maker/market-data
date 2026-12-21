@@ -1,5 +1,5 @@
 # Volume + PRICE ACTION Strategy 📊 ‼️Price action Mastery ‼️Pkr Trading
-स्रोत: transcript: Pkr Trading [local qwen2.5:7b] · https://www.youtube.com/watch?v=jfKzgbgUIlA · Gemini ने पढ़ा 2026-12-21 11:38 UTC
+स्रोत: transcript: Pkr Trading [local qwen2.5:7b] · https://www.youtube.com/watch?v=jfKzgbgUIlA · Gemini ने पढ़ा 2026-12-21 13:49 UTC
 
 ## Point-by-point
 - वीडियो में नियमों की तालिका नहीं बनाई गई है, बल्कि वॉल्यूम और प्राइस एक्शन के बारे में जानकारी दी गई है।

@@ -1,5 +1,5 @@
 # Loss लेना सीखो, पैसा अपने आप आएगा | Mark Douglas | Trading Psychology Hindi
-स्रोत: transcript: Trading Psychology Hindi [local qwen2.5:7b] · https://www.youtube.com/watch?v=GMHjEjK8coU · Gemini ने पढ़ा 2026-12-21 11:38 UTC
+स्रोत: transcript: Trading Psychology Hindi [local qwen2.5:7b] · https://www.youtube.com/watch?v=GMHjEjK8coU · Gemini ने पढ़ा 2026-12-21 13:49 UTC
 
 ## Point-by-point
 - वीडियो में नंबर नहीं दिए गए हैं।
