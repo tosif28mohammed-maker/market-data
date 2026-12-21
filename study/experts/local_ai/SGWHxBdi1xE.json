@@ -1,0 +1,30 @@
+{
+ "video_id": "SGWHxBdi1xE",
+ "url": "https://www.youtube.com/watch?v=SGWHxBdi1xE",
+ "title": "Put Call Ratio Explained 🔥 | OI Interpretation & Market Sentiment Analysis (Full Guide)",
+ "channel": "Ganesh Sharma",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-21 10:59",
+ "result": {
+  "title": "Put Call Ratio Explained 🔥 | OI Interpretation & Market Sentiment Analysis (Full Guide)",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "19 November 2025 PCR value is 0.95, indicating bearish market direction.",
+   "PCR value changed to 1.03, indicating bullish market direction.",
+   "Nifty Open Interest at 26,000 strike is 172.9 lakh contracts, while Put side is 137 lakh contracts.",
+   "OI increased by 212% at Nifty 26,000, indicating bullish sentiment."
+  ],
+  "rules": [
+   {
+    "rule": "When PCR is less than 1 (e.g., 0.95), the market is expected to be bearish. When PCR is greater than 1 (e.g., 1.03), the market is expected to be bullish.",
+    "description": "PCR value is a key indicator of market sentiment. A lower PCR value suggests more put options are being traded, indicating a bearish market. Conversely, a higher PCR value suggests more call options are being traded, indicating a bullish market.",
+    "conditions": "PCR < 1 (bearish) or PCR > 1 (bullish)",
+    "example": "On 19 November 2025, PCR was 0.95, indicating a bearish market. By 11:30, PCR increased to 1.03, indicating a bullish market."
+   }
+  ],
+  "conditions": "Nifty 26,000 strike has 172.9 lakh contracts on the call side and 137 lakh contracts on the put side, with a significant increase in open interest.",
+  "example": "Nifty 26,000 strike saw a 212% increase in open interest, indicating strong bullish sentiment."
+ }
+}
