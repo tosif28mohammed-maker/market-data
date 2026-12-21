@@ -570,7 +570,7 @@ Updated: 2026-12-16 raat (r278+)
 - [x] i378 (r326/r326b), i379, i380 (r324) — 18 Dec raat: i379 बेकार, baaki analysis
 - [ ] r322 me PCR/futures OI features jodna (nse_hist fo/) aur 9:45 ke baad ka roop (intraday_long)
 - [ ] Quality factor: fundamentals itihaas sirf ~4 saal → lamba source chahiye (data_gaps)
-- [ ] forward 2026-11-20-decouple: 21 Dec close bharna; psubank-fdi: 28 Dec
+- [x] forward 2026-11-20-decouple: bhara (galat nikla); psubank-fdi: 28 Dec
 - [x] scan-data robot push fail (16:29 UTC) → retry loop lagaya; agla run jaanchna
 - [ ] champion.yml me ab sirf v1 chalta hai (v2 ko nse_hist branch chahiye) — chahe to jodna
 
@@ -594,7 +594,7 @@ Updated: 2026-12-16 raat (r278+)
 - [x] r330 volatility-target → champion me NAHI (fayda sirf 2008)
 - [ ] 21 Dec: CHAMPION-3 ne 20 share + Nifty + gold khareede? r318 paper ne hafte ki kharid ki? forward decouple 20va din bharna
 - [ ] i391 tyre waapsi, i392 FDI-seema ghatnayen; natural rubber bhaav data
-- [ ] GAPFADE: live 35 din = 0.00%/sauda; 100 live din par rakho/band karo faisla (+0.2% chahiye), stop C roop (barabar risk) saath me
+- [~] (r366, 21 Dec: asli minute data par FAIL, circuit-jam theek kiya) GAPFADE: live 35 din = 0.00%/sauda; 100 live din par rakho/band karo faisla (+0.2% chahiye), stop C roop (barabar risk) saath me
 - [x] indicator_lab MA 1W crash (min_periods 60 > window 52) theek — agle Jumme ke run me jaanchna ki lab_MA_1W.csv bana
 - [x] (19 Dec 21:11: ab 18 Dec tak taaza) u1000 bhaav 26 Nov par ruke hain (NATIONALUM/VEDL/HINDZINC/HINDCOPPER) → universe500 robot dekhna
 
@@ -669,3 +669,12 @@ Updated: 2026-12-16 raat (r278+)
 - [21 Dec, r361] Nifty50 index badlav 140 ghatna (Wikipedia) FAIL: ADD/DEL dono me asar nahi; r178 DEL-waapsi bade sample me gayab.
 - [21 Dec, r362] Hormuz (PortWatch): 2019-26 chhote girav se signal nahi (FAIL). Mar-2026 se band: OMC -27.6% vs Nifty -9.8% (varnan). Robot fetcher banana: PortWatch Daily_Chokepoints Hormuz roz -> data/hormuz.csv + andaza diary.
 - [21 Dec, r363] Monsoon (IMD Pune grid 1971-2025) FAIL: Jun-Jul/season % LPA se gaon tokri ya Nifty ka koi rishta nahi (corr <0.25).
+
+## 21 Dec raat (r364-r367)
+- [x] r364 PLAYBOOK mausam-switch FAIL; r365 gold-hissa tanaav UNCLEAR; r366 GAPFADE minute FAIL (karne layak roop); r367 US10Y tez chadhai -> BankNifty analysis
+- [x] engine.py GAPFADE: pehli candle jam (high=low) -> short nahi; 15:15 par jam -> +3% jurmana
+- [x] CHAMPION-3 ne 21 Dec ko 20 share + Nifty + gold khareede; IPO-LH chalu (21 Dec ko koi signal nahi). [ ] r318: Shanivaar 26 Dec ke run me 15 share ki kharid dekhna
+- [ ] GitHub schedule 4-7 ghante der se chalta hai (21 Dec: daily/champion/ipo_lh haath se chalaye) — jo robot usi din ka bhaav maange uska samay dekhna
+- [ ] SABAK: intraday/short ki har purani jaanch (r107, r129, r173, r177, r196, r256) me upper-circuit jam share gine gaye the -> un nateejon ko ooncha maano; dobara tabhi jab koi un par tike
+- [ ] r366 bade share (T60>=25 cr) GAPFADE: +0.33% t 1.7 -> forward 2026-12-06-gapfade-big ke saath ginna
+- [ ] r367: US10Y 20 satra me >=+0.40 -> forward 2026-12-21-us10y; world robot me chetavni line jodna. HF minute data: study/research/r366_gapfade_minute/cand.py ~8 min me nikalta hai (stock ORB dobara isi se)

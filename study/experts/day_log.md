@@ -671,3 +671,5 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 (5) r354: Gold 15 Dec से 25 Jan: 2001-24 में औसत +3.85% (आम 1.2%), पर साल की बाक़ी खिड़कियों से तुलना में संयोग हो सकता है (p 0.20) और 1975-2000 में कमज़ोर → analysis, सौदा नहीं. ग़लती: पहली गिनती में 2025-26 भी जुड़ गए थे (t 3.9); ठीक करके t 3.6.
 (6) क़रीब 300 नए AI-नियम और 110 ख़बर-शीर्षक देखे, 13 claim दर्ज. नए source 2: freefincal, Quant India. एक page (Thuztra) नहीं पढ़ा गया.
 (7) Robot: collector 83 source, 0 fail; असली option भाव वाला robot अब नई जाँच भी चला सकता है. Gemini के कुछ model 503 दे रहे हैं. काम का: कुछ नहीं; PLAYBOOK नहीं बदली.
+
+- **21 Dec 20:41 research run:** r364 PLAYBOOK mausam-switch (8 roop) FAIL, sthir gold hi theek; r365 gold hissa UNCLEAR; r366 GAPFADE asli 1-min 2022-24: kaagaz +0.30% t5.3, par 18% saude upper circuit me band -> karne layak +0.10% t1.0 = FAIL, holdout band, engine.py me circuit-jam theek; r367 US10Y +0.40/20 din -> BankNifty 20d 13/15 neeche (analysis, holdout band, abhi sanket band). CHAMPION-3 ne pehli kharid ki. d07 #39. thehawk aur Kitco page nahi khule.

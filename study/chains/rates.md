@@ -32,3 +32,9 @@ Sources: data/macro/fed_changes_approx.csv, data/global/*; Chase Dec 2026 Fed no
 - सबूत r323: PSU Bank एक दिन में Nifty Bank से ≥2.5% आगे → 5 दिन +1.40% (n59, t 2.5), 20 दिन t 1.8, 60 दिन t 1.6; Jul 2024 से 8 घटनाएँ: +0.94 / +0.43 / +0.01. यानी उछाल तुरंत पलटती नहीं, पर लंबी बढ़त पक्की नहीं.
 - UNVERIFIED: किस bank में विदेशी हिस्सा सीमा के पास है (headroom) — NSDL data से देखना. Bill Winter Session (21 Dec से) में.
 Source: Upstox 18 Dec 2026 (CNBC-TV18 के हवाले से).
+
+## US 10-साल yield → विदेशी पैसा → भारतीय bank (जोड़ा 21 Dec 2026, r367)
+- कड़ी: US yield तेज़ चढ़े → विदेशी पैसा EM से लौटे (सबसे बड़ा हिस्सा banks में) + भारतीय bond yield ऊपर → bank के bonds पर MTM घाटा → BankNifty कमज़ोर.
+- सबूत r367: yield 20 सत्र में +0.40 अंक चढ़े तो अगले 20 दिन BankNifty 15 में 13 बार नीचे (औसत −6.7%, 2008–Jun 2024). दो सख़्त शर्तें पूरी नहीं हुईं → analysis.
+- सिर्फ़ ऊँचाई (3 साल का नया high) की 7 ही घटनाएँ → कुछ कहना संभव नहीं. 18 Dec: 4.98%, 20 दिन का बदलाव −0.07 → संकेत बंद.
+- UNVERIFIED: FII बिकवाली सचमुच banks में ज़्यादा होती है या नहीं — NSDL sector data से देखना.
