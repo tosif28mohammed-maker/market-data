@@ -1,17 +1,17 @@
-# Auto test — saar (2026-12-20 19:44 UTC)
+# Auto test — saar (2026-12-21 11:23 UTC)
 
-test_queue me waiting: 4052 | AI ne chhaante (specs): 4868 | is run me naye: 146 (test 17)
+test_queue me waiting: 4171 | AI ne chhaante (specs): 4987 | is run me naye: 119 (test 6)
 
 | nateeja | ginti |
 |---|---|
-| TEST NAHI HO SAKTA | 2153 |
-| DATA: macro_cross | 871 |
-| FAIL | 721 |
-| DATA: intraday | 526 |
-| DATA: options | 384 |
+| TEST NAHI HO SAKTA | 2229 |
+| DATA: macro_cross | 880 |
+| FAIL | 738 |
+| DATA: intraday | 534 |
+| DATA: options | 393 |
 | KAM DATA | 105 |
-| WEAK | 46 |
-| DATA: fundamentals | 24 |
+| WEAK | 49 |
+| DATA: fundamentals | 21 |
 | PASS | 19 |
 | ERROR | 11 |
 | DATA: daily_price | 8 |
@@ -28,6 +28,7 @@ PASS = sirf umeedwar: Claude jaanch -> forward/paper. WEAK = kuch ishara, pakka 
 | AI-FD5ABF | STOCKS long | `((dow == 0) & (close < prev(close, 1)) & (prev(close, 1) < prev(close,` | 10 | 528 | 0.219 | 61.742 | 0.158 | 5.104 | 1.0 | WEAK |
 | AI-2C588A | STOCKS long | `(close <= 44.5)` | 10 | 606 | 1.179 | 58.911 | 0.813 | 4.828 | 1.0 | PASS |
 | AI-3CF4B7 | STOCKS long | `(close <= 40)` | 10 | 607 | 1.22 | 58.649 | 0.358 | 4.718 | 1.0 | PASS |
+| AI-42661A | STOCKS long | `(close < sma(close,8)) & (sma(close,8) > sma(close,25))` | 10 | 602 | 0.127 | 63.455 | 0.207 | 4.598 | 1.0 | WEAK |
 | AI-14EC85 | STOCKS long | `(close > sma(close, 200)) & (rsi(2) < 10)` | 10 | 556 | 0.392 | 65.108 | 0.426 | 4.468 | 1.0 | PASS |
 | AI-1672A0 | STOCKS short | `((close < sma(close, 20)) & (sma(close, 20) < prev(sma(close, 20), 5))` | 10 | 599 | -1.021 | 39.733 | 0.316 | 4.158 | 0.833 | WEAK |
 | AI-7C920F | STOCKS long | `(close > sma(close, 200)) & (rsi(2) < 5)` | 10 | 545 | 0.254 | 63.119 | 0.451 | 4.108 | 1.0 | PASS |
@@ -61,4 +62,3 @@ PASS = sirf umeedwar: Claude jaanch -> forward/paper. WEAK = kuch ishara, pakka 
 | AI-41841B | STOCKS long | `crossdown(rsi(2),10)` | 10 | 607 | 0.405 | 63.921 | 0.175 | 2.151 | 1.0 | WEAK |
 | AI-54A44B | STOCKS long | `(close > sma(close,200))` | 60 | 98 | 1.332 | 88.776 | 0.217 | 1.986 | 0.667 | WEAK |
 | AI-1C379D | FUND long | `(pb < 1.5) & (mcap_rank > 100)` | 12 | 41 | 2.335 | 56.098 | 0.552 | 1.957 | 1.0 | WEAK |
-| AI-A2B579 | FUND avoid | `(rev_g > 10)` | 12 | 32 | 0.928 | 53.125 | 0.928 | 1.913 | 1.0 | WEAK |

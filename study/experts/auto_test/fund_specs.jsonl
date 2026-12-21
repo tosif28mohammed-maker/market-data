@@ -1018,3 +1018,27 @@
 {"rule_id": "AI-5429CA", "spec": {"entry": "(roe > 15) & (roce > 15) & (np_cagr > 15)", "side": "long", "hold_months": 12}, "partial": "consistency over multiple years assumed; no explicit reinvestment rate metric beyond profit CAGR", "model": "openai/gpt-oss-120b"}
 {"rule_id": "AI-3BECF6", "spec": null, "partial": "company type (AMC/Exchange) and benefit from financialization not captured in fundamentals list", "model": "openai/gpt-oss-120b"}
 {"rule_id": "AI-BF574F", "spec": null, "partial": "post‑IPO age or years since listing not provided in data", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-6959D4", "spec": {"entry": "(pb < 2) & (opm > 10)", "side": "long", "hold_months": 12}, "partial": "asset‑growth test (e.g., inventory/receivables growth) not covered", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-B8646F", "spec": {"entry": "(roce > 15) & (roe > 15)", "side": "long", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-7A9A3D", "spec": {"entry": "(rev_g >= 8)", "side": "long", "hold_months": 12}, "partial": "order‑intake growth not available in data", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-29D92F", "spec": {"entry": "(mom12 > 20) | (mom6 > 20) | (mom3 > 20)", "side": "avoid", "hold_months": 12}, "partial": "QIP‑related information not testable", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-59EB84", "spec": {"entry": "(np_g > 20)", "side": "long", "hold_months": 12}, "partial": "NII jump, AUM growth, collection efficiency, FY27 guidance not in dataset", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-982780", "spec": null, "partial": "No testable fundamentals; rule is based on JV announcement", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-588809", "spec": {"entry": "(opm_chg < -3)", "side": "avoid", "hold_months": 12}, "partial": "Revenue miss and EBITDA change not directly testable", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-159F9B", "spec": {"entry": "(rev_g > 45) & (opm_chg > 4) & (loss == 0)", "side": "long", "hold_months": 12}, "partial": "EBITDA doubling not directly testable, but core growth and loss elimination covered", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-0D0509", "spec": {"entry": "(mom12 > 0)", "side": "long", "hold_months": 12}, "partial": "Weekly chart breakout and box‑office specifics not in data", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-5F5309", "spec": {"entry": "(rev_g < -12)", "side": "avoid", "hold_months": 12}, "partial": "EBITDA decline and exact margin halving not testable", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-F5B73A", "spec": {"entry": "(rev_g > 13.5) & (opm >= 15)", "side": "long", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-FF470C", "spec": {"entry": "(mcap >= 300) & (mcap <= 10000) & (rev_cagr >= 10) & (np_cagr >= 10) & (de < 1.5) & (ocf_np > 0.7)", "side": "long", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-B615DF", "spec": null, "partial": "Requires historical ROE data over two 3‑year periods, which is not available in the provided variables.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-C8DA83", "spec": null, "partial": "Order‑book size and tier‑1 global collaboration information are missing; core cannot be tested with available data.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-32177A", "spec": null, "partial": "Sector classification and price‑relative‑to‑peak data are not provided.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-52EB4B", "spec": null, "partial": "Sector (EV/auto component) and transition metrics are not available.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-547EF3", "spec": null, "partial": "R&D spend percentage, technical breakout signals, and legacy information are absent.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-1F5F68", "spec": {"entry": "(de < 1) & (cr > 1.5)", "side": "long", "hold_months": 12}, "partial": "Quarter‑on‑quarter performance cannot be evaluated; only balance‑sheet proxies (de, cr) are used.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-2E9522", "spec": {"entry": "(fcf > 0)", "side": "long", "hold_months": 12}, "partial": "Margin recovery trend is not testable; only positive free cash flow is used as a proxy for a healthy balance sheet.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-E32D1C", "spec": null, "partial": "Block‑deal activity and large trade‑sell‑off data are not part of the provided fundamentals.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-57886D", "spec": null, "partial": "Needs data on receipt of non‑dilutive government/TDB technology loans, equity dilution and board seat information, which are not present in the provided fundamentals.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-D21C05", "spec": {"entry": "(de < 0.5)", "side": "long", "hold_months": 12}, "partial": "Core testable aspect is asset‑light nature approximated by low debt‑to‑equity; partnership with national infrastructure (e.g., India Post) cannot be evaluated from the given data.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-38B5C8", "spec": null, "partial": "Rule refers to specific defence companies and target price levels; sector classification and price targets are not available in the provided fundamentals.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-C825CE", "spec": null, "partial": "Rule is based on sector (textile and apparel exporters) and trade‑deal benefits, which cannot be derived from the listed financial variables.", "model": "openai/gpt-oss-120b"}
