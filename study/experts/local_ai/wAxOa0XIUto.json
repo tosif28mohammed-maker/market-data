@@ -1,0 +1,44 @@
+{
+ "video_id": "wAxOa0XIUto",
+ "url": "https://www.youtube.com/watch?v=wAxOa0XIUto",
+ "title": "Pivot Points, VWAP and EMA: Intraday Price Action Analysis for Nifty",
+ "channel": "Bharat Jhunjhunwala",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-21 12:02",
+ "result": {
+  "strategy": "20-period EMA Strategy for Trading Setup",
+  "key_points": [
+   "Set 5-minute chart as the primary trading chart for strategy application.",
+   "Use 20-period EMA and VWAP (Volume Weighted Average Price) for trend identification.",
+   "Long trade setup when price is above 20 EMA and 50% of position is booked at S1, 75% at S2, and 100% at S3.",
+   "Short trade setup when price is below 20 EMA and 50% of position is booked at R1, 75% at R2, and 100% at R3.",
+   "Exit the trade if the target is hit or market closes before the target is reached.",
+   "Use trailing stop loss to protect profits and manage risk."
+  ],
+  "trading_setup": {
+   "long_setup": {
+    "condition": "Price above 20 EMA and VWAP",
+    "entry": "Wait for a large green candle (bullish) to confirm the trend",
+    "targets": {
+     "S1": "50% position booked",
+     "S2": "75% position booked",
+     "S3": "100% position booked"
+    },
+    "exit": "Exit if target is hit or market closes before target",
+    "risk_reward": "Risk-reward ratio should be favorable"
+   },
+   "short_setup": {
+    "condition": "Price below 20 EMA and VWAP",
+    "entry": "Wait for a large red candle (bearish) to confirm the trend",
+    "targets": {
+     "R1": "50% position booked",
+     "R2": "75% position booked",
+     "R3": "100% position booked"
+    },
+    "exit": "Exit if target is hit or market closes before target",
+    "risk_reward": "Risk-reward ratio should be favorable"
+   }
+  }
+ }
+}
