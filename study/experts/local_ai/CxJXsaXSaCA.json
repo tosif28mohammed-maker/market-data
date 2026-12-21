@@ -1,0 +1,39 @@
+{
+ "video_id": "CxJXsaXSaCA",
+ "url": "https://www.youtube.com/watch?v=CxJXsaXSaCA",
+ "title": "Pivot /VWAP Strategy Exposed | Intraday Stock Trading | Mukul Choudhary",
+ "channel": "Wise Stock Research",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-21 07:07",
+ "result": {
+  "title": "Pivot /VWAP Strategy Exposed | Intraday Stock Trading | Mukul Choudhary",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions using 5-minute charts, but no specific timeframe is given.",
+   "Video suggests using 150 as a pivot number, but no specific pivot setup is mentioned.",
+   "Video mentions using S1, S2, R1, R2, but no specific entry or exit points are given."
+  ],
+  "rules": [
+   {
+    "rule": "Use 5-minute charts, long only on price above VWAP, short only on price below VWAP. Clear rules, no other conditions. Timeframe 5 minutes.",
+    "type": "positional",
+    "market": "stocks",
+    "timeframe": "5 minutes",
+    "entry": "price above VWAP",
+    "exit": "price below VWAP",
+    "stop": "number nahi diya",
+    "conditions": "S1, S2, R1, R2",
+    "testable": "yes",
+    "data_needed": "5-minute OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "intraday",
+    "verified": ""
+   }
+  ]
+ }
+}
