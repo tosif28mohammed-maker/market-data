@@ -1,6 +1,6 @@
-# Group + per-share re-test — robot (2026-12-20)
+# Group + per-share re-test — robot (2026-12-21)
 
-Niyam jaanche: 551 | SUCCESS (koi group ya kai shares par, placebo se zyada): 178 | FAIL: 363
+Niyam jaanche: 586 | SUCCESS (koi group ya kai shares par, placebo se zyada): 186 | FAIL: 390
 
 ## SUCCESS list (aage Claude judge kare; holdout column dekho)
 
@@ -182,6 +182,14 @@ Niyam jaanche: 551 | SUCCESS (koi group ya kai shares par, placebo se zyada): 17
 - AI-83C4ED Monday close below Friday low buy: groups [IND:Consumer Services(V+0.11/H0.029);IND:Automobile and Auto Comp(V+0.17/H-0.068);IND:Consumer Durables(V+0.17/H0.091)] | shares 80 (tukke se ~9.0)
 - AI-C22F4C Bitcoin close cross above 25-day high: groups [SMALL(V+0.56/H0.26)] | shares 79 (tukke se ~4.0)
 - AI-41306A pyramiding momentum winning positions buy: groups [nan] | shares 11 (tukke se ~3.3)
+- AI-41841B SPY RSI2 cross below 10 buy, cross above 80 sell: groups [SMALL(V+0.07/H0.429);IND:Financial Services(V+0.23/H0.646);IND:Automobile and Auto Comp(V+0.75/H0.035);IND:Consumer Durables(V+0.97/H-0.253);IND:Healthcare(V+0.04/H1.19);IND:Chemicals(V+0.47/H-0.0)] | shares 86 (tukke se ~13.3)
+- AI-0585CE SPY RSI2 cross below 10 buy, break prior high sell: groups [SMALL(V+0.15/H0.346);IND:Financial Services(V+0.08/H0.742);IND:Consumer Durables(V+0.69/H-0.292);IND:Healthcare(V+0.33/H1.371);IND:Chemicals(V+0.29/H0.274)] | shares 93 (tukke se ~20.0)
+- AI-AB6F6B SPY long on bull regime 100d SMA and RSI14: groups [SMALL(V+0.09/H-0.417)] | shares 0 (tukke se ~1.0)
+- AI-3CF4B7 Silver below $40 accumulate, tranches every $5 drop: groups [SMALL(V+0.85/H-0.154);IND:Automobile and Auto Comp(V+0.82/H0.485);IND:Construction(V+0.05/H-1.211);IND:Fast Moving Consumer Goo(V+1.22/H3.076)] | shares 7 (tukke se ~1.7)
+- AI-176B6A break consolidation with green candle high volume swing long: groups [nan] | shares 7 (tukke se ~2.0)
+- AI-DAC4E6 close above 50 sma buy: groups [SMALL(V+3.11/H-0.582);IND:Capital Goods(V+3.21/H0.007)] | shares 7 (tukke se ~1.3)
+- AI-F548A3 seven consecutive weekly lower lows avoid: groups [TOP50(V+0.60/H0.159)] | shares 18 (tukke se ~11.7)
+- AI-F99DA3 darvas box fifty periods range breakout: groups [nan] | shares 8 (tukke se ~1.3)
 
 ## FAIL list (kahin nahi chala — kisi group me bhi nahi, shares placebo jitne)
 
@@ -548,3 +556,30 @@ Niyam jaanche: 551 | SUCCESS (koi group ya kai shares par, placebo se zyada): 17
 - AI-3B19FB overnight drift long favor
 - AI-8E7E06 Stock consolidates near 52-week high, breakout long swing
 - AI-C7BA4C Multi-year resistance breakout with high volume
+- AI-BF8D42 swing long with EMA SuperTrend RSI 55-70 ADX rising ROC >5% high volume
+- AI-86F3C5 Gold buy tranches near $3000
+- AI-4AA8BE buy pullback to 50 sma
+- AI-D078E0 close above 50 ema 20 ema and 10 day roc long
+- AI-7D1497 silver downtrend break above 45 and close >47 long
+- AI-D8512D silver dip buy lower band
+- AI-4F854C gold breakout long
+- AI-F6BD74 gold support accumulation
+- AI-CB937C silver breakout above 170000 long
+- AI-835EAA copper breakout above 1220 long
+- AI-241A5E chemical stocks relative strength breakout long
+- AI-9C746B lnt breakout consolidation zone volume buy
+- AI-89A88E buy lupin on dips near 10 ema support
+- AI-2975A5 buy stock above level positive close
+- AI-68121D buy stock crosses above price momentum
+- AI-D48D87 buy stock support at 200 ema
+- AI-4BC651 torrent pharma channel breakout buy
+- AI-BC2DA8 hdfc amc consolidation breakout buy
+- AI-35F20E cochin shipyard breakdown 10 20 dema
+- AI-A179D4 bls eservices record high breakout buy
+- AI-B43DCA shriram finance breakout swing buy
+- AI-6D8751 lupin swing long upper consolidation breakout
+- AI-4C5272 mrpl double bottom breakout buy
+- AI-9DA44B hal multi week consolidation breakout long
+- AI-45F662 tata elxsi range breakdown short
+- AI-946E4A narrow range and volume filter breakout
+- AI-973A1C bollinger band squeeze rsi breakout
