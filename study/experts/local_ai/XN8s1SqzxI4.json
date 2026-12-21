@@ -1,0 +1,37 @@
+{
+ "video_id": "XN8s1SqzxI4",
+ "url": "https://www.youtube.com/watch?v=XN8s1SqzxI4",
+ "title": "Weekly options strategy | iron condor asymmetrical | hedged Option Selling | Jeep strategy nifty p1",
+ "channel": "Neu Markets",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-21 11:30",
+ "result": {
+  "title": "Weekly options strategy | iron condor asymmetrical | hedged Option Selling | Jeep strategy nifty p1",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions various market structures and conditions, but these are not specific rules.",
+   "Video discusses general market conditions and does not provide specific trading rules."
+  ],
+  "rules": [
+   {
+    "rule": "When the market is bullish, you can sell puts and calls. On daily charts, if Nifty is above 50, it signals a strong bullish market. If RSI is above 70, it can be a sign of a strong bullish market. We will set up the Iron Condor around 10:15 AM on Friday. If Friday is a holiday, it's better to set it up around 3:00 PM on Thursday.",
+    "type": "positional",
+    "market": "Nifty",
+    "conditions": [
+     "Nifty daily chart above 50",
+     "RSI above 70"
+    ],
+    "setup_time": "Friday around 10:15 AM, or Thursday around 3:00 PM if Friday is a holiday",
+    "strategy": "Sell puts around 3 delta, sell calls around 155 delta, buy puts around 315 delta, and sell calls around 100 delta",
+    "exit_conditions": [
+     "Exit if RSI breaks below 50",
+     "Hold until the next week, but exit if RSI falls below 1.2%"
+    ],
+    "returns": "1.8% in easy terms, 2% if tracking the market continuously",
+    "notes": "Adjust based on experience, but a 1.5% to 2% edge is very good"
+   }
+  ]
+ }
+}
