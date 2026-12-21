@@ -53,3 +53,5 @@ Updated: 2026-12-09 23:59 Kuwait. Tosif poochhein "kya pending hai" -> ye list (
 2. (Ichha ho to) Nifty PE/PB/Div-yield CSV khud download: https://www.niftyindices.com/reports/historical-data
 3. Fundamentals: kuch nahi karna — Bigdata.com se candidate shares ki 5-saal jaanch Claude karega.
 4. Angel API (G8): pehle jaisa pending.
+
+- 21 Dec shaam: 5 site judi. Wikipedia chala (r361). Baaki ke liye aur domain: imdpune.gov.in (monsoon lambi series), hub.arcgis.com + services9.arcgis.com (Hormuz). RBI DBIE: site ka certificate mel nahi khata -> abhi nahi chalega (Tosif kuch nahi kar sakte).
