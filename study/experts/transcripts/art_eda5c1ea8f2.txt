@@ -1,0 +1,24 @@
+video: https://tradingqna.com/t/from-a-48-000-backtest-loss-to-1-lakh-profit-rethinking-short-straddles-day-2/200259
+title: From a ₹48,000 Backtest Loss to ₹1 Lakh Profit – Rethinking Short Straddles | Day 2
+channel: TradingQnA (article)
+
+Trading Q&A by Zerodha - All your queries on trading and markets answered From a ₹48,000 Backtest Loss to ₹1 Lakh Profit – Rethinking Short Straddles | Day 2
+TheQuantBros December 21, 2026, 4:42pm 1 Screenshot (1478) 1920×1080 209 KB
+Yesterday, I tested a simple NIFTY 9:20 ATM short straddle without any stop-loss or hedging. The biggest problem was that a single trending day could wipe out several profitable days.
+I started with a 25% stop-loss on each leg, expecting it to reduce losses. Instead, the strategy ended up losing around ₹48,000.
+After analysing the results, I found 23 days where both legs hit their stop-loss due to normal intraday market fluctuations.
+I then increased the stop-loss to 45% and added a cost-to-cost stop-loss on the surviving leg.
+Double stop-loss days reduced from 23 to 7.
+Experiment 2: Should we really sell options every day?
+I experimented with different entry timings and OTM strangles, but neither solved the underlying problem.
+Instead of changing how I sell options, I started looking at when I shouldn’t sell them.
+The strategy turned profitable in the initial testing period:
+Experiment 3: Why sell both legs every day?
+This was the most interesting experiment today.
+Instead of selling a straddle every morning, I introduced a directional filter based on morning liquidity-trap detection at 9:30.
+Comparing both approaches over the longer available 2026 historical data:
+With the help of AI and my QuantBros framework, I could focus on researching trading logic and testing different ideas without repeatedly dealing with option contract selection, execution logic, market-specific rules, and transaction costs.
+Changing strategy parameters isn’t always the solution. Sometimes, understanding the market conditions in which a strategy operates is more important.
+Although the backtest results look promising, these changes were based on historical observations, so overfitting remains a concern. Further validation and forward testing will be necessary.
+For experienced option sellers, how do you identify unfavorable market conditions before entering a trade? Do you rely on volatility, price action, market structure, or something else?
+Would love to hear your experiences and experiment with your suggestions.
