@@ -1,0 +1,38 @@
+{
+ "video_id": "yxYzpkWh_mk",
+ "url": "https://www.youtube.com/watch?v=yxYzpkWh_mk",
+ "title": "TradingView + Claude +Chartink Is a Game Changer - AI Build Me Swing Trading Strategies",
+ "channel": "Investors way",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-21 13:14",
+ "result": {
+  "title": "TradingView + Claude +Chartink Is a Game Changer - AI Build Me Swing Trading Strategies",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions that the strategy is based on Indian markets and uses momentum and breakout strategies, but specific numbers and filters are not provided.",
+   "The video does not provide specific entry, exit, or stop-loss levels, making it difficult to test the strategy."
+  ],
+  "rules": [
+   {
+    "rule": "Nifty 200 momentum 30 days, breakouts within 1-2 days, no false breakouts, entry on green signal from Chartink, exit on red signal, Nifty 200, positional, daily",
+    "type": "positional",
+    "market": "Nifty 200",
+    "timeframe": "daily",
+    "entry": "green signal from Chartink",
+    "exit": "red signal from Chartink",
+    "stop": "number nahi diya",
+    "conditions": "breakouts within 1-2 days, no false breakouts",
+    "testable": "partly",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "momentum and breakout",
+    "verified": ""
+   }
+  ]
+ }
+}
