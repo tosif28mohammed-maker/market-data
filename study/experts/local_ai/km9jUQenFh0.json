@@ -1,0 +1,81 @@
+{
+ "video_id": "km9jUQenFh0",
+ "url": "https://www.youtube.com/watch?v=km9jUQenFh0",
+ "title": "OI और Volume को पकड़ो और Option Trading में बड़ा Profit करो 🔥 | Option Trading with Option Chain",
+ "channel": "SLN Academy Official",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-21 15:03",
+ "result": {
+  "title": "OI और Volume को पकड़ो और Option Trading में बड़ा Profit करो 🔥 | Option Trading with Option Chain",
+  "useful": false,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "ट्रांसक्रिप्ट में विशिष्ट नियम या रूल नहीं हैं। यह व्याख्यानिक रूप से बताता है कि ट्रेडिंग के लिए कैसे ट्रेंड और मार्केट डिरेक्शन को पकड़ा जा सकता है।"
+  ],
+  "rules": [
+   {
+    "rule": "दिन के बाद ट्रेड करना जरूरी है। एक दिन एक ऊंची इमारत दिखी और उसके बाद कोई भी मार्केट में मूवमेंट नहीं है। यदि एक दिन पहले ट्रेड किया गया था तो उस दिन की कैंडल देखना जरूरी है।",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "daily",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "previous day's candle",
+    "testable": "no",
+    "data_needed": "daily candle data",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "low"
+   },
+   {
+    "rule": "बड़े टाइम फ्रेम में ट्रेड करना जरूरी है। बड़े टाइम फ्रेम से मार्केट का जोन पता चलता है कि कोई बड़े रेजिस्टेंस पे तो नहीं है।",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "long-term",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "large time frame",
+    "testable": "no",
+    "data_needed": "long-term data",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "low"
+   },
+   {
+    "rule": "ट्रेंड अप या डाउन को पकड़ने के लिए ग्रीन कैंडल देखना जरूरी है। शॉर्ट टर्म ट्रेंड देखने के लिए कल की कैंडल्स देखना जरूरी है।",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "short-term",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "green candle for uptrend, previous day's closing price for downtrend",
+    "testable": "no",
+    "data_needed": "daily candle data",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "low"
+   },
+   {
+    "rule": "मार्केट की स्ट्रेंथ और रिवर्सल पकड़ने का मेन जानना जरूरी है। डाटा में किसी इंडेक्स में ट्रेड करने के लिए ट्रेंड यानी ये बैंक निफ्टी यहां से जो गिर रहा है अब ऊपर जाएगा या यहां से कंटिन्यू गिरेगा।",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "long-term",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "market strength and reversal",
+    "testable": "no",
+    "data_needed": "long-term data",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "low"
+   }
+  ],
+  "type": "positional",
+  "market": "Nifty"
+ }
+}
