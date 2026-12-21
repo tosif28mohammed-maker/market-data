@@ -1,0 +1,36 @@
+{
+ "video_id": "-54GjX4rBaQ",
+ "url": "https://www.youtube.com/watch?v=-54GjX4rBaQ",
+ "title": "",
+ "channel": "",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-21 08:46",
+ "result": {
+  "title": "AI Concept and Air Condor Strategy",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions various technical indicators and concepts but does not provide specific rules or strategies.",
+   "No clear entry, exit, or stop-loss levels are mentioned."
+  ],
+  "rules": [
+   {
+    "rule": "When the stock is in a support or resistance level, there is a chance of it moving in that direction. If Nifty is up 2% or 5% in a day or 10 days, it is a good time to enter the market. During a downturn, a dip is a good time to buy. Before a dividend, a buildup is expected. After a bonus/split, a run-up is expected.",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "daily/10-day",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "support/resistance, Nifty +2% or +5% in a day or 10 days, dividend, bonus/split",
+    "testable": "partly",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "low"
+   }
+  ],
+  "type": "other"
+ }
+}
