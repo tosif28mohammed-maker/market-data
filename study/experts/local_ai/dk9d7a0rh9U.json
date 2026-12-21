@@ -1,0 +1,38 @@
+{
+ "video_id": "dk9d7a0rh9U",
+ "url": "https://www.youtube.com/watch?v=dk9d7a0rh9U",
+ "title": "If I Could Only Trade ONE Strategy, It Would Be This (Options Retirement Strategy For Beginners)",
+ "channel": "Options With Davis",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-21 16:59",
+ "result": {
+  "title": "If I Could Only Trade ONE Strategy, It Would Be This (Options Retirement Strategy For Beginners)",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions the use of Put Ratio Spread for retirement, but no specific setup, entry, or exit rules are provided.",
+   "No stop-loss or target prices are mentioned in the video."
+  ],
+  "rules": [
+   {
+    "rule": "Use Put Ratio Spread for retirement, buy credit from short put, and use the credit to buy long put spread. If stock expires below strike price, assign and close position. If DTE is high, ROI is better.",
+    "type": "positional",
+    "market": "index/stock",
+    "timeframe": "long-term",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "DTE > 45, stock price < strike price",
+    "testable": "partly",
+    "data_needed": "daily OHLC, option chain",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "options",
+    "verified": ""
+   }
+  ]
+ }
+}
