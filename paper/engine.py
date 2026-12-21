@@ -304,7 +304,7 @@ if os.path.isdir(GD) and len(GU):
             z=z.sort_values('time').reset_index(drop=True)
             if len(z)<60 or z.time.iloc[0].strftime('%H:%M')!='09:15': continue
             gap=z.open.iloc[0]/z.prev_close.iloc[0]-1
-            if gap>=0.02: cands.append((gap,sym,z))
+            if gap>=0.02 and z.high.iloc[0]>z.low.iloc[0]: cands.append((gap,sym,z))   # r366 (21 Dec 2026): pehli candle high==low = upper circuit me jam -> short mat karo (cover nahi hota)
         cands.sort(key=lambda c:-c[0]); done_today=[]
         for gap,sym,z in cands[:5]:
             entry=float(z.close.iloc[0]); stop=float(z.high.iloc[0])*1.005; qty=int(100000//entry); ex=None
@@ -313,6 +313,8 @@ if os.path.isdir(GD) and len(GU):
                 if r.high>=stop: ex=(stop,'SL (5-मिनट high+0.5%)'); break
                 if r.time.strftime('%H:%M')=='15:15': ex=(float(r.close),'15:15 बंद'); break
             if ex is None: ex=(float(z[z.time.dt.strftime('%H:%M')<='15:15'].close.iloc[-1]),'15:15 बंद')
+            zz=z[z.time.dt.strftime('%H:%M')<='15:15']
+            if ex[1]=='15:15 बंद' and (zz.high.iloc[-2:]==zz.low.iloc[-2:]).all() and zz.high.iloc[-1]>=zz.high.max()*0.9995: ex=(ex[0]*1.03,'UC में फँसा (+3% auction, अंदाज़ा)')   # r366: circuit me band = cover namumkin
             pnl=(entry-ex[0])*qty-0.0012*qty*entry
             p=dict(id=nid(),strategy='INTRA_GAPFADE',symbol=sym,side='Short',qty=qty,entry_date=gday,entry_price=round(entry,2),sl=round(stop,2),target=None,
                    note=f"gap {gap*100:.1f}%, liquidity {GU.loc[sym,'liq']}{', F&O' if GU.loc[sym,'fo'] else ''}")
