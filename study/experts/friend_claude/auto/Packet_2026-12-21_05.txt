@@ -1,0 +1,524 @@
+===== INSTRUCTIONS (follow exactly) — Packet_2026-12-21_05, 32 videos =====
+ROLE: You are a meticulous trading-research analyst for an Indian retail trader. Quality over speed. Read EVERYTHING in this file.
+
+CHAT RULE: Do NOT write the answer in the chat. Create ONE downloadable file named Packet_2026-12-21_05_answer.md containing the whole output below. In the chat write only one line: "File ready". (Write more in chat only if something is truly blocking.)
+
+INPUT: Below are 32 stock-market YouTube videos (mostly Indian: Nifty, BankNifty, stocks, options, futures, gold, mutual funds; some global). Each comes in one of two types:
+- GEMINI NOTES: another AI already summarised the video. Check it critically: rewrite the rules into exact testable form, fix vague ones, mark anything that looks wrong or illogical.
+- FILTERED TRANSCRIPT: a robot kept only the transcript lines with numbers/methods ("..." = lines removed). Auto-captions can be wrong: if a number looks wrong, write it as heard + "(transcript may be wrong)".
+
+DO NOT INCLUDE: speaker's life story, money made/lost, portfolio, followers; course/app/Telegram/broker promotion; generic advice everyone repeats (discipline, emotions, 1:2 risk-reward, diversify, long term, don't over-trade) unless it has an unusual specific number or condition.
+
+DO INCLUDE (every number given): setups and how to identify them; timing (time of day, weekday, expiry, month, season, events); entry, stop-loss, target/exit, trailing, position size, option strike/expiry; filters (MAs, indicators, volume, OI, VIX, gap); instruments; speaker's claimed statistics (as CLAIM to test); stock-selection criteria (ROE, debt, growth, promoter, valuation) and themes; logical/qualitative investing principles; forecasts with time frame. If a number is not given write "number not given" — never guess.
+
+OUTPUT (inside the file):
+For each video:
+### Video N: <title> | <channel> | <video_id>
+Useful: YES / PARTLY / NO (if NO: one line why, next video)
+A. Key points (numbered, short, complete)
+B. Rules — Rule / Type (intraday, swing, positional, options, futures, investing, macro, other) / Market / Timeframe / Entry / Stop / Exit / Conditions / Data needed / Testable (yes, partly, no) / Claim / Clarity (high, medium, low)
+C. Forecasts to track (with date)
+D. Your comment (max 3 lines): what is new or unusual, and any weakness in the logic.
+
+At the end:
+1. Top 10 most promising rules across all videos, one line why each.
+2. One CSV block (```csv ... ```), one row per rule, columns exactly:
+packet,video_id,title,rule,type,market,timeframe,entry,stop,exit,conditions,data_needed,testable,claim,clarity
+(packet = Packet_2026-12-21_05; quote any text containing commas.)
+3. Last line: "ALL VIDEOS DONE: 32"
+
+Check yourself before finishing: every video covered? any rule with numbers left out? Do not ask what to do — start now.
+===== END INSTRUCTIONS — VIDEOS START BELOW =====
+
+
+===== VIDEO 1 of 32 =====
+video: https://www.youtube.com/watch?v=-oQ-OEdcoXw
+title: iValue Infosolutions: Big Opportunity or Overhyped Business?
+channel: CA Varun Agarwal
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- iValue Info Solutions ek Value-Added Distributor (VAD) hai jo OEMs aur System Integrators ke beech madhyasth (intermediary) ka kaam karti hai.
+- Company ka lagbhag 48-50% revenue cybersecurity se aata hai, baaki data center infrastructure, ILM, aur cloud services se.
+- Business model mein hardware ki bikri gross basis par aur software ki bikri net basis par (customer payment minus OEM payment) record hoti hai.
+- Financial metrics: H1 FY27 gross sales 1300 crore (8% YoY decline), gross profit margin ~9% on gross sales, operating EBITDA ~3.8% on gross sales (aur net basis par ~14%).
+- Working capital aur financial risk mein debtors bahut zyada hain aur company ECL (Expected Credit Loss) provision bana rahi hai, yaani poori rakam vasool karne mein samasya hai.
+- Valuation aur Market Cap: Market cap lagbhag 1500 crore, EV/EBITDA ~11x, PE ratio ~16x, IPO price 299 se neeche trade kar raha hai.
+- Investment approach: Kyunki moat (competitive advantage) kamzor hai aur execution track record behtar nahi hai, isme ek saath saara paisa lagane ke bajay chhoti hissedari (staggered buying) se shuru karein aur quarterly performance dekhkar badhayein.
+## Niyam
+- [new/no] IValue Info Solutions me choti hissedari se stagerred buying shuru karein aur quarterly track record sudharne par position badhayein | entry: Current market price (IPO price 299 ke aas-paas ya neeche) | exit: Quarterly financial aur execution improvement ke adhar par | stop: number nahi diya
+
+===== VIDEO 2 of 32 =====
+video: https://www.youtube.com/watch?v=5QF5R8PVao0
+title: VIX से जानें, Nifty कितने ऊपर जाएगा और कितना नीचे। Simple Formula
+channel: Trading Chanakya
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+इसके अंदर बेसिकली बताया जाता है कि कहां पर एक ऑप्शन बयर और सेलर गलती करता है। ... जिसको ऑप्शन सेलर एक हैज समझता है और एक एज समझता है। ... मान लेते हैं कि अगर मैं एक्सपायरी के दिन ऑप्शन सेल करता हूं, दूर का कॉल बेचता हूं, दूर का पुट बेचता हूं, तो मुझे यह जानना है कि भाई इतनी रेंज के अंदर मार्केट सोच भी रहा है या नहीं सोच रहा या रेंज ज्यादा सोच रहा है मार्केट तो मैं अपनी रेंज को बढ़ा दूं। अगर मैं ऑप्शन बाइंग कर रहा हूं तो मैं अपना टारगेट किस हिसाब से रखूं ताकि उस रेंज तक आने की एक पॉसिबिलिटी तो रहे। तो ये सारे जो फैसले हैं आप एक रेंज निकाल कर के कर सकते हैं और वो रेंज आपको विक्स से कैसे मिलेगी? ... देखिए यहां पर कल अगर हम बात करें 18 तारीख की बात करें 18 तारीख को एक्सपायरी हुई थी। ... एक्सपायरी हमारे पास सेंसेक्स की हुई थी। ... अगर मैं ऑप्शन बाइंग कर रहा हूं तो मैं अपना टारगेट इसके अंडर में रह के करूं। ... अभी हम India VIX का चार्ट भी प्रैक्टिकल लगाकर देखेंगे। ... तो अगर आप India VIX का चार्ट देखते हैं ना जिसमें कई बार आपको दिखाई देता है कि India VIX आज 13 है। कभी दिखाई देता है India VIX आज 14 है। कभी दिखाई देता है India VIX आज 15 है। ... मान लेते हैं कि India VIX बता रहा है कि आज India VIX 15 है। तो मार्केट एक्सपेक्ट कर रहा है कि अगले 1 साल में या तो बाजार 15% ऊपर जा सकता है या बाजार 15% नीचे जा सकता है। ... तो ऐसा नहीं है कि India VIX आज 15 है तो मार्केट अभी यह सोच रहा है कि 15 है। लेकिन अगर India VIX 20 हो जाता है तो मार्केट सोच रहा है जी वोलेटिलिटी बढ़ने वाली है या बढ़ चुकी है। ... तो इसमें से देखिए बहुत सारी चीजें हैं जो आपको आज से पहले पता ही नहीं होगी और YouTube पे किसी ने आपको समझाया भी नहीं होगा कि India VIX अगर 13 है, 14 है, 15 है तो इसका मतलब है अगले 1 साल में इतना मोमेंटम निफ़ी का हो सकता है। ... टोटल 15% नहीं +15% और -15% अगर 15 है विक्स। ... तो जब भी प्रीमियम ज्यादा होते हैं, महंगे होते हैं, तो विक्स उतना ऊपर होता है। जब प्रीमियम सस्ते होते हैं, तो विक्स उतना नीचे हो जाता है। ... तो निफ्टी देखिए निफ्टी का जो क्लोज है जो लास्ट टाइम हुआ है वह 25728 पर हुआ है। ... हिसाब यह है कि पहले तो आपको भैया यह लिखना है 25728 इसको मल्टीप्लाई करना है विक्स से। ... अब काफी लोग सोचेंगे कि भाई मल्टीप्लाई बाय 5 कर देते हैं। ... देखिए निफ्टी के अंदर जैसे कि आपने देखा कि लास्ट टाइम सीएएस जो हमारा क्लोजिंग ऑक्शन सेशन है इसकी वजह से एक प्रॉब्लम क्या आ रही है कि जो लास्ट के 510 मिनट होते हैं ना उसमें अनएक्सेक्टेड मूव आ जाता है। ... तो जो रेंज मैं यहां पर लगा रहा हूं ना 215 प्लस की और 215 माइनस की ये जो रेंज हम एक्सपेक्ट कर रहे हैं तो ये आप इस क्लोजिंग के बेसिस पर ना करें तो ज्यादा बेटर है क्योंकि मेरा मानना यह है कि आप इसको ओपनिंग के बेस पे कंसीडर करें। ... अब इस ओपनिंग से सिंपली हम 215 पॉइंट माइनस कर सकते हैं और ठीक हम 215 पॉइंट प्लस कर सकते हैं। ... हालांकि एक्सपायरी वाले दिन ले लिया। ... बाकी इसको जितना जल्दी रिमूव कर दो उतना बेटर या इसके अंदर लिक्विडिटी लेकर के आओ ताकि अच्छे लोग पार्टिसिपेट करें। एक सही प्राइस डिसाइड हो क्लोजिंग का। ... लेकिन जब मार्केट कल ओपन होता है, जहां भी ओपन होता है, वहां से 215 पॉइंट ऊपर और 215 पॉइंट नीचे तो 70-80% चांसेस रहेंगे। ... India VIX का चार्ट निकालेंगे। ... जैसे ही विक्स की वैल्यू चेंज होगी जैसे ही विक्स 14 पे जाएगा, 15 पे जाएगा या नीचे जाएगा तो यह रेंज ऑटोमेटिक बढ़ती भी रहती है, कम भी होती रहती है। ... जैसे कि पिछले दिन का हाई वीक्स 14.40 था। ... प्लस मैं 1440 से भी विक्स निकाल लेता हूं। ... जो हाई विक्स था पिछले दिन का। हाई विक्स क्या था? ... तो मैं क्या करूंगा जो ऊपर वाली रेंज है 230 की उसको ज्यादा बेटर मानूंगा क्योंकि पूरे दिन में 1400 मतलब 14.40 से लेके 13.40 के आसपास विक्स रहा है। ... नीचे का पुट बेचना चाहता हूं ओटीएम का और मुझे यह रेंज पता करनी है कि रेंज कहां तक एक्सपेक्टेड है और विक्स से पता करनी है। ... तो विक्स के हिसाब से मैं डेली का निकाल लूंगा और डेली का निकालने के बाद फिर मैं 2 दिन का निकाल लूंगा। ... 70-80% चांसेस है कि मार्केट इस रेंज के अंदर रहने वाला है। ... अब चलिए हम घंटों का निकालते हैं कि अगर कुछ घंटे मार्केट की क्लोजिंग के बचे हैं और मुझे मोमेंटम जानना है कि अगले 3 घंटे में 4 घंटे में मार्केट क्या कर सकता है? ... 215 मैंने अपनी तरफ से 230 भी निकाल लिया था विक्स को थोड़ा सा चेंज करके। ... 1 1/2 बजे के बाद अगर आप देखें 2 घंटे बचे हैं तो 2 घंटे में 120 पॉइंट का मूव आ सकता है। ... फॉर एग्जांपल मार्केट क्लोजिंग के अंदर 3 घंटे बचे हैं। ... 3 घंटे मार्केट क्लोजिंग में है। 3 घंटे की मार्केट क्लोजिंग के अंदर हम इसको क्या करते हैं? ... लेकिन जो हाई विक्स था 14.4 वाला उसमें 230 देखा था। ... तो अगर मैं ऑप्शन बाइंग कर रहा हूं तो मेरे को अपना जो टारगेट है वो 150 पॉइंट्स के अंडर-अंडर में रखना है। ... अगर आप एक ऑप्शन बयर हैं। अगर आप एक ऑप्शन सेलर हैं तो इसके बियों्ड जाकर के थोड़ा सा दूर जाकर के कॉल और पुट शॉर्ट कर सकते हैं विद हैजिंग अपनी स्ट्रेटजी के हिसाब से। ... मान लेते हैं मार्केट क्लोजिंग के अंदर 2 घंटे बचे हैं। ... तो यह है दोस्तों विक्स की सहायता से मार्केट के मूवमेंट को पहचानना।
+
+===== VIDEO 3 of 32 =====
+video: https://www.youtube.com/watch?v=5wIGQLYqPKg
+title: Everything about Mutual Funds Explained Simply | SIP, SWP, Lumpsum, Index Funds, ETFs, Active Funds
+channel: Pranjal Kamra
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Equities mutual funds are meant for long-term goals where funds are not needed for at least 5 years.
+- Direct plans have lower expense ratios (0.5% to 1%) as there are no distributor commissions, whereas regular plans have higher expense ratios (1% to 2%).
+- Gold mutual funds mimic international gold prices and save manufacturing charges/GST, yielding slightly lower returns (~1.2%) due to management fees.
+- Active funds try to beat the market with a team of experts (charging ~1% fee), while passive/index funds match market returns without trying to outperforming.
+- Historically, about two out of three active funds fail to beat the index in the long run, making index funds safer and effective, especially in large-cap categories.
+- ETFs are mutual funds that can be bought directly through a broker/demat account like stocks during market hours.
+- Large cap funds invest in top 100 companies, mid-caps in 101 to 250, and small caps in 251 and beyond.
+- Active funds should ideally be chosen from the flexi-cap or multi-cap categories to give managers the freedom to pick across market caps.
+- Mutual fund selection criteria: check total expense ratio, fund manager track record, rolling returns consistency (rank within category), and the parent asset management company (AMC) overall track record.
+- Check portfolio turnover (churn rate): a low churn rate (<25%) indicates lower transaction costs, fewer taxes, and a process-driven strategy without excessive gambling.
+- Ideal number of mutual funds in a portfolio is between 2 to 5 (e.g., 1 large-cap index fund, 1 flexi/multi-cap fund, 1 small-cap fund for higher risk, and optional experimental fund).
+- SIP (Systematic Investment Plan) is recommended over lumpsum for most retail investors to maintain discipline and average out costs during market drops.
+- Avoid thematic funds (like EV, IT themes) and sector funds due to high volatility and prolonged drawdowns during bad market cycles.
+- Avoid hybrid or balanced funds if you prefer keeping asset classes simple (equity/gold for growth, FD for safety).
+## Niyam
+- [known/yes] Invest in equity mutual funds only if the investment horizon is at least 5 years to avoid short-term market volatility risks. | entry: Invest via SIP or lumpsum for a 5 to 10 year horizon | exit: Exit after completing the long-term investment horizon or reaching financial goals | stop: number nahi diya
+- [known/yes] Choose Direct mutual fund plans over Regular plans to save 0.5% to 1.0% in annual commissions and expense ratios. | entry: Select 'Direct' option on the mutual fund platform or AMC website | exit: number nahi diya | stop: number nahi diya
+- [known/yes] Select active funds specifically from Flexi-cap or Multi-cap categories to allow fund managers flexibility across 6000+ companies. | entry: Invest in Flexi-cap or Multi-cap active mutual funds | exit: number nahi diya | stop: number nahi diya
+- [new/yes] Filter mutual funds with a portfolio turnover (churn rate) of less than 25% to ensure lower costs, lower taxes, and process-driven management. | entry: Select funds where annual portfolio turnover/churn is below 25% | exit: number nahi diya | stop: number nahi diya
+- [known/yes] Limit the total number of mutual funds in a portfolio to a maximum of 4 or 5 funds (e.g., large-cap index, flexi-cap, small-cap). | entry: Restrict portfolio holdings to 2 to 5 distinct mutual fund schemes | exit: number nahi diya | stop: number nahi diya
+- [known/yes] Set up SIPs on the day immediately following salary credit to automate investing before discretionary spending. | entry: Schedule SIP execution date 1 day after salary credit | exit: number nahi diya | stop: number nahi diya
+- [known/yes] Avoid thematic funds (EV, IT themes) and sector funds due to high volatility and multi-year underperformance risks. | entry: Do not invest in sector or thematic mutual fund schemes | exit: Exit existing sector/thematic funds if held | stop: number nahi diya
+
+===== VIDEO 4 of 32 =====
+video: https://www.youtube.com/watch?v=6DRcAF-3s1Y
+title: The lessons from "One up on wall street" by peter lynch
+channel: Money Matters
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+are Big well-known companies that dominate their Industries and deliver Dependable earnings growth of around 10 to 12% annually companies like cocacola Johnson and Johnson or PepsiCo are classic stalwarts they're household ... growing earnings at 20% or more annually often in rapidly expanding or Niche markets think of Amazon or Tesla in their early days small or midsize businesses that are scaling up quickly and redefining their Industries the ... markets look for leaders who are focused on execu not just hyping the stock price Financial Health is another critical trait a potential 10 bagger should have manageable debt levels strong cash flow and reinvest its profits ... to explore cyclical resilience is important too while some 10 Baggers May operate in cyclical Industries the best ones tend to have the ability to perform well regardless of economic conditions companies that offer essential ... to avoid is excessive debt on the balance sheet debt in itself isn't inherently bad it could be a useful tool for growth however when a company carries too much debt relative to its earnings and cash flow it becomes vulnerable
+
+===== VIDEO 5 of 32 =====
+video: https://www.youtube.com/watch?v=BgMu2gImsW8
+title: RSI(2) Pullback: Buy-the-Dip Strategy, BACKTESTED
+channel: Backtested
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Larry Connors RSI(2) pullback strategy tests buying short sharp dips inside an uptrend on daily candles.
+- Entry condition requires price to be above the 200-day simple moving average and RSI(2) to cross below 10, executing the buy at the next open.
+- Safety stop loss is placed at 2 times the 14-period Average True Range (ATR) below the entry price.
+- Exit rule requires waiting for the price close to cross above the 5-day simple moving average, then selling at the next open.
+- Risk management involves risking 1% of the account per trade, factoring in real broker spreads and commissions.
+- Backtest results show that EUR/USD lost across all timeframes, and Bitcoin results degraded significantly when factoring in historical real-world spreads.
+- S&P 500 on daily candles showed consistent performance, making money in both halves of the 9-year test period, passing luck tests, and experiencing a max drawdown of only 2.4%.
+- Parameter robustness check using RSI thresholds of 5, 10, or 15 and exits on 5 or 10-candle averages all remained profitable with minimal drawdowns.
+- Out-of-sample testing on older S&P 500 data from 2011 to 2017 confirmed profitability and passed luck tests.
+- Strategic portfolio application: Combining multiple small-edge uncorrelated strategies can smooth out account drawdowns compared to relying on a single strategy.
+## Niyam
+- [known/yes] Buy S&P 500 on daily candles when RSI(2) crosses below 10 while price is above the 200-day SMA, with a stop loss at 2x ATR(14) and exit at the next open after close crosses above the 5-day SMA. | entry: Buy at the next open when RSI(2) crosses below 10 and close is above 200-day SMA | exit: Sell at the next open after the close crosses above the 5-day simple moving average | stop: 2 times ATR(14) below the entry price
+
+===== VIDEO 6 of 32 =====
+video: https://www.youtube.com/watch?v=Ca66fN3oP1U
+title: Option Greeks Explained - Theta Delta Gamma Vega RHO | Stock Market Trading Knowledge | Share Market
+channel: Pushkar Raj Thakur: Stock Market Educator 📈
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+कि वे जैसे-तैसे अपने ट्रेडिंग के सफर में आगे बढ़ रहे हैं आपके सामने कई सारे नए कंसेप्ट पा रहे होंगे जो आपने हो सकता पहले कभी सुबह ना हो और उनमें सेकंड स्टेप जरूर होगा ऑप्शन ग्रीस के होते हैं वे थीटा और डेल्टा काम आवेगा रो ... नहीं तो आप मेरा एक कंसेप्ट है और वह कंसेप्ट समझाने के लिए मैं आपके सामने क्वेश्चन रहूंगा और आप बोलेंगे क्वेश्चन आपका भी तो मैं यहां पर बोलता हूं मिट्टी के अंदर आप लोग प्रेड कर देंगे क्योंकि ज्यादातर लोग जब ट्रेड करते हैं जब खासकर हम ऑप्शन ट्रेडिंग की बात कर रहे हैं तो निफ्टी और भांग पी के अंदर ट्रेंड करते हैं तो अभी मैं एग्जांपल को लेह प्ले वो समझ है तो निफ्टी के अंदर हम ग्रेड करते हैं अभी के लिए मान लेते हैं मिट्टी 18,000 कि अब इसका स्ट्राइक पर चल रहा है 18,000 पाप का ऐसा व्यू है आपको ऐसा लगता है कि निफ्टी यहां से बड़े मिट्टी पहुंचेगी 18001 सॉफ्ट अब आपको ऐसा लगता है तो आप अगर हम ऑप्शन ट्रेडिंग करते हैं तो ऑप्शन ट्रेडिंग में वापस दोस्त हम ऑप्शन को बाइक कर सकते हैं हम ऑप्शन को सेल कर सकते हैं अगर हम बात करेंगे तो हम कौन सा आप्शन खरीदने हैं आप डेफिनेटली इक्वल ऑप्शन खरीदेंगे और अगर आपको लगता है यहां से मदद करेगी हमें ऐसा लगता है कि प्राइस आ जाएगा 17900 तो अगर आप वाइन कर रहे हैं तो आप सपोर्ट ऑप्शन खरीद पर आपको यहां तक तो पता है और अगर आप ऑप्शंस मिल कर रहे हैं आपको लगता की मांग बढ़ेगी तो आप एयरपोर्ट ऑप्शन को भेज देंगे अ की सिम ले ली अगर आपको लगता है कि वहां से होकर गुजरेगी तो आप कॉल ऑप्शन को भेज देंगे ... चल रहा है और हमारा मार्केट को लेकर विवाद है निफ्टी पहुंचे 18101 पड़ जाएगा अब क्योंकि इस पॉइंट बढ़ जाएगा हम इसका कॉल ऑप्शन खरीद लेते हैं आपने कॉल ऑप्शन है खरीदा मान लेते हैं वह 120रुपए का था आज अब आप उसे पूरे रखते हुए अपने पास फोल्ड करके रखते हो भला आपकी जो पोजीशन है वह बनी हुई है आपने 120 उस पर क्या खरीदें निफ्टी 18,000 का कॉल ऑप्शन क्रीम है वह 120 प्रीमियम है तो जो प्रीमियम दे रहे हो लौट निफ्टी का 50 का आपको आलरेडी पता तो आप ₹1000 का तेल प्लॉट है डिपेंडिंग आपने कितने नौकरी देने वाली जो अपने देश लौट खरीदें तो आपकी परिचय ₹2000 एग्जांपल एक प्लॉट खरीदा तो 6000 की परिचय यह मैं एक्सांपल देता हूं अब होता है मान लेते हैं कि आज मार्किट में कुछ भी मुमेंट निफ्टी 18,000 ही बना आज पूरे दिन 18,000 से ऊपर नीचे और 18,000 अब आपको लगता है कि मैं 18,000 है आप इसे फोल्ड करने में पोजीशन को देख लेते हैं और अगले दिन 2018 क्या देखोगे कि आपने एक ऑप्शन आपने आपने उसे मान लीजिए फ्राइडे को खरीदने एग्जांपल मैं जस्ट सेंड गया आपने मिनट के लिए इसे फोल्ड कर लिया और हमारा ट्यूसडे ट्यूसडे आप देखोगे आप ₹2000 कम हो जाएगा क्योंकि प्रॉब्लम है वह 120 से घटकर 100 पर आ गया अब आपको समझ नहीं आएगा स्वप्न में मार गया मतलब ₹5000 का एक नोट ऑन द स्पॉट खरीद लें तो 50,000 उसे 10,000 का नुकसान हो गया आपका और आपको समझ नहीं आ रहा यह 10 हजार रुपए का नुकसान मुझे हुआ क्यों है कभी आपके साथ ऐसा हुआ अगर हुआ तो कमेंट कीजिएगा क्योंकि नए लोगों के साथ ऐसा होता हमने चीज पता नहीं ... है शैतान ठीक है तो सीधा-सीधा ने आपके rs.10000 लिए हम आपको गतिशीलता कौन है भाई कहां से आगे क्यों ले मेरे rs.10000 अब इस कंसेप्ट को समझते हैं तो कंसेप्ट यह है अभी हमने ऑप्शन माइंड से लिंग की बात करें तो अभी इस तरीके से हम जो ... को कोई फायदा नहीं देगा तो मैं क्यों मुझसे लव करोगे तो आप बोलोगे कि मैं लाखों पर दे दूंगा तू मुझे कर इसमें कुछ बड़ा कर दियो तो दोस्तों और मुझे एक्स्ट्रा देगा तो मैं आपको एक लाख रुपए दे दूंगा अब 200 पर जो अपने लिया वह इंटरेस्ट ... अब टाइम के क्या है समझिए व्यक्ति जैसे एक्सपाइरी पास एक नए हैं तो आपको नहीं समझ में आता है कि अगर हम जैसे ही करते हैं तो इंडेक्स की जो हमारी होती है होती है तो हमारी स्पेयरिंग देखिए अब समझे ऑप्शन एक्सपायर हो जाएंगे तो यहां ... पर मैं इसे बना देता हूं आपके लिए जो हमारा खींचता है वह बहुत साइड इफेक्ट नहीं होता मतलब अगर आपने 120रुपए पर एक कोई भी ऑप्शन खरीदा तो पूरे दिन में बहुत ज्यादा टूटेगा नहीं हो सकता है वह 110th की जाए यह ₹10 जो कम हो गया ना यह ... है सैलरी को जो ऑप्शन को बेच रहा है और प्रॉफिट जो सेवर को और है तो लेकिन इसका हो रहा है ऑप्शन बाहर का तो बायलर के लिए ऑप्शन माइंड में जो थीटा है वह नेगेटिव में सकता है समझ गया अब आगे बढ़ते हैं फ्राइडे को व्हाट्सएप मैसेज सेंड ... की है कि आपको समझ जाएगा इसे समझे जो पहले दिन ऑप्शन आपका 120 110 टूटा अगले दिन वर्क और तेजी से टूटेगा क्योंकि अब यहां पर आप समझे जवाब एक प्रीमियम कोई भी आप ऑप्शन को खरीद रहे बाय कर रहे हैं तो इसका प्रीमियम हर सेकेंड कम हो रहा है वह हर सेकेंड कमजोर है ठीक है वैसे बढ़ने का सिर्फ एक ही तरीका है कि अगर उसके प्राइस में जो भी आपके स्टॉक खरीदना या इंडेक्स करीब तो उसका प्राइस बढ़ जाए तो प्राइस बढ़ जाए कम है क्योंकि आप नगर कॉल खरीदा तो आप चाहते हैं कि बड़े और अगर अपने फिटकरी द ग्रेट अगर मुमेंट नहीं आया मार्किट साइड में इस गई तो उसका फायदा सैलरी को मिलता है अब जैसे-जैसे आप देखोगे एक्सपाइरी नजदीक कार्य स्थल के नजदीक आ रहा है तो वह सकते हैं वेनसडे को यह ऑप्शन हमारा ₹50 हो अट थर्सडे को जीरो भी हो सकता है तो यह 50 का जीरो गया तो ₹50 कहां गया जल्दी बताओ ₹50 सैलरी कि जब आपने 50 परी द बट अगर मार्किट में नहीं हुई प्राइस वहीं का वहीं रहा तो आपको जो यहां पर आप का ऑप्शन का प्राइस था वह जिरोता वह दिखेगा यह जीरो के नजदीक देखेगा तो वह क्यों हो रहा है क्योंकि थीटा आपका प्रीमियम को कहा जाता है वह आपका यहां पर वैल्यूज वेयर टीम ने उसे कम कर देता है तो यहां पर एक चीज का में आंसर मिल गया जो हमारा पहला सवाल था आई हो तो मैंने ... सवाल पैदा हमारा पहला सवाल जो था उसका आंसर है वह आपको मिल गया होगा कि अगर आपने 120 पर इधर तो हंड्रेड के हो जाता है और एक्सपायरी के दिन जीरो क्यों जाता है क्योंकि ठीक-ठाक हर सेकंड काम कर रहा है आपके प्रीमियम को कम करने के लिए तो आप पीछे गिरता है तो आपको थीटा से याद रखना है इसे आप टाइम समझ लीजिए सीता रिक्वेस्ट टाइम टाइम डी के जैसे ऐसे टाइम बढ़ेगा आपका थी था आपके प्रीमियम को कम कर देगा सोए हो आपका एक कंसेप्ट क्लियर हो गया अब दूसरा दल सेट कर क्लियर करने के लिए हम एक और क्वेश्चन लेंगे दोबारा से क्योंकि इस क्वेश्चन से कैरेट यह क्रॉस इट इज अ कांसेप्ट क्लीयर होगा अब मेरा दूसरा सवाल इस सवाल का जवाब देना आपको आपने निपटे खरीदा था 18,000 का ऑप्शन अभी चीजों को आसान करने के लिए मैं यहां पर लिख देता हूं ₹10 एक्सांपल देते हैं आपने ₹100 का प्रीमियम दिया आपने जो कॉल ऑप्शन आ रहा है तो सो रुपए है डिजिट मेरा सवाल यह है आप चेहरे मार्किट बड़े और मार्किट बढ़ गई प्राइस बढ़ गया 18105 गया अब क्योंकि सो प्वाइंट्स निफ़्टी बढ़ गया है तो मुझे बस इतना जानना कि मेरा प्रॉफिट कितना होगा जल्दी बताओ आओगे सर मुझे पता होता तो मैं वीडियो थोड़ी देखता काफी लोगों को पता भी हो गया जो प्रोफेशनली ट्रेंड करेंगे आलरेडी 91 पर फिर भी कैंसर प्लेयर करते ... अब यह कैलकुलेट करने के लिए उल्टा मैंने बोला समझना जरूरी है तो डेल्टा क्या होता है डाटा को समझाने के लिए एक चीज जल्दी से समझाऊंगा पहले समझा चुनाव अगर आप उसमें फोकस नहीं किया था तो आई बटन पर लेंगे Paytm आईटीएम 14m क्या होता है डिटेल में वीडियो बनाई हुई है आई बटन में ले जाकर देख सकते हो फिर भी मैं आप शॉट में बता देता हूं यहां पर अगर मैं 18,000 लिख दूं पर मैं बोलूं निपटे 18,000 पर चल रहे स्टाइप्टाइज है उसका तो ऐड मनी ऑप्शन होता है जो साइड पर इस पर होता है भला 18,000 पर अगर मैं कॉल करूं या फिर खरीद लूंगा तो इसे मैं बोलूंगा कि मैंने ऑप्शन को बाय किया है एट द Money अब इन हार्मनी आई टीम का मतलब है इन हार्मनी तो 18 साल के अंदर कोई भी व्यवसाय चाहे वो 17900 आए चाहे वह ... धमनियों कि आप और मैं अगर यहां पर उन्हें सजा लिखूं तो क्या हो गया तो आप बोलोगे जब यह डेली पॉइंट ऑफ द बनी हो गया घोड़ी अगर आप यह समझ आ गया क्योंकि अब यह कंसेप्ट अगर आप उस समय जाकर तक डाटा जल्दी समझ जाएगा अपडेटर क्या होता है दैट या बताता है कि अगर प्राइस बढ़ेगा किसी भी अंडरलाइंग एसेट का तो उसका प्रीमियम कितना बढ़ेगा वह डेल्टा बताता है यह बेसिक डेफिनेशन है कि अगर अंडरलाइंग एसेट का प्राइस बढ़ेगा तो इसका प्रीमियम करना पड़ेगा उसके ऑप्शन वह एंटर बताता है तो अभी हम एक फॉर याद करना है कि डोमनी जो हमारा डेल्टा होता है वह 0.5 होता है और डेल्टा की जो रेंज होती है 1021 होती है तो माय गॉड आपको बेशर्म पिछला सिलाई आपने आपको समझना जरूरी है को यह कंसेप्ट जो प्रैक्टिकल टिप्स है अमरुद ... वैल्यू बन जाती है दीपेंद्र एग्जांपल 16 अगर मैं बात करूं आप मगर 16 लाख लोटन खरीदा तो उसका डाटा गया होगा ऑलमोस्ट नियर टो वन तो जितना वह इंद्रमणि जाता रहेगा उसका वन के आसपास घंटा जाएगा और जितना आउट ऑफ द मनी जाएगा तो वह नियर 202 जाएगा नियर टो 3000 फर्क पड़ेगा बहुत ज्यादा का यह मतलब है आपको अगर नहीं समझ लेना एक बार में लोगों के लिए कंसेप्ट थोड़ा सा हो सकता है कि मैं को नहीं समझ आ व्हाट्सएप समझ जाएगा मैं सिंपलेस्ट लैंग्वेज में बताने की कोशिश कर रहा हूं अगर आप इसे इंटरनेट पर पढ़ोगे जाकर और आर्टिकल्स छोड़ोगे तो सब ऊपर से जाएगा क्योंकि फर्स्ट टाइम जो लोग अभी जैसे ट्रेडिंग करना शुरू करते हैं वह ऑप्शन विकसित और उभरते हुए काफी कम लेकर डर लगता है तो मुझे ऐसा लगा कि आप लोग डिमांड जो करते हैं उसी वीडियो बनाते हैं तो कई बार लोगों की डिमांड है कि ऑप्शन देखिए ऊपर वीडियोस है इसीलिए वीडियो है अगली बार किस टॉपिक पर आते वीडियो में कमेंट जरूर करना ओके तो अभी आपने समझा लेंटर की वैल्यू 0218 कंपनी ... हमने डोंगरी ऑप्शन दिया था मतलब 18 साल का पोर्शन कपडा सरकारी नौकरी लिया ओके 18,000 से 98100 गया गुड सॉफ्ट बढ़ गया अब हम आपको फालूदा कितना को जब सेक्रेट करते हैं डेल्टा है ATM से 0.5 डन सोम प्वाइंट बड़ा तो 50 यहां पर जो है 50 पॉइंट से आपका प्रीमियम बढ़ जाएगा मतलब जो प्रीमियम ₹100 का आधा वह सीधा ढूंढो पर आ जाएगा तो आपने पहले पैसा कितना लगा था जल्दी से calculate करते हैं आपने ₹100 खरीदने ऑप्शन को गुड निफ्टी आप जो खरीद विरोधियों को अब जब ऑप्शन रीड रीड करके पॉजिटिव प्लॉट पर ट्रीट करते हो डिफिकल्ट कर दे जल्दी से बताओ ₹50 मटर ₹50 लौटे वैरी गुड तो कितने पैसे लगा कि आपने एक लौट के लिए ₹5000 को गए ₹5000 लगे थे आपने 19 के पास जागे यहां पर डेड सो रुपए का प्रीमियम हो गया तो 50 का प्लॉट है तो पत्ता सूखी लाल हो गई आपकी इनवेस्टमेंट है 5,000 के रिकार्ड पर अब 77d हो गई अगर आपने 10 लूट लिए थे तो आपकी इनवेस्टमेंट ही 50,000 यहां पर आपकी इनवेस्टमेंट 50,000 आपकी इनवेस्टमेंट बढ़कर क्योंकि 100ft बढ़ ... तो यहां पर दोस्तों अगर गए यहां पर सो जाता और आपका जो पैसा है वह डब्लू रहता है इसीलिए ऑप्शन ट्रेडिंग में पैसा डबल भी होता है नुकसान भी होता है क्योंकि अगर यहां पर प्राइस गिर गया तो उसका इंपैक्ट क्या होगा जल्दी से देखते हैं ... का हमें ऑप्शन का प्रीमियम पर करना पड़ा ₹100 में ऑप्शन मिल गया अगर आप इन बनी रहेगी टॉक्सिंस महंगा मिलेगा माला 16000 का ग्राफ और खरीदते तो हो सकता है आपको वह हजार रुपए का मन था शॉट की जगह हजार रुपए का मिलता आपको क्यों मिलता क्योंकि आप दीप तेरा दामिनी का ऑप्शन खरीद रहे हो तो जितना इंद्रमणि जाते जाओगे उतना प्रीमियम महंगा होता जाएगा ओके समझ आ गया एंड जितना आप मुक्तामणि आते जाओगे हो सकता अगर आप उन्हें सजा खरीद रहे हो कॉल ऑप्शन तो आपको सिर्फ ₹10 में मिल जाए तो और तू कहां शॉप कहां हजार कहां 10 तो जिनके पास कैपिटल कम होती है ना जिनके पास मामलों 500 1000 2000 5,000 ट्रेडिंग के लिए है वह क्या
+
+===== VIDEO 7 of 32 =====
+video: https://www.youtube.com/watch?v=LCuPFzJEOSc
+title: HOW TO FIND MULTI BAGGER STOCK PART 2 | By: MUFTI ABDULQAYYUM
+channel: Mufti Hakim AbdulQayyum Official
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Market capitalization screening range for small/mid-cap multibagger stocks can be set between Rs 500 crore and Rs 10,000 crore (or up to Rs 15,000 crore).
+- Filter for companies having Promoter Holding greater than 50% (or up to 60%).
+- Filter for institutional holding (FII/DII) less than 5% to find hidden or less-discovered growth stocks.
+- Filter for YoY Sales Growth of at least 20%.
+- Filter for YoY Net Profit Growth of at least 30%.
+- Operating leverage explanation: When sales grow, fixed costs (rent, key salaried management) remain constant while variable costs increase, causing profit growth percentage to outpace sales growth percentage.
+- Shariah compliance/debt filter: Debt-to-Equity ratio must be less than 0.33 (33%) to screen out high-debt companies.
+- Return on Capital Employed (ROCE) filter: ROCE must be at least 21% to ensure capital efficiency.
+- High PE vs Low PE logic for growth stocks: Companies with high sales growth (20%+) and profit growth (30%+) naturally command higher P/E ratios (e.g., 40 to 90), but they become cheaper over time as EPS (Earnings Per Share) grows rapidly, whereas low P/E stocks with zero growth remain stagnant.
+- Post-screening qualitative research: Read company conference call (concall) documents across multiple quarters to track fundamentals, cash flows, balance sheets, and management commentary before scaling up positions.
+## Niyam
+- [new/yes] Market Cap 500 to 15000 Cr, Promoter > 50%, FII/DII < 5%, Sales Growth >= 20%, Profit Growth >= 30%, ROCE >= 21%, Debt-to-Equity < 0.33 | entry: Buy after fundamental screening and reviewing multi-quarter concall transcripts | exit: Exit when sales and profit growth slow down or stop | stop: number nahi diya
+
+===== VIDEO 8 of 32 =====
+video: https://www.youtube.com/watch?v=NPk9ycNk7_8
+title: First Trade 14th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News
+channel: Zee Business
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+[संगीत] प्रस्तुतकर्ता पतंजलि दंत कात ट्रूथपेस्ट [संगीत] कंप्लीट ओरल हेल्थ का सच प्रायोजक एसबी द बैंकर टू एव्री इंडियन ट्रूली अग्रवाल [संगीत] के नाम से इतने मूवर्स अब नो मोर सर सीधा कॉल करो 9300 300300 [संगीत] और धोखे से बचो पतंजलि दंत कांत ट्रूथपेस्ट कंप्लीट ओरल हेल्थ का सच और पतंजलि हनी प्योरिटी के 100 से अधिक पैराटर्स [संगीत] पर शत प्रतिशत खराब नमस्कार जी बिनेस मार्केट व्फ स्टूडियो में आप सभी का स्वागत है। पावर ब्रेक से पहले देखते हैं इस वक्त की बड़ी हेडलाइंस। कच्चा तेल 6% फिसलकर 4 महीने के निचले स्तर पर $85 के पास लुढ़का। ईरान के खिलाफ ट्रंप की सैन्य कार्यवाही पर रोक का प्रस्ताव पास होने और इजराइल में राजनीतिक बदलावों से आई गिरावट। गिफ्ट निफ्टी 70 अंक चढ़कर 26100 के पास डाऊ फ्यूचर्स में 300 अंकों की जोरदार तेजी टेक शेयरों में खरीदारी के बीच शुक्रवार को मिलेजुले रहे अमेरिकी बाजार nसdc 250 अंक उछला तो डाव लगातार तीसरे दिन कमजोरी में दिन की ऊंचाई से 500 अंक गवाकर 150 पॉइंट [संगीत] नीचे हुआ बंद। भारत और कनाडा के बीच ट्रेड डील का ऐलान। [संगीत] जेम्स एंड ज्वेलरी, टेक्सटाइल और लेदर समेत 98% प्रोडक्ट के एक्सपोर्ट पर भारत को कनाडा में मिलेगा ड्यूटी फ्री एक्सेस। अगले साल डील साइन होने [संगीत] की उम्मीद। G20 बैठक ... की छोटी बिकवाली समेत नेट नेट ₹2318 करोड़ की बिकवाली वहीं घरेलू फंड से दूसरे दिन [संगीत] ₹1272 करोड़ की खरीदारी की। डॉलर इंडेक्स 105.50 के पास सुस्त तो 10 साल के अमेर की बॉन्ड ईल्ड लगातार सातवें [संगीत] दिन नरमी के साथ 4.9% के पास सोना $3750 के पास सुस्त तो चांदी 1.5% गिरकर $44 के नीचे बंद। जिंक को छोड़कर [संगीत] सभी बेस मेटल्स कमजोर। कॉपर और लेड 2% लुढ़के तो एलुमिनियम आधा% गिरा। ओयo चलाने वाली स्टेज का आईपीओ पहले दिन 40% भरा प्राइस बैंड 12 से ₹13 अनिल सिंह विकी इन्वेस्टर्स को 2 से 3 साल के नजरिए से पैसे लगाने की राय एटमबर्ग टेक्नोलॉजीes का आईपीओ पहले दिन दो गुना भरा प्राइस बैंड 120 से ₹127 सुबह 8:00 बजे अनिल सिंभी [संगीत] से जानेंगे इशू में पैसे लगाए या नहीं आज सोशल वर्थ टेक्नोलॉजीस और लाल लाल बाबा इंजीनियरिंग के आईपीओस [संगीत] का आखिरी दिन सुबह 8:00 बजे। अनिल सिंवी से जानेंगे इशू में पैसे लगाएं या नहीं। [संगीत] करीब तीन गुना भरने वाली गुजरात विक्ट्री फर्जिंग्स आज होगी लिस्ट। इशू प्राइस ₹152। 16 दिसंबर को खुलने वाला स्वतंत्र माइक्रोफिन के आईपीओ में क्या है खास? रोड मैप और फ्यूचर प्लान पर कंपनी के चेयर पर्सन और नॉन एग्जीक्यूटिव डायरेक्टर अनन्या बिरला से अन सिंवी की एक्सक्लूसिव बातचीत देखिए [संगीत] आईपीओ स्कैम में सुबह 10:00 बजे और Microsoft es के ग्लोबल आउटेज से इंडिगो की 150 से ज्यादा उड़ानों पर असर। अब तक 60 उड़ाने रद्द हुई यात्री परेशान। नमस्कार पावर ब्रेकफास्ट के साथ मैं हूं स्वाति रायना। हफ्ते का पहला कारोबारी दिन किस तरीके के संकेत ओवर द वीकेंड हम लेकर आगे बढ़ेंगे यह जानेंगे कमाई की स्ट्रेटजी तो होगी ही। ग्लोबल बाजार का पूरा हाल और कमोडिटी बाजार का भी अपडेट लेते हैं। सबसे पहले नेहा से वेरी गुड मॉर्निंग नेहा। बताइए ओवर द वीकेंड ... पर करें लगातार तीसरे दिन कमजोरी देखने को मिली। तीन हफ्ते के निचले स्तर पर यह बंद हुआ है। दिन के ऊपरी स्तर से 500 अंकों से अधिक गवाए इसने और फाइनली क्लोजिंग 155 अंक नीचे हुई है। अह दो दिनों में dubऊ joss ने 1750 पॉइंट्स गवाए हैं। वहीं अगर आप एसएपी की बात करें वैसे तो 9500 अंकों के दायरे में ट्रेड होता हुआ दिखाई दिया। लेकिन क्लोजिंग हमने हल्की सी फ्लैट टू पॉजिटिव आप कह सकते हैं 20 अंक ऊपर होते हुए देखी। nसdc दिन के निचले स्तरों से यहां पर 310 अंकों की रिकवरी आई और 254 55 अंकों के आसपास की स्ट्रेंथ लेकर यह 23500 के ऊपर रादर आई शुड से 23600 के करीब बंद होने में कामयाब रहा। कच्चे तेल की कीमतों में जो तेज गिरावट देखने को मिली उसका तो सपोर्ट रहा ही। सेमीकंडक्टर चिप बनाने वाले जो शेयर हैं उसमें बहुत ही बेहतरीन स्ट्रेंथ थी। उसका पूरा-पूरा सपोर्ट मिलता दिखाई दिया है। एनvीडिया, AMD, Micron ऐसे स्टॉक्स हैं जो ऑलमोस्ट 1ढ़ से 7% तक चढ़ते नजर आए। प्लस ब्रॉडकॉम में तो स्ट्रेंथ दिख ही रही थी। इनके जो मजबूत तिमाही नतीजे आए हैं उसके बाद स्टॉक को एक और फिलिप मिला और ऑलमोस्ट पौने से 9% के आसपास की स्ट्रेंथ देखने को मिली। हालांकि अगर आप इनकी वीकली परफॉर्मेंस देखें तीनों इंडसेज की तो यहां पर नेगेटिव प्रदर्शन ही देखने को मिला है। और तीनों ही इंडसेज लाल निशान में साप्ताहिक आधार पर बंद हुआ। ऑलमोस्ट 2.5 से 3.5% की गिरावट तीनों ही बड़े इंडसेज में दिखी। अब बारी आती है डॉलर इंडेक्स की। वैसे तो लगातार दूसरे दिन हमने 105 के ऊपर बंद होते देखा लेकिन शुक्रवार को हमने देखा कि थोड़ा सा लाल निशान में 105.20 के नीचे बंद हुआ है। हालांकि सातवें हफ्ते मजबूत प्रदर्शन रहा और आप कह सकते हैं कि 2 साल बाद हमने अ सबसे लंबी वीकली गेंस की सीरीज यहां पर बनते हुए देखी है। टू बी वेरी प्रिसाइज़ नवंबर 2024 के बाद से। 10 साल की अमेरिकी बॉन्ड ईल्ड सातवें दिन गिरी है। 4.9% के नीचे दो हफ्ते के निचले स्तर पर बंद हुई है। कच्चा तेल आप कह सकते हैं कि यह एक बहुत ही इंटरेस्टिंग मोड़ पर आकर खड़ा हो गया। शुक्रवार को 6% की गिरावट दिखी और $85 के नीचे गया 4 महीने के लोस के पास और अपने उच्चतम स्तर से ऑलमोस्ट $5 के आसपास की गिरावट देखने को मिली। अह सोना लगातार दूसरे दिन सुस्त रहा। चांदी की बात करें दूसरे दिन यह भी कमजोर रही है और दोनों कमोडिटीज में दो हफ्तों की बढ़त पर ब्रेक लगा है। शुक्रवार को जिंक को छोड़ दें तो सारे मेटल्स जो है वह लाल शान में बंद हुए। एलमी कॉपर दो हफ्तों के निचले स्तर पर जाकर बंद हुआ। एक महीने में कॉपर का भाव 14% गिरा है। एलुमिनियम में तीसरे दिन गिरावट दिखी। यह एक महीने में 11% कमजोर हुआ और जिंक की बात करें 1 महीने में यह भी 8% फिसला। हालांकि एकमात्र यही कमोडिटी थी बेस मेटल पैक में जो हरे निशान में बंद होने में कामयाब रही। बिल्कुल ये तमाम बड़े अपडेट्स ग्लोबल क्यू से बहुत ... जो हमने शुक्रवार को देखी। क्या बड़ी वजह लग रही है सर और एक और इंपॉर्टेंट इवेंट चल रहा है। जी20 समिट में पीएम मोदी और ट्रंप की मुलाकात। क्या उम्मीद है इस बार? जी बिल्कुल। देखिए पहले तेल की बात कर लेते हैं। यूएस हाउस ऑफ रिप्रेजेंटेटिव्स ... बट जंग नहीं करेंगे। तो ये दो कारण के से ब्रंड की कीमत फ्राइडे को गिरी और आज भी वही कायम है। $85 के करीब है जो भारत के लिए बहुत अच्छा है। G20 में क्योंकि कनाडा में भी सिपा साइन हुआ एक करार हुआ। होप्स काफी हाई है। यूएस ने ऑफिशियली ... ये दो दिन पहले उन्होंने कहा था। बट कनाडा के बाद जो डील सरप्राइजिंगली साइन हो गई अनाउंस हो गई। उसके बाद काफी हाई होप्स हैं कि कुछ ऐसा फ्रेमवर्क शायद अमेरिका के साथ भी अनाउंस हो जाए और कुछ महीनों में फिर डील आ जाए। तो ये होप्स हाई है। बट कनाडा डील के चलते आज हम देखेंगे कि पेपर हो, फर्टिलाइजर हो, ऑटो एंसिलरी हो, टेक्सटाइल, जेम्स ज्वेलरी ये सब स्टॉक्स क्योंकि चाइना का बहुत बड़ा मार्केट है। 550 बिलियन डॉलर का मार्केट है। जहां भारत केवल 10 बिलियन का एक्सपोर्ट करता है। तो काफी कुछ खुल सकता है। यह कनाडियन ट्रेड पैक के चलते। 5 छ महीने लगेंगे उसको पारित होने में बट मार्केट मूव करेगा आज उसके सोच पे तो थोड़ा हल्का इंपैक्ट मार्केट पे आते जी20 में जो दो चीजें हम बहुत क्लोजली ... हैं। उनकी क्या स्पीच रहती है? ट्रंप क्या कहते हैं? और रशियन ऑयल जो जो कंट्रीज इंक्लूडिंग चाइना और भारत जो रशियन ऑयल लेते हैं उनका जो पोस्टपोनमेंट था उसके बारे में इसके बाद ट्रंप क्या कहते हैं? ये दोनों काफी क्लोजली वॉच रहेंगे। ... भी मिला है और थोड़ा बहुत आज भी मिलेगा। हालांकि शुक्रवार के लेवल के आसपास यह कच्चा तेल $85 के आसपास है और शुक्रवार को भी लगभग हम इन्हीं लेवल्स के आसपास बंद हुए हैं। तो उसके बाद कोई खास बदलाव नहीं हुआ है। आईए की जो रिपोर्ट ... ना? तो क्रूड में सबसे बढ़िया बात है कि ट्रेंड नीचे की तरफ का है और वो एक अच्छी बात है। नंबर वन नंबर टू शुक्रवार के एफआई के आंकड़े हल्की सी बिकवाली के हैं। थोड़ा सा एक 750 करोड़ का जेएसW एनर्जी का ब्लॉक डील भी था। उसे हटाकर ... के लेवल के बेहद करीब है। शायद गैप से खुलने के जो संकेत अगर दे रहा है तो उसमें आप 26,000 के आसपास खुलेंगे। लेकिन यही थोड़ी सी रुकावट की लेवल है। 26 और थोड़ी बहुत प्रॉफिट बुकिंग भी आती है। तो थोड़ा सा देखेंगे। अह मुझे लगता है कि कुछ पॉजिटिव, कुछ कम पॉजिटिव न्यूट्रल संकेतों के बीच में बाजार रेंज बाउंड रहेगा। सपोर्ट लेवल के आसपास खरीदारी का इरादा रखेंगे। ऊपरी लेवल पे थोड़ी बहुत प्रॉफ़िट बुकिंग भी आएगी। इंतजार करेंगे ब्रेकआउट का और जिस जिस दिन आज या इस हफ्ते में कभी भी 26150 के ऊपर निकल कर टिकेगा निफ्टी तो फिर एक नई रेंज में जाने की कोशिश करेगा। हां एक चीज़ साफ है स्वाति और वो है बैंक निफ्टी। बैंक निफ्टी की लीडरशिप दिखाई और 64,500 के ऊपर की क्लोजिंग बैंक निफ्टी ... नहीं। निफ्टी निफ्टी बैंक इंपॉर्टेंट लेवल्स क्या रहेंगे अब सर? अह 25,700 25,925 यह है आपके लिए मजबूत सपोर्ट का काम करेगा अह अह निफ़ी पर और ऊपर में 26,000 26,150 ये है आपके लिए रुकावट की रेंज जो आपको ध्यान में रखनी है। जहां तक सवाल बैंक निफ्टी का है, नीचे की तरफ 64,64,275 आपके लिए सपोर्ट का काम करेगा बैंक निफ़ी और ऊपरी स्तर पर एक छोटी सी रुकावट है और वह है 64,675 64,775 ज्यादा दूर नहीं है। वहां पर रुकावट है और उसको पार किया तो फिर 65,200 के आसपास ... है। वहीं लालबाग इंजीनियरिंग की बात करें तो आईपीओ जो है आज बंद होने वाला है। अब तक डेढ़ गुना भर चुका है ऑलरेडी। सोशल वर्ल्ड टेक्नोलॉजी की बात करें तो आज बंद होने वाला है। 38% यह भरता हुआ नजर आ रहा है। वहीं ओरेवल स्टेज यानी आईपीओ। ओयo की अगर हम बात करें तो डे टू है डे वन के हिसाब से ऑलरेडी 40% यह भर चुका है। एटमब टेक्नोलॉजीज़ की बात करें तो आज डे टू है अब तक दो गुना से ज्यादा यह भरता हुआ नजर आ रहा है। इनक्रेट होल्डिंग की बात करें तो आईपीओ बंद हो चुका है। 4.4 टाइम्स भरता हुआ दिखा है। वहीं वेरीिटस Finance की बात करें तो इसको अभी आईपीओ बंद हो चुका है और एक गुना से ज्यादा यह भरता हुआ नजर आ रहा है। बिज़नेस अपडेट में देखें तो जीएमआई एयरपोर्ट के आंकड़े आए हैं नवंबर के और पैसेंजर ट्रैफिक देखें तो 4.9% यह घटता हुआ नजर आ रहा है। हम और अब आज के अहम खबरें और ट्रिक्स क्या रहेंगे? बिल्कुल सबसे पहले तो प्रेस्टीज एस्टेट फोकस में रहेगा। ठाणे में 6000 करोड़ का प्रेस्टीज फेल्कन सिटी प्रोजेक्ट ल्च ... कर दी है। अब यहां पे इनका फोकस जो है इंटीग्रेशन पे शिफ्ट होता हुआ नजर आ रहा है। व यूनिकम लबोरेटरीज की बात करें तो अमेरिका सब्सिडरीज से जो है इन्हें एक टैबलेट के लिए वॉलंटरी क्लास टू रिकॉल किया गया है। तो यहां पे आज फोकस रहेगा। ... की जा रही है। अब इस डील के बाद फायदा कितना बड़ा होगा? अगर भारत के संदर्भ में बात करें तो 2030 तक करीब 70 अरब डॉलर के कारोबार का लक्ष्य है। करीब 97.7% भारतीय एक्सपोर्ट पर पहले दिन से फीस नहीं होगी। टैक्स से राहत के बाद भारतीय प्रोडक्ट चीन से भी सस्ते हो जाएंगे और कनाडा के 90% से अधिक कृषि उत्पादों पर टैक्स नहीं लगेगा। इसमें कनाडा ने आईटी मैनेजमेंट कंसल्टिंग जैसे 111 क्षेत्र और जो मार्केट है वो भारत के लिए यहां पर बड़े अवसर नजर होते खुलते हुए बड़े ... सर्विज के सिद्धार्थ राय मंगला गुड मॉर्निंग सिद्धार्थ बताइए आज के ट्रेड सेटअप में आपके दो पसंदीदा पिक्स नमस्कार स्वाति गुड मॉर्निंग बिल्कुल स्वाति देखिए दो स्टॉक्स है दोनों के अंदर हमने फ्राइडे को भी बढ़िया मोमेंटम बनते देखा ... के सेशन में नीचे एक बेस बना 5400 के आसपास में स्टॉक ने बेस बनाकर एक टर्न अराउंड दिखाया लगभग 
+
+===== VIDEO 9 of 32 =====
+video: https://economictimes.indiatimes.com/markets/bonds/india-bonds-tread-water-oil-rally-keeps-traders-wary/articleshow/136913797.cms
+title: India bonds tread water; oil rally keeps traders wary
+channel: ET Markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** Yeh article ek macro market news report hai jo Indian government bond yields, Brent crude oil prices ($90/barrel se upar), retail inflation (6.17%), aur banking liquidity deficit par update deta hai. Isme trader ke liye koi quantitative, backtestable trading setup, entry/exit levels, stop-loss, ya actionable strategy nahi di gayi hai.
+## Point-by-point
+- Brent crude oil ke $90/barrel se upar bane rehne aur Middle East me geopolitical tensions ke kaaran Indian government bonds range-bound rahe.
+- November mahine ki retail CPI inflation 6.17% par aayi, jo RBI ke 2%-6% tolerance band se lagatar doosre mahine upar rahi.
+- Benchmark 6.94% 2036 government bond yield 7.21% (7.2093%) ke paas float kar rahi thi.
+- Banking system liquidity deficit 3.04 lakh crore rupees ($32.93 billion) par tha, jisse bond market me buying appetite limited rahi.
+- Overnight Index Swap (OIS) rates: 1-year swap rate 6.5450%, 2-year swap rate 6.44%, aur 5-year swap rate 6.40% par darj hua.
+## Niyam
+
+===== VIDEO 10 of 32 =====
+video: https://www.cnbctv18.com/market/nifty-itc-hul-colgate-marico-coforge-persistent-ltts-sun-pharma-dr-reddys-cipla-mankind-stocks-gautam-shah-20058043.htm
+title: Nifty could hit 27,000 if it breaks 26,000; financials, IT to lead rally: Gautam Shah
+channel: CNBC-TV18 market (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Nifty crucial support levels identified at 25,350 and 25,000, with a target of 27,000 upon decisively crossing the 26,000 resistance.
+- Bank Nifty projected to move towards 70,000 upon breaking above the 65,000 level.
+- IT index expected to recover from the 31,500-32,000 range targeting 40,000 next year, with midcap IT (Coforge, Persistent Systems, LTTS) sustaining momentum.
+- FMCG sector turnaround highlighted, with ITC, Colgate Palmolive, Marico, and HUL showing recovery and index expected to gain ~15%.
+- Precious metals gold and silver stabilizing; breakouts above $3,850 for gold and $47-48 for silver could trigger 20-25% upside.
+- Diagnostics identified as a potential mega theme for 2027, with leading companies expected to deliver 20-40% growth.
+## Niyam
+- [new/yes] Buy Nifty long position if index decisively crosses 26,000 resistance, targeting 27,000, with support at 25,350 and 25,000 | entry: Breakout above 26,000 | exit: 27,000 target | stop: Below support levels 25,350 / 25,000
+- [new/yes] Buy Bank Nifty long position if it breaks above 65,000 resistance, targeting 70,000 | entry: Breakout above 65,000 | exit: 70,000 target | stop: number nahi diya
+- [new/yes] Buy IT index stocks (including midcap IT like Coforge, Persistent Systems, LTTS) on recovery from the 31,500-32,000 range, targeting 40,000 | entry: Recovery from 31,500-32,000 range | exit: 40,000 target | stop: number nahi diya
+- [new/yes] Buy FMCG stocks (ITC, Colgate Palmolive, Marico, HUL) following sector recovery, targeting ~15% gains from current levels | entry: Current price levels following reversal/recovery | exit: ~15% upside target | stop: number nahi diya
+- [new/yes] Buy Gold and Silver when international prices break above $3,850 for gold and $47-48 for silver, targeting another 20-25% upside | entry: Gold > $3,850 or Silver > $47-48 breakout | exit: 20-25% upside target | stop: number nahi diya
+
+===== VIDEO 11 of 32 =====
+video: https://www.cnbctv18.com/market/nifty-outlook-tuesday-december-22-index-at-key-support-levels-but-analysts-flag-further-downside-risks-20058443.htm
+title: Nifty Outlook for December 22: Index at key support levels but analysts flag further downside risks
+channel: CNBC-TV18 market (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Nifty crucial support zone identified at 25,400 - 25,450 / 25,500, with further downside potential to 25,300, 25,100, and 25,000 if broken.
+- Nifty key resistance zones identified at 25,800 - 25,850 and 26,000 - 26,200.
+- Range-bound trading strategy recommended while index respects support zones: buy near support levels and take profits / sell near resistance zones.
+- FII institutional flow tracking: Monitor sustained buying or selling streaks (e.g., FII net purchases extended to 5 consecutive sessions).
+## Niyam
+- [new/yes] Buy Nifty near support zone of 25,400-25,450 and take profits or sell near resistance 25,800-26,000 during range-bound market structure | entry: Near support 25,400 - 25,450 | exit: Near resistance 25,800 or 26,000 | stop: Below 25,300 or 25,380 support cushion
+
+===== VIDEO 12 of 32 =====
+video: https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf
+title: Philip R. Lane: The December 2026 monetary policy decision
+channel: ECB press (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** Ye document European Central Bank (ECB) ke monetary policy decision aur macroeconomic projections (GDP growth, inflation, commodity prices, labour market) par adharit official report/presentation hai. Isme Indian share market ya computer-testable trading programs ke liye koi bhi actionable entry, exit, stop-loss, target, ya stock-specific trading setup nahi diya gaya hai.
+## Point-by-point
+- European Central Bank (ECB) Executive Board member Philip R. Lane ki December 2026 ki monetary policy presentation ka data hai.
+- Isme euro area ki real GDP growth, import growth, commodity prices (oil, gas), exchange rates (USD/EUR), aur inflation outlook ke macroeconomic projections diye gaye hain.
+- Labour market developments, euro area fiscal outlook, energy aur food inflation ke drivers, aur bank funding costs par sankhikiya charcha hai.
+- Trading ya investing ke liye koi bhi testable technical rule, price action setup, ya share/index specific niyam uplabdh nahi hai.
+## Niyam
+
+===== VIDEO 13 of 32 =====
+video: https://www.cnbctv18.com/market/sensex-nifty-fall-today-five-reasons-psu-banks-adani-iifl-finance-bank-of-maharashtra-midcap-hal-20058258.htm
+title: Why did the stock market crash today? 5 triggers behind Sensex, Nifty’s one-month low
+channel: CNBC-TV18 market (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- PSU Bank sector is highly sensitive to regulatory news regarding FPI investment limits; negative news here triggers broad-based selling.
+- Block deals involving significant equity (e.g., 3.5% of capital) by major institutional investors (e.g., GQG Partners) create immediate downward price pressure.
+- Regulatory/Tax show-cause notices (e.g., IIFL Finance case) regarding operational violations can lead to double-digit percentage drops in stock price.
+- Management exits (e.g., Vice-Chairman resignation) act as negative sentiment triggers for mid-cap stocks.
+- Defence sector stocks (e.g., HAL) show resilience and potential for record highs when supported by specific government/Air Force induction clearances.
+- Renewable energy stocks (e.g., Sterling and Wilson) react positively to large domestic order wins (e.g., Rs 2,520 crore).
+- Strategic acquisitions (e.g., Belrise Industries acquiring a Spanish aerospace firm) can drive significant intraday gains.
+- Pharmaceutical stocks (e.g., Alembic) hit 52-week highs upon receiving specific drug approvals.
+## Niyam
+- [new/partly] Avoid PSU Bank stocks when government proposals regarding FPI limits are referred to parliamentary committees. | entry: N/A | exit: Sell/Avoid | stop: N/A
+- [new/partly] Long Defence sector stocks upon news of government/Air Force induction clearances. | entry: On news of induction clearance | exit: N/A | stop: N/A
+- [new/partly] Buy/Accumulate Renewable Energy stocks upon announcement of large domestic order wins. | entry: Post order announcement | exit: N/A | stop: N/A
+
+===== VIDEO 14 of 32 =====
+video: https://www.cnbctv18.com/market/tech-mahindra-share-price-the-story-of-mohit-joshi-turnaround-md-ceo-three-years-then-and-now-20058090.htm
+title: Tech Mahindra shares jump 51% in 3 years: The story behind Mohit Joshi's turnaround
+channel: CNBC-TV18 market (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Tech Mahindra EBIT margin improved for 12 consecutive quarters, reaching 14.8% in Q2 FY27, approaching its 15% target.
+- Turnaround driven by 'Project Fortius' (announced April 2024), focusing on reducing subcontracting costs, increasing offshore delivery, improving fixed-price contract productivity, and selective deal economics.
+- Deal wins scaled up from ~$500 million/quarter in year 1 to $800 million in year 2 and $1.068 billion in year 3, with >$1 billion in each of the last four quarters.
+- Return on Capital Employed (ROCE) stands at 31.2%, exceeding the target of 30%.
+- Company returned 88% of free cash flow over the past two years, meeting the >85% return commitment.
+- Outperformed large-cap IT peers (TCS, Infosys, Wipro, HCLTech) in constant-currency revenue growth in Q1 and Q2 FY27 (7.2% YoY and 2.4% QoQ in Q2 FY27).
+- Tech Mahindra shares gained ~51% over 3 years under the current CEO, outperforming peers that fell between 1% to 33%.
+## Niyam
+- [new/partly] Invest in large-cap IT turnaround companies implementing explicit margin-expansion and cost-optimization roadmaps (such as reducing subcontracting, shifting to offshore delivery, and improving ROCE >30%) that successfully deliver consecutive quarterly margin improvements. | entry: Accumulate during structural turnaround implementation phase when operational margins show consecutive quarterly expansion. | exit: Exit or trim when margin targets are fully reached and valuation fully prices in the turnaround. | stop: Number nahi diya
+
+===== VIDEO 15 of 32 =====
+video: https://www.livemint.com/market/stock-market-news/vedanta-oil-and-gas-shares-anil-agarwal-owned-stock-crashes-6-opportunity-to-buy-or-wait-for-more-dip-experts-views-11797837250402.html
+title: Vedanta Oil and Gas shares: Anil Agarwal-owned stock crashes 6%; opportunity to buy or wait for more dip? Experts' views
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Vedanta Oil and Gas opened with a downside gap at Rs 26.50, hit an intraday low of Rs 24.45, and logged an 8% loss against the previous close of Rs 26.68.
+- Experts attribute the fall to weak Indian market trends, rising crude oil prices squeezing margins, and ongoing legal battles with the Government of India over cost-recovery and contract extensions (Rajasthan and Gujarat assets).
+- Sumeet Bagadia recommends fresh buying only above the Rs 30 resistance band, provided there is a decisive breakout.
+- Existing shareholders are advised to hold with a stop loss below Rs 25, watching for the stock to sustain above Rs 25 for a bounceback.
+## Niyam
+- [new/yes] Buy Vedanta Oil and Gas on a decisive breakout above the Rs 28 to Rs 30 resistance band. | entry: Fresh buying above Rs 30 | exit: Resistance target | stop: Below Rs 25 for existing shareholders
+
+===== VIDEO 16 of 32 =====
+video: https://www.livemint.com/market/stock-market-news/nifty-bank-plunges-1-000-points-in-its-biggest-1-day-fall-in-a-month-psu-banks-lead-losses-what-triggered-the-crash-11797855187102.html
+title: Nifty Bank plunges 1,000 points in its biggest 1-day fall in a month; PSU banks lead losses. What triggered the crash?
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Nifty Bank dropped 1.57% (1,002 points) to 62,906 on Monday, December 21, marking its steepest daily drop in a month.
+- Sell-off was triggered by media reports of the government's proposal to increase foreign investment limits in public sector banks and a cybersecurity breach disclosed by Bank of Maharashtra.
+- Union Bank of India led losses (-5.5%), followed by PNB, Bank of Baroda, and Canara Bank (all down over 4%).
+- Kotak Mahindra Bank was the sole gainer among Nifty Bank constituents, ending marginally higher by 0.2%.
+- Banking Corporate Governance Reforms Bill, 2026 proposes raising foreign investment limit in state-run lenders from 20% to 49%.
+- Nifty Bank remains up 5.6% year-to-date and on track for its sixth consecutive year of positive returns, with major gains accumulated in November (surged 18.5%).
+## Niyam
+- [new/partly] Avoid or short PSU banks on news or regulatory announcements proposing to raise foreign investment limits or dilution of state control, as it triggers near-term negative sentiment and heavy selling. | entry: Short on regulatory news triggering gap down or heavy selling pressure | exit: Cover on intraday support or stabilization | stop: High of the trigger candle
+
+===== VIDEO 17 of 32 =====
+video: https://www.thehindubusinessline.com/markets/rbi-tightens-rules-for-government-securities-trading-mandates-t1-settlement/article71841896.ece
+title: RBI tightens rules for government securities trading, mandates T+1 settlement
+channel: BusinessLine markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- RBI issued comprehensive directions governing secondary market transactions in government securities, including outright trades, short sales, and 'when issued' transactions.
+- All secondary market transactions in government securities must be settled on a T+1 basis on a delivery-versus-payment (DvP) basis through CCIL or approved clearing agency, while FPIs can settle on T+1 or T+2.
+- Both counterparties must report transactions undertaken outside the NDS-OM platform within 15 minutes of execution.
+- Maximum short-sale limit for liquid government securities is set at 2% of outstanding stock or Rs 500 crore, whichever is higher.
+- Maximum short-sale limit for other eligible government securities is set at 1% of outstanding stock or Rs 250 crore, whichever is higher.
+- Short-sale positions must be covered within three months through an outright purchase of an equivalent amount of the same security.
+## Niyam
+- [new/yes] Short-sale positions in liquid government securities must not exceed 2% of the outstanding stock or Rs 500 crore, whichever is higher, and must be covered within three months. | entry: Short sale execution in eligible liquid government securities | exit: Cover through outright purchase in secondary market or primary auction within 3 months | stop: number nahi diya
+- [new/yes] Short-sale positions in other eligible government securities must not exceed 1% of the outstanding stock or Rs 250 crore, whichever is higher, and must be covered within three months. | entry: Short sale execution in other eligible government securities | exit: Cover through outright purchase in secondary market or primary auction within 3 months | stop: number nahi diya
+
+===== VIDEO 18 of 32 =====
+video: https://aftermarketreport.zerodha.com/p/psu-banks-slide-43-as-foreign-investors
+title: PSU banks slide 4.3% as foreign investors sell ₹9,430 crore; Nifty falls 0.65% to 25,563
+channel: Zerodha Aftermarket Report (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Nifty dropped 0.65% to close at 25,562.55, drifting below its 20-day moving average (25,782) while staying above its 50, 100, and 200 DMAs.
+- FIIs were net sellers of ₹9,430 crore in cash equities and reduced index futures net long positions to 23.7% (net short 1,00,100 contracts).
+- Option market sentiment shifted sharply bearish with Put-Call Ratio (PCR) collapsing from 0.99 to 0.70 as Call OI surged by 35.8% while Put OI fell 4.1%.
+- Sterling and Wilson Renewable Energy (SWREL) secured orders worth over ₹2,520 crore, including a 600 MW solar + 275 MW/550 MWh battery storage project.
+- Azad Engineering extended its supply agreement with GE Vernova to 2032 for turbine airfoils worth $160.7 million (₹1,481 crore).
+- GQG Partners executed a bulk deal selling ₹6,700 crore worth of Adani Enterprises shares at ₹2,183.57 to domestic mutual funds (SBI, ICICI Pru, HDFC) and FIIs (BlackRock, FMR).
+## Niyam
+- [new/yes] Nifty weekly options setup: Sell calls or maintain bearish bias when weekly PCR drops below 0.75 accompanied by >35% increase in Call OI and short buildup in F&O stock futures. | entry: Enter short futures or sell call options when weekly PCR drops below 0.75 due to massive Call OI buildup (>30% single-day increase). | exit: Exit near major Put OI support zone (e.g. 25,500) or on weekly expiry day. | stop: 20-day moving average reclaim on daily close (e.g. 25,782).
+- [new/partly] Go long on power equipment and precision engineering manufacturers when multi-year supply contracts are extended with global OEMs. | entry: Buy Azad Engineering on announcement of GE Vernova contract extension to 2032 valued at $160.7 million (₹1,481 crore). | exit: number nahi diya | stop: number nahi diya
+- [twist/partly] Go long on renewable EPC companies upon securing large-scale integrated Battery Energy Storage System (BESS) orders alongside solar capacity. | entry: Buy Sterling and Wilson Renewable Energy (SWREL) on announcement of ₹2,520+ crore order win incorporating 275 MW / 550 MWh battery storage. | exit: number nahi diya | stop: number nahi diya
+
+===== VIDEO 19 of 32 =====
+video: https://www.livemint.com/market/stock-market-news/motilal-oswal-initiates-buy-on-this-multibagger-stock-after-74-rally-in-2026-sees-another-25-upside-time-to-buy-11797848131460.html
+title: Motilal Oswal initiates 'buy' on this multibagger stock after 74% rally in 2026; sees another 25% upside. Time to buy?
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Motilal Oswal initiated coverage on Azad Engineering with a 'Buy' rating and target price of Rs 3,600, citing a strong order book and expansion in aerospace and oil & gas segments.
+- Order book stands at over Rs 65 billion across segments (Energy 58%, Aerospace 30%, Oil & Gas 12%), providing revenue visibility over the next 4-5 years.
+- Company has commissioned OEM-dedicated facilities for Mitsubishi, GE Vernova, Siemens Energy, and Baker Hughes, targeting Rs 20 billion revenue by FY30E at a 35% CAGR.
+## Niyam
+- [new/partly] Buy Azad Engineering based on brokerage coverage initiation (Motilal Oswal) with a target of Rs 3,600 supported by strong order book (over Rs 65 billion) and expansion in aerospace and oil & gas sectors. | entry: Current market price or on pullbacks following brokerage recommendation | exit: Target price of Rs 3,600 | stop: Number not given
+
+===== VIDEO 20 of 32 =====
+video: https://nsearchives.nseindia.com/content/circulars/SURV78094.zip
+title: Measure in respect of companies with high Promoter as well as non - Promoter 'Encumbrance' as per Reg. 28(3) of SEBI (SAST) Regulation 2011
+channel: NSE circulars (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** Yeh YouTube video ya trading strategy transcript nahi hai, balki NSE ki ek circular file (.zip/.pdf/xlsx) ka raw binary data hai jismein koi trading setup, niyam ya technical/fundamental strategy nahi di gayi hai.
+## Point-by-point
+- Provided data is a raw binary stream of an NSE circular zip file (SURV78094.zip) containing regulatory documents regarding promoter encumbrance.
+- No quantitative rules, backtests, trading strategies, or market setups are present in the text.
+## Niyam
+
+===== VIDEO 21 of 32 =====
+video: https://quantpedia.com/buy-the-panic-skip-the-euphoria-the-internal-bar-strength-effect-thirteen-years-later-2013-2026/
+title: Buy the Panic, Skip the Euphoria: The Internal Bar Strength Effect Thirteen Years Later (2013–2026)
+channel: Quantpedia (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Internal Bar Strength (IBS) is calculated as (Close - Low) / (High - Low), acting essentially as a 1-period Stochastic Oscillator measuring where the close settles within the day's high-low range.
+- Long Strategy (Strategy A): Buy at the close when IBS < 0.10 (bottom decile) and hold for 1 day, exiting at the next close.
+- Short Strategy (Strategy B): Sell short at the close when IBS > 0.90 (top decile) and hold for 1 day, exiting at the next close.
+- Out-of-sample audit across 15 global equity ETFs (QQQ, IWM, EWJ, EWH, FXI, EWU, EWG, EWQ, EWP, EWA, EPI, EWD, EWS, EWI, EWY) from 2013 to 2026 shows that the long strategy survives and delivers low-volatility outperformance, while the short strategy breaks down outside of high-volatility/bear regimes.
+- Threshold sweep on the long side (IBS < 0.80) where the portfolio stays invested most of the time and moves to cash only when IBS >= 0.80 outperforms fully invested buy-and-hold by over 300 bps annually with lower drawdown.
+## Niyam
+- [known/yes] Buy global equity ETFs at the close when Internal Bar Strength (IBS) is less than 0.10 and exit at the next close. | entry: Buy at close when IBS < 0.10 | exit: Exit at next close | stop: number nahi diya
+- [known/yes] Go short global equity ETFs at the close when Internal Bar Strength (IBS) is greater than 0.90 and exit at the next close. | entry: Sell short at close when IBS > 0.90 | exit: Exit at next close | stop: number nahi diya
+- [new/yes] Core equity overlay strategy: Stay invested in equities and move 100% to cash whenever daily IBS is greater than or equal to 0.80. | entry: Invested in equities continuously | exit: Move to cash when IBS >= 0.80 | stop: number nahi diya
+
+===== VIDEO 22 of 32 =====
+video: https://www.thehindubusinessline.com/markets/psu-banks-sink-4-as-markets-fall/article71841038.ece
+title: PSU banks sink 4% as markets fall
+channel: BusinessLine markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- PSU Bank index shows high sensitivity to negative news (fraud reports/loan stress), leading to sharp intraday declines (4.30% in this instance).
+- Defence sector stocks often exhibit inverse correlation to broader market weakness when supported by specific positive news (e.g., IAF clearance for Tejas Mk1A).
+- Rising Brent crude prices (>$90/barrel) and elevated bond yields act as negative catalysts for Indian equities.
+- Holiday seasons (e.g., pre-Christmas) are characterized by thinner trading volumes, which can lead to intermittent volatility.
+- Weekly Nifty expiry days and major economic data releases (US inflation/GDP) are key events that influence market sentiment and foreign flows.
+## Niyam
+- [new/partly] Monitor Defence sector stocks for relative strength during broader market corrections when positive news (like government defense contracts/clearances) is released. | entry: On positive news confirmation after a broader market dip. | exit: Upon trend exhaustion or news cycle completion. | stop: Previous swing low.
+- [new/yes] Avoid trading or tighten risk management during holiday periods (e.g., pre-Christmas) due to thin volumes and increased intermittent volatility. | entry: N/A | exit: N/A | stop: N/A
+
+===== VIDEO 23 of 32 =====
+video: https://www.livemint.com/market/stock-market-news/mv-electrosystems-shares-up-12-after-34-crash-from-peak-stock-still-up-77-from-ipo-price-whats-driving-the-gains-11797838058473.html
+title: MV Electrosystems shares up 12% after 34% crash from peak; stock still up 77% from IPO price. What's driving the gains?
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- MV Electrosystems shares surged 12.4% to Rs 754.25 following a sharp volume spike and a correction of nearly 34% from its all-time peak of Rs 1,015.
+- Trading volume jumped to 10 million shares, nearly 9.10 times the stock's weekly average trading volume.
+- Fundamental triggers include a Letter of Intent (LOI) for ~10 acres of land in Gwalior (Telecom Manufacturing Zone) and a major Rs 325.26 crore LOA from Chittaranjan Locomotive Works for supplying IGBT-based propulsion equipment with a 3-year maintenance contract.
+## Niyam
+- [new/yes] Buy or accumulate recent IPO debutants following a ~30-35% correction from their all-time peak when trading volume surges above 9x of weekly average alongside major order wins or manufacturing capacity expansions. | entry: Enter long when trading volume spikes to >9x weekly average after a ~34% correction from all-time peak accompanied by major order wins | exit: Exit on target or momentum exhaustion | stop: Below recent swing low or correction support
+
+===== VIDEO 24 of 32 =====
+video: https://www.cnbctv18.com/market/nifty-bank-fall-monday-psu-lenders-drag-sbi-bob-boi-bank-of-mah-pnb-indian-share-price-fii-limit-committee-cyber-issues-drought-impact-20058218.htm
+title: Nifty Bank falls over 1,000 points on Monday - Here's what caused the fall
+channel: CNBC-TV18 market (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Nifty Bank index dropped over 1,000 points due to severe selling pressure led by PSU Banks.
+- PSU Bank index fell over 4%, with Bank of Maharashtra and Bank of India falling 6.5% each, and Indian Bank falling 5.7%.
+- Top losers on Nifty Bank included PNB, Union Bank, Canara Bank, Bank of Baroda, and SBI, ending down 3% to 5.5%.
+- Catalyst 1: Centre set to refer FII limit hike proposal in PSU banks (from 20% to 49%) along with Banking Corporate Governance Reforms Bill, 2026 to the Parliamentary Standing Committee.
+- Catalyst 2: Bank of Maharashtra disclosed a cybersecurity breach involving 1,113 unauthorized transactions (totaling ₹92.55 crore) between Dec 14 and Dec, impacting overall sector sentiment.
+- Bank of Maharashtra successfully reversed/restored substantial funds over the weekend: ₹86.14 crore to Mukhya Mantri Gram Sadak Yojana and ₹3.92 crore to BCCI.
+## Niyam
+- [new/partly] Avoid or short PSU bank stocks when negative sector-wide sentiment arises from major cybersecurity breaches or regulatory hurdles regarding FII limits. | entry: Short or exit long positions when a major public sector bank reports a high-value cyber fraud incident affecting sector sentiment. | exit: Cover or exit short positions once fraud amounts are largely recovered and panic selling subsides. | stop: Above recent swing high
+
+===== VIDEO 25 of 32 =====
+video: https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-4-paise-to-close-at-92-42-against-us-dollar/articleshow/136920432.cms
+title: Rupee falls 4 paise to close at 92.42 against US dollar
+channel: ET Markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** Ye ek news article hai jo Indian Rupee (USD/INR) ki daily movement, Nifty/Sensex closing data, aur macro update ke baare mein hai. Isme koi bhi actionable ya testable trading setup, entry, exit, stop-loss, ya strategy nahi di gayi hai.
+## Point-by-point
+- Rupee slipped 4 paise to close at 92.42, extending losses for the fourth straight session.
+- Spot USD-INR confined to a narrow consolidation band of 92.10-92.50, with immediate resistance at 92.50 and support at 92.10 (Dilip Parmar, HDFC Securities).
+- Sensex dropped 376.58 points to settle at 83,277.82, and Nifty fell 166 points to 25,562.55.
+- India's foreign exchange reserves increased by USD 3.454 billion to USD 702.042 billion.
+## Niyam
+
+===== VIDEO 26 of 32 =====
+video: https://www.cnbctv18.com/market/commodities/mcx-gold-silver-trade-lower-what-driving-prices-where-could-they-head-20058051.htm
+title: MCX gold, silver trade lower: What is driving prices and where could they head next
+channel: CNBC-TV18 market (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- MCX Gold mein recovery attempt 21-day Exponential Moving Average (EMA) ke paas resistance face karti hai (article ke samay level ₹1.25 lakh per 10 gm). Jab tak price 21 EMA ko decisively reclaim na kare, broader trend weak rehta hai aur bounce-backs par selling pressure aati hai.
+- Gold aur Silver par macro triggers ka direct asar hota hai: US Dollar Index (DXY) ki majbooti aur US Treasury yields ka badhna precious metals par downward pressure banata hai kyunki non-yielding assets ka opportunity cost badh jata hai.
+- US Federal Reserve rate hike probability (CME FedWatch data) >80% hone par ya hawkish commentary aane par international aur domestic bullion market mein correction aata hai.
+- Silver mein gold ke mukable volatility zyada rehti hai kyunki usme industrial demand drivers jude hote hain jaise electrification, solar/renewable energy aur electronics.
+- Domestic bullion prices (MCX) ke analysis mein international dollar prices ke sath-sath USD/INR exchange rate ko track karna anivarya hai, kyunki rupee depreciation domestic rate ko cushion karti hai jabki rupee appreciation girawat ko tezi deti hai.
+## Niyam
+- [new/yes] MCX Gold Futures mein tab tak long trade na lein ya broader trend ko weak maanein jab tak daily close 21-day EMA ke upar decisively reclaim na ho; 21 EMA ke neeche har pullback selling resistance banata hai | entry: Decisive daily close above 21-day EMA par long entry, ya 21 EMA ke paas rejection candle banne par short entry | exit: Trend reversal ya opposite signal par | stop: Short trade ke liye 21-day EMA ke upar close; long breakout ke liye 21-day EMA ke neeche close
+- [new/partly] US Dollar Index aur US Treasury 10-year Yields mein sharp surge aur Fed Rate Hike probability >80% hone par Gold aur Silver futures mein aggressive long positions avoid karein ya hedge karein | entry: Bullion mein fresh long tabhi karein jab US 10Y bond yields aur Dollar Index mein consolidation/cooling shuru ho | exit: Jab yields aur DXY naye highs banayein | stop: number nahi diya
+
+===== VIDEO 27 of 32 =====
+video: https://tradingqna.com/t/from-a-48-000-backtest-loss-to-1-lakh-profit-rethinking-short-straddles-day-2/200259
+title: From a ₹48,000 Backtest Loss to ₹1 Lakh Profit – Rethinking Short Straddles | Day 2
+channel: TradingQnA (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Initial testing of 9:20 AM ATM Short Straddle without stop-loss or hedging showed that single trending days wipe out multiple days of profit.
+- Adding a 25% stop-loss on each leg of the straddle resulted in a ₹48,000 loss because intraday fluctuations triggered both legs frequently (23 days).
+- Increasing the stop-loss to 45% and implementing a cost-to-cost stop-loss on the surviving leg reduced the frequency of double stop-loss days from 23 to 7.
+- The strategy improved significantly by moving away from daily selling and instead using a directional filter based on a 9:30 AM liquidity-trap detection.
+## Niyam
+- [new/yes] Nifty 9:20 AM ATM Short Straddle with 45% stop-loss on each leg and cost-to-cost trailing on the surviving leg | entry: Sell ATM Call and Put at 9:20 AM | exit: Market close | stop: 45% stop-loss on each leg; move surviving leg to cost-to-cost
+
+===== VIDEO 28 of 32 =====
+video: https://www.thehindubusinessline.com/markets/sensex-down-384-points-as-psu-banks-drag-markets/article71840440.ece
+title: Sensex down 384 points as PSU Banks drag markets
+channel: BusinessLine markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Nifty support levels identified at 25,420-25,440 and 25,250-25,270.
+- Nifty resistance level identified at 25,730-25,750.
+- Silver shows higher resilience compared to gold due to industrial demand and declining COMEX inventories.
+- Crude oil prices are supported by shipping risks around the Strait of Hormuz.
+- Market breadth data (BSE): 2,832 stocks declined vs 1,460 advanced; 135 stocks at 52-week highs vs 223 at 52-week lows.
+## Niyam
+- [new/yes] If Nifty slips below 25,420, the next support level is 25,250-25,270. | entry: N/A | exit: N/A | stop: N/A
+- [new/partly] Monitor Silver vs Gold resilience based on industrial demand and inventory levels. | entry: N/A | exit: N/A | stop: N/A
+
+===== VIDEO 29 of 32 =====
+video: https://www.youtube.com/watch?v=dxny0Twpg8Q
+title: FREE EA | Does the RSI 2 Pullback Work? 1,713 Backtests, 10 Years
+channel: Algo Trading Bots Lab
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- RSI-2 pullback strategy uses a 2-period RSI for extreme levels combined with a 200-period moving average for trend filter.
+- Buy rule: Price is above the 200-period average and 2-period RSI falls below 10, entering long at the next open.
+- Sell rule (short): Price is below the 200-period average and 2-period RSI rises above 90, entering short at the next open.
+- Exit rule (moving average cross): Exit when price closes back through a 5-period moving average.
+- Stop-loss rule: Fixed stop-loss placed 3 ATR (Average True Range) away from the entry price.
+- Alternative exit tested: Take profit of 1, 2, or 3 ATR, trailing stop, or a time limit.
+- Trend strength filter: Optional filter requiring ADX to be above 25 for trend confirmation before taking trades.
+- Position sizing: Risk 0.25% (a quarter of 1%) of total account balance per trade.
+- Best performing variant found in backtests: Euro/Dollar 1-hour chart using RSI level 10, 100-period trend average, no moving average exit, and a fixed take profit of 3 ATR.
+## Niyam
+- [known/yes] RSI-2 Pullback Long Entry with 200 SMA Trend Filter | entry: Next candle open after signal | exit: When price closes back through the 5-period moving average | stop: 3 ATR from entry
+- [known/yes] RSI-2 Pullback Short Entry with 200 SMA Trend Filter | entry: Next candle open after signal | exit: When price closes back through the 5-period moving average | stop: 3 ATR from entry
+- [known/yes] ADX Trend Strength Filter for RSI-2 Pullback | entry: Execute trade only if ADX > 25 | exit: Standard strategy exit | stop: 3 ATR
+
+===== VIDEO 30 of 32 =====
+video: https://www.youtube.com/watch?v=eP6m-TsDR88
+title: One Up On Wall Street by Peter Lynch | Audiobook Summary in Hindi | Stock Market Investing
+channel: Rinkal Lodhi
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+उनकी देखरेख में उस फंड ने हर साल औसतन 29% का अविश्वसनीय वार्षिक प्रतिफल अर्जित किया। ... वहां तुम देखते हो कि सब लोग अपनी पुरानी सिगरेट या चाय के साथ उसी एक खास कंपनी के बिस्कुट मांग रहे हैं। ... लेकिन सोचो अगर वह इंसान उस पुरानी थकी हुई महाबली कंपनी जैसे आईबीएम के शेयर खरीदता है और वह कंपनी भी 30% गिर जाती है। ... वॉलस्ट्रीट का एक बहुत ही गंदा और अघोषित नियम है। ... और सबसे बड़ी बात क्या तुम रोज सुबह उठकर अखबार में यह देखते हो कि तुम्हारे मकान की कीमत आज 2% गिर गई या 3% बढ़ गई। ... 99% मामलों में इंसान अपने मकान में बहुत भारी संपत्ति बना लेता है। ... जब बाजार 40% गिरता है जब तुम्हारे शेयर लाल रंग में खून की तरह बह रहे होते हैं। ... सोचो अगर किसी इंसान के पास ₹ लाख हैं और उसे अगले साल अपनी बहन की शादी करनी है या 6 महीने बाद अपने बच्चे के कॉलेज की फीस भरनी है या किसी बीमारी के इलाज के लिए वह पैसा रखा हुआ है और वह लालच में आकर सोचता है कि चलो 6 महीने के लिए शेयर बाजार में डाल देता हूं। 2030% का मुनाफा कमाकर निकाल लूंगा। ... क्योंकि शेयर बाजार का एक क्रूर नियम है। ... कोई महामारी आ जाए या कोई वैश्विक संकट खड़ा हो जाए और बाजार 30% नीचे गिर जाए। ... उस वक्त 99% लोगों का कलेजा कांपने लगता है। ... पिछले 100 सालों के इतिहास में औसतन हर दो से 3 साल में बाजार 10% या उससे ज्यादा गिरता है और हर छ से 8 साल में बाजार 25 से 50% का गोता लगाता है। ... यदि तुम्हारे अंदर यह क्षमता नहीं है कि तुम अपने बेहतरीन चुने हुए शहरों को 40% नीचे गिरते हुए देख सको बिना अपनी रातों की नींद गवाए। ... यदि आप अर्थव्यवस्था की भविष्यवाणी करने, बाजार के उतार-चढ़ाव का अनुमान लगाने और ब्याज दरों के दिशा तय करने में साल के 14 मिनट बर्बाद करते हैं तो आपने अपने जीवन के 12 मिनट पूरी तरह व्यर्थ गवा दिए हैं। ... अगर कोई कंपनी अपने मुनाफे को हर साल 15 से 20% की दर से बढ़ा रही है तो चाहे देश में कोई भी सरकार आ जाए चाहे ब्याज दरें ऊपर जाए या नीचे चाहे डॉऊ jोंस में कोई भी तूफान आ जाए दीर्घकाल में उस कंपनी के शेयर का भाव उसके मुनाफे के पीछेछे ऊपर जाने के लिए मजबूर है। ... चार, शेयर बाजार में कदम रखने से पहले अपना मकान, कर्ज मुक्ति और फौलादी जिगर होना क्यों अनिवार्य है? ... वह कछुए से कहे कि तू चीते की तरह 100 किलोमीटर प्रति घंटे की रफ्तार से दौड़ कर दिखा। ... लेकिन हमारे शेयर बाजार के 99% तथाकथित निवेशक अपनी गाढ़ी कमाई के साथ ठीक यही पागलपन करते हैं। ... यानी साल में लगभग 2 से 4% की बहुत ही धीमी सुस्त और कछुआ छाप रफ्तार। ... यानी साल में तीन, चार या 5%। ... इनके मुनाफे की वृद्धि दर साल में लगभग 10 से 12% की एक बहुत ही सम्मानजनक, स्थिर और अटूट गति से चलती रहती है। ... ऐसा नहीं हो सकता कि कल से लोग दिन में 10 बार नहाना शुरू कर दें। ... उस वक्त चाहे शेयर बाजार 50% गिर गया हो। ... लोग नया मकान खरीदना 5 साल के लिए रोक सकते हैं। ... जब बाजार में हाहाकार मचता है तो यह कंपनियां मेरे नुकसान को थाम लेती है और जब यह कंपनियां 30 से 50% का अच्छा मुनाफा दे देती है तो मैं उनमें से कुछ मुनाफा काटकर किसी दूसरे नए उभरते हुए अवसर में लगा देता हूं। ... इनके मुनाफे की वृद्धि दर हर साल 20% 25% या 30% से भी अधिक की तूफानी रफ्तार से भागती है। ... कंपनी ने हर साल 30-40% की रफ्तार से अपनी बिक्री बढ़ाई और जानते हो उस शेयर के साथ क्या हुआ? ... उसका मुनाफा हर साल 25% की रफ्तार से बढ़ता गया। ... इन कंपनियों का मुनाफा बर्फ की तरह पिघल जाता है और कई बार यह भयानक घाटे में चली जाती है और इनके शेयर का भाव 80 से 90% तक ओंधे मूंग गिर जाता है। ... अब टाटा स्टील का लोहा बनाने का खर्च तो वही रहता है लेकिन उसका बिकने वाला माल अचानक ₹400 महंगा हो जाता है। ... पीई अनुपात गिरकर सिर्फ चार पर आ गया है। ... कंपनी का मुनाफा 80% गिर जाता है और वह शेयर ₹300 से गिरकर वापस ₹80 पर आ जाता है। ... पीटर लिंच चक्रीय कंपनियों के बारे में एक ऐसा विरोधाभासी नियम बताते हैं जो हर निवेशक को अपने खून से लिख लेना चाहिए। ... जब चक्रीय कंपनी का पीई अनुपात बहुत कम दिखाई दे जैसे तीन या चार तो समझ लेना कि उसका मुनाफा अपने चरम पर है और अब चक्र नीचे गिरने वाला है। ... और जब चक्रीय कंपनी का पीई अनुपात बहुत ज्यादा दिखाई दे जैसे 40 या 50 या कंपनी घाटे में चल रही हो तो अक्सर वह चक्र का सबसे निचला स्तर होता है जहां सब कुछ बर्बाद लग रहा होता है और वही असल में खरीदारी का सबसे सुनहरा मौका होता है। ... कंपनी अपनी घाटे वाली संपत्तियों और जमीनों को बेचकर अपना सारा कर्जा एक ही झटके में चुका देती है। ... शुरुआत में जब 2008 की मंदी आई तो Jaguar Land Rover इतनी भारी घाटे में चली गई कि लोगों ने कहा कि Tata ने अपने पैर पर कुल्हाड़ी मार ली है। ... कंपनी ने अपने कर्जे को आक्रामक रूप से घटाया और जो शेयर ₹60-70 के कौड़ियों के भाव बिक रहा था वो कुछ ही सालों में 10 गुना बढ़कर ₹00 और ₹700 के पार निकल गया। ... लेकिन अगर कंपनी पर कर्जा कम है और उसके पास संकट से निपटने का एक बहुत साफ और ठोस रोड मैप है तो वह तुम्हारे लिए एक असाधारण विजेता साबित हो सकती है। ... किसी प्राइम लोकेशन पर पड़ी हुई सैकड़ों एकड़ पुरानी जमीन जिसकी बही खातों में कीमत 50 साल पुरानी दर्ज है। ... लेकिन एक आम नागरिक के रूप में तुम जानते हो कि उस मिल के पास मुंबई के लोअर परेल जैसे सबसे महंगे इलाके में 50 एकड़ जमीन अपनी खुद की मिल्कियत में पड़ी है। ... अब जब तुमने इन छह श्रेणियों को समझ लिया है तो पीटर लिंच एक बहुत ही जरूरी और जीवन रक्षक नियम बताते हैं। ... एक मजबूत महाबली जब बहुत ज्यादा पुराना और सुस्त हो जाता है तो वह एक मंद गति की कंपनी स्लो ग्रोअर में बदल जाता है और कभी-कभी कोई महाबली कंपनी गलत फैसले लेकर कर्ज के दलदल में फंस जाती है और वह एक संकटग्रस्त कंपनी टर्न अराउंड के कटघरे में आ खड़ी होती है। ... लिंच कहते हैं कि एक महान निवेशक बनने का सबसे पहला नियम यह है कि तुम्हें उस दिशा में देखना होगा। ... शुरुआत में वह बड़ी कंपनी अपनी इस नई संतान को बिल्कुल कर्ज मुक्त रखती है और उसकी तिजोरी में बहुत सारा नकद रुपया देकर विदा करती है ताकि वह अपने पैरों पर खड़ी हो सके और सबसे बड़ी बात उस नई कंपनी के जो पुराने कर्मचारी और प्रबंधक होते हैं उन्हें अब अपनी मेहनत का सीधा फल दिखाई देता है। ... जब कोई नई तकनीक आती है जैसे कंप्यूटर, इंटरनेट या आज के दौर की नई प्रणालियां तो 99% लोग उन कंपनियों के पीछे भागते हैं जो वह तकनीक बना रही होती है। ... जब कोई विचार इतना लोकप्रिय हो जाता है कि हर आम आदमी उसे समझ चुका होता है तो उस शहर का मूल्यांकन आसमान के पार निकल चुका होता है। ... एक बिक्री में शुद्ध लाभ का हिस्सा प्रॉफिट मार्जिन। ... लेकिन सारा खर्च, दुकान का किराया, नौकरों की तनख्वाह, बिजली का बिल काटने के बाद उसकी जेब में शुद्ध बचता है सिर्फ ₹10,000 यानी उसकी बिक्री का केवल 1%। ... लेकिन महीने के अंत में उसकी जेब में शुद्ध बचता है ₹0000 यानी उसकी बिक्री का 20%। ... निश्चित रूप से दूसरा क्योंकि अगर कल को बाजार में थोड़ी सी मंदी आ गई और बिक्री 10% गिर गई तो वह पहला दुकानदार तुरंत घाटे में आकर सड़क पर आ जाएगा। ... पीटर लिंच कहते हैं हमेशा उन कंपनियों को प्राथमिकता दो जिनका शुद्ध लाभ का मार्जिन अपने उद्योग के बाकी प्रतिद्वंवियों से ज्यादा हो। ... दो नकद की स्थिति बनाम कर्जे का जाल कैश वर्सेस डे। ... यदि किसी कंपनी पर ₹1000 करोड़ का कर्जा है और उसकी तिजोरी में केवल ₹ करोड़ का नकद है तो समझ लेना कि वह कंपनी बारूद के ढेर पर बैठी है। ... लेकिन अगर किसी कंपनी पर कर्जा बिल्कुल शून्य है और उसके बैंक में ₹00 करोड़ का शुद्ध नकद पड़ा है तो चाहे बाजार में कितनी भी भयानक मंदी आ जाए चाहे 2 साल तक कोई ग्राहक ना आए वो कंपनी मुस्कुराती रहेगी और अपने कमजोर प्रतिद्वंदिवियों को खरीद कर और बड़ी बन जाएगी। ... लोग अक्सर पूछते हैं कि क्या 15 का पीई अनुपात सस्ता है? या 30 का पीई अनुपात महंगा है? ... किसी भी कंपनी का मूल्य लाभ अनुपात पीई रेशियो उसके मुनाफे के बढ़ने की प्रतिशत दर के बराबर होना चाहिए। ... टेक्स्ट पीजी अनुपात फ्रैक टेक्स्ट कंपनी का पीई अनुपात टेक्स्ट मुनाफे की वार्षिक वृद्धि दर अब तीन परिस्थितियां देखो। यदि किसी कंपनी का पीई अनुपात 20 है और उसका मुनाफा हर साल 10% की दर से बढ़ रहा है तो उसका अनुपात आया 2.0 यह शेयर बहुत महंगा है। ... यदि किसी कंपनी का पीई अनुपात 20 है और उसका मुनाफा भी हर साल 20% की दर से बढ़ रहा है तो उसका अनुपात आया 1.0 यह बिल्कुल सही और वाजिब दाम है और यदि किसी कंपनी का पीई अनुपात 15 है लेकिन उसका मुनाफा हर साल 30% की तूफानी रफ्तार से बढ़ रहा है तो उसका अनुपात आया 0.5 यह वह जादुई स्थिति है जहां तुम्हें तुरंत कूद पड़ना चाहिए पीटर लिंच कहते हैं कि जब किसी तेजी से बढ़ती हुई कंपनी का पीजी अनुपात 0.5 या उससे कम हो तो वह शेयर बाजार का सबसे बड़ा उपहार होता है। ... अगर किसी कपड़ा या कार बनाने वाली कंपनी की बिक्री इस साल केवल 10% बढ़ी है। लेकिन उसके गोदाम में पड़ा हुआ माल 30 या 40% बढ़ गया है। ... अध्याय 11 2 मिनट का अकालाप। अपने फैसले को शब्दों में पिरोना दी 2 मिनट मोनोलॉग। ... लिंच इसे कहते हैं 2 मिनट का एकालाप डी टू मिनट ड्रिल। ... शीशे के सामने खड़े हो जाओ या अपने किसी समझदार दोस्त या अपनी पत्नी को अपने सामने बैठा लो और बिना किसी तकनीकी भाषा के बिना किसी जटिल शब्दावली के बिल्कुल एक पांचवी कक्षा के बच्चे को समझाने वाली सरल भाषा में केवल 2 मिनट के भीतर इन तीन सवालों का जवाब बोल कर दो। ... तुम्हारा 2 मिनट का भाषण ऐसा होना चाहिए। ... जिसकी बुकिंग पिछले महीने से 30% बढ़ चुकी है। ... उसका लाभ मार्जिन 12% पर स्थिर है और उसका शेयर अपने ऐतिहासिक पीई से 25% सस्ते दाम पर मिल रहा है। ... अगर तुम अपनी उस कंपनी की पूरी कहानी को इस तरह 2 मिनट में किसी साधारण इंसान को नहीं समझा सकते। ... एक तुम उन 13 उपेक्षित उबाऊं और अलोकप्रिय लक्षणों को पहचान चुके हो जो किसी साधारण कंपनी को शेयर बाजार का बाहुबली बनाते हैं। ... तीन तुमने वही खातों की उन पांच सबसे महत्वपूर्ण हड्डियों लाभ मार्जिन कर्ज मुक्ति पीजी अनुपात लाभांश और इन्वेंटरी का एक्सरे करना सीख लिया है। चार और तुम्हारे पास वो 2 मिनट का एकालाप है जो हर भावुक और अंधे फैसले की गर्दन एक सेकंड में मरोड़ देता है। ... लेकिन क्या तुम्हें पता है कि शेयर बाजार का 99% आम खुदरा निवेशक अपने निवेश खाते के साथ रोजाना ठीक यही पागलपन दोहराता है। ... जब तुमने कोई बहुत बेहतरीन कंपनी चुनी और वह शेयर 30 या 40% बढ़ गया तो तुम्हारे सीने के अंदर एक अजीब सी घबराहट और लालच का मिलाजुला तूफान उठने लगता है। तुम्हारा मन तुमसे फुसफुसा कर कहता है अरे भाई 30% का मुनाफा मिल रहा है। ... और तुम उस असाधारण तेजी से बढ़ने वाले चीते को सिर्फ 30% के मामूली मुनाफे पर बेचकर बाहर निकल जाते हो। ... तुमने किसी तीसरे इंसान के कहने पर एक बहुत ही घटिया, कर्जदार और खोखली कंपनी का शेयर खरीद लिया था। वह शेयर तुम्हारे खरीद भाव से 50% नीचे गिर चुका है। ... पहला छोर कुछ लोग कहते हैं कि केवल एक या दो कंपनियों में अपना सारा पैसा झोंक दो। ... दूसरा छोर कुछ लोग 50 60 या 100 अलग-अलग कंपनियों के शेयर खरीद कर बैठ जाते हैं। ... पीटर लिंच एक बहुत ही व्यावहारिक और संतुलित स्वर्णिम नियम देते हैं। ... दूसरा मौका बाजार का कोई अचानक आया भयानक खूनीपतन मार्केट क्रैशेस कोलैप्सेस हर कुछ सालों में एक बार बाजार में ऐसी घबराहट फैलती है जब लोग अपनी सुधबुध खो बैठते हैं चाहे वह कोई युद्ध का डर हो चाहे वह किसी महामारी का खौफ हो या किसी बड़े बैंक के डूबने की अफवाह हो उस दिन मिस्टर मार्केट बिना यह देखे कि कौन सी कंपनी अच्छी है और कौन सी बुरी सब कुछ एक ही कस रस
+
+===== VIDEO 31 of 32 =====
+video: https://www.youtube.com/watch?v=sWh2rJCGLLw
+title: I Backtested the Connors RSI2 Strategy On The S&P500: Here Is What Happened
+channel: Daytrading Ideas
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Connors RSI-2 long entry: Buy when the 2-period RSI closes below 10 on a daily chart.
+- Connors RSI-2 short entry: Sell short when the 2-period RSI closes above 90 on a daily chart.
+- Connors RSI-2 trend filter: Only take long trades when the daily price is above the 200-day simple moving average (SMA), and short trades when below it.
+- Connors RSI-2 refinement: Restrict long entries further by requiring 2-period RSI to be under 5, and short entries over 95 (tested but found to reduce total return).
+- Connors RSI-2 exit rule: Hold the trade with no stop-loss until the daily price closes back past the 5-day simple moving average.
+- Strategy comparison finding: Buy-and-hold outperformed the active Connors RSI-2 strategy over long-term multi-year periods on S&P 500.
+- Tested modifications that failed to improve results: Adding ADX trend strength filter, requiring the 200 DMA itself to be rising/falling, using weekly candles, and adding a 2.5 ATR stop loss.
+## Niyam
+- [known/yes] Connors RSI-2 Long Setup: Buy on daily chart when 2-period RSI closes below 10 while price is above 200 DMA, exiting when price closes back past 5-day SMA with no stop-loss | entry: Close of candle when 2-period RSI < 10 and Price > 200 DMA | exit: Close back past 5-day SMA | stop: No stop loss used in base strategy
+- [known/yes] Connors RSI-2 Short Setup: Sell short on daily chart when 2-period RSI closes above 90 while price is below 200 DMA, exiting when price closes back past 5-day SMA with no stop-loss | entry: Close of candle when 2-period RSI > 90 and Price < 200 DMA | exit: Close back past 5-day SMA | stop: No stop loss used in base strategy
+
+===== VIDEO 32 of 32 =====
+video: https://www.youtube.com/watch?v=yxYzpkWh_mk
+title: TradingView + Claude +Chartink Is a Game Changer - AI Build Me Swing Trading Strategies
+channel: Investors way
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Video mentions that the strategy is based on Indian markets and uses momentum and breakout strategies, but specific numbers and filters are not provided.
+- The video does not provide specific entry, exit, or stop-loss levels, making it difficult to test the strategy.
+## Niyam
+- [known/partly] Nifty 200 momentum 30 days, breakouts within 1-2 days, no false breakouts, entry on green signal from Chartink, exit on red signal, Nifty 200, positional, daily | entry: green signal from Chartink | exit: red signal from Chartink | stop: number nahi diya
+
+===== END OF Packet_2026-12-21_05 - ALL 32 VIDEOS ABOVE =====
