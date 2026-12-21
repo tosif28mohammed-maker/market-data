@@ -659,8 +659,8 @@ Updated: 2026-12-16 raat (r278+)
 - [ ] freefincal, Quant India feed jode: agle run me collector_status me fail to nahi
 - [ ] HISSA 1: dead_sector ab ~683 label
 - [x] HF datasets jode (study/hf/README.md): daily 99.75% survfree se milta, par survivor-biased; 1-min Nifty/BankNifty 2022-26 nikale
-- [x] r346 6-saal news: achhi khabar ke baad kharid FAIL (holdout bhi); bahut buri khabar ke baad 1 mahina kamzor = AVOID umeedwar
-- [x] r347 minute: USFADE chhota edge (jeet/haar ~1), index ORB FAIL
+- [x] r357 6-saal news: achhi khabar ke baad kharid FAIL (holdout bhi); bahut buri khabar ke baad 1 mahina kamzor = AVOID umeedwar
+- [x] r358 minute: USFADE chhota edge (jeet/haar ~1), index ORB FAIL
 - [ ] SHOR- (bahut buri khabar) guardrail apne Groq feed (data/news) par jaanch, phir decision.py
 - [ ] HF 135 index (sector/factor) se sector rotation + factor index tulna; 1-min share data se INTRA_GAPFADE/ORB (stock) 2022-26 dobara
 - [ ] HF day data se survfree ko Oct->Nov 2026 tak badhana (sirf zinda share)

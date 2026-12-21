@@ -1,4 +1,4 @@
-"""r346 (21 Dec 2026) — 'achhi khabar ke baad kharid' ka PAKKA test: HF mveen3 Six_Year dataset (Nifty50, 2020-2026, FinBERT sentiment, roz x share),
+"""r357 (21 Dec 2026) — 'achhi khabar ke baad kharid' ka PAKKA test: HF mveen3 Six_Year dataset (Nifty50, 2020-2026, FinBERT sentiment, roz x share),
 MIT license, kisi aur ka upload. Pehle likha:
  Ghatna: share ki DIRECT khabar (direct_news_count>=1) aur net = pos - neg. ACHHI: net>=+0.5; BURI: net<=-0.5; 'SHOR': count >= apne 60 din ausat ka 3 guna.
  Bhaav: HF xxparthparekhxx day (split/bonus adj, dividend nahi) — Nifty50 share; benchmark = usi din sab 50 share ka EW.
@@ -26,7 +26,7 @@ for k,E in ev.items():
                 j=b+h;x=(C[s].iloc[j]/C[s].iloc[b]-1)-(cum.iloc[j]/cum.iloc[b]-1)
                 rec[f'L{lag}_{h}']=x*100-(0.2 if h>1 else 0)
         rows.append(rec)
-X=pd.DataFrame(rows);X.to_csv(H+'/r346_events.csv',index=False);X['m']=X.date.dt.to_period('M')
+X=pd.DataFrame(rows);X.to_csv(H+'/r357_events.csv',index=False);X['m']=X.date.dt.to_period('M')
 def t(x,c):
     g=x.groupby('m')[c].mean().dropna();return f"{x[c].mean():+.2f}% (t {g.mean()/g.std()*len(g)**.5:.1f})"
 L=[]

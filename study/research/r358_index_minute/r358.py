@@ -1,4 +1,4 @@
-"""r347 (21 Dec 2026) — ASLI 1-minute Nifty/BankNifty (HF xxparthparekhxx, Upstox, 2022-01..2026-11) par intraday niyam. Pehle likha:
+"""r358 (21 Dec 2026) — ASLI 1-minute Nifty/BankNifty (HF xxparthparekhxx, Upstox, 2022-01..2026-11) par intraday niyam. Pehle likha:
  A) IDX_USFADE (engine jaisa): S&P pichhla din apne pichhle-5-saal 10%/90% quantile ke bahar -> 9:15 open par ulta, 1% stop (minute-by-minute), 15:15 close par nikas. Short-only alag.
  B) Index ORB: pehle 15 / 30 min ka high-low; uske baad pehla 1-min close range ke bahar -> us disha me, stop = range ka doosra sira, nikas 15:15. Din me ek sauda.
  Kharch 0.03% notional/sauda (future). Saal-war, jeet%, ausat jeet/haar, jod. Index par future ki jagah spot (basis farq ignore = andaza).
@@ -41,4 +41,4 @@ for sym,g in M.groupby('symbol'):
         Bn=pd.DataFrame(B[n])
         for part,(a,b) in (('DEV 22-24',('2022','2025')),('HOLD 25-26',('2025','2027'))):
             x=Bn[(Bn.d>=a)&(Bn.d<b)];print(f' ORB{n}',stats(x.r,part))
-    A.to_csv(H+f'/r347_usfade_{sym}.csv',index=False)
+    A.to_csv(H+f'/r358_usfade_{sym}.csv',index=False)
