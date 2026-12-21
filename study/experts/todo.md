@@ -665,3 +665,4 @@ Updated: 2026-12-16 raat (r278+)
 - [ ] HF 135 index (sector/factor) se sector rotation + factor index tulna; 1-min share data se INTRA_GAPFADE/ORB (stock) 2022-26 dobara
 - [ ] HF day data se survfree ko Oct->Nov 2026 tak badhana (sirf zinda share)
 - [21 Dec, r359] Asli option bhaav (HF, 2021-25): WEEKLY_IC PASS (8/9 roop, 4pt kharch). IDX_USFADE_OPT FAIL -> paper se hatane ka sujhav Tosif ko. Agla: paper WEEKLY_IC ke apne strike (±1σ, 2% wing, VIX filter) asli data par chalao; BankNifty/monthly options bhi.
+- [21 Dec, r360] Sector rotation (HF 19 sector index) FAIL: top sector +0..+4.5%/s, t<1.4. GS10YR trend filter bekaar. L3 K3/K4 doubt-list, 2027 me dobara. G9 + G-GSEC(index level) data band.
