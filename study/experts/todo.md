@@ -668,3 +668,4 @@ Updated: 2026-12-16 raat (r278+)
 - [21 Dec, r360] Sector rotation (HF 19 sector index) FAIL: top sector +0..+4.5%/s, t<1.4. GS10YR trend filter bekaar. L3 K3/K4 doubt-list, 2027 me dobara. G9 + G-GSEC(index level) data band.
 - [21 Dec, r361] Nifty50 index badlav 140 ghatna (Wikipedia) FAIL: ADD/DEL dono me asar nahi; r178 DEL-waapsi bade sample me gayab.
 - [21 Dec, r362] Hormuz (PortWatch): 2019-26 chhote girav se signal nahi (FAIL). Mar-2026 se band: OMC -27.6% vs Nifty -9.8% (varnan). Robot fetcher banana: PortWatch Daily_Chokepoints Hormuz roz -> data/hormuz.csv + andaza diary.
+- [21 Dec, r363] Monsoon (IMD Pune grid 1971-2025) FAIL: Jun-Jul/season % LPA se gaon tokri ya Nifty ka koi rishta nahi (corr <0.25).
