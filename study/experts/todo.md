@@ -664,3 +664,4 @@ Updated: 2026-12-16 raat (r278+)
 - [ ] SHOR- (bahut buri khabar) guardrail apne Groq feed (data/news) par jaanch, phir decision.py
 - [ ] HF 135 index (sector/factor) se sector rotation + factor index tulna; 1-min share data se INTRA_GAPFADE/ORB (stock) 2022-26 dobara
 - [ ] HF day data se survfree ko Oct->Nov 2026 tak badhana (sirf zinda share)
+- [21 Dec, r359] Asli option bhaav (HF, 2021-25): WEEKLY_IC PASS (8/9 roop, 4pt kharch). IDX_USFADE_OPT FAIL -> paper se hatane ka sujhav Tosif ko. Agla: paper WEEKLY_IC ke apne strike (±1σ, 2% wing, VIX filter) asli data par chalao; BankNifty/monthly options bhi.
