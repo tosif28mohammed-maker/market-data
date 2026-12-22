@@ -1,6 +1,6 @@
 # Group + per-share re-test — robot (2026-12-22) — SAAF data (survfree, delisted sahit, size-kharch, group-EW benchmark, holdout shart)
 
-Niyam jaanche: 600 | SUCCESS (koi group ya kai shares par, placebo se zyada): 66 | FAIL: 524
+Niyam jaanche: 604 | SUCCESS (koi group ya kai shares par, placebo se zyada): 67 | FAIL: 527
 
 ## SUCCESS list (aage Claude judge kare; holdout column dekho)
 
@@ -70,6 +70,7 @@ Niyam jaanche: 600 | SUCCESS (koi group ya kai shares par, placebo se zyada): 66
 - AI-5FCE87 oversold utilities swing 7.5% target 90 days: groups [nan] | shares 150 (tukke se ~41.7)
 - AI-42661A close below 8 sma when 8 sma above 25 sma buy: groups [nan] | shares 18 (tukke se ~0.7)
 - AI-87821A ETF staggered buy on 5% dip: groups [nan] | shares 24 (tukke se ~4.0)
+- FC-880746 close far below vwap next day weak: groups [nan] | shares 41 (tukke se ~0.7)
 
 ## FAIL list (kahin nahi chala — kisi group me bhi nahi, shares placebo jitne)
 
@@ -597,3 +598,6 @@ Niyam jaanche: 600 | SUCCESS (koi group ya kai shares par, placebo se zyada): 66
 - AI-479F70 enter long gold when close crosses above 21 EMA
 - AI-8243F0 buy IPOs after 30-35% correction and 9x weekly avg volume
 - AI-52AC82 buy IT stocks on recovery from 31,500-32,000
+- FC-82B0B1 buy after 6 down days in uptrend
+- FC-444292 weekly close above rising 40 week ma
+- FC-12BDC5 new low exhaustion low volume close high buy
