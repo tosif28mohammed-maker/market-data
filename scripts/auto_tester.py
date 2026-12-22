@@ -210,9 +210,15 @@ def main():
     by_key = {(r['key'] or '').lower() + '|' + (r['target'] or ''): r for r in old if r['verdict'] in ('PASS', 'WEAK', 'FAIL', 'KAM DATA') and r['key']}
     by_spec = {}
     new = []; tested = 0
+    OUTF = os.environ.get('RES_OUT', RES)                                       # 22 Dec: har nateeja turant likho (timeout par kaam na khoye)
+    SH = os.environ.get('SHARD', '')                                            # 'k/N': local tez chalane ke liye sirf apna hissa
+    import zlib
+    wfh = open(OUTF, 'a', newline='', encoding='utf-8'); wr0 = csv.DictWriter(wfh, COLS)
+    if wfh.tell() == 0: wr0.writeheader()
     for it in specs:
         rid = it.get('rule_id')
         if not rid or rid in did: continue
+        if SH and zlib.crc32(rid.encode()) % int(SH.split('/')[1]) != int(SH.split('/')[0]): continue
         cat = it.get('category') or 'not_testable'; key = (it.get('key') or '')[:120]; sp = it.get('spec') or {}
         row = dict.fromkeys(COLS, ''); row.update(rule_id=rid, key=key, category=cat, utc=time.strftime('%Y-%m-%d %H:%M', time.gmtime()))
         if cat != 'daily_price' or not isinstance(sp, dict) or not sp.get('entry'):
@@ -236,14 +242,11 @@ def main():
                 if 'universe500' in msg: continue                               # data aaj nahi - agle run
                 row['verdict'] = 'ERROR'; row['note'] = msg
             print(rid, row['verdict'], row.get('trades'), row.get('edge'), row.get('t'), row['entry'][:70], flush=True)
-        new.append(row); did.add(rid)
+        new.append(row); did.add(rid); wr0.writerow(row); wfh.flush()
         if row['verdict'] in ('PASS', 'WEAK', 'FAIL', 'KAM DATA') and not row['note'].startswith('dohraav'):
             if key: by_key[key.lower() + '|' + str(row.get('target') or sp.get('target'))] = row
             by_spec[norm(sp)] = row
-    if new:
-        w = not os.path.exists(RES)
-        with open(RES, 'a', newline='', encoding='utf-8') as f:
-            wr = csv.DictWriter(f, COLS); w and wr.writeheader(); wr.writerows(new)
+    wfh.close()
     last = {}
     for r in old + new: last[r['rule_id']] = r
     allr = list(last.values())

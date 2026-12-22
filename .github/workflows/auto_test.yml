@@ -44,8 +44,8 @@ jobs:
           FUND_SECONDS: '2100'
         run: python scripts/fund_tester.py || echo "fund test failed - next run"
       - name: test (sirf code)
-        timeout-minutes: 50
-        env: { U500: '/home/runner/u500', NI_CACHE: '/home/runner/ni_panel.pkl', MAX_TESTS: '200', RETEST: '${{ github.event.inputs.retest }}' }
+        timeout-minutes: 75
+        env: { U500: '/home/runner/u500', NI_CACHE: '/home/runner/ni_panel.pkl', MAX_TESTS: '110', RETEST: '${{ github.event.inputs.retest }}' }
         run: python scripts/auto_tester.py
       - run: |
           git config user.name "market-data-bot"
