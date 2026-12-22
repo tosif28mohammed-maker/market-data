@@ -1,6 +1,6 @@
-# Group + per-share re-test — robot (2026-12-21) — SAAF data (survfree, delisted sahit, size-kharch, group-EW benchmark, holdout shart)
+# Group + per-share re-test — robot (2026-12-22) — SAAF data (survfree, delisted sahit, size-kharch, group-EW benchmark, holdout shart)
 
-Niyam jaanche: 400 | SUCCESS (koi group ya kai shares par, placebo se zyada): 51 | FAIL: 340
+Niyam jaanche: 600 | SUCCESS (koi group ya kai shares par, placebo se zyada): 66 | FAIL: 524
 
 ## SUCCESS list (aage Claude judge kare; holdout column dekho)
 
@@ -55,6 +55,21 @@ Niyam jaanche: 400 | SUCCESS (koi group ya kai shares par, placebo se zyada): 51
 - AI-FEA7DC failed breakout immediate exit rule: groups [nan] | shares 7 (tukke se ~0.3)
 - AI-9C84D2 uptrend pull back rsi oversold buy: groups [nan] | shares 38 (tukke se ~6.0)
 - AI-C7A5C2 kama mean reversion buy close below exit above: groups [nan] | shares 13 (tukke se ~0.0)
+- AI-CE148F outperform nifty over multiple timeframes buy: groups [nan] | shares 19 (tukke se ~6.7)
+- AI-930DA7 Buy Data Patterns near 4300-4400 with SMA uptrend: groups [TOP50(V+0.22/H0.713)] | shares 0 (tukke se ~0.0)
+- AI-95FE85 buy stock close above 150 200 sma 200 sma sloping up: groups [nan] | shares 18 (tukke se ~5.0)
+- AI-04B60A buy stock close above 50 sma 50 above 150 200 sma: groups [nan] | shares 22 (tukke se ~6.0)
+- AI-5A0296 long forex pairs above 200 sma and rsi2 below 10: groups [nan] | shares 31 (tukke se ~1.0)
+- AI-14885C Fractal Analytics higher bases buy: groups [TOP50(V+9.13/H9.281);LARGE(V+9.25/H8.994);MID(V+9.05/H8.894);SMALL(V+8.48/H8.917);MICRO(V+8.62/H8.626);IND:Financial Services(V+9.06/H9.038);IND:Oil Gas & Consumable Fue(V+9.02/H8.167);IND:Information Technology(V+9.16/H8.721);IND:Automobile and Auto Comp(V+8.69/H8.471);IND:Fast Moving Consumer Goo(V+9.01/H9.008);IND:Healthcare(V+9.00/H8.708);IND:Capital Goods(V+8.75/H8.788);IND:Chemicals(V+8.61/H8.373);IND:Realty(V+8.88/H9.424);IND:UNKNOWN(V+8.46/H8.978);IND:Consumer Defensive(V+8.54/H8.783);IND:Consumer Cyclical(V+8.49/H8.753);IND:Industrials(V+8.66/H8.758);IND:Basic Materials(V+8.66/H8.875);IND:Communication Services(V+8.38/H8.145)] | shares 9 (tukke se ~4.7)
+- AI-096269 Santa Claus rally long entry: groups [nan] | shares 6 (tukke se ~1.0)
+- AI-DF2B39 rebalance Jan 33% TQQQ 67% BTAL: groups [nan] | shares 35 (tukke se ~1.3)
+- AI-83C4ED Monday close below Friday low buy: groups [nan] | shares 5 (tukke se ~0.0)
+- AI-41841B SPY RSI2 cross below 10 buy, cross above 80 sell: groups [nan] | shares 44 (tukke se ~2.3)
+- AI-0585CE SPY RSI2 cross below 10 buy, break prior high sell: groups [nan] | shares 43 (tukke se ~2.0)
+- AI-BF8D42 swing long with EMA SuperTrend RSI 55-70 ADX rising ROC >5% high volume: groups [nan] | shares 7 (tukke se ~1.0)
+- AI-5FCE87 oversold utilities swing 7.5% target 90 days: groups [nan] | shares 150 (tukke se ~41.7)
+- AI-42661A close below 8 sma when 8 sma above 25 sma buy: groups [nan] | shares 18 (tukke se ~0.7)
+- AI-87821A ETF staggered buy on 5% dip: groups [nan] | shares 24 (tukke se ~4.0)
 
 ## FAIL list (kahin nahi chala — kisi group me bhi nahi, shares placebo jitne)
 
@@ -398,3 +413,187 @@ Niyam jaanche: 400 | SUCCESS (koi group ya kai shares par, placebo se zyada): 51
 - AI-B33570 rsi above 60 and price above 60 buy
 - AI-4AA5CF swiggy dip buy near 209 with volume breakout
 - AI-845DBF avoid long entries on high-volume bounces below 200 EMA
+- AI-559890 trident long breakout above 28.62 with RSI>69
+- AI-91684F avoid long entries below 100/200 EMA, enter breakout above 332
+- AI-D60C67 KEC International short-term long near 318.25 with stop 288
+- AI-8C9BBB Natco Pharma buy 800-820 stop 760 target 880-920
+- AI-8F84D6 Kellton Tech breakout above 200-DMA
+- AI-58959A MCX Gold range-bound trade
+- AI-1690CB quick heal breakout long
+- AI-EDAE6E rsi overbought pullback entry
+- AI-705114 gail breakout long
+- AI-A88D11 trident ema cluster breakout long
+- AI-9266FA close above 20 50 200 ema buy
+- AI-0D2534 rsi14 cross above 50 gain 4 percent buy
+- AI-34CC7D rsi14 cross above 50 gain 4 percent buy
+- AI-61BA50 rsi cross above 50 with price gain
+- AI-7D3850 momentum pullback market cap price change
+- AI-E18576 buy aether industries breakout above emas
+- AI-A9A389 buy raymond breakout above 1350
+- AI-D08E49 buy eternal swing high breakout
+- AI-BBB753 buy hcl tech breakout above 1470
+- AI-1F2E6E short term bounce buy stock
+- AI-02E25D return > 3.5 and close above 200 sma buy
+- AI-602166 rsi above 44 and positive macd momentum
+- AI-BAF0E1 adx strong trend directional momentum buy
+- AI-F8E2F4 rsi overbought pullback short entry
+- AI-17CDD6 atr upward rising volatility filter
+- AI-3E3E5B 52 week high strong weekly close
+- AI-406561 relative strength breakout high volume long
+- AI-AB17BA do not buy cyclical top dips
+- AI-15D49C head and shoulders breakout high volume
+- AI-13CBA2 bullish engulfing at 100 sma support
+- AI-4382E6 buy dlf positional moving average breakout
+- AI-87F8F7 breakout from consolidation after 15 percent correction
+- AI-654A3C buy trent on momentum and trend structure
+- AI-D8A680 buy on bullish engulfing candlestick reversal
+- AI-F1C32E close above 20 sma reversal buy
+- AI-EC4294 close near 4 day high positive momentum
+- AI-0C0393 three candlestick rule primary trend context
+- AI-8A0E0F buy Bitcoin on close above 46500-47000 with stop below 45000
+- AI-B94F93 buy Ethereum on breakout above 1500-1525 with volume surge
+- AI-5A0E80 buy Aurionpro on sustained breakout above 750
+- AI-8DABAB buy Cummins India after 29% correction
+- AI-190451 long on large-cap IT stocks on corrections
+- AI-C7E369 today volume greater than previous three days
+- AI-C6C405 breakout above 115 with 200d ema
+- AI-3D2246 cdmo pharma outperformance 20% with sensex down
+- AI-C6ACC5 Breakout above Rs 575 with strong volume buy DEE Development
+- AI-DE12F0 Buy Kitex Garments in Rs 160‑168 support zone
+- AI-095867 Buy Kitex Garments after weekly bullish candle above 200‑EMA with high volume
+- AI-7CFB07 buy Vodafone Idea with targets and stop
+- AI-547C3F ema 200 above 200 sma buy
+- AI-E3FD8B buy on dip to 20 ema in strong uptrend
+- AI-291838 buy when close reclaims 20 50 200 sma
+- AI-3786EE short below 20 day moving average
+- AI-EBCE7F gold daily close breakout above 3770 long
+- AI-D97BA5 silver daily close breakout above 44 long
+- AI-4AEFC7 buy HAL on higher lows and breakout
+- AI-2FED20 buy Glenmark on dip in all-time high
+- AI-E3BEB4 pole flag breakout above 10300 with RSI bullish crossover
+- AI-2EC725 long MCX on positive momentum with stop loss 3560
+- AI-0CB7AE short MCX Gold below 125000 with EMA confirmation
+- AI-B4A05B short Nasdaq 100 after 20% drop from peak
+- AI-520894 long Brent crude under 95 after >3% rise
+- AI-63856E buy Angel One on volume spike and 52-week high breakout
+- AI-5F7320 Siemens Energy breakout above 3230-3250 resistance
+- AI-29C61E Manappuram Finance buy at 278.4 with target 315 stop 263
+- AI-971569 SBI Life V-shaped EMA
+- AI-A311D3 BSE golden crossover
+- AI-C010F5 falling wedge breakout hitachi energy india
+- AI-A3E4C5 descending channel breakout bharat electronics
+- AI-16811D upside breakout volume expansion data patterns
+- AI-EF78F2 down sloping trendline breakout godrej properties
+- AI-AC376B Buy Sri Lotus in 230-238 zone
+- AI-E6C8EF One‑day long VIXM on RSI above 80
+- AI-34104E price above 20 and 50 SMA buy
+- AI-507A3D gold price enters support zone
+- AI-063E82 silver price enters support zone
+- AI-694E7A copper price enters support zone
+- AI-69B9D2 mrs bectors break above 240
+- AI-767262 close below 200 day moving average
+- AI-F872E5 Buy Vedanta on dips during volatility
+- AI-2B8F89 close below 250 ema short
+- AI-A34B36 close above 50 dema rsi cross above 60 buy
+- AI-11C930 buy stock 30 pct above 52 week low near 52 week high
+- AI-BA3DAB exit when price below 50 and 200 sma with high volume
+- AI-F0D2C0 sandisk near 20d sma and macd cross up long
+- AI-386833 gold below 3720 short
+- AI-500919 nbfc sector accumulate after correction
+- AI-E85820 volume >10x weekly avg volume buy
+- AI-053B35 close > 89 EMA bullish candle high volume buy
+- AI-7B4425 cross 89 EMA then target 200 SMA buy
+- AI-86EC1B buy dips after breakout above 555 stop 540
+- AI-673A5F oversold mean-reversion longs during options expiry week after 40-50% drawdown
+- AI-E16514 short forex pairs below 200 sma and rsi2 above 90
+- AI-0C092B long crude oil futures on tuesday or thursday when close below prior close minus 25‑day atr
+- AI-6F660D blue stone support 590 buy
+- AI-00A8DC sell bond etf below 10 month sma
+- AI-15CD2C long midcap/smallcap when Nifty & BankNifty near 200 DMA and breadth outperforms
+- AI-4CE06E breakout entry 7% stop
+- AI-4090AF sell into strength 30-40% above 50 SMA after near-vertical advance
+- AI-3C2CB9 trail long with 50 SMA
+- AI-F0FFE7 buy surge >100% volume 8w early uptrend breakout
+- AI-CB761F close above 26 week high close buy
+- AI-01ED5D long stocks rebound 16 day low close green
+- AI-27C7A0 close above 20 and 200 sma high volume buy
+- AI-E9F4C9 enter long stock pullback to 21 ema or 50 ema bounce
+- AI-19CA3F enter long shakeout break below moving average reclaim
+- AI-84BA84 L&T buy with stop 4239 target 4400
+- AI-8911A3 buy crompton with stop loss target
+- AI-C2019F buy syrma sgs tech with stop loss target
+- AI-627010 short indian bank with stop loss target
+- AI-C8EC1B buy piramal pharma with stop loss targets
+- AI-9FF0DE buy bhel with stop loss target
+- AI-19D14B buy Netweb breakout above 4600
+- AI-532735 avoid airline longs until RSI above signal and break 5800
+- AI-A88786 buy RR Kabel 1600-1610 target 2280
+- AI-5AA2A5 close above 20 ema and 200 ema buy
+- AI-DC34A0 buy Crude Oil futures near 8000 with stop 7900 target 8300-8400
+- AI-E50A83 short spot Gold near 143000 with stop 144000 target 141000
+- AI-CA63E9 short spot Silver near 219000 with stop 222000 target 216000
+- AI-D8FAE7 accumulate HDFC Bank dip to 725-735 support
+- AI-DA4AB8 buy Borosil Renewables near 200dma support
+- AI-EEB8FE long high-momentum pullback to multi-edge zone
+- AI-C98B7F long midcap/smallcap testing 100 DMA during correction
+- AI-DCC5AD post-earnings announcement drift
+- AI-DA6C10 Tata Steel consolidation buy
+- AI-3348DC Ambuja Exports trend reversal buy
+- AI-507EED SBIN buy near 1090
+- AI-B7759F Urban Company buy near 200
+- AI-6B6519 Ather Energy buy near 2227
+- AI-D40A3C Bharti Airtel buy near 2031
+- AI-022CB9 IT index support 32k long
+- AI-DB29FE daily candle color trade
+- AI-8199CD buy monday close lower than friday close
+- AI-457B05 Santa Claus rally long entry
+- AI-698B2F Silver breakout trade below 40 short above 47 long
+- AI-A6C495 long outperforming sectors, short underperforming
+- AI-3B19FB overnight drift long favor
+- AI-C22F4C Bitcoin close cross above 25-day high
+- AI-8E7E06 Stock consolidates near 52-week high, breakout long swing
+- AI-C7BA4C Multi-year resistance breakout with high volume
+- AI-41306A pyramiding momentum winning positions buy
+- AI-AB6F6B SPY long on bull regime 100d SMA and RSI14
+- AI-3CF4B7 Silver below $40 accumulate, tranches every $5 drop
+- AI-86F3C5 Gold buy tranches near $3000
+- AI-176B6A break consolidation with green candle high volume swing long
+- AI-DAC4E6 close above 50 sma buy
+- AI-4AA8BE buy pullback to 50 sma
+- AI-D078E0 close above 50 ema 20 ema and 10 day roc long
+- AI-7D1497 silver downtrend break above 45 and close >47 long
+- AI-D8512D silver dip buy lower band
+- AI-4F854C gold breakout long
+- AI-F6BD74 gold support accumulation
+- AI-CB937C silver breakout above 170000 long
+- AI-835EAA copper breakout above 1220 long
+- AI-241A5E chemical stocks relative strength breakout long
+- AI-9C746B lnt breakout consolidation zone volume buy
+- AI-89A88E buy lupin on dips near 10 ema support
+- AI-2975A5 buy stock above level positive close
+- AI-68121D buy stock crosses above price momentum
+- AI-D48D87 buy stock support at 200 ema
+- AI-4BC651 torrent pharma channel breakout buy
+- AI-BC2DA8 hdfc amc consolidation breakout buy
+- AI-35F20E cochin shipyard breakdown 10 20 dema
+- AI-A179D4 bls eservices record high breakout buy
+- AI-F548A3 seven consecutive weekly lower lows avoid
+- AI-B43DCA shriram finance breakout swing buy
+- AI-6D8751 lupin swing long upper consolidation breakout
+- AI-4C5272 mrpl double bottom breakout buy
+- AI-9DA44B hal multi week consolidation breakout long
+- AI-45F662 tata elxsi range breakdown short
+- AI-F99DA3 darvas box fifty periods range breakout
+- AI-946E4A narrow range and volume filter breakout
+- AI-973A1C bollinger band squeeze rsi breakout
+- AI-511767 sma hierarchy and composite score stock selection
+- AI-EB294D Poonawalla Fincorp breakout buy momentum
+- AI-E5F9E5 buy equities making new multi week highs
+- AI-2694C3 93 MA trend and 39 MA entry exit
+- AI-DED5D9 large green candle point target
+- AI-0039DE break resistance high volume positive trend
+- AI-5698AB buy near 100dma support
+- AI-C25FD6 buy near 100dma support
+- AI-479F70 enter long gold when close crosses above 21 EMA
+- AI-8243F0 buy IPOs after 30-35% correction and 9x weekly avg volume
+- AI-52AC82 buy IT stocks on recovery from 31,500-32,000
