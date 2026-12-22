@@ -1,0 +1,56 @@
+{
+ "video_id": "IS60SrAI4YQ",
+ "url": "https://www.youtube.com/watch?v=IS60SrAI4YQ",
+ "title": "Trading में बस यही Follow करो! हर बार नई Strategy बदलना बंद करो",
+ "channel": "Varsity Losal",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-22 07:43",
+ "result": {
+  "title": "Trading में बस यही Follow करो! हर बार नई Strategy बदलना बंद करो",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "वीवेप का उपयोग और इंडिकेटरों के अंतर्गत वॉल्यूम और बोलिंजर बैंड का उपयोग किया गया है।",
+   "20 डे एसएमए और आरएसआई का उपयोग किया गया है।"
+  ],
+  "rules": [
+   {
+    "rule": "वीवेप पे ट्रेड करना। जब वीवेप ऊपर है तो बुलिश ट्रेंड है और नीचे आता है तो बियरिश ट्रेंड है।",
+    "type": "positional",
+    "market": "any",
+    "timeframe": "intraday",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "वीवेप",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "intraday",
+    "verified": ""
+   },
+   {
+    "rule": "20 डे एसएमए और आरएसआई का उपयोग करना। जब 20 डे एसएमए नीचे आता है तो एग्जिट करना।",
+    "type": "positional",
+    "market": "any",
+    "timeframe": "5-min",
+    "entry": "number nahi diya",
+    "exit": "48 ईएमए",
+    "stop": "number nahi diya",
+    "conditions": "20 डे एसएमए नीचे आता है",
+    "testable": "yes",
+    "data_needed": "5-min OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "intraday",
+    "verified": ""
+   }
+  ]
+ }
+}
