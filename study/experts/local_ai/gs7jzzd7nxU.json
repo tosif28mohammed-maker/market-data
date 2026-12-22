@@ -1,0 +1,37 @@
+{
+ "video_id": "gs7jzzd7nxU",
+ "url": "https://www.youtube.com/watch?v=gs7jzzd7nxU",
+ "title": "Orderflow hack to capture big reversals in the market #orderflow #gocharting",
+ "channel": "Momentrade",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-22 13:07",
+ "result": {
+  "title": "Orderflow hack to capture big reversals in the market #orderflow #gocharting",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mein numbers nahi diye gaye hain, to entry/exit/stop/target nahi likh paye hain."
+  ],
+  "rules": [
+   {
+    "rule": "मार्केट ऑक्शन थ्योरी के हिसाब से अगर प्राइस इस को ऊपर की तरफ जाना है तो बायर को महंगा खरीदना होगा और अगर प्राइस को नीचे की तरफ आना है तो सेलर्स को सस्ता बेचना होगा",
+    "type": "positional",
+    "market": "share",
+    "timeframe": "daily",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "बायर्स ने हैवी क्वांटिटी में बाय किया है और सेलर्स ने डिस्काउंटेड प्राइसेस पे सेलिंग की है",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "concept",
+    "group": "orderflow",
+    "verified": ""
+   }
+  ]
+ }
+}
