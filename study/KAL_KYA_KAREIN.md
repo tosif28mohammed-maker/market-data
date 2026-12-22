@@ -22,3 +22,8 @@
 
 ## Jokhim
 - Sab niyam historical; asli paisa sirf aapki haan par aur chhoti rakam se. Momentum 2008 jaisi mandi me bahut girta hai -> 1/3 gold saath (PLAYBOOK).
+
+## Video niyam (22 Dec, ~1,900 naye niyam se) — ab tak
+- 70 roz-bhaav niyam jaanche: 3 PASS, 7 WEAK robot me; saaf data (delisted + size kharch) par sab FAIL: 40-hafta MA, kamzor close ke baad short, breakout + ATR trailing, high tight flag (sirf MICRO me +, kharidna mushkil).
+- Nifty 10% girne par ek saath kharid: WEAK-umeedwar (n24, 60 din +3.2%); abhi Nifty peak se sirf −3.3% -> abhi lagu nahi.
+- Baaki ~190 robot aaj raat aur kal subah poore karega.
