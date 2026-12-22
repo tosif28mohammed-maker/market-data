@@ -692,3 +692,12 @@ Updated: 2026-12-16 raat (r278+)
 - [22 Dec] Tosif haan: paper me METALS 52w line (metals52w_paper.yml, 3:58 PM Kuwait, live 23 Dec) jodi; IDX_USFADE_OPT nayi entry band (OPT_STOP). Mar 2027: metals52w forward vs Metals EW jaanchna.
 - [22 Dec health-check] Theek kiya: news chhantai news.yml me (19-22 Dec sorted gayab/khaali tha), gemini_reader local AI dict-rules. Dekhna: 12 YouTube channel RSS 22 Dec 07:00 fail (21 Dec theek) -> agli 2 run; playbook report me aakhri din 18 Dec dikha (21 Dec ki run) -> 1 Jan ko pakka dekhna ki 31 Dec ka bar aaya; 1,097 transcript padhai ki line me.
 - [22 Dec] Video niyam ~70 jaanche: saaf data par koi PASS nahi (FC-444292, FC-880746, FC-AE2C41, FC-2AE4BD FAIL). FC-81C27C Nifty -10% kharid WEAK -> nazar (Nifty abhi -3.3%). Baaki ~190 robot + local shard (/tmp/at) — results.csv me merge baaki ho to robot khud karega.
+
+## 22 Dec 20:41 research run (r378-r379)
+- [x] r378 WEEKLY_IC portfolio: akela Sharpe Nifty jaisa, DD gehri; Nifty se rishta -0.1/-0.3; 80/20 Sharpe 1.17->1.76 (DEV), 0.84->1.49 (HOLD) -> UNCLEAR+. VRP>0 filter FAIL. Haar ke halaat chance jaise.
+- [x] r379 IC nuksaan expiry DIN me (raat nahi); sirf-raat aur 0DTE FAIL. SABAK: HF vigneshvi sirf ATM±10 -> bade din ke sauda gayab -> har jaanch me gayab sauda gino.
+- [ ] CHAMPION: champion_report me "80% equity + 20% WEEKLY_IC" paper hisaab ki line (r378) — 26 Dec robot ke saath
+- [ ] i417: OPT_BUY_EXP (13 sauda -45,812) aur FUT_EXP (-65,387) asli bhaav par jaanch; FAIL to paper se hatao (d06, ek din me 1 badlaav)
+- [ ] r378 margin: asli broker IC margin (Nifty, 2% wing) dhoondhna — poonji andaza 27.3k ho sakta hai kam ho
+- [ ] Books: CHAMPION-3 / COMBO-MID / IPO-LH me 22 Dec line nahi — 26 Dec ko pakka dekhna ki daily mark-to-market hota hai ya sirf run-din
+- [ ] r374 recheck: stop logic sirf tab laga jab 4 tang data me the; bade din (wing ATM±10 se bahar) par stop na lagne ka asar ginna

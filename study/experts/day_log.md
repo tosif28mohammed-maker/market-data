@@ -686,3 +686,4 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 (8) क़रीब 330 नए AI-नियम और 130 ख़बर-शीर्षक देखे, 12 claim दर्ज. नए source 0; Moneycontrol feed बंद किया.
 (9) दिक़्क़त: 8 web page की अनुमति नहीं मिली, इसलिए 5 लेख robot के लाए text से पढ़े, 3 Quantpedia लेख और TradingQnA वाला बाकी. Quant India feed robot को 403 दे रहा है. बाकी robot चालू.
 काम का नया: कुछ नहीं; ख़रीद-बिक्री का कोई नियम नहीं बदला.
+- 2026-12-22 20:41 research: r378 WEEKLY_IC portfolio UNCLEAR+ (80/20 Sharpe 1.17->1.76 DEV, 0.84->1.49 HOLD; VRP filter FAIL); r379 raat/0DTE FAIL (nuksaan expiry din me; ATM±10 data jaal pakda). Checklist #40. Ideas i415-i419. Paper niyam nahi badla. Kaam ka nahi: koi PASS nahi.

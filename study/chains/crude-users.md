@@ -28,3 +28,10 @@ Sources: https://www.businesstoday.in/markets/stocks/story/sensex-nifty-5-reason
 - d0 के अंदर: OMC open→close −0.54% (2020-26 सिर्फ़ −0.13, लागत के बाद ~0) — intraday धार ख़त्म हो रही.
 - d0 close के बाद: 1/5/10 दिन कोई भरोसेमंद चाल नहीं (OMC 5d +0.72 p0.34). अगर Brent 5 दिन में पलटे (29% बार) तो OMC +1.6/5d, IndiGo +4.1/10d — पर पलटना पहले से नहीं दिखता (Brent का पिछला trend, झटके का आकार, Nifty 200DMA, Brent 200DMA से दूरी — सब 26-32%, बराबर).
 - नतीजा: input-cost कड़ी बाज़ार उसी दिन दाम में डाल देता है; ख़बर के अगले दिन OMC short / ONGC long का पीछा बेकार. Source: study/research/r181_brent_spike_day.
+
+## 22 Dec 2026 — Brent ~$90 par tika, par 60 din me −13.7% (code: data/global/CMD_BRENT.csv)
+- Brent 21 Dec $90.61, 22 Dec $88.50; 20 din −3.2%, 60 din −13.7%; pichhle 20 me 12 din ≥$90. Matlab "ooncha par girta" daur — r181/r042 ke jhatke wale signal (5d ≥+8%, 1-din ≥+3%) band.
+- Hormuz se tel ~18-21 mb/d (Dec) vs yuddh-pehle ~22 mb/d (REPORTED, HSL Prime Daily 22 Dec); tanker hamle ki khabar (REPORTED, Anand Rathi).
+- Rupee 92.37/$ (REPORTED, HSL) — crude + kamzor rupee = OMC/paints/aviation ka input cost doguna dabaav; r362: Mar-2026 se OMC −27.6% vs Nifty −9.8% (varnan).
+- Nayi kadi (sirf vichaar, jaanch baaki): kamzor rupee ke daur me crude ka asar OMC par zyada? -> Brent(INR) vs Brent(USD) 60-din badlaav se OMC excess (i225b/i391 ke saath, rupee data data/global me hai to).
+Sources: https://static.hdfcsky.com/wp-content/uploads/2026/12/HSL-Prime-Daily-22nd-Dec26.pdf ; https://anandrathi.com/blog/why-is-nifty-rising-or-falling-today
