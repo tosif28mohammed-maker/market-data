@@ -686,3 +686,4 @@ Updated: 2026-12-16 raat (r278+)
 - [ ] Padhna baaki (21 Dec ko web anumati nahi mili): Quantpedia "Earnings-Calendar Seasonality in SPY", "Don't Mix Value & Momentum", "Crude Oil Futures Expiration"; TradingQnA short straddle Day 2. article_fetcher ke text (transcripts/art_*) me aaye to wahin se.
 - [ ] Value+momentum: ek mila hua score vs do alag kitaab (Quantpedia) -> HISSA 4 (results_financials) ke saath
 - [ ] Quant India feed robot ko HTTP 403 (21 Dec); 3 run aur fail ho to type off
+- [22 Dec, r374] Paper WEEKLY_IC ka apna niyam (±1σ, 2% wing, VIX 14-22, 2x stop) asli bhaav par PASS: dev +6.9 / hold +7.1 pt, har saal +. VIX filter zaroori. Paper jaari; 3 mahine forward ke baad asli par baat.
