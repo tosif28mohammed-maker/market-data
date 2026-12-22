@@ -687,3 +687,5 @@ Updated: 2026-12-16 raat (r278+)
 - [ ] Value+momentum: ek mila hua score vs do alag kitaab (Quantpedia) -> HISSA 4 (results_financials) ke saath
 - [ ] Quant India feed robot ko HTTP 403 (21 Dec); 3 run aur fail ho to type off
 - [22 Dec, r374] Paper WEEKLY_IC ka apna niyam (±1σ, 2% wing, VIX 14-22, 2x stop) asli bhaav par PASS: dev +6.9 / hold +7.1 pt, har saal +. VIX filter zaroori. Paper jaari; 3 mahine forward ke baad asli par baat.
+- [22 Dec, r375] Purani SUCCESS 192 -> clean data par 143 FAIL, 48 bache (zyadatar share-level). Aage sirf clean list.
+- [22 Dec, r376] 52w high: Metals 18/18 + (L250 H60 DEV +3.5 t2.3, HOLD +4.7 t1.25) -> PASS-umeedwar; sab sector H60 +1.6..2.0% (MOM jaisa). Agla: Metals 52w ko PLAYBOOK me plus point ya alag paper line — Tosif se poochhna.
