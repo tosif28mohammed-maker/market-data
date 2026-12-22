@@ -1,0 +1,32 @@
+# How To Do Fundamental Analysis Like a Pro | Explained Step-by-Step
+स्रोत: transcript: Markets By Motilal Oswal · https://www.youtube.com/watch?v=gio3DyEf2J8 · Gemini ने पढ़ा 2026-12-22 00:55 UTC
+
+## Point-by-point
+- Fundamental analysis framework divides evaluation into qualitative (business model, industry, management, moat) and quantitative (revenue, profit, cash flow, valuation ratios) analysis.
+- Peter Lynch rule: Know what you own and know why you own it.
+- Industry analysis using Porter's framework to check new entrants, customer bargaining power, supplier influence, substitute products, and existing competition.
+- Moat (competitive advantage) evaluation: Look for national-level trust building and assets that are difficult for competitors to copy overnight (e.g., brand trust in jewelry).
+- Management evaluation: Assess historical capital allocation, expansion decisions (e.g., Titan expanding from watches to jewelry, eyewear, wearables), and reading annual reports.
+- Financial Statements: Analyze Income Statement (sales, expenses, profit), Balance Sheet (assets, debt, financial health), and Cash Flow Statement (actual cash generation vs. paper profits).
+- Profitability Ratios: Net Profit Margin (Net Profit / Revenue), Return on Assets (Net Profit / Total Assets) to measure asset efficiency, and Return on Equity (Net Profit / Shareholder Equity) while keeping debt context in mind.
+- Efficiency Ratios: Inventory Turnover Ratio (how quickly inventory is sold) and Receivables Turnover (Revenue / Average Receivables) to check collection speed and cash flow quality.
+- Liquidity Ratios: Current Ratio (short-term assets vs. short-term obligations over 12 months) and Quick Ratio (excluding inventory) to measure short-term financial strength across multiple years.
+- Debt Ratios: Debt-to-Equity Ratio (Total Debt / Shareholder Equity) to measure leverage and Interest Coverage Ratio (Operating Profit / Interest Expense) to verify if profits can comfortably cover interest payments.
+- Valuation Ratios: Price-to-Earnings (P/E) ratio for pricing relative to earnings/growth, Price-to-Book (P/B) ratio to compare market value with net asset value, and Dividend Yield for cash income against stock price.
+- Risk Analysis: Evaluate debt levels, interest coverage, earnings volatility, cash flow consistency, and customer concentration to reduce uncertainty.
+
+## Niyam
+- [new/yes] Net Profit Margin calculate karein Net Profit ko Revenue se divide karke, aur high margin businesses ko choose karein jo similar growth story me behtar profit convert karte hain. | entry: Jab net profit margin industry peers se behtar ho | exit: Margin me lagataar giravat aane par | stop: number nahi diya
+- [new/yes] Return on Assets (ROA) calculate karein Net Profit ko Total Assets se divide karke, ye dekhne ke liye ki company kam assets me zyada profit kaise bana rahi hai. | entry: High ROA wali companies me investment karein | exit: ROA girne par | stop: number nahi diya
+- [new/yes] Return on Equity (ROE) calculate karein Net Profit ko Shareholder's Equity se divide karke, lekin check karein ki high ROE zyada debt ki wajah se toh nahi hai. | entry: Consistent high ROE without excessive debt | exit: ROE me structural decline aane par | stop: number nahi diya
+- [new/yes] Inventory Turnover Ratio check karein ye dekhne ke liye ki company kitni tezi se apna stock bech rahi hai, higher turnover strong demand aur efficient operations batata hai. | entry: High inventory turnover companies ko select karein | exit: Inventory slow hone par | stop: number nahi diya
+- [new/yes] Receivables Turnover aur collection days check karein (Revenue divided by Average Receivables) taaki pata chale ki customer se payment jaldi milti hai ya nahi. | entry: Low collection days aur fast payment collection wale stocks chunein | exit: Collection period badhne par | stop: number nahi diya
+- [new/yes] Current Ratio check karein ki company ke paas agle 12 mahino ke short-term obligations meet karne ke liye kaafi liquid resources hain ya nahi. | entry: Current ratio healthy hone par position rakhein | exit: Current ratio critical level se neeche jaane par | stop: number nahi diya
+- [new/yes] Quick Ratio calculate karein inventory ko side me rakh kar, taaki true liquid assets ka pata chal sake jo jaldi cash me convert ho sakein. | entry: Strong quick ratio companies me invest karein | exit: Quick ratio kharab hone par | stop: number nahi diya
+- [new/yes] Debt-to-Equity ratio check karein (Total Debt divided by Shareholder Equity) taaki pata chale ki growth ke liye company borrowed money par kitna nirbhar hai. | entry: Low debt to equity ratio wale businesses chunein | exit: Debt badhne par | stop: number nahi diya
+- [new/yes] Interest Coverage Ratio check karein (Operating Profit divided by Interest Expense) taaki confirm ho sake ki company apne interest payments aasani se cover kar sakti hai. | entry: High interest coverage ratio (e.g. 10x or more) wale stocks me invest karein | exit: Interest coverage low hone par | stop: number nahi diya
+- [new/yes] Price-to-Earnings (P/E) ratio use karein ye dekhne ke liye ki market aaj ke profit aur kal ki growth ke liye kya price de raha hai. | entry: Reasonable P/E with high growth expectations | exit: P/E unjustified high hone par | stop: number nahi diya
+- [new/yes] Price-to-Book (P/B) ratio use karein market value ko net asset value se compare karne ke liye, aur dekhein ki extra price brand ya moat ke liye di ja rahi hai. | entry: Sound P/B valuation with strong moat | exit: P/B expansion without fundamental backing | stop: number nahi diya
+- [new/yes] Dividend Yield check karein ye measure karne ke liye ki stock price ke against kitni cash income mil rahi hai. | entry: Better cash dividend yield stocks for income | exit: Dividend cut hone par | stop: number nahi diya
+- [new/no] Aise businesses me invest karein jinka moat (jaise national level trust) copy karna aasan na ho, aur jo sirf labels (jaise sirf watch company) ke bajaye diversified revenue streams rakhte hon. | entry: Businesses with strong un-copyable economic moat | exit: Jab moat ya trust erode hone lage | stop: no stop loss
+- [new/no] Industry analysis me Porter's 5 forces ka use karein taaki naye competitors, customer bargaining power, supplier influence, aur substitute products ka risk evaluate kiya ja sake. | entry: Industries where entry barriers and trust building are high | exit: Industry dynamics disrupt hone par | stop: no stop loss
