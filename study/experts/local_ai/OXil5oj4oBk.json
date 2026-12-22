@@ -1,0 +1,74 @@
+{
+ "video_id": "OXil5oj4oBk",
+ "url": "https://www.youtube.com/watch?v=OXil5oj4oBk",
+ "title": "Option Buying Masterclass | How to Capture Large Market Moves | Option Trading for Beginners",
+ "channel": "Chart Padhna Sikho",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-22 07:04",
+ "result": {
+  "title": "Option Buying Masterclass | How to Capture Large Market Moves | Option Trading for Beginners",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions the importance of understanding the nature of option trading as a zero-sum game.",
+   "Video discusses the concept of a straddle, where the trader sells a call and a put at the same strike price."
+  ],
+  "rules": [
+   {
+    "rule": "When the market moves within a range, e.g., Nifty between ₹23,000 and ₹24,000, the trader can sell a straddle (sell call at ₹23,500 and put at ₹23,500).",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "daily",
+    "entry": "₹23,500 call and ₹23,500 put",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "market moves within a range of 1000 points",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "straddle",
+    "verified": ""
+   },
+   {
+    "rule": "Identify the high point in the premium chart within the first 30 minutes of the trade, e.g., ₹100 premium at 5-5 minutes.",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "5-min",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "premium chart shows a high within the first 30 minutes of the trade",
+    "testable": "yes",
+    "data_needed": "5-min OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "straddle",
+    "verified": ""
+   },
+   {
+    "rule": "After the high point, if the market moves down, the trader can take a trade in the direction of the movement, e.g., from 1520 points to 1470 points.",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "daily",
+    "entry": "1520 points",
+    "exit": "1470 points",
+    "stop": "number nahi diya",
+    "conditions": "market moves down after the high point",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "straddle",
+    "verified": ""
+   }
+  ]
+ }
+}
