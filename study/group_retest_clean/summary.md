@@ -1,6 +1,6 @@
 # Group + per-share re-test — robot (2026-12-22) — SAAF data (survfree, delisted sahit, size-kharch, group-EW benchmark, holdout shart)
 
-Niyam jaanche: 604 | SUCCESS (koi group ya kai shares par, placebo se zyada): 67 | FAIL: 527
+Niyam jaanche: 608 | SUCCESS (koi group ya kai shares par, placebo se zyada): 67 | FAIL: 531
 
 ## SUCCESS list (aage Claude judge kare; holdout column dekho)
 
@@ -601,3 +601,7 @@ Niyam jaanche: 604 | SUCCESS (koi group ya kai shares par, placebo se zyada): 67
 - FC-82B0B1 buy after 6 down days in uptrend
 - FC-444292 weekly close above rising 40 week ma
 - FC-12BDC5 new low exhaustion low volume close high buy
+- FC-29AB15 fake breakout close back below fade
+- FC-EF3E3E avoid buying near top of 6 month range
+- FC-2AE4BD high tight flag breakout buy
+- FC-AE2C41 supertrend 10 3 trailing stop on breakout
