@@ -1,0 +1,39 @@
+{
+ "video_id": "HeZUP-j1tN8",
+ "url": "https://www.youtube.com/watch?v=HeZUP-j1tN8",
+ "title": "Best Intraday Stock Trading Strategy By Jabalpur Share Bazar ||High-accuracy intraday entry strategy",
+ "channel": "Jabalpur Share Bazar",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-22 14:40",
+ "result": {
+  "title": "Best Intraday Stock Trading Strategy By Jabalpur Share Bazar ||High-accuracy intraday entry strategy",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions checking Nifty 50 15-minute candle at the start of the day to decide the direction (bullish or bearish).",
+   "Video suggests using 52-week high and advanced decline stocks for intraday trading."
+  ],
+  "rules": [
+   {
+    "rule": "Check Nifty 50 15-minute candle at the start of the day to decide the direction (bullish or bearish). If the 15-minute candle is red, sell. If green, buy. Then, mark the high and low of the second 15-minute candle. Wait for the candle to break above the high to enter. Set stop loss and target 1:2 or 1:3.",
+    "type": "positional",
+    "market": "Nifty 50",
+    "timeframe": "15-min",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "target": "1:2 or 1:3",
+    "conditions": "Nifty 50 15-minute candle",
+    "testable": "partly",
+    "data_needed": "15-minute OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "intraday",
+    "verified": ""
+   }
+  ]
+ }
+}
