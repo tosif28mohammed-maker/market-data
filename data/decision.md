@@ -1,6 +1,6 @@
 # फ़ैसला — Tue 22 Dec के लिए (डेटा 2026-12-21)
 
-Mode:  😐 शांत | Nifty 25,563 (200 DMA ऊपर: पूरा size) | VIX 13.6 | breadth 6%
+Mode:  😐 शांत | Nifty 25,465 (200 DMA ऊपर: पूरा size) | VIX 13.4 | breadth 8%
 
 ## आपकी holdings
 - **NAVINFLUOR** 1 @8730.62 → 12090.00 (+38.5%): 🟡 HOLD (तेज़ी trade, fixed target नहीं) — stop 9500 close पर; 20 दिन पर review; 31 दिन हुए — review | Tickertape (2026-12-14): ✅ MF khareed rahe (3m)

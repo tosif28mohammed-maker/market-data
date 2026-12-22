@@ -1,5 +1,5 @@
 {
- "last": "2026-12-21",
+ "last": "2026-12-22",
  "open": [
   {
    "id": "T00599",
@@ -9,40 +9,12 @@
    "qty": 531,
    "signal_date": "2026-11-19",
    "sl": 171.68,
-   "target": 192.17,
+   "target": 191.91,
    "note": "SMA 56: दूरी -6.4% (सीमा -6.1%); 2021-26 जीत 71%; RSI 40; MACD नीचे (मुड़ रहा); BB %B 0.15; 50 SMA नीचे, 200 SMA नीचे; 52w high से -27%; support 185.3 / resistance 208.9, volume 1.1x",
    "entry_date": "2026-11-20",
    "entry_price": 188.05,
-   "days": 20,
-   "mark": -5597.0
-  },
-  {
-   "id": "T00617",
-   "strategy": "EQ_DIP",
-   "symbol": "TATASTEEL",
-   "side": "Buy",
-   "qty": 612,
-   "signal_date": "2026-11-23",
-   "sl": 154.05,
-   "target": 178.46,
-   "note": "dist -8.7% (limit -4.2%)",
-   "entry_date": "2026-11-25",
-   "entry_price": 163.17,
-   "days": 19
-  },
-  {
-   "id": "T00618",
-   "strategy": "EQ_DIP",
-   "symbol": "COALINDIA",
-   "side": "Buy",
-   "qty": 260,
-   "signal_date": "2026-11-23",
-   "sl": 370.7,
-   "target": 397.34,
-   "note": "dist -3.9% (limit -3.4%)",
-   "entry_date": "2026-11-25",
-   "entry_price": 384.25,
-   "days": 19
+   "days": 21,
+   "mark": -5326.0
   },
   {
    "id": "T00774",
@@ -56,79 +28,7 @@
    "note": "dist -2.9% (limit -2.4%)",
    "entry_date": "2026-12-11",
    "entry_price": 1985.1,
-   "days": 7
-  },
-  {
-   "id": "T00806",
-   "strategy": "OPT_SELL",
-   "symbol": "NIFTY 25350PE/26450CE",
-   "side": "Sell",
-   "qty": 65,
-   "entry_date": "2026-12-15",
-   "entry_price": 71.52,
-   "entry_val": -71.51587410263755,
-   "legs": [
-    [
-     "C",
-     26450,
-     -1,
-     "2026-12-22"
-    ],
-    [
-     "P",
-     25350,
-     -1,
-     "2026-12-22"
-    ]
-   ],
-   "expiry": "2026-12-22",
-   "days": 4,
-   "sl": null,
-   "target": null,
-   "note": "credit 71.5 pts, VIX 14.2",
-   "mark": 3413.0
-  },
-  {
-   "id": "T00807",
-   "strategy": "HEDGE_IC",
-   "symbol": "NIFTY 25350PE/26450CE +wings",
-   "side": "Sell",
-   "qty": 65,
-   "entry_date": "2026-12-15",
-   "entry_price": 49.93,
-   "entry_val": -49.933839765845846,
-   "legs": [
-    [
-     "C",
-     26450,
-     -1,
-     "2026-12-22"
-    ],
-    [
-     "P",
-     25350,
-     -1,
-     "2026-12-22"
-    ],
-    [
-     "C",
-     26750,
-     1,
-     "2026-12-22"
-    ],
-    [
-     "P",
-     25050,
-     1,
-     "2026-12-22"
-    ]
-   ],
-   "expiry": "2026-12-22",
-   "days": 4,
-   "sl": null,
-   "target": null,
-   "note": "credit 49.9 pts, VIX 14.2",
-   "mark": 2083.0
+   "days": 8
   },
   {
    "id": "T00817",
@@ -142,7 +42,7 @@
    "note": "dist -3.4% (limit -3.4%)",
    "entry_date": "2026-12-17",
    "entry_price": 1074.0,
-   "days": 3
+   "days": 4
   },
   {
    "id": "T00818",
@@ -152,12 +52,12 @@
    "qty": 1054,
    "signal_date": "2026-12-16",
    "sl": 81.46,
-   "target": 97.76,
+   "target": 93.9,
    "note": "HMA 19: दूरी -9.7% (सीमा -4.0%); 2021-26 जीत 77%; RSI 46; MACD नीचे (मुड़ रहा); BB %B 0.17; 50 SMA ऊपर, 200 SMA ऊपर; 52w high से -12%; support 91.3 / resistance 107.6, volume 7.5x",
    "entry_date": "2026-12-17",
    "entry_price": 94.8,
-   "days": 3,
-   "mark": -7336.0
+   "days": 4,
+   "mark": -10993.0
   },
   {
    "id": "T00821",
@@ -171,7 +71,7 @@
    "note": "dist -6.0% (limit -4.9%)",
    "entry_date": "2026-12-18",
    "entry_price": 1098.2,
-   "days": 2
+   "days": 3
   },
   {
    "id": "T00822",
@@ -185,14 +85,132 @@
    "note": "dist -4.6% (limit -4.2%)",
    "entry_date": "2026-12-18",
    "entry_price": 885.0,
-   "days": 2
+   "days": 3
+  },
+  {
+   "id": "T00878",
+   "strategy": "FUT_EXP",
+   "symbol": "NIFTY",
+   "side": "Long",
+   "qty": 65,
+   "entry_date": "2026-12-22",
+   "entry_price": 25465.2,
+   "sl": null,
+   "target": null,
+   "days": 0,
+   "note": "expiry-day close"
+  },
+  {
+   "id": "T00879",
+   "strategy": "OPT_BUY_EXP",
+   "symbol": "NIFTY 25450 CE",
+   "side": "Buy",
+   "qty": 65,
+   "entry_date": "2026-12-22",
+   "entry_price": 211.68,
+   "entry_val": 211.67955809892737,
+   "legs": [
+    [
+     "C",
+     25450,
+     1,
+     "2026-12-29"
+    ]
+   ],
+   "expiry": "2026-12-29",
+   "days": 0,
+   "sl": null,
+   "target": null,
+   "note": "VIX 13.4"
+  },
+  {
+   "id": "T00880",
+   "strategy": "OPT_SELL",
+   "symbol": "NIFTY 24950PE/25950CE",
+   "side": "Sell",
+   "qty": 65,
+   "entry_date": "2026-12-22",
+   "entry_price": 68.52,
+   "entry_val": -68.51665611074714,
+   "legs": [
+    [
+     "C",
+     25950,
+     -1,
+     "2026-12-29"
+    ],
+    [
+     "P",
+     24950,
+     -1,
+     "2026-12-29"
+    ]
+   ],
+   "expiry": "2026-12-29",
+   "days": 0,
+   "sl": null,
+   "target": null,
+   "note": "credit 68.5 pts, VIX 13.4"
+  },
+  {
+   "id": "T00881",
+   "strategy": "HEDGE_IC",
+   "symbol": "NIFTY 24950PE/25950CE +wings",
+   "side": "Sell",
+   "qty": 65,
+   "entry_date": "2026-12-22",
+   "entry_price": 50.52,
+   "entry_val": -50.52117772896702,
+   "legs": [
+    [
+     "C",
+     25950,
+     -1,
+     "2026-12-29"
+    ],
+    [
+     "P",
+     24950,
+     -1,
+     "2026-12-29"
+    ],
+    [
+     "C",
+     26250,
+     1,
+     "2026-12-29"
+    ],
+    [
+     "P",
+     24650,
+     1,
+     "2026-12-29"
+    ]
+   ],
+   "expiry": "2026-12-29",
+   "days": 0,
+   "sl": null,
+   "target": null,
+   "note": "credit 50.5 pts, VIX 13.4"
   }
  ],
- "pending": [],
- "seq": 876,
- "gap_last": "2026-12-21",
- "usfade_last_BANKNIFTY": "2026-12-21",
- "usfade_last_NIFTY": "2026-12-21",
- "usfadeopt_last": "2026-12-21",
- "usfadeS_last_BANKNIFTY": "2026-12-21"
+ "pending": [
+  {
+   "id": "T00882",
+   "strategy": "EQ_DIP",
+   "symbol": "JIOFIN",
+   "side": "Buy",
+   "qty": 0,
+   "signal_date": "2026-12-22",
+   "sl": 195.93,
+   "target": 213.57,
+   "note": "dist -5.5% (limit -4.9%)"
+  }
+ ],
+ "seq": 887,
+ "gap_last": "2026-12-22",
+ "usfade_last_BANKNIFTY": "2026-12-22",
+ "usfade_last_NIFTY": "2026-12-22",
+ "usfadeopt_last": "2026-12-22",
+ "usfadeS_last_BANKNIFTY": "2026-12-22"
 }
