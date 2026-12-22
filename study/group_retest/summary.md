@@ -1,6 +1,6 @@
-# Group + per-share re-test — robot (2026-12-21)
+# Group + per-share re-test — robot (2026-12-22)
 
-Niyam jaanche: 586 | SUCCESS (koi group ya kai shares par, placebo se zyada): 186 | FAIL: 390
+Niyam jaanche: 607 | SUCCESS (koi group ya kai shares par, placebo se zyada): 192 | FAIL: 404
 
 ## SUCCESS list (aage Claude judge kare; holdout column dekho)
 
@@ -190,6 +190,12 @@ Niyam jaanche: 586 | SUCCESS (koi group ya kai shares par, placebo se zyada): 18
 - AI-DAC4E6 close above 50 sma buy: groups [SMALL(V+3.11/H-0.582);IND:Capital Goods(V+3.21/H0.007)] | shares 7 (tukke se ~1.3)
 - AI-F548A3 seven consecutive weekly lower lows avoid: groups [TOP50(V+0.60/H0.159)] | shares 18 (tukke se ~11.7)
 - AI-F99DA3 darvas box fifty periods range breakout: groups [nan] | shares 8 (tukke se ~1.3)
+- AI-511767 sma hierarchy and composite score stock selection: groups [IND:Metals & Mining(V+0.75/H0.421);IND:Capital Goods(V+1.50/H-0.27)] | shares 6 (tukke se ~7.7)
+- AI-5FCE87 oversold utilities swing 7.5% target 90 days: groups [IND:Chemicals(V+2.48/H1.53)] | shares 65 (tukke se ~34.7)
+- AI-42661A close below 8 sma when 8 sma above 25 sma buy: groups [SMALL(V+0.09/H-0.084);IND:Oil Gas & Consumable Fue(V+0.70/H0.287);IND:Automobile and Auto Comp(V+0.55/H-0.067);IND:Fast Moving Consumer Goo(V+0.12/H0.208);IND:Consumer Durables(V+0.36/H-0.063);IND:Healthcare(V+0.59/H0.764);IND:Capital Goods(V+0.23/H-0.285);IND:Chemicals(V+0.24/H0.001)] | shares 86 (tukke se ~23.3)
+- AI-DED5D9 large green candle point target: groups [nan] | shares 5 (tukke se ~0.0)
+- AI-87821A ETF staggered buy on 5% dip: groups [IND:Construction Materials(V+0.39/H-0.534)] | shares 24 (tukke se ~10.7)
+- AI-8A1699 buy defense railway dips long term: groups [SMALL(V+0.71/H0.571);IND:Construction(V+1.18/H-4.331)] | shares 13 (tukke se ~8.0)
 
 ## FAIL list (kahin nahi chala — kisi group me bhi nahi, shares placebo jitne)
 
@@ -583,3 +589,17 @@ Niyam jaanche: 586 | SUCCESS (koi group ya kai shares par, placebo se zyada): 18
 - AI-45F662 tata elxsi range breakdown short
 - AI-946E4A narrow range and volume filter breakout
 - AI-973A1C bollinger band squeeze rsi breakout
+- AI-EB294D Poonawalla Fincorp breakout buy momentum
+- AI-E5F9E5 buy equities making new multi week highs
+- AI-2694C3 93 MA trend and 39 MA entry exit
+- AI-0039DE break resistance high volume positive trend
+- AI-5698AB buy near 100dma support
+- AI-C25FD6 buy near 100dma support
+- AI-479F70 enter long gold when close crosses above 21 EMA
+- AI-8243F0 buy IPOs after 30-35% correction and 9x weekly avg volume
+- AI-52AC82 buy IT stocks on recovery from 31,500-32,000
+- AI-A7032A buy FMCG stocks on sector recovery
+- AI-3E249C buy Vedanta Oil and Gas breakout above 30
+- AI-D8421B accumulate pharma stocks on 7-8% pullback from recent highs
+- AI-6B11EF book profits on rsi overextended capital markets
+- AI-7F8CC4 buy sbi relative strength pullback
