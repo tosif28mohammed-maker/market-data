@@ -1,0 +1,38 @@
+{
+ "video_id": "CIjoIQwEbXE",
+ "url": "https://www.youtube.com/watch?v=CIjoIQwEbXE",
+ "title": "Best Intraday Strategy (Easy & Profitable)",
+ "channel": "Tanisha Garg",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-22 06:46",
+ "result": {
+  "title": "Best Intraday Strategy (Easy & Profitable)",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions the use of 15-minute and 5-minute timeframes, but no specific numbers are provided for entry, exit, or stop-loss levels.",
+   "The video does not provide specific rules for stop-loss or target levels, only mentioning that they can be set based on the candle pattern."
+  ],
+  "rules": [
+   {
+    "rule": "First, a larger time frame is used (15 minutes), followed by a shift to a shorter time frame (5 minutes). If a candle closes above the high of the 15-minute timeframe, an entry is made. If a candle closes below the low of the 15-minute timeframe, an entry is made. The target is set at 1:3 or 1:4, and sometimes 1:5.",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "15-minute, then 5-minute",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "candle closes above the high of the 15-minute timeframe or below the low of the 15-minute timeframe",
+    "testable": "partly",
+    "data_needed": "15-minute and 5-minute OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "intraday",
+    "verified": ""
+   }
+  ]
+ }
+}
