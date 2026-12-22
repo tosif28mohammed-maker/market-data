@@ -1,0 +1,28 @@
+{
+ "video_id": "XcNyOImBGOg",
+ "url": "https://www.youtube.com/watch?v=XcNyOImBGOg",
+ "title": "Open Interest Trading Strategy by Tushar Ghone",
+ "channel": "Money Making Trading Courses By Tushar Ghone",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-22 11:13",
+ "result": {
+  "summary": "这段对话主要讲解了期权交易策略，特别是针对Nifty指数在25000点附近的交易策略。策略的核心是通过卖出25000点附近的看涨期权来赚取权利金，同时通过卖出指数期货来锁定潜在的亏损。如果市场下跌，可以通过卖出股票来锁定利润。如果市场上涨，可以通过买入期权来保护已卖出的期权。策略的关键在于对市场走势的判断和对风险的管理。",
+  "key_points": [
+   "通过卖出25000点附近的看涨期权来赚取权利金。",
+   "通过卖出指数期货来锁定潜在的亏损。",
+   "如果市场下跌，可以通过卖出股票来锁定利润。",
+   "如果市场上涨，可以通过买入期权来保护已卖出的期权。",
+   "关键在于对市场走势的判断和对风险的管理。"
+  ],
+  "trading_strategy": {
+   "option_type": "看涨期权",
+   "strike_price": 25000,
+   "premium": 35,
+   "contract_size": 100000,
+   "margin": 10,
+   "example_profit": "如果市场在到期日之前下跌至24500点，可以卖出股票锁定利润；如果市场上涨至25000点以上，可以通过买入期权来保护已卖出的期权。",
+   "risk_management": "通过卖出指数期货来锁定潜在的亏损。"
+  }
+ }
+}
