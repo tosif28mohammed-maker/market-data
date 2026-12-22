@@ -701,3 +701,11 @@ Updated: 2026-12-16 raat (r278+)
 - [ ] r378 margin: asli broker IC margin (Nifty, 2% wing) dhoondhna — poonji andaza 27.3k ho sakta hai kam ho
 - [ ] Books: CHAMPION-3 / COMBO-MID / IPO-LH me 22 Dec line nahi — 26 Dec ko pakka dekhna ki daily mark-to-market hota hai ya sirf run-din
 - [ ] r374 recheck: stop logic sirf tab laga jab 4 tang data me the; bade din (wing ATM±10 se bahar) par stop na lagne ka asar ginna
+
+## 22 Dec 21:11 source run (r380-r381)
+- [x] r380 intraday Supertrend (14,5)/(20,5) index (TradingQnA/AnaKiy) बेकार; r381 Nifty PE 19/21-24 band analysis (n 2-4 सौदे)
+- [ ] forward NEWS-GLOAN22D: RBI gold-loan नियम — Muthoot/Manappuram/City Union/Capri 22 Dec बंद से 20/60 सत्र vs top-500 EW (~20 Jan 2027)
+- [ ] r350 forward में Nifty IT (9 सत्र −7.5%, 22 Dec) जोड़ना
+- [ ] AI-751C86 weekly RSI>80 आधा बेचो / <55 बाकी: exit-rule batch में indicator_lab robot को
+- [ ] r381 आगे: PE percentile (fixed नहीं) "सस्ता बाज़ार" flag champion में — HISSA 4 के साथ
+- [ ] Quant India 403 अब रुक-रुक कर (22 Dec 07:00 ठीक) — type off नहीं, देखते रहना

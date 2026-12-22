@@ -687,3 +687,10 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 (9) दिक़्क़त: 8 web page की अनुमति नहीं मिली, इसलिए 5 लेख robot के लाए text से पढ़े, 3 Quantpedia लेख और TradingQnA वाला बाकी. Quant India feed robot को 403 दे रहा है. बाकी robot चालू.
 काम का नया: कुछ नहीं; ख़रीद-बिक्री का कोई नियम नहीं बदला.
 - 2026-12-22 20:41 research: r378 WEEKLY_IC portfolio UNCLEAR+ (80/20 Sharpe 1.17->1.76 DEV, 0.84->1.49 HOLD; VRP filter FAIL); r379 raat/0DTE FAIL (nuksaan expiry din me; ATM±10 data jaal pakda). Checklist #40. Ideas i415-i419. Paper niyam nahi badla. Kaam ka nahi: koi PASS nahi.
+
+### 22 Dec 21:11 source run (ख़र्च के बाद; 2024-07 के बाद का data नहीं खोला)
+(1) r380: TradingQnA लेख का दावा "index पर intraday Supertrend (14,5)/(20,5) लगभग फ़ायदे में" — 1-min पर साफ़ घाटा (PF 0.90-0.94); 5-min Nifty PF 1.10 (t 2.0), एक candle देरी से ख़त्म, buy-hold से कम → बेकार.
+(2) r381: "Nifty PE 19 पर ख़रीदो, 21-24 पर बेचो": गिरावट −14% (buy-hold −38%), कमाई बराबर; पर 11 साल में सिर्फ़ 2-4 सौदे (ज़्यादातर 2020 crash) → अभी analysis में.
+(3) क़रीब 250 नए AI-नियम और 70 ख़बर-शीर्षक देखे, 10 claim दर्ज; पुराने stock-target tip छोड़े. नए source 0.
+(4) Robot: collector 85 source, सिर्फ़ Quant India कभी-कभी 403; YouTube RSS फिर ठीक; AI पढ़ाई चालू.
+काम का नया: कुछ नहीं; ख़रीद-बिक्री का कोई नियम नहीं बदला.
