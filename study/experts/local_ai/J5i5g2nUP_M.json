@@ -1,0 +1,39 @@
+{
+ "video_id": "J5i5g2nUP_M",
+ "url": "https://www.youtube.com/watch?v=J5i5g2nUP_M",
+ "title": "Operator Candles Strategy | Smart Money Trap Explained",
+ "channel": "Stock Menthol",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-22 15:37",
+ "result": {
+  "title": "Operator Candles Strategy | Smart Money Trap Explained",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Volume should be at least 1.5 times the average, and preferably 2.5 times the average on the lower time frame (1 or 3 minutes).",
+   "Higher time frame (15 minutes) should show a structure change, such as a bullish hammer candle with high volume."
+  ],
+  "rules": [
+   {
+    "rule": "When the previous day's high of Bank Nifty was 52,500, an operator candle is valid if the volume is at least 1.5 times the average, and preferably 2.5 times the average on the lower time frame (1 or 3 minutes).",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "15 minutes",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "target": "number nahi diya",
+    "conditions": "Volume should be at least 1.5 times the average, and preferably 2.5 times the average on the lower time frame (1 or 3 minutes).",
+    "testable": "yes",
+    "data_needed": "15-minute OHLC, 1 or 3-minute OHLC",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "operator candles",
+    "verified": ""
+   }
+  ]
+ }
+}
