@@ -1,0 +1,55 @@
+{
+ "video_id": "aEp_Kll3oLw",
+ "url": "https://www.youtube.com/watch?v=aEp_Kll3oLw",
+ "title": "Sensibull App से देखो Market Up जाएगा  या  Down ? Sensibull Open Interest Analysis Option Trading",
+ "channel": "Techno Jeet ( Trader )",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-22 08:38",
+ "result": {
+  "title": "Sensibull App से देखो Market Up जाएगा या Down ? Sensibull Open Interest Analysis Option Trading",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "वीडियो में निर्दिष्ट नियम नहीं दिए गए हैं, बल्कि ट्रेडिंग एनालिसिस और बाजार रीडिंग के बारे में बातचीत है।"
+  ],
+  "rules": [
+   {
+    "rule": "दोनों तरफ ओपन इंटरेस्ट देखें, जिसमें ज्यादा ओपन इंटरेस्ट बढ़ रहा है वह दिशा में बाजार जाएगा। इंटरेस्ट इन ओपन इंटरेस्ट चेंज देखें।",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "daily",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "Open Interest change",
+    "testable": "partly",
+    "data_needed": "daily Open Interest data",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "analytical",
+    "group": "macro",
+    "verified": ""
+   },
+   {
+    "rule": "आईवी देखें, जिसमें ज्यादा आईवी बढ़ रहा है वह दिशा में बाजार जाएगा। इंटरेस्ट इन आईवी चेंज देखें।",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "daily",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "Volume change",
+    "testable": "partly",
+    "data_needed": "daily Volume data",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "analytical",
+    "group": "macro",
+    "verified": ""
+   }
+  ]
+ }
+}
