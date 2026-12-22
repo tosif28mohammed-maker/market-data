@@ -1,0 +1,59 @@
+{
+ "video_id": "LYHdJIAix6E",
+ "url": "https://www.youtube.com/watch?v=LYHdJIAix6E",
+ "title": "Option Trader की OI और Change in OI की समस्या का Total समाधान ! #optiontrading l NIFM Institute",
+ "channel": "NIFM Institute",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-22 10:09",
+ "result": {
+  "title": "Option Trader की OI और Change in OI की समस्या का Total समाधान ! #optiontrading l NIFM Institute",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "ऑप्शन चेन में ओआई और चेंज इन ओआई का अध्ययन जोड़ने वाले नियम बहुत महत्वपूर्ण हैं।"
+  ],
+  "rules": [
+   {
+    "rule": "जब ऑप्शन सेलर ने 4 लाख कॉन्ट्रैक्ट सेल किए और बायर ने बाय नहीं किए तो रेजिस्टेंस लेवल चेंज इन ओआई पर बन जाएगा।",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "intraday",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "notes": "सेलर ने ऑप्शन राइटिंग बनाई है और बायर ने बाय नहीं किया है। रेजिस्टेंस लेवल चेंज इन ओआई पर बन जाएगा।"
+   },
+   {
+    "rule": "चेंज इन ओआई और ओआई में डिफरेंस ज्यादा होता है तो इसका अर्थ है कि टोटल इन्ट्राडे पोजीशन बताता है।",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "intraday",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "notes": "चेंज इन ओआई और ओआई में डिफरेंस ज्यादा होता है तो इसका अर्थ है कि टोटल इन्ट्राडे पोजीशन बताता है।"
+   },
+   {
+    "rule": "पुट राइटिंग सबसे ज्यादा हुई है तो यह एक ओवरसोल्ड ज़ोन है और यह बॉटम बनाती है।",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "intraday",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "notes": "पुट राइटिंग सबसे ज्यादा हुई है तो यह एक ओवरसोल्ड ज़ोन है और यह बॉटम बनाती है।"
+   },
+   {
+    "rule": "पीसीआर ओवरबॉट है तो यह एक ओवरबॉट ज़ोन है और यह टॉप बनाती है।",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "intraday",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "notes": "पीसीआर ओवरबॉट है तो यह एक ओवरबॉट ज़ोन है और यह टॉप बनाती है।"
+   }
+  ]
+ }
+}
