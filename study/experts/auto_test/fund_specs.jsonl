@@ -1063,3 +1063,8 @@
 {"rule_id": "AI-A186B7", "spec": {"entry": "(roe > 20) & (de < 0.5)", "side": "long", "hold_months": 12}, "partial": "Low earnings variability is not available; the spec tests only the ROE and Debt‑to‑Equity components.", "model": "openai/gpt-oss-120b"}
 {"rule_id": "AI-567A6C", "spec": {"entry": "(mcap > 1000) & (de < 1) & (np_g > 0)", "side": "long", "hold_months": 12}, "partial": "Price range, 20‑day average volume, and close‑cross‑above‑20‑day‑high conditions cannot be evaluated with the given data.", "model": "openai/gpt-oss-120b"}
 {"rule_id": "AI-9DDE48", "spec": {"entry": "(roce >= 15)", "side": "long", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-92C264", "spec": null, "partial": "cannot test multi-year supply contract extensions; no relevant variables", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-7F37E7", "spec": null, "partial": "cannot test BESS order acquisition; no relevant variables", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-CD4942", "spec": {"entry": "(roce > 30) & (opm_chg > 0)", "side": "long", "hold_months": 12}, "partial": "large‑cap condition not testable with available variables", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-2455ED", "spec": null, "partial": "cannot test brokerage coverage, order‑book size or sector expansion; no relevant variables", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-7D469C", "spec": {"entry": "(mcap >= 500) & (mcap <= 15000) & (rev_g >= 20) & (np_g >= 30) & (roce >= 21) & (de < 0.33)", "side": "long", "hold_months": 12}, "partial": "promoter ownership and FII/DII ratios not available", "model": "openai/gpt-oss-120b"}
