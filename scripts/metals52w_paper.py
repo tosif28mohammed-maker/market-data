@@ -68,4 +68,6 @@ if st['open']:
     lines+=['| share | kharid din | kharid | aaj | % |','|---|---|---|---|---|']+[f"| {s} | {p['buy_date']} | {p['buy']:.1f} | {lc.get(s,np.nan):.1f} | {(lc.get(s,np.nan)/p['buy']-1)*100:+.1f} |" for s,p in st['open'].items()]
 if tr:
     t=pd.DataFrame(tr);lines+=['',f"Band sauda ausat {t.ret_pct.mean():+.2f}% vs Metals EW {t.metals_ew_pct.mean():+.2f}% | jod Rs {t.pnl_rs.sum():,.0f}"]
+near=(C.iloc[-1]/hi.iloc[-1]).dropna().sort_values(ascending=False)
+lines+=['',"Nazar (250-din oonchai se kitna door, 3% ke andar): "+(', '.join(f"{s} {(1-v)*100:.1f}%" for s,v in near[(near>=0.97)&(near<=1.0)].items()) or 'koi nahi')]
 open(P+'report.md','w').write('\n'.join(lines)+'\n');print('\n'.join(lines))
