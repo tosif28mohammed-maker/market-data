@@ -3,10 +3,10 @@ Niyam (r376 jaisa): Metals & Mining share (list1000 industry, khaali ho to data/
  Signal din ke close par: close > pichhle 250 din ka sabse ooncha close, pichhle 20 din me pehli baar, circuit din nahi (close>=high*0.999 aur +4.5%).
  Kharid agle kaarobaari din ke OPEN par, Rs 1 lakh; din me max 2 nayi (zyada turnover pehle), ek saath max 10.
  Bech: 60 kaarobaari din baad close par. Kharch 0.5% round trip. Tulna: Metals EW usi samay.
-Sabut r376: L250 H60 sector-EW se DEV +3.5% (t2.3), HOLD +4.7% (t1.25), 18/18 roop +. Live signal 23 Dec 2026 ke close se.
+Sabut r376: L250 H60 sector-EW se DEV +3.5% (t2.3), HOLD +4.7% (t1.25), 18/18 roop +. Live signal 22 Dec 2026 ke close se (Tosif: kuch kal par mat chhodo).
 Out: paper/metals52w_{state.json,trades.csv,report.md}."""
 import os,sys,json,time,numpy as np,pandas as pd
-R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));P=os.environ.get('OUTP',R+'/paper/metals52w_');LIVE=os.environ.get('LIVE','2026-12-23')
+R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));P=os.environ.get('OUTP',R+'/paper/metals52w_');LIVE=os.environ.get('LIVE','2026-12-22')
 U=os.environ.get('U500','/home/claude/universe500')
 L=pd.read_csv(f'{U}/u1000/list1000.csv')
 ds=pd.read_csv(R+'/data/fund/dead_sector_ai.csv')[['symbol','sector']].dropna().drop_duplicates('symbol',keep='last').set_index('symbol').sector
