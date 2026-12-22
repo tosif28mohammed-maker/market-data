@@ -150,6 +150,10 @@ def main():
         try:
             d = json.load(open(jf, encoding='utf-8')); vid = d['video_id']; js = d.get('result') or {}
             if vid in trd or not isinstance(js, dict): continue
+            if isinstance(js.get('rules'), dict):    # 22 Dec: chhota model kabhi rules ko {naam: [vaakya]} deta hai -> list me badlo
+                js['rules'] = [{'rule': f"{k}: {x}" if isinstance(x, str) else str(x)} for k, v in js['rules'].items()
+                               for x in (v if isinstance(v, list) else [v])]
+            elif js.get('rules') is not None and not isinstance(js.get('rules'), list): js['rules'] = []
             if isinstance(js.get('rules'), list):     # chhote model ka kachra hatao: sirf type-shabd, 'Pass:/Fail:' copy, bahut chhota
                 js['rules'] = [r for r in js['rules'] if isinstance(r, dict) and len((r.get('rule') or '').split()) >= 6
                                and (r.get('rule') or '').strip().lower() not in ('swing', 'intraday', 'options', 'positional', 'investing', 'macro', 'other')
