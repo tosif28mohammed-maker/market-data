@@ -1,0 +1,38 @@
+{
+ "video_id": "_698PRIK_aQ",
+ "url": "https://www.youtube.com/watch?v=_698PRIK_aQ",
+ "title": "Master Future Trading with Hedging Strategies | Future Trading",
+ "channel": "Indian Institute of Stock Market",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-22 12:35",
+ "result": {
+  "title": "Master Future Trading with Hedging Strategies | Future Trading",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions specific directions to trade, but no clear rules are provided.",
+   "No clear testable rules are mentioned in the video."
+  ],
+  "rules": [
+   {
+    "rule": "Nifty is trading at 23400, and the market is expected to reach 24100 (700 points up). Buy futures and options if the market is trending up, and hedge using options if the market is trending down.",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "daily",
+    "entry": "23400",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "Nifty 700 points up, Nifty 23400",
+    "testable": "partly",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "hedging",
+    "verified": ""
+   }
+  ]
+ }
+}
