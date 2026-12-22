@@ -20,6 +20,8 @@ for r in rows:
     t = r['title'].strip()
     if t.lower() in seen: continue
     seen.add(t.lower()); items.append(r)
+if not items:   # 22 Dec 2026: khaali din (fetch fail) par purani sorted.md mat mitao
+    print('aaj koi headline nahi', src); sys.exit(0)
 
 PROMPT = """Neeche Indian share market ke liye khabron ki headlines hain (number: headline). Har ek ke liye JSON do.
 Sirf headline ke shabdon se tay karo, apni taraf se fact mat jodo.

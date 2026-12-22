@@ -5,6 +5,7 @@ on:
   workflow_dispatch: {}
 permissions:
   contents: write
+  models: read
 jobs:
   news:
     runs-on: ubuntu-latest
@@ -14,6 +15,12 @@ jobs:
         with: { python-version: '3.11' }
       - run: python scripts/fetch_news.py
       - run: pip install -q pandas numpy && python scripts/themes.py || echo 'themes failed'
+      # 22 Dec 2026: khabar chhantna isi run me (pehle ai_manager ka 01:00 run GitHub ki der se fetch se PEHLE chal jaata tha -> purani/khaali file chhantta; 19-22 Dec sorted gayab/khaali)
+      - env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/groq_news.py || (sleep 60; python scripts/groq_news.py) || echo "news sort failed twice"
       - run: |
           git config user.name "market-data-bot"
           git config user.email "actions@users.noreply.github.com"
