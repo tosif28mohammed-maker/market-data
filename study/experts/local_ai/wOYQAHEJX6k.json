@@ -1,0 +1,56 @@
+{
+ "video_id": "wOYQAHEJX6k",
+ "url": "https://www.youtube.com/watch?v=wOYQAHEJX6k",
+ "title": "Trading में इस फॉर्मला से 6 महीने में profitable? कैसे? | @TanishaGarg101 | Josh Talks Hindi",
+ "channel": "जोश Talks",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-22 06:24",
+ "result": {
+  "title": "Trading में इस फॉर्मला से 6 महीने में profitable? कैसे? | @TanishaGarg101 | Josh Talks Hindi",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "ट्रेडर राहुल भाई को स्टॉक मार्केट में बहुत कम समय तक जुड़ा है।",
+   "ट्रेडर राहुल भाई को ट्रेडिंग की नॉलेज नहीं थी और उन्हें टेक्निकल बातें समझने में कठिनाई थी।"
+  ],
+  "rules": [
+   {
+    "rule": "S2 R2 पे बाय करना है। R2 पे ट्रेड मार्केट आया। R2 पे, S2 पे, R4 पे, S4 पे नहीं आया। लेकिन R4 पे आया। R2 है। R2 पे क्या करते? यहां R2 है। R2 आया तो यहां सेल करना है।",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "15 mins",
+    "entry": "R2",
+    "exit": "S2",
+    "stop": "number nahi diya",
+    "conditions": "S2, S4, R2, R4",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "S2 R2",
+    "verified": ""
+   },
+   {
+    "rule": "R2 पे बाय करें तो S2 हमारा टारगेट हो जाता। R2 पे सेल करें तो S2 हमारा टारगेट हो जाता।",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "15 mins",
+    "entry": "R2",
+    "exit": "S2",
+    "stop": "number nahi diya",
+    "conditions": "S2, S4, R2, R4",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "S2 R2",
+    "verified": ""
+   }
+  ]
+ }
+}
