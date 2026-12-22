@@ -364,11 +364,12 @@ if os.path.exists(USF) and 'BANKNIFTY' in DAY:
 # stop = premium 50% down (intraday extreme se jaancha), warna 15:15 close. Expiry kam se kam ~4 din door.
 # SAHI walk-forward (study/jackpot_walkforward.py, theta poora gina): 2010-26 avg -3.5%/sauda (FAIL), sirf pichhle 3 saal +5.8%.
 # Pehle wala '+1%/+11%' model ki galti thi (intraday theta kam gina). Ye paper sirf SEEKHNE ke liye; asli paisa nahi.
-OPT_LIVE='2026-11-28'
+OPT_LIVE='2026-11-28'; OPT_STOP='2026-12-22'   # 22 Dec 2026 Tosif 'Haan, badlo': r359 asli bhaav par FAIL -> nayi entry band, purana journal waisa hi
 if os.path.exists(USF) and 'NIFTY' in DAY and 'INDIAVIX' in DAY:
     d=DAY['NIFTY']; vx=DAY['INDIAVIX'].close; key='usfadeopt_last'; start=state.get(key) or '2025-12-31'
     for day in [x for x in d.index if str(x.date())>start]:
         if dates and day>dates[-1]: break
+        if str(day.date())>OPT_STOP: state[key]=str(day.date()); continue
         prev_us=mv[mv.index<day]; pv=vx[vx.index<day]
         if not len(prev_us) or not len(pv) or (day-prev_us.index[-1]).days>4: state[key]=str(day.date()); continue
         m=float(prev_us.iloc[-1]); side=-1 if m>=hi_t else (1 if m<=lo_t else 0)
@@ -393,7 +394,7 @@ if os.path.exists(USF) and 'NIFTY' in DAY and 'INDIAVIX' in DAY:
 J=pd.DataFrame(journal); J.to_csv(JF,index=False)
 json.dump(state,open(SF,'w'),ensure_ascii=False,indent=1,default=str)
 NAME={'EQ_DIP':'Equity swing (dip)','EQ_FOCUS':'Focus शेयर (Top-1000 नियम)','FUT_DIP':'Nifty future (dip)','FUT_EXP':'Nifty future (expiry के बाद)','INTRA_ORB':'Intraday Nifty ORB',
-      'OPT_SELL':'Option sell (naked strangle)','HEDGE_IC':'Hedge: Iron condor','WEEKLY_IC':'Weekly iron condor (expiry se pehle din, f75)','WEEKLY_IC_NS':'Weekly iron condor bina stop (wings tak risk)','OPT_BUY_EXP':'Option buy (expiry के बाद CE)','OPT_BUY_DIP':'Option buy (dip CE)','INTRA_GAPFADE':'Intraday gap-up 2%+ short (9:20)','IDX_USFADE':'Index: America के बड़े दिन के बाद उल्टा','IDX_USFADE_SHORT':'BankNifty: America चढ़ा तो सिर्फ़ short (r344)','IDX_USFADE_OPT':'US-fade दिशा में Nifty ATM option ख़रीद (₹50k, stop 50%)'}
+      'OPT_SELL':'Option sell (naked strangle)','HEDGE_IC':'Hedge: Iron condor','WEEKLY_IC':'Weekly iron condor (expiry se pehle din, f75)','WEEKLY_IC_NS':'Weekly iron condor bina stop (wings tak risk)','OPT_BUY_EXP':'Option buy (expiry के बाद CE)','OPT_BUY_DIP':'Option buy (dip CE)','INTRA_GAPFADE':'Intraday gap-up 2%+ short (9:20)','IDX_USFADE':'Index: America के बड़े दिन के बाद उल्टा','IDX_USFADE_SHORT':'BankNifty: America चढ़ा तो सिर्फ़ short (r344)','IDX_USFADE_OPT':'US-fade दिशा में Nifty ATM option ख़रीद (₹50k, stop 50%) — 22 Dec 2026 से बंद (r359 FAIL)'}
 def summary(J):
     rows=[]
     for st in NAME:

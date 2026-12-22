@@ -36,3 +36,8 @@ Robot: scripts/playbook_paper.py (paper, roz), scripts/decision.py ('aaj kya hai
 ## 6. Anushasan
 - Niyam paper me 2-3 mahine; jeet% aur ausat jeet/haar scoreboard me. Asli paisa sirf Tosif ki haan par, chhoti rakam se.
 - Koi niyam bina d06 guardrail badla nahi. Har mahine: kya chala, kya nahi (scoreboard + andaza_log calibration).
+
+## 22 Dec 2026 badlav (Tosif: "Haan, badlo")
+- **Naya paper line: Metals 52w** (r376) — Metals & Mining share 250 din ki nayi oonchai par agle din open kharid, 60 din rakho, Rs 1 lakh, max 10. scripts/metals52w_paper.py, report paper/metals52w_report.md. Live signal 23 Dec se.
+- **Band: IDX_USFADE_OPT** (US-fade option kharid) — asli option bhaav par −3.3%/−3.9% prati sauda (r359). Purana journal rakha, nayi entry nahi.
+- WEEKLY_IC paper jaari: asli bhaav par apna niyam PASS (r374).
