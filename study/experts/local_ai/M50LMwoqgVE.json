@@ -1,0 +1,38 @@
+{
+ "video_id": "M50LMwoqgVE",
+ "url": "https://www.youtube.com/watch?v=M50LMwoqgVE",
+ "title": "9:20 AM Intraday Stock Selection | VWAP + Inside Bar Setup | No Screener Needed!",
+ "channel": "Dhan ⚡",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-22 06:56",
+ "result": {
+  "title": "9:20 AM Intraday Stock Selection | VWAP + Inside Bar Setup | No Screener Needed!",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions using VWAP and Inside Bar setup without a screener, but does not provide specific numbers or filters.",
+   "The video suggests looking for stocks that have gaps up or down, but does not specify exact conditions."
+  ],
+  "rules": [
+   {
+    "rule": "When the price touches or forms an Inside Bar near the VWAP, consider going long. The breakout should be confirmed by the price touching the VWAP or forming an Inside Bar around it.",
+    "type": "positional",
+    "market": "any share/index",
+    "timeframe": "intraday",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "VWAP below",
+    "conditions": "VWAP, Inside Bar",
+    "testable": "partly",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "VWAP + Inside Bar Setup",
+    "verified": ""
+   }
+  ]
+ }
+}
