@@ -1,0 +1,38 @@
+{
+ "video_id": "iHZ2o7sNOcw",
+ "url": "https://www.youtube.com/watch?v=iHZ2o7sNOcw",
+ "title": "STOCK INSIGHTS : RIL में गिरावट पर ब्रेक, Biocon में कितना बाकी दम?",
+ "channel": "Zee Business",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-22 07:16",
+ "result": {
+  "title": "STOCK INSIGHTS : RIL में गिरावट पर ब्रेक, Biocon में कितना बाकी दम?",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "430 पर 13वें दिन बंद हुआ है।",
+   "4 महीने का हाई 432 छुआ है।"
+  ],
+  "rules": [
+   {
+    "rule": "Biocon में 430 पर 13वें दिन बंद हुआ। खरीदारी के संकेत हैं। इंट्राडे में 4 महीने का हाई 432 छुआ है।",
+    "type": "positional",
+    "market": "Biocon",
+    "timeframe": "daily",
+    "entry": "430",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "4 महीने का हाई 432 छुआ है।",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "numerical",
+    "group": "positional",
+    "verified": ""
+   }
+  ]
+ }
+}
