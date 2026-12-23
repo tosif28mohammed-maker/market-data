@@ -737,4 +737,4 @@ Updated: 2026-12-16 raat (r278+)
 - [ ] Naye idea ab notebook research/r01b-idea-bank-extra me (r01 bahut bada); kabhi r01 me milana
 - [x] r400 i422 HEDGE_IC: wing+200 PASS-umeedwar (DEV +16 t3.9, HOLD +15 t1.5, X=10 rudhivadi); wing+300 kamzor. DATA GALTI: HF WEEK me mahina-expiry wale hafte credit 150-290 (galat) -> r374/r378/r384 ko isi filter se dobara dekhna.
 - [ ] d06 prastaav (1 badlav/din): paper HEDGE_IC wing +300 -> +200, aur entry credit >2.5x median ho to skip — engine.py me (agla research run, Tosif ki 'paper me jo sahi lage' haan)
-- [ ] r374/r378/r384 ko credit>2.5x median filter ke saath dobara (WEEKLY_IC ka PASS bacha?)
+- [x] r374/r384 mahina-hafta filter: WEEKLY_IC DEV +9.1 t2.4 (PASS bacha), naked FAIL bacha. [ ] r378/r379 (portfolio/raat) isi filter se — kam zaroori
