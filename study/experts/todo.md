@@ -742,3 +742,8 @@ Updated: 2026-12-16 raat (r278+)
 - [x] r406 buyback record ke baad: halki girawat (20d −1.7, t −2.4) analysis. SABAK: ev_lib excess me 0.5 kharch — AVOID jaanch hamesha cost=0 (d07 me likhna; r385/r394 disha same)
 - [x] ev_lib docstring me cost/AVOID chetavni joda
 - [~] i427 AVOID cost audit: r385 apna fut() (ev_lib nahi) — dekha; r394 BAAKI ev_lib cost 0.5 ke saath tha (120d −4.14 → bina kharch ~−3.6, t thoda kam) — verdict analysis hi; r336/r312 baaki
+
+## 23-24 Dec raat DEEP — doosra session (r490-r494; r401-r407 pehle session ke)
+- [x] r490 P25 insider cluster bikri FAIL; r491 AI-F0D533/3A015D FAIL; r492 AI-F503FE FAIL; r493 (E01C89, 54CD96, CC73A3, B34185, 458E34) FAIL; r494 (448067, 2B24DD, 88BAC2, B40EE6, 29AFFD) FAIL
+- [ ] m5_all 6+ mahine (Feb 2027) hone par r491-r494 ke 12 niyam ek robot batch me dobara (sirf FIBL/FIBS chhote +, baaki saaf ghaata)
+- [ ] Do Claude session ek saath chal gaye (23 Dec 23:41 trigger) — schedule me dohra firing jaanchna (r-number takraav se bachne ko maine r490+ liya)
