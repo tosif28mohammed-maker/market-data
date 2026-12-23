@@ -694,3 +694,4 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 (3) क़रीब 250 नए AI-नियम और 70 ख़बर-शीर्षक देखे, 10 claim दर्ज; पुराने stock-target tip छोड़े. नए source 0.
 (4) Robot: collector 85 source, सिर्फ़ Quant India कभी-कभी 403; YouTube RSS फिर ठीक; AI पढ़ाई चालू.
 काम का नया: कुछ नहीं; ख़रीद-बिक्री का कोई नियम नहीं बदला.
+- 2026-12-23 20:41 research: CHAMPION-3 kitaab ki atki tareekh theek (23 Dec line aayi); r383 OPT_BUY_EXP FAIL -> paper band, FUT_EXP sirf mahina-expiry (UNCLEAR); r384 naked strangle poora hafta FAIL. Paper niyam 1 badla (expiry-kharid). Checklist #41. Koi PASS nahi.

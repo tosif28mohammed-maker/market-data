@@ -4,12 +4,13 @@ Strategies (Hindi names in the report):
              SL 1.5 ATR, target = EMA20 of signal day, max 20 days. Rs 1,00,000 per trade, max 3 new/day, 6 open.
   FUT_DIP    Nifty futures (index as proxy) same dip rule, 1 lot (65).
   FUT_EXP    Nifty futures: buy at weekly expiry-day close (Tuesday), sell next day close (day-after-expiry effect).
+             From 24 Dec 2026 (r383, d06): ONLY on the monthly expiry (last weekly expiry of the month).
   INTRA_ORB  Nifty intraday: 9:15-9:30 range; first 5-min close above/below -> long/short, SL other side, target 2x range, exit 15:15.
   OPT_SELL   naked short strangle at +-1 sigma (from VIX) for next weekly expiry, entered Tuesday close if 11 <= VIX <= 22, stop 2x credit
              (from 3 Nov 2026, user OK: stop checked at the 9:15 open and on every Nifty 5-min bar, not only at the close; also for HEDGE_IC).
   HEDGE_IC   same but iron condor (wings 300 points further): hedged option selling.
   WEEKLY_IC  (15 Nov 2026, f75) day before weekly expiry at close, VIX 14-22, +-1 sigma shorts, 2% wings, stop 2x credit.
-  OPT_BUY_EXP buy ATM call at Tuesday close, sell Wednesday close.
+  OPT_BUY_EXP buy ATM call at Tuesday close, sell Wednesday close. New entries STOPPED after 23 Dec 2026 (r383 FAIL on real prices).
   OPT_BUY_DIP buy ATM call (expiry >= 7 days) when FUT_DIP fires; exit Nifty >= EMA20, -50% premium, or 5 days.
 EQ_FOCUS   23 Top-1000 focus stocks: each stock's own MA rule from 2021-Oct23 (buy when distance below its 10% level, fresh) -> next open,
              exit at the first close at/above that MA (or 60 days), stop 3 ATR; Rs 1 lakh, max 2 new/day, 6 open. Signals from 30 Oct 2026 close (entries from 2 Nov).
@@ -135,6 +136,7 @@ DAYV={s:_vol(s) for s in SYMS}
 SF=os.path.join(P,'state.json'); JF=os.path.join(P,'journal.csv')
 state=json.load(open(SF)) if os.path.exists(SF) else {'last':None,'open':[],'pending':[],'seq':0}
 journal=pd.read_csv(JF).to_dict('records') if os.path.exists(JF) else []
+EXP_STOP='2026-12-23'   # r383 (23 Dec 2026): iske baad OPT_BUY_EXP band, FUT_EXP sirf mahina-expiry
 def nid(): state['seq']+=1; return f"T{state['seq']:05d}"
 def close_pos(p,day,price,reason,pnl_rs):
     j=dict(p); j.update(exit_date=str(day.date()),exit_price=round(price,2),exit_reason=reason,pnl_rs=round(pnl_rs,0)); j.pop('legs',None)
@@ -231,10 +233,14 @@ for day in todo:
     # 4) new positions at today's close
     is_exp=day.dayofweek==1
     if is_exp:
-        state['open'].append(dict(id=nid(),strategy='FUT_EXP',symbol='NIFTY',side='Long',qty=LOT,entry_date=str(day.date()),entry_price=round(S,2),sl=None,target=None,days=0,note='expiry-day close'))
         nexp=next_tuesday(day); T=tyears(day,nexp)
+        # 23 Dec 2026 (d06, r383 asli bhaav): weekly expiry ke agle din kuch nahi (DEV n216 +0.02%, HOLD -0.02%) -> FUT_EXP sirf MAHINE ki
+        # expiry par (agli Tuesday agle mahine me); OPT_BUY_EXP nayi entry band (monthly CE proxy DEV -9.6pt/sauda t -1.4). Purana journal waisa hi.
+        month_exp = nexp.month!=day.month
+        if str(day.date())<=EXP_STOP or month_exp:
+            state['open'].append(dict(id=nid(),strategy='FUT_EXP',symbol='NIFTY',side='Long',qty=LOT,entry_date=str(day.date()),entry_price=round(S,2),sl=None,target=None,days=0,note='expiry-day close'+(' (mahina)' if month_exp else '')))
         atm=round(S/50)*50; prem=bs(S,atm,T,ivol(S,atm,vix),'C')
-        state['open'].append(dict(id=nid(),strategy='OPT_BUY_EXP',symbol=f'NIFTY {atm} CE',side='Buy',qty=LOT,entry_date=str(day.date()),entry_price=round(prem,2),entry_val=prem,
+        if str(day.date())<=EXP_STOP: state['open'].append(dict(id=nid(),strategy='OPT_BUY_EXP',symbol=f'NIFTY {atm} CE',side='Buy',qty=LOT,entry_date=str(day.date()),entry_price=round(prem,2),entry_val=prem,
             legs=[('C',atm,1,str(nexp.date()))],expiry=str(nexp.date()),days=0,sl=None,target=None,note=f'VIX {vix:.1f}'))
         if 11<=vix<=22:
             sig=S*vix/100*math.sqrt(7/365); ck=math.ceil((S+sig)/50)*50; pk=math.floor((S-sig)/50)*50

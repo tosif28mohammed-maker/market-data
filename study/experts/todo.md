@@ -709,3 +709,12 @@ Updated: 2026-12-16 raat (r278+)
 - [ ] AI-751C86 weekly RSI>80 आधा बेचो / <55 बाकी: exit-rule batch में indicator_lab robot को
 - [ ] r381 आगे: PE percentile (fixed नहीं) "सस्ता बाज़ार" flag champion में — HISSA 4 के साथ
 - [ ] Quant India 403 अब रुक-रुक कर (22 Dec 07:00 ठीक) — type off नहीं, देखते रहना
+
+## 23 Dec 20:41 research run (r383-r384)
+- [x] BUG theek: CHAMPION-3 kitaab 22 Dec ko ruki thi — 21 Dec raat ki run ko Yahoo se data sirf 17 Dec tak mila, kitaab ki tareekh PEECHHE (17 Dec) chali gayi, 22 Dec run 'pehle hi hua' kehkar nikal gayi. champion_paper.py: tareekh kabhi peeche nahi + adhoora aakhri din ek-ek share se dobara. Haath se chalaya: 23 Dec line aayi (kitaab ₹9,91,144 vs Nifty ₹9,92,345).
+- [ ] Yahi 'tareekh peeche' khatra baaki yfinance kitaabon me (mom, r318, playbook, combo_mid, metals52w, breadth) — har ek me same guard lagana
+- [x] r383 (i417): OPT_BUY_EXP FAIL (proxy -9.6pt DEV) -> paper nayi entry band 24 Dec se; FUT_EXP weekly FAIL, sirf mahina-expiry par jaari (UNCLEAR, old t2.95, 2019-24 t0.4) -> forward ginti
+- [x] r384: paper OPT_SELL naked strangle poora hafta FAIL (DEV +5.2 t0.8, HOLD -6.8); IC ±500 UNCLEAR
+- [ ] 24 Dec: paper OPT_SELL nayi entry band (d06 next_ideas, kal ka 1 badlaav); HEDGE_IC (wing +300) asli bhaav par alag jaanch (data ATM±10 seema)
+- [ ] forward: Brent 22 Dec +3.6% jhatka 23 Dec palta -> OMC tokri + INDIGO vs Nifty 5/10 din (30 Dec, 6 Jan) — r181/i225b
+- [ ] 23 Dec ke paper sauda journal me nahi the (daily robot der se) -> 24 Dec loss review me 23 Dec bhi

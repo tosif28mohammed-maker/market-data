@@ -35,3 +35,9 @@ Sources: https://www.businesstoday.in/markets/stocks/story/sensex-nifty-5-reason
 - Rupee 92.37/$ (REPORTED, HSL) — crude + kamzor rupee = OMC/paints/aviation ka input cost doguna dabaav; r362: Mar-2026 se OMC −27.6% vs Nifty −9.8% (varnan).
 - Nayi kadi (sirf vichaar, jaanch baaki): kamzor rupee ke daur me crude ka asar OMC par zyada? -> Brent(INR) vs Brent(USD) 60-din badlaav se OMC excess (i225b/i391 ke saath, rupee data data/global me hai to).
 Sources: https://static.hdfcsky.com/wp-content/uploads/2026/12/HSL-Prime-Daily-22nd-Dec26.pdf ; https://anandrathi.com/blog/why-is-nifty-rising-or-falling-today
+
+## 23 Dec 2026 — r181 वाला झटका और अगले ही दिन पलटना (code: data/global/CMD_BRENT.csv)
+- Brent 22 Dec $90.61 → $93.90 (+3.6%, 1-दिन ≥+3% = r181 घटना), 23 Dec दिन में $88.96 तक (−5.3%, आंकड़ा अधूरा दिन). Rupee 92.85/$ (6वाँ दिन कमज़ोर, REPORTED theindianwire).
+- r181 के हिसाब से: झटके के अगले दिन OMC/IndiGo का पीछा बेकार; पर 5 दिन में पलटने वाले 29% मामलों में OMC +1.6%/5d, IndiGo +4.1%/10d. यह इस बार का "पलटा हुआ" मामला है → forward गिनती (i225b): 23 Dec close से OMC tokri (BPCL/IOC/HPCL) और INDIGO बनाम Nifty 5 और 10 दिन (30 Dec / 6 Jan).
+- सावधान: पलटना पहले से नहीं दिखता (r181), इसलिए यह नियम नहीं, सिर्फ़ एक नमूना.
+Sources: https://hdfcsky.com/news/global-markets-today-december-23-2026-asia-rises-wall-street-falls-as-ai-worries-persist-oil-above-93-india-may-open-lower ; https://www.theindianwire.com/business/sensex-nifty-rise-crude-falls-rupee-december-23-2026-357156/
