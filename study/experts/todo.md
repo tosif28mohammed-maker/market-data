@@ -735,3 +735,6 @@ Updated: 2026-12-16 raat (r278+)
 - [x] r396 i330 Defence PSU budget dip-kharid FAIL. [ ] forward 1 Feb 2027: defence PSU tokri pre5/d0/x5/x20 vs top-500 EW (r396.py me 2027 jod kar)
 - [x] r397 i423 FPI primary size FAIL; [x] r398 PLAYBOOK SMALL switch FAIL (−5..−10%/saal) → r397b sirf jaankari. [ ] fpi_daily_nsdl Oct 2026 ke baad taaza (NSDL robot/kaggle)
 - [ ] Naye idea ab notebook research/r01b-idea-bank-extra me (r01 bahut bada); kabhi r01 me milana
+- [x] r400 i422 HEDGE_IC: wing+200 PASS-umeedwar (DEV +16 t3.9, HOLD +15 t1.5, X=10 rudhivadi); wing+300 kamzor. DATA GALTI: HF WEEK me mahina-expiry wale hafte credit 150-290 (galat) -> r374/r378/r384 ko isi filter se dobara dekhna.
+- [ ] d06 prastaav (1 badlav/din): paper HEDGE_IC wing +300 -> +200, aur entry credit >2.5x median ho to skip — engine.py me (agla research run, Tosif ki 'paper me jo sahi lage' haan)
+- [ ] r374/r378/r384 ko credit>2.5x median filter ke saath dobara (WEEKLY_IC ka PASS bacha?)
