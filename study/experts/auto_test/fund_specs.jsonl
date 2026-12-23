@@ -1068,3 +1068,203 @@
 {"rule_id": "AI-CD4942", "spec": {"entry": "(roce > 30) & (opm_chg > 0)", "side": "long", "hold_months": 12}, "partial": "large‑cap condition not testable with available variables", "model": "openai/gpt-oss-120b"}
 {"rule_id": "AI-2455ED", "spec": null, "partial": "cannot test brokerage coverage, order‑book size or sector expansion; no relevant variables", "model": "openai/gpt-oss-120b"}
 {"rule_id": "AI-7D469C", "spec": {"entry": "(mcap >= 500) & (mcap <= 15000) & (rev_g >= 20) & (np_g >= 30) & (roce >= 21) & (de < 0.33)", "side": "long", "hold_months": 12}, "partial": "promoter ownership and FII/DII ratios not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-121124", "spec": null, "partial": "Rule based on price dips and cycle recovery; cannot be tested with listed fundamentals.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-BC8A94", "spec": null, "partial": "Mentions supply‑chain dominance and palletization potential; not quantifiable with available fundamentals.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-A74698", "spec": {"entry": "(pe <= 15) & (de == 0) & (roce > 20)", "side": "long", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-388EB5", "spec": null, "partial": "Focuses on ex‑dividend timing; cannot be evaluated with yearly fundamentals.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-006AC9", "spec": null, "partial": "Requires IPO breakout and trend continuation; growth thresholds not specified, so core cannot be tested.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-AC1909", "spec": null, "partial": "Based on price resistance level and quarterly result sentiment; not testable with fundamentals.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-B9E9B2", "spec": null, "partial": "Mentions subscriber market share and balance‑sheet quality without quantitative thresholds.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-07E9A2", "spec": null, "partial": "Talks about attractive valuations and earnings revival without specific numeric criteria.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-D91FD8", "spec": null, "partial": "References market leadership; no measurable fundamental metric provided.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-93F15B", "spec": null, "partial": "Cites rural sector resilience and distribution expansion; not quantifiable with given data.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-379EF2", "spec": {"entry": "(roe>15)&(opm>15)&(opm_chg>=0)&(de<0.5)", "side": "long", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-D92ED8", "spec": {"entry": "(roe>15)&(rev_g>10)&(np_g>10)&(de<0.5)", "side": "long", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-CAECCE", "spec": {"entry": "(roe>12)&(rev_cagr>15)&(np_cagr>15)&(de<0.5)", "side": "long", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-1D52F5", "spec": {"entry": "(roe>20)&(opm>20)&(fcf>500)&(de<0.5)", "side": "long", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-6C2E9B", "spec": {"entry": "(roe>12)&(rev_g>10)&(opm_chg>2)&(de<0.5)", "side": "long", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-2686C2", "spec": {"entry": "(roe>12)&(np_g>10)&(cr>1.2)&(loss==0)&(de<1)", "side": "long", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-09B7B1", "spec": {"entry": "(pe>=19)&(pe<=24)", "side": "long", "hold_months": 12}, "partial": "Only PE range tested; buy at ~19 and sell at 21‑24 not fully captured.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-65D8FE", "spec": null, "partial": "Rule is qualitative (high net margin & growth) without numeric thresholds; cannot be fully expressed.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-A74D90", "spec": null, "partial": "ROA not available in the provided variable list; rule cannot be tested.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-1699D8", "spec": {"entry": "(roe>15)&(de<0.5)", "side": "long", "hold_months": 12}, "partial": "Only checks high ROE and low debt; does not verify if ROE is solely due to debt leverage.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-5029D6", "spec": null, "partial": "Inventory turnover ratio not in variable list; cannot be tested directly.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-0A47D9", "spec": null, "partial": "Receivables turnover not in variable list; cannot be tested directly.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-8AC8A1", "spec": {"entry": "(cr>1)", "side": "long", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-5AC16C", "spec": null, "partial": "Quick ratio not in variable list; cannot be tested directly.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-5B3AC6", "spec": {"entry": "(de<1)", "side": "long", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-ADE584", "spec": null, "partial": "Interest coverage ratio not in variable list; cannot be tested directly.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-CD0E9E", "spec": {"entry": "(pe<25)", "side": "long", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-CF001C", "spec": {"entry": "(pb<3)", "side": "long", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-FF70FD", "spec": {"entry": "(div_y>0)", "side": "long", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-C341BE", "spec": null, "partial": "Rule is event‑driven (dividend announcements) and cannot be tested with yearly fundamentals.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-9AD727", "spec": null, "partial": "Requires data on government PLI incentives and allocation status, which are not available in the provided fundamentals list.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-5EE557", "spec": {"entry": "(mcap > 15000)", "side": "long", "hold_months": 12}, "partial": "Alpha and Beta values are not in the variable list; only market‑cap can be tested.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-A765FA", "spec": {"entry": "(mcap >= 400) & (de <= 0.4) & (peg > 0) & (peg <= 2) & (roce >= 20) & (roe >= 20) & (pe <= 70) & (opm >= 10) & (np_g >= 20)", "side": "long", "hold_months": 12}, "partial": "Pledged %, promoter holding, and FII/DII ratios are missing from the variable set.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-8CB61E", "spec": {"entry": "(rev_g > 40) & (np_g > 30)", "side": "long", "hold_months": 12}, "partial": "Rule mentions quarterly sales/profit growth; using annual revenue and net‑profit growth as a proxy.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "FC-2E48F8", "spec": null, "partial": "Sector‑breadth signal depends on count of breakout stocks, which cannot be derived from the listed fundamentals.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "FC-7A784E", "spec": null, "partial": "Block‑sale absorption is a price‑action event; no relevant fundamental variables are provided.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "FC-8AD15D", "spec": null, "partial": "Peer‑lagging behavior is a relative‑price move, not testable with the given fundamentals.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "FC-79D8F6", "spec": null, "partial": "Upper‑circuit results and marquee investor buying are event‑driven, not captured in the variable list.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "FC-31C218", "spec": {"entry": "(opm_chg > 0)", "side": "long", "hold_months": 12}, "partial": "Exact EBITDA‑vs‑revenue growth is unavailable; using operating‑margin change as a proxy for margin expansion.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "FC-F2A198", "spec": null, "partial": "Range breakout with sector index decline is a technical condition; no matching fundamental data provided.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "FC-95B454", "spec": null, "partial": "GNPA and CRAR not available in data", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-5D9AF0", "spec": {"entry": "(rev_g > 15) & (np_g > 20) & (opm_chg > 0) & (rev_cagr > 12) & (np_cagr > 15) & (opm > 0) & (pe < 100)", "side": "long", "hold_months": 12}, "partial": "OP growth not available", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-6A87B8", "spec": null, "partial": "Peak sales, peak OPM and multi‑year price high not available", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-442B34", "spec": null, "partial": "Quarterly failure and post‑results drop not available", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-DEA641", "spec": {"entry": "(opm >= 12) & ((opm >= 18) | (opm_chg > 0))", "side": "long", "hold_months": 12}, "partial": "QoQ OPM change not available", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-6ECE5C", "spec": null, "partial": "Cumulative OCF not available", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-B6D9C6", "spec": null, "partial": "Breadth metrics not available", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-F02907", "spec": null, "partial": "Smallcap 250 PE and Nifty 50 PE not available", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-BF937B", "spec": null, "partial": "ERP not available", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-E23B70", "spec": null, "partial": "Raw‑material‑to‑sales ratio not available", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-D929EF", "spec": null, "partial": "ICR not available in fundamentals.", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-6E23A3", "spec": null, "partial": "Ranking of ideas not available.", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-9CA955", "spec": null, "partial": "Fund/ETF premium to NAV data not available.", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-6A0A6B", "spec": null, "partial": "Index weight data not available.", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-702A3C", "spec": null, "partial": "FDA classification event data not available.", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-43F2C2", "spec": null, "partial": "Accenture result data not available.", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-CF71A5", "spec": null, "partial": "Accenture revenue beat data not available.", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-9E80E6", "spec": null, "partial": "Block trade data not available.", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-66E3AF", "spec": null, "partial": "Index inclusion/exclusion data not available.", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-384C91", "spec": null, "partial": "QIP announcement data not available.", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-61D225", "spec": {"entry": "(roce > 30)", "side": "long", "hold_months": 12}, "partial": "turnover not available", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-072A2C", "spec": null, "partial": "none", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-846C78", "spec": null, "partial": "none", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-2275E6", "spec": {"entry": "(mom12 > 0) & (roe > 0)", "side": "long", "hold_months": 12}, "partial": "value filter P/FCF or EV/EBITDA not available", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-FD563C", "spec": null, "partial": "none", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-0CA5EA", "spec": null, "partial": "none", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-86EFE1", "spec": null, "partial": "none", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-31B1C2", "spec": null, "partial": "none", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-961482", "spec": null, "partial": "none", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-3D1273", "spec": null, "partial": "none", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-5AD8AA", "spec": null, "partial": "Requires annual power demand growth data which is not in the fundamentals list.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-600356", "spec": null, "partial": "Requires seasonality, occupancy, and ADR data which are not in the fundamentals list.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-DA0181", "spec": null, "partial": "Requires historical median P/E data which is not in the annual fundamentals list.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-637654", "spec": null, "partial": "Requires breakout, volume, industry group mapping, and 52w high proximity data which are not in the annual fundamentals list.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-F2405E", "spec": null, "partial": "Requires USFDA inspection status (VAI/EIR) news data which is not in the fundamentals list.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-6E907D", "spec": null, "partial": "Requires McClellan Oscillator data which is not in the fundamentals list.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-9521CE", "spec": null, "partial": "Requires McClellan Summation Index data which is not in the fundamentals list.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-50B04F", "spec": null, "partial": "Requires market-wide new highs/lows divergence data which is not in the fundamentals list.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-521324", "spec": {"entry": "(div_y > 3) & (loss == 0) & (pe > 0)", "side": "long", "hold_months": 12}, "partial": "Total dividend absolute amount in rupees, industry P/E, and distance to 52w high are not available; tested yield, PAT > 0, and valid PE.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-FCFE94", "spec": null, "partial": "Requires index inclusion/exclusion announcement events and passive fund flow dates which are not in the fundamentals list.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-1E02C4", "spec": null, "partial": "USFDA VAI event news data is not available in yearly fundamentals.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-960AF0", "spec": {"entry": "(mcap_rank <= 50) & (mom6.notnull()) & (mom12.notnull())", "side": "long", "hold_months": 12}, "partial": "Risk-adjusted volatility component omitted; tested using market cap rank and momentum.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-3B1543", "spec": {"entry": "(mcap_rank <= 500) & (mom12.notnull())", "side": "long", "hold_months": 12}, "partial": "Grid lookback/holding periods approximated via 12m momentum and top market cap half.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-69DC72", "spec": null, "partial": "Mutual fund block deal data and 52-week low distance are not in annual fundamentals.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-7966DC", "spec": {"entry": "(rev_g < 0) & (np_g < 0) & (opm_chg < 0) & (mom3 < 0)", "side": "avoid", "hold_months": 12}, "partial": "Daily DMA and exact day-low proximity replaced with negative revenue, profit, margin change, and 3-month momentum.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-A48811", "spec": null, "partial": "Index inclusion announcement data is not present in fundamental database.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-836A2A", "spec": null, "partial": "EBITDA/ton metric is not available in annual fundamental dataset.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-FE40B5", "spec": null, "partial": "IPO listing performance and issue price data are not available.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-A57FF1", "spec": {"entry": "(pb >= 1.5) & (pb <= 1.7) & (roe >= 14)", "side": "long", "hold_months": 12}, "partial": "Retail private bank sector restriction is not explicitly filterable via fundamentals alone.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-7A7A01", "spec": null, "partial": "Index-level P/E and 2-year Nifty return are macro variables, not individual stock fundamentals.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-B05B81", "spec": null, "partial": "Requires sector ranking, intraday or daily consolidation pattern detection, and SuperTrend indicator which are not in the fundamental variables.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-8964DD", "spec": {"entry": "(roce > 15)", "side": "long", "hold_months": 12}, "partial": "WACC/CoC is not explicitly provided, used standard ROCE threshold of 15% as proxy for high ROCE.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-BD6F71", "spec": null, "partial": "Moat and expectations priced into valuation require qualitative data and future projections not in fundamentals.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-433B3A", "spec": {"entry": "(mcap > 500) & (mom12 > 0)", "side": "long", "hold_months": 12}, "partial": "200 EMA, RS, and daily turnover are not available; used mcap > 500 and positive 12m momentum as proxy.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-B23CE5", "spec": null, "partial": "Requires industry group aggregation and relative strength counts per sector which cannot be computed from individual stock fundamentals alone.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-253A1C", "spec": {"entry": "(rev_cagr >= 15) & (np_cagr >= 12) & (roce > 15)", "side": "long", "hold_months": 12}, "partial": "Promoter holding and pledge data are not available in the dataset; tested only financial CAGR and ROCE criteria.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-316759", "spec": null, "partial": "Requires IPO listing date, weekly high/low swings, and weekly chart data not available in annual fundamentals.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-F19A84", "spec": {"entry": "(roe >= 15) & (pe < 50) & (peg <= 1.5) & (loss == 0)", "side": "long", "hold_months": 12}, "partial": "Industry average PE is not available; filtered by absolute PE < 50, ROE >= 15, and PEG <= 1.5.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-FA7F99", "spec": {"entry": "(np_g >= 30) & (roe >= 20) & (roce >= 20) & (de <= 0.5) & (loss == 0)", "side": "long", "hold_months": 12}, "partial": "Quarterly profit growth replaced by annual net profit growth (np_g >= 30).", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-FDFE63", "spec": null, "partial": "Requires tracking quarterly earnings declines across consecutive quarters, which are not present in annual fundamental data.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-0435B0", "spec": {"entry": "(div_y >= 5) & (div_y <= 6)", "side": "long", "hold_months": 24}, "partial": "Exit on +50-60% gain or 2 yrs poor results cannot be fully modeled as trailing stops/events; tested via dividend yield entry and 24-month hold.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-3835D5", "spec": null, "partial": "Index-level rule (Nifty valuation and forward EPS), cannot be tested on individual company fundamental specs.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-60396E", "spec": null, "partial": "Market-wide relative PE between large, mid, and small caps requires index classification data not present in company-only fundamentals.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-7BFE99", "spec": null, "partial": "Requires market-wide capitalization PE ratio spread history not available in individual fundamental metrics.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-A0736A", "spec": {"entry": "(peg > 0) & (peg < 1)", "side": "long", "hold_months": 12}, "partial": "Exit on PEG > 1 or growth fades not dynamically modeled; entry uses PEG < 1.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-6E4C9C", "spec": {"entry": "(peg >= 0.3) & (peg < 1)", "side": "long", "hold_months": 12}, "partial": "Uses 3-yr EPS CAGR embedded in PEG; explicitly filters out PEG < 0.3 to avoid 1-year spikes.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-2393CD", "spec": null, "partial": "5-session pre-result return requires intraday/daily price series and event calendar not present in annual company fundamentals.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-5FC329", "spec": {"entry": "(rev_g >= 30) & (rev_g <= 50)", "side": "long", "hold_months": 12}, "partial": "Growth specified as revenue/profit growth proxy; exit on growth < 30% mapped to annual holding period check.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-A75758", "spec": {"entry": "(div_y > 0)", "side": "long", "hold_months": 12}, "partial": "CPSE sector identification and exact expected dividend formula (max of 30% PAT or 4% net worth) approximated via dividend yield and rank.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-216662", "spec": {"entry": "(pe > 0) & (pe < 30)", "side": "long", "hold_months": 12}, "partial": "CAPE top 20% historical threshold approximated by standard PE cutoffs due to lack of expanding historical window time-series per stock.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-044EFA", "spec": null, "partial": "Missing data for 10-year rising dividends and 5-yr dividend growth rate.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-75F19C", "spec": null, "partial": "Requires fortnightly Vahan vehicle registration growth data which is not in yearly fundamentals.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-60FE69", "spec": null, "partial": "Requires bulk/block deal promoter selling data on daily frequency.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-C27E85", "spec": null, "partial": "Requires forward P/E and expected earnings growth estimates which are not in annual fundamentals.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-093C40", "spec": "(mcap >= 1000) & (mcap <= 50000) & (de <= 2.5) & (roce > 15)", "side": "long", "hold_months": 12, "partial": "Net block and CWIP growth not available in standard annual fundamentals; tested ROCE and size/debt filters.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-A460BD", "spec": "(roce >= 25) & (pe >= 15) & (pe <= 25)", "side": "long", "hold_months": 12, "partial": "200 DMA proximity data not available; tested ROCE and P/E criteria.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-AB9370", "spec": "(rev_g > 0) & (opm_chg < 0)", "side": "avoid", "hold_months": 12, "partial": "Post-results gap-down and price action not available; tested revenue growth with margin compression.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-452695", "spec": "(np_g > 0)", "side": "long", "hold_months": 12, "partial": "Top yield decile and exact cutoffs not specified; tested positive profit growth alongside dividend yield.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-E25851", "spec": null, "partial": "Altman Z-score requires balance sheet items not fully mapped in the provided variable list.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-4B81DB", "spec": "(mom3 > 0) & (mom6 > 0)", "side": "long", "hold_months": 12, "partial": "Sector relative strength and peer group outperformance not available; tested momentum.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-00937D", "spec": null, "partial": "Cap-migration into AMFI mid-cap list cannot be fully tested using only annual fundamentals without specific market cap rank history.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-8024AA", "spec": {"entry": "(peg > 0) & (peg < 2)", "side": "long", "hold_months": 12}, "partial": "Guided growth is replaced by PEG ratio calculation based on historical np_cagr.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-151CC6", "spec": null, "partial": "Listing-day IPO application and listing-day exit cannot be tested with annual company fundamentals data.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-F67B74", "spec": null, "partial": "IPO listing price tracking and post-listing intraday/daily break of issue price cannot be tested with annual fundamentals.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-6D96ED", "spec": null, "partial": "Results-day return, volume spikes, and short-term holding (20-60 days) require daily price and volume data, not annual fundamentals.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-D766FE", "spec": {"entry": "(div_y > 5)", "side": "long", "hold_months": 36}, "partial": "Top percentile of dividend yield is proxied by an absolute threshold (>5%).", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-44CDAE", "spec": {"entry": "(np_g > 20)", "side": "long", "hold_months": 12}, "partial": "Technical filters like DMA, RSI, volume breakout, and trailing stops are omitted; tested via quarterly/annual profit growth proxy.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-DA7978", "spec": {"entry": "(np_g > 20)", "side": "long", "hold_months": 12}, "partial": "Moving average crossovers and technical swing lows are omitted; tested via earnings growth filter.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-C63A65", "spec": {"entry": "(roce > 12) & (roe > 12)", "side": "long", "hold_months": 12}, "partial": "Multi-year consistency check is limited to latest annual numbers available.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-1813BE", "spec": {"entry": "(loss == 1) & (ocf_np > 0)", "side": "long", "hold_months": 12}, "partial": "Rising fixed assets/CWIP explicitly checking for capex is omitted due to lack of balance sheet line items, proxied by net loss and positive OCF.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-3D7E6B", "spec": null, "partial": "Demerger status, listing dates, and institutional selling data are not available.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-3BF158", "spec": null, "partial": "Bulk/block deal disclosures and specific post-deal price drops are not available.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-641005", "spec": null, "partial": "Market crash / war uncertainty periods and sector designation (healthcare/pharma) are not available.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-B3ADC0", "spec": {"entry": "(peg > 0) & (peg < 2.0) & (np_g >= 15) & (np_g <= 20)", "side": "long", "hold_months": 12}, "partial": "Capacity to test PEG ratio and EPS growth filter; exit condition based on future PEG increase or slowing growth omitted.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-87CEAA", "spec": {"entry": "(de < 0.1) & (opm >= 15) & (opm <= 20)", "side": "long", "hold_months": 12}, "partial": "Capex completion, capacity utilization, and working capital days are not available in fundamentals.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-4B2057", "spec": null, "partial": "Promoter stake increase disclosures are not available.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-EB385D", "spec": null, "partial": "Demerger listing date and forced selling data are not available.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-881BA2", "spec": {"entry": "(pe > 40)", "side": "avoid", "hold_months": 12}, "partial": "Tested PE > 40 as avoidance rule; quarterly earnings deceleration exit cannot be tested.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-647A91", "spec": {"entry": "(pe > 40)", "side": "avoid", "hold_months": 12}, "partial": "Promoter stake falling data is not available; tested high PE avoidance.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-986531", "spec": {"entry": "(mcap <= 200) & (rev_cagr >= 58) & (np_cagr >= 58)", "side": "long", "hold_months": 12}, "partial": "Microcap ~100 cr approximated as mcap <= 200; reinvestment filter approximated via growth.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-0C582B", "spec": {"entry": "(ocf_np > 0.8)", "side": "avoid", "hold_months": 12}, "partial": "Tested operating cash flow to net profit conversion as proxy for EBITDA conversion.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-2A07C6", "spec": null, "partial": "Requires multi-factor cross-sectional asset and valuation ranking across universe.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-045A0D", "spec": {"entry": "(mcap < 5000) & (loss == 1) & (pb > 3.0)", "side": "avoid", "hold_months": 12}, "partial": "Used market cap < 5000 crore for small-cap and high P/B > 3.0 for high valuation.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-A4EE34", "spec": null, "partial": "Requires quarterly earnings and multi-period relative strength data not in yearly fundamentals.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-33EB9D", "spec": null, "partial": "Requires sector-level data and index consolidation status.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-00BB4F", "spec": null, "partial": "Requires RRG quadrant data and weekly index metrics.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-661E09", "spec": null, "partial": "Requires intra-year drawdown tracking and quarterly results.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-D97F4E", "spec": {"entry": "(mcap < 10000) & (roce > 20) & (rev_g > 30) & (np_g > 20) & (mom12 > 30)", "side": "long", "hold_months": 12}, "partial": "Used net profit growth as proxy for EBITDA growth; quarterly consistency omitted.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-29E7B5", "spec": {"entry": "(rev_g > 50) & (np_g > 50)", "side": "long", "hold_months": 12}, "partial": "Tested annual YoY growth instead of 3-4 consecutive quarters.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-0C0DDA", "spec": {"entry": "(roce > 20) & (roe > 20) & (pe < 25)", "side": "long", "hold_months": 12}, "partial": "Used absolute high ROCE/ROE and reasonable P/E instead of quintile rank and reinvestment rate.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-987C10", "spec": {"entry": "(opm > 0) & (rev_g < 10)", "side": "long", "hold_months": 12}, "partial": "Asset growth approximated by revenue growth due to missing balance sheet asset growth variable; tercile ranks not possible on cross-section directly without full universe, so proxied with absolute filters.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-A9DCB1", "spec": {"entry": "(peg <= 0.5) & (np_cagr >= 20) & (np_cagr <= 25)", "side": "long", "hold_months": 12}, "partial": "PEG ratio used directly as proxy for PE/growth.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-B81192", "spec": null, "partial": "Requires daily delivery percentage and intraday price data not available in yearly fundamental dataset.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-A5DA16", "spec": {"entry": "(roe >= 25)", "side": "long", "hold_months": 12}, "partial": "Reinvestment runway and specific lower threshold for banks omitted due to lack of sector classification and future capex data.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-3D0371", "spec": {"entry": "(roe <= 8)", "side": "avoid", "hold_months": 12}, "partial": "Tested as avoiding single-digit ROE companies.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-C0C30A", "spec": {"entry": "(mom26 > 0)", "side": "long", "hold_months": 12}, "partial": "Listing age and base breakout omitted due to lack of IPO date and weekly price history; momentum used as proxy for breakout.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-CFD89F", "spec": null, "partial": "Industry P/E benchmark is not available in the fundamental dataset.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-0CA779", "spec": {"entry": "(pe <= 20) & (pe > 0)", "side": "long", "hold_months": 12}, "partial": "Original rule is to avoid P/E > 20, so long entry tests P/E <= 20.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-2C350F", "spec": null, "partial": "Requires IPO issue price and daily close data below issue price, which are not present in annual fundamentals.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-C43025", "spec": {"entry": "(np_g >= 25) & (ocf_np > 0) & (mcap < 20000)", "side": "long", "hold_months": 12}, "partial": "10-year average P/E comparison, falling P/E, and sector leadership omitted due to missing historical valuation bands and sector ranks; small/mid-cap proxied by market cap threshold.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-8779BB", "spec": {"entry": "(pe >= 100) & (pe <= 150) & (ocf_np <= 0)", "side": "avoid", "hold_months": 12}, "partial": "Tested P/E 100-150 and non-positive cash flow from latest annual numbers; multi-year CFO persistence (3-5 years) is omitted.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-FC3A4B", "spec": {"entry": "(mom12 >= 50) & (mcap_rank <= 50)", "side": "long", "hold_months": 12}, "partial": "Used 12-month momentum and market cap rank as proxies for 52-week high and relative strength; sector leadership requires external classification data.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-75EB9D", "spec": null, "partial": "Strategy requires specific index components (Nifty50 Value 20 and Nifty500 Momentum 50) and monthly rebalancing which cannot be expressed via annual company fundamentals.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-19B9B1", "spec": null, "partial": "Promoter open-market buying transactions are not available in yearly company fundamentals.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-B261C9", "spec": {"entry": "(pb < 2) & (roce > 15)", "side": "long", "hold_months": 12}, "partial": "Used low P/B and high ROCE as proxies for profitability; asset growth and composite scoring are omitted.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-B8711D", "spec": {"entry": "(mcap >= 300) & (mcap <= 10000) & (rev_cagr >= 10) & (np_cagr >= 10) & (de <= 1.5) & (ocf_np >= 0.7)", "side": "long", "hold_months": 12}, "partial": "CFO/EBITDA approximated using ocf_np since EBITDA is not explicitly listed.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-F93969", "spec": {"entry": "(roe >= 15)", "side": "long", "hold_months": 12}, "partial": "Multi-year rolling average ROE comparison requires unavailable historical panel data series, tested latest high ROE instead.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-D878FE", "spec": {"entry": "(mom3 > 10)", "side": "long", "hold_months": 1}, "partial": "Delivery volume and intraday 20 EMA stops are unavailable; 3-month momentum used as a proxy for consolidation breakout.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-78B931", "spec": {"entry": "(mom1 > 5)", "side": "long", "hold_months": 1}, "partial": "Specific sector mappings (textile, auto-component, chemical exporters) and trade-deal event announcements are not part of fundamentals.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-70903D", "spec": {"entry": "~((mcap < 1000) & (loss == 1) & (pb > 5))", "side": "long", "hold_months": 12}, "partial": "Excluded small, unprofitable growth companies with high P/B from the broad universe.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-8A34A1", "spec": null, "partial": "Requires macroeconomic regime classification (value vs growth) which is not in company fundamentals.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-B2ABA7", "spec": null, "partial": "Requires future event date (Dec 2026) and specific sector classifications (textile, marine, leather, chemical exporters) not fully mapped in variables.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-333DBA", "spec": null, "partial": "Requires block deal and institutional buying data which is not in annual fundamentals.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-F320FE", "spec": {"entry": "(loss == 1) | (mom3 < -20)", "side": "avoid", "hold_months": 12}, "partial": "Biotech sector tag not available; tested via oversold and loss-making analogues.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-E8FBD9", "spec": null, "partial": "Requires auto-index breakout and distinction between auto ancillaries and OEMs, which is not in fundamentals.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-8071EF", "spec": null, "partial": "Requires seasonal timing and exchange/broker industry classification not available in variables.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-FD004C", "spec": null, "partial": "Requires CAPE ratio and its momentum, which are not present in annual variables.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-0745FD", "spec": {"entry": "(div_y <= 25) & (mom12 >= -40)", "side": "long", "hold_months": 12}, "partial": "Special dividend filter cannot be directly verified; filtered by high yield and 12m price drop.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-27ABE1", "spec": null, "partial": "Requires ordinary dividend frequency and run-rate calculations not available in basic fundamentals.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-9DBC72", "spec": null, "partial": "Requires open-market buyback announcement data and premium to CMP, which are not in fundamentals.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-C12FCD", "spec": {"entry": "(pe > 0) & (pe <= 15) & (mom12 > 0)", "side": "long", "hold_months": 12}, "partial": "Cheapest quartile approximated by lowest positive PE quartile, and uptrend by positive 12-month momentum.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-C7CB76", "spec": {"entry": "(roe >= 90)", "side": "long", "hold_months": 12}, "partial": "Top decile approximated by roe >= 90 percentile threshold.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-D9B965", "spec": {"entry": "(npm >= 90)", "side": "long", "hold_months": 12}, "partial": "Quarterly normalized net profit margin not available; tested using annual net margin (npm) top decile.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-345C54", "spec": null, "partial": "Requires multi-quarter earnings variability data which is not available in annual fundamentals.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-872813", "spec": {"entry": "(roe > 15) & (de < 1.0)", "side": "long", "hold_months": 12}, "partial": "Composite z-score simplified to high ROE and low debt-to-equity.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-266FCD", "spec": null, "partial": "Requires event dates (result dates) and short-term daily run-up (~25 days) which are not in annual data.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-392F28", "spec": null, "partial": "Requires promoter shareholding change / block deal data which is not in yearly fundamentals.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-4ECFC9", "spec": null, "partial": "Requires calendar timing (holiday/pre-Budget) and sector classification (pharma) not fully present in standard annual fundamentals.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-4AC7DA", "spec": {"entry": "(roe > 15) & (pe > 0) & (pe < 20) & (pb < 3)", "side": "long", "hold_months": 12}, "partial": "Beta data not available; filtered by high ROE and low valuation (PE and PB).", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-0A56CA", "spec": {"entry": "~((pe >= 70) & (pe <= 80) & (np_cagr <= 10))", "side": "avoid", "hold_months": 12}, "partial": "Rule avoids stocks with PE 70-80 and slow earnings growth; configured as an avoid filter.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-8770F4", "spec": null, "partial": "10y price CAGR is not available in yearly fundamentals.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-DF43EC", "spec": {"entry": "(rev_g >= 25) & (de <= 0.5)", "side": "long", "hold_months": 12}, "partial": "Share count flat / net dilution data not available; tested revenue growth and debt level.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-DB8A2D", "spec": null, "partial": "IPO subscription and listing day data not available in yearly fundamentals.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-2E9E81", "spec": null, "partial": "Sector-specific budget timing and defence capex expectation not available in yearly fundamentals.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-07DADC", "spec": null, "partial": "IPO listing-day data not available in yearly fundamentals.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-F7A355", "spec": {"entry": "(mcap >= 500) & (mcap <= 15000) & (rev_g >= 20) & (np_g >= 30) & (roce >= 21) & (de < 0.33)", "side": "long", "hold_months": 12}, "partial": "Promoter holding and FII+DII holding data not available in yearly fundamentals.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-B6419E", "spec": null, "partial": "Bulk/block deal data not available in yearly fundamentals.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-432DFF", "spec": {"entry": "(roce > 30)", "side": "long", "hold_months": 12}, "partial": "Quarterly margin streak and FCF payout data not available; tested annual ROCE.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-21F979", "spec": {"entry": "(peg <= 0.5) & (peg > 0)", "side": "long", "hold_months": 12}, "partial": "", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-73B68C", "spec": {"entry": "(pe >= 40) | (loss == 1)", "side": "long", "hold_months": 12}, "partial": "Cyclical sector classification not available; tested PE and losses on all stocks.", "model": "gemini-3.5-flash-lite"}
