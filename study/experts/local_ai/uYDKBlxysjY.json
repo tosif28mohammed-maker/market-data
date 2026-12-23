@@ -1,0 +1,38 @@
+{
+ "video_id": "uYDKBlxysjY",
+ "url": "https://www.youtube.com/watch?v=uYDKBlxysjY",
+ "title": "VWAP Strategy for Intraday: Wait for the Retest, Not the Cross | 11 boring strategies part 2",
+ "channel": "SAHI",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-23 06:45",
+ "result": {
+  "title": "VWAP Strategy for Intraday: Wait for the Retest, Not the Cross | 11 boring strategies part 2",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions that VWAP is a volume-weighted average price indicator, used to identify bias in the market.",
+   "Video suggests waiting for price to retest VWAP after crossing it, indicating a potential trade."
+  ],
+  "rules": [
+   {
+    "rule": "Wait for the price to retest VWAP after crossing it, then enter a trade if the price re-crosses VWAP. If the price does not re-cross, wait for further confirmation before entering a trade.",
+    "type": "positional",
+    "market": "stock/index",
+    "timeframe": "intraday",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "price crosses VWAP and retests it",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "VWAP strategy",
+    "verified": ""
+   }
+  ]
+ }
+}
