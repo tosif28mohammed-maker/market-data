@@ -1,0 +1,38 @@
+{
+ "video_id": "R3cUxhdYIV8",
+ "url": "https://www.youtube.com/watch?v=R3cUxhdYIV8",
+ "title": "",
+ "channel": "",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-23 05:49",
+ "result": {
+  "title": "Nifty Option Chain Data for Trading Decisions",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Explains how to use Nifty Option Chain data to predict market movement, but does not provide specific trading rules.",
+   "Focuses on the concept of Call and Put Option Imbalance, but does not provide actionable trading strategies."
+  ],
+  "rules": [
+   {
+    "rule": "When Call Option Open Interest (OI) is higher than Put Option OI, the market is likely to move down. When Put Option OI is higher, the market is likely to move up.",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "Intraday",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "Call OI > Put OI for down movement, Put OI > Call OI for up movement",
+    "testable": "partly",
+    "data_needed": "Daily OI data",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "low",
+    "kind": "positional",
+    "group": "Nifty Option Imbalance",
+    "verified": ""
+   }
+  ]
+ }
+}
