@@ -721,6 +721,11 @@ Updated: 2026-12-16 raat (r278+)
 
 ## 23 Dec 21:11 source run (r385-r386)
 - [x] r385 lower circuit AVOID (event PASS, holdout same disha, PLAYBOOK +0.1%/s t1.4 -> analysis); r386 crude crash -> bank/realty FAIL
-- [ ] i423 (idea-bank me jodna — 214KB doc, agli baar ideas list ke saath): r385 guardrail ko PLAYBOOK/COMBO-MID/r318 paper me 'sirf report line' ki tarah forward ginna (kitne pick 5 din me k>=2 the, unka 60d) — Mar 2027 tak; d07 me sabak: lagatar low-par-band share me averaging nahi
+- [x] (23 Dec deep: notebook research/r01b-idea-bank-extra me i424 naam se joda; i423 pehle se FPI-primary) i423: r385 guardrail ko PLAYBOOK/COMBO-MID/r318 paper me 'sirf report line' ki tarah forward ginna (kitne pick 5 din me k>=2 the, unka 60d) — Mar 2027 tak; d07 me sabak: lagatar low-par-band share me averaging nahi
 - [ ] forward: PM Surya Ghar portal 4 Jan 2027 -> WAAREEENER/PREMIERENE/IREDA 23 Dec band se 5 Jan tak vs top-500 EW (AI-19824F, n=1 sirf jaankari)
 - [ ] AI-4F236B 45-DTE far-OTM strangle: poora option chain itihaas chahiye (data_gaps)
+
+## 23 Dec Budhvaar raat DEEP (r387-r389+)
+- [x] HISSA 2 r089: r387 MOM top-500 survfree -> 20.1% (r089 41% me ~21 ank survivorship hawa); MOM+52wH 27.2% t3.5, holdout 12.4 (analysis). r388 PLAYBOOK + 52wH FAIL.
+- [ ] i425: rank 201-500 MOM+52wH shadow line (paper Tosif ki haan par) — PLAYBOOK MID se correlation
+- [ ] Naye idea ab notebook research/r01b-idea-bank-extra me (r01 bahut bada); kabhi r01 me milana

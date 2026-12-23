@@ -702,3 +702,8 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 (3) r386 crude ~20% गिरे तो Bank/Realty: Bank 40d +0.05%, Realty −0.5% → बेकार.
 (4) 128 नए AI-नियम + 451 queue item देखे, 14 claim दर्ज; नए source 0. Robot ठीक (85 source, Quant India कभी-कभी 403).
 काम का नया: कुछ नहीं.
+
+### 23 Dec Budhvaar raat DEEP study (chupchaap; 2024-07 ke baad ka data sirf jahan likha)
+(1) r387: hamara purana r089 'momentum 41%/saal' delisted-sahit data par sirf 20.1%/saal (top-500 ke barabar 13.3, Nifty 8.5), girawat −77% → purane ank me ~21 ank survivorship ki hawa thi. 2005-12 me koi fayda nahi → analysis.
+(2) r387: momentum + 52-hafte-high ke paas (MOM+52wH) top-500 me 27.2%/saal (t 3.5, teeno daur +), baad ka data 12.4% vs 0.7%; rank 201-500 me sabse tez (holdout 20.1% vs 1.4%), bade 200 share me nahi chalta. 16 roop ek saath dekhe isliye holdout saaf nahi → analysis.
+(3) r388: yahi 52w-high hissa PLAYBOOK me jodne se fayda nahi (−1.5 se +2.2 %/saal, t≤1) → बेकार, PLAYBOOK nahi badli.
