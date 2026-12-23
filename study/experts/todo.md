@@ -731,5 +731,5 @@ Updated: 2026-12-16 raat (r278+)
 - [x] r389 r070 hi-yield bear survfree (dividend sahit) -> FAIL. HISSA 2 ab sirf i371 baaki.
 - [ ] surv_panel R me dividend nahi (2016+ bhi CLOSE_ADJ) -> RET_1D wala total-return roop surv_panel me option ke roop me jodna (r346 ka flat 1.2% ki jagah)
 - [x] r391 PLAYBOOK + QV (HISSA 4 ka ek hissa) FAIL. HISSA 4 baaki: EPS-growth/PE wale single-stock niyam (test_queue fundamentals-blocked) — robot batch banana
-- [x] r394 i415 badi block bikri: FPI kharid-mauka बेकार; non-FPI >=1% bikri 120d -4.1 (t-3.3) analysis. [ ] r312 insider + r394 BAAKI ko ek 'supply' chetavni me jodkar PLAYBOOK pick par portfolio jaanch (r393 jaisa)
+- [x] r394 i415 badi block bikri: FPI kharid-mauka बेकार; non-FPI >=1% bikri 120d -4.1 (t-3.3) analysis. [x] r395 supply guardrail PLAYBOOK me FAIL (thoda nuksaan)
 - [ ] Naye idea ab notebook research/r01b-idea-bank-extra me (r01 bahut bada); kabhi r01 me milana
