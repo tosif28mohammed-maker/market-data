@@ -738,3 +738,4 @@ Updated: 2026-12-16 raat (r278+)
 - [x] r400 i422 HEDGE_IC: wing+200 PASS-umeedwar (DEV +16 t3.9, HOLD +15 t1.5, X=10 rudhivadi); wing+300 kamzor. DATA GALTI: HF WEEK me mahina-expiry wale hafte credit 150-290 (galat) -> r374/r378/r384 ko isi filter se dobara dekhna.
 - [x] r402 plateau PASS (8/9). [ ] d06 prastaav (1 badlav/din): paper HEDGE_IC wing +300 -> +150..200 (1σ short, stop 3x credit), aur entry credit >2.5x median ho to skip — engine.py me (agla research run, Tosif ki 'paper me jo sahi lage' haan)
 - [x] r374/r384 mahina-hafta filter: WEEKLY_IC DEV +9.1 t2.4 (PASS bacha), naked FAIL bacha. [ ] r378/r379 (portfolio/raat) isi filter se — kam zaroori
+- [x] r404 WEEKLY_IC plateau PASS 9/9 (paper niyam nahi badla)
