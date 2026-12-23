@@ -741,3 +741,4 @@ Updated: 2026-12-16 raat (r278+)
 - [x] r404 WEEKLY_IC plateau PASS 9/9 (paper niyam nahi badla)
 - [x] r406 buyback record ke baad: halki girawat (20d −1.7, t −2.4) analysis. SABAK: ev_lib excess me 0.5 kharch — AVOID jaanch hamesha cost=0 (d07 me likhna; r385/r394 disha same)
 - [x] ev_lib docstring me cost/AVOID chetavni joda
+- [~] i427 AVOID cost audit: r385 apna fut() (ev_lib nahi) — dekha; r394 BAAKI ev_lib cost 0.5 ke saath tha (120d −4.14 → bina kharch ~−3.6, t thoda kam) — verdict analysis hi; r336/r312 baaki
