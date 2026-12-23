@@ -23,6 +23,12 @@ try:   # 22 Dec 2026: Yahoo ne NIFTYBEES ke taaze din nahi diye -> chhoote din N
         ext=ni.loc[ni.index>nb.index[-1]];nb=pd.concat([nb,nb.iloc[-1]*ext/ni.loc[:nb.index[-1]].iloc[-1]]);fill=f"; NIFTYBEES {len(ext)} din Nifty se joda ({ext.index[0].date()}..{ext.index[-1].date()})"
         print('NIFTYBEES purana tha'+fill)
 except Exception as e: print('Nifty fallback nahi chala',e)
+try:   # 23 Dec: Yahoo ^NSEI bhi peeche ho to repo ki data/NIFTY.csv (daily robot) se
+    nf=pd.read_csv(R+'/data/NIFTY.csv',parse_dates=['date']).set_index('date').close.dropna();nf=nf[~nf.index.duplicated(keep='last')]
+    if len(nf) and nf.index[-1]>nb.index[-1] and len(nf.loc[:nb.index[-1]]):
+        ext=nf.loc[nf.index>nb.index[-1]];nb=pd.concat([nb,nb.iloc[-1]*ext/nf.loc[:nb.index[-1]].iloc[-1]]);fill+=f"; {len(ext)} din repo NIFTY.csv se ({ext.index[0].date()}..{ext.index[-1].date()})"
+        print('NIFTY.csv se joda',len(ext))
+except Exception as e: print('NIFTY.csv fallback nahi chala',e)
 D=nb.index;miss=[s for s in cand if s not in px]
 if len(px)<.5*len(syms): print('bhaav adhoore',len(px),len(syms));sys.exit(1)
 sig={}
