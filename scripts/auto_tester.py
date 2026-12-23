@@ -23,6 +23,7 @@ COLS = ['rule_id', 'key', 'category', 'target', 'side', 'entry', 'entry_at', 'ho
 COST = {'NIFTY': 0.05, 'BANKNIFTY': 0.05, 'STOCKS': 0.25}
 BAD = re.compile(r'__|\b(import|lambda|exec|eval|open\s*\(|getattr|globals|locals)\b|\.[A-Za-z_]')
 MAX_TESTS = int(os.environ.get('MAX_TESTS', '150'))
+STOP_AT = float(os.environ.get('JOB_T0', '0') or 0) + float(os.environ.get('TEST_BUDGET_MIN', '75')) * 60 if os.environ.get('JOB_T0') else 0
 
 
 def idx_frame(name):
@@ -228,8 +229,8 @@ def main():
         elif rid not in re_ids and key.lower() + '|' + str(sp.get('target')) in by_key or norm(sp) in by_spec:
             src = by_key.get(key.lower() + '|' + str(sp.get('target'))) or by_spec[norm(sp)]
             row.update({k: src.get(k, '') for k in COLS if k not in ('rule_id', 'utc', 'note', 'category')}); row['note'] = 'dohraav: ' + src['rule_id']
-        elif tested >= MAX_TESTS:
-            continue                                                            # agle run me
+        elif tested >= MAX_TESTS or (STOP_AT and time.time() > STOP_AT):
+            continue                                                            # agle run me (23 Dec: job 90 min timeout se pehle ruko, warna commit chhoot jaata)
         else:
             row.update(target=sp.get('target'), side=sp.get('side'), entry=sp.get('entry'), entry_at=sp.get('entry_at'), hold=sp.get('hold_days'),
                        exit=sp.get('exit'), stop=sp.get('stop_pct'), tgt=sp.get('target_pct'))
