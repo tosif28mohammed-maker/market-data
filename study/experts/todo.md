@@ -566,7 +566,7 @@ Updated: 2026-12-16 raat (r278+)
 ## 18 Dec raat (r320-r323)
 - [x] r320 champion v2 survivorship-free net tax → UNCLEAR; fo_clean.py = ab se F&O panel ka SAHI loader (purani |r|>25%→0 safai asli crash mitati thi)
 - [x] r321 CHAMPION-3 paper robot (champion_paper.yml, som-shukra). Roz dekhna: champion_history.csv badh raha? 21 Dec ko 20 share + Nifty + gold khareede?
-- [ ] Purane F&O test jinme crash mayne rakhte hain (r151 deep-fall, r278, r309, r310, r317) fo_clean.py se dobara — nateeja aur kharab ho sakta hai
+- [x] (r390, 23 Dec deep) Purane F&O test r151/r278/r309/r310 fo_clean se dobara: faisle nahi badle (farq <=0.7 ank); r317 pehle se saaf tha
 - [x] i378 (r326/r326b), i379, i380 (r324) — 18 Dec raat: i379 बेकार, baaki analysis
 - [ ] r322 me PCR/futures OI features jodna (nse_hist fo/) aur 9:45 ke baad ka roop (intraday_long)
 - [ ] Quality factor: fundamentals itihaas sirf ~4 saal → lamba source chahiye (data_gaps)

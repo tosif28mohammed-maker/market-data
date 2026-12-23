@@ -1,0 +1,48 @@
+          lo1         lo3       nonsurv             n      
+         mean count  mean count    mean count    mean count
+grp                                                        
+Dec-end -0.90    15 -1.41    15    3.80    15  160.27    15
+Mar-end  0.12    16  0.12    16    4.31    16  162.62    16
+other   -0.77   159 -1.74   157    4.08   159  161.79   159
+Mar-end vs other: diff +0.90, p 0.412, hit 56%, median +0.42
+Dec-end vs other: diff -0.13, p 0.946, hit 33%, median -0.82
+/home/claude/market-data/study/research/r309_fyend_losers_fo/r309_foclean.py:36: UserWarning: obj.round has no effect with datetime, timedelta, or period dtypes. Use obj.dt.round(...) instead.
+  Pp('Mar-end years:\n' + R[R.grp == 'Mar-end'][['d', 'n', 'nonsurv', 'lo1', 'lo3']].round(2).to_string(index=False))
+Mar-end years:
+         d   n  nonsurv   lo1    lo3
+2011-03-31 184       12  1.21  -4.76
+2012-03-30 194        7 -1.30  -4.26
+2013-03-28 146        6 -1.42 -11.23
+2014-03-31 127        2  3.77  33.30
+2015-03-31 134        5 -1.00 -12.84
+2016-03-31 141        5  0.36  -0.04
+2017-03-31 167        6 -6.44  -6.91
+2018-03-28 182        7 -6.14 -11.28
+2019-03-29 194        9 -3.95 -25.74
+2020-03-31 139        3  8.05  32.87
+2021-03-31 133        2 -3.31  -1.92
+2022-03-31 155        2  0.48   0.17
+2023-03-31 186        2  4.83   6.29
+2024-03-28 181        0  0.91   2.91
+2025-03-28 157        1  2.98   6.92
+2026-03-30 182        0  2.94  -1.48
+/home/claude/market-data/study/research/r309_fyend_losers_fo/r309_foclean.py:37: UserWarning: obj.round has no effect with datetime, timedelta, or period dtypes. Use obj.dt.round(...) instead.
+  Pp('Dec-end years:\n' + R[R.grp == 'Dec-end'][['d', 'lo1', 'lo3']].round(2).to_string(index=False))
+Dec-end years:
+         d   lo1    lo3
+2011-12-30 18.41  24.92
+2012-12-31 -0.82   3.80
+2013-12-31 -9.05  -6.08
+2014-12-31 -0.79  -2.83
+2015-12-31 -8.36  -7.08
+2016-12-30  1.04   6.30
+2017-12-29 -1.91   0.20
+2018-12-31 -8.33 -12.03
+2019-12-31 -4.68 -10.93
+2020-12-31 -0.42  -3.34
+2021-12-31  2.95  -0.92
+2022-12-30  1.34   0.37
+2023-12-29 -1.33  -8.81
+2024-12-31  5.15  -2.14
+2025-12-31 -6.65  -2.63
+Mar-end excl 2020: mean -0.40 hit 53% n15
