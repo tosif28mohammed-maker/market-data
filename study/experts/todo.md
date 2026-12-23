@@ -733,5 +733,5 @@ Updated: 2026-12-16 raat (r278+)
 - [x] r391 PLAYBOOK + QV (HISSA 4 ka ek hissa) FAIL. HISSA 4 baaki: EPS-growth/PE wale single-stock niyam (test_queue fundamentals-blocked) — robot batch banana
 - [x] r394 i415 badi block bikri: FPI kharid-mauka बेकार; non-FPI >=1% bikri 120d -4.1 (t-3.3) analysis. [x] r395 supply guardrail PLAYBOOK me FAIL (thoda nuksaan)
 - [x] r396 i330 Defence PSU budget dip-kharid FAIL. [ ] forward 1 Feb 2027: defence PSU tokri pre5/d0/x5/x20 vs top-500 EW (r396.py me 2027 jod kar)
-- [x] r397 i423 FPI primary size FAIL; [ ] r397b 'FPI exchange-bikri mahina -> small-cap agla mahina kamzor' ko PLAYBOOK SMALL sleeve me pehle-likhe switch roop (SMALL->Nifty ek mahina) se portfolio jaanch; fpi_daily_nsdl Oct 2026 ke baad taaza (NSDL robot/kaggle)
+- [x] r397 i423 FPI primary size FAIL; [x] r398 PLAYBOOK SMALL switch FAIL (−5..−10%/saal) → r397b sirf jaankari. [ ] fpi_daily_nsdl Oct 2026 ke baad taaza (NSDL robot/kaggle)
 - [ ] Naye idea ab notebook research/r01b-idea-bank-extra me (r01 bahut bada); kabhi r01 me milana
