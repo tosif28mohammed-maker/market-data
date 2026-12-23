@@ -1,6 +1,6 @@
-# Group + per-share re-test — robot (2026-12-22) — SAAF data (survfree, delisted sahit, size-kharch, group-EW benchmark, holdout shart)
+# Group + per-share re-test — robot (2026-12-23) — SAAF data (survfree, delisted sahit, size-kharch, group-EW benchmark, holdout shart)
 
-Niyam jaanche: 608 | SUCCESS (koi group ya kai shares par, placebo se zyada): 67 | FAIL: 531
+Niyam jaanche: 808 | SUCCESS (koi group ya kai shares par, placebo se zyada): 91 | FAIL: 706
 
 ## SUCCESS list (aage Claude judge kare; holdout column dekho)
 
@@ -71,6 +71,30 @@ Niyam jaanche: 608 | SUCCESS (koi group ya kai shares par, placebo se zyada): 67
 - AI-42661A close below 8 sma when 8 sma above 25 sma buy: groups [nan] | shares 18 (tukke se ~0.7)
 - AI-87821A ETF staggered buy on 5% dip: groups [nan] | shares 24 (tukke se ~4.0)
 - FC-880746 close far below vwap next day weak: groups [nan] | shares 41 (tukke se ~0.7)
+- AI-ED0502 buy stock close above 200 ema near 52 week high: groups [nan] | shares 11 (tukke se ~3.0)
+- AI-5CF859 buy dips at 20 ema 3 percent lower envelope band: groups [nan] | shares 13 (tukke se ~1.0)
+- AI-B8A377 rsi 14 oversold buy swing target: groups [nan] | shares 32 (tukke se ~10.0)
+- AI-593E60 envelope indicator 200 length 14 buy lower band sell upper band: groups [nan] | shares 16 (tukke se ~2.3)
+- FC-ED4FA0 below 200 ema rsi cross 40 short: groups [IND:Telecommunication(V+0.11/H0.235)] | shares 34 (tukke se ~1.0)
+- FC-64C430 rsi2 below 10 above 200 sma buy: groups [nan] | shares 5 (tukke se ~0.7)
+- FC-22E548 pullback to 9 20 ema confirmation short: groups [nan] | shares 7 (tukke se ~0.0)
+- FC-0EE8D6 close at day high continuation buy: groups [nan] | shares 6 (tukke se ~1.0)
+- FC-5B7BDB 6 consecutive down days bounce buy: groups [nan] | shares 17 (tukke se ~2.0)
+- FC-CF1EDE two down days in uptrend buy: groups [nan] | shares 6 (tukke se ~0.3)
+- FC-E44319 rsi5 below 35 above 200 sma buy: groups [nan] | shares 37 (tukke se ~4.0)
+- FC-279FA9 rsi2 below 10 buy: groups [nan] | shares 47 (tukke se ~2.0)
+- FC-5D83FA rsi2 below 10 buy prior high exit: groups [nan] | shares 48 (tukke se ~1.3)
+- FC-97159D chop below 50 rsi2 below 20 buy: groups [nan] | shares 9 (tukke se ~0.7)
+- FC-2C29BE rsi2 below 10 buy exit above prior high: groups [nan] | shares 48 (tukke se ~2.0)
+- FC-F3C1A5 book profit after 35 percent one month rally: groups [nan] | shares 7 (tukke se ~1.7)
+- FC-8E164A rsi fails at 60 breaks 40 short: groups [nan] | shares 14 (tukke se ~2.7)
+- FC-05F59A higher highs higher lows daily weekly hold: groups [nan] | shares 18 (tukke se ~5.0)
+- FC-1A3061 rsi2 below 25 scale in buy: groups [nan] | shares 36 (tukke se ~1.7)
+- FC-E74316 oversold rsi buy 7.5 pct target: groups [nan] | shares 106 (tukke se ~36.0)
+- FC-0F696E first close below 50 ema lh ll short: groups [nan] | shares 10 (tukke se ~0.7)
+- FC-18AC45 rsi2 below 10 above 200 sma buy: groups [nan] | shares 7 (tukke se ~0.7)
+- FC-0D09E5 rsi2 below 10 above 200 sma buy: groups [nan] | shares 7 (tukke se ~1.0)
+- FC-434667 rsi2 below 10 above 200 sma buy: groups [nan] | shares 30 (tukke se ~2.0)
 
 ## FAIL list (kahin nahi chala — kisi group me bhi nahi, shares placebo jitne)
 
@@ -605,3 +629,178 @@ Niyam jaanche: 608 | SUCCESS (koi group ya kai shares par, placebo se zyada): 67
 - FC-EF3E3E avoid buying near top of 6 month range
 - FC-2AE4BD high tight flag breakout buy
 - FC-AE2C41 supertrend 10 3 trailing stop on breakout
+- AI-A7032A buy FMCG stocks on sector recovery
+- AI-3E249C buy Vedanta Oil and Gas breakout above 30
+- AI-D8421B accumulate pharma stocks on 7-8% pullback from recent highs
+- AI-8A1699 buy defense railway dips long term
+- AI-6B11EF book profits on rsi overextended capital markets
+- AI-7F8CC4 buy sbi relative strength pullback
+- AI-FF79E6 gold hammer candle long entry
+- AI-334657 Maruti long on 10-12% dip
+- AI-FF10D5 Buy Tata Chemicals on pullbacks
+- AI-D1A8BE Short MCX Futures on weakening bullion trends
+- AI-191F63 Buy BSE Futures on regulatory tailwinds
+- AI-A09DAD Buy Infosys on IT sector rotation
+- AI-4A173D Buy Wipro Futures on momentum continuation
+- AI-8A0B11 Buy HCL Technologies on sector momentum
+- AI-01667F buy Arvind Limited technical breakout multi-year trend
+- AI-C12755 buy Hindustan Unilever mean reversion pullback consolidation
+- AI-D12BA2 buy Dabur India rsi divergence gap-up breakout 382
+- AI-F85188 ema 50 cross above ema 200 buy
+- AI-505A98 20 day donchian channel breakout long setup
+- AI-F21665 inside bar breakout above 10 and 20 ema exit below
+- FC-23E6CD 200 ema bounce buy
+- FC-747EE5 5 20 ema cross adx above 25 buy
+- FC-79AF44 50 200 sma converge support buy
+- FC-499650 3 consecutive higher high higher low buy
+- FC-E5A4DA falling trendline breakout 3 pct up day buy
+- FC-665F99 weekly bullish engulfing buy
+- FC-263502 lower circuit recovery high volume buy
+- FC-65DCA3 close near day high next day buy
+- FC-B4E534 above rising 10 ema long
+- FC-03E0BF all time high close breakout buy
+- FC-46FE43 buy 20 pct correction in uptrend
+- FC-59E687 base consolidation breakout buy
+- FC-F6B9F0 200 sma support after deep fall buy
+- FC-1220F4 buy after 30 pct fall from high
+- FC-6CE653 5 pct reversal day after correction buy
+- FC-C940D0 rsi14 between 60 and 70 buy
+- FC-49793C rsi below 60 breakouts fail
+- FC-DC7446 52 week high after 5 up days buy
+- FC-692D7B 10 sma pullback then breakout buy
+- FC-296E66 52 week closing high delivery volume buy
+- FC-AC4BBF weekly nr13 breakout buy
+- FC-5C73A8 50 ema pullback volume buy
+- FC-D3D416 above 200 ema rsi cross 60 buy
+- FC-B0A3F6 volume 10x average up day buy
+- FC-B3039E 89 ema reclaim after downtrend buy
+- FC-33376B 89 ema reclaim target 200 sma
+- FC-BF3296 rsi cross above 70 below 200 sma buy
+- FC-B2B2F4 buy pullback to breakout level
+- FC-37974D close at new 52 week high buy
+- FC-4E1830 macd cross after sharp fall bounce buy
+- FC-2B9B5B big base breakout 15 pct target
+- FC-B21207 rsi2 above 90 below 200 sma short
+- FC-F12E4C minervini trend template stage 2 filter
+- FC-2B2860 vcp pivot breakout max 7 pct stop
+- FC-B9812D sell when 30 pct above 50 sma
+- FC-E5205B breakout trail exit close below 50 sma
+- FC-B29099 new high while nifty down relative strength
+- FC-3B286C 16 day low then green close buy
+- FC-5BD5A1 reversal day at multi quarter low buy
+- FC-3740CA weekly close above 26 week high close
+- FC-1B0146 leader 20 30 pct below high support buy
+- FC-C3D655 close above 20 and 200 sma high volume buy
+- FC-DC1E1F 50 sma cross above 200 sma golden cross buy
+- FC-B4B3A6 close near day high above average volume buy
+- FC-701DB6 close cross above 100 sma buy
+- FC-875F48 close cross above 50 sma buy
+- FC-1803DA close above 15 day high breakout buy
+- FC-08E456 short low volume dead cat bounce
+- FC-33E944 touch 200 week ma buy
+- FC-B4EBB0 vcp volume dry up breakout buy
+- FC-BF8778 pullback touch 21 or 50 ema green close buy
+- FC-050EC8 shakeout below ma reclaim with volume buy
+- FC-F21964 btst stock futures buy close sell next open
+- FC-36939F pullback to 9 20 ema confirmation long
+- FC-67431C near 52 week high above 50 sma breakout buy
+- FC-2F4762 15 to 35 pct above 52 week low above 50 200 ema
+- FC-7D9A7C weekly lower high lower low exit
+- FC-AD1B43 exit long on close below 200 sma
+- FC-E2191B buy after 38.2 pct fibonacci retracement
+- FC-B67739 breakout volume 2x 5 day average buy
+- FC-979AE6 pullback to 10 sma recovery candle buy
+- FC-46FEAB rsi14 cross above 30 close above ema9 buy
+- FC-A9D657 up 9 pct in month while nifty flat buy
+- FC-39E71D squeeze on 10 20 ema then breakout buy
+- FC-10BCB3 base at 10 sma uptrend buy
+- FC-C68F21 stock higher highs while nifty flat buy
+- FC-DC2AF2 down 3 pct high delivery next day rebound
+- FC-16DA3E multi year high breakout 2x volume buy
+- FC-4D1C04 single day 10 pct fall follow through
+- FC-9729D2 stage 2 close above rising 30 week sma
+- FC-D90FF4 breakout on record weekly volume
+- FC-270DBA first up close after 6 down days buy
+- FC-1D380B tight range above 10 20 ema breakout buy
+- FC-6C4AC2 new 52 week high after 7 to 16 pct month gain
+- FC-2B19F4 extreme volume breakdown follow through
+- FC-C6EA0D weekly bullish engulfing buy
+- FC-B7AA80 breakout day close near day high
+- FC-59CB5F monthly close above multi month resistance
+- FC-711E04 low volume pullback to 20 ma after breakout
+- FC-690CC2 gap down short retest of broken ma
+- FC-F1992E base breakout to 52 week high
+- FC-894C2C pullback to 100 dma buy
+- FC-918272 short only rsi above 30 below top
+- FC-34E608 strong up day high volume follow through
+- FC-374FD4 weekly lower highs sell on rise
+- FC-97CEA3 weekly close at life high after base
+- FC-FA3956 five weekly higher lows buy
+- FC-D09676 monthly higher highs lows weekly breakout
+- FC-EF1670 52 week high breakout volume above yesterday
+- FC-DB5B0B pullback to 30 week ma buy
+- FC-FAA4C4 10 week ma bounce inside bar breakout
+- FC-77A174 seasonal summer demand stocks winter buy
+- FC-06D069 two higher lows breakout above swing high
+- FC-1A2419 3 10 oscillator signal line cross
+- FC-186302 5 day range breakout
+- FC-B003BB buy after 5 to 10 pct correction
+- FC-96A9A1 first pullback to rising 20 dma buy
+- FC-026B18 volume 2x 5 day average breakout buy
+- FC-27658C sma50 cross above sma200 golden cross
+- FC-030007 vcp tight range breakout near 52 week high
+- FC-A0C880 multi year high breakout record volume buy
+- FC-E7EE5D avoid stocks up 10x in 3 years
+- FC-896CF4 close above 25 day highest close buy
+- FC-D179F1 ema20 ema50 rsi roc volume momentum buy
+- FC-578B9B multi year closing high volume 2x 5 day buy
+- FC-903E5B breakout only with above average volume
+- FC-B3C76F fake breakout after 10 percent rally low volume
+- FC-1132AA range breakout strong green body high volume buy
+- FC-8A3F89 failed breakout short on range support break
+- FC-F1040E first new highs after market correction
+- FC-E7E6C2 failed breakout close back inside reversal
+- FC-AE02D9 volume 2x 100 day avg then higher high buy
+- FC-28008B 5 percent up day above average volume
+- FC-A525D1 higher timeframe rsi 60 daily rsi 40 buy
+- FC-3973FB rsi holds 40 bullish range buy
+- FC-D546BA higher timeframe rsi 40 daily rsi 60 short
+- FC-1D83A1 close regains 100 day ma buy
+- FC-D920B3 bounce from 50 sma fibonacci support
+- FC-1A3C32 uptrend resumes after one day pause buy
+- FC-77B9E4 61.8 retracement bullish pin bar follow up
+- FC-67F282 sell on rise below 200 ema
+- FC-04A5F1 two higher lows close above 200 ema buy
+- FC-C5DCAC downtrend rejection at 10 20 ema short
+- FC-918E5E 21 ema slope pullback trend entry
+- FC-BACD7C 21 ema direction smi cross
+- FC-2347B9 breakout multi month high 5 percent volume day
+- FC-2B78A1 avoid 7 weeks lower highs lows rising market
+- FC-E8E6A4 consolidation breakout 4 pct move buy
+- FC-0013A8 three closes near day high buy
+- FC-175C38 trend template ranked score monthly
+- FC-023089 ema 50 200 crossover buy
+- FC-622C5B ema 50 200 cross high atr filter
+- FC-886874 new high while market corrects buy
+- FC-E13D21 all time high close buy
+- FC-90DAB6 close below 8 sma above 25 sma pullback buy
+- FC-5351A4 8 25 sma pullback fixed stop target
+- FC-E72C4F 5 month return 30 50 pct buy
+- FC-5C9DFB 12 month loser reversal buy
+- FC-D3B7C4 10 consecutive up closes forward return
+- FC-26FDB9 bearish outside day short
+- FC-1CB9BF close cross above 200 sma buy
+- FC-4FA657 buy 10 12 pct dip from swing high
+- FC-A6786B 3 month ema trend long
+- FC-D2EEA6 buy 7 8 pct dip from recent high
+- FC-27409F losing streak end 9 pct up day buy
+- FC-97A303 day gain 3.5 rsi cross above 50 buy
+- FC-7A23F7 higher high higher low close above prior high buy
+- FC-028ED5 uptrend pullback below 20 sma buy
+- FC-A01AFC ipo far below high volume spike buy
+- FC-BE809B rsi2 above 90 below 200 sma short
+- FC-A49C23 rsi2 above 90 below 200 sma short
+- FC-5DC0C4 price up volume above average continuation
+- FC-2A91AE triple ema 30 50 100 aligned long
+- FC-E7CA5C triple ema 30 50 100 aligned short
+- FC-12B527 triple ema exit variant 100 ema trail
