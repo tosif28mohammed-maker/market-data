@@ -1,4 +1,5 @@
-"""Ghatna-jaanch ka saanjha auzaar (19 Dec 2026) — survivorship-free panel (surv_panel) par. Ghatna -> agle din close par kharid.
+"""CHETAVNI 23 Dec: ev() ka excess = (r - benchmark)*100 - cost; AVOID/bacho dawe ke liye cost=0 do (warna nuksaan 0.5 zyada dikhta, r406).
+Ghatna-jaanch ka saanjha auzaar (19 Dec 2026) — survivorship-free panel (surv_panel) par. Ghatna -> agle din close par kharid.
 ev(list[(symbol,date)]): h din ka return - usi din, usi turnover-tercile ke sab liquid share ka buy&hold ausat (kharch ghatane ke baad); t = mahina-cluster.
 port(): calendar-time portfolio (K jagah, kharch), CAGR/DD. DEV = exit 2024-06-28 tak; holdout alag flag."""
 import sys,os,numpy as np,pandas as pd,warnings;warnings.filterwarnings('ignore')

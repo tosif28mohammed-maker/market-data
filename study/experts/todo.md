@@ -739,3 +739,5 @@ Updated: 2026-12-16 raat (r278+)
 - [x] r402 plateau PASS (8/9). [ ] d06 prastaav (1 badlav/din): paper HEDGE_IC wing +300 -> +150..200 (1σ short, stop 3x credit), aur entry credit >2.5x median ho to skip — engine.py me (agla research run, Tosif ki 'paper me jo sahi lage' haan)
 - [x] r374/r384 mahina-hafta filter: WEEKLY_IC DEV +9.1 t2.4 (PASS bacha), naked FAIL bacha. [ ] r378/r379 (portfolio/raat) isi filter se — kam zaroori
 - [x] r404 WEEKLY_IC plateau PASS 9/9 (paper niyam nahi badla)
+- [x] r406 buyback record ke baad: halki girawat (20d −1.7, t −2.4) analysis. SABAK: ev_lib excess me 0.5 kharch — AVOID jaanch hamesha cost=0 (d07 me likhna; r385/r394 disha same)
+- [x] ev_lib docstring me cost/AVOID chetavni joda
