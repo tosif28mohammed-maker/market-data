@@ -14,3 +14,9 @@ PEHLE LIKHA PASS: DEV ausat>0, t≥2, zyadatar saal +; HOLD same disha.
 - Faisla: wing+200 = **PASS-umeedwar (paper)** — DEV t 3.9, HOLD same disha (t 1.5, X=10 rudhivadi). Wing+300 kamzor (HOLD t 0.4). Seema: ATM±10 data (wing ka bhaav andaza), monthly-hafte ki galti post-hoc hatayi, ek lot, slippage 1pt/tang, margin nahi gina.
 - Prastaav (d06, ek din ek badlav, Tosif ki purani 'paper me jo sahi lage' haan ke andar): paper HEDGE_IC ka wing +300 → +200; mahina-expiry wale hafte me entry credit > 2.5×median ho to sauda nahi.
 Files: r400.py, r400.out.txt, r400_dbg.py, r400_dbg.csv, r400_trades.csv
+
+## Jod: purani jaanch is data-galti ke saath (r374_r384_filter.out.txt)
+- Mahina-expiry wale hafte me HF 'WEEK' file ka credit median 149pt vs aam 30pt (r374 ek-din IC) → us hafte data agle hafte ka contract deta lagta hai (1 din ki jagah ~8 din).
+- r374 WEEKLY_IC (VIX 14-22): DEV sab +6.7 (t 2.04) → mahina-hafte hata kar **+9.1 (t 2.37)**; HOLD +8.2 (t 1.1) → +6.8 (t 0.8). PASS faisla bana rehta hai (DEV aur behtar), HOLD kamzor-par-same disha.
+- r384 naked poora hafta: mahina-hafte hata kar DEV +7.4 (t 1.2), HOLD +8.7 (t 0.6) — abhi bhi t<2 → FAIL bana.
+- Paper niyam ke liye: asli bazaar me mahina-expiry hafta theek hai (galti sirf data ki); paper ke nateeje par asar nahi.
