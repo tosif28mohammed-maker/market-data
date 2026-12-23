@@ -1,19 +1,20 @@
-# Auto test — saar (2026-12-23 12:01 UTC)
+# Auto test — saar (2026-12-23 21:08 UTC)
 
-test_queue me waiting: 5690 | AI ne chhaante (specs): 6509 | is run me naye: 139 (test 110)
+test_queue me waiting: 5731 | AI ne chhaante (specs): 6550 | is run me naye: 59 (test 19)
 
 | nateeja | ginti |
 |---|---|
-| TEST NAHI HO SAKTA | 2742 |
-| DATA: macro_cross | 1093 |
-| FAIL | 1063 |
-| DATA: intraday | 780 |
+| TEST NAHI HO SAKTA | 2765 |
+| DATA: macro_cross | 1104 |
+| FAIL | 1080 |
+| DATA: intraday | 783 |
 | DATA: options | 553 |
-| KAM DATA | 126 |
+| KAM DATA | 127 |
 | WEAK | 78 |
-| PASS | 32 |
+| PASS | 33 |
 | ERROR | 16 |
 | DATA: daily_price | 8 |
+| DATA: fundamentals | 3 |
 
 PASS = sirf umeedwar: Claude jaanch -> forward/paper. WEAK = kuch ishara, pakka nahi. dohraav = pehle jaancha hua niyam dobara aaya.
 
@@ -32,6 +33,7 @@ PASS = sirf umeedwar: Claude jaanch -> forward/paper. WEAK = kuch ishara, pakka 
 | AI-3CF4B7 | STOCKS long | `(close <= 40)` | 10 | 607 | 1.22 | 58.649 | 0.358 | 4.718 | 1.0 | PASS |
 | AI-42661A | STOCKS long | `(close < sma(close,8)) & (sma(close,8) > sma(close,25))` | 10 | 602 | 0.127 | 63.455 | 0.207 | 4.598 | 1.0 | WEAK |
 | AI-14EC85 | STOCKS long | `(close > sma(close, 200)) & (rsi(2) < 10)` | 10 | 556 | 0.392 | 65.108 | 0.426 | 4.468 | 1.0 | PASS |
+| AI-BD83BA | STOCKS long | `(close <= 53)` | 10 | 607 | 1.172 | 58.32 | 0.31 | 4.459 | 1.0 | PASS |
 | FC-5D83FA | STOCKS long | `(rsi(2) < 10)` | 10 | 608 | 0.341 | 62.171 | 0.21 | 4.329 | 1.0 | WEAK |
 | AI-1672A0 | STOCKS short | `((close < sma(close, 20)) & (sma(close, 20) < prev(sma(close, 20), 5))` | 10 | 599 | -1.021 | 39.733 | 0.316 | 4.158 | 0.833 | WEAK |
 | FC-A6786B | STOCKS long | `(close > ema(close,63))` | 60 | 101 | 3.808 | 59.406 | 1.421 | 4.132 | 1.0 | PASS |
@@ -60,4 +62,3 @@ PASS = sirf umeedwar: Claude jaanch -> forward/paper. WEAK = kuch ishara, pakka 
 | AI-EF5A6A | STOCKS long | `(close > sma(close, 200))` | 60 | 98 | 6.566 | 67.347 | 1.885 | 2.943 | 1.0 | PASS |
 | AI-5A0296 | STOCKS long | `(close > sma(close,200)) & (rsi(2) < 10)` | 10 | 556 | 0.392 | 65.108 | 0.285 | 2.806 | 1.0 | WEAK |
 | AI-4F3573 | STOCKS short | `((close < sma(close, 200)) & (prev(rsi(2), 1) > 95) & (rsi(2) < 95))` | 10 | 507 | -0.422 | 58.383 | 0.413 | 2.802 | 0.75 | WEAK |
-| FC-8A3F89 | STOCKS short | `(hhc(5) > prev(hh(20),5)) & (close < ll(20))` | 10 | 308 | 0.862 | 50.974 | 1.419 | 2.75 | 0.9 | PASS |

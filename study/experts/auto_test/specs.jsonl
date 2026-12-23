@@ -6507,3 +6507,44 @@
 {"rule_id": "AI-4249D3", "category": "not_testable", "key": "Add to stocks only at consolidation zones", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-23 10:59"}
 {"rule_id": "AI-95D0CA", "category": "options", "key": "Option OI change signals support/resistance", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-23 10:59"}
 {"rule_id": "AI-E0D643", "category": "not_testable", "key": "Avoid memory chips during peak spot cycles", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-23 10:59"}
+{"rule_id": "AI-1BC5F1", "category": "daily_price", "key": "stop at 3718 target 3800", "spec": {"target": "NIFTY", "side": "long", "entry": "(close <= 3718)", "entry_at": "close", "hold_days": 10, "exit": "", "stop_pct": null, "target_pct": 2.2}, "model": "openai/gpt-oss-120b", "utc": "2026-12-23 20:56"}
+{"rule_id": "AI-7B4314", "category": "daily_price", "key": "nifty crosses 64050 resistance", "spec": {"target": "NIFTY", "side": "long", "entry": "(close > 64050)", "entry_at": "close", "hold_days": 10, "exit": "", "stop_pct": null, "target_pct": 0.8}, "model": "openai/gpt-oss-120b", "utc": "2026-12-23 20:56"}
+{"rule_id": "AI-B3B8F1", "category": "macro_cross", "key": "brent crude above 110 hedge", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-23 20:56"}
+{"rule_id": "AI-A75B81", "category": "macro_cross", "key": "crude drop 20% buy banking realty", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-23 20:56"}
+{"rule_id": "AI-4165F2", "category": "macro_cross", "key": "brent above 93 and cpi above 6", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-23 20:56"}
+{"rule_id": "AI-267B5B", "category": "macro_cross", "key": "rbi liquidity deficit over 3.5t avoid bonds", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-23 20:56"}
+{"rule_id": "AI-3EFED9", "category": "macro_cross", "key": "fedwatch prob over 80% avoid gold", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-23 20:56"}
+{"rule_id": "AI-A3B057", "category": "not_testable", "key": "ev bus registrations over 5000 long", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-23 20:56"}
+{"rule_id": "AI-8C2DB7", "category": "not_testable", "key": "production loss over 35000 short auto", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-23 20:56"}
+{"rule_id": "AI-C109E0", "category": "not_testable", "key": "ed search news trigger exit", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-23 20:56"}
+{"rule_id": "AI-19824F", "category": "not_testable", "key": "swing long before renewable scheme reopening", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-23 20:56"}
+{"rule_id": "AI-3B9B3D", "category": "not_testable", "key": "long on metal stocks after large buyback", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-23 20:56"}
+{"rule_id": "AI-CFEC5F", "category": "macro_cross", "key": "positional long silver expecting outperformance", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-23 20:56"}
+{"rule_id": "AI-797FED", "category": "daily_price", "key": "long SJVN breakout above 61", "spec": {"target": "STOCKS", "side": "long", "entry": "(close > 61) & (prev(close,1) <= 61)", "entry_at": "close", "hold_days": 10, "exit": "", "stop_pct": null, "target_pct": null}, "model": "openai/gpt-oss-120b", "utc": "2026-12-23 20:56"}
+{"rule_id": "AI-4CD2D8", "category": "not_testable", "key": "buy Bharat Forge with stop loss", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-23 20:56"}
+{"rule_id": "AI-AA0F64", "category": "not_testable", "key": "buy L&T with stop loss", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-23 20:56"}
+{"rule_id": "AI-A0D99A", "category": "not_testable", "key": "short SBI Life with stop loss", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-23 20:56"}
+{"rule_id": "AI-2EF8E5", "category": "not_testable", "key": "short DMart with stop loss", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-23 20:56"}
+{"rule_id": "AI-E142B5", "category": "fundamentals", "key": "accumulate oil service firms with multi-year contracts", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-23 20:56"}
+{"rule_id": "AI-FAEBFE", "category": "fundamentals", "key": "filter hotel stocks by cash flow and valuation", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-23 20:56"}
+{"rule_id": "AI-8B8074", "category": "daily_price", "key": "higher low above 25500 long entry", "spec": {"target": "NIFTY", "side": "long", "entry": "(close>25550)&(low>prev(low,1))", "entry_at": "next_open", "hold_days": 10, "exit": "(close<25250)", "stop_pct": 1.2, "target_pct": 1.4}, "model": "openai/gpt-oss-120b", "utc": "2026-12-23 20:56"}
+{"rule_id": "AI-CFCE6B", "category": "daily_price", "key": "breakout above 63500 long or below 62300 short", "spec": {"target": "BANKNIFTY", "side": "long", "entry": "(close>63500)", "entry_at": "next_open", "hold_days": 10, "exit": "", "stop_pct": null, "target_pct": 0.8}, "model": "openai/gpt-oss-120b", "utc": "2026-12-23 20:56"}
+{"rule_id": "AI-268937", "category": "macro_cross", "key": "brent below 90 supports equity long", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-23 20:56"}
+{"rule_id": "AI-3FAA4F", "category": "not_testable", "key": "avoid buying lower circuit small caps", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-23 20:56"}
+{"rule_id": "AI-6F7539", "category": "not_testable", "key": "renewable stocks news catalyst", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-23 20:56"}
+{"rule_id": "AI-BE9E0D", "category": "macro_cross", "key": "use US PCE for dollar moves", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-23 20:56"}
+{"rule_id": "AI-001CED", "category": "macro_cross", "key": "fedwatch >80% 25bps hike signal", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-23 20:56"}
+{"rule_id": "AI-2A27CC", "category": "daily_price", "key": "gold sell on rise below 127600", "spec": {"target": "STOCKS", "side": "short", "entry": "(close<127600)", "entry_at": "next_open", "hold_days": 10, "exit": "", "stop_pct": null, "target_pct": null}, "model": "openai/gpt-oss-120b", "utc": "2026-12-23 20:56"}
+{"rule_id": "AI-71D58F", "category": "fundamentals", "key": "buy AU Small Finance Bank target 1250", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-23 20:56"}
+{"rule_id": "AI-EA0725", "category": "daily_price", "key": "buy Sudarshan Chemical 1060-1140 range", "spec": {"target": "STOCKS", "side": "long", "entry": "(close>=1060)&(close<=1140)&(close>ema(close,260))", "entry_at": "next_open", "hold_days": 10, "exit": "", "stop_pct": null, "target_pct": 30}, "model": "openai/gpt-oss-120b", "utc": "2026-12-23 20:56"}
+{"rule_id": "AI-A1BA6A", "category": "not_testable", "key": "avoid long AI semiconductor stocks on export control", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-23 20:56"}
+{"rule_id": "AI-B3473B", "category": "not_testable", "key": "accumulate City Union Bank to ₹265 after correction", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-23 20:56"}
+{"rule_id": "AI-F1AC0A", "category": "intraday", "key": "RSI2 15/30 min on GBP/USD", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-23 20:56"}
+{"rule_id": "AI-D52270", "category": "not_testable", "key": "Bosch 1:5 split then 3:1 bonus 20x adjustment", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-23 20:56"}
+{"rule_id": "AI-7E51C1", "category": "not_testable", "key": "ICICI Bank Q3 FY27 board meeting Jan 16 2027", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-23 20:56"}
+{"rule_id": "AI-1EA368", "category": "macro_cross", "key": "auto cement power demand growth indicates healthy economy", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-23 20:56"}
+{"rule_id": "AI-62E31F", "category": "macro_cross", "key": "gold fair value via money supply to gold mined ratio", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-23 20:56"}
+{"rule_id": "AI-B6D1BA", "category": "not_testable", "key": "allocate 20-23% to short-term bonds/arbitrage in bear market", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-23 20:56"}
+{"rule_id": "AI-048D1A", "category": "not_testable", "key": "portfolio rebalancing on 5% allocation shift", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-23 20:56"}
+{"rule_id": "AI-1E82C9", "category": "intraday", "key": "VWAP cross 1-min US market open trade reversal", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-23 20:56"}
+{"rule_id": "AI-C98B74", "category": "intraday", "key": "9 EMA touch, not far below 21 EMA, buy green", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-23 20:56"}
