@@ -709,3 +709,4 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 (3) r388: yahi 52w-high hissa PLAYBOOK me jodne se fayda nahi (−1.5 se +2.2 %/saal, t≤1) → बेकार, PLAYBOOK nahi badli.
 (4) r389: 'dividend >3% wale bade share sirf mandi (Nifty<200DMA) me kharido' (r070) delisted-sahit + dividend sahit data 2017-23 par: mandi me 250 din farq sirf +0.5 ank (8 daur, t 0.2), 60 din −2.7 → बेकार. Purana +10 ank hawa tha.
 (5) r390: purane 4 F&O test (gehra girav, Dhan breakout, saal-ant ke loser, 10-hafte low) sahi safai (asli crash shamil) se dobara: koi faisla nahi badla, fark 0.7 ank tak.
+(6) r391: PLAYBOOK me sasta/achhi-kamai (quality-value) jodna — mila score ya alag aadhi kitaab — kamai 0 se +5%/saal (t≤1.2) par girawat −35 se −42..−58% → बेकार, PLAYBOOK nahi badli.

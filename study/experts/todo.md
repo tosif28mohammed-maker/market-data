@@ -684,7 +684,7 @@ Updated: 2026-12-16 raat (r278+)
 - [ ] forward 2026-12-21-psubank-crash: 22 Dec 2026 ke band se PSU bank tokri minus top-500 EW -> 20 satra (~20 Jan 2027) aur 60 satra bharna (r371.py)
 - [x] r369c CHAMPION-3 (2011-24H1) 12 rebalance-mahino par: girawat -20..-22%, CAGR 14.1-14.4 = purana ank theek (par 2008 is data me nahi). SABAK: saal me ek baar rebalance wali har kitaab ki girawat 12 mahino par ginna.
 - [ ] Padhna baaki (21 Dec ko web anumati nahi mili): Quantpedia "Earnings-Calendar Seasonality in SPY", "Don't Mix Value & Momentum", "Crude Oil Futures Expiration"; TradingQnA short straddle Day 2. article_fetcher ke text (transcripts/art_*) me aaye to wahin se.
-- [ ] Value+momentum: ek mila hua score vs do alag kitaab (Quantpedia) -> HISSA 4 (results_financials) ke saath
+- [x] (r391, 23 Dec deep) Value+momentum mila score vs alag kitaab: dono FAIL (DD gehri, t<2)
 - [ ] Quant India feed robot ko HTTP 403 (21 Dec); 3 run aur fail ho to type off
 - [22 Dec, r374] Paper WEEKLY_IC ka apna niyam (±1σ, 2% wing, VIX 14-22, 2x stop) asli bhaav par PASS: dev +6.9 / hold +7.1 pt, har saal +. VIX filter zaroori. Paper jaari; 3 mahine forward ke baad asli par baat.
 - [22 Dec, r375] Purani SUCCESS 192 -> clean data par 143 FAIL, 48 bache (zyadatar share-level). Aage sirf clean list.
@@ -730,4 +730,5 @@ Updated: 2026-12-16 raat (r278+)
 - [ ] i425: rank 201-500 MOM+52wH shadow line (paper Tosif ki haan par) — PLAYBOOK MID se correlation
 - [x] r389 r070 hi-yield bear survfree (dividend sahit) -> FAIL. HISSA 2 ab sirf i371 baaki.
 - [ ] surv_panel R me dividend nahi (2016+ bhi CLOSE_ADJ) -> RET_1D wala total-return roop surv_panel me option ke roop me jodna (r346 ka flat 1.2% ki jagah)
+- [x] r391 PLAYBOOK + QV (HISSA 4 ka ek hissa) FAIL. HISSA 4 baaki: EPS-growth/PE wale single-stock niyam (test_queue fundamentals-blocked) — robot batch banana
 - [ ] Naye idea ab notebook research/r01b-idea-bank-extra me (r01 bahut bada); kabhi r01 me milana
