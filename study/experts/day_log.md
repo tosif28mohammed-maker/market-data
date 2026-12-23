@@ -695,3 +695,10 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 (4) Robot: collector 85 source, सिर्फ़ Quant India कभी-कभी 403; YouTube RSS फिर ठीक; AI पढ़ाई चालू.
 काम का नया: कुछ नहीं; ख़रीद-बिक्री का कोई नियम नहीं बदला.
 - 2026-12-23 20:41 research: CHAMPION-3 kitaab ki atki tareekh theek (23 Dec line aayi); r383 OPT_BUY_EXP FAIL -> paper band, FUT_EXP sirf mahina-expiry (UNCLEAR); r384 naked strangle poora hafta FAIL. Paper niyam 1 badla (expiry-kharid). Checklist #41. Koi PASS nahi.
+
+### 23 Dec 21:11 source run (ख़र्च के बाद; delisted शेयर समेत data)
+(1) r385 लगातार lower circuit (LiveMint): 2+ दिन ≥4.8% गिरकर low पर बंद share अगले 60 दिन group से 7-10% पीछे (t −7..−10), उतने ही गिरे दूसरे share से भी ~5% पीछे, तीनों दौर; holdout (2024-07+) दिशा वही, छोटा → averaging मत करो (AVOID जानकारी).
+(2) PLAYBOOK में यह छन्नी: +0.1-0.3%/साल (t 1.2-1.6), DD बराबर → अभी analysis में, paper नियम नहीं बदला.
+(3) r386 crude ~20% गिरे तो Bank/Realty: Bank 40d +0.05%, Realty −0.5% → बेकार.
+(4) 128 नए AI-नियम + 451 queue item देखे, 14 claim दर्ज; नए source 0. Robot ठीक (85 source, Quant India कभी-कभी 403).
+काम का नया: कुछ नहीं.

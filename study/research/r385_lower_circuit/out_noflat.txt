@@ -1,0 +1,18 @@
+/home/claude/market-data/study/research/r385_lower_circuit/r385.py:41: RuntimeWarning: Mean of empty slice
+  d[f'x{q}']=F[q][i,j]-np.nanmean(F[q][i,u]);d[f'c{q}']=F[q][i,j]-np.nanmean(F[q][i,nb]) if len(nb) else np.nan
+DEV 2004-Dec23 NOFLAT
+
+== 1-500
+ k2 n 1980 mahine 211 pehle -11% | 20d -5.50 t-7.1 | 60d -7.23 med -11.2 t-7.6 ctl -5.44 t-5.6 | 120d -7.41 t-6.8 ctl -5.87 | peeche 68% | daur60 [-6.4, -16.4, -2.6]
+ k3 n  608 mahine 143 pehle -15% | 20d -5.22 t-3.2 | 60d -6.72 med -11.0 t-4.4 ctl -4.73 t-3.4 | 120d -6.81 t-3.3 ctl -5.22 | peeche 67% | daur60 [-6.7, -16.5, 0.8]
+ k4+ n  205 mahine 75 pehle -20% | 20d -5.41 t-2.6 | 60d -8.92 med -12.2 t-4.8 ctl -6.61 t-3.7 | 120d -10.04 t-4.3 ctl -9.79 | peeche 70% | daur60 [-7.5, -20.8, -3.4]
+
+== 501-1000
+ k2 n 3425 mahine 239 pehle -11% | 20d -4.79 t-8.4 | 60d -7.25 med -10.5 t-7.8 ctl -4.87 t-5.7 | 120d -7.50 t-6.5 ctl -3.38 | peeche 69% | daur60 [-5.6, -14.0, -5.0]
+ k3 n  950 mahine 193 pehle -15% | 20d -4.16 t-3.0 | 60d -5.60 med -10.2 t-2.9 ctl -2.30 t-1.0 | 120d -6.14 t-2.7 ctl -0.85 | peeche 67% | daur60 [-4.8, -10.5, -3.8]
+ k4+ n  290 mahine 110 pehle -20% | 20d -3.93 t-3.0 | 60d -4.43 med -8.7 t-3.2 ctl -2.05 t-1.8 | 120d -6.60 t-3.2 ctl -2.08 | peeche 67% | daur60 [-3.6, -7.7, -4.0]
+
+== 1001-1500
+ k2 n 3059 mahine 196 pehle -11% | 20d -2.72 t-5.2 | 60d -4.39 med -9.4 t-2.3 ctl -1.55 t-1.3 | 120d -4.29 t-3.5 ctl -0.09 | peeche 65% | daur60 [-0.1, -5.1, -4.9]
+ k3 n  658 mahine 167 pehle -16% | 20d -2.33 t-1.0 | 60d -2.36 med -9.2 t0.1 ctl +1.10 t0.8 | 120d -1.86 t-0.1 ctl +3.61 | peeche 66% | daur60 [4.7, -1.6, -4.1]
+ k4+ n  161 mahine 89 pehle -20% | 20d -2.52 t-1.8 | 60d -5.11 med -9.1 t-2.2 ctl -1.42 t-0.7 | 120d -5.54 t-1.5 ctl +1.09 | peeche 67% | daur60 [6.2, -11.5, -4.0]
