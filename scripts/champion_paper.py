@@ -24,7 +24,19 @@ def get(sy):
             if len(c): c.index=pd.to_datetime(c.index).tz_localize(None).normalize();o[s]=c
     return pd.DataFrame(o).sort_index()
 A=get(sorted(set(L)|set(st['combo'])|{'NIFTYBEES','GOLDBEES'}));assert {'NIFTYBEES','GOLDBEES'}<=set(A) and A.shape[1]>150,'data adhoora — kitaab nahi chhui'
+# 23 Dec fix: Yahoo kabhi aakhri dino ki row adhoori deta hai (21 Dec raat: data 17 Dec par ruka, kitaab ki tareekh PEECHHE chali gayi).
+# (1) NIFTYBEES ki aakhri tareekh par jo share khaali hain unhe ek-ek karke dobara lo; (2) tareekh kabhi peeche nahi.
+Tn=A['NIFTYBEES'].dropna().index[-1];miss=[s for s in A.columns if pd.isna(A.at[Tn,s])]
+if A.loc[Tn].notna().mean()<=.6 and miss:
+    print('aakhri din adhoora, dobara:',len(miss))
+    for s in miss:
+        try:
+            c=yf.Ticker(f'{s}.NS').history(period='2y',auto_adjust=True)['Close'].dropna();c.index=pd.to_datetime(c.index).tz_localize(None).normalize();c=c[~c.index.duplicated(keep='last')]
+            A=A.reindex(A.index.union(c.index));A[s]=A[s].combine_first(c)
+        except Exception as e: print(s,e)
 A=A[A['NIFTYBEES'].notna()&(A.notna().mean(axis=1)>.6)];F=A.ffill(limit=5);T=A.index[-1];log=[]
+print('aakhri din',T.date(),'| NIFTYBEES aakhri',Tn.date(),'| bhare',round(float(A.loc[T].notna().mean()),2))
+if st['date'] and str(T.date())<st['date']: raise SystemExit(f'data {T.date()} kitaab ki tareekh {st["date"]} se purana — kitaab nahi chhui')
 if st['date']==str(T.date()): print('pehle hi hua',T);raise SystemExit
 def g(s):   # pichhli tareekh se aaj tak anupaat
     p=F[s][F.index<=st['date']].dropna();n=F[s].dropna();return float(n.iloc[-1]/p.iloc[-1]) if len(p) and len(n) else 1.0
