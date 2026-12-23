@@ -342,7 +342,7 @@ Updated: 2026-12-16 raat (r278+)
 - [x] r167 ORB+trend+discount open (AI-5D8178/BE2690) बेकार; r168 rel vol 5x (AI-1F6188) बेकार, 250dH+≥5x analysis; test_queue 37 nipte (234 waiting)
 - [x] r168 aage — r168c बेकार (control se peeche)
 - [ ] collector: Business Standard markets feed fail (3 Dec 15:20 UTC) — URL badalna
-- [x] (23 Dec deep r491: dono बेकार, target 11%, kharch baad −0.11%/sauda) AI-F0D533/3A015D (pehli 15-min candle ≥₹20cr turnover + pullback). [ ] AI-F503FE (5-min 50/100 EMA + VWAP) — m5_all par test
+- [x] (23 Dec deep r491: dono बेकार, target 11%, kharch baad −0.11%/sauda) AI-F0D533/3A015D (pehli 15-min candle ≥₹20cr turnover + pullback). [x] AI-F503FE (r492 बेकार) (5-min 50/100 EMA + VWAP) — m5_all par test
 
 ## 4 Dec 21:11 run
 - [x] r172 (BB alert, gap reversal, PDH 5m, FII mahina) — चारों बेकार
