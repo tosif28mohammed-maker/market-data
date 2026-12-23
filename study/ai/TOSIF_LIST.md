@@ -55,3 +55,5 @@ Updated: 2026-12-09 23:59 Kuwait. Tosif poochhein "kya pending hai" -> ye list (
 4. Angel API (G8): pehle jaisa pending.
 
 - 21 Dec shaam: 5 site judi. Wikipedia chala (r361). Baaki ke liye aur domain: imdpune.gov.in (monsoon lambi series), hub.arcgis.com + services9.arcgis.com (Hormuz). RBI DBIE: site ka certificate mel nahi khata -> abhi nahi chalega (Tosif kuch nahi kar sakte).
+
+- (23 Dec raat, r392) Sawal: PLAYBOOK ke saath ek 'M52 shadow' paper line (sirf momentum + 52-hafte-high, 15+15 share) chalayein? Purane data me kamai zyada (+6-8%/saal) par girawat gehri aur sabut pakka nahi (t<2). Sirf paper.
