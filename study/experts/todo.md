@@ -585,7 +585,7 @@ Updated: 2026-12-16 raat (r278+)
 - [x] (r393, 23 Dec deep) PEAD-NEG PLAYBOOK guardrail (filing PIT): FAIL (farq ~0). [ ] sector-mukable event-star sirf dead_sector label poore hone par
 - [ ] Condor: pawanmali asli bhaav (robot me) par i42 '1 din pehle' roop + Sensex/Nifty ke abhi ke niyam (weekly Tuesday expiry daur).
 - [ ] COMBO-MID paper (combo_mid_paper.yml): pehla signal 31 Dec 2026, kharid agle din — 2-6 Jan ko jaanchna ki 30 share khareede.
-- [~] IPO dataset (rohandeogaonkar, CC BY): 23 Dec raat kaggle_surv.py me download step joda (push se robot chalega) -> study/ai/ipo_kaggle/*.csv.gz. [x] aaya (963 IPO) -> r401: IPO-01 बेकार, QIB/listing-gain niyam बेकार. [ ] OFS% itihaas (sirf 2024+ bhara) chittorgarh se purana; listing-din issue se neeche -> 60d kamzor ko IPO-LH paper me 'mat lo' report line ki tarah forward
+- [~] IPO dataset (rohandeogaonkar, CC BY): 23 Dec raat kaggle_surv.py me download step joda (push se robot chalega) -> study/ai/ipo_kaggle/*.csv.gz. [x] aaya (963 IPO) -> r401: IPO-01 बेकार, QIB/listing-gain niyam बेकार. [ ] OFS% itihaas (sirf 2024+ bhara) chittorgarh se purana; [x r403: guard nahi, analysis] IPO-LH report me 'listing<issue' aur '>=issue' saude alag ginna (forward)
 - [ ] PIB + Alpha Architect feed 18 Dec 17:54 fail (usi din 05:50/13:46 theek the) → lagataar 3 baar fail ho to URL badlo.
 - [~] dead_sector robot: 18 Dec 225/2,082 label (61 UNKNOWN), free quota khatam; ab roz 5:37 AM Kuwait 20-20 ke batch. ~1,200+ label hone par HISSA 1 chalao; AI label = andaza, 20 namoone haath se jaanchna.
 
