@@ -707,3 +707,4 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 (1) r387: hamara purana r089 'momentum 41%/saal' delisted-sahit data par sirf 20.1%/saal (top-500 ke barabar 13.3, Nifty 8.5), girawat −77% → purane ank me ~21 ank survivorship ki hawa thi. 2005-12 me koi fayda nahi → analysis.
 (2) r387: momentum + 52-hafte-high ke paas (MOM+52wH) top-500 me 27.2%/saal (t 3.5, teeno daur +), baad ka data 12.4% vs 0.7%; rank 201-500 me sabse tez (holdout 20.1% vs 1.4%), bade 200 share me nahi chalta. 16 roop ek saath dekhe isliye holdout saaf nahi → analysis.
 (3) r388: yahi 52w-high hissa PLAYBOOK me jodne se fayda nahi (−1.5 se +2.2 %/saal, t≤1) → बेकार, PLAYBOOK nahi badli.
+(4) r389: 'dividend >3% wale bade share sirf mandi (Nifty<200DMA) me kharido' (r070) delisted-sahit + dividend sahit data 2017-23 par: mandi me 250 din farq sirf +0.5 ank (8 daur, t 0.2), 60 din −2.7 → बेकार. Purana +10 ank hawa tha.

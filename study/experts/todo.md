@@ -728,4 +728,6 @@ Updated: 2026-12-16 raat (r278+)
 ## 23 Dec Budhvaar raat DEEP (r387-r389+)
 - [x] HISSA 2 r089: r387 MOM top-500 survfree -> 20.1% (r089 41% me ~21 ank survivorship hawa); MOM+52wH 27.2% t3.5, holdout 12.4 (analysis). r388 PLAYBOOK + 52wH FAIL.
 - [ ] i425: rank 201-500 MOM+52wH shadow line (paper Tosif ki haan par) — PLAYBOOK MID se correlation
+- [x] r389 r070 hi-yield bear survfree (dividend sahit) -> FAIL. HISSA 2 ab sirf i371 baaki.
+- [ ] surv_panel R me dividend nahi (2016+ bhi CLOSE_ADJ) -> RET_1D wala total-return roop surv_panel me option ke roop me jodna (r346 ka flat 1.2% ki jagah)
 - [ ] Naye idea ab notebook research/r01b-idea-bank-extra me (r01 bahut bada); kabhi r01 me milana
