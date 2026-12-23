@@ -1,0 +1,38 @@
+{
+ "video_id": "GSEwx_NDVjc",
+ "url": "https://www.youtube.com/watch?v=GSEwx_NDVjc",
+ "title": "Swing Trading Strategy with Double Confirmation (Hindi)",
+ "channel": "Aseem Singhal",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-23 05:31",
+ "result": {
+  "title": "Swing Trading Strategy with Double Confirmation (Hindi)",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions that the strategy is based on daily time frame and involves using Super 10 and C indicators.",
+   "The video does not provide specific numbers for entry, exit, or stop-loss levels."
+  ],
+  "rules": [
+   {
+    "rule": "When Super Tank is green and C is above 60, enter the trade. Exit the trade when C is below 40, target 40 points.",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "daily",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "Super Tank green, C above 60",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "swing",
+    "verified": ""
+   }
+  ]
+ }
+}
