@@ -1268,3 +1268,48 @@
 {"rule_id": "FC-432DFF", "spec": {"entry": "(roce > 30)", "side": "long", "hold_months": 12}, "partial": "Quarterly margin streak and FCF payout data not available; tested annual ROCE.", "model": "gemini-3.5-flash-lite"}
 {"rule_id": "FC-21F979", "spec": {"entry": "(peg <= 0.5) & (peg > 0)", "side": "long", "hold_months": 12}, "partial": "", "model": "gemini-3.5-flash-lite"}
 {"rule_id": "FC-73B68C", "spec": {"entry": "(pe >= 40) | (loss == 1)", "side": "long", "hold_months": 12}, "partial": "Cyclical sector classification not available; tested PE and losses on all stocks.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "FC-60BE54", "spec": {"entry": "(inv_g >= 3 * rev_g)", "side": "avoid", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-E11542", "spec": {"entry": "(np_g >= 10) & (np_g <= 12) & (peg >= 0.8) & (peg <= 1.2)", "side": "long", "hold_months": 12}, "partial": "book 30-50% gain not testable", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-6655C3", "spec": {"entry": "(npm > 10) & (fcf > 0)", "side": "long", "hold_months": 12}, "partial": "peer median not testable, net cash not testable", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-60A48C", "spec": null, "partial": "5-yr price CAGR not available", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-6D3C64", "spec": null, "partial": "announcement date not available", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-210912", "spec": null, "partial": "Nifty flat period not available", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-C371D6", "spec": null, "partial": "block deals not available", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-4E4BE1", "spec": null, "partial": "bubble peak not available", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-2D1F6D", "spec": null, "partial": "upgrade data not available", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-38EA9A", "spec": null, "partial": "QIP price not available", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-198DCA", "spec": {"entry": "(np_g > 50) & (np_cagr > 40)", "side": "long", "hold_months": 12}, "partial": "Quarterly EBITDA streak not available; tested using annual net profit growth > 50% and profit CAGR > 40%", "model": "gemini-3.7-flash"}
+{"rule_id": "FC-2BCDFD", "spec": null, "partial": "Event-study around earnings announcement dates not testable with annual fundamentals", "model": "gemini-3.7-flash"}
+{"rule_id": "FC-80617A", "spec": {"entry": "(mcap_rank <= 500) & (pe > 0) & (npm > 0) & (pe * npm < 50)", "side": "long", "hold_months": 12}, "partial": "Top 10% sales-to-price decile proxied within Nifty 500 (mcap_rank <= 500) using Price/Sales < 0.5 (pe * npm < 50)", "model": "gemini-3.7-flash"}
+{"rule_id": "FC-18C7BE", "spec": {"entry": "(mcap_rank <= 500) & (loss == 0) & (pe > 0) & (pe < 30) & (roe > 15) & (roce > 15) & (de < 1)", "side": "long", "hold_months": 12}, "partial": "Top 50 quality composite proxied by ROE > 15%, ROCE > 15%, and D/E < 1 within Nifty 500 P/E < 30 universe", "model": "gemini-3.7-flash"}
+{"rule_id": "FC-04EEF1", "spec": null, "partial": "IPO listing day price, issue price, and subscription data not available", "model": "gemini-3.7-flash"}
+{"rule_id": "FC-21E4AB", "spec": null, "partial": "Pre-announcement deal rumor events and run-up data not available", "model": "gemini-3.7-flash"}
+{"rule_id": "FC-32493A", "spec": null, "partial": "Historical market-wide study of IPOs and wealth concentration since 1994 is not a stock selection rule", "model": "gemini-3.7-flash"}
+{"rule_id": "FC-540406", "spec": {"entry": "(np_cagr > 15) & (rev_cagr > 15) & (roe > 15) & (peg < 1) & (pe > 0)", "side": "long", "hold_months": 12}, "partial": "Historical median P/E per stock not available; proxied undervaluation relative to growth using PEG < 1 for steady growers", "model": "gemini-3.7-flash"}
+{"rule_id": "FC-13795D", "spec": null, "partial": "Quarterly NII growth acceleration and banking sector classification not available", "model": "gemini-3.7-flash"}
+{"rule_id": "AI-C19FCE", "spec": {"entry": "(rev_cagr > 15) & (np_cagr > 15) & (roce > 15)", "side": "long", "hold_months": 12}, "partial": "Sector classification (Auto, Defence, Banking, Energy, Healthcare) not available; tested structural growth core (revenue/profit CAGR > 15%, ROCE > 15%)", "model": "gemini-3.7-flash"}
+{"rule_id": "AI-55AA20", "spec": {"entry": "(rev_g > 20) & (rev_g < 40)", "side": "long", "hold_months": 12}, "partial": "sector not testable", "model": "openai/gpt-oss-20b"}
+{"rule_id": "AI-109AA1", "spec": null, "partial": "specific to Angel One stock, not testable", "model": "openai/gpt-oss-20b"}
+{"rule_id": "AI-DCDFA8", "spec": {"entry": "(de < 0.5) & (mcap_rank <= 20)", "side": "long", "hold_months": 12}, "partial": "deposit franchise and repo-linked books not testable", "model": "openai/gpt-oss-20b"}
+{"rule_id": "AI-86B2D8", "spec": {"entry": "(de > 1) & (mcap_rank > 20)", "side": "avoid", "hold_months": 12}, "partial": "fixed-rate loan books and repo-linked books not testable", "model": "openai/gpt-oss-20b"}
+{"rule_id": "AI-B212CA", "spec": null, "partial": "gold demand not testable", "model": "openai/gpt-oss-20b"}
+{"rule_id": "AI-CBDD91", "spec": null, "partial": "capacity utilisation and export exposure not testable", "model": "openai/gpt-oss-20b"}
+{"rule_id": "AI-A3E007", "spec": {"entry": "(opm > 20) & (npm > 10)", "side": "long", "hold_months": 12}, "partial": "specific companies not testable", "model": "openai/gpt-oss-20b"}
+{"rule_id": "AI-1B6C2A", "spec": {"entry": "(np_g > 1) & (np_g < 3) & (mcap_rank <= 20)", "side": "avoid", "hold_months": 12}, "partial": "sector not testable", "model": "openai/gpt-oss-20b"}
+{"rule_id": "AI-83F8B6", "spec": {"entry": "(np_g > 30)", "side": "long", "hold_months": 12}, "partial": "EBITDA multiples not testable", "model": "openai/gpt-oss-20b"}
+{"rule_id": "AI-DDEED5", "spec": {"entry": "(de > 4)", "side": "avoid", "hold_months": 12}, "partial": "Net Debt to EBITDA not testable", "model": "openai/gpt-oss-20b"}
+{"rule_id": "AI-790F72", "spec": null, "partial": "Gross NPA not available", "model": "openai/gpt-oss-20b"}
+{"rule_id": "AI-C354FB", "spec": null, "partial": "Rental business model data not available", "model": "openai/gpt-oss-20b"}
+{"rule_id": "AI-925052", "spec": {"entry": "(rev_cagr > 40)", "side": "long", "hold_months": 12}, "partial": "management target not available, using rev_cagr", "model": "openai/gpt-oss-20b"}
+{"rule_id": "AI-64B58B", "spec": {"entry": "(ocf_np < 0)", "side": "avoid", "hold_months": 12}, "partial": "inventory growth threshold not defined", "model": "openai/gpt-oss-20b"}
+{"rule_id": "AI-BD9D7C", "spec": {"entry": "(pe < 10) & (fcf < 0)", "side": "avoid", "hold_months": 12}, "partial": "low P/E threshold not defined", "model": "openai/gpt-oss-20b"}
+{"rule_id": "AI-F15B5F", "spec": null, "partial": "footwear classification not available", "model": "openai/gpt-oss-20b"}
+{"rule_id": "AI-77ABDE", "spec": null, "partial": "claim settlement ratio not available", "model": "openai/gpt-oss-20b"}
+{"rule_id": "AI-7FC1A3", "spec": null, "partial": "complaints data not available", "model": "openai/gpt-oss-20b"}
+{"rule_id": "AI-EE1301", "spec": null, "partial": "solvency ratio not available", "model": "openai/gpt-oss-20b"}
+{"rule_id": "AI-0DBC15", "spec": null, "partial": "hospital network data not available", "model": "openai/gpt-oss-20b"}
+{"rule_id": "AI-5CA4BE", "spec": null, "partial": "ICR not available", "model": "openai/gpt-oss-20b"}
+{"rule_id": "AI-17E06C", "spec": null, "partial": "sector, specific stock, delivery info not available", "model": "openai/gpt-oss-20b"}
+{"rule_id": "AI-CF2675", "spec": null, "partial": "per-carat realization not available", "model": "openai/gpt-oss-20b"}
+{"rule_id": "AI-2907FB", "spec": null, "partial": "sales composition not available", "model": "openai/gpt-oss-20b"}
+{"rule_id": "AI-B2425F", "spec": null, "partial": "forward P/E distribution, net equity issuance not available", "model": "openai/gpt-oss-20b"}
