@@ -1,8 +1,8 @@
-# PLAYBOOK paper — 2026-12-21 (asli paisa nahi)
+# PLAYBOOK paper — 2026-12-22 (asli paisa nahi)
 - Kitaab Rs 1,000,000 (MID 500,000, SMALL 500,000) | NIFTYBEES Rs 1,000,000 | shuru 31 Dec 2026 ke signal ke agle din
 - Niyam: har mahine ke aakhri din signal, agle din close par sauda; har hisse me top 15, rank 30 se bahar hone par hi becho; SMALL me kam-delivery share bahar.
 - Aaj ke saude: 0
 - MID ke share (0): abhi koi nahi
-- MID abhi ke top 15 (agar aaj rebalance hota): SBC, AUROPHARMA, SONACOMS, HONASA, ANANDRATHI, GRANULES, GLAND, AJANTPHARM, PVRINOX, IPCALAB, SHYAMMETL, NYKAA, LALPATHLAB, ZYDUSLIFE, NAZARA
+- MID abhi ke top 15 (agar aaj rebalance hota): SBC, AUROPHARMA, HONASA, SONACOMS, GRANULES, ANANDRATHI, GLAND, AJANTPHARM, NYKAA, PVRINOX, SHYAMMETL, LALPATHLAB, IPCALAB, ZYDUSLIFE, KTKBANK
 - SMALL ke share (0): abhi koi nahi
-- SMALL abhi ke top 15 (agar aaj rebalance hota): CEIGALL, AKUMS, ALIVUS, SATIN, MBAPL, STARHEALTH, QUESS, SEAMECLTD, VIJAYA, SUNDRMFAST, TMB, GHCLTEXTIL, GRINDWELL, STYLAMIND, HAPPYFORGE
+- SMALL abhi ke top 15 (agar aaj rebalance hota): CEIGALL, AKUMS, ALIVUS, SATIN, SEAMECLTD, MBAPL, STARHEALTH, VIJAYA, QUESS, SUNDRMFAST, TMB, GHCLTEXTIL, GRINDWELL, STYLAMIND, FINEORG
