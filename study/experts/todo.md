@@ -582,7 +582,7 @@ Updated: 2026-12-16 raat (r278+)
 - [~] (r335/r336, 19 Dec: r123/r137, r305, r312 ho gaye; BAAKI r089, r070, i371 ke alawa purane) HISSA 2: purane survivor-panel 'kaam ka/analysis' niyam survfree par ek saath (r089 MOM top-500, r123 ATH re-break, r137 ath_base, r070 hi-yield bear, r305 IPO guardrail, r312 insider guardrail [insider_trades 329k rows], i371) → robot script.
 - [ ] HISSA 3: auto_tester/group_retest ko survfree panel par chalana (u1000 ki jagah).
 - [ ] HISSA 4: 892 fundamentals-blocked niyam: results_financials (2015-26 timahi PAT/sales/EPS, ghoshna tareekh sahit) se RoE/EPS-growth/PE wale jaanchna.
-- [ ] PEAD-NEG (kharab nateeja → 60 din kharid nahi) ko sirf result-filing PIT + sector-mukable dobara; pass ho to d06 guardrail prastaav.
+- [x] (r393, 23 Dec deep) PEAD-NEG PLAYBOOK guardrail (filing PIT): FAIL (farq ~0). [ ] sector-mukable event-star sirf dead_sector label poore hone par
 - [ ] Condor: pawanmali asli bhaav (robot me) par i42 '1 din pehle' roop + Sensex/Nifty ke abhi ke niyam (weekly Tuesday expiry daur).
 - [ ] COMBO-MID paper (combo_mid_paper.yml): pehla signal 31 Dec 2026, kharid agle din — 2-6 Jan ko jaanchna ki 30 share khareede.
 - [ ] IPO dataset (rohandeogaonkar, CC BY) se r164 IPO-01 issue-price wala test dobara.

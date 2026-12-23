@@ -712,3 +712,4 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 (6) r391: PLAYBOOK me sasta/achhi-kamai (quality-value) jodna — mila score ya alag aadhi kitaab — kamai 0 se +5%/saal (t≤1.2) par girawat −35 se −42..−58% → बेकार, PLAYBOOK nahi badli.
 (7) Robot suraksha: CHAMPION-3 wali 'tareekh peeche' galti se bachne ka guard COMBO-MID, PLAYBOOK aur r318 paper script me bhi laga diya (purana data aaye to kitaab nahi chhooti).
 (8) r392: sirf 'momentum + 52-hafte-high ke paas' wala score PLAYBOOK ki jagah: tax-kharch ke baad 2017-24 me 35-38%/saal vs 28-30% (8 me se 8 roop aage), par t 1.2-1.9 aur girawat −39..−47 vs −32..−35 → अभी analysis में; PLAYBOOK nahi badli. Sawal Tosif se: iski shadow paper line chalayein?
+(9) r393: PLAYBOOK me 'pichhle 60 din me bahut kharab nateeja aaya ho to share mat lo' — farq lagbhag 0 (−0.6 se +1.0 %/saal) → बेकार; momentum wale share me kharab nateeja kam hi hota hai.
