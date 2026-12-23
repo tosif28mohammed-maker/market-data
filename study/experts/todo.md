@@ -729,7 +729,7 @@ Updated: 2026-12-16 raat (r278+)
 - [x] HISSA 2 r089: r387 MOM top-500 survfree -> 20.1% (r089 41% me ~21 ank survivorship hawa); MOM+52wH 27.2% t3.5, holdout 12.4 (analysis). r388 PLAYBOOK + 52wH FAIL.
 - [~] i425 → r392: M52 (MOM+52wH) PLAYBOOK mashin me 8/8 roop +3..+8%/saal par t<2, DD 4-15 ank gehri → analysis. [ ] Tosif se poochhna: PLAYBOOK ke saath 'M52 shadow' paper line (31 Dec signal se)? TOSIF_LIST me likha
 - [x] r389 r070 hi-yield bear survfree (dividend sahit) -> FAIL. HISSA 2 ab sirf i371 baaki.
-- [ ] surv_panel R me dividend nahi (2016+ bhi CLOSE_ADJ) -> RET_1D wala total-return roop surv_panel me option ke roop me jodna (r346 ka flat 1.2% ki jagah)
+- [x] (r399) surv_panel dividend: PLAYBOOK picks asli yield ~0.9% (sim 1.2%) -> farq ~0.3 ank/saal kam; faisla nahi badla. [ ] chahe to surv_panel me TR=1 option (RET_1D 2016+)
 - [x] r391 PLAYBOOK + QV (HISSA 4 ka ek hissa) FAIL. HISSA 4 baaki: EPS-growth/PE wale single-stock niyam (test_queue fundamentals-blocked) — robot batch banana
 - [x] r394 i415 badi block bikri: FPI kharid-mauka बेकार; non-FPI >=1% bikri 120d -4.1 (t-3.3) analysis. [x] r395 supply guardrail PLAYBOOK me FAIL (thoda nuksaan)
 - [x] r396 i330 Defence PSU budget dip-kharid FAIL. [ ] forward 1 Feb 2027: defence PSU tokri pre5/d0/x5/x20 vs top-500 EW (r396.py me 2027 jod kar)
