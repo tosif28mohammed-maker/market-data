@@ -16,7 +16,14 @@ for s in syms+['NIFTYBEES']:
             break
         except Exception: time.sleep(4)
 if 'NIFTYBEES' not in px: print('NIFTYBEES bhaav nahi');sys.exit(1)
-nb=px.pop('NIFTYBEES').dropna();D=nb.index;miss=[s for s in cand if s not in px]
+nb=px.pop('NIFTYBEES').dropna();fill=''
+try:   # 22 Dec 2026: Yahoo ne NIFTYBEES ke taaze din nahi diye -> chhoote din Nifty (^NSEI) ki chaal se jodo
+    ni=yf.Ticker('^NSEI').history(period='3mo',auto_adjust=True).Close.dropna();ni.index=ni.index.tz_localize(None).normalize();ni=ni[~ni.index.duplicated(keep='last')]
+    if len(ni) and ni.index[-1]>nb.index[-1] and len(ni.loc[:nb.index[-1]]):
+        ext=ni.loc[ni.index>nb.index[-1]];nb=pd.concat([nb,nb.iloc[-1]*ext/ni.loc[:nb.index[-1]].iloc[-1]]);fill=f"; NIFTYBEES {len(ext)} din Nifty se joda ({ext.index[0].date()}..{ext.index[-1].date()})"
+        print('NIFTYBEES purana tha'+fill)
+except Exception as e: print('Nifty fallback nahi chala',e)
+D=nb.index;miss=[s for s in cand if s not in px]
 if len(px)<.5*len(syms): print('bhaav adhoore',len(px),len(syms));sys.exit(1)
 sig={}
 for s in cand:
@@ -49,4 +56,4 @@ json.dump(st,open(P+'state.json','w'),indent=1)
 if H_: q=P+'history.csv';pd.DataFrame(H_,columns=['date','ipo_lh','niftybees']).to_csv(q,mode='a',header=not os.path.exists(q),index=False)
 if tr: q=P+'trades.csv';pd.DataFrame(tr).to_csv(q,mode='a',header=not os.path.exists(q),index=False)
 rec=[(k,v) for k,v in sorted(sig.items()) if k>=str((now-pd.Timedelta(days=15)).date())]
-open(P+'report.md','w').write(f"# IPO-LH paper — {D[-1].date()} (asli paisa nahi)\n- Kitaab Rs {(H_[-1][1] if H_ else st['cash']+sum(p['qty']*p['last'] for p in st['pos'].values())):,.0f} | NIFTYBEES Rs {(H_[-1][2] if H_ else CAP):,.0f} | shuru {st['start'] or START+' ka intezaar'}\n- Pakde hue {len(st['pos'])}: {', '.join(st['pos'])}\n- Nazar me IPO {len(cand)} (bhaav mila {len(cand)-len(miss)}); bina bhaav: {', '.join(miss[:15])}\n- Pichhle 15 din ke signal: {rec}\n");print(open(P+'report.md').read())
+open(P+'report.md','w').write(f"# IPO-LH paper — {D[-1].date()} (asli paisa nahi)\n- Kitaab Rs {(H_[-1][1] if H_ else st['cash']+sum(p['qty']*p['last'] for p in st['pos'].values())):,.0f} | NIFTYBEES Rs {(H_[-1][2] if H_ else CAP):,.0f} | shuru {st['start'] or START+' ka intezaar'}{fill}\n- Pakde hue {len(st['pos'])}: {', '.join(st['pos'])}\n- Nazar me IPO {len(cand)} (bhaav mila {len(cand)-len(miss)}); bina bhaav: {', '.join(miss[:15])}\n- Pichhle 15 din ke signal: {rec}\n");print(open(P+'report.md').read())
