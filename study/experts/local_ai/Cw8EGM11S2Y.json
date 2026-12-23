@@ -1,0 +1,39 @@
+{
+ "video_id": "Cw8EGM11S2Y",
+ "url": "https://www.youtube.com/watch?v=Cw8EGM11S2Y",
+ "title": "Monthly Option Selling | Hedged Strategy for Working Professionals | best nifty option strategy",
+ "channel": "Neu Markets",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-23 19:20",
+ "result": {
+  "title": "Monthly Option Selling | Hedged Strategy for Working Professionals | best nifty option strategy",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions various methods for selecting strike prices, but no specific rules are provided.",
+   "No specific entry, exit, or stop-loss levels are mentioned."
+  ],
+  "rules": [
+   {
+    "rule": "Select strike prices between 1.5 to 2 delta in the current month, and sell options around 2 delta when premium is low. Exit when 4% return is achieved.",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "monthly",
+    "entry": "number nahi diya",
+    "exit": "4% return",
+    "stop": "number nahi diya",
+    "conditions": "premium balance, delta basis",
+    "testable": "partly",
+    "data_needed": "daily premium levels, delta levels",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "low",
+    "kind": "positional",
+    "group": "options",
+    "verified": ""
+   }
+  ],
+  "type": "options"
+ }
+}
