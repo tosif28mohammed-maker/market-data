@@ -53,3 +53,14 @@ for q in ('r326b_condor_real/r326b.py','r353_monthly_opt/r353.py'):   # asli opt
     D=f'{ROOT}/study/research/{q.split("/")[0]}'
     if os.path.exists(D+'/out.txt') and os.environ.get('FORCE')!='1': continue
     c,o=run(f'OPT={TMP}/opt python {ROOT}/study/research/{q}');open(D+'/out.txt','w').write(o+'\n')
+# 23 Dec 2026 (Wed deep): IPO mainboard 20 saal (rohandeogaonkar, CC BY 4.0) -> study/ai/ipo_kaggle/ (r164 IPO-01 issue-price jaanch ke liye). Ek baar.
+IQ=ROOT+'/study/ai/ipo_kaggle'
+if not os.path.isdir(IQ) or os.environ.get('FORCE')=='1':
+    os.makedirs(IQ,exist_ok=True);c,o=run(f'kaggle datasets download -d rohandeogaonkar/india-mainboard-ipos-20yr -p {TMP}/ipo --unzip | tail -1')
+    for f in glob.glob(f'{TMP}/ipo/**/*',recursive=True):
+        if os.path.isfile(f) and os.path.getsize(f)<40_000_000:
+            n=os.path.basename(f)
+            if n.endswith('.csv'):
+                with open(f,'rb') as a,gzip.open(f'{IQ}/{n}.gz','wb',6) as b: shutil.copyfileobj(a,b)
+            elif n.lower().endswith(('.md','.txt','.json')): shutil.copy(f,IQ)
+    open(IQ+'/README.md','a').write(f"\nrohandeogaonkar/india-mainboard-ipos-20yr (Kaggle), CC BY 4.0 — attribution: Rohan Deogaonkar. Download {pd.Timestamp.now().date()} rc {c}\n")
