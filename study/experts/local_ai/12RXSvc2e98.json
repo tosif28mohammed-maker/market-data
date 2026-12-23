@@ -1,0 +1,55 @@
+{
+ "video_id": "12RXSvc2e98",
+ "url": "https://www.youtube.com/watch?v=12RXSvc2e98",
+ "title": "Change in OI master class in option trading for beginners  / option trading",
+ "channel": "TRADING TECH",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-23 07:03",
+ "result": {
+  "title": "Change in OI master class in option trading for beginners",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video discusses OI and Change in OI data, explaining their differences and usage in trading. It mentions that OI data shows the overall open interest in an option, while Change in OI data shows the change in open interest for a particular day. It also explains how traders can use Change in OI data to understand the market view of call and put writers and make trading decisions based on that view."
+  ],
+  "rules": [
+   {
+    "rule": "Nifty 50 is trading at 24000. Put side Change in OI is -1000 and Call side Change in OI is 120000. Put sellers are exiting their 19000 position and Call sellers are adding 120000 positions. This indicates that the 24100 level is a strong resistance for option buyers and there is a higher chance of the market going below this level.",
+    "type": "positional",
+    "market": "Nifty 50",
+    "timeframe": "daily",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "Put side Change in OI -1000, Call side Change in OI 120000",
+    "testable": "yes",
+    "data_needed": "daily OI data",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "OI analysis",
+    "verified": ""
+   },
+   {
+    "rule": "Call side Change in OI is -36000 and Put side Change in OI is 11800. Call sellers are exiting their 36000 position and Put sellers are adding 11800 positions. This indicates that the 23900 level is a strong support for option buyers and there is a higher chance of the market going above this level.",
+    "type": "positional",
+    "market": "Nifty 50",
+    "timeframe": "daily",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "Call side Change in OI -36000, Put side Change in OI 11800",
+    "testable": "yes",
+    "data_needed": "daily OI data",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "OI analysis",
+    "verified": ""
+   }
+  ]
+ }
+}
