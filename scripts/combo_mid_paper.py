@@ -25,6 +25,7 @@ C=pd.DataFrame(cl).sort_index();TV=pd.DataFrame(vo).reindex(C.index);C=C[C.notna
 if nb is not None: TV=TV.drop(columns='NIFTYBEES',errors='ignore')
 if len(C.columns)<600: print('bhaav adhoore',C.shape);sys.exit(1)
 D=C.index;px=C.ffill(limit=5);st=json.load(open(P+'state.json')) if os.path.exists(P+'state.json') else dict(cash=CAP,pos={},last_signal=None,start=None)
+if os.path.exists(P+'history.csv') and len(pd.read_csv(P+'history.csv')) and str(pd.read_csv(P+'history.csv').date.max())>str(D[-1].date()): print('data',D[-1].date(),'kitaab ki aakhri tareekh se purana — kitaab nahi chhui (23 Dec guard)');sys.exit(0)
 me=[i for i in range(len(D)-1) if D[i].month!=D[i+1].month];i=me[-1];sig=str(D[i].date());tr=[]
 for s,p in st['pos'].items():   # bonus/split/dividend: aaj ki adj series me kharid-din ka bhaav -> qty dobara
     d=pd.Timestamp(p['date'])

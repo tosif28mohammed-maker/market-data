@@ -65,6 +65,7 @@ sf=f'{P}/r318_state.json'; bf=f'{P}/r318_book.csv'
 st=json.load(open(sf)) if os.path.exists(sf) else {'last_week':None,'books':{b:{'cash':CAP,'pos':{}} for b in BOOKS},'pending':[]}
 book=pd.read_csv(bf) if os.path.exists(bf) else pd.DataFrame(columns=['book','symbol','industry','signal_week','buy_week','buy','sell_week','sell','reason','ret_pct','pnl_rs'])
 if st['last_week']==wks: print('is hafte ka kaam ho chuka',wks); sys.exit(0)
+if st['last_week'] and wks<st['last_week']: print('data hafta',wks,'kitaab',st['last_week'],'se purana — kitaab nahi chhui (23 Dec guard)'); sys.exit(0)
 px=Cw.loc[wk]
 rows=[]
 for b,cfg in BOOKS.items():

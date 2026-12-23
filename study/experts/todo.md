@@ -712,7 +712,7 @@ Updated: 2026-12-16 raat (r278+)
 
 ## 23 Dec 20:41 research run (r383-r384)
 - [x] BUG theek: CHAMPION-3 kitaab 22 Dec ko ruki thi — 21 Dec raat ki run ko Yahoo se data sirf 17 Dec tak mila, kitaab ki tareekh PEECHHE (17 Dec) chali gayi, 22 Dec run 'pehle hi hua' kehkar nikal gayi. champion_paper.py: tareekh kabhi peeche nahi + adhoora aakhri din ek-ek share se dobara. Haath se chalaya: 23 Dec line aayi (kitaab ₹9,91,144 vs Nifty ₹9,92,345).
-- [ ] Yahi 'tareekh peeche' khatra baaki yfinance kitaabon me (mom, r318, playbook, combo_mid, metals52w, breadth) — har ek me same guard lagana
+- [x] (23 Dec deep) 'tareekh peeche' guard: combo_mid, playbook (history.csv ki aakhri tareekh > data ki aakhri -> kitaab nahi chhuti), r318 (hafta peeche -> exit). breadth/metals52w pehle se 'sirf naye din' wale (theek). [ ] mom_paper: today=ghadi ki tareekh (data ki nahi) — month-end par data adhoora ho to galat bhaav; dekhna. [ ] 24-26 Dec ke robot run me teeno guard wali scripts bina error chali — jaanchna
 - [x] r383 (i417): OPT_BUY_EXP FAIL (proxy -9.6pt DEV) -> paper nayi entry band 24 Dec se; FUT_EXP weekly FAIL, sirf mahina-expiry par jaari (UNCLEAR, old t2.95, 2019-24 t0.4) -> forward ginti
 - [x] r384: paper OPT_SELL naked strangle poora hafta FAIL (DEV +5.2 t0.8, HOLD -6.8); IC ±500 UNCLEAR
 - [ ] 24 Dec: paper OPT_SELL nayi entry band (d06 next_ideas, kal ka 1 badlaav); HEDGE_IC (wing +300) asli bhaav par alag jaanch (data ATM±10 seema)

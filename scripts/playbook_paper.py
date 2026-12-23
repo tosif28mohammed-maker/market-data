@@ -53,6 +53,7 @@ def ranks(i):
             g=DL.reindex(c);low=g.rank(pct=True)<=.2;sc=sc[~low.reindex(sc.index).fillna(False)]
         out[nm]=sc.sort_values(ascending=False)
     return out
+if os.path.exists(P+'history.csv') and len(pd.read_csv(P+'history.csv')) and str(pd.read_csv(P+'history.csv').date.max())>str(D[-1].date()): print('data',D[-1].date(),'kitaab ki aakhri tareekh se purana — kitaab nahi chhui (23 Dec guard)');sys.exit(0)
 st=json.load(open(P+'state.json')) if os.path.exists(P+'state.json') else {nm:dict(cash=sv['cap'],pos={}) for nm,sv in SLEEVES.items()}|dict(last_signal=None,start=None)
 me=[i for i in range(len(D)-1) if D[i].month!=D[i+1].month];i=me[-1];sig=str(D[i].date());tr=[]
 for nm in SLEEVES:
