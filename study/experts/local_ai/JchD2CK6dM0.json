@@ -1,0 +1,38 @@
+{
+ "video_id": "JchD2CK6dM0",
+ "url": "https://www.youtube.com/watch?v=JchD2CK6dM0",
+ "title": "3 Minute NIFTY Scalping Strategy | Find High Probability Trades in Minutes",
+ "channel": "Dhan ⚡",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-23 16:50",
+ "result": {
+  "title": "3 Minute NIFTY Scalping Strategy | Find High Probability Trades in Minutes",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions using NIFTY 50 futures and 1-minute time frame.",
+   "Video suggests using 100 EMA as a filter."
+  ],
+  "rules": [
+   {
+    "rule": "In 3-minute timeframe, if NIFTY candles are above 100 EMA, enter long. If NIFTY candles are below 100 EMA, enter short. Target is 10 points in the direction of the trade. If 100 EMA is touched, re-enter in the opposite direction with 1:1 target.",
+    "type": "positional",
+    "market": "NIFTY 50 futures",
+    "timeframe": "3 minutes",
+    "entry": "NIFTY candles above 100 EMA, NIFTY candles below 100 EMA",
+    "exit": "N/A",
+    "stop": "number nahi diya",
+    "conditions": "100 EMA",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "scalping",
+    "verified": ""
+   }
+  ]
+ }
+}
