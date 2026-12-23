@@ -17,18 +17,24 @@ for s in syms+['NIFTYBEES']:
         except Exception: time.sleep(4)
 if 'NIFTYBEES' not in px: print('NIFTYBEES bhaav nahi');sys.exit(1)
 nb=px.pop('NIFTYBEES').dropna();fill=''
-try:   # 22 Dec 2026: Yahoo ne NIFTYBEES ke taaze din nahi diye -> chhoote din Nifty (^NSEI) ki chaal se jodo
-    ni=yf.Ticker('^NSEI').history(period='3mo',auto_adjust=True).Close.dropna();ni.index=ni.index.tz_localize(None).normalize();ni=ni[~ni.index.duplicated(keep='last')]
-    if len(ni) and ni.index[-1]>nb.index[-1] and len(ni.loc[:nb.index[-1]]):
-        ext=ni.loc[ni.index>nb.index[-1]];nb=pd.concat([nb,nb.iloc[-1]*ext/ni.loc[:nb.index[-1]].iloc[-1]]);fill=f"; NIFTYBEES {len(ext)} din Nifty se joda ({ext.index[0].date()}..{ext.index[-1].date()})"
-        print('NIFTYBEES purana tha'+fill)
-except Exception as e: print('Nifty fallback nahi chala',e)
-try:   # 23 Dec: Yahoo ^NSEI bhi peeche ho to repo ki data/NIFTY.csv (daily robot) se
+# 22-23 Dec 2026: Yahoo ka NIFTYBEES kabhi taaze din ya beech ke din chhod deta hai -> chhoote din Nifty ki chaal se bharo
+# (pehle Yahoo ^NSEI, phir repo ki data/NIFTY.csv jo daily robot likhta hai)
+ix=pd.Series(dtype=float)
+try:
+    ni=yf.Ticker('^NSEI').history(period='3mo',auto_adjust=True).Close.dropna();ni.index=ni.index.tz_localize(None).normalize();ix=ni[~ni.index.duplicated(keep='last')]
+except Exception as e: print('^NSEI nahi mila',e)
+try:
     nf=pd.read_csv(R+'/data/NIFTY.csv',parse_dates=['date']).set_index('date').close.dropna();nf=nf[~nf.index.duplicated(keep='last')]
-    if len(nf) and nf.index[-1]>nb.index[-1] and len(nf.loc[:nb.index[-1]]):
-        ext=nf.loc[nf.index>nb.index[-1]];nb=pd.concat([nb,nb.iloc[-1]*ext/nf.loc[:nb.index[-1]].iloc[-1]]);fill+=f"; {len(ext)} din repo NIFTY.csv se ({ext.index[0].date()}..{ext.index[-1].date()})"
-        print('NIFTY.csv se joda',len(ext))
-except Exception as e: print('NIFTY.csv fallback nahi chala',e)
+    ix=ix.combine_first(nf) if len(ix) else nf
+except Exception as e: print('NIFTY.csv nahi mila',e)
+if len(ix):
+    ix=ix.sort_index();new_d=[d for d in ix.index if d>nb.index[0] and d not in nb.index];added=[]
+    for d in new_d:
+        prev=[q for q in nb.index if q<d and q in ix.index]
+        if not prev: continue
+        q=prev[-1];nb.loc[d]=nb.loc[q]*ix.loc[d]/ix.loc[q];nb=nb.sort_index();added.append(d)
+    if added:
+        fill=f"; NIFTYBEES ke {len(added)} chhoote din Nifty se bhare (aakhri {added[-1].date()})";print(fill)
 D=nb.index;miss=[s for s in cand if s not in px]
 if len(px)<.5*len(syms): print('bhaav adhoore',len(px),len(syms));sys.exit(1)
 sig={}
@@ -57,7 +63,7 @@ for i,d in enumerate(D):
         st['seen'].append(s);b=at(s,d);amt=min(eq/K,st['cash'])
         if not b or len(st['pos'])>=K or amt<eq/K*.5: tr.append(dict(date=str(d.date()),symbol=s,side='CHHODA (jagah nahi)',price=b,ret_pct=None));continue
         st['cash']-=amt;n=amt*(1-COST);st['pos'][s]=dict(amt=n,qty=n/b,buy=b,last=b,date=str(d.date()));tr.append(dict(date=str(d.date()),symbol=s,side='KHARIDA',price=round(b,2),ret_pct=None))
-    eq=st['cash']+sum(p['qty']*p['last'] for p in st['pos'].values());H_.append((str(d.date()),round(eq),round(CAP*nb.iloc[i]/nb.loc[st['start']])));st['last']=str(d.date())
+    eq=st['cash']+sum(p['qty']*p['last'] for p in st['pos'].values());H_.append((str(d.date()),round(eq),round(CAP*nb.iloc[i]/nb.asof(pd.Timestamp(st['start'])))));st['last']=str(d.date())
 json.dump(st,open(P+'state.json','w'),indent=1)
 if H_: q=P+'history.csv';pd.DataFrame(H_,columns=['date','ipo_lh','niftybees']).to_csv(q,mode='a',header=not os.path.exists(q),index=False)
 if tr: q=P+'trades.csv';pd.DataFrame(tr).to_csv(q,mode='a',header=not os.path.exists(q),index=False)
