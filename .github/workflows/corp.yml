@@ -12,4 +12,4 @@ jobs:
       - run: python scripts/corp_actions.py
       - run: |
           git config user.name "market-data-bot"; git config user.email "actions@users.noreply.github.com"
-          git add data/corp; git commit -m "corp $(date -u +%Y-%m-%d_%H%M)" || true; git pull --rebase || true; git push
+          git add data/corp; git commit -m "corp $(date -u +%Y-%m-%d_%H%M)" || true; for i in 1 2 3 4 5; do git pull --rebase --autostash origin main && git push origin main && exit 0; sleep $((RANDOM % 20 + 5)); done; exit 1

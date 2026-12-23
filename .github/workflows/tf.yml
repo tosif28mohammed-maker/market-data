@@ -18,4 +18,4 @@ jobs:
           TELEGRAM_CHAT: ${{ secrets.TELEGRAM_CHAT }}
       - run: |
           git config user.name "market-data-bot"; git config user.email "actions@users.noreply.github.com"
-          git add data/tf_scan.csv data/tf_zone.csv data/checklist.md data/decision.md data/decision.csv; git commit -m "tf $(date -u +%Y-%m-%d_%H%M)" || true; git pull --rebase || true; git push
+          git add data/tf_scan.csv data/tf_zone.csv data/checklist.md data/decision.md data/decision.csv; git commit -m "tf $(date -u +%Y-%m-%d_%H%M)" || true; for i in 1 2 3 4 5; do git pull --rebase --autostash origin main && git push origin main && exit 0; sleep $((RANDOM % 20 + 5)); done; exit 1
