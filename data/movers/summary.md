@@ -1,39 +1,39 @@
-# Movers review — 20 din ka hisaab
+# Movers review — 21 din ka hisaab
 
       shares  robot_list  news_pehle  andhera
 side                                         
-DOWN     344          12          18       40
-UP       344           5          17       19
+DOWN     364          12          19       40
+UP       364           5          17       18
 
 (%) robot_list = hamari kharid list mein the; news_pehle = 9:15 se pehle hamari files mein khabar; andhera = koi ishaara nahi
 
 ## Wajah (sab din)
 cause
-pata nahi (khabar nahi mili)    272
-nateeje (results)               197
-deal / M&A / stake               45
-poora sector                     42
-order / contract                 39
+pata nahi (khabar nahi mili)    284
+nateeje (results)               202
+deal / M&A / stake               49
+poora sector                     44
+order / contract                 43
+brokerage call / target          29
 poora bazaar                     27
-brokerage call / target          25
-regulator / court / FDA          16
-sector / policy                  15
-corporate action                 10
+regulator / court / FDA          21
+sector / policy                  16
+corporate action                 13
 
 ## Jin sources ne khabar di (andhere wale shares) — inhe news robot mein jodna
 g_source
 scanx.trade           25
 MarketsMojo           18
-Univest               14
+Univest               16
+The Economic Times     8
 Business Standard      8
 HDFC Sky               7
-The Economic Times     7
 TradingView            7
 Yahoo Finance UK       6
+Multibagg AI           5
 Equitymaster           5
-Multibagg AI           4
+Livemint               4
 CNBC TV18              4
-Livemint               3
 Kalkine India          3
+Upstox                 3
 Kotak Neo              3
-Simply Wall St         2
