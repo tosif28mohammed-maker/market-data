@@ -1,4 +1,4 @@
-# r390 (24 Dec 2026): r175 ko ASLI debt se dohraya — NIFTY GS 10YR total-return index (HF daily, 2001-Nov 2026; data-kami G-GSEC band, RBI ke bina). Baaki niyam same.
+# r495 (24 Dec 2026): r175 ko ASLI debt se dohraya — NIFTY GS 10YR total-return index (HF daily, 2001-Nov 2026; data-kami G-GSEC band, RBI ke bina). Baaki niyam same.
 # r175 (expert claim, data/news 5 Dec 2026, Livemint: "Split your money equally across 5 assets and rebalance yearly").
 # RULE WRITTEN BEFORE RESULTS (5 Dec 2026):
 # Portfolio EQ5 = 20% each, rebalanced on the first trading day of each calendar year, in INR:
@@ -46,4 +46,4 @@ for k in ['EQ5','EQ5b','60/40']:
     out.append(f"rolling 5y {k} beats NIFTY {np.mean(r5>0)*100:.0f}% of {len(r5)} windows; median diff {r5.median()*100:+.1f}pp (5y total)")
 for k in P: 
     y=P[k].resample('YE').last().pct_change().dropna(); out.append(f"{k} last 3 yrs: "+', '.join(f"{d.year}:{v*100:+.1f}" for d,v in y.tail(3).items()))
-open(OUT+'/r390_out.txt','w').write('\n'.join(out)); print('\n'.join(out))
+open(OUT+'/r495_out.txt','w').write('\n'.join(out)); print('\n'.join(out))
