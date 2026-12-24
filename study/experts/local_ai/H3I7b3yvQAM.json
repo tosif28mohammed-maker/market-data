@@ -1,0 +1,61 @@
+{
+ "video_id": "H3I7b3yvQAM",
+ "url": "https://www.youtube.com/watch?v=H3I7b3yvQAM",
+ "title": "NIFTY Moved 12% in One Direction! | Iron Condor Strategy & Nov 2026 Backtest",
+ "channel": "Edge Over Tips",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-24 11:36",
+ "result": {
+  "strategy": "Risk-reward optimized trade with a 1:2 risk-reward ratio",
+  "initial_position": {
+   "type": "Call",
+   "strike_price": 23600,
+   "entry_price": 1.9,
+   "risk_reward_ratio": 1.9,
+   "max_loss": 6.3,
+   "capital": 1000000
+  },
+  "adjustments": [
+   {
+    "date": "2023-09-20 14:00",
+    "type": "Sell Call",
+    "strike_price": 23600,
+    "entry_price": 1.8,
+    "new_price": 1.7,
+    "max_loss": 0.5,
+    "profit": 1.3
+   },
+   {
+    "date": "2023-09-20 16:00",
+    "type": "Sell Put",
+    "strike_price": 23600,
+    "entry_price": 0.17,
+    "new_price": 0.16,
+    "max_loss": 0.5,
+    "profit": 0.8
+   },
+   {
+    "date": "2023-09-21 10:30",
+    "type": "Sell Call",
+    "strike_price": 23600,
+    "entry_price": 0.17,
+    "new_price": 0.16,
+    "max_loss": 0.5,
+    "profit": 0.8
+   }
+  ],
+  "final_position": {
+   "type": "Sell Call",
+   "strike_price": 23600,
+   "entry_price": 0.16,
+   "max_loss": 0.5,
+   "profit": 0.8,
+   "capital": 1000000
+  },
+  "profit_loss": {
+   "initial": -553,
+   "final": 447
+  }
+ }
+}
