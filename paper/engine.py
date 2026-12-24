@@ -246,7 +246,7 @@ for day in todo:
         if 11<=vix<=22:
             sig=S*vix/100*math.sqrt(7/365); ck=math.ceil((S+sig)/50)*50; pk=math.floor((S-sig)/50)*50
             # 24 Dec 2026 (d06, r384): OPT_SELL naked strangle nayi entry band (asli bhaav DEV +5.2pt t0.8, HOLD -6.8pt). HEDGE_IC jaari.
-            for st,legs in ((('OPT_SELL',[('C',ck,-1,nexp),('P',pk,-1,nexp)]),) if str(day.date())<=EXP_STOP else ())+(('HEDGE_IC',[('C',ck,-1,nexp),('P',pk,-1,nexp),('C',ck+300,1,nexp),('P',pk-300,1,nexp)]),)):
+            for st,legs in ((('OPT_SELL',[('C',ck,-1,nexp),('P',pk,-1,nexp)]),) if str(day.date())<=EXP_STOP else ())+(('HEDGE_IC',[('C',ck,-1,nexp),('P',pk,-1,nexp),('C',ck+300,1,nexp),('P',pk-300,1,nexp)]),):
                 v=opt_val(legs,S,day,vix)
                 state['open'].append(dict(id=nid(),strategy=st,symbol=f'NIFTY {pk}PE/{ck}CE'+(' +wings' if st=='HEDGE_IC' else ''),side='Sell',qty=LOT,entry_date=str(day.date()),
                     entry_price=round(-v,2),entry_val=v,legs=[(a,k,q,str(e.date())) for a,k,q,e in legs],expiry=str(nexp.date()),days=0,sl=None,target=None,note=f'credit {-v:.1f} pts, VIX {vix:.1f}'))
