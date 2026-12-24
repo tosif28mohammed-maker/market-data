@@ -36,7 +36,7 @@ if A.loc[Tn].notna().mean()<=.6 and miss:
         except Exception as e: print(s,e)
 A=A[A['NIFTYBEES'].notna()&(A.notna().mean(axis=1)>.6)];F=A.ffill(limit=5);T=A.index[-1];log=[]
 print('aakhri din',T.date(),'| NIFTYBEES aakhri',Tn.date(),'| bhare',round(float(A.loc[T].notna().mean()),2))
-if st['date'] and str(T.date())<st['date']: raise SystemExit(f'data {T.date()} kitaab ki tareekh {st["date"]} se purana — kitaab nahi chhui')
+if st['date'] and str(T.date())<st['date']: print(f'data {T.date()} kitaab ki tareekh {st["date"]} se purana — kitaab nahi chhui');raise SystemExit(0)   # 24 Dec: ye galti nahi, fail mail na bane
 if st['date']==str(T.date()): print('pehle hi hua',T);raise SystemExit
 def g(s):   # pichhli tareekh se aaj tak anupaat
     p=F[s][F.index<=st['date']].dropna();n=F[s].dropna();return float(n.iloc[-1]/p.iloc[-1]) if len(p) and len(n) else 1.0
