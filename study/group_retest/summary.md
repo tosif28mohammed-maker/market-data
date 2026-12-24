@@ -1,6 +1,6 @@
-# Group + per-share re-test — robot (2026-12-23)
+# Group + per-share re-test — robot (2026-12-24)
 
-Niyam jaanche: 807 | SUCCESS (koi group ya kai shares par, placebo se zyada): 263 | FAIL: 533
+Niyam jaanche: 846 | SUCCESS (koi group ya kai shares par, placebo se zyada): 273 | FAIL: 562
 
 ## SUCCESS list (aage Claude judge kare; holdout column dekho)
 
@@ -267,6 +267,16 @@ Niyam jaanche: 807 | SUCCESS (koi group ya kai shares par, placebo se zyada): 26
 - FC-BE809B rsi2 above 90 below 200 sma short: groups [TOP50(V+0.48/H0.161)] | shares 33 (tukke se ~36.3)
 - FC-434667 rsi2 below 10 above 200 sma buy: groups [TOP50(V+0.32/H-0.57);LARGE(V+0.27/H0.165);IND:Oil Gas & Consumable Fue(V+0.72/H-0.316);IND:Automobile and Auto Comp(V+0.69/H0.096);IND:Fast Moving Consumer Goo(V+0.15/H0.222);IND:Healthcare(V+0.49/H0.301);IND:Metals & Mining(V+0.32/H0.813);IND:Capital Goods(V+0.62/H-0.506);IND:Construction Materials(V+0.12/H-0.331)] | shares 81 (tukke se ~16.7)
 - FC-A49C23 rsi2 above 90 below 200 sma short: groups [TOP50(V+0.47/H0.324)] | shares 42 (tukke se ~32.3)
+- FC-FFE256 pullback to 20 ema uptrend buy: groups [IND:Consumer Durables(V+0.08/H-0.471);IND:Chemicals(V+0.46/H0.209)] | shares 9 (tukke se ~4.0)
+- FC-CFAE78 close above 50 and 200 sma buy: groups [IND:Consumer Durables(V+5.33/H-6.411)] | shares 2 (tukke se ~1.7)
+- FC-8750B3 5 pct up day strong close buy: groups [SMALL(V+0.35/H0.107);IND:Oil Gas & Consumable Fue(V+0.11/H-0.254)] | shares 56 (tukke se ~5.7)
+- FC-DE5722 vcp breakout above rising 50 sma buy: groups [IND:Chemicals(V+1.36/H-4.13)] | shares 4 (tukke se ~0.0)
+- FC-F8B9A6 5 day tight consolidation near high buy: groups [MID(V+0.32/H-0.248)] | shares 2 (tukke se ~0.3)
+- AI-63B97C hold Shipping Corp with stop loss 195.82: groups [IND:Automobile and Auto Comp(V+1.75/H2.441);IND:Fast Moving Consumer Goo(V+1.09/H-0.259);IND:Healthcare(V+2.15/H3.557);IND:Construction Materials(V+0.34/H-0.058)] | shares 29 (tukke se ~25.0)
+- AI-BD83BA buy SJVN on dips near 53 support: groups [SMALL(V+0.73/H-0.126);IND:Automobile and Auto Comp(V+0.38/H-0.478);IND:Fast Moving Consumer Goo(V+1.45/H4.174)] | shares 5 (tukke se ~3.3)
+- AI-AE9897 break below 200 EMA exit: groups [IND:Construction(V+0.15/H-0.422);IND:Consumer Durables(V+0.21/H-0.045)] | shares 15 (tukke se ~8.3)
+- AI-1A9429 long sectors above all 4 MA: groups [nan] | shares 8 (tukke se ~1.7)
+- AI-2A27CC gold sell on rise below 127600: groups [TOP50(V+0.23/H-0.035);LARGE(V+0.23/H-0.063)] | shares 17 (tukke se ~14.3)
 
 ## FAIL list (kahin nahi chala — kisi group me bhi nahi, shares placebo jitne)
 
@@ -803,3 +813,32 @@ Niyam jaanche: 807 | SUCCESS (koi group ya kai shares par, placebo se zyada): 26
 - FC-5DC0C4 price up volume above average continuation
 - FC-2A91AE triple ema 30 50 100 aligned long
 - FC-E7CA5C triple ema 30 50 100 aligned short
+- FC-12B527 triple ema exit variant 100 ema trail
+- FC-5CDED7 volume 52w high breakout follow through buy
+- FC-430990 avoid chasing stock up 9 percent
+- FC-135B00 large cap 15 20 pct below 52w high buy
+- FC-B3E43D open equals low close near high buy
+- FC-EB53B5 close near high near all time high buy
+- FC-C53864 breakout confirm two closes above resistance
+- FC-787475 close below 20 sma after consolidation short
+- FC-A3CE9A trail exit 10 sma 21 ema 50 sma
+- FC-015B65 oops reversal at rising 50 sma buy
+- FC-74E86C near 52 week high bounce 20 sma buy
+- FC-9B08AD 4x volume 10 pct up beaten down buy
+- FC-9BAEF0 close above 200 ema buy
+- FC-7E8AAF relative strength rsi above 50 breakout buy
+- FC-1C88AB pullback to 21 ema buy exit below 21 ema
+- AI-0EFF9F long Shipping Corp above 261.60 past 200 EMA
+- AI-95AA41 close above 61 buy
+- AI-CCF850 close above 52 buy
+- AI-9EC7ED buy Tonbo Imaging dip zone 1750-1800 above 20 EMA and breakout 1680
+- AI-D35FDF buy ICICI Axis on dips after rally
+- AI-0903DF buy Cyient breakout 1490 target 1620
+- AI-682531 extreme breadth washout 52 week high drawdown
+- AI-EC29EA buy HDB Financial Services above 540 with stop 470
+- AI-7D0670 accumulate Shriram Finance between 800-820, breakout above 900
+- AI-BA31EC breakout Trent above 3500 with stop 2900
+- AI-E915E6 breakout above 620 long target 660
+- AI-713FC1 breakout above 1150 long target 1220
+- AI-797FED long SJVN breakout above 61
+- AI-EA0725 buy Sudarshan Chemical 1060-1140 range
