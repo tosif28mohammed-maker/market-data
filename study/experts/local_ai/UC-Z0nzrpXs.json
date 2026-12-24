@@ -1,0 +1,32 @@
+{
+ "video_id": "UC-Z0nzrpXs",
+ "url": "https://www.youtube.com/watch?v=UC-Z0nzrpXs",
+ "title": "",
+ "channel": "",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-24 06:33",
+ "result": {
+  "title": "Monthly Option Strategy",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions backtesting over 12 months, but no specific numbers are provided.",
+   "The video discusses various adjustments and strategies but does not provide a clear set of rules."
+  ],
+  "rules": [
+   {
+    "rule": "On 5th August, sell a call at 24900 and buy a call at 25000 to form a bear call spread. On 18th August, sell a put at 24400 and buy a put at 24300 to form a bear put spread. The maximum profit is ₹3224 and the maximum loss is ₹3276.",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "Weekly",
+    "entry": "24900, 25000, 24400, 24300",
+    "exit": "N/A",
+    "stop": "N/A",
+    "conditions": "NIFTY 50/50, 10-month SMA, low volatility, value chain auto/power",
+    "target": "2% to 3% profit",
+    "detailed_notes": "Backtested over 12 months with various market conditions."
+   }
+  ]
+ }
+}
