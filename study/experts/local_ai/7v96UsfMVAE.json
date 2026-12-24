@@ -1,0 +1,41 @@
+{
+ "video_id": "7v96UsfMVAE",
+ "url": "https://www.youtube.com/watch?v=7v96UsfMVAE",
+ "title": "🔴Top 20 Stocks Picks LIVE | Stock Market | Top 20 Stocks | Business News | Anuj Singhal | CNBC Awaaz",
+ "channel": "CNBC Awaaz.",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-24 07:35",
+ "result": {
+  "title": "Top 20 Stocks Picks LIVE | Stock Market | CNBC Awaaz",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mein ek share ka example diya gaya hai, lekin testable rules nahi diye gaye hain.",
+   "Video mein kuch numbers diye gaye hain, lekin rules ke liye nahi."
+  ],
+  "rules": [
+   {
+    "rule": "BML stock pe focus rakhein. Entry 2.12 लाख करोड़ के प्रोक्योरमेंट का इससे एक बड़ा बेनिफिट देखने को मिल सकता है।",
+    "type": "positional",
+    "market": "BML",
+    "timeframe": "daily",
+    "entry": "2.12 लाख करोड़",
+    "exit": "number not provided",
+    "target": "1.2 टाइम्स प्राइस टू बुक पर चल रहा है।",
+    "stop_loss": "1290 का स्टॉप लॉस रहेगा।",
+    "stop_gain": "1.2 टाइम्स प्राइस टू बुक पर चल रहा है।"
+   },
+   {
+    "rule": "Nexa और नज़ारा टेक्नोलॉजीस के लिए अलग-अलग रीज़न स्पेसिफाई कर रहे थे।",
+    "type": "positional",
+    "market": "Nexa, नज़ारा टेक्नोलॉजीस",
+    "timeframe": "daily",
+    "entry": "numbers not provided",
+    "exit": "numbers not provided",
+    "target": "numbers not provided",
+    "stop_loss": "numbers not provided"
+   }
+  ]
+ }
+}
