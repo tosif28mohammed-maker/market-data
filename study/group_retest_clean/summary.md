@@ -1,6 +1,6 @@
-# Group + per-share re-test — robot (2026-12-23) — SAAF data (survfree, delisted sahit, size-kharch, group-EW benchmark, holdout shart)
+# Group + per-share re-test — robot (2026-12-24) — SAAF data (survfree, delisted sahit, size-kharch, group-EW benchmark, holdout shart)
 
-Niyam jaanche: 808 | SUCCESS (koi group ya kai shares par, placebo se zyada): 91 | FAIL: 706
+Niyam jaanche: 846 | SUCCESS (koi group ya kai shares par, placebo se zyada): 91 | FAIL: 744
 
 ## SUCCESS list (aage Claude judge kare; holdout column dekho)
 
@@ -804,3 +804,41 @@ Niyam jaanche: 808 | SUCCESS (koi group ya kai shares par, placebo se zyada): 91
 - FC-2A91AE triple ema 30 50 100 aligned long
 - FC-E7CA5C triple ema 30 50 100 aligned short
 - FC-12B527 triple ema exit variant 100 ema trail
+- FC-5CDED7 volume 52w high breakout follow through buy
+- FC-430990 avoid chasing stock up 9 percent
+- FC-135B00 large cap 15 20 pct below 52w high buy
+- FC-FFE256 pullback to 20 ema uptrend buy
+- FC-CFAE78 close above 50 and 200 sma buy
+- FC-B3E43D open equals low close near high buy
+- FC-8750B3 5 pct up day strong close buy
+- FC-EB53B5 close near high near all time high buy
+- FC-C53864 breakout confirm two closes above resistance
+- FC-787475 close below 20 sma after consolidation short
+- FC-DE5722 vcp breakout above rising 50 sma buy
+- FC-A3CE9A trail exit 10 sma 21 ema 50 sma
+- FC-015B65 oops reversal at rising 50 sma buy
+- FC-F8B9A6 5 day tight consolidation near high buy
+- FC-74E86C near 52 week high bounce 20 sma buy
+- FC-9B08AD 4x volume 10 pct up beaten down buy
+- FC-9BAEF0 close above 200 ema buy
+- FC-7E8AAF relative strength rsi above 50 breakout buy
+- FC-1C88AB pullback to 21 ema buy exit below 21 ema
+- AI-0EFF9F long Shipping Corp above 261.60 past 200 EMA
+- AI-63B97C hold Shipping Corp with stop loss 195.82
+- AI-BD83BA buy SJVN on dips near 53 support
+- AI-95AA41 close above 61 buy
+- AI-CCF850 close above 52 buy
+- AI-AE9897 break below 200 EMA exit
+- AI-9EC7ED buy Tonbo Imaging dip zone 1750-1800 above 20 EMA and breakout 1680
+- AI-D35FDF buy ICICI Axis on dips after rally
+- AI-1A9429 long sectors above all 4 MA
+- AI-0903DF buy Cyient breakout 1490 target 1620
+- AI-682531 extreme breadth washout 52 week high drawdown
+- AI-EC29EA buy HDB Financial Services above 540 with stop 470
+- AI-7D0670 accumulate Shriram Finance between 800-820, breakout above 900
+- AI-BA31EC breakout Trent above 3500 with stop 2900
+- AI-E915E6 breakout above 620 long target 660
+- AI-713FC1 breakout above 1150 long target 1220
+- AI-797FED long SJVN breakout above 61
+- AI-2A27CC gold sell on rise below 127600
+- AI-EA0725 buy Sudarshan Chemical 1060-1140 range
