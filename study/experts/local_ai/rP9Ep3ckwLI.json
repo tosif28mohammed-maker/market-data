@@ -1,0 +1,38 @@
+{
+ "video_id": "rP9Ep3ckwLI",
+ "url": "https://www.youtube.com/watch?v=rP9Ep3ckwLI",
+ "title": "Nifty Weekly Zero loss Strategy | Low Risk High Reward Strategy | No Adjustments Required",
+ "channel": "Sttrategy Adda",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-24 09:58",
+ "result": {
+  "title": "Nifty Weekly Zero loss Strategy | Low Risk High Reward Strategy | No Adjustments Required",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions backtesting and practice on a stock simulator, but no specific numbers or rules are provided.",
+   "Video does not provide a detailed explanation of the strategy setup, entry, exit, stop-loss, or target points."
+  ],
+  "rules": [
+   {
+    "rule": "Apply the strategy on Nifty on Friday, using weekly expiration, entry between 10:00 AM and 10:30 AM, and select strike prices 100 points above ATM.",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "weekly",
+    "entry": "10:00 AM - 10:30 AM",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "strike prices 100 points above ATM",
+    "testable": "partly",
+    "data_needed": "daily OHLC",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "low",
+    "kind": "positional",
+    "group": "options",
+    "verified": ""
+   }
+  ]
+ }
+}
