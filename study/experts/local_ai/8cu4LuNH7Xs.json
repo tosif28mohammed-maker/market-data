@@ -1,0 +1,38 @@
+{
+ "video_id": "8cu4LuNH7Xs",
+ "url": "https://www.youtube.com/watch?v=8cu4LuNH7Xs",
+ "title": "A Profitable RSI Mean Reversion Trading Strategy - Part 2",
+ "channel": "Mark Ursell",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-24 05:36",
+ "result": {
+  "title": "A Profitable RSI Mean Reversion Trading Strategy - Part 2",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video discusses the RSI mean reversion trading strategy, focusing on the impact of stops and profit targets on trading strategy effectiveness. It mentions the backstop stop loss and its placement, which is set at 10 points. The video also discusses the backtest results and the percentage of winning trades, which is 71% in the specific scenario. The strategy is suitable for traders who prefer consistent small profits over large gains. The video does not provide specific rules for trading setups, entry, exit, stop-loss, or target points, but it emphasizes the importance of mean reversion strategy and the backstop stop loss placement.",
+   "The video does not provide specific numbers for entry, exit, or target points, only mentioning the backstop stop loss at 10 points."
+  ],
+  "rules": [
+   {
+    "rule": "If RSI crosses below the mean reversion line, set a stop loss at 10 points and wait for RSI to cross back above the mean reversion line before entering the trade. The entry is the next day after the RSI crossover.",
+    "type": "positional",
+    "market": "index",
+    "timeframe": "daily",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "10 points",
+    "conditions": "RSI crosses below the mean reversion line",
+    "testable": "yes",
+    "data_needed": "daily RSI",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "mean reversion",
+    "verified": ""
+   }
+  ]
+ }
+}
