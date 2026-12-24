@@ -41,3 +41,8 @@ Sources: https://static.hdfcsky.com/wp-content/uploads/2026/12/HSL-Prime-Daily-2
 - r181 के हिसाब से: झटके के अगले दिन OMC/IndiGo का पीछा बेकार; पर 5 दिन में पलटने वाले 29% मामलों में OMC +1.6%/5d, IndiGo +4.1%/10d. यह इस बार का "पलटा हुआ" मामला है → forward गिनती (i225b): 23 Dec close से OMC tokri (BPCL/IOC/HPCL) और INDIGO बनाम Nifty 5 और 10 दिन (30 Dec / 6 Jan).
 - सावधान: पलटना पहले से नहीं दिखता (r181), इसलिए यह नियम नहीं, सिर्फ़ एक नमूना.
 Sources: https://hdfcsky.com/news/global-markets-today-december-23-2026-asia-rises-wall-street-falls-as-ai-worries-persist-oil-above-93-india-may-open-lower ; https://www.theindianwire.com/business/sensex-nifty-rise-crude-falls-rupee-december-23-2026-357156/
+
+## 24 Dec 2026 — रुपया-कड़ी जाँची (r499) + Brent तीसरे दिन गिरा (code: data/global)
+- Brent $93.90 (22 Dec) → $90.65 (23 Dec) → $87.65 (24 Dec, अधूरा दिन) = दो दिन में −6.7%. USDINR 92.82 (20 दिन में बदलाव ~0%).
+- r499: OMC टोकरी का Nifty से excess उसी 20-दिन खिड़की में Brent से जुड़ा (beta −0.18, t −3.5), पर Brent(INR) और Brent(USD) बराबर समझाते हैं; रुपया कमज़ोर होने पर असर बड़ा नहीं होता; पिछले 20 दिन के crude से अगले 20 दिन का अंदाज़ा नहीं (t −0.5). → "कमज़ोर रुपया = दोगुना दबाव" वाली कड़ी बेकार, सिर्फ़ उसी समय का वर्णन.
+- Forward जारी: 23 Dec close से OMC टोकरी + INDIGO बनाम Nifty, 30 Dec / 6 Jan (i225b).

@@ -8,6 +8,7 @@ Strategies (Hindi names in the report):
   INTRA_ORB  Nifty intraday: 9:15-9:30 range; first 5-min close above/below -> long/short, SL other side, target 2x range, exit 15:15.
   OPT_SELL   naked short strangle at +-1 sigma (from VIX) for next weekly expiry, entered Tuesday close if 11 <= VIX <= 22, stop 2x credit
              (from 3 Nov 2026, user OK: stop checked at the 9:15 open and on every Nifty 5-min bar, not only at the close; also for HEDGE_IC).
+             New entries STOPPED after 23 Dec 2026 (d06 24 Dec, r384 FAIL on real prices: DEV +5.2pt t0.8, HOLD -6.8pt). Open ones run to expiry with stop.
   HEDGE_IC   same but iron condor (wings 300 points further): hedged option selling.
   WEEKLY_IC  (15 Nov 2026, f75) day before weekly expiry at close, VIX 14-22, +-1 sigma shorts, 2% wings, stop 2x credit.
   OPT_BUY_EXP buy ATM call at Tuesday close, sell Wednesday close. New entries STOPPED after 23 Dec 2026 (r383 FAIL on real prices).
@@ -244,7 +245,8 @@ for day in todo:
             legs=[('C',atm,1,str(nexp.date()))],expiry=str(nexp.date()),days=0,sl=None,target=None,note=f'VIX {vix:.1f}'))
         if 11<=vix<=22:
             sig=S*vix/100*math.sqrt(7/365); ck=math.ceil((S+sig)/50)*50; pk=math.floor((S-sig)/50)*50
-            for st,legs in (('OPT_SELL',[('C',ck,-1,nexp),('P',pk,-1,nexp)]),('HEDGE_IC',[('C',ck,-1,nexp),('P',pk,-1,nexp),('C',ck+300,1,nexp),('P',pk-300,1,nexp)])):
+            # 24 Dec 2026 (d06, r384): OPT_SELL naked strangle nayi entry band (asli bhaav DEV +5.2pt t0.8, HOLD -6.8pt). HEDGE_IC jaari.
+            for st,legs in ((('OPT_SELL',[('C',ck,-1,nexp),('P',pk,-1,nexp)]),) if str(day.date())<=EXP_STOP else ())+(('HEDGE_IC',[('C',ck,-1,nexp),('P',pk,-1,nexp),('C',ck+300,1,nexp),('P',pk-300,1,nexp)]),)):
                 v=opt_val(legs,S,day,vix)
                 state['open'].append(dict(id=nid(),strategy=st,symbol=f'NIFTY {pk}PE/{ck}CE'+(' +wings' if st=='HEDGE_IC' else ''),side='Sell',qty=LOT,entry_date=str(day.date()),
                     entry_price=round(-v,2),entry_val=v,legs=[(a,k,q,str(e.date())) for a,k,q,e in legs],expiry=str(nexp.date()),days=0,sl=None,target=None,note=f'credit {-v:.1f} pts, VIX {vix:.1f}'))

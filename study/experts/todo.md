@@ -750,3 +750,12 @@ Updated: 2026-12-16 raat (r278+)
 - [24 Dec, r495] G-GSEC band: HF NIFTY GS 10YR TR index se r175 dohraya — nateeja same (EQ5 10.4%/DD −11%). RBI DBIE ab zaroori nahi (sirf yield chahiye to).
 - [24 Dec] Video niyam: robot ne 382/382 roz-bhaav FC niyam jaanch liye: 15 PASS -> saaf data par 12 FAIL, 3 sirf share-level (RSI2/RSI5 = r338/r340 me portfolio FAIL). Naya group-PASS: koi nahi.
 - [24 Dec] playbook/metals52w: Yahoo tareekh normalize (23 Dec row gayab thi) — agli run me 'aakhri din bhaav ginti' log dekhna.
+
+## 24 Dec 20:41 research run (r496-r499)
+- [x] r496 CHAMPION-4 (debt 25%) FAIL — champion-3 waisa hi. [ ] i429: champion ke cash hisse me gilt (chhota badlav) jaanchna
+- [x] r497 (i407) FAIL, r498 (i415) FAIL, r499 (crude-INR kadi) FAIL
+- [x] d06: OPT_SELL nayi entry band (paper/engine.py, 24 Dec se). [ ] agla d06 badlav (kal): HEDGE_IC wing 300->200 + mahina-expiry credit>2.5x skip (r400/r402)
+- [ ] 25-28 Dec: 24 Dec ki daily/champion/mom robot run aayi ya nahi jaanchna (scheduled run 6-7 ghante der se chal rahe; 23 Dec champion schedule run FAIL tha, haath se chalaya gaya)
+- [ ] Loss review idea: INTRA_ORB short jis din Brent 1-din <=-3% (23 Dec -7,282) — ORB short vs Brent girawat din, replay se
+- [ ] Data-kami: DII daily itihaas 2016-24 (r497 ka 'DII bharpaai' hissa) -> data_gaps
+- [ ] HF day.parquet ab /home/claude/hf (xxparthparekhxx day/train-00000) — har session me dobara download (132MB)
