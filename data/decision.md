@@ -1,32 +1,32 @@
-# फ़ैसला — Thu 24 Dec के लिए (डेटा 2026-12-23)
+# फ़ैसला — Fri 25 Dec के लिए (डेटा 2026-12-24)
 
-Mode:  😐 शांत | Nifty 25,526 (200 DMA ऊपर: पूरा size) | VIX 13.1 | breadth 7%
+Mode:  😐 शांत | Nifty 25,280 (200 DMA ऊपर: पूरा size) | VIX 12.7 | breadth 8%
 
 ## आपकी holdings
-- **NAVINFLUOR** 1 @8730.62 → 11778.00 (+34.9%): 🟡 HOLD (तेज़ी trade, fixed target नहीं) — stop 9500 close पर; 20 दिन पर review; 33 दिन हुए — review | Tickertape (2026-12-14): ✅ MF khareed rahe (3m)
-- **SHYAMMETL** 8 @1252.96 → 1259.60 (+0.5%): 🟡 HOLD (तेज़ी trade, fixed target नहीं) — stop 1165 close पर; 20 दिन पर review; 33 दिन हुए — review
-- **SANSERA** 2 @4277.04 → 5347.70 (+25.0%): 🟡 HOLD (तेज़ी trade, fixed target नहीं) — stop 4400 close पर; 20 दिन पर review; 33 दिन हुए — review
-- **WELCORP** 13 @2182.62 → 2317.50 (+6.2%): 🟡 HOLD — LIMIT SELL 13 @2434.0 (day order, TPIN), stop 2090 close पर; 30 दिन हुए — review | Tickertape (2026-12-14): ⚠️ promoter bech raha (3m)
-- **RAYMOND** 10 @1050.09 → 1107.60 (+5.5%): 🟡 HOLD — LIMIT SELL 10 @1272.9 (day order, TPIN), stop 978 close पर | Tickertape (2026-12-14): analyst kam, ✅ MF khareed rahe (3m)
-- **SCHAEFFLER** 10 @3699.75 → 3737.30 (+1.0%): 🟡 HOLD (तेज़ी trade, fixed target नहीं) — stop 3330 close पर; 20 दिन पर review | Tickertape (2026-12-14): insider bikri (3m)
+- **NAVINFLUOR** 1 @8730.62 → 12005.00 (+37.5%): 🟡 HOLD (तेज़ी trade, fixed target नहीं) — stop 9500 close पर; 20 दिन पर review; 34 दिन हुए — review | Tickertape (2026-12-14): ✅ MF khareed rahe (3m)
+- **SHYAMMETL** 8 @1252.96 → 1258.00 (+0.4%): 🟡 HOLD (तेज़ी trade, fixed target नहीं) — stop 1165 close पर; 20 दिन पर review; 34 दिन हुए — review
+- **SANSERA** 2 @4277.04 → 5393.20 (+26.1%): 🟡 HOLD (तेज़ी trade, fixed target नहीं) — stop 4400 close पर; 20 दिन पर review; 34 दिन हुए — review
+- **WELCORP** 13 @2182.62 → 2286.80 (+4.8%): 🟡 HOLD — LIMIT SELL 13 @2434.0 (day order, TPIN), stop 2090 close पर; 31 दिन हुए — review | Tickertape (2026-12-14): ⚠️ promoter bech raha (3m)
+- **RAYMOND** 10 @1050.09 → 1084.80 (+3.3%): 🟡 HOLD — LIMIT SELL 10 @1272.9 (day order, TPIN), stop 978 close पर | Tickertape (2026-12-14): analyst kam, ✅ MF khareed rahe (3m)
+- **SCHAEFFLER** 10 @3699.75 → 3691.70 (-0.2%): 🟡 HOLD (तेज़ी trade, fixed target नहीं) — stop 3330 close पर; 20 दिन पर review | Tickertape (2026-12-14): insider bikri (3m)
 - pending: BUY MCX 10 @3185 (GTT) — expiry 06-Nov-27; bhare to stop 2930 target 3480
 - pending: BUY MAHABANK ? @95 (GTT) — 18 Nov banaya; matra user se poochhni; bhare to stop 82 close (penny niyam -15 pct) target ~110; ACHHA SASTA list
 
 ## खरीद (2+ अलग signal एक साथ, score ≥3; ₹15,000 प्रति शेयर; समय 2:15-3:25 PM)
-- **RATNAVEER** (A) score 6: LIMIT 45 @329.4 | stop 296.5 (close पर) | target 477.2 — uptrend में 2-3 दिन गिरावट, RSI2 1 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); daily 20 DMA से -29%; 52w +106% (f43/f58); (sirf jaankari, score nahi) | Tickertape (2026-12-14): ⚠️ promoter bech raha (3m), analyst kam
-- **FILATEX** (A) score 6: LIMIT 148 @101.2 | stop 91.1 (close पर) | target 112.0 — uptrend में 2-3 दिन गिरावट, RSI2 2 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); daily 20 DMA से -10%; 52w +103% (f43/f58); (sirf jaankari, score nahi) | Tickertape (2026-12-14): analyst kam, ✅ MF khareed rahe (3m)
-- **GHCLTEXTIL** (A) score 6: LIMIT 110 @135.5 | stop 122.0 (close पर) | target 149.5 — uptrend में 2-3 दिन गिरावट, RSI2 3 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); daily 20 DMA से -9%; 52w +83% (f43/f58); (sirf jaankari, score nahi) | Tickertape (2026-12-14): analyst kam
-- **BHAGERIA** (B) score 5: LIMIT 51 @294.1 | stop 264.7 (close पर) | target 330.3 — 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); daily 20 DMA से -11%; 52w +67% (f43/f58); (sirf jaankari, score nahi) | Tickertape (2026-12-14): analyst kam
-- **KAMDHENU** (B) score 5: LIMIT 413 @36.3 | stop 32.7 (close पर) | target 38.3 — uptrend में 2-3 दिन गिरावट, RSI2 3 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); 52w +65% (f43/f58); (sirf jaankari, score nahi: kharcha ke baad 2017-26 mein +0.3..0.5%/m, t<2) is mahine ka apna mausam: pichhle 5 saal isi mahine bazaar se ausat +8.6%, 2/5 saal upar (f81); (sirf jaankari, score nahi) | Tickertape (2026-12-14): analyst kam, ✅ MF khareed rahe (3m)
+- **SPORTKING** (A) score 6: LIMIT 66 @226.6 | stop 203.9 (close पर) | target 249.1 — uptrend में 2-3 दिन गिरावट, RSI2 6 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); daily 20 DMA से -9%; 52w +146% (f43/f58); (sirf jaankari, score nahi) | Tickertape (2026-12-14): analyst kam
+- **RATNAVEER** (A) score 6: LIMIT 50 @296.4 | stop 266.8 (close पर) | target 459.4 — uptrend में 2-3 दिन गिरावट, RSI2 0 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); daily 20 DMA से -35%; 52w +85% (f43/f58); (sirf jaankari, score nahi) | Tickertape (2026-12-14): ⚠️ promoter bech raha (3m), analyst kam
+- **GHCLTEXTIL** (A) score 6: LIMIT 111 @134.2 | stop 120.8 (close पर) | target 148.9 — uptrend में 2-3 दिन गिरावट, RSI2 2 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); daily 20 DMA से -10%; 52w +83% (f43/f58); (sirf jaankari, score nahi) | Tickertape (2026-12-14): analyst kam
+- **BBOX** (A) score 5: LIMIT 14 @1021.9 | stop 919.7 (close पर) | target 1090.5 — uptrend में 2-3 दिन गिरावट, RSI2 9 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); 52w +98% (f43/f58); (sirf jaankari, score nahi) | Tickertape (2026-12-14): analyst kam
+- **MANCREDIT** (B) score 4: LIMIT 54 @273.6 | stop 246.2 (close पर) | target 291.0 — uptrend में 2-3 दिन गिरावट, RSI2 8 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); 52w +64% (f43/f58); ⚠️ small-cap me kam delivery (21%, apne group ke neeche 20%) = satta share; aise share group se ~0.6-0.9%/mahina peeche (r341)
 
 ## Playbook (mahine ka momentum hissa, paper)
 - Kitaab Rs 1,000,000 (MID 500,000, SMALL 500,000) | NIFTYBEES Rs 1,000,000 | shuru 31 Dec 2026 ke signal ke agle din
 - Niyam: har mahine ke aakhri din signal, agle din close par sauda; har hisse me top 15, rank 30 se bahar hone par hi becho; SMALL me kam-delivery share bahar.
 - Aaj ke saude: 0
 - MID ke share (0): abhi koi nahi
-- MID abhi ke top 15 (agar aaj rebalance hota): SBC, AUROPHARMA, SONACOMS, HONASA, ANANDRATHI, GRANULES, GLAND, AJANTPHARM, PVRINOX, IPCALAB, SHYAMMETL, NYKAA, LALPATHLAB, ZYDUSLIFE, NAZARA
+- MID abhi ke top 15 (agar aaj rebalance hota): SBC, AUROPHARMA, HONASA, SONACOMS, GRANULES, ANANDRATHI, GLAND, AJANTPHARM, PVRINOX, LALPATHLAB, NYKAA, IPCALAB, ZYDUSLIFE, SHYAMMETL, KTKBANK
 - SMALL ke share (0): abhi koi nahi
-- SMALL abhi ke top 15 (agar aaj rebalance hota): CEIGALL, AKUMS, ALIVUS, SATIN, MBAPL, STARHEALTH, QUESS, SEAMECLTD, VIJAYA, SUNDRMFAST, TMB, GHCLTEXTIL, GRINDWELL, STYLAMIND, HAPPYFORGE
+- SMALL abhi ke top 15 (agar aaj rebalance hota): CEIGALL, AKUMS, ALIVUS, SATIN, MBAPL, VIJAYA, STARHEALTH, QUESS, SEAMECLTD, SUNDRMFAST, TMB, GHCLTEXTIL, STYLAMIND, KRISHANA, GRINDWELL
 
 ## Khabar ka asar (shuruati jaanch)
 Ghatna 1343 | din 19 | (100+ ghatna aur 3+ mahine se pehle nateeja sirf shuruati)
