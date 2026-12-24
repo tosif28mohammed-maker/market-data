@@ -27,7 +27,7 @@ else:
         except Exception: time.sleep(10)
     for s in syms:
         try:
-            d=df[f'{s}.NS'].dropna(how='all')
+            d=df[f'{s}.NS'].dropna(how='all'); d.index=pd.DatetimeIndex([x.date() for x in d.index]); d=d[~d.index.duplicated(keep='last')]   # 24 Dec: Yahoo ka aakhri din kabhi time ke saath aata tha -> alag row -> 50% filter me gir jaata
             if len(d)>260: O[s],H[s],C[s],TV[s]=d.Open,d.High,d.Close,d.Close*d.Volume
         except Exception: pass
 C=pd.DataFrame(C).sort_index()

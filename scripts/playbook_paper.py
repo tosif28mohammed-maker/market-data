@@ -26,10 +26,10 @@ for i in range(0,len(syms_y),100):
         except Exception: time.sleep(10)
     for s in syms[i:i+100]+(['NIFTYBEES'] if i==0 else []):
         try:
-            d=df[f'{s}.NS'].dropna(how='all')
+            d=df[f'{s}.NS'].dropna(how='all'); d.index=pd.DatetimeIndex([x.date() for x in d.index]); d=d[~d.index.duplicated(keep='last')]   # 24 Dec: Yahoo ka aakhri din kabhi time ke saath aata tha -> alag row -> 50% filter me gir jaata
             if len(d): cl[s]=d.Close;vo[s]=d.Volume*d.Close
         except Exception: pass
-C=pd.DataFrame(cl).sort_index();TV=pd.DataFrame(vo).reindex(C.index);C=C[C.notna().sum(axis=1)>len(C.columns)*.5];TV=TV.reindex(C.index);nb=C.pop('NIFTYBEES') if 'NIFTYBEES' in C else None
+C=pd.DataFrame(cl).sort_index();TV=pd.DataFrame(vo).reindex(C.index);print('aakhri din bhaav ginti:',{str(k.date()):int(v) for k,v in C.notna().sum(axis=1).iloc[-3:].items()},'/',C.shape[1]);C=C[C.notna().sum(axis=1)>len(C.columns)*.5];TV=TV.reindex(C.index);nb=C.pop('NIFTYBEES') if 'NIFTYBEES' in C else None
 TV=TV.drop(columns='NIFTYBEES',errors='ignore')
 if len(C.columns)<600: print('bhaav adhoore',C.shape);sys.exit(1)
 D=C.index;px=C.ffill(limit=5);F=C.ffill()
