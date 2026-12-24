@@ -1,0 +1,37 @@
+{
+ "video_id": "nj73dDbUx00",
+ "url": "https://www.youtube.com/watch?v=nj73dDbUx00",
+ "title": "Trade 19: NIFTY Iron Condor Entered (Tue 1 Dec) | Paper Trade",
+ "channel": "Delta IFS",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-24 05:53",
+ "result": {
+  "title": "Trade 19: NIFTY Iron Condor Entered (Tue 1 Dec) | Paper Trade",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Stop loss and exit points were mentioned, but no entry or target points were provided."
+  ],
+  "rules": [
+   {
+    "rule": "Sold 26,200 call at 142.55. Sold 25,950 put at 199.60. Bought 26,950 call at 14.30. Bought 25,050 put at 14.65. Net credit 313 points. Stop loss 50% above entry, call 213.83, put 299.40. If no stop loss is hit, exit Wednesday at 9:19. Paper trading for education only. Result Wednesday at 9:30.",
+    "type": "positional",
+    "market": "NIFTY",
+    "timeframe": "intraday",
+    "entry": "number nahi diya",
+    "exit": "9:19",
+    "stop": "213.83, 299.40",
+    "conditions": "NIFTY Iron Condor",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "numerical",
+    "group": "options",
+    "verified": ""
+   }
+  ]
+ }
+}
