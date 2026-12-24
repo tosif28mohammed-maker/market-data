@@ -1,0 +1,38 @@
+{
+ "video_id": "sG6Gsxf0I5o",
+ "url": "https://www.youtube.com/watch?v=sG6Gsxf0I5o",
+ "title": "The Heikin Ashi Trading Strategy (Backtest & Trading Rules)",
+ "channel": "Quantified Strategies",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-24 03:26",
+ "result": {
+  "title": "The Heikin Ashi Trading Strategy (Backtest & Trading Rules)",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Backtesting and proven strategy",
+   "Explanation of Heikin Ashi and its advantages and disadvantages"
+  ],
+  "rules": [
+   {
+    "rule": "Buy when the close of Heikin Ashi crosses above Heikin Ashi open, and sell when the opposite happens.",
+    "type": "positional",
+    "market": "S&P 500 Index",
+    "timeframe": "monthly",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "Heikin Ashi close > Heikin Ashi open and Heikin Ashi close < Heikin Ashi open",
+    "testable": "yes",
+    "data_needed": "monthly OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high",
+    "kind": "positional",
+    "group": "trend following",
+    "verified": ""
+   }
+  ]
+ }
+}
