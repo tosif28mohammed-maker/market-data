@@ -1,0 +1,40 @@
+{
+ "video_id": "CToTRbQmHBs",
+ "url": "https://www.youtube.com/watch?v=CToTRbQmHBs",
+ "title": "This is how Mark Minervini Manages Risk (and You Should Too!)",
+ "channel": "TraderLion",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-24 05:31",
+ "result": {
+  "title": "This is how Mark Minervini Manages Risk (and You Should Too!)",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mein ek baat hi mention ki thi jo risk management ke liye relevant nahi thi, to wahi detailed_notes mein likha gaya hai."
+  ],
+  "rules": [
+   {
+    "rule": "Generally, the speaker operates in quarter positions, half positions, or full positions. If the stock moves up, he takes off enough to cushion his risk or half his risk. If the stock goes up 20%, and the stop is 8%, he might sell less than half to cushion the entire position.",
+    "type": "positional",
+    "market": "any share/index",
+    "timeframe": "any",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "target": "number nahi diya",
+    "conditions": "stop-loss 8% of the position",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "risk management",
+    "verified": ""
+   }
+  ],
+  "type": "positional",
+  "testable": "yes"
+ }
+}
