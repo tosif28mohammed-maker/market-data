@@ -1313,3 +1313,6 @@
 {"rule_id": "AI-CF2675", "spec": null, "partial": "per-carat realization not available", "model": "openai/gpt-oss-20b"}
 {"rule_id": "AI-2907FB", "spec": null, "partial": "sales composition not available", "model": "openai/gpt-oss-20b"}
 {"rule_id": "AI-B2425F", "spec": null, "partial": "forward P/E distribution, net equity issuance not available", "model": "openai/gpt-oss-20b"}
+{"rule_id": "AI-E142B5", "spec": null, "partial": "Core requirement of multi-year rig contracts and daily rates not available; no testable fundamentals.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-FAEBFE", "spec": {"entry": "(fcf>500)", "side": "long", "hold_months": 12}, "partial": "Only free cash flow available; other criteria (net cash balance sheet, asset‑light expansion, valuation discount) cannot be tested.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-71D58F", "spec": {"entry": "(np_g>20)&(rev_g>15)", "side": "long", "hold_months": 12}, "partial": "Tested strong profit and revenue growth as proxy for loan/profit growth; universal banking transition not directly testable.", "model": "openai/gpt-oss-120b"}
