@@ -1,0 +1,34 @@
+{
+ "video_id": "Fm5JW0fhTS8",
+ "url": "https://www.youtube.com/watch?v=Fm5JW0fhTS8",
+ "title": "Option Chain सिर्फ Entry से पहले मत देखो! Live OI Monitoring",
+ "channel": "Ganesh Sharma",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-24 11:02",
+ "result": {
+  "title": "Option Chain सिर्फ Entry से पहले मत देखो! Live OI Monitoring",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "ऑप्शन चेन में ओपन इंटरेस्ट और ओआई शिफ्ट का महत्व बताया गया है।",
+   "ऑप्शन चेन का उपयोग ट्रेडिंग में ऑर्डर फ्लो और इंस्टीट्यूशनल पोजीशनिंग को निगरानी करने के लिए किया जा सकता है।"
+  ],
+  "rules": [
+   {
+    "rule": "जब ओपन इंटरेस्ट बढ़ रहा है, तो इसका बाइंग ज्यादा हो रहा है। यदि ओपन इंटरेस्ट घट रहा है, तो इसका सेलिंग ज्यादा हो रहा है।",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "intraday",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "target": "number nahi diya",
+    "conditions": "Open Interest, Bid-Ask Spread, Implied Volatility, Strike Shift, Institutional Positioning",
+    "testable": "yes",
+    "data_needed": "OI data, Bid-Ask Spread, Implied Volatility",
+    "why_not_useful": ""
+   }
+  ]
+ }
+}
