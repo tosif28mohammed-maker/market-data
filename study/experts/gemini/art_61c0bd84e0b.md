@@ -1,0 +1,12 @@
+# Battered Bitcoin braces for $9 billion Christmas expiry
+स्रोत: transcript: ET Markets (article) · https://economictimes.indiatimes.com/markets/cryptocurrency/battered-bitcoin-braces-for-9-billion-christmas-expiry/articleshow/137000234.cms · Gemini ने पढ़ा 2026-12-24 15:49 UTC
+
+## Point-by-point
+- Year-end / Quarter-end Options Expiry: Jab lagbhag 41% outstanding options Deribit par expire hote hain aur US stock market band rehta hai, tab thin liquidity ke dauran institutional hedging band hoti hai aur crypto market me abnormal volatility / outsized moves aate hain.
+- ETF Outflow vs Spot Rally: Agar asset me daily bounce aaye (+7% rally) par spot ETF se लगातार net outflows ho rahe hon (jaise December me >$2 billion outflow), toh use organic demand na mankar short squeeze manein aur aise rally ke fade hone ki sambhavna zyada hoti hai.
+- Options Put Cluster Support / Magnet: Bade put options concentration levels ($40,000 aur $35,000 strikes) par dealer hedging ki wajah se price dip amplify ho sakta hai ya market un levels ko test kar sakta hai.
+- Post-Expiry Volatility Regime Indicator (QCP Model): Quarter-end expiry ke baad implied volatility (BVIV) ka behavior trend batata hai - agar expiry ke baad volatility crush/selloff hota hai toh market stress ease ho raha hai; par agar volatility spike kare aur spot price gire, toh downside selling pressure continue rehti hai.
+
+## Niyam
+- [new/yes] Bear market ya correction ke dauran aane wali tez rally ko tab tak genuine reversal na maanein jab tak spot ETF me positive inflows na ho; continuous net ETF outflows ke dauran aane wale bounce ko short squeeze mankar fade karein ya long trade avoid karein. | entry: Short bounce ya exit long positions jab price rally kare par daily ETF flow data negative/outflows dikhaye | exit: Jab ETF net flows sustained positive ho jayein | stop: Recent swing high ke upar
+- [new/yes] Major quarter-end options expiry ke baad market direction assess karne ke liye Implied Volatility (BVIV) aur spot price ko track karein: agar expiry ke turant baad IV me sharp drop/selloff aaye toh stress easing (consolidation/bottoming) samjhein; agar IV dubara spike kare aur spot price gire toh downside continuation trade lein. | entry: Short position banayein agar post-expiry spot price down aur BVIV/IV spike kare; neutral/rebound play karein agar IV sharp drop kare | exit: Opposite volatility/price signal aane par ya prior support ($40,000) hit hone par | stop: Breakout of post-expiry high/low range

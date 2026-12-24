@@ -1,0 +1,17 @@
+# 5 Stocks that could be the Next Multibaggers? - 100%+ Returns
+स्रोत: transcript: Angel One for Investors (English)  · https://www.youtube.com/watch?v=Oz14FiHWGnE · Gemini ने पढ़ा 2026-12-24 15:49 UTC
+
+## Point-by-point
+- CDMO (Contract Development and Manufacturing Organization) pharma sector ka analysis aur fund manager (Aditya Khemani - Invesco India Smallcap Fund) ki investment methodology.
+- CDMO business model ki khasiyat: Pharma clients ke sath 15-20 saal tak lambi relationship aur high entry barriers hotey hain kyunki process approval aur trust earn karne me samay lagta hai.
+- Growth Drivers: 1) Peptides demand (Ozempic/Wegovy jaise diabetes aur weight loss drugs ke chalte), 2) Cancer treatment me ADCs (Antibody Drug Conjugates), 3) China+1 strategy (Western innovator companies China par dependence kam kar rahi hain aur India me bada scientist pool hai).
+- CDMO stocks me single-quarter financial numbers me lumpiness/volatility hoti hai (ek quarter me badi shipment hone par profit 2x ho sakta hai aur agle quarter me delay ki wajah se 10-40% gir sakta hai). Isliye single quarter se judge mat karein, H1 (6 months) ya annual growth dekhein.
+- Fund Manager Valuation Logic: High-growth CDMO stocks me 1-year forward P/E (jaise 100x P/E) dekh kar reject na karein; Total Addressable Market (TAM) ke mukable Market Cap kitna chota hai use dekhein.
+- Stock selection criteria: Late-stage (Phase 3 / late stage) molecules ki sankhya aur planned Capex ko pichle Capex se compare karein. Agar aggressive Capex ho aur management conservative ho, toh aage revenue acceleration ki strong visibility milti hai.
+- Return expectation: 12 mahine me 100%+ bhaage hue stocks me agle 6 se 12 mahine tak price consolidation/sideways movement ho sakti hai. Long term me 15% CAGR compounding ka realistic target rakhein.
+
+## Niyam
+- [new/no] High-growth CDMO pharma stocks ka evaluation karte waqt sirf 1-year forward P/E (jaise 100x P/E) par mat jayein; agar Total Addressable Market (TAM) Market Cap se bahut bada hai aur entry barriers high hain toh position hold/accumulate karein. | entry: High P/E multiple hone ke bawajood accumulate karein jab Total Addressable Market (TAM) company ke current Market Cap se kafi bada ho aur pipeline me late-stage molecules hon | exit: number nahi diya | stop: number nahi diya
+- [new/partly] CDMO companies me future revenue acceleration identify karne ke liye Phase 3 / late-stage active molecules ki sankhya aur pichle saalon ke mukable aggressive Capex commitments ko track karke stock select karein. | entry: Jab company pichle saalon ke mukable bada Capex plan announce kare aur late-stage (Phase 3) projects ki count badh rahi ho | exit: number nahi diya | stop: number nahi diya
+- [new/yes] CDMO stocks ko single quarter ke weak results (jaise Q2 profit drop) par panic sell mat karein; custom shipments ke chalte performance H1 (6 months) ya annual trajectory par evaluate karein. | entry: number nahi diya | exit: Single quarter revenue/profit decline par immediate exit na karein agar H1 growth aur project pipeline positive ho | stop: number nahi diya
+- [new/yes] Pichle 12 mahine mein 100%+ returns dene wale high-runup CDMO/pharma stocks me 6 se 12 mahine ki valuation consolidation phase expect karke portfolio-based staggered buying karein, targeting long-term 15% CAGR compounding. | entry: Staggered accumulation after 100%+ annual run-up during price/valuation consolidation phase (6-12 months duration) | exit: Target long-term compounding return of ~15% CAGR over 3-5 years | stop: number nahi diya
