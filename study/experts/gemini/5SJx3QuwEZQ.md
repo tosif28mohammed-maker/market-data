@@ -1,11 +1,16 @@
 # How This Maths Professor Profits When Nifty Falls 1,000 Points
-स्रोत: transcript: TradeWise (by The Future University) · https://www.youtube.com/watch?v=5SJx3QuwEZQ · Gemini ने पढ़ा 2026-12-24 18:19 UTC
+स्रोत: transcript: TradeWise (by The Future University) · https://www.youtube.com/watch?v=5SJx3QuwEZQ · Gemini ने पढ़ा 2026-12-24 20:31 UTC
 
 ## Point-by-point
-- Nifty options me calendar spread strategy ka use karein jisme next monthly (ya far expiry) option ko buy karke, weekly ya near expiry option ko sell kiya jata hai.
-- Market me directional risk ko kam karne aur gap up/gap down se bachne ke liye puts aur calls ka combination ya multi-strike spread banaya jata hai jisse max loss limited (jaise ₹1,800 se ₹7,000 tak per spread) aur upside/neutral profit bada ho sake.
-- Neutral market ke liye ATM ya thoda OTM strike (jaise 26,000 ya 25,600) chunein, jabki positive ya negative bias ke liye strike ko respective direction me shift karein.
-- Ek standard calendar spread/combination trade ko execute karne ke liye lagbhag ₹40,000 se ₹1,00,000 tak ka capital aur draw-down management ki zaroorat hoti hai.
+- Calendar Spread Strategy: Buy a long-term option (next month or further) and sell a short-term option (weekly) to benefit from premium decay and volatility.
+- The strategy is designed to be market-neutral or biased (positive/negative) by adjusting strike prices relative to the current Nifty level.
+- For a neutral view, sell ATM or near-ATM strikes. For a positive view, sell higher strikes; for a negative view, sell lower strikes.
+- The core logic is to create a 'combination' of strikes that allows for profit in both directions (e.g., being ready for 27,000 or 24,000 if current is 25,000).
+- Risk Management: The strategy inherently limits losses because it is a calendar spread. Drawdowns are kept minimal (approx 1.5% of capital).
+- Adjustment Mechanism: If the market moves aggressively (gap up/down), roll over the short-term options to the next week or adjust strikes to maintain the spread's integrity.
+- Capital Requirement: Approximately 1 lakh rupees per calendar spread unit, though adjustments can be made with 40k-50k.
+- The strategy aims for high win rates (claimed 80-90%) by focusing on premium collection and rolling over positions rather than exiting at small losses.
 
 ## Niyam
-- [new/yes] Nifty me calendar spread banayein: Next monthly expiry ka put/call option buy karein aur uske saamne current weekly ya next weekly expiry ka option sell karein taaki limited risk ke sath high probability trade mile. | entry: Next monthly expiry option buy aur weekly/near expiry option sell karein jab premiums 400-600 range me hon. | exit: Rollover ke dauran ya target profit/loss limit aane par position exit karein. | stop: Limited loss structure (jaise ₹1,800 se ₹7,000 max loss per spread) automatically defined hota hai.
+- [new/yes] Create a calendar spread by buying a next-month expiry option and selling a current-week expiry option. | entry: Buy next-month expiry option, sell current-week expiry option at chosen strike. | exit: Roll over short-term leg weekly or hold until expiry. | stop: No hard stop; managed via adjustments and rolling.
+- [new/yes] Adjust calendar spread strikes based on market bias (e.g., if expecting downside, sell lower strike puts instead of ATM). | entry: Select strikes 200-400 points away from spot based on directional view. | exit: Adjust strikes if market moves beyond the breakeven range. | stop: N/A

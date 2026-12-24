@@ -1,14 +1,14 @@
 # The Japanification of China? Ajay Bagga on Why Investors Are Coming to India for Its Durability
-स्रोत: transcript: Republic World · https://www.youtube.com/watch?v=iRPdA9HSLLA · Gemini ने पढ़ा 2026-12-24 18:19 UTC
+स्रोत: transcript: Republic World · https://www.youtube.com/watch?v=iRPdA9HSLLA · Gemini ने पढ़ा 2026-12-24 20:31 UTC
 
 ## Point-by-point
-- Year-end liquidity crunch and block selling by hedge funds (e.g., ₹30,000 crores plus in December) create temporary downward pressure on Indian equities.
-- US Core PCE inflation climbing from 3.3% to 3.4% makes a January Fed rate hike almost certain, though slowing GDP and falling fuel prices could take March rate hikes off the table.
-- Chinese economy suffers from property sector leverage, overcapacity, low interest rates, and export-led growth, leading to 'Japanification' rather than attracting major foreign capital inflows compared to India.
-- Indian primary market (IPOs) has reached late-cycle dynamics with steep valuations, aggressive promoters, and high oversubscriptions, signaling potential risks for listing gains.
-- Indian aviation sector is difficult for running profitable airlines due to high government levies, lack of GST on ATF, dollar-denominated expenses (leasing/maintenance), and heavy ATF costs, requiring deep-pocketed promoters like Tata or massive cash reserves (like Indigo's ₹50,000 crore cash) to survive.
+- India is chosen by investors for durability, diversification, and young demographics, despite high valuations and strong return on equity numbers compared to China.
+- China's economy suffers from overcapacity, heavy leverage, low interest rates, and property sector trouble, leading to 'Japanification' with growth driven by exports rather than domestic consumption.
+- IPO primary market has reached a late cycle stage with steep valuations and potential evaporation of listing gains due to promoter and merchant banker greed, while the secondary market is still in mid-cycle.
+- Aviation sector in India is difficult for companies to run profitably unless they have deep-pocketed promoters (like Indigo or Tata/Singapore Airlines backed Air India), due to high government levies, dollar-denominated expenses, high ATF prices, and leasing costs.
+- FII selling in December was largely driven by a hedge fund liquidating via block deals in Adani and ITC shares, while November had solid inflows and December remains net positive overall.
 
 ## Niyam
-- [new/no] Avoid investing in airlines or aviation companies in India unless promoters have extremely deep pockets or massive cash reserves, due to structural headwinds like dollar-denominated expenses, high ATF costs, and heavy government levies. | entry: Only in airlines with massive cash reserves (e.g., Indigo with ₹50,000+ crores cash) or deep-pocketed institutional backing (Tata/Singapore Airlines) | exit: Not specified | stop: Not specified
-- [new/no] Exercise caution during late-cycle primary market (IPO) phases characterized by steep valuations, excessive merchant banker hype, and extreme oversubscriptions, as initial listing gains can evaporate quickly. | entry: Avoid aggressive chasing of high-valuation IPOs in late-cycle market phases | exit: Book listing gains quickly if participated | stop: Not specified
-- [new/no] Avoid allocating long-term capital into Chinese equities due to structural overcapacity, heavy property sector leverage, low interest rates, and deflationary 'Japanification' trends. | entry: Do not enter Chinese equity markets for long-term investments | exit: Not specified | stop: Not specified
+- [known/no] Avoid investing in Chinese equities as buy-and-hold long-term investments due to structural overcapacity, heavy debt leverage, and deflationary 'Japanification'. | entry: None | exit: Avoid or exit | stop: None
+- [new/no] Be extremely cautious with late-cycle IPOs boasting high oversubscriptions and steep valuations, as listing gains may evaporate very quickly. | entry: Avoid high valuation hype | exit: Book profits quickly or avoid | stop: None
+- [new/no] Avoid investing in airlines unless the company is backed by deep-pocketed promoters with massive equity capital to absorb operational losses, high ATF prices, and dollar-denominated expenses. | entry: Only in heavily capitalized, market-leading airlines (e.g., cash-rich balance sheets) | exit: Avoid airlines with high debt and low cash reserves | stop: None

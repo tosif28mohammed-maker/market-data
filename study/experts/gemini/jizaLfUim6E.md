@@ -1,17 +1,16 @@
 # CENTRAL BANKS BUY GOLD, INSTITUTIONS BUY BITCOIN — WHO WILL WIN?
-स्रोत: transcript: The Macro Strategist · https://www.youtube.com/watch?v=jizaLfUim6E · Gemini ने पढ़ा 2026-12-24 18:19 UTC
+स्रोत: transcript: The Macro Strategist · https://www.youtube.com/watch?v=jizaLfUim6E · Gemini ने पढ़ा 2026-12-24 20:31 UTC
 
 ## Point-by-point
-- Central banks are accumulating physical gold as a sovereign reserve asset to hedge against geopolitical sanctions, freezing of fiat reserves, and debasement of fiat currency.
-- The daily price of gold is determined in the futures/paper market by fast money (hedge funds, retail, ETFs) responding to real yields and liquidity crises, often diverging from physical central bank accumulation.
-- Real yields heavily influence gold prices: when real yields rise, opportunity cost of holding a zero-yield asset like gold increases, triggering liquidations by hedge funds during margin calls.
-- Institutional capital (pension funds, endowments via spot ETFs) acts as the marginal buyer for Bitcoin, allocating for long-term structural storage rather than short-term retail speculation.
-- Bitcoin supply mechanics feature an absolute cap of 21 million coins and a halving cycle every four years, which cuts new supply in half against rising institutional demand.
-- The Bitcoin-to-gold ratio (how many ounces of gold one Bitcoin can buy) serves as a key indicator of relative strength and market trust, having risen from historical lows to higher levels over time.
-- Both gold and Bitcoin exhibit high correlation (60-70%) with the S&P 500 during severe liquidity squeezes or market panics, frequently selling off alongside equities as margin calls force liquidation.
-- Risk management principles dictate risking no more than 1% to 2% of capital on a single trade, avoiding high leverage in volatile assets, and sizing positions to survive deep drawdowns (e.g., 30%).
+- Central banks are accumulating physical gold as a sovereign reserve asset to hedge against geopolitical risks and asset freezing (e.g., central bank reserves frozen in 2022), creating a permanent price floor.
+- The price of gold is predominantly set in the paper futures market by fast money (hedge funds, ETFs, retail) rather than central bank physical purchases, leading to divergence during liquidity crunches.
+- High real interest rates (e.g., US Treasury yields) increase the opportunity cost of holding non-yielding assets like gold, triggering liquidations by fast money during market stress.
+- Institutional capital (pension funds, endowments via spot Bitcoin ETFs) acts as the primary marginal buyer for Bitcoin, accumulating it as digital gold and a long-term macro hedge.
+- Bitcoin supply is strictly capped at 21 million with halvings every 4 years, reducing new issuance while institutional inflows expand, contrasting with expanding gold supply (1.5-2% annually).
+- The Bitcoin-to-gold ratio (measured by how many ounces of gold one Bitcoin buys) indicates relative strength; a rising ratio shows the market shifting trust toward Bitcoin as an alternative store of value.
+- During severe market liquidity crises, correlations spike towards 100%, and traditional safe havens like gold and Bitcoin can drop alongside equities due to margin calls and forced selling, leaving cash/US Dollar as the only short-term refuge.
+- Risk management rule: Never risk more than 1 to 2 percent of total capital on a single trade to survive extended market irrationality and high volatility.
 
 ## Niyam
-- [new/no] Track central bank physical gold purchases (such as quarterly net additions) as a permanent demand floor for long-term holding while ignoring short-term paper price volatility driven by hedge funds. | entry: Accumulate physical gold during liquidity-driven paper price drops when central banks are actively buying. | exit: Long-term hold / Not specified | stop: Not specified
-- [new/yes] Monitor Bitcoin-to-Gold ratio (ounces of gold per 1 Bitcoin) to measure relative market preference; accumulate Bitcoin when the ratio is trending upwards, indicating institutional rotation. | entry: Allocate to Bitcoin when the Bitcoin/Gold ratio breaks previous structural swing highs or trends upward. | exit: Rotate or reduce when the ratio reverses downward significantly. | stop: Not specified
-- [new/yes] Track spot Bitcoin ETF inflows as a primary indicator of institutional demand versus retail sentiment before entering medium-term positions. | entry: Enter long positions when cumulative monthly spot ETF inflows exceed historical averages or precious metal ETF inflows. | exit: Exit or reduce exposure when ETF inflows turn into sustained net outflows. | stop: Not specified
+- [new/yes] Track the Bitcoin-to-gold ratio; when the ratio is rising, it indicates institutional rotation and growing market trust in Bitcoin as a superior store of value relative to gold. | entry: Long Bitcoin / Short Gold or overweight Bitcoin relative to gold when the Bitcoin/Gold ratio breaks upward out of consolidation | exit: Exit or rebalance when the ratio reverses or hits major technical resistance | stop: number nahi diya
+- [known/yes] Never risk more than 1% to 2% of total trading capital on a single trade to prevent account wipeout from extreme asset volatility. | entry: Any valid setup entry | exit: Target or stop-loss hit | stop: Fixed 1% to 2% max capital risk per trade
