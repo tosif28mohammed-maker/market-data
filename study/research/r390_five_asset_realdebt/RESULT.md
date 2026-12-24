@@ -1,4 +1,4 @@
-# r378 — 5-asset (r175) ASLI debt index se (24 Dec 2026)
+# r390 — 5-asset (r175) ASLI debt index se (24 Dec 2026)
 
 Data-kami G-GSEC band, RBI ke bina: HF daily me NIFTY GS 10YR total-return index 2001-Nov 2026 (7.2%/saal; 2015-11/12 ke 2 galat din hataye).
 Nateeja r175 jaisa hi: EQ5 (Nifty, S&P, gold, debt, cash 20% har ek, saal me rebalance) 10.4%/saal, sabse badi girawat −11.4% vs Nifty 9.0% / −55%.
