@@ -747,3 +747,6 @@ Updated: 2026-12-16 raat (r278+)
 - [x] r490 P25 insider cluster bikri FAIL; r491 AI-F0D533/3A015D FAIL; r492 AI-F503FE FAIL; r493 (E01C89, 54CD96, CC73A3, B34185, 458E34) FAIL; r494 (448067, 2B24DD, 88BAC2, B40EE6, 29AFFD) FAIL
 - [ ] m5_all 6+ mahine (Feb 2027) hone par r491-r494 ke 12 niyam ek robot batch me dobara (sirf FIBL/FIBS chhote +, baaki saaf ghaata)
 - [ ] Do Claude session ek saath chal gaye (23 Dec 23:41 trigger) — schedule me dohra firing jaanchna (r-number takraav se bachne ko maine r490+ liya)
+- [24 Dec, r378] G-GSEC band: HF NIFTY GS 10YR TR index se r175 dohraya — nateeja same (EQ5 10.4%/DD −11%). RBI DBIE ab zaroori nahi (sirf yield chahiye to).
+- [24 Dec] Video niyam: robot ne 382/382 roz-bhaav FC niyam jaanch liye: 15 PASS -> saaf data par 12 FAIL, 3 sirf share-level (RSI2/RSI5 = r338/r340 me portfolio FAIL). Naya group-PASS: koi nahi.
+- [24 Dec] playbook/metals52w: Yahoo tareekh normalize (23 Dec row gayab thi) — agli run me 'aakhri din bhaav ginti' log dekhna.
