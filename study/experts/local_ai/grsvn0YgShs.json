@@ -1,0 +1,43 @@
+{
+ "video_id": "grsvn0YgShs",
+ "url": "https://www.youtube.com/watch?v=grsvn0YgShs",
+ "title": "¿Por qué el sistema de Larry Connors sigue vigente?",
+ "channel": "Estrategias Ganadoras de Trading",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-24 07:08",
+ "result": {
+  "title": "¿Por qué el sistema de Larry Connors sigue vigente?",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "استراتيجية لاري كونورز تعتمد على مؤشر القوة النسبية (RSI) لفترتين ومتوسط حركات السعر.",
+   "استراتيجية مفيدة للاستثمار في الأسهم وال ETFs.",
+   "تحتاج إلى بيانات يومية لتنفيذ الاستراتيجية.",
+   "تحقيق أرباح على مدار 18 عامًا.",
+   "استراتيجية تعمل في جميع الأوقات من الساعة 10 صباحًا حتى 10 مساءً.",
+   "أداء جيد على البيتكوين والعملات المشفرة.",
+   "استراتيجية قوية وفعالة في الأسواق المختلفة والأطر الزمنية المختلفة."
+  ],
+  "rules": [
+   {
+    "rule": "استخدم المتوسط المتحرك البسيط لمدة 200 فترة ومؤشر القوة النسبية (RSI) لفترتين.",
+    "type": "positional",
+    "market": "stock/ETF",
+    "timeframe": "daily",
+    "entry": "غلق الشمعة فوق المتوسط المتحرك البسيط لمدة 200 فترة",
+    "exit": "غلق الشمعة فوق المتوسط المتحرك البسيط لمدة 5 فترات",
+    "stop": "number nahi diya",
+    "conditions": "RSI لفترتين أقل من 10",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high",
+    "kind": "positional",
+    "group": "Larry Connors",
+    "verified": "yes"
+   }
+  ]
+ }
+}
