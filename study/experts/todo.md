@@ -759,3 +759,9 @@ Updated: 2026-12-16 raat (r278+)
 - [ ] Loss review idea: INTRA_ORB short jis din Brent 1-din <=-3% (23 Dec -7,282) — ORB short vs Brent girawat din, replay se
 - [ ] Data-kami: DII daily itihaas 2016-24 (r497 ka 'DII bharpaai' hissa) -> data_gaps
 - [ ] HF day.parquet ab /home/claude/hf (xxparthparekhxx day/train-00000) — har session me dobara download (132MB)
+
+## 24 Dec 21:11 source run (r500-r501)
+- [x] r500 HA monthly + 20DMA Nifty timing FAIL; r501 3-min EMA100 FAIL
+- [ ] local_ai (office PC qwen2.5:7b) ~15% jawab Chinese me: PC script ke prompt me 'Answer ONLY in JSON, English/Hinglish, never Chinese' + ollama option num_ctx badhana / chahe to qwen2.5:14b ya llama3.1:8b. Script PC par hai (Tosif) -> TOSIF_LIST me likha
+- [ ] G-ADD (anti-dumping tareekhen) data_hunter ko; aane par LAI-ADD1 + AI-6F9484 ek saath event test
+- [x] Quant India (Substack) feed: 21 Dec se HTTP 403 (Substack robot rokta) — pehle se sources.csv me likha; rating 2, chhod sakte

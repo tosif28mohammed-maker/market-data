@@ -736,3 +736,9 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 
 ## 24 Dec 2026 20:41 research run (r496-r499)
 (27) r496 CHAMPION-4 (champion-3 + 25% asli G-sec debt, 31% tax): DEV 11.7%/DD −15.8%/Sharpe 0.63 vs champion-3 14.1%/−21.3%/0.69 → FAIL; bure mahino me gold +2.6%, debt +1.0%. r497 FPI charam bikri din → Nifty 20d −1.5% (t −1.3) FAIL. r498 videshi bulk/block bikri ≥500cr → 60d −2.2% (t −1.5), holdout me gayab, FAIL. r499 kamzor rupee OMC par crude asar nahi badhata, FAIL. Paper: OPT_SELL naked nayi entry band (d06). Checklist #42. 24 Dec ke scheduled robot GitHub par 6-7 ghante der se (atka nahi).
+
+## 24 Dec 2026 21:11 source run (r500-r501)
+- Robot: collector 85 source, 347 naye, 1 fail (Quant India Substack). Office-PC local AI (qwen2.5:7b): 30 ghante me 135 video padhe, 20 (15%) ka jawab Chinese me (bekaar), 42 rule nikle, zyadatar generic/purane.
+- r500: Nifty monthly Heikin-Ashi timing → बेकार (har daur kamai kam, placebo 48 pctile). Nifty >20DMA timing → tax baad DEV 9.1% vs buy-hold 14.3% → बेकार (sirf girawat kam).
+- r501: Dhan 3-min EMA100 cross, 10 point target (2015-26 1-min) → kharch se pehle bhi ghaata, baad −7 pt/sauda → बेकार.
+- Naya data-kami: G-ADD anti-dumping duty tareekhen (SRF jaisa claim). काम का: kuch nahi. PLAYBOOK/paper nahi badla.

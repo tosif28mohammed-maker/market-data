@@ -57,3 +57,5 @@ Updated: 2026-12-09 23:59 Kuwait. Tosif poochhein "kya pending hai" -> ye list (
 - 21 Dec shaam: 5 site judi. Wikipedia chala (r361). Baaki ke liye aur domain: imdpune.gov.in (monsoon lambi series), hub.arcgis.com + services9.arcgis.com (Hormuz). RBI DBIE: site ka certificate mel nahi khata -> abhi nahi chalega (Tosif kuch nahi kar sakte).
 
 - (23 Dec raat, r392) Sawal: PLAYBOOK ke saath ek 'M52 shadow' paper line (sirf momentum + 52-hafte-high, 15+15 share) chalayein? Purane data me kamai zyada (+6-8%/saal) par girawat gehri aur sabut pakka nahi (t<2). Sirf paper.
+
+- (24 Dec, source run) Office-PC local AI (qwen2.5:7b) ke ~15% jawab Chinese bhasha me aa rahe (bekaar). Jab samay ho: PC script ke prompt me 'sirf JSON, English/Hinglish' joden ya model llama3.1:8b / qwen2.5:14b karein.
