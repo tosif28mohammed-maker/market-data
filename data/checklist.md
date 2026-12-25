@@ -33,7 +33,7 @@
   - PVRINOX: 1H+2H+3H+4H | भाव 1617.6 | बेच (MA) ~1680.38 | 52w +53%
   - KINGFA: 1H+2H+3H+4H | भाव 5841.5 | बेच (MA) ~6084.5 | 52w +45%
   - UTTAMSUGAR: 1H+2H+3H+4H | भाव 352.5 | बेच (MA) ~378.16 | 52w +34%
-- ज़ोन के पास (2% के अंदर) — यहाँ LIMIT BUY लगा सकते हो: NITINSPIN 1H SMA50 @731.6; RAYMOND 4H SMA20 @1084.53; SHYAMMETL 1H EMA50 @1257.64; BEL 1H SMA50 @411.13; BBOX 1H SMA50 @1021.41; THELEELA 4H EMA10 @751.6; WELSPUNLIV 4H EMA10 @266.86; LTFOODS 1H SMA50 @409.96; HATSUN 4H SMA20 @1012.15; ASAHIINDIA 4H EMA10 @1141.63
+- ज़ोन के पास (2% के अंदर) — यहाँ LIMIT BUY लगा सकते हो: BEL 1H SMA50 @411.18; RAYMOND 4H SMA20 @1084.58; WELSPUNLIV 4H EMA10 @266.9; LTFOODS 1H SMA50 @410.04; THELEELA 4H EMA10 @751.62; CANTABIL 4H SMA20 @262.6; LGEINDIA 1H EMA50 @1657.15; NITINSPIN 1H SMA50 @731.01; MAHABANK 1H EMA50 @88.49; HATSUN 4H SMA20 @1012.03
 - नियम: 4H SMA20 और 1H EMA50 पक्के (2021-26 + Nov23 दोनों में); 2H/3H अभी जाँच बाकी. बेच = उस MA पर, या 20 कारोबारी दिन; stop -8%. MA को ऊपर पार करना (cross) = फेल, उस पर नहीं खरीदना.
 
 ## 3c. Option / Future — सिर्फ़ सुरक्षित (defined-risk)

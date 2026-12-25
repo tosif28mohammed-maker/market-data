@@ -9,7 +9,7 @@ Kul 186 saste A/B share: DOOR RAHO 97, NAZAR MEIN (trend ka intezaar) 55, theek-
 ## ACHHA SASTA (3)
 - **ONEPOINT** ₹94.9 (A) — One Point One Solutions Limited | Specialty Business Services | mcap ~₹2,485 cr | 52w high ka 99% | andaza 9/10
   ✅ quality 7/9; koi ghaate ka saal nahi; karz kam (D/E 0.5); bikri +22%; munafa +15%; munafa cash mein aata; promoter 59%
-- **SYNCOMF** ₹30.32 (B) — Syncom Formulations (India) Limited | Drug Manufacturers - Specialty & Generic | mcap ~₹2,843 cr | 52w high ka 97% | andaza 7/10
+- **SYNCOMF** ₹30.32 (B) — Syncom Formulations (India) Limited | Drug Manufacturers - Specialty & Generic | mcap ~₹2,843 cr | 52w high ka 97% | andaza 3/10
   ✅ quality 7/9; koi ghaate ka saal nahi; karz kam (D/E 0.0); munafa +55%; ROE 20%; promoter 51%
 - **ROTO** ₹78.59 (B) — Roto Pumps Limited | Specialty Industrial Machinery | mcap ~₹1,489 cr | 52w high ka 94% | andaza 5/10
   ✅ quality 6/9; koi ghaate ka saal nahi; karz kam (D/E 0.1); munafa cash mein aata; promoter 71%
@@ -19,7 +19,7 @@ Kul 186 saste A/B share: DOOR RAHO 97, NAZAR MEIN (trend ka intezaar) 55, theek-
   ✅ quality 8/9; koi ghaate ka saal nahi; karz kam (D/E 0.2); bikri +34%; munafa +14%; ROE 23%; munafa cash mein aata; promoter 61%; PE 8
 - **MCLOUD** ₹21.55 (A) — Magellanic Cloud Limited | Information Technology Services | mcap ~₹1,398 cr | 52w high ka 68% | andaza 10/10
   ✅ quality 9/9; koi ghaate ka saal nahi; karz kam (D/E 0.4); bikri +17%; munafa +11%; ROE 19%; munafa cash mein aata; promoter 63%; PE 12
-- **JAYNECOIND** ₹95.9 (A) — Jayaswal Neco Industries Limited | Steel | mcap ~₹9,282 cr | 52w high ka 83% | andaza 6/10
+- **JAYNECOIND** ₹95.9 (A) — Jayaswal Neco Industries Limited | Steel | mcap ~₹9,282 cr | 52w high ka 83% | andaza 7/10
   ✅ quality 7/9; koi ghaate ka saal nahi; bikri +19%; munafa +311%; ROE 18%; munafa cash mein aata; promoter 68%; PE 13
 - **MANALIPETC** ₹67.11 (B) — Manali Petrochemicals Limited | Specialty Chemicals | mcap ~₹1,197 cr | 52w high ka 73% | andaza 4/10
   ✅ quality 7/9; koi ghaate ka saal nahi; karz kam (D/E 0.1); bikri +14%; munafa +343%; munafa cash mein aata; promoter 52%; PE 5
@@ -35,7 +35,7 @@ Kul 186 saste A/B share: DOOR RAHO 97, NAZAR MEIN (trend ka intezaar) 55, theek-
   ✅ quality 8/9; koi ghaate ka saal nahi; karz kam (D/E 0.0); munafa +29%; ROE 22%; munafa cash mein aata; promoter 52%; PE 12
 - **SAGILITY** ₹40.68 (A) — SAGILITY LIMITED | Health Information Services | mcap ~₹20,153 cr | 52w high ka 76% | andaza 7/10
   ✅ quality 8/9; koi ghaate ka saal nahi; karz kam (D/E 0.1); bikri +29%; munafa +72%; munafa cash mein aata; PE 20
-- **IDBI** ₹72.58 (A) — IDBI Bank Limited | Banks - Regional | mcap ~₹80,363 cr | 52w high ka 63% | andaza 7/10
+- **IDBI** ₹72.58 (A) — IDBI Bank Limited | Banks - Regional | mcap ~₹80,363 cr | 52w high ka 63% | andaza 8/10
   ✅ quality 7/9; koi ghaate ka saal nahi; karz kam (D/E 0.3); munafa +21%; munafa cash mein aata; promoter 46%; PE 10
 - **GREENPOWER** ₹7.83 (B) — Orient Green Power Company Limited | Utilities - Independent Power Producers | mcap ~₹931 cr | 52w high ka 61% | andaza 5/10
   ✅ quality 6/9; koi ghaate ka saal nahi; karz kam (D/E 0.5); bikri +13%; munafa +79%; munafa cash mein aata; PE 14
@@ -51,7 +51,7 @@ Kul 186 saste A/B share: DOOR RAHO 97, NAZAR MEIN (trend ka intezaar) 55, theek-
 - MTNL ₹23.6: 4 saal ghaata; bikri -15%; PE nahi (ghaata?); AVOID list (f86); andaza kamzor (1/10)
 - TIRUMALCHM ₹97.48: 3 saal ghaata; bikri -15%; PE nahi (ghaata?); 52w high se 59% neeche (bahut gira)
 - RENUKA ₹18.33: 4 saal ghaata; bikri -16%; PE nahi (ghaata?); AVOID list (f86); andaza kamzor (2/10)
-- UNITECH ₹3.85: 4 saal ghaata; promoter sirf 16%; PE nahi (ghaata?); AVOID list (f86); andaza kamzor (2/10)
+- UNITECH ₹3.85: 4 saal ghaata; promoter sirf 16%; PE nahi (ghaata?); AVOID list (f86); andaza kamzor (1/10)
 - NETWORK18 ₹24.4: 3 saal ghaata; bikri -69%; PE nahi (ghaata?); andaza kamzor (2/10)
 - STLNETWORK ₹45.78: 2 saal ghaata; bikri -19%; PE nahi (ghaata?); andaza kamzor (2/10)
 - ONIDA ₹19.45: 4 saal ghaata; bikri -12%; PE nahi (ghaata?); 52w high se 58% neeche (bahut gira)

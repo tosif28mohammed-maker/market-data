@@ -16,7 +16,7 @@ INDOCO, JUBLINGREA, TRUALT, BOSCHLTD, OLECTRA, MOTISONS, MANAKCOAT, JBMA, CGCL, 
 
 ## Paper jaanch: list mein aane ke baad bazaar se kitna aage(+)/peeche(-) — minus = niyam sahi
 - GIRAVAT: 58 share, ausat -0.9%
-- KAMZOR : 176 share, ausat -7.1%
+- KAMZOR : 176 share, ausat -7.2%
 
 ## Halchal alert — kuch bada ho sakta hai (disha PATA NAHI), 8 share
 - FINEORG (A) score 4: kal_+5%, RS_top10%, vol_5d_1.8x, 52w_high_paas

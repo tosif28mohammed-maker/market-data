@@ -60,7 +60,7 @@
 - 20 DMA se -3.2%
 - 52w high se -16.8%, 1 saal +64%
 - 3 mahine ki taakat (RS): 100 mein 94 (100 = sabse mazboot)
-- aaj volume 20 din ke ausat ka 0.2x
+- aaj volume 20 din ke ausat ka 0.3x
 - kaam: Credit Services
 - bikri 1 saal +41%, munafa 1 saal +17%, pichhli timahi munafa +36%, ROE 10%, karz/equity 1.92, PE 33, quality 5/9
 - ⚠️ karz zyada
