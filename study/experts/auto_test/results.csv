@@ -8146,3 +8146,178 @@ AI-6D3311,monitor policy rate hikes and inflation,macro_cross,,,,,,,,,DATA: macr
 AI-F6DE86,invest in transformer manufacturing companies,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-24 21:01,
 AI-C38018,buy positive december seasonal returns,daily_price,STOCKS,long,(month == 12) & (dom == 1),open,22,,,,FAIL,24,6.305,87.5,-0.018,-0.055,-0.165,0.161,-0.197,0.0,2026-12-24 21:01,4 variants 24s
 AI-0360BC,short negative december seasonal returns,daily_price,STOCKS,short,(month == 12) & (dom == 1),open,22,,,,FAIL,24,-6.889,8.333,-0.067,0.064,-0.623,-0.259,0.125,0.25,2026-12-24 21:02,4 variants 25s
+AI-829D51,HDFC Bank long 18% target with credit growth 20%,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:24,fund: Cannot test credit growth or deposit margin with available variables.
+AI-069A58,Axis Bank long 14% target with growth and valuation criteria,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:24,"fund: Cannot test advances growth, credit costs, ROA or valuation with available variables."
+AI-3D2727,SBI long 24% target with NIM >3% and GNPA <=1.4%,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:24,fund: Cannot test NIM or GNPA with available variables.
+AI-FE29C9,Blinkit buy 2.5% target with positive margins and high EPS growth,fundamentals,FUND,long,(opm > 0) & (np_g > 50),,12,,,,FAIL,30,0.531,50.0,-0.07,-0.027,-0.222,-0.419,0.32,0.0,2026-12-25 11:24,"mahine 2024-06..2026-11, ausat 266 share; FY2022-26 sirf ~4 saal, aaj ke shares (survivor) - pakka nahi; EPS growth for FY27/FY28 not directly available; using net profit growth as proxy."
+AI-C1802D,AMC target with market share and ROE,fundamentals,FUND,long,(roe > 45) & (roe < 51),,12,,,,FAIL,42,1.418,42.857,-0.352,-0.613,-0.664,0.407,-1.07,0.0,2026-12-25 11:24,"mahine 2023-06..2026-11, ausat 11 share; FY2022-26 sirf ~4 saal, aaj ke shares (survivor) - pakka nahi; Industry market share and SIP share not available; only ROE tested."
+AI-A93EB7,L&T backlog to sales and low working capital,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:24,fund: Order backlog and working capital ratios not available.
+AI-CE593B,Adani Ports EBITDA margin range and expansion,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:24,fund: EBITDA margin not available; cannot test.
+AI-9434D8,JSPL EBITDA per tonne target with capacity,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:24,fund: EBITDA per tonne target not available.
+AI-4165A9,Eicher Motors capacity increase and new product,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:24,fund: Capacity increase and product launch not available.
+AI-1B8D37,FMCG stock PER discount and revenue CAGR,fundamentals,FUND,long,(pe <= 40) & (rev_cagr >= 11),,12,,,,FAIL,31,1.03,45.161,0.101,-0.294,0.203,0.393,-0.133,0.0,2026-12-25 11:24,"mahine 2024-03..2026-11, ausat 267 share; FY2022-26 sirf ~4 saal, aaj ke shares (survivor) - pakka nahi; PER target tested; revenue CAGR tested; other aspects not available."
+AI-0334FA,mining margin >20% and PAF >=75% for combined mining‑power stocks,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:24,"fund: requires segment operating margins and Plant Availability Factor, not available in data"
+AI-58D8E6,track phase‑3/late‑stage molecule count and aggressive capex growth for CDMO revenue acceleration,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:24,"fund: needs number of Phase 3/late-stage molecules and aggressive Capex commitments, not in data"
+AI-A32731,avoid panic sell on weak quarter; evaluate H1 or annual trajectory for CDMO stocks,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:24,"fund: requires quarterly results and custom shipment data, not in data"
+AI-147E92,post‑runup consolidation buying for CDMO/pharma aiming 15% CAGR,fundamentals,FUND,long,(mom12>=100),,12,,,,PASS,42,2.55,71.429,0.78,0.974,3.057,0.841,0.76,1.0,2026-12-25 11:24,"mahine 2023-06..2026-11, ausat 122 share; FY2022-26 sirf ~4 saal, aaj ke shares (survivor) - pakka nahi; valuation consolidation phase (6-12 months) not testable"
+AI-67146A,"bank NIM expansion long, contraction short during Q3 earnings",fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:24,"fund: needs Net Interest Margin (NIM) data and specific bank list, not in data"
+AI-BB0AD7,telecom valuation ~11x with expected 10% tariff hike,fundamentals,FUND,long,(pe>=10)&(pe<=12),,12,,,,FAIL,42,2.068,52.381,0.298,0.174,0.725,0.549,0.088,0.0,2026-12-25 11:24,"mahine 2023-06..2026-11, ausat 38 share; FY2022-26 sirf ~4 saal, aaj ke shares (survivor) - pakka nahi; tariff hike expectation not testable"
+AI-13FC8A,Poly Medicure buy on initiation,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:24,"fund: requires broker initiation signal and target price, not in data"
+AI-8D9822,BEL long on order inflows,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:24,"fund: needs order inflow targets and forward PE valuation, not in data"
+AI-E428CA,Panacea Biotec buy on UNICEF contract,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:24,"fund: requires contract award information, not in data"
+AI-C6A642,fii stake increase with yoy revenue growth,fundamentals,FUND,long,(rev_g>25)&(np_g>25),,12,,,,FAIL,30,0.628,50.0,0.027,-0.024,0.172,-0.066,0.162,0.167,2026-12-25 11:24,"mahine 2024-06..2026-11, ausat 188 share; FY2022-26 sirf ~4 saal, aaj ke shares (survivor) - pakka nahi; requires FII stake increase data, not in data"
+AI-5D5325,avoid high pe stocks extreme valuation,fundamentals,FUND,avoid,(pe > 160) & (np_cagr < 20),,12,,,,FAIL,30,0.188,50.0,0.188,0.168,0.669,0.645,-0.227,0.0,2026-12-25 11:24,"mahine 2024-06..2026-11, ausat 27 share; FY2022-26 sirf ~4 saal, aaj ke shares (survivor) - pakka nahi; Core concept of ""earnings growth expectations not met"" is approximated with profit CAGR < 20%; exact earnings‑growth forecasts are unavailable."
+AI-4CF935,prioritize retail companies with sssg 20 percent,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:25,"fund: Rule requires same‑store sales growth (SSSG) data, which is not among the listed fundamentals; cannot be tested."
+AI-E9794D,long on high-value exclusive supply agreement with volume spike,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-25 11:25,
+AI-B602BB,avoid fintech stocks when UPI MDR policy deferred,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-25 11:25,
+AI-6162AD,SJVN close above 200 DMA,daily_price,STOCKS,long,(close>66.02),close,10,,,,FAIL,605,0.619,59.339,-0.25,-0.082,-5.745,-0.328,-0.173,0.0,2026-12-25 11:25,4 variants 7s
+AI-61360D,Capri Global Capital close above 200 DMA,daily_price,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:25,fixed price level (ek share ka bhaav) - har share par lagu nahi
+AI-17D093,TD Power Systems close above 200 DMA,daily_price,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:25,fixed price level (ek share ka bhaav) - har share par lagu nahi
+AI-819B01,eClerx Services close above 200 DMA,daily_price,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:25,fixed price level (ek share ka bhaav) - har share par lagu nahi
+AI-66FD93,YES Bank volume breakout 2.66x weekly avg,daily_price,STOCKS,long,(volume>2.66*avgvol(5)),close,10,,,,FAIL,605,0.596,57.025,-0.232,-0.249,-3.48,-0.233,-0.231,0.0,2026-12-25 11:25,6 variants 11s
+AI-C0E684,price above 200 EMA and RSI-2 below 10 long,daily_price,STOCKS,long,"(close>ema(close,200))&(rsi(2)<10)",close,10,,,,WEAK,583,1.188,61.407,0.267,0.262,1.962,0.4,0.134,0.833,2026-12-25 11:25,6 variants 12s
+AI-37B326,price below 200 EMA and RSI-2 above 90 short,daily_price,STOCKS,short,"(close<ema(close,200))&(rsi(2)>90)",close,10,,,,WEAK,571,-0.734,45.709,0.781,0.832,4.079,0.86,0.702,0.833,2026-12-25 11:25,6 variants 13s
+AI-65DBC0,long on first AI dialysis export with advance payment,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-25 11:25,
+AI-286CE4,swing high low 1.618 bullish target,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-25 11:25,
+AI-E3332F,sideways zone breakout reversal after no retracement,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-25 11:25,
+AI-BCD252,200 sma buy on 7-day low exit on 7-day high,daily_price,STOCKS,long,"(close > sma(close,200)) & (close == llc(7))",close,7,(close == hhc(7)),,,FAIL,680,0.678,51.912,0.163,-0.365,0.694,0.577,-0.25,0.667,2026-12-25 11:25,6 variants 14s
+AI-536BD0,continue SIP in large-cap equities when valuations fair,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:26,
+AI-E34437,invest in AAA bond funds with yields above 8%,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:26,
+AI-8901C3,equal allocation to debt and large-cap equity,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:26,
+AI-D2084D,avoid NBFC exposure when debt-to-gdp >45%,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-25 11:26,
+AI-BA3B81,Nifty expiry range from ATM straddle premium,options,,,,,,,,,DATA: options,,,,,,,,,,2026-12-25 11:26,
+AI-084C35,Bank Nifty expiry range from ATM straddle premium,options,,,,,,,,,DATA: options,,,,,,,,,,2026-12-25 11:26,
+AI-DC61F9,participate in SGS auction via RBI Retail Direct,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:26,
+AI-D58D3D,gold long accumulation on central bank purchases,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-25 11:26,
+AI-13EAC6,silver long accumulation on supply‑demand deficit,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-25 11:26,
+AI-442B47,FMCG sector long when valuation correct for outperformance,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-25 11:26,
+AI-FB5497,railway PSU long on strong 5yr CAGR and price correction,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-25 11:26,
+AI-F04E6F,invest in diversified funds after Nifty underperformance,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:26,
+AI-67AAF0,mid‑cap and small‑cap long in year‑end sessions,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-25 11:26,
+AI-F75ECA,public sector banks long on low NPAs and high H1 profit,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-25 11:26,
+AI-6DB4F8,banking acquisition plays on controlling stake buyouts,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:26,
+AI-B8373F,rebalance precious metals allocation to ten percent,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:26,
+AI-C41A3A,bitcoin to gold ratio rising signals Bitcoin strength,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-25 11:26,
+AI-701053,calendar spread next month buy sell current week,options,,,,,,,,,DATA: options,,,,,,,,,,2026-12-25 11:26,
+AI-F65381,adjust calendar spread strikes market bias,options,,,,,,,,,DATA: options,,,,,,,,,,2026-12-25 11:26,
+AI-D7F344,US Core CPI threshold gold breakout,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-25 11:26,
+AI-A6AF11,FedWatch odds jump gold short,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-25 11:26,
+AI-7D7B40,US midterm election gold silver 1-year hold,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-25 11:26,
+AI-20F0DA,real interest rate break above October high,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-25 11:26,
+AI-D52495,world gold council net buying sell exit,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-25 11:26,
+AI-F4383A,gold all-time high drop 25-30% long,daily_price,STOCKS,long,(close > 0.70 * hh(3650)) & (close < 0.75 * hh(3650)),close,10,,,,FAIL,72,0.129,47.222,-1.053,-1.609,-1.363,-2.224,0.117,0.0,2026-12-25 11:26,10 variants 19s
+AI-BB405A,silver all-time high drop 50-65% long,daily_price,STOCKS,long,(close > 0.35 * hh(3650)) & (close < 0.50 * hh(3650)),close,365,,,,KAM DATA,15,,,,,,,,,2026-12-25 11:26, 7s
+AI-E64340,DXY 19-month high Treasury rise avoid gold silver,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-25 11:26,
+AI-FFE349,"gold support $3,586 break",macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-25 11:26,
+AI-60A036,gold-silver ratio high falling silver accumulation,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-25 11:26,
+AI-CBADCD,structured asset allocation for conservative investors,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:26,
+AI-623258,lump-sum investments with cash reserves during volatility,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:26,
+AI-62C97B,trim stocks with declining margins,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-25 11:26,
+AI-82F874,manufacturing themes CAPEX order book,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-25 11:26,
+AI-3CFEBA,reduce equity weightings when equity-to-bond yields high,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-25 11:26,
+AI-4A2188,accumulate gold silver when dollar trade-weighted declines,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-25 11:26,
+AI-586F6C,Nifty ATR range Monday 24976-25574,daily_price,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:26,fixed price level (ek share ka bhaav) - har share par lagu nahi
+AI-07C3EC,Bank Nifty ATR range 62000-63927 intraday,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-25 11:26,
+AI-CE8177,India VIX below 15 deploy range-bound options,options,,,,,,,,,DATA: options,,,,,,,,,,2026-12-25 11:26,
+AI-BC36FE,S&P 500 W pattern high volume,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:26,
+AI-1E3D26,Gold support 3450 accumulation higher highs,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-25 11:26,
+AI-95BEE2,"RSI3 below 20 buy, exit on close above prev high",daily_price,STOCKS,long,(rsi(3) < 20),close,1,"(close > prev(high,1))",,,FAIL,6036,-0.058,49.768,0.089,0.075,10.899,0.128,0.05,1.0,2026-12-25 11:26,5 variants 6s
+AI-8D3D6B,Small-cap tech pharma long,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-25 11:26,
+AI-FEDFA2,Monopoly stocks 30-40% drop from peak,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-25 11:26,
+AI-AA5FF3,Private banking NBFC long loan growth mid-teens,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-25 11:26,
+AI-A24002,"Avoid non-ferrous, prefer ferrous metals",macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-25 11:26,
+AI-09CD8F,Hospitals domestic pharma long IPM low-teens,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-25 11:26,
+AI-301134,Bank Nifty short below 62500 target 62000,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-25 11:26,
+AI-7120D3,fixed price support resistance breakout,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:26,
+AI-D99457,monday morning nifty options ratio spread,options,,,,,,,,,DATA: options,,,,,,,,,,2026-12-25 11:26,
+AI-D752C4,fixed price resistance level rejection short,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:26,
+AI-809BF4,fixed price support level bounce buy,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:26,
+AI-637832,fixed price resistance zone rejection sell,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:26,
+AI-268CAC,hourly candle reclaim 20 dma buy,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-25 11:26,
+AI-D527B8,ebitda growth cdmo scaling buy on dips,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-25 11:26,
+AI-FC808E,strategic acquisition specialty portfolio buy on dips,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-25 11:26,
+AI-167264,avoid omc aviation long when crude elevated,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-25 11:26,
+AI-C379AE,value score pb pe ps top stocks selection,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-25 11:26,
+AI-CF359E,50 percent momentum etf and 50 percent value etf,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:26,
+AI-72F146,rebalance portfolio when allocation deviates by 5 percent,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:26,
+AI-E5FA7E,invest in export manufacturing with pe 15 to 20 and roce 20,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-25 11:26,
+AI-32E3B0,nifty fair value calculation using pe and bond yields,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-25 11:26,
+AI-5A40C6,buy cdsl on 1400 to 1450 resistance breakout,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:26,
+AI-CA58B8,buy nifty realty index on recovery from 650 base,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:26,
+AI-4528CF,evaluate avenue supermarts using ebitda growth margins store count,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-25 11:26,
+AI-4B32EE,target asymmetric payoff opportunities 3x to 5x over 5 years,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:26,
+AI-CCBBFA,avoid legacy IT and ice auto companies failing to adapt,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:26,
+AI-69A873,invest in ai user companies in bfsi healthcare pharma insurance,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:26,
+AI-943E70,accumulate in phases during heavy sector panic crash,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:26,
+AI-DBC09B,bank nifty range breakout at fixed price levels,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:26,
+AI-D7CB30,silver pivot level break short and recovery long,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-25 11:26,
+AI-FB7751,gold neckline breakdown below support band short,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-25 11:26,
+AI-FCCDDF,avoid holiday 15 min breakout spike wait january,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-25 11:26,
+AI-2BF4D6,macro gold silver ratio fed rate hike divergence,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-25 11:26,
+AI-E4CFAF,evaluate cdmo organic growth stripping currency impact,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-25 11:26,
+AI-287BDF,check order book for newly added capex capacity,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-25 11:26,
+AI-8DF5EE,avoid high customer concentration risk above 50 percent,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-25 11:26,
+AI-034F0B,track clinical trial attrition rates in cdmo pipeline,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-25 11:26,
+AI-1E96AE,buy gold on support with treasury yield watch,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-25 11:26,
+AI-5E4A6B,buy silver on support near 40 dollars,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-25 11:26,
+AI-930B69,reduce gold silver longs when US yields above 5 percent,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-25 11:26,
+AI-B48AE1,accumulate silver above november low despite dollar strength,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-25 11:26,
+AI-ADF5A3,accumulate silver after deep crash during structural supply deficit,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-25 11:26,
+AI-06E67C,avoid silver futures longs when margin requirements increase,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:26,
+AI-DC048B,maintain precious metals allocation at 10 percent total savings,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:26,
+AI-0A0B45,accumulate silver based on gold silver ratio historical extremes,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-25 11:26,
+AI-C8E084,track silver lease rates and vault inventories for physical stress,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:26,
+AI-04DCA4,watch industrial demand destruction before holding metal exposures,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:26,
+AI-365AEF,close above 200 sma rsi 5 below 30 buy,daily_price,STOCKS,long,"(close > sma(close, 200)) & (rsi(5) < 30)",close,10,"crossup(rsi(5), 50)",,,FAIL,551,0.326,64.065,-0.084,0.131,-0.764,-0.19,0.022,0.125,2026-12-25 11:26,8 variants 24s
+AI-48F3AF,close above 200 sma rsi 5 declining below 30 buy,daily_price,STOCKS,long,"(close > sma(close, 200)) & (rsi(5) < 30) & (rsi(5) < prev(rsi(5), 1)) & (prev(rsi(5), 1) < prev(rsi(5), 2)) & (prev(rsi(5), 2) < prev(rsi(5), 3))",close,10,"crossup(rsi(5), 50)",,,FAIL,541,0.288,62.107,-0.062,0.256,-0.446,-0.071,-0.052,0.333,2026-12-25 11:26,12 variants 55s
+AI-621E75,close above 200 sma triple rsi 5 below 30 buy,daily_price,STOCKS,long,"(close > sma(close, 200)) & (rsi(5) < 30) & (rsi(5) < prev(rsi(5), 1)) & (prev(rsi(5), 1) < prev(rsi(5), 2)) & (prev(rsi(5), 2) < prev(rsi(5), 3)) & (prev(rsi(5), 3) < 60)",close,10,"crossup(rsi(5), 50)",,,FAIL,538,0.297,62.454,-0.013,0.23,-0.098,-0.054,0.029,0.167,2026-12-25 11:27,12 variants 59s
+AI-E431A4,us core inflation erp historical average check,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-25 11:28,
+AI-B53788,out of sample data validation requirement deploy rule,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:28,
+AI-E1D9D9,random data signals baseline validation rule,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:28,
+AI-4A87EF,edge ratio favorable adverse movement validation rule,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:28,
+AI-5BD2A8,monte carlo random noise robustness validation rule,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:28,
+AI-FEB186,variance testing win rate degradation stress test,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:28,
+AI-5421A2,new 52 week high broader market correction accumulation,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:28,
+AI-B4AE99,invest in dividend paying blue chip stocks,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-25 11:28,
+AI-ECEEE6,accumulate financials sector on underperformance and low valuation,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-25 11:28,
+AI-A4E644,invest in manufacturing export import substitution theme,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-25 11:28,
+AI-1C82AB,accumulate mid small cap it stocks,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-25 11:28,
+AI-0BA41F,deploy automated algorithmic strategies with time based exits,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:28,
+AI-D6413D,buy gold at discount to model fair value,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-25 11:28,
+AI-2DF09C,buy silver when gold to silver ratio is high,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-25 11:28,
+AI-F54464,trim position when exceeding portfolio weight threshold,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:28,
+AI-481BFB,buy stocks below 30th percentile valuation simulation,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-25 11:28,
+AI-03F8A3,sell stocks above 70th percentile valuation simulation,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-25 11:28,
+AI-6A6F33,allocate cash reserves on high market valuation,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-25 11:28,
+AI-FD5BD2,invest electric bus stocks based on adoption and order book,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-25 11:28,
+AI-A3FE11,psu banks value accumulation using fundamentals,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-25 11:28,
+AI-3EAF38,jubilant ingrevia fixed support resistance levels,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:28,
+AI-DA3B6C,deepak nitrite fixed support resistance levels,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:28,
+AI-87334E,evaluate specialty chemical capex in annual results,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-25 11:28,
+AI-C27F35,small cap fundamental screening and chart support entry,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-25 11:28,
+AI-A1CA13,option buying entry on futures vwap bounce,options,,,,,,,,,DATA: options,,,,,,,,,,2026-12-25 11:28,
+AI-ADF00B,option buying fibonacci retracement entry level,options,,,,,,,,,DATA: options,,,,,,,,,,2026-12-25 11:28,
+AI-379EA1,option trading time stop loss exit after hours,options,,,,,,,,,DATA: options,,,,,,,,,,2026-12-25 11:28,
+AI-747CD4,position sizing based on stop loss distance options,options,,,,,,,,,DATA: options,,,,,,,,,,2026-12-25 11:28,
+AI-2CF8F2,option buying target partial profit trail stop loss,options,,,,,,,,,DATA: options,,,,,,,,,,2026-12-25 11:28,
+AI-E84229,trade next week options on expiry day,options,,,,,,,,,DATA: options,,,,,,,,,,2026-12-25 11:28,
+AI-3FE580,avoid early morning trading after big gap up down,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-25 11:28,
+AI-5AD209,combined put call ratio spread high volatility nifty,options,,,,,,,,,DATA: options,,,,,,,,,,2026-12-25 11:28,
+AI-13B0C6,prefer high growth young companies over legacy fundamental,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-25 11:28,
+AI-07609F,use monte carlo simulation for valuation uncertainty,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:28,
+AI-8D3053,invest asset light platform companies over asset heavy,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-25 11:28,
+AI-A4B434,monitor gold prices import duty usd inr for etf,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-25 11:28,
+AI-0F101E,invest power transmission distribution transformer export focus,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-25 11:28,
+AI-683497,buy in december if past 5 years december returns positive,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:28,
+AI-7AA253,buy in december if past 5 years december returns positive,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:28,
+AI-3C2FD7,buy in december if past 5 years december returns positive,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:28,
+AI-F6CBC1,buy in december if past 5 years december returns positive,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:28,
+AI-989E0D,buy in december if past 5 years december returns positive,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:28,
+AI-B08C1D,short or avoid in december if past 5 years december returns negative,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:28,
+AI-0F682B,short or avoid in december if past 5 years december returns negative,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:28,
+AI-C4ACAE,short or avoid in december if past 5 years december returns negative,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:28,
+AI-71C306,short or avoid in december if past 5 years december returns negative,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:28,
+AI-9AB787,short or avoid in december if past 5 years december returns negative,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:28,
+AI-74052B,equal weight multi asset allocation portfolio strategy,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:28,
+AI-6B62AF,fii inflow expectation post budget ltcg removal,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:28,
+AI-3FD8E0,positive market momentum on one nation one election,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-25 11:28,

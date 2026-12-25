@@ -1355,3 +1355,25 @@
 {"rule_id": "AI-1B6532", "spec": null, "partial": "price not available", "model": "openai/gpt-oss-20b"}
 {"rule_id": "AI-A3A83C", "spec": null, "partial": "dividend growth not available", "model": "openai/gpt-oss-20b"}
 {"rule_id": "AI-BA4D9F", "spec": {"entry": "(div_y >= 2.7)", "side": "long", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-20b"}
+{"rule_id": "AI-829D51", "spec": null, "partial": "Cannot test credit growth or deposit margin with available variables.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-069A58", "spec": null, "partial": "Cannot test advances growth, credit costs, ROA or valuation with available variables.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-3D2727", "spec": null, "partial": "Cannot test NIM or GNPA with available variables.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-FE29C9", "spec": {"entry": "(opm > 0) & (np_g > 50)", "side": "long", "hold_months": 12}, "partial": "EPS growth for FY27/FY28 not directly available; using net profit growth as proxy.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-C1802D", "spec": {"entry": "(roe > 45) & (roe < 51)", "side": "long", "hold_months": 12}, "partial": "Industry market share and SIP share not available; only ROE tested.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-A93EB7", "spec": null, "partial": "Order backlog and working capital ratios not available.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-CE593B", "spec": null, "partial": "EBITDA margin not available; cannot test.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-9434D8", "spec": null, "partial": "EBITDA per tonne target not available.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-4165A9", "spec": null, "partial": "Capacity increase and product launch not available.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-1B8D37", "spec": {"entry": "(pe <= 40) & (rev_cagr >= 11)", "side": "long", "hold_months": 12}, "partial": "PER target tested; revenue CAGR tested; other aspects not available.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-0334FA", "spec": null, "partial": "requires segment operating margins and Plant Availability Factor, not available in data", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-58D8E6", "spec": null, "partial": "needs number of Phase 3/late-stage molecules and aggressive Capex commitments, not in data", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-A32731", "spec": null, "partial": "requires quarterly results and custom shipment data, not in data", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-147E92", "spec": {"entry": "(mom12>=100)", "side": "long", "hold_months": 12}, "partial": "valuation consolidation phase (6-12 months) not testable", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-67146A", "spec": null, "partial": "needs Net Interest Margin (NIM) data and specific bank list, not in data", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-BB0AD7", "spec": {"entry": "(pe>=10)&(pe<=12)", "side": "long", "hold_months": 12}, "partial": "tariff hike expectation not testable", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-13FC8A", "spec": null, "partial": "requires broker initiation signal and target price, not in data", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-8D9822", "spec": null, "partial": "needs order inflow targets and forward PE valuation, not in data", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-E428CA", "spec": null, "partial": "requires contract award information, not in data", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-C6A642", "spec": {"entry": "(rev_g>25)&(np_g>25)", "side": "long", "hold_months": 12}, "partial": "requires FII stake increase data, not in data", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-5D5325", "spec": {"entry": "(pe > 160) & (np_cagr < 20)", "side": "avoid", "hold_months": 12}, "partial": "Core concept of \"earnings growth expectations not met\" is approximated with profit CAGR < 20%; exact earnings‑growth forecasts are unavailable.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-4CF935", "spec": null, "partial": "Rule requires same‑store sales growth (SSSG) data, which is not among the listed fundamentals; cannot be tested.", "model": "openai/gpt-oss-120b"}
