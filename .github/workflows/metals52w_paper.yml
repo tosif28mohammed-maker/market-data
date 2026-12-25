@@ -3,6 +3,7 @@ name: metals52w_paper
 on:
   schedule:
     - cron: '58 12 * * 1-5'   # 3:58 PM Kuwait
+    - cron: '30 2 * * 2-6'   # 25 Dec: agli subah dobara (Yahoo pichhle din ki row raat ko kabhi nahi deta); dohraav guard se surakshit
   workflow_dispatch:
 permissions:
   contents: write

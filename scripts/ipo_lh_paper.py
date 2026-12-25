@@ -16,7 +16,8 @@ for s in syms+['NIFTYBEES']:
             break
         except Exception: time.sleep(4)
 if 'NIFTYBEES' not in px: print('NIFTYBEES bhaav nahi');sys.exit(1)
-nb=px.pop('NIFTYBEES').dropna();fill=''
+_cut=(lambda n:pd.Timestamp(n.date())+pd.Timedelta(days=0 if n.hour*60+n.minute<945 else 1))(pd.Timestamp.now('UTC').tz_localize(None)+pd.Timedelta(hours=5,minutes=30))   # 25 Dec: bazaar ke dauraan (IST 15:45 se pehle) aaj ki adhoori row mat lo
+nb=px.pop('NIFTYBEES').dropna();nb=nb[nb.index<_cut];fill=''
 # 22-23 Dec 2026: Yahoo ka NIFTYBEES kabhi taaze din ya beech ke din chhod deta hai -> chhoote din Nifty ki chaal se bharo
 # (pehle Yahoo ^NSEI, phir repo ki data/NIFTY.csv jo daily robot likhta hai)
 ix=pd.Series(dtype=float)

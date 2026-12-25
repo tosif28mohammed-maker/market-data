@@ -31,6 +31,8 @@ else:
             if len(d)>260: O[s],H[s],C[s],TV[s]=d.Open,d.High,d.Close,d.Close*d.Volume
         except Exception: pass
 C=pd.DataFrame(C).sort_index()
+_cut=(lambda n:pd.Timestamp(n.date())+pd.Timedelta(days=0 if n.hour*60+n.minute<945 else 1))(pd.Timestamp.now('UTC').tz_localize(None)+pd.Timedelta(hours=5,minutes=30))   # 25 Dec: bazaar ke dauraan (IST 15:45 se pehle) aaj ki adhoori row mat lo
+C=C[C.index<_cut]
 if C.shape[1]<10: print('bhaav adhoore',C.shape);sys.exit(1)
 O,H,TV=(pd.DataFrame(x).reindex(C.index) for x in (O,H,TV));D=C.index
 hi=C.shift(1).rolling(250,min_periods=225).max();brk=(C>hi)&~((C>=H*0.999)&(C.pct_change()>=0.045))

@@ -34,6 +34,8 @@ if A.loc[Tn].notna().mean()<=.6 and miss:
             c=yf.Ticker(f'{s}.NS').history(period='2y',auto_adjust=True)['Close'].dropna();c.index=pd.to_datetime(c.index).tz_localize(None).normalize();c=c[~c.index.duplicated(keep='last')]
             A=A.reindex(A.index.union(c.index));A[s]=A[s].combine_first(c)
         except Exception as e: print(s,e)
+_cut=(lambda n:pd.Timestamp(n.date())+pd.Timedelta(days=0 if n.hour*60+n.minute<945 else 1))(pd.Timestamp.now('UTC').tz_localize(None)+pd.Timedelta(hours=5,minutes=30))   # 25 Dec: bazaar ke dauraan (IST 15:45 se pehle) aaj ki adhoori row mat lo
+A=A[A.index<_cut]
 A=A[A['NIFTYBEES'].notna()&(A.notna().mean(axis=1)>.6)];F=A.ffill(limit=5);T=A.index[-1];log=[]
 print('aakhri din',T.date(),'| NIFTYBEES aakhri',Tn.date(),'| bhare',round(float(A.loc[T].notna().mean()),2))
 if st['date'] and str(T.date())<st['date']: print(f'data {T.date()} kitaab ki tareekh {st["date"]} se purana — kitaab nahi chhui');raise SystemExit(0)   # 24 Dec: ye galti nahi, fail mail na bane

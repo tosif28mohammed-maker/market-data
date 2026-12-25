@@ -30,6 +30,8 @@ for i in range(0,len(syms_y),100):
             if len(d): cl[s]=d.Close;vo[s]=d.Volume*d.Close
         except Exception: pass
 C=pd.DataFrame(cl).sort_index();TV=pd.DataFrame(vo).reindex(C.index);print('aakhri din bhaav ginti:',{str(k.date()):int(v) for k,v in C.notna().sum(axis=1).iloc[-3:].items()},'/',C.shape[1]);C=C[C.notna().sum(axis=1)>len(C.columns)*.5];TV=TV.reindex(C.index);nb=C.pop('NIFTYBEES') if 'NIFTYBEES' in C else None
+_cut=(lambda n:pd.Timestamp(n.date())+pd.Timedelta(days=0 if n.hour*60+n.minute<945 else 1))(pd.Timestamp.now('UTC').tz_localize(None)+pd.Timedelta(hours=5,minutes=30))   # 25 Dec: bazaar ke dauraan (IST 15:45 se pehle) aaj ki adhoori row mat lo
+C=C[C.index<_cut];TV=TV.reindex(C.index)
 TV=TV.drop(columns='NIFTYBEES',errors='ignore')
 if len(C.columns)<600: print('bhaav adhoore',C.shape);sys.exit(1)
 D=C.index;px=C.ffill(limit=5);F=C.ffill()

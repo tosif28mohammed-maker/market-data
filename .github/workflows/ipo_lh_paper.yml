@@ -3,6 +3,7 @@ name: ipo_lh_paper
 on:
   schedule:
     - cron: '23 13 * * 1-5'
+    - cron: '30 2 * * 2-6'   # 25 Dec: agli subah dobara (Yahoo pichhle din ki row raat ko kabhi nahi deta); dohraav guard se surakshit
   workflow_dispatch:
 permissions:
   contents: write
