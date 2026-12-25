@@ -1,6 +1,6 @@
-# Group + per-share re-test — robot (2026-12-24) — SAAF data (survfree, delisted sahit, size-kharch, group-EW benchmark, holdout shart)
+# Group + per-share re-test — robot (2026-12-25) — SAAF data (survfree, delisted sahit, size-kharch, group-EW benchmark, holdout shart)
 
-Niyam jaanche: 846 | SUCCESS (koi group ya kai shares par, placebo se zyada): 91 | FAIL: 744
+Niyam jaanche: 866 | SUCCESS (koi group ya kai shares par, placebo se zyada): 93 | FAIL: 762
 
 ## SUCCESS list (aage Claude judge kare; holdout column dekho)
 
@@ -95,6 +95,8 @@ Niyam jaanche: 846 | SUCCESS (koi group ya kai shares par, placebo se zyada): 91
 - FC-18AC45 rsi2 below 10 above 200 sma buy: groups [nan] | shares 7 (tukke se ~0.7)
 - FC-0D09E5 rsi2 below 10 above 200 sma buy: groups [nan] | shares 7 (tukke se ~1.0)
 - FC-434667 rsi2 below 10 above 200 sma buy: groups [nan] | shares 30 (tukke se ~2.0)
+- AI-177AF8 rsi oversold buy next open gap down: groups [nan] | shares 19 (tukke se ~1.0)
+- AI-BD68D0 friday low mean reversion buy: groups [nan] | shares 10 (tukke se ~3.0)
 
 ## FAIL list (kahin nahi chala — kisi group me bhi nahi, shares placebo jitne)
 
@@ -842,3 +844,21 @@ Niyam jaanche: 846 | SUCCESS (koi group ya kai shares par, placebo se zyada): 91
 - AI-797FED long SJVN breakout above 61
 - AI-2A27CC gold sell on rise below 127600
 - AI-EA0725 buy Sudarshan Chemical 1060-1140 range
+- AI-4DDD61 accumulate silver in $85-$95 zone Q1 2026 with tiered profit targets
+- AI-213CB2 Santa Claus Rally: long last 5 trading days of year, exit after first 2 of new year
+- AI-AA3E02 buy near Sensex support 82100
+- AI-C59866 short near Sensex resistance 83000
+- AI-6C31F6 stairs strategy long above 200 DMA below 25 MA
+- AI-85E2F8 high relative volume daily gain stock scanner
+- AI-B4FE0E turtle soup 20 day low reversal long
+- AI-EF5FF6 buy all time high breakout stock weak broad market
+- AI-864274 IndusInd Bank entry 1008‑1010 target 1150 30‑day swing
+- AI-ED96AE Long on pullback breakout above swing high
+- AI-9403B5 Yes Bank long when price crosses Rs20
+- AI-813D1E Cipla long at 1525.60 retesting 2-year top
+- AI-AF49C7 rsi 2 below 10 above 200 ema buy
+- AI-A4AB52 rsi 2 above 90 below 200 ema sell
+- AI-782A72 above 200 sma and 7 day low buy
+- AI-6E5F09 december seasonal midcap smallcap outperformance buy
+- AI-C38018 buy positive december seasonal returns
+- AI-0360BC short negative december seasonal returns
