@@ -1,6 +1,6 @@
-# Group + per-share re-test — robot (2026-12-24)
+# Group + per-share re-test — robot (2026-12-25)
 
-Niyam jaanche: 846 | SUCCESS (koi group ya kai shares par, placebo se zyada): 273 | FAIL: 562
+Niyam jaanche: 866 | SUCCESS (koi group ya kai shares par, placebo se zyada): 278 | FAIL: 577
 
 ## SUCCESS list (aage Claude judge kare; holdout column dekho)
 
@@ -277,6 +277,11 @@ Niyam jaanche: 846 | SUCCESS (koi group ya kai shares par, placebo se zyada): 27
 - AI-AE9897 break below 200 EMA exit: groups [IND:Construction(V+0.15/H-0.422);IND:Consumer Durables(V+0.21/H-0.045)] | shares 15 (tukke se ~8.3)
 - AI-1A9429 long sectors above all 4 MA: groups [nan] | shares 8 (tukke se ~1.7)
 - AI-2A27CC gold sell on rise below 127600: groups [TOP50(V+0.23/H-0.035);LARGE(V+0.23/H-0.063)] | shares 17 (tukke se ~14.3)
+- AI-B4FE0E turtle soup 20 day low reversal long: groups [IND:Chemicals(V+0.03/H0.212)] | shares 3 (tukke se ~7.7)
+- AI-177AF8 rsi oversold buy next open gap down: groups [nan] | shares 24 (tukke se ~3.3)
+- AI-BD68D0 friday low mean reversion buy: groups [nan] | shares 17 (tukke se ~5.0)
+- AI-A4AB52 rsi 2 above 90 below 200 ema sell: groups [TOP50(V+0.89/H-0.119);IND:Consumer Services(V+0.61/H1.716);IND:Healthcare(V+0.36/H-0.342)] | shares 26 (tukke se ~22.0)
+- AI-0360BC short negative december seasonal returns: groups [TOP50(V+3.37/H0.661);LARGE(V+3.03/H0.64);IND:Oil Gas & Consumable Fue(V+2.60/H0.292);IND:Fast Moving Consumer Goo(V+2.78/H-0.458);IND:Consumer Durables(V+0.98/H-0.31);IND:Healthcare(V+3.28/H-0.243)] | shares 64 (tukke se ~18.3)
 
 ## FAIL list (kahin nahi chala — kisi group me bhi nahi, shares placebo jitne)
 
@@ -842,3 +847,18 @@ Niyam jaanche: 846 | SUCCESS (koi group ya kai shares par, placebo se zyada): 27
 - AI-713FC1 breakout above 1150 long target 1220
 - AI-797FED long SJVN breakout above 61
 - AI-EA0725 buy Sudarshan Chemical 1060-1140 range
+- AI-4DDD61 accumulate silver in $85-$95 zone Q1 2026 with tiered profit targets
+- AI-213CB2 Santa Claus Rally: long last 5 trading days of year, exit after first 2 of new year
+- AI-AA3E02 buy near Sensex support 82100
+- AI-C59866 short near Sensex resistance 83000
+- AI-6C31F6 stairs strategy long above 200 DMA below 25 MA
+- AI-85E2F8 high relative volume daily gain stock scanner
+- AI-EF5FF6 buy all time high breakout stock weak broad market
+- AI-864274 IndusInd Bank entry 1008‑1010 target 1150 30‑day swing
+- AI-ED96AE Long on pullback breakout above swing high
+- AI-9403B5 Yes Bank long when price crosses Rs20
+- AI-813D1E Cipla long at 1525.60 retesting 2-year top
+- AI-AF49C7 rsi 2 below 10 above 200 ema buy
+- AI-782A72 above 200 sma and 7 day low buy
+- AI-6E5F09 december seasonal midcap smallcap outperformance buy
+- AI-C38018 buy positive december seasonal returns
