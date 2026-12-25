@@ -6930,3 +6930,67 @@
 {"rule_id": "AI-74052B", "category": "not_testable", "key": "equal weight multi asset allocation portfolio strategy", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-25 11:23"}
 {"rule_id": "AI-6B62AF", "category": "not_testable", "key": "fii inflow expectation post budget ltcg removal", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-25 11:23"}
 {"rule_id": "AI-3FD8E0", "category": "not_testable", "key": "positive market momentum on one nation one election", "spec": null, "model": "gemini-3.6-flash", "utc": "2026-12-25 11:23"}
+{"rule_id": "AI-D469C9", "category": "fundamentals", "key": "buy GAIL target 239 on FY27 capex", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-25 20:55"}
+{"rule_id": "AI-FAD8F3", "category": "fundamentals", "key": "buy PNB target 175 on asset quality recovery", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-25 20:55"}
+{"rule_id": "AI-EFADB4", "category": "fundamentals", "key": "buy HAL target 6671 on order book growth", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-25 20:55"}
+{"rule_id": "AI-70F532", "category": "daily_price", "key": "short Bank Nifty below 61800 support", "spec": {"target": "BANKNIFTY", "side": "short", "entry": "(close<61800)", "entry_at": "close", "hold_days": 10, "exit": "", "stop_pct": null, "target_pct": 0.81}, "model": "openai/gpt-oss-120b", "utc": "2026-12-25 20:55"}
+{"rule_id": "AI-10B057", "category": "daily_price", "key": "long Bank Nifty above 62500 support zone", "spec": {"target": "BANKNIFTY", "side": "long", "entry": "(close>62500)", "entry_at": "close", "hold_days": 10, "exit": "", "stop_pct": null, "target_pct": 1.6}, "model": "openai/gpt-oss-120b", "utc": "2026-12-25 20:55"}
+{"rule_id": "AI-AC6D66", "category": "daily_price", "key": "long Bank Nifty above 64000 resistance", "spec": {"target": "BANKNIFTY", "side": "long", "entry": "(close>64000)", "entry_at": "close", "hold_days": 10, "exit": "", "stop_pct": null, "target_pct": 1.875}, "model": "openai/gpt-oss-120b", "utc": "2026-12-25 20:55"}
+{"rule_id": "AI-AB9C61", "category": "macro_cross", "key": "buy gold after final Fed rate hike", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-25 20:55"}
+{"rule_id": "AI-E0407B", "category": "macro_cross", "key": "tranche gold buying during rate hike volatility", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-25 20:55"}
+{"rule_id": "AI-9729C0", "category": "macro_cross", "key": "allocate 5-10% gold for 3-5 year hold", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-25 20:55"}
+{"rule_id": "AI-A946F9", "category": "intraday", "key": "Nifty Monday pivot 25343 trade above below", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-25 20:55"}
+{"rule_id": "AI-B0AE22", "category": "intraday", "key": "bank nifty recovers >50% of range and outperforms weak market", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-25 20:55"}
+{"rule_id": "AI-0B55A5", "category": "macro_cross", "key": "calculate monthly volatility from VIX and estimate 30‑day point range", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-25 20:55"}
+{"rule_id": "AI-DC9142", "category": "macro_cross", "key": "stock vs sector divergence greater than 1%", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-25 20:55"}
+{"rule_id": "AI-1DB94D", "category": "macro_cross", "key": "track US‑India yield spread and USD‑INR impact on equity returns", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-25 20:55"}
+{"rule_id": "AI-D2F6E1", "category": "macro_cross", "key": "avoid gold long when TIPS real yield >=2.8%", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-25 20:55"}
+{"rule_id": "AI-1F644F", "category": "macro_cross", "key": "gold demand when central bank rate < inflation (negative real rate)", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-25 20:55"}
+{"rule_id": "AI-C0176E", "category": "macro_cross", "key": "gold safe when Fed, ECB and BOJ all raise rates neutralizing USD advantage", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-25 20:55"}
+{"rule_id": "AI-2635C3", "category": "macro_cross", "key": "buy gold swing after pre‑announcement sell‑off and post‑hike USD weakness", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-25 20:55"}
+{"rule_id": "AI-63FC09", "category": "daily_price", "key": "accumulate silver on dips near $40 support and no new lows", "spec": {"target": "STOCKS", "side": "long", "entry": "(close>=38)&(close<=42)&(low>=ll(20))", "entry_at": "close", "hold_days": 10, "exit": "", "stop_pct": null, "target_pct": null}, "model": "openai/gpt-oss-120b", "utc": "2026-12-25 20:55"}
+{"rule_id": "AI-81A9F7", "category": "daily_price", "key": "open long silver breakout after weekly close above $47 resistance", "spec": {"target": "STOCKS", "side": "long", "entry": "crossup(close,47)", "entry_at": "close", "hold_days": 10, "exit": "", "stop_pct": null, "target_pct": null}, "model": "openai/gpt-oss-120b", "utc": "2026-12-25 20:55"}
+{"rule_id": "AI-811BD4", "category": "macro_cross", "key": "high gold to silver ratio avoids long", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-25 20:55"}
+{"rule_id": "AI-848799", "category": "intraday", "key": "15min opening range breakout with ATR", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-25 20:55"}
+{"rule_id": "AI-5CCFF4", "category": "macro_cross", "key": "gold long entry on slowing inflation and Fed", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-25 20:55"}
+{"rule_id": "AI-1C627A", "category": "macro_cross", "key": "gold targets require central bank net purchases >=60t", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-25 20:55"}
+{"rule_id": "AI-0EA3D6", "category": "intraday", "key": "Nifty above 25400 signals recovery", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-25 20:55"}
+{"rule_id": "AI-26D00C", "category": "intraday", "key": "Nifty low below 25253 triggers short", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-25 20:55"}
+{"rule_id": "AI-6FC146", "category": "fundamentals", "key": "retail expansion with payback <13 months and zero pledge", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-25 20:55"}
+{"rule_id": "AI-6891DB", "category": "fundamentals", "key": "avoid low PE without adjusting other income", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-25 20:55"}
+{"rule_id": "AI-B1F9F3", "category": "fundamentals", "key": "microcap turnaround with dominant client and sales surge", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-25 20:55"}
+{"rule_id": "AI-ABAD95", "category": "macro_cross", "key": "monitor copper price surge impact on margins", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-25 20:55"}
+{"rule_id": "AI-8EE2AE", "category": "not_testable", "key": "avoid micro-cap with retail surge and FII collapse", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-25 20:55"}
+{"rule_id": "AI-C79E29", "category": "not_testable", "key": "USD/INR trade 92-94 range", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-25 20:55"}
+{"rule_id": "AI-851CC7", "category": "not_testable", "key": "silver breakout above $44-45", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-25 20:55"}
+{"rule_id": "AI-AE3515", "category": "not_testable", "key": "silver break below $40", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-25 20:55"}
+{"rule_id": "AI-A42893", "category": "fundamentals", "key": "CDMO revenue >40% and multi-year roadmap", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-25 20:55"}
+{"rule_id": "AI-EE8A82", "category": "fundamentals", "key": "CDMO large capex for specialized raw materials", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-25 20:55"}
+{"rule_id": "AI-6E703E", "category": "macro_cross", "key": "COMEX delivery >$7B maintain long", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-25 20:55"}
+{"rule_id": "AI-446AEA", "category": "macro_cross", "key": "sovereign imports gold/silver long", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-25 20:55"}
+{"rule_id": "AI-EA32AA", "category": "not_testable", "key": "S&P 500 Laguerre RSI 0 buy, exit after 2 days", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-25 20:55"}
+{"rule_id": "AI-0F47AB", "category": "fundamentals", "key": "US anthracite/steel tariff 100%", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-25 20:55"}
+{"rule_id": "AI-8738AF", "category": "macro_cross", "key": "interest rate cut entry", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-25 20:56"}
+{"rule_id": "AI-4D1716", "category": "macro_cross", "key": "high inflation rate hike avoid long", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-25 20:56"}
+{"rule_id": "AI-0FE7A2", "category": "not_testable", "key": "Nifty P/E near 18-19", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-25 20:56"}
+{"rule_id": "AI-FA5279", "category": "not_testable", "key": "crude oil >90 avoid long", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-25 20:56"}
+{"rule_id": "AI-805777", "category": "fundamentals", "key": "accumulate export-oriented companies", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-25 20:56"}
+{"rule_id": "AI-FBFD5E", "category": "fundamentals", "key": "long-term capex sector investments", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-25 20:56"}
+{"rule_id": "AI-302CCF", "category": "fundamentals", "key": "promoter holding >50% no pledging", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-25 20:56"}
+{"rule_id": "AI-C389E7", "category": "fundamentals", "key": "debt-to-equity <0.5", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-25 20:56"}
+{"rule_id": "AI-A9EC1F", "category": "fundamentals", "key": "sales profit 10-15% growth 3-5 quarters", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-25 20:56"}
+{"rule_id": "AI-4B677D", "category": "daily_price", "key": "breakout after 3-6 month range", "spec": {"target": "STOCKS", "side": "long", "entry": "(close > hh(90)) & (volume > avgvol(20))", "entry_at": "next_open", "hold_days": 10, "exit": "", "stop_pct": null, "target_pct": null}, "model": "openai/gpt-oss-20b", "utc": "2026-12-25 20:56"}
+{"rule_id": "AI-B3C0F6", "category": "daily_price", "key": "volume > 3x avgvol(20) breakout", "spec": {"target": "STOCKS", "side": "long", "entry": "(volume > 3.5*avgvol(20))", "entry_at": "close", "hold_days": 10, "exit": "", "stop_pct": null, "target_pct": null}, "model": "openai/gpt-oss-20b", "utc": "2026-12-25 20:56"}
+{"rule_id": "AI-1D1916", "category": "not_testable", "key": "avoid microcap/SME with circuit", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-25 20:56"}
+{"rule_id": "AI-6C7D8C", "category": "not_testable", "key": "max 10-15% portfolio in microcap/SME", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-25 20:56"}
+{"rule_id": "AI-6D76EB", "category": "macro_cross", "key": "silver lease rates >30% spike", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-25 20:56"}
+{"rule_id": "AI-1F68E5", "category": "intraday", "key": "false breakout overnight high/low 2-5 AM NY", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-25 20:56"}
+{"rule_id": "AI-1AE19B", "category": "intraday", "key": "enter FVG after sweep 10-11 AM", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-25 20:56"}
+{"rule_id": "AI-3B8C57", "category": "intraday", "key": "enter FVG after market structure shift", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-25 20:56"}
+{"rule_id": "AI-308AE8", "category": "daily_price", "key": "silver breakout 52.5 3 days volume > avgvol", "spec": {"target": "STOCKS", "side": "long", "entry": "(close > 52.5) & (volume > avgvol(20)) & (close > prev(close,1)) & (close > prev(close,2))", "entry_at": "close", "hold_days": 10, "exit": "", "stop_pct": null, "target_pct": null}, "model": "openai/gpt-oss-20b", "utc": "2026-12-25 20:56"}
+{"rule_id": "AI-613F26", "category": "fundamentals", "key": "link P/S to profit margins", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-25 20:56"}
+{"rule_id": "AI-6EC147", "category": "fundamentals", "key": "brand intrinsic value vs generic competitor", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-25 20:56"}
+{"rule_id": "AI-05CF64", "category": "daily_price", "key": "martingale overbought oversold reversal", "spec": {"target": "STOCKS", "side": "long", "entry": "(rsi(2) < 30)", "entry_at": "close", "hold_days": 1, "exit": "", "stop_pct": null, "target_pct": null}, "model": "openai/gpt-oss-20b", "utc": "2026-12-25 20:56"}
+{"rule_id": "AI-321017", "category": "not_testable", "key": "graded LTCG tax structure", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-25 20:56"}
+{"rule_id": "AI-2437C9", "category": "not_testable", "key": "increase LTCG tax-free exemption limit", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-25 20:56"}
+{"rule_id": "AI-D99B5A", "category": "not_testable", "key": "deferral capital gains mutual fund reinvestment", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-25 20:56"}
