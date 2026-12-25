@@ -26,6 +26,13 @@ def get(sy):
 A=get(sorted(set(L)|set(st['combo'])|{'NIFTYBEES','GOLDBEES'}));assert {'NIFTYBEES','GOLDBEES'}<=set(A) and A.shape[1]>150,'data adhoora — kitaab nahi chhui'
 # 23 Dec fix: Yahoo kabhi aakhri dino ki row adhoori deta hai (21 Dec raat: data 17 Dec par ruka, kitaab ki tareekh PEECHHE chali gayi).
 # (1) NIFTYBEES ki aakhri tareekh par jo share khaali hain unhe ek-ek karke dobara lo; (2) tareekh kabhi peeche nahi.
+# 25 Dec fix: 24 Dec run me batch download ne NIFTYBEES ki 24 Dec row nahi di (baaki robot ko mili) -> dono ETF hamesha ek-ek karke bhi lo
+for s in ('NIFTYBEES','GOLDBEES'):
+    try:
+        c=yf.Ticker(f'{s}.NS').history(period='2y',auto_adjust=True)['Close'].dropna();c.index=pd.to_datetime(c.index).tz_localize(None).normalize();c=c[~c.index.duplicated(keep='last')]
+        A=A.reindex(A.index.union(c.index));A[s]=A[s].combine_first(c)
+    except Exception as e: print(s,e)
+print('index aakhri',A.index[-1].date(),'| NIFTYBEES aakhri',A['NIFTYBEES'].dropna().index[-1].date())
 Tn=A['NIFTYBEES'].dropna().index[-1];miss=[s for s in A.columns if pd.isna(A.at[Tn,s])]
 if A.loc[Tn].notna().mean()<=.6 and miss:
     print('aakhri din adhoora, dobara:',len(miss))
