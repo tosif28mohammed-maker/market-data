@@ -1,6 +1,6 @@
 # Metals 52w paper (sirf paper) — 2026-12-24
 
-Universe: 23 Metals & Mining share. Niyam: r376 (250 din nayi oonchai, 60 din rakho).
+Universe: 22 Metals & Mining share. Niyam: r376 (250 din nayi oonchai, 60 din rakho).
 
 Khule: 0 | kal open par kharid: koi nahi | band sauda: 0
 
