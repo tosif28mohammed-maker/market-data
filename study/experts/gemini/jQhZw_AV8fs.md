@@ -1,0 +1,21 @@
+# Indian Markets Will Bounce Back In 2027 - Here's Why | Kushal Lodha #420
+स्रोत: transcript: Kushal Lodha · https://www.youtube.com/watch?v=jQhZw_AV8fs · Gemini ने पढ़ा 2026-12-25 19:25 UTC
+
+## Point-by-point
+- Large-cap private sector banks (Axis, ICICI, Kotak, HDFC, Union Bank, SBI) ki kisi bhi correction mein ya March-April tak buying opportunity dekhein, kyunki interest rate hikes (repo rate hikes) se inka net interest margin aur spread improve hoga.
+- FMCG, Pidilite, Asian Paints, Hindalco aur Grasim jaise stocks ka ek basket banakar dheere-dheere accumulate karein jab crude oil ya energy costs badhne ki wajah se inke valuation par dabav ho aur ye niche aaein.
+- Gold ko ek achha SIP candidate maanein kyunki gold mein recent correction ho chuka hai aur agar US Fed policy ke baad Dollar Index girta hai toh gold aur silver rally kar sakte hain.
+- Flexi-cap approach rakhein jisme 60% se 70% allocation large-caps mein aur 30% se 40% mid-caps aur small-caps mein hona chahiye, kyunki large-caps zyada value offer karte hain.
+- Stock investment ke paas paanch mukhya filters hain: 1. Tried and tested management, 2. Strong operating cash flow (PAT + Depreciation ka 70-80% working capital ke baad cash flow banna chahiye), 3. Net Debt to EBITDA ratio 3x se kam hona chahiye, 4. No risk of technology disruption, 5. Do not overpay (Margin of Safety rakhna zaroori hai).
+- Banking stocks ko evaluate karne ke liye Return on Assets (RoA) aur Price-to-Book (P/B) ratio dekhein (jaise 2.5% RoA wali bank ko 2.5x tak Price-to-Book diya ja sakta hai), aur asset quality ke liye Gross NPA, Net NPA aur Credit Cost (jaise ICICI Bank ki credit cost 0.5% hai) check karein.
+- Cyclical stocks (jaise steel, aluminum, cement) mein tabhi invest karein jab industry bottom of the cycle mein ho, jahan ineffictient ya high-leverage players losses face karne lagein aur consolidation ke baad strong player (jaise Hindalco ya JSW Steel) last man standing bane.
+- Buybacks ko is tarah evaluate karein ki agar promoter buyback mein participate nahi karta hai, toh iska matlab promoter apni company ke share ko undervalued maan raha hai aur intrinsic value zyada samajhta hai.
+- Aise structural businesses jo pichle 5 saal se performance nahi diye hain (jaise Dr. Reddy, Sun Pharma, ITC, ya HDFC Bank) lekin fundamental quality, strong cash flow aur management achha hai, unko write-off na karein balki unke inflection point ya correction par accumulate karein.
+
+## Niyam
+- [new/partly] Till April, buy large-cap private sector banks (Axis, ICICI, Kotak, HDFC, Union Bank, SBI) on any market correction to benefit from repo rate hikes improving net interest margins and spreads. | entry: On any market correction in large-cap private sector banks | exit: Not specified | stop: Not specified
+- [new/partly] Create a basket of cyclical and oil-sensitive stocks (Hindalco, Grasim, Asian Paints, Pidilite, Cement) and accumulate them slowly when oil prices spike and put temporary margin pressure on them. | entry: When crude oil prices spike causing temporary price correction in oil-linked structural or cyclical companies | exit: Not specified | stop: Not specified
+- [new/partly] Avoid investing in or buying stocks that have experienced massive FOMO rallies (e.g., surging 25-30% or more in a few days like silver or runaway stocks), and wait for a pullback. | entry: Do not enter after massive vertical rallies; wait for correction | exit: Not specified | stop: Not specified
+- [twist/partly] Accumulate Gold via SIP when gold prices correct and when US Fed meetings or macro factors cause a correction in dollar-denominated safe havens. | entry: Start or continue Gold SIP during price corrections | exit: Not specified | stop: Not specified
+- [new/yes] Filter non-financial companies to ensure Net Debt to EBITDA ratio does not exceed 3x before taking any long-term investment position. | entry: Buy only if Net Debt to EBITDA <= 3x | exit: Exit or avoid if debt exceeds 3x EBITDA | stop: Not specified
+- [new/yes] Allocate 60% to 70% of portfolio capital to large-cap stocks and flexi-cap funds, keeping 30% to 40% in mid-caps and small-caps. | entry: Maintain 60-70% large cap and 30-40% mid/small cap split | exit: Rebalance periodically | stop: Not specified

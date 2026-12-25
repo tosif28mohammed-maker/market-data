@@ -1,0 +1,18 @@
+# Easy & Smart Formula to Identify Multibagger Stocks for 2026
+स्रोत: transcript: Nikhil Gangil · https://www.youtube.com/watch?v=H8Ndwx_C5-s · Gemini ने पढ़ा 2026-12-25 19:25 UTC
+
+## Point-by-point
+- Quality investing alone does not guarantee returns; buying at the right valuation and timing the business cycle (cyclical investing) is essential to achieve 5x-10x returns within 3 to 5 years rather than 25 years.
+- Stock price represents the superposition of three cycles: Economic Cycle (decadal, country-wide), Business Cycle (every 4-5 years, driven by supply/demand, competition, regulations), and Sentimental Cycle (short-term price fluctuations based on news, RSI, circuits, and retail sentiment).
+- Business cycle can be mapped and tracked using a combination of Sales Growth and ROCE (Return on Capital Employed) rankings over several years (e.g., assigning ranks 1 to 9 based on lowest to highest metrics, then charting total rank to identify turning points for top or bottom).
+- Business cycle peaks and troughs serve as leading indicators: a topping business cycle warns of impending flat or negative stock price returns (time/price correction) long before retail investors realize it, allowing timely exits.
+- Cyclical Triggers help identify turning points ahead of time: Promoter Holding Increases, Cloning Famous Investors (Super Investors), Capex cycles, and Cash Arbitrage (Cash > Market Cap + Debt).
+- Promoter holding increase can be an ultra-multibagger signal if across an entire sector, but can also be a trap/exit tool where promoters buy small amounts to justify high valuations before dumping shares.
+- Capex can lead to sales growth and re-rating, but heavy capex often occurs at the absolute top of a business cycle, closing the supply-demand gap and sparking margin pressures or down-cycles.
+- Minimum and Maximum Intrinsic Value modeling: calculate a valuation range where buying near the minimum intrinsic value limits downside risk, and exiting near the calculated maximum intrinsic value locks in multibagger gains (e.g., 5x to 20x) within 3-5 years.
+
+## Niyam
+- [new/yes] Business Cycle Trough Accumulation: Accumulate stocks when their combined Sales Growth and ROCE rank forms a trough and begins shifting upward from the bottom of the business cycle. | entry: When business cycle rank is near the bottom / turning upward after a multi-year contraction | exit: When business cycle reaches a peak or maximum intrinsic value target is met | stop: number nahi diya
+- [new/yes] Business Cycle Peak Exit: Exit stock positions when the business cycle charted via Sales Growth and ROCE reaches its peak and begins turning downward, even if sentiment or stock price is still near highs. | entry: number nahi diya | exit: When business cycle rank / chart shows a clear top and shifts downwards | stop: number nahi diya
+- [new/yes] Net Cash / Negative Enterprise Value Arbitrage: Look for micro-cap or small-cap companies where Cash and Cash Equivalents exceed the total Market Capitalization plus Total Debt. | entry: When cash and cash equivalents > market cap + debt | exit: When valuation normalizes or maximum intrinsic value is reached | stop: number nahi diya
+- [new/partly] Minimum and Maximum Intrinsic Value Valuation Model: Calculate minimum and maximum intrinsic value ranges for a business; buy when price trades near the minimum intrinsic value estimate during down cycles, and exit near the maximum intrinsic value target. | entry: When stock price is at or near the calculated minimum intrinsic value during a sector down-cycle | exit: When stock price reaches the updated maximum intrinsic value target | stop: number nahi diya

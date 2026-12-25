@@ -1,0 +1,14 @@
+# THE SILVER RESET: IS $100 THE NEXT STOP? WHAT EVERY SILVER INVESTOR MUST KNOW
+स्रोत: transcript: Kendall Decoded · https://www.youtube.com/watch?v=WykaYt48keU · Gemini ने पढ़ा 2026-12-25 19:25 UTC
+
+## Point-by-point
+- Inflation akele gold ya silver ki tezi ki guarantee nahi deta; asal driver real interest yield (Treasury yield minus inflation) hota hai. Jab real yields positive aur high hote hain (jaise 10-year US Treasury yield near 5%), metal hold karne ka opportunity cost badhta hai aur prices struggle karti hain.
+- Liquidity crisis sequence: Kisi bade market crash ya panic ke dauran (jaise 2008), institutions ko cash ki zaroorat hoti hai jisse gold aur silver shuru me pehle girte hain. Unka recovery tab shuru hota hai jab central bank liquidity add karna ya interest rates cut karna shuru karta hai.
+- Central banks sirf Gold khareedte hain (jaise Q3 me 321 tonnes, 9 mahine me 675 tonnes China aur Poland dwara), Silver ko central bank reserve asset ki tarah nahi khareeda jata.
+- Silver ki double nature hoti hai: monetary metal ke sath-sath 50%+ industrial demand (solar, electronics, EV). Mandi ya demand drop ke waqt silver gold se zyada tez girta hai, aur recovery me gold se tez bhagta hai.
+- Supply deficit paradox: Silver me lagataar 6 saal se supply deficit (kul 746 million ounces ka shortfall) chalne ke bawajood prices gir sakti hain agar demand thrifting (solar panels me silver ka kam upyog) ho aur investors paper silver sell karein.
+- Silver me $100 ka macro scenario tabhi banta hai jab Fed stubborn inflation ke bawajood economy weakness ki wajah se rates cut kare (negative real yield + weak USD) aur physical deficit bana rahe.
+
+## Niyam
+- [new/partly] Precious metals liquidity panic sequence: Market liquidity crisis ya margin call panic ke dauran gold/silver me aggressive buying na karein kyunki institutions cash ke liye pehle metals bechte hain; accumulation tab shuru karein jab central bank rate cut ya liquidity injection shuru kare. | entry: Central bank dwara rate cut cycle shuru karne ya balance sheet expansion/liquidity inject karne ke signal ke baad | exit: Jab monetary easing cycle ruk jaye ya tightening cycle shuru ho | stop: Recent panic low ke neeche
+- [new/partly] Silver $100 Macro Breakout Alignment Rule: Silver me multi-year exponential rally (jaise $100 target) tabhi sustain hoti hai jab 3 macro conditions ek sath hon: (1) Inflation target se upar hone ke bawajood Fed rate cuts/liquidity add kare (falling real yields), (2) US Dollar index kamzor ho, aur (3) Annual physical supply deficit barkarar rahe. | entry: Jab US real yield negative ho jaye aur Fed rate cut cycle initiate kare jabki CPI inflation >3.5% bana rahe | exit: Jab Fed real yields ko wapas positive push kare ya terminal rate badha de | stop: Major multi-year structural support breakdown (jaise $40 break)
