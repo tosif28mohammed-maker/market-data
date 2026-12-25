@@ -1,0 +1,17 @@
+# The Fed, Europe & Japan Raised Rates — So Why Is Gold Still Holding Up?
+स्रोत: transcript: Rockwell Research · https://www.youtube.com/watch?v=qvP_xRp6_ww · Gemini ने पढ़ा 2026-12-25 15:54 UTC
+
+## Point-by-point
+- Federal Reserve ne December 9 ko interest rate 25 bps badhakar 4.00% se 4.25% kar diya (unanimous 12-0 vote) aur 2027 me 3 aur rate hikes ke sanket diye.
+- European Central Bank (ECB) ne 25 bps rate hike kiya (2026 ka teesra hike), aur Bank of Japan (BOJ) ne benchmark rate 1.25% se badhakar 1.50% kiya jo 1995 (30 saal) ke baad sabse uuncha level hai.
+- Teeno bade central banks ki tight monetary policy ke bawajood Sona (Gold) January ke high se ~15% girne ke baad bhi $3,650/oz ke paas sustain karta raha.
+- US Inflation 3.7% par chal raha tha jabki Fed target rate 4.0% tha, jisse US ka Real Interest Rate lagbhag zero (~0.3%) ke paas raha. Japan me interest rates inflation se neeche hone ke karan real return negative bana raha.
+- US 10-year Inflation-Protected Treasury Yield (TIPS real yield) ~2.8% par chal raha hai, jo gold ke liye ek bada competitor hai kyunki yeh inflation ke upar positive real yield deta hai.
+- Coordinated rate hikes (Fed, ECB, BOJ sabhi ka ek sath rate badhana) ne US Dollar ki relative yield advantage ko kam kar diya, jisse DXY me aggressive rally nahi aayi aur Gold ko collapse hone se bachaya.
+- Central Banks ka national reserve diversification ke liye physical gold accumulation short-term rate hikes ke pressure ko absorb karta hai aur gold me structural support deta hai.
+
+## Niyam
+- [twist/yes] Agar US 10-Year TIPS Real Yield (inflation-adjusted Treasury yield) 2.8% ya usse upar rahe, toh Gold me fresh long positions lene se bachein ya position trim karein, kyunki positive real bond yields non-yielding gold ki opportunity cost badha dete hain. | entry: US 10-year TIPS yield >= 2.8% hone par aggressive gold buy avoid karein ya gold allocation kam karein | exit: TIPS real yield me lagatar tezi rehne par gold long exit karein | stop: number nahi diya
+- [new/yes] Jab kisi desh ka Central Bank Benchmark Rate (jaise BOJ ka 1.5%) wahan ki Inflation Rate se kam ho (Negative Real Interest Rate), tab us currency me hold karne par purchasing power loss hota hai, jisse Gold me underlying structural demand bani rehti hai. | entry: Major central bank ka real interest rate (nominal rate minus inflation) negative hone par Gold accumulate / hold karein | exit: Real interest rates strongly positive banne par Gold exposure trim karein | stop: number nahi diya
+- [new/partly] Fed rate hike cycle me US Dollar Index (DXY) ki tezi ko evaluate karne ke liye ECB aur BOJ ke rate decisions dekhein; agar teeno central banks ek saath rate badha rahe hon toh USD ka interest rate advantage neutralize ho jata hai aur Gold breakdown hone se bach jata hai. | entry: Synchronized global rate hikes (Fed + ECB + BOJ) ke dauran Fed hike par Gold short karne se bachein | exit: number nahi diya | stop: number nahi diya
+- [new/yes] Agar Central Bank Rate Hike se pehle Gold me pre-announcement sell-off ho chuka ho, aur actual hike ke baad US Dollar me weakness aane se Gold green me close ho, toh use 'buy-the-fact' signal maankur Gold me long swing position banayein. | entry: Rate hike decision ke baad agar Gold meeting day ki candle par lower level se recover hokar green close ho aur DXY me giravat aaye | exit: number nahi diya | stop: number nahi diya
