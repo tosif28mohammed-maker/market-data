@@ -765,3 +765,12 @@ Updated: 2026-12-16 raat (r278+)
 - [ ] local_ai (office PC qwen2.5:7b) ~15% jawab Chinese me: PC script ke prompt me 'Answer ONLY in JSON, English/Hinglish, never Chinese' + ollama option num_ctx badhana / chahe to qwen2.5:14b ya llama3.1:8b. Script PC par hai (Tosif) -> TOSIF_LIST me likha
 - [ ] G-ADD (anti-dumping tareekhen) data_hunter ko; aane par LAI-ADD1 + AI-6F9484 ek saath event test
 - [x] Quant India (Substack) feed: 21 Dec se HTTP 403 (Substack robot rokta) — pehle se sources.csv me likha; rating 2, chhod sakte
+
+## 25 Dec 20:41 research run (r503-r504)
+- [x] d06: HEDGE_IC wing 300->200 (paper/engine.py, 26 Dec ke baad ki entry). [ ] 30 Dec: journal me 29 Dec HEDGE_IC sauda '+-200' wing se bana — jaanchna
+- [x] champion_paper.py: NIFTYBEES/GOLDBEES alag fetch (24 Dec row gayab bug) — 24 Dec line aa gayi. [ ] 28-29 Dec run me 'index aakhri' log dekhna
+- [x] r503 FY tax-loss UNCLEAR+ ; r504 Jan effect FAIL
+- [ ] FY_TAXLOSS paper robot (scripts/fy_taxloss_paper.py + workflow) 1 Mar 2027 se pehle: 15 Mar signal (u2000 roz bhaav, FYTD bottom 10%, TO>=2cr, D nahi), 31 Mar close kharid, April 10va din bech, stop -8% tokri; report me 'saal bhar bazaar <30%' wala hissa alag (i433)
+- [ ] i433: champion/PLAYBOOK nayi kharid March-ant ke baad karne ka replay
+- [ ] i434: Yangshan copper premium itihaas (data_gaps)
+- [ ] champion report me '80% equity + 20% WEEKLY_IC' line (r378) — abhi bhi baaki (26 Dec robot)

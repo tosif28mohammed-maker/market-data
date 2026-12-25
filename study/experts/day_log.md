@@ -742,3 +742,10 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - r500: Nifty monthly Heikin-Ashi timing → बेकार (har daur kamai kam, placebo 48 pctile). Nifty >20DMA timing → tax baad DEV 9.1% vs buy-hold 14.3% → बेकार (sirf girawat kam).
 - r501: Dhan 3-min EMA100 cross, 10 point target (2015-26 1-min) → kharch se pehle bhi ghaata, baad −7 pt/sauda → बेकार.
 - Naya data-kami: G-ADD anti-dumping duty tareekhen (SRF jaisa claim). काम का: kuch nahi. PLAYBOOK/paper nahi badla.
+
+## 25 Dec 2026 20:41 research run (r503-r504)
+- r503 (i432) भारत FY-अंत tax-loss: 15 Mar तक साल के घाटे वाले 10% शेयर → 31 Mar से अप्रैल 10 दिन +2.47%/साल (t 2.84, 21 में 14 साल), placebo से +3.08 (t 3.67), holdout 2025/26 +2.1/+8.7 → UNCLEAR+ (PASS-उम्मीदवार), forward/2027-03-fy-taxloss + d06 next_ideas. r504 US-style January effect → FAIL (−0.77%).
+- d06 paper बदलाव: HEDGE_IC wing 300→200 (r400/r402; 29 Dec entry से). Stop 2x वैसा ही.
+- Bug: CHAMPION-3 में 24 Dec line नहीं थी (Yahoo batch ने NIFTYBEES 24 Dec row नहीं दी) → ETF अलग fetch, robot दोबारा चलाया, 24 Dec आ गया.
+- Forward f-r192-adanipower: ✗ (ADANIPOWER 8→15 Dec Nifty से +3.05%).
+- Chain copper-cables गहरा (copper record, aluminium war-premium ख़त्म); event_log 4 लाइन; d07 #43.
