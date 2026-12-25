@@ -774,3 +774,11 @@ Updated: 2026-12-16 raat (r278+)
 - [ ] i433: champion/PLAYBOOK nayi kharid March-ant ke baad karne ka replay
 - [ ] i434: Yangshan copper premium itihaas (data_gaps)
 - [ ] champion report me '80% equity + 20% WEEKLY_IC' line (r378) — abhi bhi baaki (26 Dec robot)
+
+## 25 Dec 21:11 source run (r505)
+- [x] r505 T1 per-stock month seasonality बेकार; T2 year-end small-large analysis; r505c Laguerre बेकार
+- [ ] 6 Jan 2027: forward/2026-12-24-yearend-small jaanchna (24 Dec 2026 close → 5 Jan 2027 close, rank 251-750 − 1-100; r505.py win(2026,12) chalao)
+- [ ] i436: B5 (pichhle 5 saal same-month sabse kamzor 10%) ko PLAYBOOK avoid-chhanni ke roop me portfolio replay
+- [ ] i437: noise-robustness test HEDGE_IC + r503 par
+- [ ] data_gaps: FRED DFII10 (US TIPS real yield) itihaas (AI-D2F6E1); open-market buyback ghoshna tareekhen (AI-9F6377) → i428
+- [ ] note: surv_panel ke liye pyarrow install chahiye (pip --break-system-packages pyarrow); survfree/nse_hist/universe500 /home/claude me clone

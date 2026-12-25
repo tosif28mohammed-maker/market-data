@@ -749,3 +749,11 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - Bug: CHAMPION-3 में 24 Dec line नहीं थी (Yahoo batch ने NIFTYBEES 24 Dec row नहीं दी) → ETF अलग fetch, robot दोबारा चलाया, 24 Dec आ गया.
 - Forward f-r192-adanipower: ✗ (ADANIPOWER 8→15 Dec Nifty से +3.05%).
 - Chain copper-cables गहरा (copper record, aluminium war-premium ख़त्म); event_log 4 लाइन; d07 #43.
+
+## 25 Dec 2026 21:11 source run (r505)
+- Robot: collector 85 source, 102 naye, sirf Quant India (403) fail; AI padhai chalu (rules_ai me 24-25 Dec ke 525 naye niyam).
+- 525 AI-niyam dekhe, 16 claim darj (RSI2/RSI5/3-down/OI buildup/VIX-IC pehle se jaanche; broker target chhode).
+- r505 T1 NDTV 'share 5 saal se har December +' (per-stock mahina mausam): kharch baad +2..+3%/saal (t<1.4), DD -70% → बेकार. Neeche-10% (kamzor mausam) holdout me -12.5%/saal t-3 par DEV t-1.2 → i436 (post-hoc).
+- r505 T2 BusinessLine 'saal-ant small/mid aage': 24 Dec → Jan 3ra din small-large +1.87% (t 4.4, 85% saal), par 2024/2025 dono − → अभी analysis में; forward/2026-12-24-yearend-small (5 Jan 2027).
+- r505c Laguerre RSI=0 index 2-din → बेकार.
+- काम का: kuch nahi; PLAYBOOK/paper nahi badla. Naye idea i435-i437 (notebook r01b).
