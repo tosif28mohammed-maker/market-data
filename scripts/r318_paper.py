@@ -45,7 +45,8 @@ def load():
             except Exception: pass
     return pd.DataFrame(cl).sort_index(), pd.DataFrame(vo).sort_index()
 C,TV=load()
-Cw=C.resample('W-FRI').last(); Cw=Cw[Cw.index<=C.index.max()]; TVw=TV.resample('W-FRI').sum().reindex(Cw.index)
+# 26 Dec fix: pehle yahan Cw=Cw[Cw.index<=C.index.max()] tha, jo chhutti-Shukravaar wala hafta hata deta
+Cw=C.resample('W-FRI').last(); TVw=TV.resample('W-FRI').sum().reindex(Cw.index)
 # adhoora hafta (aaj Shukravaar nahi) hatao
 # 26 Dec fix: Shukravaar chhutti (25 Dec Christmas) wala hafta bhi poora maano; sirf tab hatao jab hafte ka Shukravaar abhi aaya hi nahi
 _today=pd.Timestamp(os.environ.get('ASOF') or dt.date.today())
