@@ -47,7 +47,9 @@ def load():
 C,TV=load()
 Cw=C.resample('W-FRI').last(); Cw=Cw[Cw.index<=C.index.max()]; TVw=TV.resample('W-FRI').sum().reindex(Cw.index)
 # adhoora hafta (aaj Shukravaar nahi) hatao
-if C.index.max().weekday()!=4 and Cw.index[-1]>C.index.max(): Cw=Cw.iloc[:-1]; TVw=TVw.iloc[:-1]
+# 26 Dec fix: Shukravaar chhutti (25 Dec Christmas) wala hafta bhi poora maano; sirf tab hatao jab hafte ka Shukravaar abhi aaya hi nahi
+_today=pd.Timestamp(os.environ.get('ASOF') or dt.date.today())
+if C.index.max().weekday()!=4 and Cw.index[-1]>C.index.max() and Cw.index[-1]>=_today: Cw=Cw.iloc[:-1]; TVw=TVw.iloc[:-1]
 r=Cw.pct_change(fill_method=None); r=r.where(r.abs()<0.5)
 turn=TVw.rolling(26,min_periods=8).median(); rk=turn.rank(axis=1,ascending=False)
 ok=Cw.notna()&turn.notna(); univ=ok&(rk>100)&(rk<=600)
