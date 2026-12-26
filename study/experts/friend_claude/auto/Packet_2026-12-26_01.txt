@@ -1,0 +1,608 @@
+===== INSTRUCTIONS (follow exactly) — Packet_2026-12-26_01, 36 videos =====
+ROLE: You are a meticulous trading-research analyst for an Indian retail trader. Quality over speed. Read EVERYTHING in this file.
+
+CHAT RULE: Do NOT write the answer in the chat. Create ONE downloadable file named Packet_2026-12-26_01_answer.md containing the whole output below. In the chat write only one line: "File ready". (Write more in chat only if something is truly blocking.)
+
+INPUT: Below are 36 stock-market YouTube videos (mostly Indian: Nifty, BankNifty, stocks, options, futures, gold, mutual funds; some global). Each comes in one of two types:
+- GEMINI NOTES: another AI already summarised the video. Check it critically: rewrite the rules into exact testable form, fix vague ones, mark anything that looks wrong or illogical.
+- FILTERED TRANSCRIPT: a robot kept only the transcript lines with numbers/methods ("..." = lines removed). Auto-captions can be wrong: if a number looks wrong, write it as heard + "(transcript may be wrong)".
+
+DO NOT INCLUDE: speaker's life story, money made/lost, portfolio, followers; course/app/Telegram/broker promotion; generic advice everyone repeats (discipline, emotions, 1:2 risk-reward, diversify, long term, don't over-trade) unless it has an unusual specific number or condition.
+
+DO INCLUDE (every number given): setups and how to identify them; timing (time of day, weekday, expiry, month, season, events); entry, stop-loss, target/exit, trailing, position size, option strike/expiry; filters (MAs, indicators, volume, OI, VIX, gap); instruments; speaker's claimed statistics (as CLAIM to test); stock-selection criteria (ROE, debt, growth, promoter, valuation) and themes; logical/qualitative investing principles; forecasts with time frame. If a number is not given write "number not given" — never guess.
+
+OUTPUT (inside the file):
+For each video:
+### Video N: <title> | <channel> | <video_id>
+Useful: YES / PARTLY / NO (if NO: one line why, next video)
+A. Key points (numbered, short, complete)
+B. Rules — Rule / Type (intraday, swing, positional, options, futures, investing, macro, other) / Market / Timeframe / Entry / Stop / Exit / Conditions / Data needed / Testable (yes, partly, no) / Claim / Clarity (high, medium, low)
+C. Forecasts to track (with date)
+D. Your comment (max 3 lines): what is new or unusual, and any weakness in the logic.
+
+At the end:
+1. Top 10 most promising rules across all videos, one line why each.
+2. One CSV block (```csv ... ```), one row per rule, columns exactly:
+packet,video_id,title,rule,type,market,timeframe,entry,stop,exit,conditions,data_needed,testable,claim,clarity
+(packet = Packet_2026-12-26_01; quote any text containing commas.)
+3. Last line: "ALL VIDEOS DONE: 36"
+
+Check yourself before finishing: every video covered? any rule with numbers left out? Do not ask what to do — start now.
+===== END INSTRUCTIONS — VIDEOS START BELOW =====
+
+
+===== VIDEO 1 of 36 =====
+video: https://www.youtube.com/watch?v=16zfzO1Kn40
+title: Nifty Prediction & Sensex Analysis for Monday & market news | 28th December 2026 |📈🚀
+channel: Marketguide Trading Academy
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Market overall view is bullish only above the 24,775 base structure support level.
+- Below the key weekly green candle high/resistance level, the market remains bearish for short-term down moves.
+- If Nifty breaks below the immediate swing low, the trend can continue downwards towards the 24,700-24,800 demand zones where a rebound may occur.
+## Niyam
+- [new/yes] Nifty me 24,775 ke support level ke upar long-term view bullish rakhein lekin jab tak market pichli green candle ke niche hai tab tak short-term bearish trend maan kar chalein. | entry: 24,700-24,800 support zone ke paas rebound par | exit: Uchhle hue levels ya resistance par | stop: 24,775 ke niche
+
+===== VIDEO 2 of 36 =====
+video: https://www.youtube.com/watch?v=3Yf5z4tf2Kw
+title: @Ghanshyam Tech Secret Option Buying Strategies | Bank Nifty Trading | Share Market ! stock market
+channel: Daily Tricks
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Bank Nifty 5-minute chart par hammer candlestick ka upyog karke option buying strategy.
+- Market agar bada gap up khulta hai toh subah ke samay profit booking ka intezaar karein aur turant entry na lein.
+- Hammer candle tabhi trade karein jab price pehle 100 se 150 points ka downfoll/correction de chuka ho.
+- Hammer candle agar pichle din ki closing price ke upar bani ho toh bullish trend ke mutabiq 100% position size ke sath trade lein.
+- Hammer candle agar pichle din ki closing price ke neeche bani ho toh trend ke khilaf hone ki vajah se 50% kam position size ke sath trade lein.
+- Entry: Hammer candle ke high ke break hone par long position lein.
+- Stop-loss: Hammer candle ka low hi stop-loss hoga.
+- Profit booking / Exit: Fixed target ki jagah momentum play karein; jab market mein ek ya do consecutive red candles banne lagein ya price pichle green candle ke low ko todne lage tab partial ya full quantity exit karein.
+- Din ke pehle ya doosre trade mein profit hone ke baad, agle trade mein sirf pichle profit ka ek chhota hissa (jaise 1000 rupaye) risk par rakhein aur ghar profit lekar jayein.
+## Niyam
+- [new/yes] Bank Nifty mein bada gap up khulne par 100-150 points ke downfoll ke baad agar previous day close ke upar hammer candle bane aur high break ho toh call option kharidein | entry: Hammer candle ke high ke upar | exit: Consecutive red candles banne par ya momentum tutne par | stop: Hammer candle ka low
+
+===== VIDEO 3 of 36 =====
+video: https://www.youtube.com/watch?v=3nM-lirHUmc
+title: Groww App me Stop Loss Kaise Lagaye? Add Stop Loss in Groww
+channel: Apni Apps
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** Yeh video sirf Groww app par stop-loss order (SL order) lagane ke basic technical steps aur T-PIN verification process ko explain karta hai. Ismein koi bhi testable trading strategy, technical/fundamental setup, entry/exit edge, ya financial market rule nahi diya gaya hai.
+## Point-by-point
+- Groww app mein holdings ya positions mein jaakar stock select karke sell option par click kiya jata hai.
+- Order type mein 'Regular Order', 'SL Order' (Stop Loss), aur 'GTT Order' ke vikalp milte hain.
+- SL order ki validity 'Day' hoti hai aur yeh sirf aaj ke din ke liye available hota hai.
+- SL order lagate samay 'Trigger Price' aur 'Limit Price' set kiye jaate hain, jismein trigger price limit price se thoda upar rakha jata hai.
+- Agar stock T+1 din ke baad (yani holdings mein aane ke baad) becha ya stop-loss lagaya jaye, toh CDSL ka T-PIN aur OTP verification zaroori hota hai.
+## Niyam
+
+===== VIDEO 4 of 36 =====
+video: https://www.youtube.com/watch?v=4Ko9zYIMX3U
+title: Gold Silver Price Prediction: ₹2.5 लाख… और आगे? | Silver Forecast | Biggest Warning | China Impact
+channel: Shubh Exclusive Market Updates
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- International market me chandi (silver) ki keematein year-on-year basis par lagbhag 158% uchal chuki hain.
+- Domestic spot market me chandi kareeb ₹1,45,000 prati kilo ke aaspaas pahunch chuki hai (lagbhag 170% mehngi).
+- EVs, solar, semiconductors aur data centers jaise emerging sectors se strong industrial demand bani hui hai.
+- Silver Institute ke data ke mutabiq 2024 me lagataar chauthe saal global silver demand supply se zyada rahi, jisse kareeb 148.9 million ounces ka structural deficit bana.
+- US Fed dwara total 0.75% ki rate cut aur 2026 me kam se kam do baar byaj dar ghatne ki ummeed se precious metals ko support mila hai.
+- Sone (gold) ki keemato me is saal lagbhag 72% ki tezi ke baad investors me FOMO (fear of missing out) dekhne ko mila hai, jisse kai investors chandi ki taraf rukh kar rahe hain.
+- Comex aur London jaise major trading hubs me physical inventory me tez giravat dekhne ko mil rahi hai.
+- China dwara silver export par sakhti ki ashaanka se global supply aur tight ho sakti hai.
+## Niyam
+- [new/no] China dwara silver export par sakhti aur continuous structural deficit (supply se zyada industrial demand) ke chalte silver me long-term bullish positioning rakhein. | entry: Structural supply deficit aur physical inventory drop ke dauran dips par accumulation | exit: Macro trend reversal ya supply deficit khatam hone par | stop: number nahi diya
+
+===== VIDEO 5 of 36 =====
+video: https://www.youtube.com/watch?v=5YQNvcdTwYQ
+title: Live Option Trading Challenge #Nifty | Only With 2 Lot | Live Scalping #day7
+channel: Stock Force
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Identify a resistance zone (supply zone) where the market has previously fallen multiple times after hitting it.
+- Observe seller exhaustion at the resistance zone: if subsequent tests show buyers stepping in earlier and sellers failing to push the price lower with the same momentum, sellers are considered exhausted.
+- Wait for a confirmation green candle after a pullback when sellers are exhausted before taking a long breakout position.
+- Option Selling Pullback Rejection Setup: When a strong one-directional market rally slows down and prints a rejection candle followed by a confirmation candle breaking the low of the rejection candle, initiate a short position (e.g., shorting an OTM or in-the-money put option).
+- Position Sizing based on Risk: Deploy larger quantities on safer, lower-risk option selling trades, and significantly reduce quantities on riskier directional trades where stop-loss hit probability is higher.
+- Stop Loss Management in Option Selling: Place an initial stop-loss (e.g., 30 points) and trail the stop-loss down to recent swing highs/lows once the market moves in favor and breaks local lows.
+- Limit daily trading activity: Restrict option buying to a maximum of 1 to 2 trades per day to protect capital and maintain discipline.
+## Niyam
+- [new/yes] Initiate a short position on options when a strong directional rally stalls, prints a rejection candle, and the subsequent candle confirms by breaking the low of the rejection candle. | entry: When a rejection candle is followed by a confirmation candle breaking its low after a one-directional rally | exit: Trail stop loss to recent swing points or exit at predefined profit target | stop: Fixed points against the entry (e.g., 30 points on option chart)
+
+===== VIDEO 6 of 36 =====
+video: https://www.youtube.com/watch?v=5rlHF63opMs
+title: Silver Price Forecast – Hawkish Fed and Heavy Selling Put $40 in Sight
+channel: FXEmpire
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Silver market opened higher with a gap on Monday but dropped significantly afterwards.
+- High real yields are currently creating headwinds for silver.
+- Silver market has been in a significant downtrend since September.
+- $40 level acts as a major psychologically important figure and a key support/bounce zone.
+- A decisive breakdown below $40 would be an exceptionally negative sign.
+- Short-term rallies are viewed as likely to end as selling opportunities on the first sign of exhaustion.
+- Fed rate hike expectations (85% probability mentioned in transcript, though transcript may be inaccurate regarding hike vs cut cycle) act against the silver market.
+## Niyam
+- [new/yes] Short silver or sell short-term rallies on the first sign of exhaustion if price rebounds near the $40 psychological support level. | entry: Sell short on exhaustion signs during a rebound near $40 | exit: Target lower levels or previous swing lows | stop: Above recent swing high or exhaustion candle high
+
+===== VIDEO 7 of 36 =====
+video: https://www.youtube.com/watch?v=6dbNKdZVNgc
+title: Rakesh Jhunjhunwala Interview | current Interview on Market |
+channel: Human A
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Stock market acts as a discounting mechanism, anticipating future economic conditions rather than reacting solely to current negative news.
+- Beginnings of wealth often arise from major market crises; severe market corrections (such as pandemic lockdowns with low valuations) offer high risk-reward entry opportunities.
+- When market valuations drop drastically (e.g., strong legacy stocks available at extremely depressed sales/price ratios), aggressive buying during fear yields massive compounding potential.
+- Do not try to predict exact index targets for Sensex or Nifty; instead, focus on market direction and individual company opportunities in mid-caps and small-caps when large-caps appear fully valued.
+- Accept being wrong gracefully and cut losses when market proves initial positioning incorrect, recognizing that not every trade/battle will be won.
+- Evaluate companies based on multi-year compounding potential (5 to 10 years) rather than short-term quarterly earnings shocks or temporary wave disruptions.
+## Niyam
+- [known/no] Accumulate stocks during major market-wide panic crises when valuations reach extremely depressed levels relative to historical sales and asset quality. | entry: Buy during broad market crashes when fundamentally strong companies trade at highly depressed valuations. | exit: Hold for multi-year compounding horizons (5-10 years). | stop: Accept paper losses temporarily if thesis remains intact, cut positions only if fundamental business model breaks.
+
+===== VIDEO 8 of 36 =====
+video: https://www.youtube.com/watch?v=6qpMm393xKg
+title: Sunshine & Sunset Trading System: Intraday Option Selling in Nifty, Sensex & Crude Oil
+channel: Lemonn
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Nifty intraday options selling strategy is executed on Mondays and Tuesdays only, avoiding Fridays due to volatility.
+- First half Nifty entry at 9:21 AM by buying OTM 20 strike distance (or options priced around Rs 5) as a hedge, followed by selling ATM Call and ATM Put straddle at 9:22 AM with 50% stop-loss on each individual leg.
+- First half Nifty position is exited at 10:16 AM.
+- Second half Nifty entry is at 2:17 PM by selling ATM Call and ATM Put with a 50% stop-loss on each individual leg, and exiting at 3:35 PM (or 3:14/3:15 PM to avoid cash market closing challenges).
+- Sensex intraday options selling strategy is executed on Wednesdays and Thursdays.
+- First half Sensex entry at 9:21 AM by buying options priced less than Rs 5 as a hedge, then selling ATM Call and ATM Put straddle at 9:22 AM with a 50% stop-loss per leg, exiting at 10:30 AM.
+- Sensex features a trailing stop-loss rule: if profit reaches Rs 2,000, profit is locked and protected at Rs 750; for every further Rs 20 increase in profit, the locked stop-loss trails up by Rs 10.
+- Second half Sensex entry at 1:35 PM by selling ATM Call and ATM Put with a 50% stop-loss per leg, exiting at 3:35 PM (or 3:14/3:15 PM).
+- Crude Oil options selling strategy is executed after Indian market close using a 15-minute Opening Range Breakout (ORB) on Crude Oil futures.
+- Crude Oil ORB setup: Wait for the 4:30 PM to 4:45 PM (16:30 to 16:45) candle, mark its high and low, and wait for a breakout with a candle close outside the range.
+- Crude Oil trade execution: Upon breakout close, sell an option (put/call depending on direction) with a 30% target and a 30% stop-loss, and exit all positions by 11:20 PM.
+## Niyam
+- [new/yes] On Mondays and Tuesdays, execute Nifty first-half option selling by buying OTM 20 strikes at 9:21 AM, selling ATM straddle at 9:22 AM with a 50% stop-loss per leg, and exiting at 10:16 AM. | entry: Buy OTM 20 strike or Rs 5 option at 9:21 AM; Sell ATM Call and ATM Put at 9:22 AM | exit: 10:16 AM | stop: 50% stop-loss on each individual leg
+- [new/yes] On Mondays and Tuesdays, execute Nifty second-half option selling at 2:17 PM by selling ATM Call and ATM Put with a 50% stop-loss per leg, exiting at 3:35 PM (or 3:14 PM). | entry: Sell ATM Call and ATM Put at 2:17 PM | exit: 3:35 PM (or 3:14 PM) | stop: 50% stop-loss on each individual leg
+- [new/yes] On Wednesdays and Thursdays, execute Sensex first-half option selling by buying options under Rs 5 at 9:21 AM, selling ATM straddle at 9:22 AM with a 50% stop-loss per leg, and exiting at 10:30 AM. | entry: Buy options < Rs 5 at 9:21 AM; Sell ATM Call and ATM Put at 9:22 AM | exit: 10:30 AM | stop: 50% stop-loss per leg
+- [new/yes] Sensex option selling trailing stop-loss rule: If profit reaches Rs 2,000, lock profit at Rs 750; for every Rs 20 further profit increase, trail the locked profit stop-loss up by Rs 10. | entry: ATM Straddle Sell | exit: Trailing stop-loss hit or session end | stop: Dynamic trailing profit lock starting at Rs 750 when profit hits Rs 2,000
+- [new/yes] On Wednesdays and Thursdays, execute Sensex second-half option selling at 1:35 PM by selling ATM Call and ATM Put with a 50% stop-loss per leg, exiting at 3:35 PM. | entry: Sell ATM Call and ATM Put at 1:35 PM | exit: 3:35 PM (or 3:14 PM) | stop: 50% stop-loss per leg
+- [new/yes] Execute Crude Oil options selling using a 15-minute Opening Range Breakout (ORB) of the 4:30 PM to 4:45 PM candle, entering on a breakout close, with 30% target, 30% stop-loss, and exiting by 11:20 PM. | entry: Sell option upon breakout close of the 4:30 PM - 4:45 PM candle range | exit: 11:20 PM or target/stop-loss hit | stop: 30% stop-loss
+
+===== VIDEO 9 of 36 =====
+video: https://www.youtube.com/watch?v=HJ-nprlUhzo
+title: Silver Price Analysis: What’s Next? | Ajay Kedia
+channel: KEDIA ADVISORY
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The video primarily discusses historical analysis and macroeconomic factors without providing specific trading/investing rules.
+## Point-by-point
+- The video discusses historical trends and macroeconomic factors but does not provide specific trading rules.
+- The speaker mentions various factors like Hunt Brothers, dollar index, inflation, industrial demand, but does not provide specific trading setups, entry, exit, stop-loss, or target points.
+## Niyam
+
+===== VIDEO 10 of 36 =====
+video: https://www.youtube.com/watch?v=JjQlQM1wLJs
+title: "Start PREPARING Yourself..." - Rick Rule Silver Price Predictions
+channel: Unik Sumit
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Rick Rule ke anusaar agle 10 saalon (2024 se 2034) mein US dollar ki kray shakti (purchasing power) mein lagbhag 75% ki giraavat aane ki sambhavna hai.
+- Byaaj doro (interest rates) mein vriddhi aur strong dollar ki wajah se precious metals aur resource stocks mein temporary kamzori ya price correction aa sakti hai.
+- Sone aur chandi ke stocks ko accumulate karne ke liye 5-saal ya usse lambi avadhi ka dhyan rakhna chahiye taaki short-term volatility ka samna kiya ja sake.
+- Aam niveshak bina zyada risk liye apne portfolio ko sthir aur behtar banane ke liye 'Wheaton Precious Metals', 'Agnico Eagle', aur 'Franco-Nevada' jaise established resource/precious metal stocks par kendrit kar sakte hain.
+- Jo niveshak high risk lekar 'alpha' ya behtar return chahte hain, unhein high-beta mining stocks aur resource equities mein mehnat karke chunaav karna hoga.
+- Bade star par high interest rates ki wajah se long-term credit markets, mortgage rates, aur auto/consumer durables ki bikri par dabav padta hai.
+- 2027 ke aas-paas ya ant tak badhte karz aur arthik dabav ke chalte sarkar ya central planners ko byaaj doren (interest rates) achanak kam karne par majboor hona pad sakta hai, jisse commodities aur resource sector mein bada tezi ka daur shuru ho sakta hai.
+- Bade sankat ya liquidity crunch ki sambhavna ke chalte portfolio mein acchi matra mein cash (liquidity) rakhna chahiye taaki sasti kimato par khareedari ki ja sake.
+- Niveshak current market ki kamzor ya sasti kimato par ek sath poora paisa lagane ki bajaye Dollar Cost Averaging (DCA) ya krambaddh tareeqe se sanjay (accumulation) kar sakte hain.
+## Niyam
+- [known/no] Precious metals aur mining equities mein lamba nivesh rakhne ke liye 5 saal ya usse अधिक ka nazariya rakhein taaki short-term volatility aur price fluctuations ko jhela ja sake. | entry: Current low ya market correction ke dauran krambaddh roop se enter karein | exit: 5 saal ke baad long-term target ya cycle peak par | stop: number nahi diya
+- [new/no] Aam niveshak jo bina zyada jhanjhat ke precious metals sector me exposure chahte hain, ve apne portfolio ko 'Wheaton Precious Metals', 'Agnico Eagle', aur 'Franco-Nevada' jaise established stocks par केंद्रित kar sakte hain. | entry: Market correction ya kamzor samay me in stocks par focus karein | exit: number nahi diya | stop: number nahi diya
+- [known/no] Bade arthik ya liquidity crisis ki sambhavna ko dekhte hue portfolio me paryapt cash (liquidity) banaye rakhein taaki market ki giravat ya 's सड़कों par khoon' ke dauran saste daam par sanchay (accumulation) kiya ja sake. | entry: Market crash ya high volatility ke samay accumulated cash se aggressive buying karein | exit: number nahi diya | stop: number nahi diya
+- [known/partly] Jab byaaj doro (interest rates) me tezi aur dollar ki majbooti ke chalte resource ya metal prices me kamzori aaye, toh ek sath poora paisa lagane ki bajaye Dollar Cost Averaging (DCA) ya krambaddh tarike se lamba sanchay karein. | entry: Periodic intervals par price dips ya consolidation ke dauran | exit: number nahi diya | stop: number nahi diya
+
+===== VIDEO 11 of 36 =====
+video: https://www.youtube.com/watch?v=N8MJAYZQpDM
+title: Glass Lining Equipment: A Hidden Industrial Opportunity in India
+channel: SOIC Clips
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- GMM Pfaudler ne bataya ki unki European units (Germany aur Switzerland) me ghata chal raha hai, jahan pichhli chhamahi me 43 crore ka nuksan hua, aur management ise Poland aur India shift kar raha hai; FY27 ki doosri chhamahi me Germany me nuksan band hone ki ummeed hai.
+- HLE Glassकोट me revenue tabhi darj hota hai jab equipment factory se nikalte hain aur customer delivery me deri kar rahe hain, jisse HLE ki working capital 80 dino se badh kar 102 din ho gayi hai.
+- Standard Engineering Technologies (pehle Standard Glass Lining) ne cooling aur power उपकरण banane ke liye G स्केल (G Scale) naamak company me hissedari kharidi hai, jiska lakshya FY27 ki chauthi chhamahi me 250 crore se adhik ka revenue prapt karna hai.
+- GMM Pfaudler ka pichhla rajswa 3,524 crore tha jis par shuddh labh kewal 52 crore tha, aur pichhli tihaai me reported margin 10.3% tha (European units hata kar 15.9%).
+- HLE Glassकोट ka lakshya FY28 tak 15% margin par 2,000 crore ka rajswa (revenue) paane ka hai.
+- Standard Engineering ka pichhli tihaai me rajswa 62% bada aur margin 17.3% raha, jo teeno companies me sabse behtar hai.
+- GMM Pfaudler ke order intake ka 44% unke paramparik vyavsay ke bahar se aaya hai, jaise ki parmanu aur thermal power ke liye bhari engineering, mahatvapurna khanijo ke liye mixing systems, semiconductor fab ke liye high-purity linings, aur NATO-sponsored TNT project ke liye acid recovery systems.
+- HLE Glassकोट ki ek sahayak company Baltic Sea ke niche ban rahi surang ke liye enamel paneles ki aapoorti karegi, jo teen varshon se adhik samay me lagbhag 20 million euro ki delivery hai.
+- Standard Engineering ke paas GL Hako ke sath sajhedari hai jo teesri machine 'glass lined heat exchangers' ke liye 20 saal ka vishesh license deti hai, aur unka naya reactor Lorus Labs, Hetero aur Sun Pharma me manya ho chuka hai jise 2027 me launch karne ki yojana hai.
+- Valuation ke sandarbh me teeno companies trailing earnings par 95 guna ya usse adhik par trade kar rahi hain; Standard ki bikri GMM ka lagbhag paanchva hissa hai aur iska mulya dedh guna adhik hai.
+## Niyam
+- [new/partly] GMM Pfaudler me long position ya accumulation tabhi karein jab German aur Swiss subsidiaries ka operational loss band ho jaye aur business FY27 ki doosri chhamahi tak break-even par aa jaye | entry: German units ke loss-making operations ke break-even par aane ke baad | exit: Margin ya profitability target poore hone par | stop: number nahi diya
+- [new/partly] HLE Glasscoat me long position tabhi banayein jab company ki record order book actual dispatch me badalne lage aur working capital 102 dino se घटकर pehle ke star (80 dino) par aa jaye | entry: Dispatch aur working capital cycle me sudhar dekhne ke baad | exit: FY28 me 2,000 crore revenue aur 15% margin target ke kareeb aane par | stop: number nahi diya
+- [new/partly] Standard Engineering (Standard Glass Lining) me long-term ya growth-based investment tabhi evaluate karein jab G Scale (data center cooling aur power equipment) se FY27 ki chauthi chhamahi me 250 crore ka nirdharit revenue milna shuru ho jaye aur naya reactor April 2027 me successfully launch ho | entry: G Scale se 250 crore revenue milestone aur naye reactor ke launch ke baad | exit: number nahi diya | stop: number nahi diya
+- [new/partly] Glass lining equipment sector ki companies (GMM Pfaudler, HLE Glasscoat, Standard Engineering) me high valuation (trailing P/E 95x ya usse adhik) hone ke karan aggressive fresh buying tab tak avoid karein jab tak order book actual revenue aur cash flow me convert na ho | entry: number nahi diya | exit: Valuation aur cash conversion slow hone par | stop: number nahi diya
+
+===== VIDEO 12 of 36 =====
+video: https://www.youtube.com/watch?v=Pwv8Nj4v9CY
+title: Gold Silver Price Today | जमकर करें खरीदारी? | Rishabh Singh & Urvashi Singh | Gold Silver Rate
+channel: Finance Gyani
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Gold aur silver me correction ke baad ab 'buy on the dip' ka zone hai.
+- COMEX Gold price 3636 chal raha hai, last low 3426 tha; jaise hi ye 3800 ke upar close kare, poori tarike se bullish rahein.
+- Gold me aane wale samay me 4500 ya 5000 tak ki tezi dekhne ko mil sakti hai.
+- Silver me current price 42 chal raha hai aur last low 38.2 ka hai; agar 38.2 ka level tutta hai toh 35 tak ke levels aa sakte hain, lekin agar 42 ke upar tike toh $50 tak ki rally ban sakti hai.
+- Gold-to-Silver Ratio is waqt 84.9 hai; agar ratio 80 ke upar rehta hai toh silver me zyada tezi ya mandi aati hai, aur agar ratio 88 ko break karta hai toh 90 ke levels dekhne ko mil sakte hain.
+- Physical ki jagah Gold ETFs me bhi 'buy on the dip' ki strategy banai ja sakti hai.
+- Copper me current level 1050 ke aas-paas hai aur last low 1100 hai; agar 1100 break nahi hota toh 1300 tak ke levels dekhne ko mil sakte hain.
+- Natural Gas me current price 390 hai; weekly basis par agar 360 ke upar cross karta hai toh 450 tak ke levels aa sakte hain, aur 300 tak 'buy on the dip' ka zone hai.
+## Niyam
+- [new/yes] Gold par bullish entry ke liye COMEX gold price 3800 ke upar close hona chahiye | entry: COMEX Gold close above 3800 | exit: 4500-5000 target | stop: Last low 3426
+- [new/yes] Silver me long position ke liye price 42 ke upar sustain kare aur 38.2 support hold kare | entry: Silver above 42 / buy on dips near support | exit: $50 target | stop: 38.2 support break
+- [new/yes] Gold-to-Silver ratio agar 88 ke upar jaye toh silver me downside ya volatility ke liye cautious rahein | entry: Ratio above 88 | exit: Ratio cooling down to 70-75 | stop: Ratio below 80
+- [new/yes] Natural Gas me long position ke liye weekly close 360 ke upar honi chahiye | entry: Weekly close above 360 | exit: 450 target | stop: 300 support
+- [new/yes] Copper me long accumulation 1100 ke support zone ke upar karein | entry: Accumulate near 1050-1100 if support holds | exit: 1300 target | stop: Last low 1100 breakdown
+
+===== VIDEO 13 of 36 =====
+video: https://www.youtube.com/watch?v=Q2groSAIs7w
+title: CYBER ATTACK ON BANKS - Nifty Prediction & Sensex Analysis for Monday & market news |📈🚀
+channel: Marketguide Trading Academy
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Nifty ka key level 25362 hai; iske upar rehne par hi market upar jayega, aur iske niche jaane par low ki taraf wapas ja sakta hai.
+- Agar market 25362 ke niche nikalta hai, toh yeh put kharidne ka achha mauka hoga.
+- Agar market gap down khulta hai, toh turant PE side me jump na karein, pehle bounce ka wait karein.
+- Weekly timeframe me jab tak market 25772 ke high ke niche hai, tab tak market weak/bearish maana jayega.
+- Red candles apne aap ko replicate/repeat karti hain, isliye cluster banne par lower levels (jaise 25100 ke niche) ki closing mil sakti hai.
+## Niyam
+- [new/yes] Agar Nifty 25362 ke level ko hold karta hai aur uske upar rehta hai, toh upar ki taraf trade plan karein; agar iske niche nikalta hai toh put (PE) kharidne ki position banayein. | entry: 25362 ke niche breakdown par PE entry | exit: Target based on lower supports | stop: 25362 ke upar
+- [new/yes] Jab tak Nifty weekly timeframe me 25772 ke high ke niche trade kar raha hai, tab tak market weak/bearish maana jayega aur kisi bhi bounce par positional put (PE) trade plan kiya ja sakta hai. | entry: 25772 ke niche kisi bhi bounce par PE option accumulation | exit: Trend reversal ya major support par | stop: 25772 ke upar closing
+
+===== VIDEO 14 of 36 =====
+video: https://www.youtube.com/watch?v=QmPUp9ISuDw
+title: 3 ORB Trading Strategies That Made Me Millions
+channel: TheOneLanceB
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Opening Range Break (ORB) strategy defines a range during the opening period of the trading day (generally the first 30 minutes of trading) using the wick of the high and wick of the low.
+- The strategy must be applied strictly to 'in-play' stocks only—stocks making exceptional moves or trading on fresh news catalysts with exceptional volume and institutional interest.
+- Use case 1: Exhaustion Gaps on vertical stocks (e.g., SMCI, MSTR) gapping up massively after days/weeks of run; wait for the opening range to break to the downside to catch trapped buyer liquidation and cascading momentum.
+- Use case 2: Continuation plays on day one after big catalysts like earnings, FDA approvals, or guidance; wait for the opening range compression zone to break higher following institutional accumulation and short-covering.
+- Use case 3: Market instruments or macro-related stocks during periods of extreme volatility and emotional macro events (such as tariff panics or COVID markets) where opening range breaks trigger cascading fear or euphoria trends.
+## Niyam
+- [twist/yes] Trade Opening Range Break (ORB) on in-play stocks only by defining the high and low wicks of the first 30 minutes of trading and entering when price breaks and confirms momentum outside that range. | entry: Enter long if price breaks above the 30-minute opening range high; enter short if price breaks below the 30-minute opening range low. | exit: Not specified (transcript galat ho sakti hai) | stop: Not specified (transcript galat ho sakti hai)
+
+===== VIDEO 15 of 36 =====
+video: https://www.youtube.com/watch?v=Tt-7tYhHkHQ
+title: IF YOU OWN SILVER, YOU NEED TO SEE WHAT'S COMING NEXT | JAMIE DIMON'S WARNING
+channel: Grade Standard
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- भौतिक चांदी (Physical Silver) में निवेश करना चाहिए क्योंकि यह औद्योगिक उपयोग (EVs, solar panels, AI data centers) के कारण तेजी से खत्म हो रही है और इसकी कमी बढ़ रही है.
+- बैंकों और वित्तीय संस्थानों द्वारा चांदी के फ्यूचर्स बाजार (Paper Silver) में हेरफेर किया जाता है, जहाँ रात के समय (विशेषकर न्यूयॉर्क समय के अनुसार सुबह 2:00 से 3:00 बजे के बीच) भारी मात्रा में कागजी अनुबंध डालकर कीमतें गिराई जाती हैं.
+- कागजी चांदी (Paper Silver ETFs, futures, pool accounts) की जगह हमेशा भौतिक चांदी (Physical Silver) अपने पास या सुरक्षित वॉल्ट में रखनी चाहिए, ताकि काउंटरपार्टी रिस्क से बचा जा सके.
+- ब्याज दरों, बढ़ते राष्ट्रीय कर्ज और सरकारी मुद्रा अवमूल्यन (Fiat Currency Debasement) के कारण सोने और चांदी जैसी कीमती धातुओं की मांग लगातार बढ़ रही है.
+- गोल्ड-टू-सिल्वर अनुपात (Gold-to-Silver Ratio) ऐतिहासिक मानदंडों की तुलना में बहुत अधिक है, जो चांदी को सोने के मुकाबले काफी सस्ता और बेहतर रिटर्न देने वाली संपत्ति बनाता है.
+- भविष्य में प्रणालीगत संकट या बैंक अवकाश/रिसेट (Weekend Reset) के दौरान कागजी दावों का निपटान भौतिक धातु के बजाय नकद (Fiat Cash) में किया जा सकता है, इसलिए केवल भौतिक रूप से धातु रखना सुरक्षित है.
+## Niyam
+- [known/no] बड़ी गिरावट (जैसे कागजी पैनिक या मार्च 2020 जैसी स्थिति) के दौरान भौतिक चांदी (Physical Silver) को डिस्काउंटेड कीमतों पर accumulate करें. | entry: भौतिक चांदी की कीमतों में पैनिक या बड़ी गिरावट के समय | exit: दीर्घकालिक मूल्य पुनर्मूल्यांकन (Revaluation) के बाद | stop: नंबर नहीं दिया
+
+===== VIDEO 16 of 36 =====
+video: https://www.youtube.com/watch?v=VQeadOzrMa4
+title: 🔴Top 20 Stocks Picks LIVE | Stock Market | Top 20 Stocks | Business News | Anuj Singhal | CNBC Awaaz
+channel: CNBC Awaaz.
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+पर वो 10 साल की यूएस की बेंचमार्क सबसे इंपॉर्टेंट हाईलाइट है। ... ग्लोब का रिएक्शन है। ... इनमें एक तो ऑफ फ्लोस की रिकवरी आपको देखने को मिली। ... पिछले दो दिनों से अगर आप देखेंगे ना तो जो कैश सेशन में अगर क्लोज इक्वल्स टू हाई बन जाता है तो दूसरे दिन उसका एक्शन रिवर्स हो जाता है। अब इससे पहले क्या होता था कैश के पहले कि अगर आपकी डे हाई की क्लोजिंग हो गई तो आप उसे एक स्ट्रेंथ का संकेत समझते थे। ... कल तकरीबन 3% की तेजी यहां पर देखने को मिली थी। ... कॉस्पी तकरीबन 3 सवा5% नीचे चल रहा है जो कि एक थोड़ा सा कंफर्ट दे रहा है। ... एक तो चार्ट पर ब्रेकआउट यहां पर देखने को मिल रहा है। ... ऑलमोस्ट 2% के गेन से देखिए ये जो स्पाइक आप देख रहे हैं ये कैश सेशन वाला है। ... और हो ये रहा है कि जो टेंशंस एस्केलेट हो रहे हैं यूएस मिलिट्री ने ईरानियन टारगेट्स जो स्टेट ऑफ हॉर्मोस के आसपास थे उनपे स्ट्राइक्स लॉन्च करीं। और उसके बाद अपडेट्स ये थे कि सैन्य ठिकाने जो ईरान ने यूएस के टारगेट करे कई सारे ज्योग्राफीस में। ... अगस्त का बिजनेस अपडेट शेयर करा और उसमें ईऑक्शन सेल्स के नंबर्स जो पहले तो ईऑक्शन के लिए क्वांटिटी एलोकेटेड थी वो 82.76 लाख टन्स की। पिछले मंथ से कंपेयर करूं तो लार्ज 1% का 1वा% का डिक्लाइन है। तो मोटा-मोटी कह लीजिए स्टेबल आपको क्वांटिटी जो ईऑक्शन में बिकी वो दूसरी इंपॉर्टेंट बात उसके रियलाइजेशंस नोटिफाइड प्राइस से 59% का इंक्रीस। ... जुलाई में नोटिफाइड प्राइस से 41% ऊपर था। इस बार नोटिफाइड प्राइस से 59% ऊपर है। ... पूरे एफवाई 27 में अप्रैल से अगस्त तक का एवरेज ही 46% का है। तो एक तो क्वांटिटी ऑफ़ ईऑक्शन स्टेबल है। ... बाकी एक्चुअल जो मंथ अपडेट है वो तो पिंच ऑफ़ साल्ट के साथ इसका और एमडीसी का दोनों का लेना पड़ेगा आपको। ... इसी के चलते कल भी तकरीबन 1% की गिरावट थी और वैसे भी डॉलर इंडेक्स सिंच अप कर रहा है। ... यहां पर फोकस रखिए और आपको याद होगा कि जब वेस्ट एशिया का तनाव शुरू हुआ था तब एलुमिनियम की कीमतों में एक बड़ा उछाल देखने को मिला। ... तो मैं मान रहा हूं कि शायद वो सेम लॉजिक है ना फिर से रिटर्न कर सकता है और अगर वैसा होता है वैसे अंतरराष्ट्रीय बाजार में एक सवा% की तेजी आपको एलुमिनियम में देखने को मिली थी। ... कल तकरीबन 2.5% की गिरावट थी। ... कल देर शाम को ही कहूंगा 8:00 बजे के आसपास आए होंगे शायद। ... तो मैं लाल इसलिए रख रहा हूं कुल बिक्री 2.6% का जंप है। एक्सपेक्टेशंस थी 6.5 एक्सपेक्टेशन भी म्यूटेड ही थी लेकिन 6.5 7% म्यूटेड एक्सपेक्टेशन पे भी मीट नहीं करा। ... अच्छा इसमें भी दिक्कत यह है जो इनकी कैश काऊ है मोटरसाइकिल वॉल्यूम्स वो 1.5% साल दर साल गिरे हैं। ... एक्सपोर्ट इंडिया इसलिए आज सुबह दिखा भी रहा था। ग्लोबल फैक्टर लोकल फैक्टर एक्सपोर्ट्स इनके डिस्पैचेस 24.5% कॉन्ट्रैक्ट हुए। तो जो बेहतर रियलाइजेशन वाली दोनों पॉकेट्स थी चाहे मोटरसाइकिल हो एक्सपोर्ट हो वो कूल ऑफ हो रहे हैं। ... तो एबीवी की जो ग्लोबल वर्क फ़ोर्स है तकरीबन 1 लाख यूज़र्स उनको ट्रांसफॉर्म करने का बड़ा काम विp्रो के पास है। ... और कल के सत्र में आप देखें तो 4.5% के गेंस भी यहां पर बन गए। और वही तर्क है जो पहले भी आपके साथ शेयर किया कि जो प्रीवियस ऑल टाइम हाई है टेस्ट होने की कैपेसिटी है स्टॉक के अंदर एक एक्सेप्शनल स्ट्रेंथ है वेल्थ क्रिएटर है और आप देखिए कि कितनी कुछ समय पहले ही तो इसका आईपीओ आया और उसके बाद से तो स्टॉक ने कभी पलट कर ही नहीं देखा एक मामूली सा करेक्शन मिला था और उसके बाद से हमने आइडेंटिफाई किया लगातार बड़े मूव्स यहां पर देखने को मिल रहे हैं। ... कल 4.5% की तेजी है। लेकिन इसकी तेजी के ऊपर एक प्रतिदिन का लिमिट होता है 5% का सर्किट है। ... ऑलमोस्ट 4% की तेजी यहां पर देखने को मिली थी। लेकिन ऐसा नहीं है कि कल ही 4% चला है। ... वीकली कैंडल्स आपको हायर हाईज़ और हायर लोस जो कि एक अपटेंड के संकेत यहां पर दे रहे हैं। ... चार्ट्स पर भी आप देखेंगे ना तो स्ट्रक्चर वाइज पैटर्न वाइज भी काफी इंटरेस्टिंग लग रहा है। ... अब अपडेट ये है कल शाम को कि इंश्योरेंस रेगुलेटर यानी कि एरडाई की तरफ से एक परपचुअल सर्टिफिकेट ऑफ रजिस्ट्रेशन मिलता हुआ यह बतौर कॉर्पोरेट एजेंट एक्ट कर सकते हैं ऑपरेट कर सकते हैं 31 अगस्त से यानी कि दो-तीन दिन हो चुके हैं इस बात को कि इनको मतलब सर्टिफिकेट मिला है कल शाम को अपडेट आया है और बतौर कॉर्पोरेट एजेंट आसान शब्दों में L&T Finance अब अपने मैसिव कस्टमर बेस और रिटेल का है उसको इंश्योरेंस प्रोडक्ट्स बेच सकती है। ... खबर अच्छी इसीलिए है कि अगर यूएस को उस फैसिलिटी से एक्सपोर्ट कर रहे हैं तो वो अनइंटरप्टेड एक्सपोर्ट्स कंटिन्यू कर रहे होंगे। ... अगला स्टॉक है मेरी लिस्ट में SLAN एनर्जी जिसका नाम पहले हुआ करता था एक्सप्लोरेशन। वैसे भी सोच रहा था कि अगर क्रूड में तेजी फिर से दोबारा आ रही है तो ऑयल एक्सप्लोरेशन वाले जो स्टॉक्स हैं यहां पर भी फोकस करना चाहिए और एक टाइम पे तो बहुत ही सिंपल सा ट्रेड होता था। ... कल 1% के आसपास की तेजी कि क्रूड भी ऊपर है। ... तो एंटिलोपिस सैलान एनर्जी एनर्जी नाम एक्सप्लोरेशन नहीं है। ... इसी के चलते खबरों के चलते खबर शेयर करनी थी तो ईएमएस इन green हम अगले दो लार्ज ट्रेड जो हुए थे उनको हाईलाइट करता हूं कल के ट्रेडिंग सेशन में SBFC ये जब भी बोलो तो ऐसा लगता है HDFC बोल रहा हूं मैं एस बोल रहा हूं एस हां स्टॉक दिखा दीजिए बेटर रहता है SBFC में कल एक लार्ज ट्रेड हुआ जिसमें HDFC लाइफ इंश्योरेंस ने 73 लाख शेयर्स खरीदे 101 के के भाव पे तकरीबन वहीं ये स्टॉक खड़ा हुआ है। SBFC मेरे ख्याल से एक सिस्टमेटिकली इंपॉर्टेंट क्लासिफाइड है एनबीएफसी जो खासतौर पे एमएसएमईस को माइक्रो स्मॉल एंड मीडियम एंटरप्राइजेस को लोंस देने का सिक्यर्ड लोन देने का काम करती है। ... जब ब्लैक स्टोन की एंटिटी होती है तो आप या किसी पीई प्लेयर हो तो उसका मकसद यह होता है कि मौका देख के चौका मारा जाए और एग्जिट करा जाए। तो ब्लैकस्टोन एंटिटी जो थी एप्सलॉon bिडको उसने कल 8.44 करोड़ शेयर्स बेचे ₹240.50 के भाव पे तकरीबन वही ये स्टॉक 8% के दबाव के साथ बंद भी हुआ है। ... तो ऐसे लास्ट डेट में तो आजकल वैसे ही कूद जाते हैं ये लोग। ... आखिरी के दो स्टॉक हैं मिडिल ईस्ट एक तो केपरी ग्लोबल है, आउटपरफॉर्मिंग एनबीएफसी है। ... और अभी इनफैक्ट एक अपडेट भी यहां पर देखने को मिला कि इन्होंने एक कंप्लीशन किया है अपने फंड रेिंग प्लान का। जहां पर यूएस डॉलर बॉन्ड जो हैं वह तकरीबन 300 मिलियन के आसपास के यह इन्होंने जुटाए हैं और बहुत ही अच्छा बड़ा फंड यहां पर देखने को मिल रहा है और साथ में अगर आप देखें तो ग्लोबल बैंक्स ने इसके लिए सहायता की जैसे बैंक है, barkle है, सिटी, यूबीएस और एमरेट्स इनकी तरफ से यहां पर आप देखें तो इस इंश्योरेंस को पूरा किया गया। ... बस एक छोटी सी अपडेट है। ... डीएसपी म्यूचल फंड ने दरअसल आप देखें तो कंपनी अपडेट यह देकर बता रही है कि 12.88 लाख शेयर जो है ₹1404.10 के भाव पर खरीदारी की है। ... लोग एकदम इतना प्यार देते हैं हमें। ... और मैं तो आई थिंक लोगों ने नोटिस किया होगा पिछले 6 महीने में मैंने जितना भी कंस्ट्रक्टिव फीडबैक हुआ है उसको अपनी प्रोग्रामिंग में अपने एनालिसिस में ढालने की कोशिश भी की है। ... मतलब क्योंकि झक मार के ही आपको उस दिन की एक्सपायरी छोड़कर अगले हफ्ते की एक्सपायरी में या अगले महीने मतलब मंथ एंड की एक्सपायरी में काम करना पड़े। ... अच्छा अब जरा आज के संकेत संकेत तो खराब है वो गिफ्ट 50 कह भी रहा है तो मूड थोड़ा सा फिर गड़बड़ाता हुआ तो कल जो सवाल पूछा था आज भी सवाल वैसे का वैसे ही लॉजिकल है 24000 बचेगा या टूटेगा भाई साहब देखिए पहली बात तो कल 24000 टूट चुका था कल ये तो वो जो एडजस्टेड क्लोजिंग थी वो 75 पॉइंट का जंप आ गया कैश की वजह से एक्चुअल क्लोजिंग कल थी 23982 की ठीक है हम अब अगर अगर आप वो ट्रेंड लाइन सपोर्ट देखें या वो ट्रायंगल देखें जो हमने लगातार दो बार 950 वाला जो चल रहा था पहले तो कल वो उसके नीचे आप बंद हुए हैं। ... सोमवार का हाई था हमारा 24,128। कल इंट्राडे हाई जो 243 का बना है वो स्क्रीन पर बना है और ड्यूरिंग मिड डे बना है। ... उसके बाद मार्केट में डिसाइसिव ब्रेकडाउन आया और 23992 के मुकाबले आप 23,952 पर बंद हुए। ... बॉन्ड यील्ड 4.8% के पार आ चुकी है यूएस मार्केट की। आज देखते हैं 23,950 को आप डिसाइसिवली बचा पाएंगे या नहीं बचा पाएंगे और क्लोजिंग में खासतौर से क्योंकि आज सब कुछ है मार्केट के पास तोड़ने के लिए 23950 आज नहीं तोड़ा तो इसका मतलब मार्केट में इनहेरेंट स्ट्रेंथ है तो इस वजह से आज की क्लोजिंग बहुत क्रूशियल है। क्लोजिंग बहुत क्रूशियल और सबसे अहम 23,950 को डिफेंड करना। ... नमस्कार सीबीसी आवा मोतीलाल ओसवाल स्टूडियो में आप सभी का स्वागत है वेडनेसडे मॉर्निंग यानी कि हफ्ते का मिड पॉइंट दो एक्सपायरीज के बीच का सेशन शुरुआत करेंगे मुनाफे की तैयारी के हेडलाइंस के साथ यूएस ईरान के बीच घमासान फिर बढ़ा यूएस की एयर स्ट्राइक्स पर ईरान का पलटवार जॉर्डन कुवैत और बहरीन में अमेरिकी सैन्य ठिकानों पर दागी मिसाइलें सुप्रीम लीडर मुस्तबाक हम नहीं बोले अमेरिका को देंगे ना भूलने वाला सबक ट्रंप की धमकी ईरान पर सबसे बड़ा हमला अभी बाकी वेस्ट एशिया टेंशन बढ़ने से कच्चा तेल 7% उछलकर 96 के करीब 10 साल की यूएस बॉन्ड ईल्ड्स भी 4.8 के पार डॉलर इंडेक्स नेक्स्ट
+
+===== VIDEO 17 of 36 =====
+video: https://www.youtube.com/watch?v=XgoeQH-_faI
+title: First Trade 30th October 2026: Zee Business Live | Share Market Live Updates | Stock Market News
+channel: Zee Business
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Market sentiment is cautious due to rising crude oil prices ($116-$118 range) and geopolitical tensions between US-Iran.
+- Retail investors are currently driving market direction, as FII/DII data shows low volume activity.
+- IT sector is showing relative strength due to global cues, while capital goods, power equipment, and data center-related stocks are facing profit booking.
+- Nifty support levels are identified at 22,750-22,835 and 22,600-22,700, with resistance at 23,000-23,150.
+- Bank Nifty support is at 54,375-54,650, with resistance at 55,125-55,475.
+- The market is in a 'weekend session' mode, requiring caution due to potential news flow before the US election.
+- Specific stock strategies provided for results-based trading (e.g., Trent, Deepak Nitrite, Motilal Oswal, CAMS).
+- Avoid aggressive long positions in capital-intensive sectors when crude oil spikes.
+## Niyam
+- [known/yes] Buy Nifty in the 22,750-22,835 range, with a stop loss at 22,600. | entry: 22,750-22,835 | exit: 23,000-23,150 | stop: 22,600
+- [known/yes] Short Bank Nifty on a move to 55,200, targeting 54,700-54,375. | entry: 55,200 | exit: 54,700-54,375 | stop: 55,350
+- [known/yes] Avoid aggressive long positions in capital-intensive sectors (Power/Data Centers) when crude oil spikes above $110-$120. | entry: N/A | exit: N/A | stop: N/A
+- [new/partly] Accumulate stocks with strong results and positive management commentary during market dips. | entry: Market dip | exit: N/A | stop: N/A
+
+===== VIDEO 18 of 36 =====
+video: https://www.youtube.com/watch?v=Y6PqgFBzz-E
+title: SILVER WILL HIT $240 SOON? DAVID MORGAN SHOCKING SILVER PRICE PREDICTION AND FUTURE OUTLOOK...
+channel: Gold Silver Intelligence
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Silver price is predicted to reach $200 to $400 per ounce due to continuous fiat currency debasement and excessive money printing by the US government and Federal Reserve.
+- Physical silver is positioned as a tangible store of value and a hedge against inflation, unlike stocks, bonds, or fiat currencies which lack intrinsic value.
+- Declining purchasing power of the US dollar and expanding global debt are major macro catalysts driving investors toward precious metals.
+- Industrial and investor demand for silver is consistently outpacing mining production, creating structural supply constraints.
+## Niyam
+- [known/no] Accumulate physical silver as a long-term hedge when fiat currency debasement and government debt expansion accelerate | entry: Accumulate on macroeconomic weakness or structural inflation cycles | exit: Hold as structural wealth preservation during fiat currency devaluation | stop: number nahi diya
+
+===== VIDEO 19 of 36 =====
+video: https://www.youtube.com/watch?v=YW08W8OqKEw
+title: Nifty 50 Hedging Kaise Kare? Groww Me Hedging Kaise Kare - How To Do Hedging in Nifty Live in Groww
+channel: Sahi Trade
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Option selling me risk ko limit karne aur margin requirement kam karne ke liye hedging ka upyog karein.
+- Naked option selling me margin ₹1.5 lakh tak lag sakta hai, jabki basket order me put buy karke hedge karne par margin ghatt kar ₹50,000-₹55,000 reh jata hai.
+- Basket order ka upyog karein taaki margin benefit aur hedged position ek sath execute ki ja sake.
+- Option selling position ko exit karte samay hamesha pehle selling leg ko exit karein aur baad me hedging leg ko exit karein taaki margin shortfall na ho.
+- Large stock portfolio (jaise ₹10-15 lakh) ko downside risk se bachane ke liye thoda out-of-the-money (OTM) put option buy karke portfolio insurance ke roop me hedge kar sakte hain.
+## Niyam
+- [known/yes] Option selling position ke sath out-of-the-money (OTM) put option buy karke position ko hedge karein | entry: Basket order me main option sell karne ke sath OTM put option buy karein | exit: Pehle selling leg ko exit karein, uske baad hedging (buying) leg ko exit karein | stop: Number nahi diya (Chart ke adhar par ya galat direction me market jaane par poora trade exit karein)
+
+===== VIDEO 20 of 36 =====
+video: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64247
+title: Money Market Operations as on December 23, 2026
+channel: RBI press releases (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The transcript is about money market operations and reserve positions, which are not directly related to trading or investing rules.
+## Point-by-point
+- The transcript provides details about money market operations, reserve positions, and liquidity adjustments. These are not directly applicable to trading or investing rules.
+## Niyam
+
+===== VIDEO 21 of 36 =====
+video: https://www.youtube.com/watch?v=b98RuibU38E
+title: DAY TRADING TO INVESTING — SAME STRATEGY!
+channel: Trade With Books
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Use 9 EMA (Exponential Moving Average) as the short-term indicator and 20 EMA as the longer-term indicator across 5-minute (intraday), daily (swing), and weekly (long-term) timeframes.
+- Entry rule: Enter a long trade when the 9 EMA crosses above the 20 EMA from below.
+- Exit and Stop-Loss rule: Exit the trade immediately when any candle closes below the 9 EMA.
+- Stock screening: Use free online scanners on TradingView, Screener, or Chartink with queries like '9 EMA crossing 20 EMA' for the desired timeframe.
+- Filter stocks by adding a Relative Strength Index (RSI) condition (e.g., RSI > 50 or RSI > 60) to select high-momentum stocks.
+## Niyam
+- [known/yes] Go long when 9 EMA crosses above 20 EMA across 5-min, daily, or weekly charts, and exit/stop-loss when a candle closes below 9 EMA. | entry: 9 EMA crosses above 20 EMA | exit: A candle closes below 9 EMA | stop: Close below 9 EMA
+
+===== VIDEO 22 of 36 =====
+video: https://www.youtube.com/watch?v=cCRkTG-DPXs
+title: 24 December 2026 Market updates options Trading Strategy Sensex Expiry Trade Nifty Hero Zero Trade
+channel: Grow With Rajeev
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+एक बार फिर आपका मेरे चैनल ग्रो विद राजी में स्वागत है। बात करते हैं 24 दिसंबर 2026 को मार्केट किस तरीके का रहने वाला है? जैसा कि आज का [gasps] मार्केट उथल-पुथल बहुत हुआ ऊपर नीचे और मैंने 10 बजे एक शॉर्ट वीडियो भी डाला। ट्रैफिक मतलब यह इस तरीके का मार्केट नहीं है, ट्रेंडिंग नहीं है, पैसा बनाने में दिक्कत आई लेकिन हां स्कैल्पिंग कर सकते हैं जैसे एक यहां मूव है, एक यहां मूव है। ठीक है? यह एक परफेक्ट मूव है। देखो यह चल जाएगा पुट साइड में क्योंकि पीसीआर से नीचे चल रहा है तो यहां हम मूव एक ले सकते हैं और जो स्कैल्पिंग करते हैं वह कॉल में भी कमा सकते हैं, पुट में भी कमा सकते हैं। स्कैल्पिंग थोड़ा अलग होता है और होल्ड करके प्रॉफिट करना अलग होता है तो दोनों वीडियो मैंने उसमें ... यहां पर कैसा है? साइड वे नो एंट्री, यह कैसा है? साइड वे नो एंट्री, यह कैसा है? साइड वे नो एंट्री, ओके? तो सबसे पहले हम देखेंगे ओपन इंटरेस्ट क्या कह रहा है? यह 30 लाख कॉल है और 25 लाख पुट सेल की गई है हल्का सा डाउन ट्रेंड मतलब साइडवेज चल रहा है, ओके? और यहां पर हम आएंगे तो ग्लोबल मार्केट आधा ग्रीन है और आधा रेड है तो यह साइड वेज ही दर्शा रहा है। ऐसे एक चीज देखिए अगर आप गिफ्ट निफ्टी को नोटिस करेंगे तो गिफ्ट निफ्टी कैसा चल रहा है? बिल्कुल साइडवेज है। दो पॉइंट का क्या मतलब है? मतलब साइडवेज तो साइडवेज है। अब आते हैं इंडिया विक्स में। इंडिया विक्स आप देख सकते हैं और यह जो प्रेफर कर रही है इंडिया विक्स यह दर्शा रही है कल मार्केट बुलिश रह सकता है क्योंकि देखो इंडिया विक्स रेड है तो मार्केट बुलिश रहेगा। कुछ और भी कंडीशन है तो इंडिया विक्स का वीडियो भी उसी में इंवॉल्व है। [snorts] और अगर आप एफआई को देखोगे तो फ्यूचर और कॉल को शॉर्ट किया है, पुट को लॉन्ग किया है तो यह अह साइडवेज ही ले लेते हैं क्योंकि देखो इनका टोटल बराबर बैठ रहा है। प्रो की बात है, फ्यूचर, कॉल, पुट तीनों को क्या किया है इन्होंने? लॉन्ग किया है, ठीक है? और कॉल पुट को क्या किया है? लॉन्ग किया, फ्यूचर को शॉर्ट किया। यह बुलिश है। रिटेलर बीरिश है तो यहां पे भी मार्केट अभी भी साइडवेज ही शो करता हुआ दिखाई दे रहा है। और स्कैल्पिंग भी हो जाती है अगर आप देखें थोड़ा सा मैं जूम कर दे रहा हूं। ठीक है? तो ₹4500 कमाए हैं, ठीक है? सर हैं एक तो थैंक यू बॉस सपोर्ट आप देख सकते हैं ... बॉक्स में आपको क्या मिल जाएगा? लिंक मिल जाएगा। लिंक, ठीक है? बहुत लोग अब ओवर ट्रेडिंग बंद नहीं कर पा रहे हैं, ओवर ट्रेडिंग से बहुत परेशान हैं तो देखो मैंने एक वीडियो अपलोड कर दिया है, उन पर थोड़ा सा वर्क कीजिए आपका ओवर ट्रेडिंग बंद हो जाएगा और वह भी 100% ठीक है? तो अभी वीडियो आज ही मैंने अपलोड कर दिया है। देखो प्लेलिस्ट में नहीं तो फिर आप इसमें चले जाना, प्लेलिस्ट में अगर देखना है तो प्लेलिस्ट में आप साइकोलॉजी वाले में चले जाना। ठीक है? तो इसे मिलेगा ट्रेडिंग ऑफ साइकोलॉजी में वह मिल जाएगा। ओवर ट्रेडिंग के बहुत लोग शिकार होते हैं और मैं आपको सबसे लास्ट में आ गया होगा, यह देखो। सबसे लास्ट में है यह जरूर देखना, वैसे तो सभी काम के हैं सुनने वाले हैं। ओके? और एक और मैं बताऊं बहुत अभी दो मेरे पर मैसेज आए हैं। आईपीओ अप्लाई किया करो, अभी कार्लसन का है लगभग 25% रिटर्न है और ओपन होगा तो और ज्यादा बाउंस करेगा तो लगभग ₹4000 क्या हो जाएगी उनकी? प्रॉफिट हो जाएगी। समझ रहे हो? तो पूरे दिन मोबाइल चला रहे ... क्या किया? अप्लाई किया और देखो मिल गया और अभी भी कार्सन का मिला है तीन पांच-छह लोगों के मेरे पे मैसेज आ चुके हैं सर ये मुझे मिल गया है क्या करना चाहिए? तो मैं सिर्फ एक ही सलाह दूंगा इसको इसको फिर यह मत सोचो कि लॉन्ग करना है, शॉर्ट करना है भाई ऐसे नहीं डिसाइड कर पाएंगे अब कोई कंपनी सालों से काम करें शेयर बाजार में तब हम डिसाइड करेंगे लॉन्ग करना है कि तुरंत काटना है। इसको तो सिर्फ प्रॉफिट बुकिंग ही समझे जब भी खुले 10:00 बजे करीब इसे बुक कर लो जो भी मिल जाए हो सकता है ऊपर चला जाए, हो सकता है वहां से गिर जाए दोनों स्थिति है तो सबसे बढ़िया प्रॉफिट बुक करना मेरी सलाह यह रहती है और मैं भी प्रॉफिट बुक ही करता हूं. ठीक है तो आप यह देखिए 30% करीब ही बन गया मेरा 30% ... करनी है। न्यू को हमेशा ऐसा है मार्केट ट्रेंडिंग है, पैसा सब बना रहे हैं तो आप भी बनाओगे। नीचे जा रहा है तो बनेगा। ऐसे में कभी ट्रेड ना करें, ये एक नियम लाएं और दूसरा एक एक चीज और समझेंगे 9:40 से पहले कोई ट्रेड नहीं लेंगे। ठीक है? तो ये चीज आप ध्यान रखेंगे। इसे क्या हो गया? ये तो वही है हो गया है तुझको तो प्यार साजना। अब आज कोई ट्रेड क्यों नहीं लेना था? बिल्कुल सिंपल समझेंगे, आप कॉल साइड में जाएंगे, कोई सब रेड हैं। पुट साइड में जाएंगे, सब रेड ... फिलहाल वो फ्लो में तो आप पैसा बना लोगे तो आज देखो एक चीज बिल्कुल क्लियर समझो जैसे आज के दिन ट्रेड नहीं करनी चाहिए, कायदा तो यही है। क्यों? रिजल्ट आपके सामने है ना कॉल वालों ने कुछ पैसा कमाया ना पुट वालों ने पैसा बनाया। तो बस ये एक चीज होती है जो हमें समझ नहीं आ आप ये सोचो डेली डेली मैं ट्रेड करूंगा, प्रॉफिट बनाऊंगा तो उसका सबसे बेहतरीन एग्जांपल आज है तो पुट साइड और कॉल साइड में किसी ने पैसा नहीं बनाया क्योंकि साइडवेज में पैसा बनता नहीं है ... मैं बता दूं ये बहुत रिस्की है, इतना आसान नहीं है। अपने रिस्क पे खेलें और दूसरी चीज कुछ लोगों ने मेरा आईडी मतलब लोगो बना रखा है और आईडी बना रखी है पता नहीं क्यों भाई ऐसा कर रहे हैं? सही है? तो देखो कल के मैं वही वाला पैटर्न ... कैसी है? ग्रीन दूसरी कैंडल कैसी है? रेड और दोनों ही बराबर है लगभग तो इसको क्या बोला जाता है? नो ट्रेड जोन क्या बोला जाता है? नो ट्रेड जोन बात समझ में आ गई? जब भी अपोजिट कलर की कैंडल कंटिन्यू बनती है जैसे ये रेड बनी, ये ग्रीन बनी, फिर ग्रीन बनी, रेड बनी और थोड़ा और आगे बढ़ते हैं। फिर रेड बनी, ग्रीन बनी, रेड बनी, ग्रीन तो कोई मतलब नहीं ये ट्रेड ऐसे नहीं बनता, ट्रेड बनता कैसे है? कल का देख लीजिए आप। देखो है? देखो जैसे ही आपने देखा पहली कैंडल 15 मिनट की बन गई, वेट। दूसरी कंफर्म के लिए 15 मिनट की बन गई। कंफर्म हो गया, यहीं आप पुट साइड में क्या कर लेंगे? एंट्री कर लेंगे, ये मिल गए आपके 100 पॉइंट। थोड़ा और आगे बढ़ते हैं। पहली कैंडल 15 मिनट की बन गई, कोई दिक्कत नहीं। दूसरी बन गई 15 मिनट की, बहुत बढ़िया। यहीं ऑर्डर पंच कर देंगे कॉल साइड में और ऊपर तक ले जाएंगे। 60 से 70 पॉइंट कैप्चर ऐसे में पैसा बन सकता है। थोड़ा और पीछे ले जाते हैं। कहां गया? 21 में आ जाइए। पहली कैंडल रेड, दूसरी कैंडल भी रेड। कितना मिनट? 15 मिनट, 15 मिनट ऑर्डर पंच कर दीजिए पुट साइड में। यहां थोड़ा सा कंसोलिडेट होता है, होल्ड करेंगे और फिर बम फिर, फिर कंसोलिडेट करता है अगर होल्ड करना चाहो तो फिर तो भाई पैसा बनता है, ऐसे में बनता है। लेकिन ... हूं उसे जो करना होता है वो कर देता है। 15 मिनट में कर देता है, मतलब 9:15 पे ओपन हुआ और 9:30 कितना हो रहा है? 9:30 इसके बीच में 15 मिनट में क्या कर देगा? ये सब खत्म कर देगा। कहीं ऊपर ले जाएगा, कभी नीचे ले जाएगा और ट्रैप कर ... नीचे है तो अब आईटीम की तरफ प्रेफर करेंगे। प्रीमियम देखो सस्ते मिलेंगे सभी। सस्ते प्रीमियम का मतलब है मोमेंटम नहीं है मार्केट में और मोमेंटम नहीं है उसके पीछे क्या है? वोलेटिलिटी ठीक है? अब देखो यहां आप देखिए 10 से भी कम है ... लिखेंगे। अब देखो यहां पर क्या है? सबसे बेहतरीन जो हमारे पास जो बन रहा है वो बन रहा है पुट साइड में ये वाला 25650 का ये लेवल बता रहा हूं इनको नोट करो 25650 का पुट है। पैटर्न को बिल्कुल फॉलो करना है। 9:40 से पहले कोई ट्रेड नहीं लेनी है, बार-बार कह रहा हूं मान जाओ नहीं तो फिर आपकी इच्छा है। क्योंकि पहली कैंडल आप पूरी नहीं बनने दे रहे हैं तो ये दर्शाता है आपके अंदर वो पेशेंस नहीं है एक अच्छा ट्रेडर बनने का। पहली कैंडल 15 मिनट की बनने दो, दूसरी कैंडल भी आप बनने दो। यहां पर 10 मिनट और वेट कर सकते हैं, ठीक है? दोनों रेड ये भी रेड, ये भी रेड कंफर्म हुआ अब पुट साइड में चले जाइए। जैसे ही जाएंगे ऑर्डर और एसएल लगा के एंट्री करेंगे। एसएल लगाना बहुत जरूरी है अचानक कोई कार आ जाता है कार मतलब वर्क और कोई ऐसा एक्सीडेंट हो जाता है कि समझ में नहीं आता आप ध्यान हो जाता है मोबाइल से दूर तो आपको सिंपली क्या करना है? लगा देना है जैसे मैं इसी में आपको बता दे रहा हूं और एक ऑप्शन का और इस्तेमाल किया करो बाय दो लॉट मैं लेता हूं तो दो लॉट पहले से सेट है ठीक है तो एक लॉट ले लेते हैं तो यह कितने का 215 का इसमें एक ऑप्शन आता है प्राइस लिमिट ज्यादातर लोग क्या करते हैं जैसे मोमेंटम हुआ क्लिक किया बाय किया ऑर्डर लग गया और चल रहा भाई साहब ऐसा मत किया करो अब एक और चीज बताऊं थोड़ा पेशेंस रखो अब आप देख रहे हो यहां पर कितना है 215 का है आपको लगता है यह प्रीमियम अभी थोड़ा और नीचे आ सकता है तो डायरेक्ट बाय मत करो यहां पर लिख दो कितना 200 बात समझ में आ गई यहां यहां दो ऑप्शन मिलेंगे मार्केट प्राइस और प्राइस लिमिट तो जैसे ही मैं क्लिक करूंगा अभी यह वर्क नहीं करेगा मार्केट अभी क्लोज है ठीक है यहां पर एक ऑप्शन आएगा मार्केट प्राइस मार्केट जो रनिंग में जो आप क्लिक करोगे और क्लिक ... आपके यही बच गए 15 का मतलब ₹1000 का प्रॉफिट आपने ऐसे ही कमा लिया कैसे प्राइस लिमिट मैं क्या कह रहा हूं समझ में आ रहा है कि नहीं जैसे आपको लगना अरे यार अब तो मार्केट गिर रहा है तो हम यह वाले स्ट्राइक प्राइस ले लेते हैं 25650 की लेकिन थोड़ा सा वह मोमेंटम कर रहा है तो आपने क्या किया सिंपली यहां पर मार्केट प्राइस की जगह क्या कर दिया प्राइस लिमिट और यहां पर लिख दिया क्या 200 अब यह प्रीमियम कभी भी 200 पर आएगा जैसे ही 200 पर आएगा यह ऑटोमेटिक बाय हो जाएगा लेकिन अभी प्रीमियम आपका कितना चल रहा है 215 का चल रहा है। 215 मतलब ₹15 आपने कम में ये ऑर्डर लगाया बाय करने का और ये बाय हो गया। तो सिंपली आप डायरेक्ट बाय कर रहे होते तो 215 का बाय कर रहे होते। लेकिन आपने कितने का बाय ... आपने देखो ₹15 आपने अपनी स्किल से बचा लिए। क्या आपकी समझ में आया? कमेंट बॉक्स में लिखेंगे यस। चलो तो यहां पर हम क्या करते हैं? 200 का टार मतलब लगाते हैं फिर आते हैं यहां पर क्या करना है? स्टॉप लॉस जरूरी है। अब जैसे ही आप ध्यान रखेंगे यहां पर क्या रखेंगे? प्राइस लिमिट रख दी एक होता है बहुत सयाना, चालाक, बेहतरीन ट्रेडर वो ऑर्डर लगा देगा मैं 200 में से ऑप्शन को बाय करने वाला हूं। कुछ समझ में आया? और 180 पर स्टॉप लॉस लगाने वाला हूं, मतलब 20 पॉइंट का उसने स्टॉप लॉस लगाया। कुछ लोग क्या करते हैं मैं बता दूं? कुछ लोग ₹1000 का ही लॉस लेके चलते हैं लगभग तो यहां पर क्या कर देंगे? 85 समझ में आ गया? 85 मैं तो वन बाय वन लगा के चलता हूं क्योंकि दोनों घटना होंगी लेकिन खुद के काम पे और एक्सपीरियंस पे भरोसा है तो वन बाय वन रिस्क रिवॉर्ड वन बाय वन रखता हूं तो आप ऐसा कर सकते हैं 185 और यहां आप रख सकते हैं 220 टारगेट क्या? टारगेट ये सबसे सेफ और बेहतरीन वो है अब अगर आपने स्टॉप लॉस लगा लिया ट्रेल भी कर सकते हैं बताएंगे ये लाइव मार्केट में वर्क बहुत अच्छा करेगा ट्रेल मतलब खिसकाते हुए जाएंगे और ये टारगेट है अब इसका बेनिफिट क्या है? अब आपने क्या किया? प्राइस लिमिट लगाई, स्टॉप लॉस लगाया, टारगेट लगाया और आपने ऑर्डर पंच कर दिया ... आपका टारगेट हिट हुआ ₹1300 बन जाएंगे इस लॉट पे अगर आपका एसएल हिट हुआ तो आपकी जेब से सिर्फ ₹1000 जाएंगे जाएंगे कि नहीं और आपकी कैपिटल लगभग 13000 की लगी हुई है कितने हजार की लगी हुई है? 13000 की लगी हुई है अगर आपका लॉस होगा मैक्सिमम कितने रुपए का होगा? ₹1000 का लॉस होगा तो आपकी कैपिटल कितनी रह गई? 12000 मतलब ये सेव हो गई है? अगर आपका टारगेट हिट हो गया तो 
+
+===== VIDEO 23 of 36 =====
+video: https://www.youtube.com/watch?v=cnbGxw6Ik7c
+title: India's Rare-Earth Magnet Push Runs Into Mining Delays And Funding Hurdles
+channel: Mint
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Bharat rare-earth magnet manufacturing ke liye apni supply chain banana chahta hai jo electric vehicle motors, automobiles aur manufacturing industries ke liye zaroori hain.
+- Bharat ke paas Brazil aur China ke baad rare-earth oxide ke duniya ke teesre sabse bade bhandar hain, fir bhi global production me hissadari 1% se kam hai.
+- China ke export restrictions ne 2025 me Indian automobile industry ko badhit kiya tha.
+- November 2025 me government ne domestic rare-earth magnet manufacturing ke liye 7,280 crore rupaye ki yojana shuru ki hai, jisme prati labharthi 150 crore rupaye tak ki poonji sahayata aur 5 saal ke liye sales-based incentives diye ja rahe hain.
+- IREL (India's sole rare-earth producer) ko raw material supply karna hai, lekin iski production capacity naye mineral bhandaron tak pahunch par nirbhar hai aur ise Tamil Nadu (1,144 hectare), Odisha (1,487 hectare Brahmaagiri project), aur Andhra Pradesh me mining clearances ki deri ka samna hai.
+- KABIL (Khanij Bidesh India Limited) ko videshon se critical minerals secure karne ka kaam saupa gaya tha, lekin ise financial badhaon ka samna hai (FY26 me koi operational revenue nahi aur 7.05 crore rupaye ka shuddh ghata darj kiya). NALCO ko iska majority shareholder banane aur authorized share capital 500 crore se 1,000 crore karne ka prastav hai.
+## Niyam
+- [new/no] Invest in companies benefiting from the Rs 7,280 crore government scheme launched in November 2025 for domestic rare-earth magnet manufacturing, while avoiding suppliers facing severe mining clearance or funding bottlenecks (like IREL and KABIL delays). | entry: Buy selected companies chosen under the government's rare-earth magnet manufacturing scheme once raw material supply certainty is established | exit: Exit if mining delays or raw material shortages severely impact operational scaling | stop: number nahi diya
+
+===== VIDEO 24 of 36 =====
+video: https://www.youtube.com/watch?v=dpxT308aZno
+title: Super Expiry Trade Strategy | Big Move Missed in NIFTY?
+channel: TRADING CAFE INDIA
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Nifty options me expiry ke din resistance zone ke paas reversal par put buying strategy ka use karein.
+- Entry ke liye key resistance ya previous selling zone ke paas ek strong red candle ki closing ka wait karein.
+- Option buying me sirf ek single candle ka low/high ya 5 points ka tight stop-loss rakhein.
+- Target ke liye minimum 1:2 risk-reward ratio ya usse zyada aim karein aur momentum ke sath profit book karein.
+- Jaise-jaise price favourable direction me move kare, aggressive trailing stop-loss ka use karke profits ko lock karein.
+## Niyam
+- [new/yes] Nifty options expiry intraday short trade at resistance: Enter put option when price reaches a multi-touch resistance zone and closes with a strong red candle, keeping a tight 5-point stop-loss or single-candle risk and targeting a minimum 1:2 risk-reward ratio with aggressive trailing. | entry: Short/Buy put option on expiry day when price approaches a recognized resistance zone and prints a strong red candle close | exit: Exit on target achievement (1:2+ risk-reward) or via aggressive trailing stop-loss as momentum progresses | stop: 5 points or single candle extreme risk
+
+===== VIDEO 25 of 36 =====
+video: https://www.youtube.com/watch?v=f2jYX99bdMA
+title: The COMEX Silver Crisis BEGUN! If You Own Gold & Silver, Watch This Now | Clive Thompson
+channel: The Silver Sense
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- COMEX aur CME ke silver warehouses me pichle kuch hafton me bhari giraavat aayi hai, jo 1 mahine pehle 330 million (33 crore) ounces se ghat kar 287 million (28.7 crore) ounces reh gayi hai, jo ki varshon me sabse nichla star hai.
+- Silver ki keematein girne ke bawajood zameen ke upar maujood silver ki aapoorti (supply) lagataar kam ho rahi hai, kyunki khareeddar storage se vastavik dhatu (physical metal) nikaal rahe hain.
+- Registered silver ka data keval 8.2 crore ounces bacha hai jo ek mahine pehle 10.4 crore ounces tha.
+- Industrial maang (jaise ki motor vehicles, hathiyar/defense, microelectronics, aur solar panels ke nirmaan ke liye) mining ki gayi aapoorti se kahin adhik bani hui hai.
+- Speaker ki strategy ye hai ki jab tak keemat gir rahi hai, tab tak har mahine ya do mahिने me thoda-thoda karke physical gold aur silver khareed kar accumulate kiya jaye (DCA approach), bina ek hi baar me sara paisa daav par lagaye.
+- Banking system me vyavdhan (bank disruptions), cyber attacks aur account freeze hone ke jokhim ko dekhte hue banking pranali ke bahar kuch bhautik (physical) sampatti jaise nakad, sikke aur physical kiमती dhatuein rakhna samajhdari hai.
+## Niyam
+- [known/yes] Silver aur Gold me giravat ke dauran har mahine ya do mahine me thoda-thoda karke physical metal accumulate karein (DCA approach), ek saath saara paisa na lagayein | entry: Har 1-2 mahine me regular intervals par jab price gir raha ho | exit: number nahi diya | stop: number nahi diya
+
+===== VIDEO 26 of 36 =====
+video: https://www.youtube.com/watch?v=iwih1usQVXI
+title: How to Find Momentum Stocks? (Complete Guide)
+channel: Trading with Groww
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Momentum stock selection ke liye 5 criteria dekhein: 1. Price trend aur relative strength, 2. Volume, 3. 52-week high aur moving averages, 4. Momentum indicators, 5. Sector aur overall market context.
+- Price Trend & Relative Strength: Stock higher highs aur higher lows banata ho aur pichle 1 ya 3 mahine me Nifty ke comparison me zyada return diya ho.
+- Volume Check: Jab price resistance break kare ya upar jaye, toh volume pichle 20 dino ke average volume se kaafi zyada (jaise 3-8 times) hona chahiye.
+- 52-Week High & Moving Averages: Stock apne 52-week high ke paas ho, aur price 20-day, 50-day, aur 200-day moving averages ke upar ho; 20 EMA > 50 EMA > 200 EMA ke bullish order me ho.
+- Momentum Indicators: RSI strong zone (jaise 60-80) me ho, 20-day ROC peers se zyada ho, aur ADX 25 ke upar ho.
+- Sector & Market Top-Down Approach: Pehle overall market aur leading sector (jaise IT ya Capital Goods jo market se zyada outperform kare) ko identify karein, phir us sector ke andar stock chunein.
+- Entry Strategies: Do tarike hain - Breakout entry (resistance ke upar volume ke sath) ya Pullback entry (breakout ke baad 20-day EMA ke paas price aane par).
+- Position Sizing Formula: Total capital ka maximum risk (jaise 1.5%) divide by per share risk (Entry price minus Stop loss) se quantity nikalain.
+## Niyam
+- [new/yes] Momentum stock selection using 5 criteria (Relative Strength vs Nifty, Volume > 3x average on breakout, near 52w high, 20>50>200 EMA, RSI 60-80 and ADX > 25) | entry: On breakout above resistance or on pullback to 20 EMA after breakout | exit: Using trailing stop loss or when trend breaks | stop: Below important moving average or pre-defined risk level
+
+===== VIDEO 27 of 36 =====
+video: https://www.youtube.com/watch?v=kSwI66xxKH8
+title: 
+channel: 
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Month-start options deployment: Execute trades on the first day of the month during the morning session (e.g., 9:30 AM) targeting the expiry of the current month.
+- Double Calendar Spread Setup: Sell current month OTM put and OTM call options (e.g., 28 July expiry: 23,500 PE and 24,500 CE) and simultaneously buy the same strikes for the next month's expiry (e.g., 25 August expiry) to form a double calendar spread.
+- Partial Profit Booking Rule: When the total trade profit reaches a significant level (e.g., 26,000 to 34,000 rupees), scale out of the position by booking 50% to 75% of the total lots (e.g., closing 4 out of 8 lots, or another 2 lots later) to lock in profits and reduce potential downside risk.
+## Niyam
+- [new/yes] Execute a Double Calendar Spread on the first trading day of the month by selling current month OTM put and call options and buying next month options at the same strikes. | entry: Sell current month OTM put and call; buy next month put and call at the same strikes | exit: Hold until expiry or square off when target profit is achieved | stop: Monitor break-even points; adjust or scale out if breached
+- [new/yes] Scale out of an options spread by booking 50% of the total position quantity when aggregate profit reaches a comfortable threshold (e.g., 2.5% to 3% of allocated margin) to lock in gains and reduce maximum risk. | entry: Initial options spread trade | exit: Book 50% quantity when profit target is hit | stop: Remaining open lots managed till expiry
+
+===== VIDEO 28 of 36 =====
+video: https://www.youtube.com/watch?v=lJwa3z3gKeI
+title: Quant, Built: Part 26, Backtesting Without Fooling Yourself
+channel: Teo Zeng
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Moving average or technical rules must not use today's close for same-day execution; data must be available and lagged appropriately to prevent look-ahead bias.
+- Corporate actions like stock splits (e.g., 4-for-1) and dividends must be properly adjusted in accounting, price, and share counts to avoid artificial losses or returns.
+- Database survivor bias occurs when closed funds, failed companies, or delisted stocks are excluded; historical universes must include exits and correct delisting returns.
+- Multiple testing and data mining inflate backtest performance; testing thousands of parameter variations or rules requires adjusting performance thresholds using expected maximums and deflation methods.
+- Cross-validation on financial time series with overlapping labels (e.g., forward 20-day returns) causes data leakage, requiring purging and embargoing of training folds.
+- Standard Sharpe ratio estimates have high standard errors and are sensitive to serial correlation, non-normality (skewness and kurtosis), and data smoothing/bailed mark mechanisms.
+- Capital allocation and trading strategy deployment should use meta-strategies, capital ramps, and monitoring (such as super-martingale/e-processes) rather than trusting raw backtest Sharpe ratios.
+## Niyam
+
+===== VIDEO 29 of 36 =====
+video: https://www.youtube.com/watch?v=lqls08jpt9k
+title: Nifty Iron Fly Monthly Strategy: 13 में से 12 Trades Profit | Adjustment + Backtest
+channel: The Lucifer Candles
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Monthly Iron Fly strategy deployment: Deploy on the last Thursday before the expiry month at 3:15 PM using the current monthly Nifty spot price to sell ATM straddle and buy the break-even points as wings.
+- Position sizing and capital management: Deploy only 40% to 50% of total capital (e.g., 5 to 6 lakh rupees out of 12 lakh total capital) in the Iron Fly to keep cash reserved for adjustments.
+- Profit and loss target rule: Set both the target profit (TP) and stop-loss (SL) at 3.5% of the deployed capital. Exit immediately as soon as 3.5% profit or 3.5% loss is reached, regardless of color.
+- First adjustment rule on range breakout: When the bullish or bearish break-even point is breached, adjust from the opposite side. If the bullish break-even breaks, sell a call or put leg with an 80 to 100 premium.
+- Multi-step adjustment continuation: If the first adjustment does not bring the trade to profit and the leg decays by 30%, make a second adjustment by selling a 60 to 80 premium leg, and a third adjustment using a 40 to 60 premium leg if necessary.
+- Adjustment profit book rule: If an adjustment is made following a range break and the overall position turns profitable by 1.3% to 2% or the adjusted leg decays by 30%, book the profit and exit rather than waiting for the original 3.5% target.
+## Niyam
+- [new/yes] Deploy a Nifty Iron Fly at 3:15 PM on the last Thursday before the expiry month by selling the ATM straddle and buying the break-even wings, utilizing 40% to 50% of total capital. | entry: Sell ATM CE and PE, buy higher CE and lower PE break-evens | exit: Exit when 3.5% profit or 3.5% loss of deployed capital is reached | stop: 3.5% loss of deployed capital
+- [new/yes] When the Iron Fly break-even point is breached on one side, perform the first adjustment by selling an option leg with an 80 to 100 premium on the opposite side. | entry: Sell 80-100 premium option on the opposite side of the breakout | exit: Exit when adjusted leg decays by 30% or overall trade reaches 1.5% to 2% profit | stop: 3.5% overall capital loss
+- [new/yes] If the first adjustment does not yield a profit and the sold leg decays by 30%, execute a second adjustment by selling a 60 to 80 premium option leg. | entry: Sell 60-80 premium option leg | exit: Exit upon reaching profit or max loss limit | stop: 3.5% overall capital loss
+- [new/yes] Execute a third and final adjustment by selling a 40 to 60 premium option leg if the second adjustment fails to achieve profitability. | entry: Sell 40-60 premium option leg | exit: Exit upon reaching profit or max loss limit | stop: 3.5% overall capital loss
+
+===== VIDEO 30 of 36 =====
+video: https://www.youtube.com/watch?v=neBxVLI3fkY
+title: कमाई और बचत पर ग्रहण लगने वाला है | Economist Sharad Kohli | Vishal Kalra
+channel: Vishal Kalra Official
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+[हंसी] पिछले 30 साल में गोल्ड ने 9.9% रिटर्न दिया है तो मुझे लगता है जब गोल्ड का सेंटीमेंट घूमेगा तो सिल्वर का सेंटीमेंट साथ में घूमेगा, हो सकता है उससे तेज भी घूमे। मुझे क्या अपना घर खरीदना है 2027 में, क्या रियल एस्टेट वाकई में गिरने वाला है या क्रैश हो रहा है? मेरे से जब लोग पूछते हैं कि साहब हम लॉन्ग टर्म के लिए जनरेशन वेल्थ किन चीजों पे क्रिएट करें? तो मैं दो एसेट्स का नाम लेता हूं। एग्रीकल्चरल लैंड है, मुझे लग रहा है वो इस रिसेशन से ... झटका उन्हें लग सकता है। 23 लाख करोड़ के लोन बुक है और करीब 9 करोड़ लोगों ने लोन लिया हुआ है गोल्ड के अगेंस्ट हां गोल्ड के अगेंस्ट जिस तेजी से विदेशी निवेशक भारतीय बाजार में लौट रहे हैं, रिकॉर्ड तोड़ेगा स्टॉक मार्केट? एआई ... मैं शुरुआत करना चाहता हूं उस सवाल के साथ क्योंकि दिसंबर के मंथ में हम इस पॉडकास्ट को शूट कर रहे हैं और अब लोग प्लान कर रहे हैं 2027 के लिए अपना इन्वेस्टमेंट प्लान कैसा होना चाहिए? तो बड़ा सिंपल सा मेरा सवाल है, अगर मेरे पास ... तो हर साल ही बनाना चाहते हैं। 2027 इस नो एक्सेप्शन पर आपने अभी अपने ओपनिंग रिमार्क में एक बात कही के डर फैलाया जा रहा है। हम्म [गला साफ़ करने की आवाज़] तो कोई डर फैलाए जाने का पर मुझे नहीं पता कौन डर फैला रहा है क्योंकि अगर ... का नक्शा मैंने अपने सामने बिछाया और दो तरीके के नक्शे होते हैं; एक तो गोल होता है, ग्लोब होता है और एक फ्लैट होता है। हम्म तो मैंने क्या किया, फ्लैट वाला बिछाया। गोल वाला तो फिर इधर-उधर घूमना, उसको घुमाना पड़ता है बार-बार। ... उनका अब लोन 41 ट्रिलियन डॉलर की तरफ चल पड़ा है और बिलकुल और थोड़ा सा इसको समझा दीजिए लोगों को 41 ट्रिलियन डॉलर का मतलब क्या होता है? 41 ट्रिलियन डॉलर आप कहें तो 93 लाख करोड़ का एक ट्रिलियन डॉलर होता है, उसको 41 से मल्टीप्लाई कर दें और 1 लाख 86 हजार करोड़ रुपए तो केवल ब्याज ही ब्याज है उनका। भारत की जीडीपी कितनी ट्रिलियन की है? भारत की जीडीपी अभी चार ट्रिलियन डॉलर के आसपास घूम रही है उससे 10 गुना ज्यादा ज्यादा उनका कर्ज है कर्ज है और हमसे आधा ... तुम्हारे तो पहले इतना उधार है यार तुम तो पहले उसको डुबो दोगे, हमें भी साथ में डुबो दोगे, ये बात आ जाती है। तो अब जब आप जब वो उधार बॉन्ड यील्ड्स क्या है? बॉन्ड यील्ड मैं जो लोग नहीं समझते मैं उनको बताऊं आसान भाषा में कि जब ... के अंत में इनके पास तेल खत्म हो जाएगा। मतलब तेल से आने वाला रेवेन्यू बिल्कुल खत्म हो जाएगा ईरान के पास। ईरान के पास और वो उसी पर डिपेंडेंट है उसी पर टोटली 70-80% उसी पे चलते हैं और एक ईरानी एक डॉलर के बदले में 30 लाख डॉलर ... बढ़ रही हैं, अमेरिका का कर्ज बढ़ रहा है, ब्याज बढ़ा अब आप ये कह सकते हैं कि भाई अमेरिका का बढ़ रहा है तो उससे हमें क्या लेना है? हम तो यहां बैठे हैं अपने विशाल ने तो सवाल पूछा भाई हमारा निवेश 2027 में कैसा रहे? आप बता रहे ... अभी है नहीं नेचुरली हम नहीं सहन कर पाएंगे और नवंबर में हमने हम देखें तो मैं देख रहा था कि निफ्टी ने करीब 13% रिकवर किया, सेंसेक्स ने 14% गेन किया है। हम ऑल टाइम हाई से बहुत ज्यादा दूर नहीं है और अगर ये पैसा आता रहा, वहां ... समय एक तो उनका नेटो टूट गया है करीब-करीब आधिकारिक तौर पे तो नहीं टूटा है पर अनौपचारिक रूप से वो नेटो टूट चुका है आपसी विश्वास पूरे तरीके से हां वो अमेरिका जो है वो वहां पर बिन पेंदी का लोटा की तरह कर रहे हैं, कभी वो राष्ट्रपति ... है ना, चाहे कोई मिडिल एज इन्वेस्टर हो, चाहे बुजुर्ग इन्वेस्टर हो, आपको उस पैसे को गवाना? तो मुझे, अगर मैं आपके बात का सीधा जवाब दूं, तो 31 मार्च 2027 तक ये बिल्कुल अब मैं पिन पॉइंटेड जवाब दे रहा हूं जो कि लोगों को... अब ये ... में रहेगा यानी 'कैपिटल प्रिजर्वेशन स्ट्रेटजी' आसान भाषा में बता दूं कि जहां पर आपको अपना मूल अमाउंट पहले संभाल के रखना है। ऐसे में ब्याज आपको 7-8% भी आता है, अब तो बैंक भी अच्छा ब्याज दे रहे हैं 7-8% अभी रेपो रेट बढ़ा है तो ऐसे में अगर आपको 8% अपने पैसे पे रिटर्न मिल रहा है तो मार्च तक के लिए संतुष्ट रहिए ठीक है तो ये तो बहुत ज्यादा दूर नहीं है। हम आज से तीन साढ़े तीन महीने की बात कर रहे हैं तो। तीन साढ़े तीन महीने के लिए आप थोड़ा सा बैक सीट पर रखिए अपने आप को, अपने आप को कैपिटल इसमें लिक्विड फंड्स हैं और ओवरनाइट फंड्स होते हैं, बैंक की एफडीज हैं, कुछ-कुछ बॉन्ड्स होते हैं जो आसानी से ट्रेड हो जाते हैं, जिसको आप बेच सकते हैं, उसमें आप 7-8% से तसल्ली कर लीजिए। ... की बात जब हम करते हैं, तो बहुत लॉन्ग टर्म में आप जाइए तो लोग कहते हैं कितना लॉन्ग टर्म? [हंसी] तो इसमें 31 मार्च के बाद हम लॉन्ग टर्म पे भी निर्णय कर सकते हैं कि हम लॉन्ग टर्म के लिए जा सकते हैं। तो ये तीन चार महीने अभी थोड़ा ... पैसा चाहिए। लड़ाई इन्होंने 350 बिलियन डॉलर मांगा है, उन्होंने मना कर दिया है। अब लड़ाई के लिए तो पैसा चाहिए ना कैसे लड़ेंगे आप आप पर ऑलरेडी इतना कर्ज है फिर आपको लड़ने के लिए पैसा चाहिए जिसका आउटकम निकलना कुछ नहीं है हां ... प्रेस के सामने जब आते हैं हमने ये कर दिया, हमने आपको न्यूक्लियर खतरे से बचा दी, कहां न्यूक्लियर खतरा? उनके वो तो कहते हैं हम एनरिच यूरेनियम आपको देंगे नहीं 440 किलो जो वो तो अभी भी उनके पास है पिकैक्स माउंटेन के नीचे पड़ा ... है पर पैसे को अभी भी सुरक्षित रखना जरूरी है। तो आप अभी कह रहे हैं कि 2027 का इन्वेस्टमेंट प्लान आप बनाएंगे मार्च के बाद। मार्च तक आप इस पैसे को एफडी में या बिल्कुल सेफ तरीके से सेफ सात 8% पे रखिए सात 8% पे रखिए और सात 8% ... से आगे क्या? और कौन से फैक्टर तय कर रहे हैं? जिन्हें इन्वेस्ट करना है वो कौन सी दो-तीन चीजें अपने दिमाग में रखें कि अगर ऐसा ऐसा हो रहा है तो निकाल लें और ऐसा ऐसा हो रहा है तो फिर पैसा डाल दें गोल्ड में देखिए 30-35% गोल्ड ... शायद 50 बेसिस पॉइंट हो उसको लेके गोल्ड एकदम गिरा था जब 3420 डॉलर तक आ गया था। भारतीय रुपयों में 1,17,000 प्रति 10 ग्राम तक आ गया था। उसके बाद फिर वो 50% वाली अटकलें कम हुई और इधर जो थी क्रिप्टो करेंसी की मार्केट गिर गई, उसका पैसा कुछ उठ के गोल्ड बहुत बुरे तरीके से उसका पैसा कुछ उठ के गोल्ड में आ गया और इधर अमेरिकन मार्केट कुछ समली, जो लगातार गिरे जा रही थी, गिरे जा रही थी। कुछ थोड़ा सा ठहराव आया क्योंकि वहां पर मार्जिन कॉल्स आ रही थी। अमेरिकी मार्केट में, नैस्डेक में खासकर, जिन लोगों ने सौदे लिए हुए थे, वो यहां से पैसा निकाल निकाल के अपनी मार्जिन कॉल्स पूरी कर रहे थे। जो लोग मार्जिन कॉल नहीं पता जिनको बता दूं कि जब आप डेरिवेटिव ट्रेडिंग करते हैं तो आप एक मार्जिन देते हैं वो मार्जिन आपका कीमतें ज्यादा गिर जाती है, मार्जिन कम पड़ जाता है तो आपसे और मार्जिन मांगा जाता है। वही हाल हो रहा है जो यहां गोल्ड लोन में हो रहा है। जो गोल्ड लोन पे चर्चा चर्चा चल रही है। उस पे वित्त [गला साफ़ ... है। हां, के देखो इंडिया का देखो, उनका जीडीपी 7% है। देखो, उनके यहां इंटरेस्ट रेट इतने कम है। मुझे लगता है इंटरेस्ट रेट वह देखना भूल गए। [हंसी] फिर उसके बाद बढ़ा दिए। हां, उसके बाद बढ़ा दिए, तब भी कम कहां थे? तब भी कम कहां थे? मुझे लगता है उन्होंने इंटरेस्ट रेट तो देखे नहीं, वह भारत की जीडीपी खाली देखी। ख़ैर, करना भी ऐसे ही चाहिए, जीडीपी देखनी चाहिए भारत की। हम्। तो, उन्होंने कहा देखो, हम हम वह तो 18 20% पहुंच जाएं, 15% पहुंच जाएं, वह तो जब बोलते ... अगर उन्होंने यह कहा कि मार्च में भी, जून में भी, फ़रवरी में भी ऐसे कुछ डेट्स दी कि यह तो आगे अभी सिलसिला चलेगा क्योंकि अमेरिका में इन्फ्लेशन 3.8% है। यह बात से इंकार नहीं है और 2% उनका लक्ष्य है तो, उनको इन्फ्लेशन को फ़ेडरल ... है वो चार से 6% के यहां चार से उनका 2% है जी तो उन्होंने [गला साफ़ करने की आवाज़] कहा कि भई ये तो जो है मामला और हमारे यहां राष्ट्रपति ट्रम्प कहते हैं रेट 1% भी नहीं होना चाहिए। 39 कंट्री हमसे आगे हैं इस मामले में वगैरह, ... गोल्ड की जो, गोल्ड को दो मार्केट्स गोल्ड की बन गई हैं। हम्म एक गोल्ड की फिजिकल मार्केट है। 3672 टन अह, अह विशाल गोल्ड साल जमीन में से निकाला जाता है। हर साल 1500 टन के करीब गोल्ड रिसाइकल मार्केट में आता है, जो घरों में लोग ... बार बनाई, किसी ने कोइंस बनाए। अब जो जो वहां ट्रेड किया जाता है कॉमैक्स में आपको बताऊं मैं अह जो लोग इसमें जानने में इंटरेस्टेड हैं के अह अमेरिका में एक जगह है जिसको बोलते हैं शिकागो मर्केंटाइल एक्सचेंज, सीएमई बोलते हैं उसको ... होते हैं। बाकी कुल मिला के सट्टा बाजार है क्योंकि आप अगले महीने का कॉन्ट्रैक्ट लेते हैं, उससे अगले महीने का ।घटेगी बढ़ेगी, मार्जिन देते हैं, लेवरेज ट्रेडिंग होती है। वो ज्यादातर लोगों को मैं उम्मीद करता हूं मालूम होगा कैसे ... रोज दो-तीन वीडियोस आते होंगे, जो अलग-अलग प्रकार के और अपने किस्म की एक ही रिसर्च आती है जो लोगों को शायद, क्योंकि मैं कॉमैक्स() से और सीमई() से कनेक्टेड हूं, तो मुझे थोड़ा सा फालतू पता लग जाता है जो और लोगों को नहीं पता लग पाता। वहां सीएफटीसी() है, कमोडिटी फ्यूचर्स ट्रेडिंग कमीशन है, जो वहां पर डाटा निकालता है कितने लॉन्ग है, कितने शॉर्ट्स हैं वो बहुत बारीकी में हम लोग उसके माइक्रो स्टडी करते हैं, जिससे पता लग जाता है। तो वो एक मार्केट अलग, ये मार्केट अलग अब हो हो क्या रहा है कि भारत में दो तरीके के लोग हैं सोना लेने वाले अब मैं सीधा उस पर आता हूं जो आप जानना चाहते हैं। एक तो लोग हैं जिनके पास फिजिकल सोना है अब जो फिजिकल सोना है वो तो वो बेचारा उस उस मार्केट ... कुछ यहां भारत में लोग भारत में भी हैं जो ट्रेड करते हैं, सट्टे में करते हैं, जो एमसीएक्स में मल्टी कमोडिटी एक्सचेंज में ट्रेड करते हैं। उनका उनकी अपनी शिकायतें हैं कि भई ये जो है मामला ये तो यहां से हम फंस गए ले के 1लाख 60 पे लिया था, एक 70 पे लिया था, एक 80 पे लिया था, लोग फंसे बैठे हैं बहुत सारे लोग ऐसा तो देखिए, देखिए सोना तो आपको मैं आप शुरू से आपके साथ कई दफे जुड़ चुका हूं सोना तो लॉन्ग टर्म के लिए ही है हम्म अगर शॉर्ट टर्म में आप सोने ... कि यहां कोई भी बात कही जा रही है, निवेश की सलाह नहीं है। अपने फाइनेंसियल और इन्वेस्टमेंट एडवाइजर से कृपया पूछ के निवेश करें। हम और विशाल बैठ के एक एनालिसिस कर रहे हैं। बिल्कुल, बिल्कुल तो इसलिए, इसलिए जो लोग शॉर्ट टर्म गोल्ड ... बैठ जाइए क्योंकि दो से पांच साल का नजरिया विशाल गोल्ड का अच्छा दिखता है हम्म और मैं उन चंद व्यक्तियों में से हूं दुनिया में जो कि चंद व्यक्तियों में से उंगलियों पे गिने जा सकते हैं, जो कि एक डेट पर क्या प्राइस होगी, ये कभी ... क्या हुआ? जिसने एक 50 पे लिया थोड़ा सा उसने लिया एक 40 आ गया, 45 आ गया फिर लिया, एक 30 आ गया फिर लिया, एक 20 आ गया फिर लिया, एक ने तो एक 17 पे भी लिया। हालांकि बहुत जिगरा चाहिए था उस पे लेने के लिए क्योंकि उस टाइम लोगों को लग रहा था ये तो 80 हजार चला जाएगा, ये तो 60 हजार चला जाएगा। [गला साफ़ करने की आवाज़] तो हां अच्छा नहीं अब इसके अंदर एक सवाल जो है लोग जो बहुत पूछ रहे हैं कि एक लाख से नीचे जाएगा क्या? इस पे बहुत वीडियोस बन चुके हैं, मैं आपसे ... बढ़ा दिया और एक बड़ी इंटरेस्टिंग स्टोरी है जो आपको मैं बताना चाहूंगा, मैंने अभी तक शायद कहीं इसका जिक्र नहीं किया है सिवाय अपने चैनल के के 28? ये मैं आपसे सवाल पूछता हूं एक मिनट के लिए, क्या करते हैं विशाल? रोल रिवर्सल कर लेते हैं। मैं पॉडकास्टर बन जाता हूं, आप मेरे एक सवाल के लिए गेस्ट बन जाइए, ठीक है? एक मिनट के लिए सिर्फ हम्म ठीक है और मैं आपसे ये सवाल करता हूं क्योंकि आप भी काफी न्यूज़ को फॉलो करते हैं और आप गोल्ड सिल्वर के भी काफी अ रिसर्च ... था और डॉलर को ऊपर ले जाने के शिकागो मर्केंटाइल एक्सचेंज है, एक अमेरिका में 
+
+===== VIDEO 31 of 36 =====
+video: https://www.youtube.com/watch?v=o6OZt7DCKRM
+title: Crude Above $90: Will the Rally Continue? Ajay Bagga with Anil Singhvi on Iran, Trump & FIIs
+channel: Zee Business
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Emerging market funds are still underweight on India, and a shift to neutral weight implies potential foreign institutional inflows of $30 to $50 billion.
+- Indian corporate earnings have shown resilience despite high crude oil prices, backed by robust advance tax collections indicating strong underlying profit growth.
+- AI capital expenditure is projected to scale significantly, reaching approximately $2 trillion, acting as a major macroeconomic stimulus supporting global equity markets.
+## Niyam
+- [known/yes] Anticipate ₹30-40 billion ($30-50 billion) of foreign institutional capital inflows into Indian equities as global emerging market funds are currently underweight on India. | entry: Deploy capital into large-cap Indian equities when FII inflows accelerate due to underweight rebalancing. | exit: Book profits or rebalance when emerging market fund weights in India reach neutral to overweight status. | stop: number nahi diya
+
+===== VIDEO 32 of 36 =====
+video: https://www.youtube.com/watch?v=srSQpFzypfM
+title: Equity Valuations with Professor Aswath Damodaran, Professor of Finance at The Stern Business School
+channel: Nirmal Bang
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- प्रोफेसर अश्वथ दामोदरन के अनुसार किसी व्यवसाय का मूल्य उसके कैश फ्लो, विकास और जोखिम का कार्य होता है, न कि केवल भाव या कीमत का।
+- पीई (P/E) अनुपात स्थिर कमाई वाले परिपक्व व्यवसायों को देखने के लिए एक मीट्रिक है, लेकिन युवा, घाटे में चल रही या आधुनिक कंपनियों (जैसे जोमैटो या टेस्ला) पर इसका उपयोग करना बेतुका है।
+- निवेश निर्णय लेते समय केवल एक मीट्रिक (जैसे P/E) पर निर्भर न रहें; विकास, जोखिम और कैश फ्लो को भी देखना आवश्यक है।
+- जब पारंपरिक वित्तीय संपत्तियां (जैसे शेयर, बॉन्ड, रियल एस्टेट) अत्यधिक महंगी दिखती हैं, तो निवेशक वैकल्पिक संपत्तियों या ट्रेडिंग दांव (जैसे सोना या क्रिप्टो) की ओर रुख करते हैं।
+## Niyam
+- [new/no] ऐसे व्यवसायों या क्षेत्रों की पहचान करें जहाँ ग्राहक और व्यवसाय चलाने वाले दोनों अत्यधिक असंतुष्ट हों, क्योंकि ऐसे क्षेत्र व्यवधान (disruption) और नए अवसरों के लिए सबसे उपयुक्त होते हैं। | entry: Identify sectors with unhappy customers and inefficient legacy players | exit: Exit when the disrupted sector matures or faces saturation | stop: number nahi diya
+
+===== VIDEO 33 of 36 =====
+video: https://www.youtube.com/watch?v=u8jEmhTnhhU
+title: 
+channel: 
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Month ki pehli tareekh ko subah 9:30 par mahine ki monthly option chain kholein.
+- Delta ke adhar par out-of-the-money (OTM) put option buy karein (jaise example me 23800 put buy ki).
+- Risk aur maximum loss ko kam karne ke liye, niche ki taraf 100 points dur ek aur put option sell karein (Put Spread).
+- Trade ko neutral ya all-green banane ke liye upar ki taraf OTM call option sell karein taaki debit ko cover kiya ja sake.
+- Agar market upar jaye aur unlimited loss ka risk ho, toh agle hafte ki expiry (weekly expiry) ki OTM call option buy karke upar ka risk hedge karein.
+- Jab sold call ka premium ghat kar 10-11 rupaye reh jaye, toh us leg ko square off kar dein aur profit lock karein.
+## Niyam
+- [new/yes] Month ki 1 tareekh ko subah 9:30 par monthly option chain mein OTM put buy karke aur niche ki strike bech kar debit spread banayein, aur upper side par OTM call bech kar credit prapt karein. | entry: Month ki 1 tareekh subah 9:30 | exit: Expiry day par ya jab target/adjustment ki sthiti aaye | stop: Agle hafte ki expiry ki OTM call buy karke upper risk ko hedge karein
+
+===== VIDEO 34 of 36 =====
+video: https://www.youtube.com/watch?v=vaHu_sobm_U
+title: ICT Judas Swing Explained | Nifty & Bank Nifty Entry Setup EP 9
+channel: The Brain Titans
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- ICT Judas Swing setup 5-minute chart par Nifty aur Bank Nifty ke liye trade kiya jata hai, jisme subah 9:15 se 10:30 ke beech price opening price ke opposite direction me fake move banakar liquidity sweep karti hai.
+- Reference Point 1 - Higher Time Frame Bias: Market khulne se pehle daily chart par structure aur un-tapped liquidity pool dekhein; agar bias bullish hai toh bullish Judas swing plan karein, agar bias clear nahi hai toh trade avoid karein.
+- Reference Point 2 - Opening Price: Subah 9:15 ki pehli candle ki open price par 5-minute chart par horizontal line mark karein (gap-up/gap-down ke din bhi pichhla close nahi balki 9:15 ki open price hi use karein).
+- Reference Point 3 - Opening Range: Subah 9:15 se 9:30 tak ke pehle 15 minutes ka high aur low mark karein.
+- Bullish Judas Swing Element 1: Market khulne ke baad price opening range ke high ke upar ek chhota breakout deti hai.
+- Bullish Judas Swing Element 2: Breakout sustain nahi hota aur price wapas niche girkar 9:15 ki opening price line ko tod deti hai.
+- Bullish Judas Swing Element 3: Price sirf opening price ke niche nahi rukti balki opening range ke low ko bhi todkar sell-side liquidity sweep kar leti hai (yeh low aksar din ka low banta hai).
+- Bearish Judas Swing Element 1: Market khulne ke baad price opening range ke low ke niche ek chhota breakdown deti hai.
+- Bearish Judas Swing Element 2: Price wapas upar aakar 9:15 ki opening price ke upar nikal jati hai.
+- Bearish Judas Swing Element 3: Price opening range ke high ke upar jakar buy-side liquidity sweep karti hai (yeh high aksar din ka high banta hai).
+- Entry Confirmation: Sweep hote hi turant trade na lein; sweep ke baad Market Structure Shift (MSS) ka wait karein aur price ke displacement ke sath pichhla swing high/low todne par entry dekhein.
+- Optimal Trade Entry (OTE): Judas swing ke extreme low/high se MSS move tak Fibonacci lagakar 62% se 79% retracement level (aur Fair Value Gap) par entry karein.
+- Bullish Trade Entry Zone: Bullish din par buy hamesha opening price ke niche (discount area mein) karein.
+- Bearish Trade Entry Zone: Bearish din par sell hamesha opening price ke upar (premium area mein) karein.
+- Stop-Loss Placement: Bullish trade me stop-loss Judas swing ke sweep wale low ke theek niche rakhein (taaki agar low tute toh setup invalid ho jaye); options buying me bhi stop-loss index ke level ke adhar par hi lagayein.
+- Target Placement: Pehla target subah ke initial breakout wala high/low (jahan liquidity jama ho) rakhein, aur dusra target daily chart ka previous day high/low rakhein.
+- Invalidation Rule: Agar teeno elements pure hone ke baad bhi price entry ke baad sweep level ko todkar chali jaye toh stop-loss hit hone dein, kyunki iska matlab hai ki daily bias galat tha.
+## Niyam
+- [new/yes] Trade 5-min Nifty or Bank Nifty intraday using ICT Judas Swing setup between 9:15 and 10:30 AM after daily bias confirmation, opening price mapping, and 15-min opening range breakout followed by a liquidity sweep and market structure shift. | entry: Enter at 62% to 79% Fibonacci retracement level after Market Structure Shift (MSS) following the opening range liquidity sweep. | exit: First target at the opposite opening range breakout high/low; second target at the previous day's high/low on the daily chart. | stop: Place stop-loss strictly below the Judas swing sweep low (for long) or above the sweep high (for short).
+
+===== VIDEO 35 of 36 =====
+video: https://www.youtube.com/watch?v=yca9JT2GCUs
+title: India-US Trade Deal: भारत पर कितना असर? Dr. Sharad Kohli ने समझाया पूरा Economic Equation
+channel: Podcast 19
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+हम 500 बिलियन डॉलर तक का टारगेट रखा गया है। मैं कहूंगा कि खट्टा मीठा होगा। कुछ अच्छा होगा, कुछ बुरा होगा। अच्छा हो सकता है शायद गोल्ड सिल्वर के [नाक से की जाने वाली आवाज़] लिए 2027 अच्छा साबित हो जाए। कई छोटे-छोटे बैंक्स ... लोग तो यही जानना चाहते हैं ज्योति कि भाई अब ये बताओ कि सोना चांदी 2027 में कहां जाएगा? मुझे लगता है सबसे ज्यादा वो कटप्पा को किसने मारा वो उसके बाद दूसरा अगर बड़ा सवाल आया है देश में तो भाई सोना कहां जाएगा ये बताओ। बिलकुल ... की। 2026 सभी जानते हैं आप सब लोग बहुत परेशान रहे, लेकिन उम्मीदें अब जुड़ी हैं 2027 से तो क्या ये 2027 भी आपके लिए चुनौतीपूर्ण रहने वाला है या कुछ अच्छा होने की होप इस 2027 में दिखाई दे रही है? जो लेनदेन आपको लगता था कि 2026 ... वो कंट्रोल होती है अमेरिका से। बिल्कुल और अगर हम अमेरिका में परिस्थिति देखें तो अमेरिका में परिस्थिति बहुत अच्छी नहीं है। जब हम जब हम लोग क्या करते हैं हम लोग इसको जो उनकी बैलेंस शीट है, जो उनकी अह ओवरऑल फिस्कल पोजीशन जिसको कहते हैं एफ आई एस सी एल फिस्कल पोजीशन से देखते हैं। उधार अमेरिका के ऊपर चढ़ गया है और मुझे ऐसा लगता है, ज्योति, कि अमेरिका में पिछले दो सालों में बहुत सारी चीजों को— एक इंग्लिश में कहावत होती है, 'अंडर द कार्पेट'— तो थोड़ा ... दो वहां के हाउसेस ऑफ पार्लियामेंट है, हमारे यहां जैसे लोकसभा, राज्यसभा होती है, वहां पर ये दोनों हैं तो जब ये दोनों शपथ ले लेंगे, तो, अह, दो सरकारें अमेरिका में हो जाएंगी। व्हाइट हाउस में रहेगी रिपब्लिकंस की राष्ट्रपति ट्रम्प ... बाद लंबे इंतजार के बाद बहुत बड़ा व्यापार, हम 500 बिलियन डॉलर तक का टारगेट रखा गया है 2030 तक का और 16 बिलियन डॉलर के तो आइटम एग्जेंप्ट कर दिए गए हैं। करीब 1850 छोटे-छोटे आइटम हैं, उसके अलावा बहुत सारे। तो अमेरिका से मुझे ... ही जिक्र किया शरद सर रिपब्लिकन एंड डेमोक्रेट्स में, उसी का ही क्या इंपैक्ट मानते हैं कि डोनाल्ड ट्रंप के लाख बार मना करने के बावजूद अमेरिका ने अपनी ब्याज दरें बढ़ा दी जो कि चार से 4.5% तक बढ़ी। इसका कितना इंपैक्ट अब आप आने ... ड्यूटी होती है उसको कर्टेल करना। पर ये इसमें चार से सवा चार परसेंट हुई है ज्योति, पर इसमें समझने वाली बात ये है कि ये कब तक आखिर अमेरिकन फेड रेट बढ़ाता रहेगा? ये बढ़ाने की एक लिमिट है क्योंकि आप अगर इतना ज्यादा बढ़ा देंगे ... सोने चांदी पर दबाव बनता रहेगा तो। सोने चांदी की हम कीमतों की बात करें, लोग तो यही जानना चाहते हैं ज्योति कि भाई अब ये बताओ कि सोना चांदी 2027 में कहां जाएगा? मुझे लगता है सबसे ज्यादा वो कटप्पा को किसने मारा, वो उसके बाद दूसरा ... वर्ल्ड गोल्ड काउंसिल ने भी, उनका ये कहना है कि अह यहां से तो सुधार दिखेगा। ज्यादातर जो एवरेज एस्टीमेट आया है 2027 का- लोग यही सुनने में ज्यादा इंटरेस्टेड हैं- इन संस्थानों का एवरेज निकाला जब मैंने, तो मुझे करीब 4400 डॉलर ... में पढ़ी, इसको कुछ दिन हो गए रिपोर्ट को आए और इसके पीछे एक एक पूरा का पूरा समीकरण है और वह मैं बता देता हूं क्योंकि लोग वो ज्यादा जानना चाहेंगे जब गोल्ड को आप जीरो हो जाएगा कहते हैं आज तक तो हुआ नहीं। मैंने अपने चैनल पे गोल्ड ... जी जी जी तो उस वक्त अमेरिका ने इस बात का संज्ञान लिया के यह क्या वजह है, इतना गोल्ड बढ़ रहा है और तो उनको पता लगा कि लोग डॉलर बॉन्डस बेच बेच के गोल्ड खरीदे जा रहे हैं। तो उन्होंने एक तरह से एक तरह से बिना कहे यह कहा कि हम ... को पूछो मत हम्म और यहीं अमेरिका से अभी 11 दिसंबर को एक खबर आई जो लोगों के लिए जाननी जरूरी है, इनकी एक स्टेट है टेक्सास। तो टेक्सास के हर स्टेट में एक कॉम्ट्रोलर भी होते हैं, जैसे यहां सीएजी होता है, कॉम्ट्रोलर भी होते हैं ... कि चाइना को गोल्ड में कुछ ऐसा दिख रहा है जो कि फ्यूचरिस्टिक है। मैंने तो एक प्लेटफार्म पे ये भी बोला ज्योति के भारत को भी भारत के पास करीब 880 टन के आसपास गोल्ड है, बहुत कम है हम्म मुझे लगता है पर क्योंकि भारत में फॉरेन एक्सचेंज की थोड़ी सी किफायत किफायत करी जाती है। हमें पहले क्रूड ऑयल के लिए, फर्टिलाइजर्स के लिए, इलेक्ट्रॉनिक कंपोनेंट्स के लिए हमें फॉरेन एक्सचेंज को बचा के रखना पड़ता है, अपने उधार वापसी के लिए रखना पड़ता है प्लस, लोग लोगों को चाहिए ... में गोल्ड, असल में दिक्कत क्या है ज्योति कि, गोल्ड लोग ना बहुत शॉर्ट टर्म के लिए नजरिए से देख रहे हैं। अगर आप गोल्ड को शॉर्ट टर्म के नजरिए से देखेंगे, तो वही होगा जो अभी कईयों के साथ हुआ है। किसी ने डेढ़ लाख पे लिया हुआ है, ... का तो 30 साल में गोल्ड ने ज्योति 9.9% रिटर्न दिया है हर साल। इसमें वो साल भी रहे जब गोल्ड ने बंपर रिटर्न दिया 120% तक, इसमें वो साल भी रहे जिन सालों में गोल्ड नेगेटिव गया जैसे ये वाला साल था, इसमें वो साल भी रहे जिसमें गोल्ड फ्लैट था यानी कि ना बढ़ा ना घटा। तो पर एवरेज हम अगर हम फैला दें, तो नाइन पॉइंट तो मुझे लगता है 9.9% कंसिस्टेंट 30 साल में अगर कोई एसेट रिटर्न दे रहा है, तो उस एसेट को ये जो रिपोर्ट कह रही है जीरो, तो इसके पीछे एक एक पूरा ... करने की आवाज़] जिन लोगों ने एक 80 या एक 50 प परचेसिंग करी, वो आज जब एक 17 या एक 30 का रेट देखते हैं, तो उनमें अजीब सी बेचैनी है। उनको यह लगता है कि अरे, हमारा नुकसान हो गया। उन लोगों के लिए आप क्या क्या कहना चाहेंगे और उन लोगों को क्या आप नसीहत देना चाहेंगे? देखिए दो तरीके के लॉस होते हैं ज्योति एक रियल लॉस होता है एक नॉमिनल लॉस होता है रियल लॉस होता है कि आपने एक 60 का लिया हम्म और आपको एक 30 का बेचना पड़ गया 00 हज का नुकसान हो गया एक होता ... पहले कहा, अगर एक जनरेशन एसेट को, एक लॉन्ग टर्म एसेट को, आप ट्रेडिंग की दृष्टि से देखेंगे तो यह उस बेचारे एसेट की गलती नहीं है, यह आपकी, आपकी स्ट्रेटेजी की गलती है। तो मुझे लगता है उन लोगों को मैं यह सलाह दूंगा, देखिए लॉस ... नीचे जाएगा? आपके सवाल के दो हिस्से हैं। प्रधानमंत्री जी ने पहले तो क्या इन्वेस्टमेंट से लोगों को रोका। प्रधानमंत्री जी की अपील करने का पर्पस था फॉरेन एक्सचेंज को बचाना हम्म और रुपए को कमजोर होने से बचाना क्योंकि यह इंपोर्टेड ... होता है तो अगर आप इसमें 5 साल का नजरिया रख रहे हैं तो मुझे लगता है आपको आप इसको इसका तरीका क्या होता है कि इसमें स्टैगर्ड वे में लेना चाहिए। लोग गलती क्या करते हैं सारा पैसा लिया लो भाया पैसा पड़ा है गोल्ड ले लो इसका ऐसे ... तो इसमें क्या होता है ज्योति के भारत, चाइना से भी बहुत लोग भारत आना चाहते हैं आपको पता है यहां पर कितने लोन एप्स के फ्रॉड हुए, उसके पीछे चाइनीस थे हम्म डेटा पिलफरेजेस होती हैं, उसके पीछे चाइनीस होते हैं, डेटा ब्रीच होता है, ... बेसिस पर देंगे तो जहां वहां फेयर लगता है बहुत बड़ा उस फेयर में यहां पर कैंटन फेयर हां कैंटन फेयर हां कैंटन फेयर, कैंटन फेयर में यहां 20 लोगों ने वीजा अप्लाई किया तो उसमें से चार लोगों को वीजा दे दिया, बाकी के 16 जा ही नहीं पाए तो उन्होंने भी फिर एक टिट फॉर टैट हम्म यानी कि रेसिप्रोकैटरी स्टेप लेते हुए, इसका मतलब यह है कि चाइना पे हम बहुत ज्यादा ट्रस्ट नहीं कर सकते हैं और मैं तो आपके माध्यम से आज इस पॉडकास्ट के माध्यम से वह सब लोग जो कि चाइना ... हैं। मैं तो जो लोग चाइनास सामान गाड़ी खरीदते हैं या जो बिजनेस कर रहे हैं, फैक्ट्रीज चल रही है चाइना के सहारे, मैं उन सबको यह कहना चाहूंगा कि प्लीज आप जब तक कर रहे हैं बहुत अच्छी बात है, पर आप एक प्लान बी जिसको हम कहते हैं, ... है कि चाइना से हमारा व्यापार बढ़ता जा रहा है, यह मेरे लिए व्यक्तिगत तौर पे चिंता की बात है एक अर्थशास्त्री होने के नाते, एक इकोनॉमिस्ट होने के नाते क्योंकि यह व्यापार बढ़ना और ज्यादा लोगों को हमारे यहां चाइना पर निर्भर कर रहा है। इसका तो यही अर्थ हुआ ना कि हम निर्भर हो रहे हैं? बिल्कुल, बिल्कुल। तो यह निर्भरता किसी दिन हमें धोखा दे सकती है, इसलिए हमेशा हर व्यापारी को और हर इम्पोर्टर को चाइना से और हर एक्सपोर्टर को भी मुझे लगता है एक प्लान ... जाती है तो? नहीं, यह [हंसी] यह तिगड़ी कभी एक साथ मिल ही नहीं सकती। इसलिए नहीं मिल सकती कि चाइना और यूएस की का तो ईंट पत्थर का बैर है, कोल्ड वॉर उनका चलता है। आप देखिए अभी भी 40% टैरिफ लगाया है और उनके साथ डील हो भी जाती है तो भारत से ज्यादा 20% टैरिफ है। चाइना इज नॉट वेरी इंप्रेस्ड तो चाइना और अमेरिका तो नेचुरल अह एक मैं कहूं तो कॉम्पिटिटर्स हैं क्योंकि वो दूसरे नंबर की अर्थव्यवस्था है, वो पहले नंबर की बनना चाहती है और अमेरिका उसको पहले नंबर ... कम रिटर्न आए। आपको अगर 8%, 9% रिटर्न से संतुष्टि करनी पड़ रही है, आप करिए। थोड़ा सा देख लीजिए, तीन-तीन महीने का एक एक पीरियड रखिए कि पहले मार्च तक देख लीजिए, फिर उसके बाद मार्च से जून तक देख लीजिए। तो मुझे लगता है क्वार्टर ... लेवल पर भी हालात अच्छे नहीं हैं। बिलकुल मैं आपको शायद बहुत सारे लोग मुझे नहीं पता जानते हैं मैं जिओ पॉलिटिक्स पर बहुत बोलता हूं और मुझे दुनिया में युद्ध की परिस्थितियां मेरा अपना एक चैनल मैंने अभी नया-नया खोला है, दुनिया ... इसलिए 2027 के लिए जो स्ट्रेटजी मैं रेकमेंड कर रहा हूं कि कैपिटल प्रिजर्वेशन प ध्यान दीजिए। थोड़ा सा कम रिटर्न, मत 12%, 15%, 20% रिटर्न एक्सपेक्ट करिए। अगर आपको 8%, 9% भी रिटर्न मिल रहा है, तो कम से कम उससे शांत रहिए और क्वार्टर ऑन क्वार्टर अपने निवेश को रिव्यू करते रहिए। यह एक और स्ट्रेटजी है जो लोग नहीं करते हैं उसको बार-बार बार-बार रिव्यू करते रहिए जिससे कि आपको अगर कोई उसमें गड़बड़ दिख रही है तो आप करेक्टिव स्टेप ले सकते हैं। रियल स्टेट इन्वेस्टमेंट ... वैसा ना रह पाए क्योंकि ईरान उसके बहुत नजदीक है। ईरान में एक जगह है कृष्ना 20 मिनट में आप पहुंच जाते हैं फ्लाइट लेके और अभी भी फ्यूजेरा के पास पिछले हफ्ते की बात है एक टैंकर में फ्यूजेरा एक एमिरेट्स है सात एमिरेट्स में से दुबई, शारजा, आबू धाबी, उम्मल कुएन, रासल खेमा, फ्यूजेरा ये दुबई के सात एमिरेट्स हैं। अह, तो फ्यूजेरा में अभी एक टैंकर में आग लगी। अब दिक्कत ये है कि वहां पर, अह, यूएई में वो लोग इतने टूरिस्ट कॉन्शियस हैं कि वहां उनका कुछ नुकसान ... किसी का निजी निर्णय है क्योंकि बहुत सारे लोगों के रिश्तेदार भी रहते हैं, दोस्त रहते हैं और अभी वहां पर किराए भी कम हुए हैं, प्रॉपर्टी की प्राइसेस भी नीचे आई हैं। कुछ लोग कहते हैं निवेश का मौका है कि भा ये पहले तो बहुत महंगा ... योगी जी ने यह कह दिया, वहां मध्य प्रदेश, महाराष्ट्र में महाराष्ट्र विकास आघाड़ी का ये हो गया; तो वो अपनी ही दुनिया में हम इतने खोए रहते हैं कि हमें मतलब ही नहीं। 830 करोड़ लोग धरती पर हैं, हम तो 140 करोड़ हैं, बाकी के जो लोग हैं वो भी बहुत बड़ी दुनिया है। तो मुझे लगता है और सबसे बड़ी बात ये है, ज्योति, ये नहीं कि खाली आपको जानकारी बढ़ानी है। ये जो अगर यूएस ईरान का युद्ध हुआ, हमसे ढाई हजार किलोमीटर दूर जो चल बिलकुल इसका इम्पैक्ट हम पर पड़ेगा आपकी
+
+===== VIDEO 36 of 36 =====
+video: https://www.youtube.com/watch?v=zpFH6GhsBR8
+title: Master Scalping || Importance of RISK : REWARD || ~Mayank Raj
+channel: The Trade Room
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Bank Nifty options me scalping ke liye 10 se 15 points ka minimum stop loss rakhein aur reward 30 se 50 points yaani 1:3 se 1:4 risk-reward ratio ke sath target plan karein.
+- Morning session me opening candle ke low ya high ke basis par, ya support/resistance level ke breakout/breakdown par price action ke mutabiq at-the-money (ATM) call ya put options me 900 quantity ke sath scalp trade enter karein.
+- Exponential Moving Average (EMA) line ke neeche ya support/resistance zone ke doosri taraf candle close hone par trade se turant exit kar dein.
+- Side-way ya range-bound market me jab price direction me na chale toh chote stop-loss (6 se 15 points) lekar trade cut kar dein aur forced trading se bachein.
+## Niyam
+- [new/yes] Bank Nifty options scalping me entry support/resistance breakout ya candle price action par karein, stop-loss 10-15 points rakhein aur target 30-50 points (minimum 1:3 ya 1:4 risk-reward ratio) ke sath 900 quantity me trade karein. | entry: Support ya resistance level ke breakout/breakdown par ya price action candle ke banne par ATM call/put option me | exit: 30 se 50 points ka target aane par ya price action unfavorable hone par | stop: 10 se 15 points ya entry candle ke low/high ke niche
+- [new/yes] Bank Nifty option scalping me agar candle EMA line ke neeche ya critical support zone ke doosri taraf close ho jaye, toh turant position exit kar dein. | entry: N/A | exit: EMA line ke niche ya key support zone ke break aur close par trade exit | stop: N/A
+
+===== END OF Packet_2026-12-26_01 - ALL 36 VIDEOS ABOVE =====
