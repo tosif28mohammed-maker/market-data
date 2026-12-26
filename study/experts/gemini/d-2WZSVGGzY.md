@@ -1,0 +1,16 @@
+# Gold Fell 15% in 2026. So Why Do Big Banks Still Say $5,000?
+स्रोत: transcript: The Silent Economy · https://www.youtube.com/watch?v=d-2WZSVGGzY · Gemini ने पढ़ा 2026-12-26 15:02 UTC
+
+## Point-by-point
+- Gold 2026 me $5,300 ke all-time high se ~15% gir kar ~$3,650 (aur briefly $3,500 ke neeche) par aa gaya, jabki Silver me ~40% ki bari giravat aayi.
+- Bade global banks abhi bhi long-term bullish hain: UBS ka 2027 end target $5,000 hai (range $3,500 se $6,000) aur Goldman Sachs ka target $4,650 hai (pehle $5,400 aur $4,800 se cut kiya gaya).
+- Central Banks structural buying support de rahe hain: Q3 me central banks ne 321 tons gold kharida (5-year quarterly average 227 tons se kafi zyada) aur pehle 9 mahino me 675 tons (+6% YoY). Isme se ~66% (do-tihai) unreported/invisible buying hai.
+- Sentiment indicator flip: Bank of America Fund Manager Survey me net 33% fund managers Gold ko undervalued maante hain, jabki January me long Gold 51% ke saath sabse crowded trade tha (jo top bana). Ab sabse crowded trade Long US Dollar hai (net 48% dollar ko overvalued maante hain).
+- Gold bull reversal ka sabse bada single signal Fed rate hikes ka khatam hona hai: Futures market me agli rate hike ki odds ka sharp drop hona aur policy pause price-in hona reversal ka trigger hai.
+- Technical Levels: Neeche floor support $3,630 aur November low $3,515 hain. Recovery confirm hone ke liye pehle $3,700 aur phir $3,800 ke upar nikalna zaroori hai.
+
+## Niyam
+- [new/yes] Fed rate hike pause signal par Gold me long position initiative karein: Jab interest rate futures market agli rate hike ki odds me sharp giravat dikhaye aur rate pause price-in karne lage, tab Gold me bullish reversal position banayein. | entry: Rate futures market me rate hike odds drop hone par aur pause confirm hone par entry lein | exit: Bank long-term targets $4,600 se $5,000 par ya jab Fed fir se aggressive hikes shuru kare | stop: Recent floor support $3,515 ke neeche closing par
+- [new/yes] Fund Manager Survey sentiment reversal filter: Jab BofA Fund Manager Survey me net >30% managers Gold ko undervalued batayein aur opposing asset (US Dollar) >45% crowded trade/overvalued zone me pahunch jaye, tab Gold me long accumulation karein. | entry: Gold undervalued sentiment >30% aur US Dollar crowded trade status par pahunchne par | exit: Jab Gold survey me fir se top crowded trade (>50%) ban jaye | stop: Major multi-month low $3,500 ke neeche
+- [new/yes] Central bank quarterly demand floor rule: Agar Gold price me giravat ke bawajood World Gold Council ki quarterly report me central bank net gold buying 5-year average (227 tons) se zyada (>300 tons/quarter) rahe, toh price dip par 2-3 saal ke horizon ke liye Gold accumulate karein. | entry: Quarterly WGC report me central bank buying > 300 tons hone par giravat me stagger karke khareedein | exit: 2-3 saal holding target ($4,650-$5,000) ya jab central bank net buyers se net sellers ban jayein | stop: Structural support level $3,500 tutne par
+- [twist/yes] Gold multi-stage technical recovery validation: Gold me bullish recovery trade tabhi lein jab price pehle $3,700 resistance ke upar close ho aur phir $3,800 level ko claim kare, stop-loss November low $3,515 par rakhein. | entry: Daily close > $3,700 ke baad $3,800 level hold hone par entry | exit: Targets $4,250 aur $4,650 | stop: Daily close below $3,515

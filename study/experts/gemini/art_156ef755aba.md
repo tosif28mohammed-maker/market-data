@@ -1,0 +1,13 @@
+# Dalal Street Week Ahead: Can bulls regain control in final week of 2026?
+स्रोत: transcript: ET Markets (article) · https://economictimes.indiatimes.com/markets/stocks/news/dalal-street-week-ahead-can-bulls-regain-control-in-final-week-of-2026/articleshow/137056695.cms · Gemini ने पढ़ा 2026-12-26 15:02 UTC
+
+## Point-by-point
+- Nifty horizontal trendline resistance (lifetime highs zone at 25,750-26,000) se reject hokar weekly chart par large black (bearish) candle banayi hai, jo corrective decline ke extend hone ka sanket deta hai.
+- Bazaar mein giravat (-1.74%) ke bawajood India VIX 5.45% gir kar 12.66 par aa gaya hai; aisi low VIX divergence situation me volatility spike ka risk rehta hai, isliye leveraged exposure kam rakhna chahiye aur kisi bhi technical bounce/rebound par profit booking karni chahiye.
+- Nifty downside trigger: 25,000 ke psychological/technical level ke neeche sustain hone par incremental weakness aayegi; short-term supports 25,200 aur 24,950 hain, jabki resistance 25,500 aur 25,750-26,000 supply zone hain.
+- Relative Rotation Graph (RRG) sector screening benchmark (Nifty 500) ke against: Leading quadrant me Pharma, PSU Bank, Bank Nifty, Services, Financial Services aur IT sectors hain (outperformers); Improving quadrant me Auto (naya enter hua), FMCG aur Infrastructure hain; Lagging quadrant me Metal, PSE, Energy aur Midcap 100 hain (underperformers, avoid list).
+
+## Niyam
+- [new/partly] Jab Nifty lifetime high resistance zone (25,750-26,000) se reject ho aur index girne ke bawajood India VIX girkar low level (12-13) par aa jaye, toh technical bounce par extended run-up wale stocks me profit protect karein aur leveraged exposure kam karein | entry: Technical rebound / pullback rally par profit booking karein ya leveraged positions cut karein | exit: Resistance zone (25,750 - 26,000) cross hone par fresh uptrend manen | stop: number nahi diya
+- [new/yes] Nifty mein 25,000 ke sustained breakdown ke baad incremental weakness/bearish trades plan karein, support target 24,950 aur uske neeche | entry: 25,000 ke neeche sustained break / daily close | exit: Immediate support levels 24,950 ya uske neeche target par | stop: 25,200 ya immediate swing high
+- [new/yes] RRG (Relative Rotation Graph) ke anusaar CNX 500 ke relative: sirf Leading quadrant (Pharma, PSU Bank, Bank Nifty, IT, Financials) aur Improving quadrant (Auto, FMCG, Infra) ke stocks me selective buying karein; Lagging quadrant (Metal, PSE, Energy, Midcap 100) ko avoid karein | entry: Sector index RRG par Lagging se Improving ya Leading quadrant me rotate hone par un sectors ke relative strength leaders me entry | exit: Sector Weakening ya Lagging quadrant me slip hone par | stop: number nahi diya

@@ -1,0 +1,85 @@
+# CNBC Awaaz Market Central and Futures Express Live Transcript Analysis
+स्रोत: transcript: CNBC Awaaz. · https://www.youtube.com/watch?v=uuEN2tRED2U · Gemini ने पढ़ा 2026-12-26 16:15 UTC
+
+## Point-by-point
+- Anuj Singhal notes that Nifty spent the entire day below the 20 DMA and closed below it despite a late recovery, turning the 20 DMA from support to resistance.
+- Sell on any rallies into the 25,500 - 25,650 resistance zone as long as the market remains below key moving averages.
+- FIIs are net sellers in both cash and futures segments, reinforcing a bearish short-term bias.
+- If the 25,180 support level breaks, Nifty could potentially correct towards 24,850 based on a 33% retracement of the 3,900-point prior rally.
+- Market breadth has dropped sharply to 24% positive stocks, indicating extremely oversold conditions that historically trigger tactical recovery bounces.
+- Bank Nifty immediate support lies at 62,300 - 62,500, with a deeper critical support at 61,800 - 62,000; resistance is positioned at 62,800 - 63,000 and 63,200 - 63,500.
+- BSCW is viewed positively due to expected increases in SME volumes following SEBI framework changes.
+- Muthoot, Manappuram, and Hindustan Zinc are viewed negatively for trading due to ongoing weakness in gold and silver prices.
+- Infosys and TCS are viewed positively as sentiment benefits from a slight pause in the AI-driven tech correction.
+- ONGC and Oil India are seen positively as crude oil prices rebound toward the $93 mark.
+- Indigo, Asian Paints, BPCL, and HPCL face persistent weakness; Indigo is noted as a potential accumulation opportunity for long-term investors if it dips to the 5,000 - 5,100 range.
+- Grasim is at a make-or-break zone after breaking below its 20, 50, 100, and 200 DMAs accompanied by delivery selling and short buildup.
+- GMR Airports shows lower highs and lows, trading below its 10 DMA for 18 days with heavy shorting and open interest expansion.
+- Asian Paints broke below its 100 and 200 DMAs in a single candle following the surge in crude oil, heading toward previous year lows.
+- Coforge is displaying relative strength, trading near all-time highs and remaining above its 10 DMA since late October.
+- Glenmark Pharma is trading near all-time highs as the strongest pharma counter, holding firmly above its 10 DMA.
+- Vedanta announced a buyback of Rs 3,400 crore at Rs 425 per share via the tender route (a 24% premium to previous close).
+- Bosch is undergoing corporate action (bonus issue and 1:20 stock split) resulting in lower quoted prices and potential higher liquidity.
+- Natco Pharma guided for strong financials with FY net profit guidance of Rs 780-800 crore and 15-20% domestic formulation growth.
+- Bharti Airtel showed a breakdown below its 20 and 50 DMAs; fresh short positions can be added on pullbacks toward 1,996 with a closing stop-loss at 2,010 targeting 1,946 - 1,930.
+- Bajaj Finance remains negative as it fails to sustain above its 10 and 20 DMAs; sell recommendation with a stop-loss at 1,075 targeting 1,030.
+- Adani Power: Buy with a target of 193 - 195 and a stop-loss at 187.
+- Metropolis Healthcare: Buy in the cash segment with a target of 698 - 700 and a stop-loss at 645.
+- ITC: Swing buy trade above 300 with targets of 310 - 315 and a stop-loss at 296.
+- Jio Financial: Long position above support at 200 with targets of 207, 209, and 212, maintaining a stop-loss at 200.
+- Phoenix Mills: Buy with targets of 2,300 and 2,350, maintaining a stop-loss at 2,210.
+- Vedanta Futures: Go long on a recovery from support around 222; stop-loss at 223.40 on a closing basis, targeting 227.50 intraday and 233 positionally.
+- Havells: Sell futures on continued lower-top lower-bottom weakness at 1,028.50; stop-loss at 1,051 targeting 990, or buy the 1,020 put option at Rs 12 with a stop-loss at Rs 4 and target of Rs 30.
+- Motilal Oswal: Long-term techno-funda pick targeting 1,400 - 1,450 with a strong base established at 1,270 - 1,280.
+- InterGlobe Aviation: Short position or futures trade targeting 5,200 on pullbacks, or purchase the 5,400 put option trading around 108 with a stop-loss at 76 and target of 255.
+- Jasraj Nico (Jaiswal Nepo): Accumulate in cash segment targeting 150 with a stop-loss at 86, supported by significant debt reduction and promoter pledge removal.
+- Jubilant Pharmova: Buy based on strong radiopharma positioning and steril-injectables CDMO growth, targeting 1,400 with a base at 1,150.
+- Techno Electric: Buy at 969 with targets of 1,000 and 1,020, maintaining a stop-loss at 950.
+- Axis Bank: Short position on pullbacks to 1,415 with a closing stop-loss at 1,435, targeting 1,365.
+- Titan: Buy on dips near support at 4,730 with a target of 4,880 and a stop-loss at 4,730.
+- Dixon Technologies: Buy 12,250 put option trading around 100 with a stop-loss at 80 and target of 400 due to failure to sustain above 200 EMA.
+- Trent: Buy call option at 3,250 strike (trading around 40) with a stop-loss at 15 and target of 60 - 70.
+- Radico Khaitan: Buy 4,350 call option trading around 27 with a stop-loss at 20 and targets of 40 and 48.
+- Divi's Lab Futures: Buy on continuation bullish flag pattern with a stop-loss at 12,862 on a closing basis, targeting 13,060 intraday and 13,180 positionally.
+- Alivus Life Sciences (formerly Glenmark Life Sciences): Buy around 1,491 targeting 1,750 with a stop-loss at 1,380 based on a rounding bottom pattern breakout.
+- Brainbees Solutions (FirstCry): Midcap pick targeting 185 - 200 in the short term and 245 over a longer horizon, with a base at 160.
+- 361 One (361 Vam): Maintain buy on dips as long as support at 1,220 holds, targeting 1,400 following a breakout above 1,300.
+- L&T Infrastructure/Lloyds Metals: Highlighted positive momentum in metal and infrastructure plays alongside special situational updates like Lloyd Metals securing a re-development term sheet for the Peguana copper/gold mine in Papua New Guinea.
+- Rahul Singh (CIO Equity, Tata Mutual Fund) notes that Nifty 50 profit growth has rebounded to around 20% over the last two quarters, shifting focus back to earnings fundamentals after global AI excitement has cooled down.
+- Key preferred sectors for 2027 include Private Banks (clean asset quality and robust credit growth), Power (surging demand across thermal, renewable, and storage), Manufacturing (scaling capabilities), and Pharma/Healthcare (CDMO and hospital growth cycles).
+- EMS Sector Outlook: Backed by semiconductor equipment spending projected to grow at a 24% CAGR through CY28 driven by AI chip demand, top picks with buy calls include Keonics (Kens Tech), Cyient DLM, Syrma SGS, and Dixon Technologies.
+- Sahib Agarwal (Kotak Neo) recommends HAL (support at 5,550, target 6,000) and Infosys (support at 1,072, target 1,160).
+- Dhoni Patel suggests shorting Nifty below 25,250 toward 25,100 (stop-loss 25,420) and shorting Bank Nifty below 61,900 (stop-loss near 63,000).
+- Adani Enterprises: Sell on rallies with a target of 2,175 and a stop-loss at 2,295.
+- D-Mart (Avenue Supermarts): Sell with a target of 3,340 and a stop-loss at 3,495.
+
+## Niyam
+- [twist/yes] Sell Nifty intraday on any failed pullback rally into the 25,500 - 25,650 resistance zone when trading below the 20 DMA. | entry: Rally to 25,500 - 25,650 failing to cross | exit: Target 25,180 or lower support | stop: 25,700
+- [new/yes] Short Bharti Airtel futures on pullbacks if price fails below 20 and 50 DMAs following a breakdown. | entry: Pullback toward 1,996 | exit: 1,946 - 1,930 | stop: 2,010 on closing basis
+- [new/yes] Sell Bajaj Finance futures or cash when it fails to sustain above 10 and 20 DMAs. | entry: Current market price on failure at moving averages | exit: 1,030 | stop: 1,075
+- [new/yes] Buy Adani Power on dips with a defined support stop-loss. | entry: Current market price near 189 | exit: 193 - 195 | stop: 187
+- [new/yes] Buy Metropolis Healthcare in the cash segment after a pullback to support. | entry: Around 655 | exit: 698 - 700 | stop: 645
+- [new/yes] Buy ITC as a swing trade when price defends support above 300. | entry: Above 300 | exit: 310 - 315 | stop: 296
+- [new/yes] Go long on Jio Financial when turning upward from the 200 key support level. | entry: Near 200 support reversal | exit: 207, 209, 212 | stop: 200
+- [new/yes] Buy Phoenix Mills during a relative strength bounce in realty stocks. | entry: Current market price | exit: 2,300 and 2,350 | stop: 2,210
+- [new/yes] Go long on Vedanta futures on a recovery from key support near 222. | entry: 224 - 227 | exit: 227.50 intraday, 233 positional | stop: 223.40 on closing basis
+- [new/yes] Short Havells futures on lower-top lower-bottom pattern continuation. | entry: 1,028.50 | exit: 990 | stop: 1,051
+- [new/yes] Buy Jaiswal Nepo (Jasraj Nico) in cash segment following major debt reduction and promoter pledge removal. | entry: Around 95.50 | exit: 150 | stop: 86
+- [new/yes] Buy Jubilant Pharmova on higher-top higher-bottom structure and base formation at 1,150. | entry: Above base support | exit: 1,400 | stop: 1,150
+- [new/yes] Buy Techno Electric in sideways range with a bullish bias. | entry: 969 | exit: 1,000 and 1,020 | stop: 950
+- [new/yes] Short Axis Bank futures on bearish engulfing formation and failure on pullbacks. | entry: Pullback to 1,415 | exit: 1,365 | stop: 1,435 on closing basis
+- [new/yes] Buy Titan on dips near support at 4,730 with favorable risk-reward. | entry: Near 4,730 support | exit: 4,880 | stop: 4,730
+- [new/yes] Buy Dixon Technologies 12,250 put option when price fails above 200 EMA. | entry: Put option trading around 100 | exit: 400 | stop: 80
+- [new/yes] Buy Trent 3,250 call option in a relative strength scenario. | entry: Call option near 40 | exit: 60 - 70 | stop: 15
+- [new/yes] Buy Radico Khaitan 4,350 call option on reversal stability. | entry: Call option near 27 | exit: 40 and 48 | stop: 20
+- [new/yes] Buy Divi's Lab futures on continuation of bullish flag pattern. | entry: Current market price | exit: 13,060 intraday, 13,180 positional | stop: 12,862 on closing basis
+- [new/yes] Buy Alivus Life Sciences (Glenmark Life Sciences) on rounding bottom pattern breakout. | entry: Around 1,491 | exit: 1,750 | stop: 1,380
+- [new/yes] Accumulate Brainbees Solutions (FirstCry) following base formation around 160. | entry: Around 170 | exit: 185, 200, and 245 | stop: 160
+- [new/yes] Buy 361 One (361 Vam) on pullbacks as long as support at 1,220 holds. | entry: Buy on dips | exit: 1,400 | stop: 1,220
+- [new/yes] Buy REC futures on continuation of strong momentum above support. | entry: Current market price | exit: 295 - 298 | stop: 272
+- [new/yes] Short InterGlobe Aviation futures or buy put option due to direct correlation with rising crude oil prices. | entry: Buy 5,400 put option around 108 | exit: 255 | stop: 76 on closing basis
+- [new/yes] Short Adani Enterprises on support breakdown and failure to hold higher levels. | entry: Current market price | exit: 2,175 | stop: 2,295
+- [new/yes] Short D-Mart (Avenue Supermarts) on weak structural trend and underperformance. | entry: Current market price | exit: 3,340 | stop: 3,495
+- [known/no] Invest in businesses with predictable, multi-year stable demand and select key themes such as power, defense, consumption, and manufacturing. | entry: NA | exit: NA | stop: NA
+- [new/no] Prioritize Private Banks in 2027 due to clean asset quality, robust credit growth, and favorable interest rate cycles. | entry: NA | exit: NA | stop: NA
+- [new/no] Accumulate Power Sector stocks as structural power demand surges across thermal, renewable, and storage infrastructure. | entry: NA | exit: NA | stop: NA

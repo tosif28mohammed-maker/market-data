@@ -1,0 +1,15 @@
+# Session 17: More excursions on the Dark Side of Valuation
+स्रोत: transcript: Aswath Damodaran · https://www.youtube.com/watch?v=uGCNlBvaE-M · Gemini ने पढ़ा 2026-12-26 15:02 UTC
+
+## Point-by-point
+- DCF valuation me agar koi company giravat ya sankat (distress) me hai, toh revenue growth me negative numbers (jaise -3%) aur margin me decline ko explicitly shamil karein, kyonki human optimism ke chalte log aamtor par negative growth ignore karte hain.
+- Distressed ya high-risk companies ke valuation me discount rate ko badhane ke bajaye, unke fail hone (default/bankruptcy) ki probability ka anumaan lagayein aur expected equity value nikalne ke liye failure probability ko factor karein.
+- Company ke fail hone ya default hone ki probability nikalne ke teen tarike hain: 1) Bond Rating history data (jaise BBB me 7%, BB me 15%, CCC me 35% default chance), 2) Bond pricing ka use karke yield-to-implied-probability solve karna, aur 3) Statistical Probit/regression approach.
+- Emerging markets ya high-risk geopolitical regions me discrete truncation risks (jaise nationalization, sudden regulatory changes, ya political regime shift) ko ek hi valuation me adjust karne ke bajaye, 2-3 alag-alag scenarios (jaise favourable vs unfavourable outcome) ke valuations banakar unki probabilities ka weighted average (expected value) nikalein.
+- Banks aur financial institutions ke valuation ke liye traditional FCF ya capex/depreciation data nahi milta, isliye Regulatory Capital requirements (jaise Tier 1 capital ratio) me hone wale reinvestment ko capex ki tarah treat karein (Regulatory Capital Reinvestment = Net Income - Regulatory Capital Growth needed).
+- Kam capital wale ya distressed banks ke valuation me future equity dilution (rights issues/capital raising) ko cash flow model me minus karein taaki expected value sahi mil sake.
+
+## Niyam
+- [new/yes] Agar company distress ya decline me hai, toh valuation model me 5 saal ke liye negative revenue growth (jaise -3%) aur declining margins input karein | entry: Jab company negative revenue growth aur operational restructuring se gujar rahi ho | exit: Jab business stable state par pahunch jaye | stop: number nahi diya
+- [new/yes] Distressed ya high-risk companies ke valuation me failure probability ko factor karne ke liye, company ki bond rating (jaise CCC rated bond ke liye 35% default probability) ya bond pricing se implied default rate calculate karke expected equity value (Success Value * Survival Probability + Zero * Default Probability) nikalein | entry: Distressed ya high debt companies me investment evaluation ke dauran | exit: Jab default probability badh jaye ya valuation target hit ho | stop: number nahi diya
+- [new/yes] Banks ke valuation ke liye traditional FCF ke bajaye Free Cash Flow to Equity (FCFE) calculate karte waqt reinvestment ke roop me Regulatory Capital ki requirement (Net Income minus regulatory capital growth needed) ko ghataayein | entry: Banking stocks fundamental valuation me | exit: Jab regulatory capital ratio target level par aa jaye | stop: number nahi diya

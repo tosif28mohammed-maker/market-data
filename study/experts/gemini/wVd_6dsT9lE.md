@@ -1,0 +1,13 @@
+# Who Bought the Gold Dip? Brett Heath on Central Banks and U.S. Debt
+स्रोत: transcript: The Resource Insider · https://www.youtube.com/watch?v=wVd_6dsT9lE · Gemini ने पढ़ा 2026-12-26 15:02 UTC
+
+## Point-by-point
+- Sovereign central banks US Treasuries ke duration risk aur dollar weaponization/sanctions risk se bachne ke liye dollar reserves bechkar gold khareed rahe hain, jo gold ke liye ek structural price floor ka kaam kar raha hai.
+- US Treasury market mein debt rollover ka risk bohot bada hai: America har saal apne kul debt ka lagbhag one-third (33%) roll over / refinance karta hai, jisse byaaj dar badhne par interest cost exponentially badhti hai (Japan sirf ~10% refinance karta hai).
+- Mining sector ke operating margins ~31% chal rahe hain jo ki broader market / S&P average (~17%) se lagbhag double hain, jabki GDX ka trailing P/E ratio ~20x par 10-saal ke historical low par hai.
+- XAU (Gold & Silver Mining Index) ne gold ke mukable 15-saal lambe consolidation/resistance (jo 2009 se chala aa raha tha) ka breakout kiya hai, jiska matlab hai ki aane wale phase mein gold mining equities physical metal se zyada return (outperformance) dengi.
+
+## Niyam
+- [new/yes] Jab gold mining index (XAU) gold ke mukable multi-year resistance/consolidation (jaise 15-saal ke base) ko breakout kare, tab physical gold ke bajaye mining equities/GDX mein overweight allocation karein | entry: XAU index ya XAU/Gold ratio ke multi-year (15-saal) horizontal resistance/consolidation breakout par gold mining stocks/GDX mein entry | exit: Jab mining equities ka outperformance cycle mature ho jaye ya ratio parabolic move ke baad reverse kare | stop: Multi-year breakout level ke wapas niche breakdown par
+- [new/yes] Gold mining equities (GDX) mein accumulation karein jab mining sector ke operating margins broader market se lagbhag dugne (~31% vs ~17%) hon, trailing P/E 10-saal ke low (~20x) par ho aur institutional positioning (managed money net longs) depressed ho | entry: GDX trailing PE <= 20x, Mining sector average margin >= 30%, aur institutional net longs historically low levels (~40-45%) par hone par buy karein | exit: P/E multiple expansion aur institutional sentiment extreme bullish hone par | stop: Commodity gold price floor tootne par
+- [twist/partly] Sovereign central banks dwara aggressive dip-buying aur dollar diversification ke dauran gold drawdowns ko structural floor maankar physical ya ETF gold accumulate karein | entry: Gold price correction/pullback ke dauran jab quarterly Central Bank Gold Reserves data record purchase dikhaye | exit: Central banks ki gold buying stall hone ya net selling shuru hone par | stop: Central bank buying zone ke 5-8% niche breakdown par
