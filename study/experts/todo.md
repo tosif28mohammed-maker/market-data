@@ -788,3 +788,10 @@ Updated: 2026-12-16 raat (r278+)
 - [x] r318_paper.py chhutti-Shukravaar bug (2 jagah: Cw<=C.max aur adhoora-hafta shart) — 15 share khareede. [ ] 2 Jan 2027 Shanivaar run me 'hafta 2027-01-01' (1 Jan chhutti nahi, par dhyan) aur 26 Mar 2027 Good Friday? hafta jaanchna
 - [x] Doosre robot me W-FRI resample nahi (grep 26 Dec) — sirf r318 me tha
 - [ ] i431 baaki hissa: US10Y>4.9/DXY>106 par agle mahine FPI net + Nifty vs EEM (kam priority, r506 me asar nahi)
+
+## 26 Dec 21:11 source run (r509)
+- [x] r509 falling-knife, overnight drift, Hull55 — teeno बेकार
+- [ ] AI-043445 IBBM monthly put sell (expiry ke agle din 10:00, delta<=25, weekly OTM put hedge 5% premium) — HF option data par robot test (naked put paper band hai, hedge wala roop jaanchna)
+- [ ] data_gaps G-CRED: RBI bank credit growth itihaas (AI-768184 'credit growth 15-18% + largecap −20% par bank')
+- [ ] i439 (post-hoc, kam): 10 lower-low ke baad positive skew — sirf aarthik kaaran mile to replay
+- [ ] Naye sources CXO Advisory / Newfound feed: agle collector_status me items aaye ya nahi

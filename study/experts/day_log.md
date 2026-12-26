@@ -764,3 +764,11 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - r508 (i438) रिकॉर्ड-कमज़ोर रुपया + FPI ख़रीद → n4, बेकार.
 - BUG: r318 paper 18 Dec से ख़रीद नहीं (25 Dec छुट्टी-शुक्रवार हफ़्ता हटता था) → scripts/r318_paper.py ठीक, robot दोबारा: 15 शेयर ख़रीदे (24 Dec close).
 - Loss review 24 Dec: EQ_FOCUS MAHABANK −₹6,901; GAPFADE 2 SL (दिन +₹5,444). Event log +5, i429 N/A (champion में cash नहीं), i431 आंशिक.
+
+## 26 Dec 2026 21:11 source run (r509)
+- Robot: collector 85 source, 55 naye, sirf Quant India (403) fail; AI padhai chalu (rules_ai 26 Dec 307 niyam).
+- 307 AI-niyam dekhe, 15 claim darj (~90 broker/level tips chhode; straddle/IC-200/pullback/ORB pehle se jaanche).
+- r509 T1 CNBC 'falling knife' (10 lagaatar laal/lower-low + 3y high se 50%+ neeche → long mat lo): 20d excess ~0 se +1.6 (median −, t<1.7), holdout bhi ~0 → बेकार (chetavani ya kharid dono saabit nahi).
+- r509 T2 overnight drift Nifty: 9:15 open par dev net 25%/yr, par 9:20 par 10.9% (BH 11.9%), holdout −1.0/−5.7% vs BH −0.5 → बेकार.
+- r509 T3 Hull Suite 55 Nifty timing: dev 5.9% vs BH 8.7% (n35-89 sab kam), holdout −3.7 vs +2.5 → बेकार.
+- Sources +2 (CXO Advisory, Newfound). काम का: kuch nahi; PLAYBOOK/paper nahi badla.
