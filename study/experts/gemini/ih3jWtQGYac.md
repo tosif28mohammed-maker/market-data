@@ -1,0 +1,18 @@
+# Mark Minervini Winning Trades Breakdown
+स्रोत: transcript: Tradex Gurukul · https://www.youtube.com/watch?v=ih3jWtQGYac · Gemini ने पढ़ा 2026-12-26 03:59 UTC
+
+## Point-by-point
+- Mark Minervini's 2021 US Investing Championship winning performance showed that monthly returns are inconsistent (e.g., three months around 30%, others ranging from 0% to 20%), proving that expecting a fixed 10-15% return every single month is impractical.
+- Compounding trading profits aggressively (re-investing profits into the active trading capital pool) is the primary engine for scaling a small account into massive cumulative returns like 338%.
+- All winning trades shared a common macro trend condition: the stock's 50-day moving average must be above the 200-day moving average, and the stock must be in a confirmed structural upward trend.
+- Avoid taking long breakouts if the overall stock trend on higher timeframes (weekly/daily) is down or if the 50 EMA is below the 200 EMA.
+- Volatility Contraction Pattern (VCP): Observe successive price swings (e.g., Swing 1: 46%, Swing 2: 27%, Swing 3: 10.5%) where contraction tightens into single digits (below 10%, ideally under 7%) before breakout.
+- Base breakout entries are triggered after a significant prior base or congestion area (ranging from several weeks to months) breaks out accompanied by above-average high volume on green candles.
+- Pullback and Tightness / Congestion: After an initial breakout and rapid upward push, wait for the stock to pull back towards a moving average (such as the 20 EMA or 50 EMA), form a tight consolidation/congestion zone, and enter on the subsequent breakout.
+- Tight Flag setups occur after a massive prior rally, where a brief 3 to 4-day tight congestion/flag forms before a quick 20-25% sharp upward jump over several days.
+
+## Niyam
+- [known/yes] Take long positions only when the stock's 50 EMA is above the 200 EMA and the stock is in a confirmed multi-week/daily structural uptrend. | entry: Enter long when price breaks out of a validated consolidation base. | exit: Exit using progressive profit taking or trend reversal signals. | stop: Place stop-loss below the recent swing low or congestion base boundary.
+- [twist/yes] Volatility Contraction Pattern (VCP) entry: Identify at least 3 successive price swings that contract significantly (e.g., Swing 1 > 20%, Swing 2 ~ 10-15%, final swing under 10% or single digit), and enter long on the breakout above the contraction range. | entry: Enter long on the breakout candle closing above the final contracted VCP resistance zone. | exit: Exit when momentum stalls or moving average breakdown occurs. | stop: Place stop-loss below the lowest low of the final tight contraction base.
+- [new/yes] Pullback and Tightness entry after initial breakout: Wait for a stock that broke out to pull back towards the 20 EMA or 50 EMA, form a tight 3-to-6 candle congestion zone with low volume, and enter on the breakout of this tightness. | entry: Enter long when price breaks above the high of the tight consolidation formed near the 20/50 EMA after a pullback. | exit: Exit when price breaks below key moving averages or target is reached. | stop: Place stop-loss below the pullback swing low.
+- [new/yes] Tight Flag intraday/swing continuation setup: Following a strong multi-week impulsive rally of over 100%, enter long when the stock forms a tight 3 to 4 candle flag/congestion pattern and breaks out. | entry: Enter long on the breakout of a 3-4 candle tight flag following a strong prior rally. | exit: Exit on quick momentum expansion (e.g., 20-25% gain in 3-5 days). | stop: Place stop-loss just below the tight flag low.
