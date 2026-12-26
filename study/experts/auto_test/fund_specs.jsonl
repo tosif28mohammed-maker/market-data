@@ -1410,3 +1410,19 @@
 {"rule_id": "AI-13B0C6", "spec": {"entry": "(rev_g > 20) & (np_g > 20) & (roce > 15) & (de < 1.0)", "side": "long", "hold_months": 12}, "partial": "Company age and capital intensity (PP&E scale) are not directly available; proxied by high revenue/profit growth and reasonable debt.", "model": "gemini-3.5-flash-lite"}
 {"rule_id": "AI-8D3053", "spec": {"entry": "(roce > 20) & (de < 0.5) & (opm > 15)", "side": "long", "hold_months": 12}, "partial": "Asset-light business model (platform vs physical operator) is not directly classified; proxied by high ROCE, low debt, and high operating margins.", "model": "gemini-3.5-flash-lite"}
 {"rule_id": "AI-0F101E", "spec": null, "partial": "Specific sector classification for power transmission, T&D, and transformer manufacturing is not available in the fundamental variables list.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "AI-D469C9", "spec": null, "partial": "requires FY27 capex and GAIL Gas value unlocking data not in variable list", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-FAD8F3", "spec": null, "partial": "needs asset quality and credit growth metrics not provided", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-EFADB4", "spec": null, "partial": "order book, forward FY27 revenue growth and EBITDA margin not available in variables", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-6FC146", "spec": null, "partial": "store payback period, setup cost, promoter pledge and FII holding data missing", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-6891DB", "spec": null, "partial": "cannot test other‑income adjustments; only low P/E could be checked but threshold not defined", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-B1F9F3", "spec": null, "partial": "requires client revenue share >50% and quarterly sales jump >80% data not present", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-A42893", "spec": null, "partial": "needs CDMO revenue contribution percentage, which is not in the list", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-EE8A82", "spec": null, "partial": "requires information on large capital expenditures for specialized raw‑material synthesis", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-0F47AB", "spec": null, "partial": "sector and tariff‑protection details are not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-805777", "spec": null, "partial": "needs sector classification and zero‑duty trade‑agreement data", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-FBFD5E", "spec": null, "partial": "sector/industry classification not in data; cannot test core sector focus", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-302CCF", "spec": null, "partial": "promoter holding and pledge data missing", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-C389E7", "spec": {"entry": "(de < 0.5)", "side": "long", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-A9EC1F", "spec": {"entry": "(rev_g >= 10) & (rev_g <= 15) & (np_g >= 10) & (np_g <= 15)", "side": "long", "hold_months": 12}, "partial": "quarterly growth data not available; using annual growth as proxy", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-613F26", "spec": null, "partial": "P/S or EV/S multiples not available; cannot link margins as described", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-6EC147", "spec": null, "partial": "brand name and generic competitor margin data missing", "model": "openai/gpt-oss-120b"}
