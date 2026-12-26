@@ -1,6 +1,6 @@
-# Group + per-share re-test — robot (2026-12-25) — SAAF data (survfree, delisted sahit, size-kharch, group-EW benchmark, holdout shart)
+# Group + per-share re-test — robot (2026-12-26) — SAAF data (survfree, delisted sahit, size-kharch, group-EW benchmark, holdout shart)
 
-Niyam jaanche: 866 | SUCCESS (koi group ya kai shares par, placebo se zyada): 93 | FAIL: 762
+Niyam jaanche: 886 | SUCCESS (koi group ya kai shares par, placebo se zyada): 96 | FAIL: 779
 
 ## SUCCESS list (aage Claude judge kare; holdout column dekho)
 
@@ -97,6 +97,9 @@ Niyam jaanche: 866 | SUCCESS (koi group ya kai shares par, placebo se zyada): 93
 - FC-434667 rsi2 below 10 above 200 sma buy: groups [nan] | shares 30 (tukke se ~2.0)
 - AI-177AF8 rsi oversold buy next open gap down: groups [nan] | shares 19 (tukke se ~1.0)
 - AI-BD68D0 friday low mean reversion buy: groups [nan] | shares 10 (tukke se ~3.0)
+- AI-365AEF close above 200 sma rsi 5 below 30 buy: groups [nan] | shares 35 (tukke se ~2.0)
+- AI-48F3AF close above 200 sma rsi 5 declining below 30 buy: groups [nan] | shares 35 (tukke se ~1.0)
+- AI-621E75 close above 200 sma triple rsi 5 below 30 buy: groups [nan] | shares 31 (tukke se ~2.3)
 
 ## FAIL list (kahin nahi chala — kisi group me bhi nahi, shares placebo jitne)
 
@@ -862,3 +865,20 @@ Niyam jaanche: 866 | SUCCESS (koi group ya kai shares par, placebo se zyada): 93
 - AI-6E5F09 december seasonal midcap smallcap outperformance buy
 - AI-C38018 buy positive december seasonal returns
 - AI-0360BC short negative december seasonal returns
+- AI-6162AD SJVN close above 200 DMA
+- AI-61360D Capri Global Capital close above 200 DMA
+- AI-17D093 TD Power Systems close above 200 DMA
+- AI-819B01 eClerx Services close above 200 DMA
+- AI-66FD93 YES Bank volume breakout 2.66x weekly avg
+- AI-C0E684 price above 200 EMA and RSI-2 below 10 long
+- AI-37B326 price below 200 EMA and RSI-2 above 90 short
+- AI-BCD252 200 sma buy on 7-day low exit on 7-day high
+- AI-F4383A gold all-time high drop 25-30% long
+- AI-BB405A silver all-time high drop 50-65% long
+- AI-95BEE2 RSI3 below 20 buy, exit on close above prev high
+- AI-63FC09 accumulate silver on dips near $40 support and no new lows
+- AI-81A9F7 open long silver breakout after weekly close above $47 resistance
+- AI-4B677D breakout after 3-6 month range
+- AI-B3C0F6 volume > 3x avgvol(20) breakout
+- AI-308AE8 silver breakout 52.5 3 days volume > avgvol
+- AI-05CF64 martingale overbought oversold reversal
