@@ -1,6 +1,6 @@
-# Group + per-share re-test — robot (2026-12-25)
+# Group + per-share re-test — robot (2026-12-26)
 
-Niyam jaanche: 866 | SUCCESS (koi group ya kai shares par, placebo se zyada): 278 | FAIL: 577
+Niyam jaanche: 886 | SUCCESS (koi group ya kai shares par, placebo se zyada): 285 | FAIL: 590
 
 ## SUCCESS list (aage Claude judge kare; holdout column dekho)
 
@@ -282,6 +282,13 @@ Niyam jaanche: 866 | SUCCESS (koi group ya kai shares par, placebo se zyada): 27
 - AI-BD68D0 friday low mean reversion buy: groups [nan] | shares 17 (tukke se ~5.0)
 - AI-A4AB52 rsi 2 above 90 below 200 ema sell: groups [TOP50(V+0.89/H-0.119);IND:Consumer Services(V+0.61/H1.716);IND:Healthcare(V+0.36/H-0.342)] | shares 26 (tukke se ~22.0)
 - AI-0360BC short negative december seasonal returns: groups [TOP50(V+3.37/H0.661);LARGE(V+3.03/H0.64);IND:Oil Gas & Consumable Fue(V+2.60/H0.292);IND:Fast Moving Consumer Goo(V+2.78/H-0.458);IND:Consumer Durables(V+0.98/H-0.31);IND:Healthcare(V+3.28/H-0.243)] | shares 64 (tukke se ~18.3)
+- AI-C0E684 price above 200 EMA and RSI-2 below 10 long: groups [IND:Oil Gas & Consumable Fue(V+0.72/H-1.2);IND:Automobile and Auto Comp(V+0.83/H0.677);IND:Consumer Durables(V+1.12/H0.273);IND:Healthcare(V+0.51/H1.034);IND:Capital Goods(V+0.67/H-0.351)] | shares 22 (tukke se ~3.3)
+- AI-37B326 price below 200 EMA and RSI-2 above 90 short: groups [TOP50(V+1.39/H-0.657);LARGE(V+1.86/H0.252);IND:Consumer Services(V+0.48/H1.936);IND:Healthcare(V+0.39/H-0.366);IND:Metals & Mining(V+1.00/H-0.634)] | shares 27 (tukke se ~12.0)
+- AI-95BEE2 RSI3 below 20 buy, exit on close above prev high: groups [nan] | shares 37 (tukke se ~0.7)
+- AI-365AEF close above 200 sma rsi 5 below 30 buy: groups [IND:Oil Gas & Consumable Fue(V+0.62/H-0.777);IND:Information Technology(V+0.48/H0.314);IND:Consumer Durables(V+1.12/H0.107)] | shares 27 (tukke se ~4.7)
+- AI-48F3AF close above 200 sma rsi 5 declining below 30 buy: groups [IND:Oil Gas & Consumable Fue(V+0.54/H-1.279);IND:Construction(V+0.65/H-0.06);IND:Consumer Durables(V+0.86/H0.329)] | shares 31 (tukke se ~5.0)
+- AI-621E75 close above 200 sma triple rsi 5 below 30 buy: groups [IND:Oil Gas & Consumable Fue(V+0.26/H-0.842);IND:Construction(V+1.16/H0.29);IND:Consumer Durables(V+0.76/H1.146);IND:Metals & Mining(V+0.09/H-0.152)] | shares 32 (tukke se ~3.3)
+- AI-05CF64 martingale overbought oversold reversal: groups [nan] | shares 16 (tukke se ~2.0)
 
 ## FAIL list (kahin nahi chala — kisi group me bhi nahi, shares placebo jitne)
 
@@ -862,3 +869,16 @@ Niyam jaanche: 866 | SUCCESS (koi group ya kai shares par, placebo se zyada): 27
 - AI-782A72 above 200 sma and 7 day low buy
 - AI-6E5F09 december seasonal midcap smallcap outperformance buy
 - AI-C38018 buy positive december seasonal returns
+- AI-6162AD SJVN close above 200 DMA
+- AI-61360D Capri Global Capital close above 200 DMA
+- AI-17D093 TD Power Systems close above 200 DMA
+- AI-819B01 eClerx Services close above 200 DMA
+- AI-66FD93 YES Bank volume breakout 2.66x weekly avg
+- AI-BCD252 200 sma buy on 7-day low exit on 7-day high
+- AI-F4383A gold all-time high drop 25-30% long
+- AI-BB405A silver all-time high drop 50-65% long
+- AI-63FC09 accumulate silver on dips near $40 support and no new lows
+- AI-81A9F7 open long silver breakout after weekly close above $47 resistance
+- AI-4B677D breakout after 3-6 month range
+- AI-B3C0F6 volume > 3x avgvol(20) breakout
+- AI-308AE8 silver breakout 52.5 3 days volume > avgvol
