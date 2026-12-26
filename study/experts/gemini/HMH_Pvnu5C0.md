@@ -1,0 +1,66 @@
+# Stock Market Updates and Trading Strategies (7th Sept 2026)
+स्रोत: transcript: CNBC Awaaz. · https://www.youtube.com/watch?v=HMH_Pvnu5C0 · Gemini ने पढ़ा 2026-12-26 18:16 UTC
+
+## Point-by-point
+- Nifty Bank trading range is 57,000 to 57,800. Buying zone: 56,900 to 57,100 with a stop loss of 56,800. Selling zone: 57,600 to 57,800 with a stop loss of 57,900.
+- Nifty 50 support zone is 23,750 to 23,800. Buying zone: 23,800 to 23,850 with a stop loss of 23,750. Selling zone: 23,950 to 24,050 with a stop loss of 24,100.
+- Big stocks focusing on global cues: NALCO and Hindalco (due to aluminum price rally on geopolitical tensions), NMDC (iron ore prices at 6-month highs, 6% up in a month), Oil India and ONGC (crude oil near 97 due to West Asia crisis), and Hindustan Aeronautics (HAL) (focus due to Defense Acquisition Council meeting for jet upgrades).
+- SBI Life swing trade setup: Buy on dip or flat opening around 1,772, stop loss at 1,760 (or 1,755), target 1,792 to 1,800 zones. Avoid if there is a gap up.
+- Vodafone Idea (Idea) swing/cash setup: Positive structure with higher-tops and higher-bottoms, trading near 20-day moving average. Buy at current levels around 14.75, stop loss 14.50. Call option ₹15 strike (closed at 0.68) with stop loss 0.54 and target ₹1.
+- Bank of Maharashtra swing/positional setup: Support at 85, buy after 88, stop loss at 85, target range 92 to 95.
+- HPCL futures/cash short setup: Weak momentum due to crude oil rise. Stop loss 363, targets 350 and 340.
+- Bharti Airtel futures short setup: Continuous pressure, breakdown below 50-week EMA and weekly RSI negative crossover. Bearish flag formation on 60-minute charts. Stop loss 1,868 on closing basis, target 1,826.
+- Confidence Petroleum fundamental swing portfolio stock: Integrated model from LPG/CNG cylinder manufacturing to retail (Go Gas), consistent top-line, EBITDA margin, and bottom-line growth.
+- Avalon Technologies brokerage report: Nomura maintains 'Buy' rating, target raised to ₹2,767 (26% upside). Joint venture with Zollner to expand advanced electronics manufacturing in Europe.
+- Infosys technical setup: Trading near 20-day moving average consolidation. Key support at 1,095; break below 1,050 or 100-day EMA signals further selling down to 1,000.
+- JSW Steel technical setup: Strong chart, target 1,350 to 1,360, stop loss 1,320.
+- MCX swing/options setup: Positive price setup after 4-day correction. Buy spot/futures with support at 3,250, targets 3,420 to 3,450. Call option ₹3,350 strike bought around 110, stop loss 90, target 140.
+- Page Industries swing setup: Trading around 36,425, stop loss 36,240, target 37,000.
+- Solar Industries swing setup: Rally resumption, buy at current levels, stop loss 21,450 (revised to 21,675), target 22,250. Call option ₹21,750 strike bought around 740, stop loss 24, target 975.
+- Paytm futures setup: Continued longs, defending 5 and 20 EMAs. Stop loss 1,656 on closing basis, target 1,705.
+- Mphasis short setup: Weakness in mid-cap IT, trading below 200-day EMA. Stop loss 2,420, targets 2,330 and 2,300.
+- GlaxoSmithKline / Glenmark Pharma swing setup: Accumulation zone around 2,430-2,440, stop loss 2,420, target 2,480 to 2,500.
+- ICICI Prudential Life Insurance short setup: Triangle pattern breakdown on intraday charts, closed below 490 support. Stop loss 496, target 465.
+- Narayana Hrudayalaya (NH) cash buy setup: Bounce from 20-day EMA support. Stop loss 1,870, target 1,950.
+- Sema SGS (Sema) cash/futures breakout setup: Bullish flag breakout, strong secular bull run. Stop loss 1,485 (revised to 1,500), target 1,580.
+- Jamna Auto cash setup: Breakout after base formation. Stop loss 122, target 130.
+- Divi's Lab futures setup: Strong momentum, flag pattern breakout. Stop loss 9,150, target 9,400.
+- Larsen & Toubro Infotech (LTM) put option setup: Breakdown of 4,500-4,550 consolidation. Buy ₹4,400 put option around 138, stop loss 110, target 180 to 210.
+- Indus Towers call option setup: Intraday breakout, regaining 10 and 20 EMAs. Buy ₹380 call option around 10.80, stop loss 8, target 17.
+- ICICI Bank swing setup: Base formation. Buy around 1,433, stop loss 1,424, target 1,450.
+- Hero MotoCorp reversal setup: Rebound from 50-week EMA support after 5-week lower-top lower-bottom sequence. Accumulate above 5,200 support for a target of 5,550.
+- Indus Towers cheap option setup: Buy ₹390 call option around 6.50, stop loss 5.50, target 8 to 9.
+- Maruti Suzuki contras long / short squeeze setup: Positive divergence on 15-min charts after subdued price action. Stop loss 12,660 on closing basis, target 13,060.
+- Raymond momentum setup: 3-year consolidation breakout above 785-800 levels. Stop loss 770, target 820.
+- Greenply Industries midcap fundamental pick: Building materials sector strength, 22% market share in plywood, expanding MDF segment. Target ₹375 by FY27/28.
+
+## Niyam
+- [twist/yes] Buy Nifty Bank in 56,900-57,100 zone, stop loss 56,800 | entry: 56,900 - 57,100 | exit: Resistance zones | stop: 56,800
+- [twist/yes] Sell Nifty Bank in 57,600-57,800 zone, stop loss 57,900 | entry: 57,600 - 57,800 | exit: Support zones | stop: 57,900
+- [twist/yes] Buy Nifty 50 in 23,800-23,850 zone, stop loss 23,750 | entry: 23,800 - 23,850 | exit: 23,900 - 23,950 | stop: 23,750
+- [twist/yes] Sell Nifty 50 in 23,950-24,050 zone, stop loss 24,100 | entry: 23,950 - 24,050 | exit: Lower support | stop: 24,100
+- [new/yes] Buy SBI Life on dip or flat opening around 1,772 with stop loss at 1,760 and target 1,800 | entry: 1,772 (flat/dip) | exit: 1,792 - 1,800 | stop: 1,760
+- [new/yes] Buy Vodafone Idea (Idea) above 14.75 with stop loss 14.50 and target 15.00+ or call option | entry: 14.75 | exit: 15.50+ | stop: 14.50
+- [new/yes] Buy Bank of Maharashtra above 88 with stop loss 85 and target 92-95 | entry: 88 | exit: 92 - 95 | stop: 85
+- [twist/yes] Sell HPCL futures/cash on weakness with stop loss 363 and targets 350 and 340 | entry: Current market price | exit: 350 - 340 | stop: 363
+- [twist/yes] Short Bharti Airtel futures on closing basis with stop loss 1,868 and target 1,826 | entry: Current market price | exit: 1,826 | stop: 1,868
+- [new/yes] Short ICICI Prudential Life Insurance on breakdown below 490 with stop loss 496 and target 465 | entry: Below 490 | exit: 465 | stop: 496
+- [twist/yes] Buy Narayana Hrudayalaya (NH) on bounce from 20-day EMA with stop loss 1,870 and target 1,950 | entry: Current levels | exit: 1,950 | stop: 1,870
+- [new/yes] Buy Sima SGS on breakout with stop loss 1,485 and target 1,580 | entry: Current levels | exit: 1,580 | stop: 1,485
+- [new/yes] Buy Jamna Auto after base formation with stop loss 122 and target 130 | entry: 123.80 | exit: 130 | stop: 122
+- [twist/yes] Buy Divi's Lab futures on flag pattern breakout with stop loss 9,150 and target 9,400 | entry: Current levels | exit: 9,400 | stop: 9,150
+- [new/yes] Buy MCX futures/spot with support at 3,250 and targets 3,420 to 3,450 | entry: Current levels | exit: 3,420 - 3,450 | stop: 3,250
+- [new/yes] Buy Page Industries around 36,425 with stop loss 36,240 and target 37,000 | entry: 36,425 | exit: 37,000 | stop: 36,240
+- [new/yes] Buy Solar Industries with stop loss 21,450 (revised to 21,675) and target 22,250 | entry: Current levels | exit: 22,250 | stop: 21,675
+- [twist/yes] Buy Paytm futures defending 5 and 20 EMAs with stop loss 1,656 and target 1,705 | entry: Current levels | exit: 1,705 | stop: 1,656
+- [new/yes] Sell Mphasis below 200-day EMA with stop loss 2,420 and targets 2,330 and 2,300 | entry: Current levels | exit: 2,330 - 2,300 | stop: 2,420
+- [twist/yes] Buy Glenmark Pharma with accumulation around 2,430-2,440, stop loss 2,420, and target 2,480-2,500 | entry: 2,430 - 2,440 | exit: 2,480 - 2,500 | stop: 2,420
+- [new/yes] Buy LTI Mindtree 4,400 put option around 138 with stop loss 110 and target 180-210 | entry: 138 | exit: 180 - 210 | stop: 110
+- [new/yes] Buy Indus Towers 380 call option around 10.80 with stop loss 8 and target 17 | entry: 10.80 | exit: 17 | stop: 8
+- [new/yes] Buy ICICI Bank around 1,433 with stop loss 1,424 and target 1,450 | entry: 1,433 | exit: 1,450 | stop: 1,424
+- [new/yes] Buy Hero MotoCorp above 5,200 support for target of 5,550 after reversal from 50-week EMA | entry: Post consolidation above 5,200 | exit: 5,550 | stop: Below support
+- [new/yes] Buy Indus Towers 390 call option at 6.50 with stop loss 5.50 and target 8-9 | entry: 6.50 | exit: 8 - 9 | stop: 5.50
+- [new/yes] Buy Maruti Suzuki futures with stop loss 12,660 and target 13,060 for short squeeze | entry: Current levels | exit: 13,060 | stop: 12,660
+- [new/yes] Buy Raymond with stop loss 770 and target 820 | entry: Current levels | exit: 820 | stop: 770
+- [new/partly] Invest in Greenply Industries with target of 375 based on building material demand and MDF growth | entry: Current levels | exit: 375 | stop: Not specified
+- [known/no] Target companies that are leaders in CDMO/peptides, low debt, high ROCE (>15%), and strong secular growth like Divi's Lab | entry: On technical/fundamental dips | exit: Long term hold | stop: Not specified

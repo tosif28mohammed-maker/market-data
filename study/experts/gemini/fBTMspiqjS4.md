@@ -1,0 +1,15 @@
+# 5 EMA Modified Trading Strategy with Position Sizing and Gap Rules
+स्रोत: transcript: POWER OF STOCKS · https://www.youtube.com/watch?v=fBTMspiqjS4 · Gemini ने पढ़ा 2026-12-26 19:30 UTC
+
+## Point-by-point
+- Speaker (Subhashis - Power of Stocks) discusses a modified approach to the popular 5 EMA trading strategy, focusing on aggressive position sizing under specific market conditions (gaps and range shifts) rather than changing the core setup.
+- Core setup for selling: Use a 5-minute chart with the 5 EMA indicator. A short entry is triggered when a candle closes entirely above the 5 EMA (body and wicks do not touch the 5 EMA line), followed by a breakdown of that candle's low in subsequent candles.
+- Core setup for buying: Use a 15-minute chart with the 5 EMA indicator (referred to as 15 EMA/15-minute setup in context). A long entry is triggered when a candle closes entirely below the 5 EMA, followed by a breakout of that candle's high in subsequent candles.
+- Risk management philosophy: Acknowledge that stop-losses (SL) will hit frequently in a 5 EMA strategy, but winning trades yield large risk-reward ratios (e.g., 1:3 or 1:4), which cover losses and generate overall profitability.
+- Position Sizing Rule 1 (Gaps): Market gaps act as support or resistance zones. When price approaches a significant gap zone and sets up a 5 EMA or 15 EMA trade, increase position size to full potential (e.g., 5 to 10 lots instead of 2 lots) to capitalize on high-probability reversal/continuation.
+- Position Sizing Rule 2 (Range Shift / Price Action): Identify trend shifts (e.g., transition from higher highs/uptrend to lower lows/downtrend or vice versa near key support/resistance zones). Align 5 EMA short trades with a newly formed downtrend/range break, or 15 EMA long trades with a breakout from a previous resistance range, using normal or reduced size when confidence is low and aggressive size when multiple rules align.
+
+## Niyam
+- [known/yes] 5-minute 5 EMA short setup: Enter short when a 5-minute candle closes entirely above the 5 EMA indicator, on the breakdown of that candle's low in subsequent candles. | entry: Breakdown of the signal candle's low after it closes entirely above 5 EMA | exit: Trailing target or momentum exhaustion | stop: High of the signal candle or recent swing high
+- [known/yes] 15-minute 5 EMA long setup: Enter long when a 15-minute candle closes entirely below the 5 EMA indicator, on the breakout of that candle's high in subsequent candles. | entry: Breakout of the signal candle's high after it closes entirely below 5 EMA | exit: Trailing target or momentum exhaustion | stop: Low of the signal candle or recent swing low
+- [new/partly] Gap-based position sizing rule: Increase trade quantity to maximum potential when a 5 EMA or 15 EMA setup occurs at a significant daily chart gap level acting as support or resistance. | entry: Standard 5 EMA / 15 EMA entry trigger at a gap zone | exit: Target based on risk-reward | stop: Standard 5 EMA rule stop-loss

@@ -1,0 +1,17 @@
+# Crazy Silver Price Warning! Most People Have No Idea What's Coming for Silver, MASSIVE Move Ahead!!
+स्रोत: transcript: Hot Commodities  · https://www.youtube.com/watch?v=g7F8IdtFEKI · Gemini ने पढ़ा 2026-12-26 18:16 UTC
+
+## Point-by-point
+- Gold aur Silver me 13 hafte se 3-week moving average ke paas resistance mil raha tha; pichle haafte momentum ne is 13-week structure ko break kar ke upside recovery signal trigger kiya hai.
+- Dynamic phase confirmation trigger levels: Gold me low $4,000s aur Silver me low $50s ke upar breakout hone par major bull run re-ignite hoga.
+- XAU Mining Index divided by Gold price ratio filhaal 9% ke neeche hai, jabki iska multi-decade historical average 25% rehta hai. Is 1/3rd relative undervaluation ki wajah se economic crisis me gold/silver miners me bullion se zyada upside potential hai.
+- Copper ke liye $5.00/lb ek critical monthly closing support/filter level hai. Monthly close $5.00 ke neeche aane par annual momentum trend break hoga aur global economic slowdown signal hoga.
+- Fed funds rate hike se Gold me mandi nahi aati; historical precedent hai ki 1970s me interest rates 4% se 19% tak badhne ke bawajood Gold ne massive bull rally di thi.
+- Silver pichle 6 saal se continuous physical supply deficit me hai. Copper aur Gold 1980 ke mukable 5-times higher trade kar rahe hain jabki Silver apne 1980 peak ($50) ke neeche hai, jo ek bada market pricing mistake hai aur iska aggressive upside re-adjustment expected hai.
+
+## Niyam
+- [new/yes] Gold aur Silver me jab 13 hafte tak 3-week average momentum line par milli resistance decisively breakout ho, toh Friday close par positional long entry lein; trend confirmation low $4,000s (Gold) aur low $50s (Silver) cross hone par trigger hota hai. | entry: 13-week 3-week average momentum resistance breakout hone par Friday close par | exit: Confirmation target Gold low $4,000s aur Silver low $50s ke upar | stop: number nahi diya
+- [twist/yes] XAU Mining Index ko Gold spot price se divide karke valuation ratio nikalein; jab XAU/Gold ratio historical 25% baseline se gir kar 9% ke neeche aa jaye, toh Gold/Silver mining stocks me aggressive accumulation karein. | entry: XAU/Gold ratio < 9% hone par mining equities me entry | exit: Ratio 20%-25% historical mean par re-rate hone par | stop: number nahi diya
+- [new/yes] Copper me macro demand aur trend integrity check karne ke liye $5.00/lb support level dekhein; agar Copper monthly close $5.00 ke neeche de toh long-term commodity momentum breakdown confirm hota hai aur short/exit positioning karein. | entry: Monthly close below $5.00/lb par short/hedge filter | exit: number nahi diya | stop: number nahi diya
+- [new/yes] Central bank interest rate hikes (Fed funds rate increases) ke dauran Gold me long trades exit na karein; rate hike cycle ko Gold trend ke khilaf bearish filter ke roop me use na karein. | entry: Rate hikes ke dauran structural momentum basis par long trade retain karein | exit: number nahi diya | stop: number nahi diya
+- [twist/partly] Silver me jab 6 saal ka continuous physical supply deficit chal raha ho aur price 1980 peak ($50) ke neeche ho (jabki base metals aur Gold 1980 levels se 5x ho chuke hon), toh physical silver accumulate karein structural mean-reversion move ke liye. | entry: Silver price < $50 jab 6-year supply deficit active ho | exit: Long term historical repricing target $500+ | stop: number nahi diya
