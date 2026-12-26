@@ -1426,3 +1426,27 @@
 {"rule_id": "AI-A9EC1F", "spec": {"entry": "(rev_g >= 10) & (rev_g <= 15) & (np_g >= 10) & (np_g <= 15)", "side": "long", "hold_months": 12}, "partial": "quarterly growth data not available; using annual growth as proxy", "model": "openai/gpt-oss-120b"}
 {"rule_id": "AI-613F26", "spec": null, "partial": "P/S or EV/S multiples not available; cannot link margins as described", "model": "openai/gpt-oss-120b"}
 {"rule_id": "AI-6EC147", "spec": null, "partial": "brand name and generic competitor margin data missing", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-9607FB", "spec": null, "partial": "Rank of sales growth and ROCE not available; cannot assess trough formation.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-6129F4", "spec": null, "partial": "Rank of sales growth and ROCE not available; cannot assess peak formation.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-B99217", "spec": null, "partial": "Cash and total debt figures are not in the provided variable set.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-F63EAE", "spec": null, "partial": "EBITDA (or Net Debt/EBITDA) is not among the available variables.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-076173", "spec": {"entry": "(div_y > 0) & (ocf_np > 1)", "side": "long", "hold_months": 12}, "partial": "Historical dividend‑growth rates (10‑yr, 3‑5 yr) are not available.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-C3E2AB", "spec": {"entry": "(de == 0) & (div_y > 0)", "side": "long", "hold_months": 12}, "partial": "Additional balance‑sheet strength metrics (e.g., current ratio) are not included.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-A66001", "spec": {"entry": "(mcap >= 500) & (mcap <= 5000) & (rev_cagr > 15) & (np_cagr > 15)", "side": "long", "hold_months": 12}, "partial": "Current price filter (price < 100) is not present in the data.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-E15FBC", "spec": {"entry": "(de < 1)", "side": "long", "hold_months": 12}, "partial": "Promoter holding, pledge percentage, and average volume are not available.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-1A6D5C", "spec": null, "partial": "User‑value and acquisition‑cost components are not part of the variable list.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-001B65", "spec": null, "partial": "FDI cap changes and MSCI index weight data are not provided.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-982080", "spec": {"entry": "(loss == 0)", "side": "long", "hold_months": 12}, "partial": "cannot test subsidiary operational loss; only break-even condition tested", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-3F400B", "spec": null, "partial": "order book dispatch conversion and working capital days not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-858AA4", "spec": null, "partial": "segment revenue target and reactor launch not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-088B73", "spec": {"entry": "(pe >= 95)", "side": "avoid", "hold_months": 12}, "partial": "order book conversion not testable", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-6A1767", "spec": null, "partial": "subjective criteria (strong results, management commentary) not in data", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-8FE19D", "spec": {"entry": "(rev_cagr >= 20)", "side": "long", "hold_months": 12}, "partial": "sector, capacity expansion, capital raise not testable", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-975737", "spec": null, "partial": "portfolio allocation rule not per-stock", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-D7CA78", "spec": {"entry": "(de < 0.25) & (roce > 20)", "side": "long", "hold_months": 12}, "partial": "net profit absolute, public holding, pledged % not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-E097F6", "spec": {"entry": "(rev_g > np_g)", "side": "long", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-259F3F", "spec": null, "partial": "sectoral growth and earnings catalyst not in data", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-770A26", "spec": null, "partial": "no quantitative criteria provided", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-1A114E", "spec": {"entry": "(rev_g>20)&(np_g>=40)&(mcap>8000)&(peg<1)", "side": "long", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-015974", "spec": null, "partial": "requires order‑book size change data not in variable list; core cannot be tested", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-BEB213", "spec": null, "partial": "requires R&D % of sales which is not among the provided variables", "model": "openai/gpt-oss-120b"}
