@@ -1,16 +1,15 @@
-# Gold & Silver Analysis for Monday, MCX Gold Silver Prediction, Fed Decision No Rate Cut What Next?
-स्रोत: transcript: Fund Guruji · https://www.youtube.com/watch?v=O3aDVsCUWag · Gemini ने पढ़ा 2026-12-26 18:16 UTC
+# Gold & Silver Analysis for Monday, MCX Gold Silver Prediction
+स्रोत: transcript: Fund Guruji · https://www.youtube.com/watch?v=O3aDVsCUWag · Gemini ने पढ़ा 2026-12-26 20:28 UTC
 
 ## Point-by-point
-- Fed Policy and Macro Divergence: US Fed dwara December me rate cut na karne ke sanket aur inflation control me na aane tak rates pause rakhne se US Dollar Index (DXY) aur US Bond Yields strong rahenge, jisse smart money Gold se nikal kar bonds me shift hoti hai aur Gold par heavy selling pressure banata hai.
-- Gold vs Silver Decoupling: Silver me industrial demand hoti hai, isliye Fed ke rate cut na karne par Gold me jitni giravat aati hai, Silver utna nahi girta aur relative outperformance dikha sakta hai.
-- Breakout Origin Liquidity Rule: Jab market kisi news ya event ke baad girte hue pichle breakout origin zone ke paas aati hai, toh lagbhag 95% cases me wo breakout candle ke low/liquidity ko hunt (stop loss cut) kiye bina naya sustained upmove nahi shuru karti.
-- Silver 1-Hour Setup: 1-hour timeframe par multiple tops aur shooting star candle rejection ke baad, 42.2832 ka breakdown ek sell trigger (STP) provide karta hai jiska target W-pattern ki neckline (41.4680) aur swing support (40.5252) banta hai.
-- Silver Trendline Breakout (BTP): Silver me fresh aggressive tezi tabhi shuru hogi jab price 1-hour/daily descending trendline ke upar nikal kar sustain kare, jiska upside target $44.00 hai.
+- US Federal Reserve is currently not cutting interest rates in December, creating a strengthening US Dollar and higher US bond yields, which put negative pressure on gold.
+- Daily time frame analysis on international gold shows that after a breakout, prices often retest the liquidity/breakout zone (around $3400) before making a directional move.
+- Gold daily support zones identified around $3346 (liquidity/consolidation zone) with a deeper potential downside target near $2950 if support breaks.
+- Silver shows resilience compared to gold due to industrial demand, currently consolidating near $42.8052.
+- Silver key trendline and breakout triggers: Healthy momentum in silver is considered only above the descending trend line breakout.
+- Silver hourly setup: Watch for a breakdown below 42.2832 as a sell trigger (STP) targeting the W-pattern neckline around 41.4680 and second target at 40.5252, or buy trigger above the trendline (BTP) targeting 43.0105.
 
 ## Niyam
-- [new/yes] Silver (XAG/USD) me 1-hour chart par multiple top aur trendline rejection ke baad 42.2832 ke breakdown par short karein; Target 1: 41.4680, Target 2: 40.5252; Stop loss 42.60 ke upar | entry: 42.2832 ke neeche sustained breakdown candle close par | exit: First target 41.4680 (W-pattern neckline), second target 40.5252 | stop: Recent swing high / trendline resistance (~42.60)
-- [new/yes] Silver (XAG/USD) me downward sloping resistance trendline ke upar decisive breakout aur sustain hone par long entry karein, upside target $44.00 | entry: Resistance trendline ke upar close aur sustain hone par (~42.60 - 42.80 zone) | exit: Target 44.00 $/oz | stop: Breakout candle ke low ke neeche
-- [new/yes] International Gold (XAU/USD) me 4-Hour timeframe par recent swing low ke breakdown ya breakout failure par positional short lein; Target 1: 3346, Target 2: 2950 | entry: 4-hour swing low tootne par ya daily breakdown confirmation par | exit: First target 3346 (breakout base liquidity zone), second target 2950 | stop: Recent failed breakout swing high
-- [new/no] Jab kisi asset me pichle breakout origin candle ke zone me correction aaye, toh bina us origin point ke stop loss hunt kiye reversal trade na lein (95% cases me liquidity hnt hoti hai) | entry: Breakout origin level ke liquidity sweep / stop loss hunting ke baad hi reversal confirmation par buy karein | exit: Previous swing high | stop: Liquidity sweep candle ke low ke neeche
-- [new/partly] Fed rate pause ya rate cuts delay hone par Gold ke mukable Silver me relative long bias rakhein kyunki industrial growth demand Silver ko cushion karti hai | entry: Jab US Dollar Index strong ho aur Fed rate cut delay ho par industrial data positive ho, tab long Silver vs short/neutral Gold pairs | exit: Macro rate cycle easing start hone par ya industrial slowdown aane par | stop: Silver structural support breakdown
+- [new/yes] Sell Gold if it breaks support at 3346 with targets towards 2950 | entry: Below 3346 support breakdown | exit: 2950 target zone | stop: Above recent swing high or breakout failure point
+- [new/yes] Sell Silver if hourly price breaks below 42.2832 | entry: Below 42.2832 hourly support / Doji low break | exit: Target 1 at 41.4680 (W-pattern neckline), Target 2 at 40.5252 | stop: Above trendline resistance / shooting star high
+- [new/yes] Buy Silver on trendline breakout confirmation | entry: When price breaks and sustains above the upper trendline resistance | exit: Target towards 43.0105 and above | stop: Below recent consolidation low or Doji low

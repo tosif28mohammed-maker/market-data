@@ -1,12 +1,12 @@
-# Bank Nifty Fall Reasons & IT Index Buy-on-Dips Strategy
-स्रोत: transcript: Zee Business · https://www.youtube.com/watch?v=hmxHWjlmBtQ · Gemini ने पढ़ा 2026-12-26 18:16 UTC
+# Bank Nifty Fall Reasons and Nifty IT Index Buy Setup
+स्रोत: transcript: Zee Business · https://www.youtube.com/watch?v=hmxHWjlmBtQ · Gemini ने पढ़ा 2026-12-26 20:28 UTC
 
 ## Point-by-point
-- Crude oil moving near $90/barrel negatively impacts interest-sensitive sectors like Banking, NBFCs, Real Estate, and Auto due to rising inflation and interest rate concerns.
-- El Nino concerns and weak monsoon raise fears of lower loan repayment capacity and rising NPAs, particularly impacting Public Sector Undertakings (PSUs) and rural-focused lenders (e.g., Bank of Maharashtra dropping 10%).
-- Cybersecurity threats and attacks targeting financial institutions add negative sentiment to banking stocks.
-- Nifty IT Index support zone identified between 32,000 and 32,300, backed by the 100 DMA near 32,300.
-- Stop-loss for Nifty IT Index buy-on-dips strategy is a close below 31,900.
+- Crude oil nearing $90/barrel negatively impacts rate-sensitive sectors like banking, NBFCs, real estate, and auto due to inflation and rising interest rates.
+- Concerns over El Nino impacting monsoon can negatively affect rural loan repayment capacity and increase NPAs, especially affecting PSU banks.
+- Cybersecurity threats and attacks targeting financial institutions create negative sentiment in banking stocks.
+- Nifty IT index support range identified between 32,000 and 32,300, supported by the 100 DMA near 32,300.
+- Stop loss for Nifty IT index buy on dips strategy is a daily close below 31,900.
 
 ## Niyam
-- [twist/yes] Nifty IT Index me 32,000 se 32,300 ki support range (100 DMA ke paas) me dip par kharidein aur stop loss 31,900 ke neeche close hone par rakhein. | entry: 32,000 - 32,300 support range | exit: Not specified | stop: Close below 31,900
+- [known/yes] Buy Nifty IT Index on dips in the 32,000 - 32,300 support range (with 100 DMA near 32,300), keeping a stop loss on a daily close below 31,900. | entry: 32,000 - 32,300 support range | exit: Higher levels / Target not explicitly quantified | stop: Daily close below 31,900

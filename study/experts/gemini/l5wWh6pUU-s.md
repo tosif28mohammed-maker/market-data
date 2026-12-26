@@ -1,16 +1,19 @@
-# #Nifty Failed Signal, Time to be Alert! Masterclass you cannot miss.
-स्रोत: transcript: Ashish Kyal, CMT, Author · https://www.youtube.com/watch?v=l5wWh6pUU-s · Gemini ने पढ़ा 2026-12-26 18:16 UTC
+# Nifty Failed Signal, Time to be Alert! Masterclass
+स्रोत: transcript: Ashish Kyal, CMT, Author · https://www.youtube.com/watch?v=l5wWh6pUU-s · Gemini ने पढ़ा 2026-12-26 20:28 UTC
 
 ## Point-by-point
-- Three-Candle Stick Rule for Sentiment (Weekly, Daily, 15-Min): High > Prior High, Low > Prior Low, Close > Prior High indicates a bullish trend/candle. High < Prior High, Low < Prior Low, Close < Prior Low indicates a bearish trend/candle. Use weekly/daily timeframe to judge market sentiment and bias, and 15-min timeframe for trade execution.
-- Nifty Bearish Execution Setup (15-Min): When Weekly, Daily, and Hourly trends are bearish, look for 15-min minor swing support breakdown. Sell Nifty below 25,240, Target 25,100, Stop Loss at minor swing high 25,300 (Risk: ~60 points, Reward: ~140 points, Risk-Reward ratio ~1:2.3).
-- Nifty Bullish Reversal / Short Covering Setup (15-Min against daily trend): If Nifty gives an hourly close above short-term swing high of 25,364 by 10:15 AM, 15-min and 1-hour trends turn buy-side. Target 25,490, Stop Loss 25,260. Since this is against the daily trend (riskier), use Bull Call Spread (e.g., Buy 25,350 CE, Sell 25,500 CE).
-- Lunar Cycle (Moon Phases) Trading Method: Track Full Moon (पूर्णिमा) and New Moon (अमावस्या) cycles. Post-Full Moon, normal bull markets see a 2-3 day rally; post-New Moon, corrections usually start. Be cautious if price action contradicts the moon phase (e.g., negative price action right after Full Moon indicates trend trouble).
-- Hurst Time Cycle Method (15-Min Chart for Nifty): Plot cyclic lines (e.g., starting 28th October 11:00 AM with a 43-candle distance/coordinate interval on 15-min Nifty chart). When swing high or swing low breaks following the time cycle alignment, enter in the direction of the breakout with a stop loss at the opposite swing.
-- Hurst Time Cycle Method for Bank Nifty (15-Min Chart): Use an 89-period cycle (starting from 2nd November 9:45 AM on Bank Nifty 15-min chart) to identify swing breakouts and time major momentum moves.
+- Market overall trend determination using Three-Candle-Stick Rule on Weekly and Daily timeframes to find the primary market context.
+- Weekly Trend Bullish Criteria: Candle high is above prior candle high, low is above prior low, and close is above prior high.
+- Weekly Trend Bearish Criteria: Candle high is below prior high, low is below prior low, and close is below prior low.
+- Execution timeframe setup on 15-minute chart following the larger weekly and daily directional bias.
+- Short execution setup on Nifty 15-min chart: Sell below minor swing low at 25,240, target 25,100, with a minor swing high stop loss at 25,300 (Risk-Reward ~1:2.3).
+- Bull Call Spread execution for counter-trend/reversal setup: If Nifty gives an hourly close above 25,364 by 10:15 AM, buy 25,350 CE and sell 25,500 CE targeting 25,490 with a stop loss at 25,260.
+- Lunar cycle application: Monitor full moon (Poornima) and new moon (Amavasya) cycles; post-Poornima normal bull markets show 2-3 days rally, while Amavasya triggers corrective moves.
+- Time Cycle (Hurst Cyclic Lines / 43-period on 15-min Nifty): Plot cyclic lines and trigger trades based on swing high or swing low breakouts aligned with time counts.
 
 ## Niyam
-- [new/yes] 15-min Nifty bearish execution below 25,240 swing support with target 25,100 and stop-loss at 25,300 | entry: Sell below 25,240 | exit: Target 25,100 | stop: 25,300
-- [new/yes] Nifty Bull Call Spread on hourly close above 25,364 swing high by 10:15 AM against daily trend | entry: Buy 25,350 CE and Sell 25,500 CE | exit: Target 25,490 | stop: 25,260
-- [new/yes] Apply Hurst time cycle with 43-period interval on 15-min Nifty chart starting from reference point to catch swing breakouts | entry: Enter buy on swing high break or sell on swing low break aligned with cycle period | exit: Swing-based target / reversal | stop: Opposite swing extreme
-- [new/yes] Apply Hurst time cycle with 89-period interval on 15-min Bank Nifty chart starting from reference point to time major momentum moves | entry: Enter on swing high/low break aligned with the 89-period cycle | exit: Swing-based target | stop: Opposite swing extreme
+- [twist/yes] Weekly/Daily Three-Candle-Stick Trend Filter: Determine directional bias by checking if current high/low/close is above (bullish) or below (bearish) the prior candle's high/low/close. | entry: NA | exit: NA | stop: NA
+- [new/yes] Nifty 15-min Bearish Swing Breakdown Entry: Sell Nifty when 15-min price breaks below minor swing low 25,240, target 25,100, stop loss at minor swing high 25,300. | entry: Sell below 25,240 | exit: Target 25,100 | stop: Stop loss at 25,300
+- [new/yes] Nifty Bull Call Spread Reversal Setup: Buy 25,350 CE and sell 25,500 CE if Nifty gives an hourly close above 25,364 by 10:15 AM, target 25,490, stop loss at 25,260. | entry: Buy 25,350 CE and Sell 25,500 CE on hourly close above 25,364 by 10:15 AM | exit: Target 25,490 | stop: Stop loss at 25,260
+- [new/yes] Lunar Phase Sentiment Filter: Track full moon (Poornima) for potential 2-3 days upward momentum in healthy bull markets and new moon (Amavasya) for corrective pullback phases. | entry: Look for buy setup on Poornima dates and sell/caution on Amavasya dates | exit: NA | stop: NA
+- [new/yes] Hurst Time Cycle 15-min Intraday Setup: Plot cyclic lines with a 43-period interval on Nifty 15-min chart and trade swing high/low breakouts occurring near the cyclic line nodes. | entry: Enter buy on swing high breakout or sell on swing low breakdown near cyclic date/time | exit: NA | stop: Stop loss at opposite swing extreme

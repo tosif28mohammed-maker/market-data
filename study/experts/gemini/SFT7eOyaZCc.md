@@ -1,10 +1,12 @@
-# India Today Conclave - Rakesh Jhunjhunwala Interview on Bullish Trend
-स्रोत: transcript: India Today Conclave · https://www.youtube.com/watch?v=SFT7eOyaZCc · Gemini ने पढ़ा 2026-12-26 18:16 UTC
+# There Will Be No Reversal In Bullish Trend Of Markets: Rakesh Jhunjhunwala | India Today Conclave
+स्रोत: transcript: India Today Conclave · https://www.youtube.com/watch?v=SFT7eOyaZCc · Gemini ने पढ़ा 2026-12-26 20:28 UTC
 
-**काम का नहीं:** Transcript contains generic conversational remarks, media commentary, and interview thoughts from Rakesh Jhunjhunwala without any precise, quantitative, or backtestable trading programs, technical indicator setups, or executable financial rules.
+**काम का नहीं:** The video is a general interview/discussion at a conclave. It contains broad philosophical views on the Indian market, macro-optimism, and personal anecdotes. It does not provide any specific technical setups, entry/exit criteria, or testable trading rules.
 
 ## Point-by-point
-- The video is a general interview at an India Today Conclave discussing broad market optimism, retail participation, and economic growth in India.
-- No specific entry, exit, stop-loss, target, timeframes, or mathematical indicators were provided.
+- The speaker emphasizes a long-term bullish outlook on the Indian economy and stock market.
+- Mentions that market corrections are part of the process and should be viewed as opportunities rather than reasons for panic.
+- Advocates for investing in companies with strong fundamentals and value, rather than timing the market based on short-term noise.
+- No specific indicators, timeframes, or quantitative strategies were discussed.
 
 ## Niyam

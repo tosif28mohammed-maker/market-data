@@ -1,14 +1,12 @@
 # Trading Psychology and the 5 Rules to follow
-स्रोत: transcript: The Moving Average · https://www.youtube.com/watch?v=YfhHuqUMz3U · Gemini ने पढ़ा 2026-12-26 18:16 UTC
-
-**काम का नहीं:** Yeh video poori tarah se trading psychology, emotions, aur aam salah (jaise rules follow karo, revenge trade mat karo, overtrade mat karo) par aadharit hai. Isme koi bhi naya, testable ya data-backed trading system, exact entry/exit/stop-loss numbers ya indicators ke testable parameters nahi diye gaye hain.
+स्रोत: transcript: The Moving Average · https://www.youtube.com/watch?v=YfhHuqUMz3U · Gemini ने पढ़ा 2026-12-26 20:28 UTC
 
 ## Point-by-point
-- Video me trading psychology aur 5 basic rules par charcha ki gayi hai.
-- Rule 1: Rule-based trading strategy ka palan karein (jaise moving average aur doji candles ka sangam).
-- Rule 2: Emotions aur impulsiveness par trade na karein.
-- Rule 3: Proper risk management rakhein aur bina target/stop-loss ke trade na karein.
-- Rule 4: Over-trading na karein, bahut saare pairs ya charts par ek saath dhyan na dein, aur chart ko saral rakhein.
-- Rule 5: Revenge trading na karein, gusse ya kharaab mood me trading se door rahein.
+- नियम-आधारित व्यापार (Rule-based trading): व्यापार में प्रवेश करने से पहले कम से कम 3 से 5 संगम (confluences) या नियमों की सूची बनाएँ और जाँचें, जैसे 21 SMA के नीचे/ऊपर और दोजी (Doji) या मंदी/तेजी की चपेट में आने वाली (engulfing) मोमबत्ती का उपयोग करना।
+- गति और भावनाओं पर व्यापार न करें: केवल कीमत पागलों की तरह भाग रही है या स्पाइक आ रहा है इस आधार पर FOMO में आकर ट्रेड न लें।
+- जोखिम प्रबंधन (Risk Management): प्रति ट्रेड जोखिम 1 से 2 प्रतिशत रखें और इनाम (reward) 4 से 8 प्रतिशत रखें (1:4 जोखिम-इनाम अनुपात)।
+- सरल रखें (Keep it simple): एक साथ बहुत सारे जोड़े, सूचकांक या चार्ट न देखें। 2 या 3 संपत्तियों पर ध्यान केंद्रित करें और चार्ट पर बहुत सारे संकेतकों या लाइनों का उपयोग न करें।
+- बदला व्यापार (Revenge trading) न करें: किसी ट्रेड में नुकसान होने के बाद गुस्से में आकर या अपना पैसा वापस पाने की जिद में नियम तोड़कर ट्रेड न करें। यदि आप गुस्से में हैं या बुरे मूड में हैं, तो फोन और लैपटॉप बंद कर दें।
 
 ## Niyam
+- [known/yes] Go long when price is above 21 SMA and short when price is below 21 SMA combined with Doji or engulfing candle confirmation. | entry: When price crosses 21 SMA with Doji or engulfing candlestick confirmation | exit: Specified profit target | stop: Specified stop loss based on strategy rules

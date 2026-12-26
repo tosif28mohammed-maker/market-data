@@ -1,13 +1,13 @@
 # Silver Price Forecast: 8% Rally Loses Steam — Is Another Selloff Coming?
-स्रोत: transcript: FXEmpire · https://www.youtube.com/watch?v=_MCQbopaK0k · Gemini ने पढ़ा 2026-12-26 18:16 UTC
+स्रोत: transcript: FXEmpire · https://www.youtube.com/watch?v=_MCQbopaK0k · Gemini ने पढ़ा 2026-12-26 20:28 UTC
 
 ## Point-by-point
-- Silver market short-term structure is in 'sell on rallies' mode after failing to sustain gains near the $45 resistance level.
-- US Thanksgiving holiday week created low volume and potential false short squeezes, which should not be relied upon for strong trend continuation.
-- Macro headwinds for Silver include high real bond yields, interest rate differentials, and an elevated Gold-to-Silver ratio.
-- Short-term downside target and key support level for Silver is identified near the $40 mark.
-- Long-term structural view on Silver remains bullish despite short-term volatile negative momentum.
+- The analyst identifies a 'sell the rally' environment for Silver due to interest rate differentials, real yields, and inflation-adjusted bond returns.
+- The $45 level is identified as a significant resistance point where the market failed to sustain gains.
+- The $40 level is identified as a potential support zone for the short term.
+- The Gold-Silver ratio is currently considered 'a bit high', which is cited as a factor for bearish sentiment on Silver.
+- Despite short-term bearishness, the analyst maintains a long-term bullish outlook on Silver.
 
 ## Niyam
-- [new/yes] International Silver (XAG/USD) sell-on-rally setup: $45 resistance zone ke paas rejection milne par short position lein jiska short-term support target $40 ho. | entry: $45 resistance level ke paas rally exhaust hone par short position lein. | exit: $40 support zone ke paas profit book karein. | stop: number nahi diya
-- [new/yes] Low liquidity holiday filter: Thanksgiving jaise major US holiday week ke dauran bane momentum ya potential short squeeze par andha vishwas na karein aur breakouts ko chase na karein. | entry: Holiday week ke baad jaise hi regular session me volume wapas aaye aur price resistance se gine lage, tab short/sell position lein. | exit: Key support zone par exit karein. | stop: number nahi diya
+- [new/yes] Sell Silver rallies when price approaches resistance levels like $45, given the current interest rate and real yield environment. | entry: On failure to sustain gains near $45 resistance | exit: Near $40 support level | stop: Above $45 resistance
+- [new/yes] Avoid buying Silver in the short term while the Gold-Silver ratio is historically high and real yields are unfavorable. | entry: No entry | exit: N/A | stop: N/A

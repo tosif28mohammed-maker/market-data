@@ -1,23 +1,16 @@
-# 5 EMA Trading Strategy in Hindi | Entry, Stop Loss, Target
-स्रोत: transcript: Market Udaan · https://www.youtube.com/watch?v=otgmsl7ksFo · Gemini ने पढ़ा 2026-12-26 18:16 UTC
+# 5 EMA Trading Strategy by Market Udaan
+स्रोत: transcript: Market Udaan · https://www.youtube.com/watch?v=otgmsl7ksFo · Gemini ने पढ़ा 2026-12-26 20:28 UTC
 
 ## Point-by-point
-- Sell Side Setup: Use a 5-minute time frame chart with a 5 EMA (Exponential Moving Average, Source: Close).
-- Buy Side Setup: Use a 15-minute time frame chart with a 5 EMA (Source: Close).
-- Sell Alert Condition: The entire candle must be completely above the 5 EMA line, meaning even the candle's low must not touch the EMA (it forms in the air).
-- Buy Alert Condition: The entire candle must be completely below the 5 EMA line, meaning even the candle's high must not touch the EMA.
-- Entry Rule (Sell): Wait for the alert candle to close. Enter a short position only when the subsequent candle breaks and closes below the low of the alert candle.
-- Entry Rule (Buy): Wait for the alert candle to close. Enter a long position only when the subsequent candle breaks and closes above the high of the alert candle.
-- Invalidation Rule: If the alert candle's low (for sell) or high (for buy) is not broken by the immediate next candle and instead the price touches the 5 EMA, the setup is cancelled.
-- Stop-Loss (Sell): Placed slightly above the high of the alert candle.
-- Stop-Loss (Buy): Placed slightly below the low of the alert candle.
-- Target Rule: Minimum target must be at least 3 times the risk (1:3 risk-to-reward ratio). Do not exit early before hitting the stop-loss or target to maintain positive expectancy.
-- Position Sizing Formula: Total Risk Amount (e.g., 1% of capital) divided by the risk per share (distance to stop-loss) equals the total quantity of shares to trade.
-- Intraday Filter 1: Stop trading for the day if two consecutive stop-losses are hit.
-- Intraday Filter 2: Do not take any new entries during the first 15 minutes of market opening.
-- Intraday Filter 3: Align entries with major support or resistance levels.
-- Intraday Filter 4: Avoid taking new intraday entries near the end of the trading session.
+- Strategy relies on the 'rubber band' effect where price moves away from the 5 EMA and eventually reverts.
+- Sell Setup: Use 5-minute timeframe. Buy Setup: Use 15-minute timeframe.
+- Alert Candle: A candle must form completely away from the 5 EMA (the low must not touch the EMA for sell, high must not touch for buy).
+- Entry: Wait for the next candle to break the low (for sell) or high (for buy) of the alert candle and close beyond it.
+- Stop Loss: Place above the high of the alert candle (for sell) or below the low of the alert candle (for buy).
+- Target: Minimum 1:3 risk-reward ratio is mandatory to cover losses and brokerage.
+- Position Sizing: Risk only 1% of total capital per trade. Calculate quantity by dividing the risk amount (e.g., 1000) by the stop-loss distance per share.
+- Filters: 1. Do not trade if the alert candle touches the EMA before the entry trigger. 2. Stop trading for the day if 2 consecutive stop-losses are hit. 3. Avoid trading the first 15 minutes of market open. 4. Trade only near support/resistance zones. 5. Avoid new intraday entries near market close.
 
 ## Niyam
-- [new/yes] Sell using 5-min chart when candle forms entirely above 5 EMA and next candle breaks its low, with SL at alert candle high and 1:3 target | entry: Next candle breaks and closes below the low of the alert candle | exit: At least 3x the risk amount (1:3 target) | stop: Slightly above the high of the alert candle
-- [new/yes] Buy using 15-min chart when candle forms entirely below 5 EMA and next candle breaks its high, with SL at alert candle low and 1:3 target | entry: Next candle breaks and closes above the high of the alert candle | exit: At least 3x the risk amount (1:3 target) | stop: Slightly below the low of the alert candle
+- [known/yes] Sell Setup: 5-min chart, candle completely above 5 EMA (low not touching), enter on next candle closing below alert candle low. | entry: Next candle close below alert candle low | exit: 1:3 Risk-Reward target | stop: High of alert candle
+- [known/yes] Buy Setup: 15-min chart, candle completely below 5 EMA (high not touching), enter on next candle closing above alert candle high. | entry: Next candle close above alert candle high | exit: 1:3 Risk-Reward target | stop: Low of alert candle
