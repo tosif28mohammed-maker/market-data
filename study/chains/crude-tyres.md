@@ -13,3 +13,10 @@
 - Forward 2026-12-19-tyre-margin: Oct–Dec 2026 नतीजे, जाँच 20 Feb 2027.
 - i391: Brent तेज़ी के बाद पिटे हुए tyre शेयर की वापसी. Natural rubber का भाव data में जोड़ना बाक़ी.
 Sources: https://www.business-standard.com/industry/news/ceat-to-apollo-tyres-tyre-makers-find-little-grip-on-rising-input-costs-126110901020_1.html ; https://www.autocarpro.in/news/indian-tyre-makers-face-fy27-margin-pressure-and-higher-capex-outlay-report-133783
+
+## 26 Dec 2026 — i391 जाँचा (r507, code: study/research/r507_crude_user_lag)
+- नियम: Brent 63 दिन ≥+20% और tyre/paint टोकरी Nifty से 63 दिन में ≥8% पीछे → अगले 60 दिन टोकरी − Nifty (ख़र्च बाद).
+- TYRE: 11 बार (2008-2026), dev औसत +4.9% पर median +1.6, जीत 50%, t 1.1; बिना शर्त हर दिन का औसत ही +2.6% → chance pctile 0.74. Holdout 1 बार (Apr 2026) −3.8%.
+- PAINT: 13 बार, dev +1.3% (बिना शर्त +2.4%), chance 0.39. TYRE+PAINT साथ: 8 बार, +2.9%, chance 0.56.
+- हालात: जीत/हार को Brent का अगला 20 दिन, Nifty 200DMA से दूरी — कोई साफ़ बँटवारा नहीं. → बेकार. "पिटा tyre शेयर ख़रीदो" का अलग फ़ायदा नहीं; tyre शेयर वैसे ही (survivorship वाले data में) Nifty से आगे.
+- अगला कदम: natural rubber भाव (data_gaps) + तिमाही नतीजे में gross margin (forward 2026-12-19-tyre-margin, 20 Feb 2027).

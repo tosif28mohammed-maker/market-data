@@ -757,3 +757,10 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - r505 T2 BusinessLine 'saal-ant small/mid aage': 24 Dec → Jan 3ra din small-large +1.87% (t 4.4, 85% saal), par 2024/2025 dono − → अभी analysis में; forward/2026-12-24-yearend-small (5 Jan 2027).
 - r505c Laguerre RSI=0 index 2-din → बेकार.
 - काम का: kuch nahi; PLAYBOOK/paper nahi badla. Naye idea i435-i437 (notebook r01b).
+
+## 26 Dec 2026 20:41 research run (r506-r508)
+- r506 CHAMPION-3 + US rate-shock overlay (10Y 63d ≥+0.5 & DXY ऊपर → शेयर आधे cash/gold): dev 13.4%/−21.3/Sh 0.65 vs champion 14.1/−21.3/0.69 → FAIL; ऐसे महीनों के बाद Nifty +1.6% (आम +1.1, chance 0.67). Champion नहीं बदला; d07 #44.
+- r507 (i391) Brent झटके के बाद पिटे tyre/paint 60d वापसी → बेकार (tyre chance 0.74, paint 0.39). Chain crude-tyres गहरा.
+- r508 (i438) रिकॉर्ड-कमज़ोर रुपया + FPI ख़रीद → n4, बेकार.
+- BUG: r318 paper 18 Dec से ख़रीद नहीं (25 Dec छुट्टी-शुक्रवार हफ़्ता हटता था) → scripts/r318_paper.py ठीक, robot दोबारा: 15 शेयर ख़रीदे (24 Dec close).
+- Loss review 24 Dec: EQ_FOCUS MAHABANK −₹6,901; GAPFADE 2 SL (दिन +₹5,444). Event log +5, i429 N/A (champion में cash नहीं), i431 आंशिक.

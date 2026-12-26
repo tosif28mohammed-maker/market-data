@@ -782,3 +782,9 @@ Updated: 2026-12-16 raat (r278+)
 - [ ] i437: noise-robustness test HEDGE_IC + r503 par
 - [ ] data_gaps: FRED DFII10 (US TIPS real yield) itihaas (AI-D2F6E1); open-market buyback ghoshna tareekhen (AI-9F6377) → i428
 - [ ] note: surv_panel ke liye pyarrow install chahiye (pip --break-system-packages pyarrow); survfree/nse_hist/universe500 /home/claude me clone
+
+## 26 Dec 20:41 research run (r506-r508)
+- [x] r506 rate-shock overlay FAIL; r507 i391 FAIL; r508 i438 FAIL
+- [x] r318_paper.py chhutti-Shukravaar bug (2 jagah: Cw<=C.max aur adhoora-hafta shart) — 15 share khareede. [ ] 2 Jan 2027 Shanivaar run me 'hafta 2027-01-01' (1 Jan chhutti nahi, par dhyan) aur 26 Mar 2027 Good Friday? hafta jaanchna
+- [x] Doosre robot me W-FRI resample nahi (grep 26 Dec) — sirf r318 me tha
+- [ ] i431 baaki hissa: US10Y>4.9/DXY>106 par agle mahine FPI net + Nifty vs EEM (kam priority, r506 me asar nahi)

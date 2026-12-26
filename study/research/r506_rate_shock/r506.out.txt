@@ -1,0 +1,17 @@
+base dev {'CAGR': np.float64(14.1), 'DD': np.float64(-21.3), 'Sh': np.float64(0.69), 'worstY': np.float64(-1.4)} hold {'CAGR': np.float64(12.1), 'DD': np.float64(-15.4), 'Sh': np.float64(0.48), 'worstY': np.float64(-3.2)}
+A dev {'CAGR': np.float64(13.4), 'DD': np.float64(-21.3), 'Sh': np.float64(0.65), 'worstY': np.float64(-1.4)} hold {'CAGR': np.float64(12.1), 'DD': np.float64(-14.7), 'Sh': np.float64(0.5), 'worstY': np.float64(-3.1)}
+B dev {'CAGR': np.float64(14.1), 'DD': np.float64(-21.3), 'Sh': np.float64(0.68), 'worstY': np.float64(-1.4)} hold {'CAGR': np.float64(11.8), 'DD': np.float64(-16.8), 'Sh': np.float64(0.47), 'worstY': np.float64(-5.8)}
+A dev farq %/saal -0.65 t -1.53
+A hold farq %/saal 0.02 t 0.03
+B dev farq %/saal -0.01 t -0.02
+B hold farq %/saal -0.11 t -0.06
+SHOCK mahine 17 of 190 | dev 15 hold 2
+SHOCK mahino ki list ['2013-07', '2016-12', '2017-01', '2017-02', '2021-04', '2021-05', '2022-04', '2022-05', '2022-06', '2022-07', '2022-10', '2022-11', '2023-10', '2023-11', '2024-05', '2025-01', '2026-10']
+N dev: SHOCK mahina +1.62% (n15) baaki +1.09% farq +0.53 chance-pctile 0.67
+N hold: SHOCK mahina +0.77% (n2) baaki +0.30% farq +0.47 chance-pctile 0.55
+C dev: SHOCK mahina +1.82% (n15) baaki +1.51% farq +0.31 chance-pctile 0.60
+C hold: SHOCK mahina -3.90% (n2) baaki +0.32% farq -4.22 chance-pctile 0.13
+G dev: SHOCK mahina +2.10% (n15) baaki +0.70% farq +1.40 chance-pctile 0.90
+G hold: SHOCK mahina -0.09% (n2) baaki +2.74% farq -2.83 chance-pctile 0.24
+sensitivity th 0.3 A dev {'CAGR': np.float64(13.2), 'DD': np.float64(-21.3), 'Sh': np.float64(0.63), 'worstY': np.float64(-1.4)} hold {'CAGR': np.float64(13.6), 'DD': np.float64(-12.8), 'Sh': np.float64(0.62), 'worstY': np.float64(-0.3)}
+sensitivity th 0.75 A dev {'CAGR': np.float64(13.9), 'DD': np.float64(-21.3), 'Sh': np.float64(0.68), 'worstY': np.float64(-1.4)} hold {'CAGR': np.float64(12.2), 'DD': np.float64(-14.7), 'Sh': np.float64(0.5), 'worstY': np.float64(-3.1)}
