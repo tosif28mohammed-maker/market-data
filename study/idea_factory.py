@@ -145,7 +145,8 @@ def verdict(res):
 
 led = pd.read_csv(LED) if os.path.exists(LED) else pd.DataFrame(columns=['key'])
 done = set(led.key.astype(str))
-run_no = int(led.run.max()) + 1 if 'run' in led and len(led) else 1
+_rn = pd.to_numeric(led.run, errors='coerce').dropna() if 'run' in led and len(led) else []   # 26 Dec: research rows me run='r504' jaise naam bhi hain
+run_no = int(_rn.max()) + 1 if len(_rn) else 1
 todo = []
 for nm, conds in NAMED.items():
     k = ' & '.join(sorted(conds))
