@@ -762,7 +762,7 @@ Updated: 2026-12-16 raat (r278+)
 
 ## 24 Dec 21:11 source run (r500-r501)
 - [x] r500 HA monthly + 20DMA Nifty timing FAIL; r501 3-min EMA100 FAIL
-- [ ] local_ai (office PC qwen2.5:7b) ~15% jawab Chinese me: PC script ke prompt me 'Answer ONLY in JSON, English/Hinglish, never Chinese' + ollama option num_ctx badhana / chahe to qwen2.5:14b ya llama3.1:8b. Script PC par hai (Tosif) -> TOSIF_LIST me likha
+- [x] (27 Dec: prompt + cloud CJK filter) local_ai (office PC qwen2.5:7b) ~15% jawab Chinese me: PC script ke prompt me 'Answer ONLY in JSON, English/Hinglish, never Chinese' + ollama option num_ctx badhana / chahe to qwen2.5:14b ya llama3.1:8b. Script PC par hai (Tosif) -> TOSIF_LIST me likha
 - [ ] G-ADD (anti-dumping tareekhen) data_hunter ko; aane par LAI-ADD1 + AI-6F9484 ek saath event test
 - [x] Quant India (Substack) feed: 21 Dec se HTTP 403 (Substack robot rokta) — pehle se sources.csv me likha; rating 2, chhod sakte
 

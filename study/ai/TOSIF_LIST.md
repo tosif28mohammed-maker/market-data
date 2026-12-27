@@ -58,4 +58,4 @@ Updated: 2026-12-09 23:59 Kuwait. Tosif poochhein "kya pending hai" -> ye list (
 
 - (23 Dec raat, r392) Sawal: PLAYBOOK ke saath ek 'M52 shadow' paper line (sirf momentum + 52-hafte-high, 15+15 share) chalayein? Purane data me kamai zyada (+6-8%/saal) par girawat gehri aur sabut pakka nahi (t<2). Sirf paper.
 
-- (24 Dec, source run) Office-PC local AI (qwen2.5:7b) ke ~15% jawab Chinese bhasha me aa rahe (bekaar). Jab samay ho: PC script ke prompt me 'sirf JSON, English/Hinglish' joden ya model llama3.1:8b / qwen2.5:14b karein.
+- (24 Dec, source run) Office-PC local AI (qwen2.5:7b) ke ~15% jawab Chinese bhasha me aa rahe (bekaar). Jab samay ho: PC script ke prompt me 'sirf JSON, English/Hinglish' joden ya model llama3.1:8b / qwen2.5:14b karein. -> 27 Dec: Claude ne GitHub wale prompt me 'sirf English/Hinglish' jod diya (PC script prompt GitHub se leti hai) aur Chinese jawab ab cloud robot nahi jodta. Tosif ko PC par kuch nahi karna; phir bhi Chinese aaye to hi model badalna.
