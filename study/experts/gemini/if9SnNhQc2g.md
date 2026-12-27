@@ -1,10 +1,9 @@
 # Start PREPARING Yourself... - Alasdair Macleod Silver Price Predictions
-स्रोत: transcript: Unik Sumit · https://www.youtube.com/watch?v=if9SnNhQc2g · Gemini ने पढ़ा 2026-12-27 17:52 UTC
+स्रोत: transcript: Unik Sumit · https://www.youtube.com/watch?v=if9SnNhQc2g · Gemini ने पढ़ा 2026-12-27 20:04 UTC
 
 ## Point-by-point
-- COMEX vaults me physical delivery ke liye gold aur silver stocks kam ho rahe hain aur delivery ke daave (claims) badh rahe hain.
-- Paper market (COMEX) me bullion banks/market makers prices ko tab tak manipulate karte hain jab tak physical delivery ki maang na aaye.
-- Jab physical delivery ke daave badhte hain aur stocks kam hote hain, toh paper market apni aakhri sima (lower bound) par pahunch jata hai jahan prices ko aur dabaya nahi ja sakta.
+- COMEX vaults me physical gold aur silver ki delivery ke daave badhne aur stock kam hone par paper market limits tak pahunchne ki baat ki gayi hai.
+- Russia aur China dwara apni currencies ko gold standard par rakhne ki niti par dhyan dene ki baat ki gayi hai.
 
 ## Niyam
-- [new/no] COMEX physical gold/silver delivery claims badhne par aur vaults me stock kam hone par, paper market ki short/downward limit aane par physical assets (gold/silver) accumulate karein. | entry: Jab COMEX me physical delivery ke daave badhein aur vault stock kam ho | exit: number nahi diya | stop: number nahi diya
+- [known/no] COMEX par physical gold aur silver delivery ke daave badhne par paper short positions aur market limits ko dekhte hue cautious rahein | entry: Number nahi diya | exit: Number nahi diya | stop: Number nahi diya

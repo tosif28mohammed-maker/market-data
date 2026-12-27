@@ -1,30 +1,28 @@
-# Top 20 Stocks Picks LIVE CNBC Awaaz Transcript Analysis
-स्रोत: transcript: CNBC Awaaz. · https://www.youtube.com/watch?v=HZYIm9nSMNw · Gemini ने पढ़ा 2026-12-27 17:52 UTC
+# Top 20 Stocks Picks LIVE CNBC Awaaz
+स्रोत: transcript: CNBC Awaaz. · https://www.youtube.com/watch?v=HZYIm9nSMNw · Gemini ने पढ़ा 2026-12-27 20:04 UTC
 
 ## Point-by-point
-- QSR segment analysis shows improving Same Store Sales Growth (SSSG) driven by late-night deliveries and dine-in recovery, with Restaurant Brands Asia reporting a previous quarter SSSG of 14%.
-- Ramkrishna Forgings management guided for a 20-25% revenue growth over the next 2-3 years, with mid-double-digit growth in EV business and expanding into aerospace and robotic components.
-- Tata Chemicals is highlighted as a play on the potential Tata Sons listing process, estimated to take around 180 days post regulatory roll-out.
-- Gland Pharma received a pre-approval supplement (PAS) from USFDA for a manufacturing site and approval for supplemental abbreviated new drug applications (SANDA) for injection/infusion bags.
-- Heritage Foods inaugurated a new paneer facility in Tirupati, Andhra Pradesh, bringing total paneer capacity to 34 million tons per day, benefiting from higher demand following regulatory actions against fake paneer analogs.
-- L&T Technology Services (LTTS) and Mastek are monitored as part of the IT sector rebound strategy, leveraging strength despite global tech correction in Nasdaq and Kospi.
-- Cell division of SAIL reported a strong primary response with non-retail cumulative bids reaching 87 crore shares against a base offer of 14.5 crore shares (approx 6x base, 3x base + greenshoe).
-- AU Small Finance Bank raised growth capital of Rs 6,000 crore via QIP with investors coming in around the Rs 960 price level.
-- Cochlear/AI data center theme correlation causes weakness in stocks like CG Power and GE T&D during global tech pullbacks.
-- Miko and Grow saw check-ins from marquee institutional investors and foreign portfolio investors (FPIs) including California State Teachers Retirement System, William Blair, and others.
-- Suzlon Energy showed ongoing weakness, noting consecutive lower lows and lower highs on weekly charts for five weeks.
-- Volzhnagar Industries announced a strategic collaboration with US-based Philadelphia Gear for marine propulsion gears for Indian Navy programs.
-- Praj Industries partnered with JK India AgriTech Ltd to construct compressed biogas plants with a cumulative capacity of 100 tons per day.
-- Naveen Fluorine International board to consider stock split; NIIT Learning Systems board to consider share buyback.
-- Supreme Industries noted significant structural weakness, trading at June 2023 levels with a technical breakdown on charts.
-- Afcons Infra highlighted as a beneficiary of Shapoorji Pallonji group due to Tata Sons listing connections.
+- Restaurant Brands Asia (RBA): QSR space showing improvement with late-night deliveries and dine-in growth. Previous quarter SSSG (Same Store Sales Growth) was 14%, which is better than industry average.
+- Ramkrishna Forgings: Jamshedpur plant visited by Antique; management guided for 20-25% revenue growth over the next 2-3 years, mid-double-digit growth in EV business, actively exploring aerospace and robotic components business. Target price raised to 960.
+- Tata Chemicals: Tata Sons listing plans submitted to RBI; expected within 180 days once process rolls, acting as a high beta/alpha play.
+- Gland Pharma: Received US FDA prior approval supplement (PAS) and supplemental abbreviated new drug application (SANDA) for injection/infusion bags.
+- Heritage Foods: Inaugurated a new पनीर facility in Tirupati, Andhra Pradesh, taking total capacity to 34 million tons per day; demand for authentic dairy/paneer is strong after state FDA action on fake analogs.
+- LTTS (L&T Technology Services) & Mastek: IT stocks expected to perform better despite overall market weakness and tech sell-off (Kospi down 4%, Nasdaq down 3%).
+- Cochin Shipyard (Cell): Cumulative bids for non-retail reached 87 crore shares against base offer of 14.5 crore shares (base + greenshoe covered multiple times), floor price 148, indicative price 154-155.
+- AU Small Finance Bank: Raised Rs 6,000 crore growth capital via QIP with investors coming in at Rs 960.
+- CG Power & GE T&D India: Negative correlation with AI data center/chip themes (Kospi/Nasdaq); showing weakness on days when AI themes drop.
+- Kaynes Technology (Miko): Marquee institutional investors checking in (California State Teachers' Retirement System, William Blair, etc.), signaling strong long-term FII interest.
+- Suzlon Energy: Showing continuous weakness with 5 consecutive weeks of lower lows and lower highs, failing to participate in market rallies.
+- Volchagar Industries: Strategic collaboration with US-based Philadelphia Gear for marine propulsion gears to participate in Indian Navy programs.
+- Praj Industries: Tied up with JK India AgriTech Ltd to construct compressed biogas plants with cumulative capacity of 100 tons per day.
+- Naveen Fluorine International: Board meeting scheduled to consider stock split.
+- NIIT Learning Systems: Board meeting scheduled to consider share buyback.
+- Supreme Industries: Stock trading near June 2023 levels (3-year lows) despite broader market being near all-time highs, showing inherent structural weakness and a proper chart breakdown.
+- Afcons Infra: Beneficiary of Shapoorji Pallonji group connection and Tata Sons upcoming listing plans, showing sharp upside momentum on related news.
 
 ## Niyam
-- [new/no] Buy Restaurant Brands Asia (RBA) based on improving QSR segment SSSG of 14% and late-night delivery growth tailwinds | entry: Current market price | exit: Target based on fundamental growth | stop: number nahi diya
-- [new/no] Buy Ramkrishna Forgings expecting 20-25% revenue CAGR over 2-3 years, driven by EV segment and expansion into aerospace/robotics | entry: Near current price around 825 | exit: Brokerage target Rs 960 | stop: number nahi diya
-- [new/no] Buy Tata Chemicals as a proxy holding asset play anticipating Tata Sons IPO process over a 180-day window | entry: Current market price | exit: Post-IPO listing realization | stop: number nahi diya
-- [new/no] Invest in Heritage Foods capitalizing on structural demand for value-added dairy products (paneer capacity expansion) | entry: Current market price | exit: Not specified | stop: number nahi diya
-- [new/partly] Trade IT sector stocks (LTTS, Mastek) for a rebound when broader markets face macroeconomic headwinds but IT shows relative resilience | entry: Current market price | exit: Not specified | stop: number nahi diya
-- [new/no] Track SAIL follow-on / offer responses based on strong non-retail institutional bid ratios (e.g. >6x base offer) | entry: Around indicative price 154-155 (Floor 148) | exit: Not specified | stop: number nahi diya
-- [new/no] Monitor Volzhnagar Industries on execution of strategic collaborations (e.g., Philadelphia Gear tie-up for marine propulsion) | entry: Current price upon news confirmation | exit: Not specified | stop: number nahi diya
-- [new/no] Participate in Praj Industries growth driven by joint ventures in compressed biogas (CBG) plant construction | entry: Current price | exit: Not specified | stop: number nahi diya
+- [new/partly] Restaurant Brands Asia (RBA) buy when SSSG (Same Store Sales Growth) outperforms industry with strong late-night delivery and dine-in trends | entry: Current Market Price on positive QSR sector report | exit: Not mentioned (transcript galat ho sakti hai) | stop: Not mentioned (transcript galat ho sakti hai)
+- [new/partly] Ramkrishna Forgings buy based on management guidance of 20-25% revenue growth and active expansion into EV, aerospace, and robotics components | entry: Current Market Price (around 825) | exit: Target Rs 960 | stop: Not mentioned (transcript galat ho sakti hai)
+- [new/partly] Tata Chemicals buy as a proxy beta/alpha play anticipating Tata Sons listing within 180 days after regulatory submission | entry: Current Market Price on Tata Sons listing progress | exit: Not mentioned (transcript galat ho sakti hai) | stop: Not mentioned (transcript galat ho sakti hai)
+- [new/partly] Heritage Foods buy on capacity expansion and structural demand rise in value-added dairy products like paneer following strict state FDA action on fake analogs | entry: Current Market Price | exit: Not mentioned (transcript galat ho sakti hai) | stop: Not mentioned (transcript galat ho sakti hai)
+- [new/yes] Avoid buying or short/exit stocks exhibiting multi-year relative weakness (e.g., trading at 3-year lows near June 2023 levels like Supreme Industries) despite broader market being near all-time highs | entry: Avoid long / consider short | exit: Not mentioned (transcript galat ho sakti hai) | stop: Not mentioned (transcript galat ho sakti hai)

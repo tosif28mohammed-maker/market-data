@@ -1,13 +1,14 @@
-# 020: Larry Williams: Tips and Insights from 50 Years of Trading
-स्रोत: transcript: Better System Trader · https://www.youtube.com/watch?v=AnEfV0S2KTY · Gemini ने पढ़ा 2026-12-27 17:52 UTC
+# 020: Larry Williams: Tips and Insights from 50 Years of Trading [AUDIO ONLY]
+स्रोत: transcript: Better System Trader · https://www.youtube.com/watch?v=AnEfV0S2KTY · Gemini ने पढ़ा 2026-12-27 20:04 UTC
 
 ## Point-by-point
-- Larry Williams 50 saal se zyada waqt se futures aur stock trading kar rahe hain aur 1987 me World Cup Trading Championship jeeti thi ($10,000 ko 1.1 million banaya tha).
-- Woh khud ko ek 'conditional trader' mante hain, yaani technical indicators lagane se pehle market ki fundamental/macro conditions (jaise valuation, COT reports, seasonality, cycles) ko dekhna zaroori hai.
-- Commitments of Traders (COT) report commercial hedgers (producers/smart money) aur retail speculators ke farq ko samajhne me madad kart करती hai; commercials kamzoriyon par khareedte hain aur mazbooti par bechte hain.
-- Multiple conditions ka combination zaroori hai: jaise combination lock kholne ke liye 3-4 numbers chahiye hote hain, waise hi ek achhe trade ke liye 3-4 conditions ka milna zaroori hai.
-- Money Management: Ek average trader ko apne poore account ka 2% se 4% tak hi ek trade par risk lena chahiye, jisse lagataar 4 haarne wale trades ke baad bhi account ka nuksaan control me rahe (approx 16% ya usse kam).
-- Position Sizing aur Risk: Championship jeetne ke liye log 10% tak risk lete hain, lekin normal trading me 2-4% risk sabse behtar hai taaki drawdown kam ho aur survival ho sake.
+- Larry Williams 50 saal se zyada futures aur stock trading kar rahe hain, aur unhone 1987 me World Cup Trading Championship jeeti thi ($10,000 ko $1.1 million me badla).
+- Woh khud ko 'Conditional Trader' kehte hain: sirf technical signals par trade nahi karna chahiye, balki pehle market ki fundamental/conditional sthiti (jaisevaluation, COT reports, seasonality) dekhni chahiye aur uske upar technical entry lagani chahiye.
+- Market ke tops aur bottoms alag tarike se bante hain: Market ko upar jaane me lamba samay lagta hai aur yeh fundamentals par banta hai, jabki bottom ghabrahat (panic) ke adhar par turant banta hai.
+- Money Management sabse bada badlaav hai: Har trade par account ka maximum 2% se 4% risk lena chahiye. Agar aap championship jeetna chahte hain toh 10% risk le sakte hain lekin normal trader ke liye 2-4% hi sahi hai taaki lagataar haarne par bhi account bacha rahe.
+- Position Sizing aur Time: Lambe trend ko pakadne ke liye choti position rakhna behtar hota hai kyunki time hamara dost hai.
+- Indicators ka kam se kam upyog karein: Zyadatar indicators (jaise Stochastics, RSI, CCI) ek hi baat kehte hain aur nirarthक (redundant) hain. Indicator ka ek nischit uddeshya hona chahiye (jaise cycle, accumulation, valuation maapne ke liye).
+- Backtesting aur Trust: Kisi bhi vichar ya strategy ko bina test kiye trade mat karo. Testing karne se hi system par aur khud par vishwas (confidence) banta hai.
 
 ## Niyam
-- [new/yes] Risk maximum 2% to 4% of total account capital per trade to survive losing streaks | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+- [known/yes] Risk maximum 2 to 4 percent of total account capital per trade | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya

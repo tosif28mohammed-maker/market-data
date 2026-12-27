@@ -1,24 +1,22 @@
-# Heikin Ashi Trend Strategy with 20 & 50 EMA, ADX, and RSI
-स्रोत: transcript: Market Udaan · https://www.youtube.com/watch?v=6uJNoshHAdY · Gemini ने पढ़ा 2026-12-27 17:52 UTC
+# Heikin Ashi Trend Strategy | Clean Trend Trading Without Noise
+स्रोत: transcript: Market Udaan · https://www.youtube.com/watch?v=6uJNoshHAdY · Gemini ने पढ़ा 2026-12-27 20:04 UTC
 
 ## Point-by-point
-- Intraday me 15-minute ya 30-minute ka timeframe use karein, aur swing trading ke liye 1 hour, 4 hour, ya daily timeframe use karein.
-- Chart par Heikin Ashi candles ka use karein taaki noise kam ho aur trend saaf dikhe.
-- Indicateurs: 20 EMA (Green), 50 EMA (Red), RSI (Relative Strength Index), aur ADX (Average Directional Index).
-- Sideवेज market ko pehchanne ke liye ADX indicator ka use karein; agar ADX 20 ke neeche hai toh market sideways hai aur trade avoid karein, agar ADX 25 ke upar hai toh clear trend hai.
-- Buy/Long setup: Price/CANDLE 20 EMA aur 50 EMA dono ke upar honi chahiye, candles green honi chahiye aur unke neeche wick (dandi) nahi honi chahiye.
-- Buy entry on pull-back: Price 20 EMA ke paas pullback kare (choti red candles banayein) aur phir strong green confirmation candle bane jiske upar wick na ho; confirmation candle ke high par entry lein.
-- Sell/Short setup: Price 20 EMA aur 50 EMA dono ke neeche honi chahiye, candles red honi chahiye aur unke upar wick nahi honi chahiye.
-- Sell entry on pull-back: Price 20 EMA ke paas pullback kare (choti green candles banayein) aur phir strong red confirmation candle bane; confirmation candle ke low par entry lein.
-- Stop-loss: Confirmation candle ke opposite end (low/high) ya 20 EMA line ke paas rakhein.
-- Target: Previous swing high/low ya minimum 1:2 risk-reward ratio.
-- Exit conditions: Jab opposite color ki strong candle bane, upper/lower wicks achanak se lambi banne lagein, ya RSI overbought/oversold se reverse ho jaye.
-- Risk management: Per trade maximum risk total capital ka 1% se 1.5% hona chahiye. Capital ko 5 parts me divide karein.
-- Monday ko pehla 1 ghanta trading avoid karein unke mutabiq high volatility ke chalte.
+- Use 15-minute or 30-minute charts for intraday trading, 1-hour, 4-hour, or daily charts for swing trading, and weekly charts to check the macro trend.
+- Use Heikin Ashi candles on the chart to reduce market noise and clearly visualize trends.
+- Apply 20 EMA (Green, thicker line) and 50 EMA (Red, thicker line) as moving average indicators.
+- Use RSI (Relative Strength Index) with default or customized settings (e.g., black line, 55 level reference for bullish confirmation).
+- Use ADX (Average Directional Index) to identify sideways markets and avoid traps; do not enter if ADX is below 20, and look for clear trends when ADX is above 25.
+- Buy Setup Conditions: Price/candel must be above both 20 EMA and 50 EMA, candle must be green with no lower wick, and a pullback to the 20 EMA with decreasing volume should occur followed by a strong confirmation green candle.
+- Sell Setup Conditions: Price/candle must be below both 20 EMA and 50 EMA, candle must be red with no upper wick, and a pullback to the 20 EMA with small green candles should occur followed by a strong confirmation red candle.
+- Entry Rule for Buy: Enter at the high of the confirmation green candle after a pullback near the 20 EMA.
+- Entry Rule for Sell: Enter when a red confirmation candle breaks the low of the pullback setup.
+- Stop-Loss Rule: Place stop-loss below the confirmation candle or near the 20 EMA line for buy trades, and above the confirmation candle or near the 20 EMA line for sell trades.
+- Target Rule: Aim for previous swing high/low or a minimum risk-reward ratio of 1:2.
+- Exit Conditions: Exit when a large opposing strong candle forms, sudden wicks appear on the opposite side, RSI reverses from overbought/oversold levels, or an opposite-colored candle forms with increasing volume.
+- Risk Management: Risk a maximum of 1% to 1.5% of total capital per trade, divide total capital into at least 5 parts, and strictly use a stop-loss. Stop trading for the day after two consecutive stop-loss hits.
 
 ## Niyam
-- [new/yes] Use 15-minute or 30-minute timeframe for intraday trading and 1 hour, 4 hour, or daily for swing trading with Heikin Ashi candles | entry: Not applicable | exit: Not applicable | stop: Not applicable
-- [new/yes] Avoid trading when ADX is below 20 indicating a sideways market; enter when ADX crosses above 20 or is above 25 | entry: Enter trend trade when ADX > 20 / 25 | exit: Exit when trend weakens or ADX drops below 20 | stop: Not applicable
-- [new/yes] Buy long on Heikin Ashi chart when price is above both 20 EMA and 50 EMA, candles are green with no lower wick, after a pullback to 20 EMA and a strong green confirmation candle, entering at the high of the confirmation candle | entry: High of the strong green confirmation candle after a pullback near 20 EMA | exit: Opposite strong red candle, upper wicks appearing, or RSI reversal | stop: Below confirmation candle or 20 EMA line
-- [new/yes] Sell short on Heikin Ashi chart when price is below both 20 EMA and 50 EMA, candles are red with no upper wick, after a pullback to 20 EMA and a strong red confirmation candle, entering at the low of the confirmation candle | entry: Low of the strong red confirmation candle after a pullback near 20 EMA | exit: Opposite strong green candle, lower wicks appearing, or RSI reversal | stop: Above confirmation candle or 20 EMA line
-- [new/yes] Avoid trading during the first 1 hour on Mondays due to high volatility and trap risks | entry: Do not trade in the first 1 hour on Monday | exit: Not applicable | stop: Not applicable
+- [new/yes] Trade intraday trends using Heikin Ashi candles on 15-minute or 30-minute charts with 20 EMA and 50 EMA filters | entry: Enter at the high of the confirmation green candle after a pullback to 20 EMA | exit: Exit when a strong opposite candle forms, RSI reverses, or 1:2 risk-reward is achieved | stop: Below the confirmation candle or near the 20 EMA line
+- [new/yes] Sell/Short intraday using Heikin Ashi candles on 15-minute or 30-minute charts when below 20 and 50 EMA | entry: Enter when a red confirmation candle breaks the low after a pullback to 20 EMA | exit: Exit when a green candle forms without a lower wick or RSI reverses from oversold | stop: Above the confirmation candle or near the 20 EMA line
+- [new/yes] Avoid trading or filter out sideways markets using ADX threshold of 20 | entry: Not applicable | exit: Not applicable | stop: Not applicable

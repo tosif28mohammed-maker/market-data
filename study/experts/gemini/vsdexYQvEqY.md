@@ -1,15 +1,17 @@
 # The Only Video You Need for Option Buying (Masterclass)
-स्रोत: transcript: stonkzz · https://www.youtube.com/watch?v=vsdexYQvEqY · Gemini ने पढ़ा 2026-12-27 17:52 UTC
+स्रोत: transcript: stonkzz · https://www.youtube.com/watch?v=vsdexYQvEqY · Gemini ने पढ़ा 2026-12-27 20:04 UTC
 
 ## Point-by-point
-- First half trading planning: Look at the previous day's buy swing and sell swing levels, and check where the market is trading relative to the current day's opening price.
-- Second half trading planning (after 12 PM): Analyze the current day's buy swing and sell swing, identify the day's open price, and observe whether the price is trading above or below the open price.
-- Support zone identification from swings: When a previous sell price or resistance is broken and the market retraces to test it, it acts as a support zone.
-- Candle body win condition for entries: Do not enter a trade when a candle just pushes with a wick; wait for a candle body to decisively break/win over the previous opposing swing high/low structure before taking a trade.
-- Handling incomplete wicks: Connect wick-to-wick to form rectangular supply/demand blocks if the body hasn't closed beyond the level yet.
-- Stop-loss placement rule: Place the stop-loss below the winning green candle (for long) or above the winning red candle / wick box, and if using limit orders vs market orders, stay consistent to avoid manual execution traps.
-- Profit booking rule: Set strict targets at previous swing boundaries and exit completely when the target is reached rather than waiting indefinitely or panicking.
+- First half trading planning: Compare current chart against previous day's buy swing and sell swing levels, and check market position relative to the current day's open price.
+- Second half trading planning (after 12 PM): Identify today's buy swing and sell swing levels from the morning session to find key support and resistance boundaries.
+- Support zone identification from price action: When a previous sell price/resistance is broken and the market retraces back to touch that zone (or wick it), it converts into a strong support level (market analogy: selling vegetable prices becoming buying base).
+- Candle body win confirmation rule: Do not take a trade merely on a touch or wick; wait for a candle body to decisively break and win over the opposing swing level before entering.
+- Time decay avoidance condition: If a market spends a long duration (e.g., 1 to 1.5 hours) consolidating inside a single candle range without breaking the opposing level, avoid trading to prevent options theta decay losses.
+- Stop-loss placement rule for candle breaks: Place stop-loss just below the candle that successfully won the opposing level, or below the specific wick/box zone if the breakout was tight.
+- Exit / Target rule: Set target strictly at the opposite major swing high or resistance level, and strictly exit once reached without overstaying for unrealistic points.
+- Consistency in order execution: Stick strictly to either limit orders or market orders uniformly; do not mix order execution styles across trades.
 
 ## Niyam
-- [new/yes] For first half trading, identify previous day's buy and sell swings and check price position relative to current day open | entry: When price breaks the previous day's open or swing level with body confirmation | exit: At opposite swing target | stop: Below the breakout candle or swing wick
-- [new/yes] For second half trading (after 12 PM), map current day's buy and sell swings and trade only after a candle body wins over the opposing swing level | entry: Enter when a candle body decisively breaks and closes beyond the current day's high/low swing structure | exit: At previous swing boundary / target | stop: Below the winning green candle body or wick
+- [new/yes] First half trading analysis: Use previous day's buy swing, sell swing, and today's open price to determine directional bias. | entry: Enter when price crosses today's open price and successfully breaks previous day's swing high/low. | exit: Exit at opposite swing high/resistance or when target is reached. | stop: Stop loss below the breakout candle or swing wick.
+- [new/yes] Second half trading analysis: Mark today's morning buy swing and sell swing after 12 PM to trade intraday bounces. | entry: Enter when price pulls back to today's morning support (converted from resistance) and shows a winning candle body close. | exit: Exit at the morning's high swing resistance. | stop: Stop loss below the support wick/box zone.
+- [new/yes] Candle body win filter before option buying entry: Avoid entering a trade if the opposing candle body has not been decisively conquered. | entry: Only enter after a candle body closes beyond the opposing swing/resistance level. | exit: Exit at predefined swing target. | stop: Stop loss below the winning candle.

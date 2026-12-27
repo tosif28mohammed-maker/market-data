@@ -1,12 +1,14 @@
-# Option Analysis Website : Top 5 Options Analysis Software & Website in India (2023)
-स्रोत: transcript: Trader For Tomorrow · https://www.youtube.com/watch?v=t7H2gYzjUy0 · Gemini ने पढ़ा 2026-12-27 17:52 UTC
+# Option Analysis Website : Top 5 Options Analysis Software & Website in India
+स्रोत: transcript: Trader For Tomorrow · https://www.youtube.com/watch?v=t7H2gYzjUy0 · Gemini ने पढ़ा 2026-12-27 20:04 UTC
 
 ## Point-by-point
-- Sensibull: Virtual trade feature, Easy Option page where user inputs view (up, down, neutral) to get option trades, execute via broker basket, 30-day profit challenge for brokerage refund, Stock Startegy tool for stock options based on view, WhatsApp alert feature for price conditions.
-- Opstra: Option simulator feature with date/time backtesting and 5-minute replay buttons, Option analytics feature showing maximum open interest (OI) on call and put sides and distance from current price, price vs position data charts.
-- My11circle/My FNO: F&O scanner platform with filters for Nifty, BankNifty, or all stocks, timeframes, parameters like PCR and support building, stock options max OI strike data.
-- I Charts: Intraday options trading platform with Total Put Call Open Interest data (historical data up to 4 years), time frame changes, and export to Excel. Strategy rule from transcript: Watch for Total Put Call OI value crossing 1 crore in the first half-hour (30 mins to 1 hour). If positive value, wait for price to come to support on Nifty chart and buy Nifty futures for a scalp move; if negative value, take the opposite short trade.
-- Vchartz: Advanced F&O analysis platform with Q-indicators like Buyer Initiated Quantity (market price buying) and Seller Initiated Quantity, Max OI strike tracker, automated Trade Triggers indicator showing past trade performance, Results analysis tool for pre/post earnings performance, Seasonal analysis tool for monthly historical returns, and multi-leg option strategy plotting on TradingView charts.
+- Sensibull virtual trade, easy option page, 30-day test refund challenge, smart option, WhatsApp alert feature
+- Opstra option simulator (like replay mode), backtest options strategies, options active tool (max open interest strike on call and put side), price distance from strike, F&O data analysis with chart
+- MyFno F&O scanner platform, filter by Nifty/BankNifty/stock, PCR filter, support build up filter
+- iCharts data-based intraday option trading, total put-call open interest data, historical data up to 4 years, time-wise open interest data, option chain highest/lowest value highlight
+- BullSeek F&O analysis platform, buyer/seller initiated quantity indicator (order flow), max OI strike and distance, trend indicator, quarterly results analysis tool, monthly seasonality pattern tool
 
 ## Niyam
-- [new/yes] Total Put Call OI value crossing 1 crore in the first half-hour to one hour: if positive, buy Nifty futures at support for a scalp; if negative, short. | entry: Buy Nifty futures at a support level if Total Put Call OI value is positive (>1 crore) in the first 30-60 mins; short if negative | exit: Scalp move exit (number nahi diya) | stop: number nahi diya
+- [new/no] Sensibull ke 30-day test me part lekar agle 30 din profitable rehne par fees refund prapt karein | entry: Sensibull 30-day test start | exit: 30 days completion | stop: number nahi diya
+- [new/yes] Total Put-Call Open Interest data me pehle aadhe-ek ghante me agar 1 crore se upar positive value aaye aur tezi ho, toh Nifty futures me support par price aane par scalping ke liye buy karein | entry: Support price level on Nifty chart after positive 1+ crore OI value | exit: Scalp target reached | stop: number nahi diya
+- [new/yes] Total Put-Call Open Interest data me pehle aadhe-ek ghante me agar 1 crore se upar negative value aaye aur giravat ho, toh Nifty futures me resistance par price aane par short karein | entry: Resistance price level on Nifty chart after negative 1+ crore OI value | exit: Scalp target reached | stop: number nahi diya

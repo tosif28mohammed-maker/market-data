@@ -1,25 +1,21 @@
 # Investment Mistakes 2026: नए साल में न दोहराएं निवेश की ये गलतियां! | Money Guru
-स्रोत: transcript: Zee Business · https://www.youtube.com/watch?v=pYazAtcnqI8 · Gemini ने पढ़ा 2026-12-27 17:52 UTC
+स्रोत: transcript: Zee Business · https://www.youtube.com/watch?v=pYazAtcnqI8 · Gemini ने पढ़ा 2026-12-27 20:04 UTC
 
 ## Point-by-point
-- Recency bias se bachein: Pichle saal ya mahino me jis asset class (jaise Gold, US equities) ya market segment (jaise Small Cap) ne achha perform kiya hai, sirf uske peechhe bhagkar naya nivesh na karein.
-- Past performance dekh kar fund na chunein: Kal ka winner aaj ka loser ho sakta hai (winners rotate), isliye sirf pichle saal ke return ke adhar par fund na kharidein.
-- Sectoral aur Thematic funds se door rahein: Ye cyclic hote hain aur inme entry-exit ka timing theek se dekhna padta hai, jo aam niveshak ke liye mushkil hota hai.
-- Asset allocation banaye rakhein: Portme folio me asset allocation tay karein (jaise lagbhag 55% Large Cap, 22-23% Mid Cap aur baaki Small Cap ya apni zaroorat ke mutabiq) aur is sthirta ko banaye rakhein.
-- Passive funds ke mukable Active funds chunein: Agar investment horizon lamba hai, toh active management funds chunein kyunki India jaise market me benchmark se upar (alpha) banane ki guंजाइश kaafi high hoti hai.
-- NFO (New Fund Offer) me ₹10 ki NAV ko sasta samajh kar na khridein: NFO ka matlab sasta nahi hota kyunki underlying stocks wahi purane hote hain; naye fund me koi track record nahi hota.
-- Kam se kam 3 saal ka track record dekhein: Koi bhi mutual fund ya scheme chunne se pehle uska kam se kam 3 saal ka rolling return aur fund manager ka process check karein.
-- Market ki giraawat ya sideways market me SIP band na karein: SIP ko beech me rokne ya discontinue karne se compounding ruk jati hai aur expenses/loss badh sakta hai.
-- Giraawat ko sale ki tarah dekhein: Jab market negative ho ya correction aaye, tab SIP ya nivesh rokne ke bajaye ise ek achhe mauke (sale) ki tarah dekhein aur nivesh jari rakhein.
-- Portfolio ki unnecessary churning ya switching na karein: Har fund ka ek cycle hota hai, isliye bina baat ke funds ke beech switch ya bar-bar badlav na karein.
-- Sal me kam se kam ek baar portfolio review zaroor karein: Har saal naye saal ya kisi tay samay par portfolio ka review karein taaki over-overlapping ya asset mismatch se bacha ja sake.
+- Resency bias ke chalte sirf pichle kuch mahino ya saal me accha perform karne wale asset class (jaise gold, silver) ya segment (jaise small cap) me over-allocate ya chase na karein.
+- Past performance ya pichle saal ke winner fund ko dekh kar investment decision na lein; kal ka winner aaj ka loser ho sakta hai.
+- Sectoral ya thematic funds se aam niveshak (investor) ko door rehna chahiye kyunki inme entry aur exit ki timing theek karna bohot mushkil hota hai.
+- Small cap me over-allocation (jaise portfolio ka 50-60% small cap hona) se bachein agar pehle se allocation theek hai toh aur zyada na jodein.
+- Passive funds (index funds) ki jagah active management funds ko chunein kyunki India jaise market me active funds ke paas benchmark se upar (positive alpha) banane ki kaafi gunjaish hoti hai.
+- NFO (New Fund Offer) me ₹10 ki NAV ko sasta ya mauka samajh kar invest na karein; NFO me naye stocks nahi hote aur purana track record bhi nahi hota.
+- Kisi bhi mutual fund me invest karne se pehle uska kam se kam 3 saal ka track record aur rolling returns zaroor check karein.
+- Market me utaar-chadhaw (volatility) ya negative returns ke samay apni SIP (Systematic Investment Plan) ko bilkul band na karein, kyunki ye market ki 'sale' jaisa hai jisme zyada units milti hain.
+- Portfolio ka asset allocation pehle tay karein (jaise lagbhag 55% large cap, 22-23% mid cap aur bacha hua small cap) aur saal me kam se kam ek baar portfolio review karein.
+- Funds ke beech me unnecessary switching ya portfolio churning karne se bachein aur har fund ko apna cycle pan-out karne ke liye samay dein.
 
 ## Niyam
-- [known/no] Avoid investing based purely on recency bias or chasing last year's top-performing asset class or market segment | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
-- [known/no] Do not buy sectoral or thematic funds unless you are a professional due to cyclical nature and difficult entry-exit timing | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
-- [new/yes] Maintain a structured market segment asset allocation such as roughly 55% in Large Cap, 22-23% in Mid Cap, and the rest in Small Cap | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
-- [new/no] Choose actively managed mutual funds over passive index funds for long-term horizons to capture alpha in the Indian market | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
-- [new/yes] Avoid New Fund Offers (NFOs) where NAV is 10 and instead choose funds with at least 3 years of demonstrated track record | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
-- [new/yes] Do not discontinue or stop SIPs during market downturns, sideways phases, or negative return years | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
-- [new/no] Conduct portfolio review at least once a year to check for overlapping funds and asset allocation alignment | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
-- [new/no] Avoid unnecessary switching or churning between mutual fund schemes to allow the fund cycle to play out | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+- [known/no] Avoid investing in top-performing sectors or thematic/sectoral funds based on recency bias without professional timing. | entry: Not applicable | exit: Not applicable | stop: number nahi diya
+- [known/no] Choose active management funds over passive/index funds in India to capture positive alpha and excess returns over the benchmark. | entry: Select actively managed mutual funds with positive alpha history | exit: Exit when fund consistently underperforms | stop: number nahi diya
+- [known/no] Do not invest in New Fund Offers (NFOs) just because the NAV is Rs 10; always check for a demonstrated track record of 3+ years. | entry: Invest only in funds with 3+ years of demonstrated consistent performance | exit: Not applicable | stop: number nahi diya
+- [known/no] Never discontinue or stop SIPs during market downturns or sideways phases; continue accumulating units during volatility. | entry: Continue regular monthly SIP dates irrespective of negative market returns | exit: Not applicable | stop: number nahi diya
+- [known/no] Maintain a disciplined market segment asset allocation such as approximately 55% in large cap, 22-23% in mid cap, and the remaining in small cap. | entry: Rebalance portfolio to target allocation (55% large cap, 22-23% mid cap, remainder small cap) | exit: Rebalance when asset class over-allocates | stop: number nahi diya
