@@ -1,6 +1,6 @@
-# Group + per-share re-test — robot (2026-12-26)
+# Group + per-share re-test — robot (2026-12-27)
 
-Niyam jaanche: 886 | SUCCESS (koi group ya kai shares par, placebo se zyada): 285 | FAIL: 590
+Niyam jaanche: 918 | SUCCESS (koi group ya kai shares par, placebo se zyada): 295 | FAIL: 612
 
 ## SUCCESS list (aage Claude judge kare; holdout column dekho)
 
@@ -289,6 +289,16 @@ Niyam jaanche: 886 | SUCCESS (koi group ya kai shares par, placebo se zyada): 28
 - AI-48F3AF close above 200 sma rsi 5 declining below 30 buy: groups [IND:Oil Gas & Consumable Fue(V+0.54/H-1.279);IND:Construction(V+0.65/H-0.06);IND:Consumer Durables(V+0.86/H0.329)] | shares 31 (tukke se ~5.0)
 - AI-621E75 close above 200 sma triple rsi 5 below 30 buy: groups [IND:Oil Gas & Consumable Fue(V+0.26/H-0.842);IND:Construction(V+1.16/H0.29);IND:Consumer Durables(V+0.76/H1.146);IND:Metals & Mining(V+0.09/H-0.152)] | shares 32 (tukke se ~3.3)
 - AI-05CF64 martingale overbought oversold reversal: groups [nan] | shares 16 (tukke se ~2.0)
+- AI-BFC170 buy large-cap private sector banks on market correction: groups [IND:Oil Gas & Consumable Fue(V+0.28/H0.126);IND:Consumer Durables(V+0.41/H0.599);IND:Healthcare(V+0.15/H1.051)] | shares 18 (tukke se ~19.7)
+- AI-AD0EC7 Gold June low break triggers short: groups [TOP50(V+0.41/H0.011);LARGE(V+0.39/H0.025)] | shares 16 (tukke se ~18.0)
+- AI-F13030 long pullback to 21 ema with 8 ema above 21 ema: groups [IND:Consumer Durables(V+0.52/H0.451)] | shares 10 (tukke se ~3.7)
+- AI-F3302B short pullback to 21 ema with 8 ema below 21 ema: groups [TOP50(V+0.61/H0.309);LARGE(V+0.78/H-0.068);MID(V+0.56/H0.4);IND:Telecommunication(V+0.42/H0.65)] | shares 24 (tukke se ~21.0)
+- AI-E688AF vcp pattern with decreasing volume: groups [SMALL(V+0.29/H-0.12)] | shares 7 (tukke se ~5.7)
+- AI-83AACF short bharti airtel below 20 and 50 dma: groups [TOP50(V+0.48/H-0.059);LARGE(V+0.56/H0.186);MID(V+0.39/H0.24)] | shares 23 (tukke se ~7.7)
+- AI-B6540D sell bajaj finance below 10 and 20 dma: groups [TOP50(V+0.54/H0.12);LARGE(V+0.57/H0.114)] | shares 15 (tukke se ~12.7)
+- AI-C03A07 short havells lower top lower bottom pattern: groups [TOP50(V+0.53/H0.134)] | shares 19 (tukke se ~15.7)
+- AI-DC2391 adani enterprises support breakdown short: groups [TOP50(V+1.03/H-0.034)] | shares 28 (tukke se ~19.0)
+- AI-A28D2C dmart short on weak structural trend: groups [TOP50(V+5.96/H2.97);LARGE(V+4.43/H1.986)] | shares 21 (tukke se ~16.3)
 
 ## FAIL list (kahin nahi chala — kisi group me bhi nahi, shares placebo jitne)
 
@@ -882,3 +892,25 @@ Niyam jaanche: 886 | SUCCESS (koi group ya kai shares par, placebo se zyada): 28
 - AI-4B677D breakout after 3-6 month range
 - AI-B3C0F6 volume > 3x avgvol(20) breakout
 - AI-308AE8 silver breakout 52.5 3 days volume > avgvol
+- AI-06A717 silver two-day close breakout above 43.5
+- AI-9070BD silver break below 40 for consecutive days
+- AI-C2D528 Gold futures higher low breakout
+- AI-044C8E Spot gold higher low breakout
+- AI-485A19 momentum stock selection relative strength volume breakout rsi
+- AI-FB5154 hull suite 55 daily long entry and exit
+- AI-C24EC2 pullback and tight congestion breakout entry
+- AI-03E0EC tight flag long breakout after rally
+- AI-682BDA gold bullish recovery above 3800
+- AI-F45F34 techno electric sideways range bullish bias buy
+- AI-60F801 axis bank bearish engulfing pullback short
+- AI-B8B1E0 divis lab bullish flag continuation buy
+- AI-86E6D7 glenmark life rounding bottom breakout buy
+- AI-5AF8F0 rec futures momentum continuation buy
+- AI-93858A close above hh 20 volume surge buy
+- AI-61167E close above hh 20 buy
+- AI-283EEB max healthcare long position setup
+- AI-16CC7A mankind pharma long position setup
+- AI-4A403D mahindra and mahindra buy on dips
+- AI-D1BE3A fixed price breakout long trade
+- AI-B6ED3B outperformance and all time high momentum long
+- AI-876350 sensibull heatmap volume spike intraday stocks filter
