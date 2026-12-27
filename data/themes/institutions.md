@@ -1,122 +1,120 @@
-# Badi sansthayein — 2026-12-22 (pichhle 7 din)
+# Badi sansthayein — 2026-12-27 (pichhle 7 din)
 
 ## IMF World Economic Outlook
-- Global economic outlook: how much more resilience in 2027? - CaixaBank Research (Tue, 15 Dec 2026)
-- 5 questions that shaped growth and competitiveness in 2026 - World Economic Forum (Fri, 18 Dec 2026)
-- IMF approves release of $900 million for Argentina, urges global debt market return - Reuters (Wed, 16 Dec 2026)
-- Global economy enters 2027 increasingly dependent on AI investment, Atradius says - Yahoo Finance (Thu, 17 Dec 2026)
+- AI investment props up global growth, but war and debt threaten outlook, IMF says - DD News (Fri, 25 Dec 2026)
+- IMF raises India’s growth forecast to 7% for 2026, keeps it among fastest-growing major economies - DD News (Fri, 25 Dec 2026)
+- IMF warns on Ukraine debt despite $1.6 billion funding as war drags on - Reuters (Tue, 22 Dec 2026)
+- Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia - CNBC (Wed, 23 Dec 2026)
 
 ## World Bank report growth
-- World Bank raises India’s FY27 growth forecast to 7.1% from 6.6% - DD News (Mon, 21 Dec 2026)
-- Tajikistan Economic Update 2026 - World Bank Group (Wed, 16 Dec 2026)
+- World Bank projects slowdown in Afghanistan’s economy in 2026 - VOA - Voice of America English News (Tue, 22 Dec 2026)
+- India’s growth momentum stays strong: World Bank - DD News (Thu, 24 Dec 2026)
+- India’s Progress towards Poverty Reduction and Inclusive Growth - Press Information Bureau (Fri, 25 Dec 2026)
 - World Bank raises China's 2026 growth forecast to 4.5%, upgrades outlook for services sector - Global Times (Mon, 21 Dec 2026)
-- India’s Progress towards Poverty Reduction and Inclusive Growth - Press Information Bureau (Sun, 20 Dec 2026)
 
 ## World Economic Forum Davos
-- Timeline of the WEFs Annual Meeting in Davos - World Economic Forum (Thu, 17 Dec 2026)
-- Some of the trending terms you might hear at Davos 2027 - World Economic Forum (Wed, 16 Dec 2026)
-- Davos Debrief: Insights on the 2027 World Economic Forum - Chicago Council on Global Affairs (Wed, 16 Dec 2026)
+- Curious about what happens at Davos? Here’s everything you need to know - World Economic Forum (Tue, 22 Dec 2026)
+- Exclusive | Klaus Schwab Left a Year Ago, but Is Still Trying to Steer the World Economic Forum - WSJ (Wed, 23 Dec 2026)
 - Outgoing ECB chief Lagarde named World Economic Forum chief - AFP.com (Sun, 20 Dec 2026)
+- AM27 Trailer 3 - Watch the Latest Preview - World Economic Forum (Wed, 23 Dec 2026)
 
 ## OECD economic outlook
-- The story behind a product doesn’t stop at the border - OECD (Thu, 17 Dec 2026)
-- What’s happening this week in economics? - Deloitte (Wed, 16 Dec 2026)
+- International trade statistics: trends in second quarter 2026 - OECD (Mon, 21 Dec 2026)
 - OECD hikes global growth outlook despite energy shock - AFP.com (Sun, 20 Dec 2026)
-- India’s Progress towards Poverty Reduction and Inclusive Growth - Press Information Bureau (Fri, 18 Dec 2026)
+- What’s happening this week in economics? - Deloitte (Tue, 22 Dec 2026)
+- India’s Progress towards Poverty Reduction and Inclusive Growth - Press Information Bureau (Wed, 23 Dec 2026)
 
 ## IEA report energy
-- Executive summary - World Energy Employment 2026 - IEA - International Energy Agency (Tue, 15 Dec 2026)
-- Global coal demand rises in 2026 as Hormuz crisis pushes up natural gas prices - IEA - International Energy Agency (Thu, 17 Dec 2026)
-- Electricity Jobs Drive Global Energy Employment Growth; India Records 7.7% Rise in 2025: IEA - Saur Energy (Tue, 15 Dec 2026)
-- Photo Album - Press Information Bureau (Thu, 17 Dec 2026)
+- Policy priorities at the intersection of zero waste and energy systems decarbonisation - IEA - International Energy Agency (Sat, 26 Dec 2026)
+- Photo Album - Press Information Bureau (Wed, 23 Dec 2026)
+- Shripad Yesso Naik Leads Indian Delegation to Singapore International Energy Week 2026, Holds Bilateral Talks - DD News (Thu, 24 Dec 2026)
+- IEA Chief Warns Iran War Will Reshape Global Energy for 25 Years - Crude Oil Prices Today | OilPrice.com (Wed, 23 Dec 2026)
 
 ## WTO trade forecast
-- 4 trade and investment trends that shaped 2026 - World Economic Forum (Fri, 18 Dec 2026)
+- World trade growth set to slow to 1.9% this year, Iran war may weigh more, says WTO - DD News (Fri, 25 Dec 2026)
 - Trump’s tariff roller coaster: How it could reshape global trade in 2027 - The Financial Express (Sun, 20 Dec 2026)
-- China’s WTO accession was no mistake. Politicizing it is - Global Times (Tue, 15 Dec 2026)
-- What’s happening this week in economics? - Deloitte (Wed, 16 Dec 2026)
+- What’s happening this week in economics? - Deloitte (Tue, 22 Dec 2026)
+- Artificial Intelligence is reshaping global trade - NOW Grenada (Mon, 21 Dec 2026)
 
 ## G20 summit agreement
-- US, Vietnam Conclude Trade Agreement on Sidelines of G20 Summit - The Diplomat – Asia-Pacific Current Affairs Magazine (Tue, 15 Dec 2026)
-- President Trump’s Blockbuster G20 Summit Delivers Historic Trade and Security Wins for America - The White House (.gov) (Wed, 16 Dec 2026)
-- Takeaways from the G20 Summit in Miami - CSIS | Center for Strategic and International Studies (Wed, 16 Dec 2026)
-- Trump Says Putin Wants Ukraine Deal More Than Zelenskyy As G20 Summit Ends In Division - Radio Free Europe/Radio Liberty (Wed, 16 Dec 2026)
+- PM Modi pushes trade, technology ties in Miami ahead of G20 Summit - DD News (Sat, 26 Dec 2026)
+- India-US Trade Deal Announcement Could Come During G20 Summit - INDIA New England News (Thu, 24 Dec 2026)
+- Trump administration says the US and China agree to extend their trade truce for six months - The New Indian Express (Thu, 24 Dec 2026)
+- Kazakhstani Officials on G20 Summit & Eurasian Geopolitics - C-SPAN (Mon, 21 Dec 2026)
 
 ## Federal Reserve Powell
-- Fed chair Jerome Powell says he will stay on central bank's board after term expires next month - ABC News - Breaking News, Latest News and Videos (Fri, 18 Dec 2026)
-- Justice Department Closes Inquiry of Federal Reserve Pushed by Trump - The New York Times (Tue, 15 Dec 2026)
-- Federal Reserve independence triumphs over Donald Trump - Financial Times (Tue, 15 Dec 2026)
-- Credit Fed Chair Kevin Warsh for defying Donald Trump's interest-rate bluster - The Korea Times (Thu, 17 Dec 2026)
+- Trump and Federal Reserve set for confrontation in 2027 - The Hill (Sat, 26 Dec 2026)
+- Trump calls Federal Reserve biggest US problem - Free Malaysia Today (Thu, 24 Dec 2026)
+- Global Stocks retreat on Iran, AI concerns as Fed meeting looms - DD News (Wed, 23 Dec 2026)
+- Blockchain Bites: The Senator for blockchain?;US Federal Reserve chairman hints at CBDC action; China crypto crackdown; HSBC report: CBDC could be better than stablecoins; NZ Reserve Bank seeks public opinion on CBDCs - Legal 500 (Tue, 22 Dec 2026)
 
 ## ECB Lagarde rates
-- Lagarde defends ECB hike, warns of 'cloud of uncertainty' - Euronews.com (Thu, 17 Dec 2026)
-- ECB hikes interest rates again and brings deposit rate to 2.75% - ING THINK Economic and financial analysis | ING THINK (Thu, 17 Dec 2026)
-- ECB Hikes Rates as BoE Remains Firm - Global Finance Magazine (Thu, 17 Dec 2026)
-- ECB raises interest rates a quarter point to 2.75% - Financial Times (Thu, 17 Dec 2026)
+- ECB set to close tumultuous year with third rate hike - AFP.com (Mon, 21 Dec 2026)
+- ECB likely to raise rates again at start of the de Cos era - Financial Times (Tue, 22 Dec 2026)
+- Lagarde Pushes Digital Euro Law as ECB Readies 2027 Pilot - CoinMarketCap (Sun, 20 Dec 2026)
+- ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears - https://internationalfinance.com/ (Mon, 21 Dec 2026)
 
 ## RBI governor policy
-- RBI chief presses pause button on rate cuts - bfsi.economictimes.indiatimes.com (Fri, 18 Dec 2026)
-- Rate cut off the table for now but no 'preset path': RBI Governor Malhotra - Business Standard (Fri, 18 Dec 2026)
-- India rate panel favoured forceful hike to anchor inflation expectations, minutes show - Reuters (Fri, 18 Dec 2026)
-- RBI Governor Sanjay Malhotra rules out rate cuts for now, says inflation to remain above 4% target - The Economic Times (Fri, 18 Dec 2026)
+- RBI keeps repo rate unchanged at 5.25% in first policy of FY27 after ceasefire in West Asia conflict - DD News (Thu, 24 Dec 2026)
+- RBI Governor-led FSDC sub-committee reviews financial stability risks, stresses monitoring of weather uncert.. - cfo.economictimes.indiatimes.com (Wed, 23 Dec 2026)
+- RBI’s ‘Samvad 2026’ kicks off, focuses on monetary policy, AI and financial stability - DD News (Fri, 25 Dec 2026)
+- RBI Governor Sanjay Malhotra-led FSDC panel flags global risks, pushes KYC simplification - The Economic Times (Mon, 21 Dec 2026)
 
 ## Union Cabinet approves
-- Small and Medium Enterprises Growth Fund - Press Information Bureau (Sat, 19 Dec 2026)
-- Union Cabinet approves Integrated Transport and Logistics Authority - News On AIR (Thu, 17 Dec 2026)
-- Cabinet approves Rs 10,000 crore commitment for SME Growth Fund - DD News (Mon, 21 Dec 2026)
-- Union Cabinet approves Sagarmala 2.0 with Rs 8,872.85 Cr outlay for the period of 10 years - AgroSpectrum India (Fri, 18 Dec 2026)
+- Cabinet approves five-year extension of Stand-Up India Scheme, targets 2.5 lakh new entrepreneurs - DD News (Sat, 26 Dec 2026)
+- Union Cabinet approves two new railway lines in Odisha in Public-Private Partnership mode - News On AIR (Sat, 26 Dec 2026)
+- Cabinet approves revamped model bilateral investment treaty to boost foreign investment - The Hindu (Fri, 25 Dec 2026)
+- Union Cabinet approves widening of Hyderabad-Vijayawada NH-65 to 6 lanes - The New Indian Express (Thu, 24 Dec 2026)
 
 ## NITI Aayog report
-- NMP 2.0 could add ₹40 lakh crore to GDP over next decade: NITI Aayog report - DD News (Thu, 17 Dec 2026)
-- NITI Aayog India Launches report on Role & Future of Dredging in Maritime Infrastructure - DredgeWire (Fri, 18 Dec 2026)
-- NITI Aayog Dredging Report News - Maritime Gateway (Thu, 17 Dec 2026)
-- NITI Aayog report sizes India's dredging needs, seeks domestic dredger push - Decode Civils (Thu, 17 Dec 2026)
+- NITI Aayog releases report highlighting surge in women’s participation in India’s credit market - DD News (Fri, 25 Dec 2026)
+- More research funding not enough to commercialise innovation in India: NITI Aayog report - ET Education (Wed, 23 Dec 2026)
+- NITI Aayog looks to widen research translation beyond top institutes - Business Standard (Wed, 23 Dec 2026)
+- NITI Aayog IRTS Report: IIT Bombay, IISc Lead HEI Rankings - Elets Technomedia (Thu, 24 Dec 2026)
 
 ## China State Council stimulus
-- China has moved five times to steady its stocks. The CSI 300 is back where it started - TradingView (Wed, 16 Dec 2026)
 - Europe's Three-Year Sanctions Lock-In Turns Reserve Custody Into a Geopolitical Test - IndraStra Global (Mon, 21 Dec 2026)
-- Morgan Stanley: This Round of A-Share Lows May Have Passed; More Sustainable Gains Require Two Conditions - BigGo Finance (Tue, 15 Dec 2026)
 - China’s Domestic Economy Is Close to Recession - Blog de Daniel Lacalle (Sun, 20 Dec 2026)
+- Afternoon Briefing: Is China’s ‘national team’ losing its market magic? - 联合早报 (Tue, 22 Dec 2026)
 
 ## BlackRock outlook 2027
-- From Pimco to BlackRock, the Top Emerging-Market Trades for 2027 - Bloomberg.com (Mon, 21 Dec 2026)
 - Markets Brief: 2027 Outlook Highlights from Vanguard, Capital Group, and BlackRock - Morningstar (Mon, 21 Dec 2026)
-- AI adoption to boost US stocks in 2027, BlackRock's Wei Li says - Reuters (Thu, 17 Dec 2026)
+- From Pimco to BlackRock, the Top Emerging-Market Trades for 2027 - Bloomberg.com (Mon, 21 Dec 2026)
 - BlackRock sees opportunities beyond AI buildout as electrification gains momentum - The Economic Times (Sun, 20 Dec 2026)
+- Global Investment Outlook for 2027: What Goldman Sachs, BlackRock, J.P. Morgan, UBS and Others Expect - Inventure.com.ua. (Wed, 23 Dec 2026)
 
 ## Goldman Sachs India outlook
-- India Inc’s likely to raise over $60 billion in 2027: Goldman Sachs - The Economic Times (Thu, 17 Dec 2026)
-- Jefferies sees Indian equities outperforming EM peers in 2027, sets Nifty target at 29,500 - Reuters (Wed, 16 Dec 2026)
-- Bandhan Bank holds Goldman Sachs India Financials Virtual Corporate Day 2026 meet - scanx.trade (Wed, 16 Dec 2026)
-- Goldman Sachs 2027 Outlook Looks Past AI for Income, Growth - ETF Trends (Thu, 17 Dec 2026)
+- Goldman Sachs now sees a 1-in-5 chance of US recession. Here's what that number really means for jobs, sav - The Economic Times (Sun, 20 Dec 2026)
+- Gold price forecast 2027: Can bullion rebound to $5,000? What UBS, Morgan Stanley, Goldman, World Bank and others expect - Livemint (Wed, 23 Dec 2026)
+- Eicher Motors, Sansera, TMPV, Ashok Leyland: Goldman Sachs Revises Targets On 11 Auto Stocks, Six Get Hikes And Five Face Cuts - NDTV Profit (Thu, 24 Dec 2026)
+- Goldman Sachs expects sustainable finance activity to exceed $1 trillion in coming years - https://www.indiagazette.com/ (Sun, 20 Dec 2026)
 
 ## McKinsey report industry
-- Economic conditions outlook, 2026 - McKinsey & Company (Fri, 18 Dec 2026)
-- India’s Electrical Equipment Industry Could Touch $235 Billion by 2035: McKinsey - DD News (Mon, 21 Dec 2026)
-- Telecom operators may look beyond connectivity to drive next phase of growth: McKinsey - ET Telecom (Mon, 21 Dec 2026)
-- Europe’s Industrial Crisis Is Not a Labour Cost Problem - Social Europe (Wed, 16 Dec 2026)
+- AI shopping agents set to reshape consumer buying, forcing brands to rethink digital visibility: McKinsey - ET Enterprise AI (Sat, 26 Dec 2026)
+- Airlines earn barely more than a cup of coffee per passenger as premium travel reshapes profits: McKinsey - The Economic Times (Sun, 20 Dec 2026)
+- Asset Management Industry Growth and Market Paradoxes 2024 Raya Benta Banner Year McKinsey Demand dispersion selection active ETF private capital business model innovation firm metrics trends legacy products public private markets scale yields mar - Funds Society (Mon, 21 Dec 2026)
+- Why Most OEM Aftermarket Revenue Stays Invisible to the CFO - Nasscom (Tue, 22 Dec 2026)
 
 ## Morgan Stanley India strategy
-- Carlsberg India secures Rs 1,102 crore from anchor investors; Rs 3,673-crore IPO all set to open - ET BrandEquity (Fri, 18 Dec 2026)
-- Morgan Stanley (MS) Makes Preferred Equity Investment in Colovore - TradingView (Thu, 17 Dec 2026)
-- Acko IPO: Digital Insurer Files Draft Papers for ₹1,250 Crore Fresh Issue as Amazon and Lightspeed Prepare to Sell Shares - Kotak Neo (Tue, 22 Dec 2026)
-- Lenskart block deal: Societe Generale, Morgan Stanley unit, others buy shares worth Rs 901 crore. Who were - The Economic Times (Fri, 18 Dec 2026)
+- 2027 outlook: Why stock-specific bets and domestic growth may drive market returns - The Economic Times (Thu, 24 Dec 2026)
+- AI infrastructure deals set to accelerate in 2027 despite higher funding costs - ET CIO (Thu, 24 Dec 2026)
+- PVA TePla AG (TPE) Morgan Stanley Reports 14.92% Total Position - TradingView (Fri, 25 Dec 2026)
+- Piyush Goyal concludes Japan visit, pushes for greater Japanese investment in India’s semiconductor, technology sectors - DD News (Fri, 25 Dec 2026)
 
 ## Nvidia TSMC capex guidance
-- TSMC Is the 1 AI Chip Stock to Hold to 2030, Fool Says - shattered.io (Thu, 17 Dec 2026)
-- Cathie Wood's Ark Invest Loads Up on Nvidia and TSMC as Meta's AI Spending Surge Validates the Bet - BigGo Finance (Sun, 20 Dec 2026)
-- TSMC Q3 profit up 69% as AI demand breaks old cycle - scanx.trade (Fri, 18 Dec 2026)
-- What Is TSMC CoWoS Packaging and Why Is It an AI Chip Bottleneck? - I/O Fund (Mon, 21 Dec 2026)
+- Barclays survey finds 73% of investors expect AI spending to peak by 2028 - Startup Fortune (Tue, 22 Dec 2026)
+- Super Micro's Margin Problem Behind SpaceX's $250 Billion Chip Order - Longbridge (Fri, 25 Dec 2026)
+- Taiwan Semiconductor Manufacturing (NYSE:TSM) Stock Forecast & Analyst Predictions - Simply Wall St (Mon, 21 Dec 2026)
 
 ## sovereign wealth fund invests India
-- QUESTION NO-1483 INVESTMENT IN INDIA - Ministry of External Affairs (Thu, 17 Dec 2026)
-- Fewer sovereign funds among registered FPIs, though assets resilient - Business Standard (Thu, 17 Dec 2026)
-- Small and Medium Enterprises Growth Fund - Press Information Bureau (Sat, 19 Dec 2026)
+- Small and Medium Enterprises Growth Fund - Press Information Bureau (Sat, 26 Dec 2026)
+- Marubeni Enters India’s Real Estate Asset Management Business Alongside MTK and Signs Memorandum of Understanding with KRL to Explore Broader Collaboration - Marubeni Corporation (Tue, 22 Dec 2026)
 - From Market Fixer to Market Maker: Advancing India's RDI Scheme - orfonline.org (Mon, 21 Dec 2026)
+- Foreign Investment in India’s Pension Sector: Aligning India’s Legal Framework - Lexology (Thu, 24 Dec 2026)
 
 ## PLI scheme approval
-- Manufacturing Momentum:Building a Self-Reliant India - Press Information Bureau (Thu, 17 Dec 2026)
-- Government Approves 96 Companies Under Textile PLI Scheme; ₹12,822 Crore Investment Expected - DD News (Mon, 21 Dec 2026)
-- Electronics Components Manufacturing Scheme - Press Information Bureau (Sun, 20 Dec 2026)
-- Ola Electric secures ₹7,240 cr PLI incentives through 2031 - scanx.trade (Sat, 19 Dec 2026)
+- Manufacturing Momentum:Building a Self-Reliant India - Press Information Bureau (Thu, 24 Dec 2026)
+- Centre approves Rs 25,938 crore PLI scheme to boost India's auto and auto component industry - The Economic Times (Wed, 23 Dec 2026)
+- Government Approves 96 Companies Under Textile PLI Scheme; ₹12,822 Crore Investment Expected - DD News (Wed, 23 Dec 2026)
+- PLI-Auto Scheme Attracts ₹52,806 Crore Investment, Creates 77,755 Jobs - Sarkaritel.com (Wed, 23 Dec 2026)
 
