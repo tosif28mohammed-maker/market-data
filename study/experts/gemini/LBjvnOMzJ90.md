@@ -1,0 +1,63 @@
+# First Trade 24th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News
+स्रोत: transcript: Zee Business · https://www.youtube.com/watch?v=LBjvnOMzJ90 · Gemini ने पढ़ा 2026-12-27 17:52 UTC
+
+## Point-by-point
+- Nifty intraday support zone is 25,350 to 25,450, and resistance/profit booking zone is 25,625 to 25,700.
+- Bank Nifty intraday support range is 62,325 to 62,600, and resistance/hurdle range is 63,250 to 63,700.
+- Midcap Index 100 DMA is at 14,290, 50 DMA is at 14,060, and 200 DMA is at 14,116, forming a strong multiple support range between 14,050 and 14,300.
+- Smallcap Index 100 DMA is at 19,520, 50 DMA is at 19,316, and major support range is 19,325 to 19,525 as long as it stays above 19,300.
+- Nifty IT Index major support range is 32,000 to 32,300, and trend remains positive as long as it does not close below 31,900.
+- Crude oil short-term resistance is at $93-$94, and support is near $90; a breakdown below $90 opens further downside.
+- Buy Sunsera Engineering with a support at 5,250 and target at 5,550.
+- Buy Eternal with support at 400 and target at 428.
+- Buy Jubilant Ingrevia with a support at 572 and target at 592 (long term target 650-700 based on major 15-year contracts).
+- Buy PCBL in cash near support with a stop loss of 234 and target of 255 based on bullish engulfing reversal setup.
+- Buy CAMS futures with a support zone at 715-720, stop loss at 712, and target at 772.
+- Buy Radico Khaitan with a stop loss of 4,267 and target of 4,396 (positional target 5,300 based on Jefferies coverage).
+- Trade Muthoot Finance using 2,450 Call Option around 30, with a stop loss of 15 and target of 80.
+- Buy Dabur 380 Call Option with a stop loss of 1 and target of 14.
+- Buy Vedanta Aluminium with a support at 340, stop loss of 338, and target of 385 based on historical volume patterns.
+- Buy Axis Bank with a stop loss of 1,387 and target of 1,429 anticipating rate-sensitive momentum.
+- Buy Titan with a target of 5,100 for a 3 to 6-month positional view anticipating strong wedding season volumes.
+- Buy BPCL with a stop loss near current levels and target of 320 for a 4 to 5-month horizon.
+- Buy Aegis Logistics with a stop loss below the 1,500 breakout level and target of 1,850 for an 8 to 10-month horizon.
+- Buy Mankind Pharma with a target of 3,100 based on steady EBITDA margin guidance of 25-26% and domestic growth.
+- Buy Brigade Enterprises with a stop loss of 549 and target of 566 based on office space expansions.
+- Sell Paytm futures with a stop loss of 1,690 and target of 1,608 due to delayed UPI MDR rollout.
+- Buy HPCL with a stop loss of 387 and target of 398.
+- Buy Clean Max with a stop loss of 1,276 and target of 1,314 based on renewable energy tie-ups.
+- Buy TVS Supply Chain with a stop loss of 112 and target of 117.
+- Buy CEAT with a stop loss of 3,423 and target of 3,643 following a reversal from a losing streak.
+- Buy United Spirits with a stop loss of 1,368 and target of 1,435 near 200 DMA support.
+- Buy Lloyds Life Science with a stop loss of 576 and target of 650 following a consolidation breakout.
+- Buy IIFL Finance for 1 to 2 years with a target of 575, 700, and 825, buying in two tranches (first tranche at current levels, second tranche at a 15% drop or 410-425 range) following tax penalty dispute resolution and Blackston/promoter equity infusion.
+- Buy CG Power with a stop loss of 780 and target of 810.
+- Buy Rustomjee (Keystone Realtors) with a stop loss of 418 and target of 430 based on Japanese partnership tie-ups.
+- Buy Network 18 / Network Technology with a stop loss of 4,330 and target of 4,415.
+- Accumulate eClerx on declines up to 1,600 with a weekly closing stop loss of 1,510 and targets between 2,040 and 2,230.
+- Buy JSW Steel between 1,275 and 1,300 for a 6 to 12-month positional view with targets at 1,350, 1,375, and 1,425.
+- Buy Poonawalla Fincorp above the 525 breakout level with a stop loss of 527 and targets of 560 and 580.
+- Buy L&T with a medium-term stop loss of 4,180 and targets of 4,600 and 5,000+.
+- Buy Hindustan Unilever (HUL) with a medium-term stop loss of 2,080 and target of 2,500.
+- Buy ICICI Prudential AMC with a target of 3,500 for a long-term horizon.
+- Buy Suprajit Engineering with a stop loss of 430 and targets of 510 and 530.
+- Buy Amara Raja Media with a stop loss of 560 and targets of 650 and 670.
+- Buy Lenskart with a 1-year target of 850 based on aggressive store expansion and strong unit economics.
+- Buy Union Bank 195 Call Option around 3.10 with a stop loss of 2 and targets of 4.50 and 6.
+- Buy KMC Specialty Hospitals around 174 with targets of 210 and 230 based on strong ROE/ROCE metrics and healthcare demand.
+- Buy Apollo Micro Systems with a stop loss of 370 (or safe stop loss) and target of 525 based on robust defense electronics order book growth.
+- Buy Coromandel International with a short-term stop loss of 2,070 and target of 2,250 following a swing high breakout above 2,040 support.
+- Short Bharti Airtel futures with an open-high stop loss of 1,988 and positional targets of 1,946 and 1,910.
+- Short Persistent Systems futures with a closing stop loss of 6,205 and targets of 6,070 and 5,980.
+- Short Amber Enterprises with a stop loss of 6,650 and medium-term targets around 5,840 to 5,900 taking resistance at 200 DMA.
+
+## Niyam
+- [twist/yes] Buy Nifty in the 25,350 to 25,450 support range with a strict stop loss below 25,250 and targets at 25,535, 25,635, and 25,700. | entry: 25,350 - 25,450 zone | exit: 25,535 / 25,635 / 25,700 | stop: 25,250 closing
+- [twist/yes] Sell/Short Nifty in the 25,600 to 25,700 resistance range with a stop loss at 25,825 and targets at 25,565, 25,450, and 25,350. | entry: 25,600 - 25,700 zone | exit: 25,565 / 25,450 / 25,350 | stop: 25,825
+- [twist/yes] Buy Bank Nifty in the 62,325 to 62,600 support range with a stop loss at 62,150 and targets at 62,850, 62,975, and 63,050. | entry: 62,325 - 62,600 zone | exit: 62,850 / 62,975 / 63,050 | stop: 62,150
+- [twist/yes] Sell/Short Bank Nifty in the 63,250 to 63,700 resistance range with a stop loss above 63,700 and targets at 63,050, 62,900, and 62,450. | entry: 63,250 - 63,700 zone | exit: 63,050 / 62,900 / 62,450 | stop: Above 63,700
+- [twist/yes] Buy Nifty IT Index on support dips in the 32,000 to 32,150 range, setting stop loss below 31,900 closing. | entry: 32,000 - 32,150 zone | exit: Previous resistance high | stop: Below 31,900 closing
+- [twist/yes] Accumulate Midcap Index in the 14,050 to 14,300 support range (backed by 50, 100, and 200 DMA convergence), stop loss on a close below 14,000. | entry: 14,050 - 14,300 range | exit: Target previous swing highs | stop: Close below 14,000
+- [twist/yes] Buy Smallcap Index in the 19,325 to 19,525 support range, keeping stop loss on a close below 19,300. | entry: 19,325 - 19,525 range | exit: Target higher highs | stop: Close below 19,300
+- [new/yes] Short MCX Crude Oil futures around 7,650 with a stop loss of 7,850 and target of 7,500 based on supply overhang and geopolitical easing. | entry: 7,650 | exit: 7,500 | stop: 7,850
+- [twist/yes] Sell MCX Silver futures around 1,42,000 with a stop loss of 1,49,500 and target of 1,35,000 due to US Dollar Index pressure. | entry: 1,42,000 | exit: 1,35,000 | stop: 1,49,500
