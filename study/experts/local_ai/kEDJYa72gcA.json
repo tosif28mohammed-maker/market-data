@@ -1,0 +1,74 @@
+{
+ "video_id": "kEDJYa72gcA",
+ "url": "https://www.youtube.com/watch?v=kEDJYa72gcA",
+ "title": "Top Money Making Stocks | आज Buy या Sell करने से होगा आपको ज्यादा फायदा ? | 4 Ka Chauka Picks",
+ "channel": "CNBC Awaaz.",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-27 12:00",
+ "result": {
+  "title": "Top Money Making Stocks | आज Buy या Sell करने से होगा आपको ज्यादा फायदा ? | 4 Ka Chauka Picks",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions volume and DMA, but no specific numbers are given.",
+   "No specific stop-loss or target prices are mentioned."
+  ],
+  "rules": [
+   {
+    "rule": "Chola Finance: Pick Finances with PE around 18, buy at 1760, sell at 34, stop-loss at 29, target at 42 and 48.",
+    "type": "positional",
+    "market": "index",
+    "timeframe": "long-term",
+    "entry": "1760",
+    "exit": "34",
+    "stop": "29",
+    "conditions": "volume, 52-week high",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "numerical",
+    "group": "Chola Finance",
+    "verified": ""
+   },
+   {
+    "rule": "Asian Paints: High conversion trade at 2620, stop-loss at 2790, target at 2550, buy when crude has good benefit.",
+    "type": "positional",
+    "market": "index",
+    "timeframe": "short-term",
+    "entry": "2620",
+    "exit": "2550",
+    "stop": "2790",
+    "conditions": "volume, crude oil price",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "numerical",
+    "group": "Asian Paints",
+    "verified": ""
+   },
+   {
+    "rule": "MayurESH Joshi: Order Book is quite bullish, 20% above 200 DMA, buy when order book is large, target at 75% of order book.",
+    "type": "positional",
+    "market": "index",
+    "timeframe": "long-term",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "order book, 200 DMA",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "numerical",
+    "group": "MayurESH Joshi",
+    "verified": ""
+   }
+  ]
+ }
+}
