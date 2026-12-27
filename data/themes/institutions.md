@@ -3,14 +3,14 @@
 ## IMF World Economic Outlook
 - AI investment props up global growth, but war and debt threaten outlook, IMF says - DD News (Fri, 25 Dec 2026)
 - IMF raises India’s growth forecast to 7% for 2026, keeps it among fastest-growing major economies - DD News (Fri, 25 Dec 2026)
-- IMF warns on Ukraine debt despite $1.6 billion funding as war drags on - Reuters (Tue, 22 Dec 2026)
 - Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia - CNBC (Wed, 23 Dec 2026)
+- Qatar is 112 times richer per head than Yemen as Israel takes top spot in Middle East - Yahoo Finance (Sat, 26 Dec 2026)
 
 ## World Bank report growth
-- World Bank projects slowdown in Afghanistan’s economy in 2026 - VOA - Voice of America English News (Tue, 22 Dec 2026)
 - India’s growth momentum stays strong: World Bank - DD News (Thu, 24 Dec 2026)
-- India’s Progress towards Poverty Reduction and Inclusive Growth - Press Information Bureau (Fri, 25 Dec 2026)
+- India’s Progress towards Poverty Reduction and Inclusive Growth - Press Information Bureau (Sun, 27 Dec 2026)
 - World Bank raises China's 2026 growth forecast to 4.5%, upgrades outlook for services sector - Global Times (Mon, 21 Dec 2026)
+- World Bank projects slowdown in Afghanistan’s economy in 2026 - VOA - Voice of America English News (Tue, 22 Dec 2026)
 
 ## World Economic Forum Davos
 - Curious about what happens at Davos? Here’s everything you need to know - World Economic Forum (Tue, 22 Dec 2026)
@@ -25,7 +25,7 @@
 - India’s Progress towards Poverty Reduction and Inclusive Growth - Press Information Bureau (Wed, 23 Dec 2026)
 
 ## IEA report energy
-- Policy priorities at the intersection of zero waste and energy systems decarbonisation - IEA - International Energy Agency (Sat, 26 Dec 2026)
+- Unlocking Ukraine’s Biomethane Opportunity - IEA - International Energy Agency (Mon, 21 Dec 2026)
 - Photo Album - Press Information Bureau (Wed, 23 Dec 2026)
 - Shripad Yesso Naik Leads Indian Delegation to Singapore International Energy Week 2026, Holds Bilateral Talks - DD News (Thu, 24 Dec 2026)
 - IEA Chief Warns Iran War Will Reshape Global Energy for 25 Years - Crude Oil Prices Today | OilPrice.com (Wed, 23 Dec 2026)
@@ -38,15 +38,15 @@
 
 ## G20 summit agreement
 - PM Modi pushes trade, technology ties in Miami ahead of G20 Summit - DD News (Sat, 26 Dec 2026)
-- India-US Trade Deal Announcement Could Come During G20 Summit - INDIA New England News (Thu, 24 Dec 2026)
 - Trump administration says the US and China agree to extend their trade truce for six months - The New Indian Express (Thu, 24 Dec 2026)
+- US-India Trade Deal Close but No Announcement Planned for G20 Summit, Rubio Says - INDIA New England News (Fri, 25 Dec 2026)
 - Kazakhstani Officials on G20 Summit & Eurasian Geopolitics - C-SPAN (Mon, 21 Dec 2026)
 
 ## Federal Reserve Powell
+- Fed holds interest rates steady as inflation hits 3-year high - ABC News - Breaking News, Latest News and Videos (Fri, 25 Dec 2026)
 - Trump and Federal Reserve set for confrontation in 2027 - The Hill (Sat, 26 Dec 2026)
 - Trump calls Federal Reserve biggest US problem - Free Malaysia Today (Thu, 24 Dec 2026)
-- Global Stocks retreat on Iran, AI concerns as Fed meeting looms - DD News (Wed, 23 Dec 2026)
-- Blockchain Bites: The Senator for blockchain?;US Federal Reserve chairman hints at CBDC action; China crypto crackdown; HSBC report: CBDC could be better than stablecoins; NZ Reserve Bank seeks public opinion on CBDCs - Legal 500 (Tue, 22 Dec 2026)
+- Sensex sinks 861 points as hawkish Fed roils global markets - bfsi.economictimes.indiatimes.com (Fri, 25 Dec 2026)
 
 ## ECB Lagarde rates
 - ECB set to close tumultuous year with third rate hike - AFP.com (Mon, 21 Dec 2026)
@@ -84,20 +84,20 @@
 - Global Investment Outlook for 2027: What Goldman Sachs, BlackRock, J.P. Morgan, UBS and Others Expect - Inventure.com.ua. (Wed, 23 Dec 2026)
 
 ## Goldman Sachs India outlook
+- India equities: improving outlook, according to Generali Investments experts - RankiaPro (Wed, 23 Dec 2026)
 - Goldman Sachs now sees a 1-in-5 chance of US recession. Here's what that number really means for jobs, sav - The Economic Times (Sun, 20 Dec 2026)
 - Gold price forecast 2027: Can bullion rebound to $5,000? What UBS, Morgan Stanley, Goldman, World Bank and others expect - Livemint (Wed, 23 Dec 2026)
 - Eicher Motors, Sansera, TMPV, Ashok Leyland: Goldman Sachs Revises Targets On 11 Auto Stocks, Six Get Hikes And Five Face Cuts - NDTV Profit (Thu, 24 Dec 2026)
-- Goldman Sachs expects sustainable finance activity to exceed $1 trillion in coming years - https://www.indiagazette.com/ (Sun, 20 Dec 2026)
 
 ## McKinsey report industry
 - AI shopping agents set to reshape consumer buying, forcing brands to rethink digital visibility: McKinsey - ET Enterprise AI (Sat, 26 Dec 2026)
-- Airlines earn barely more than a cup of coffee per passenger as premium travel reshapes profits: McKinsey - The Economic Times (Sun, 20 Dec 2026)
 - Asset Management Industry Growth and Market Paradoxes 2024 Raya Benta Banner Year McKinsey Demand dispersion selection active ETF private capital business model innovation firm metrics trends legacy products public private markets scale yields mar - Funds Society (Mon, 21 Dec 2026)
 - Why Most OEM Aftermarket Revenue Stays Invisible to the CFO - Nasscom (Tue, 22 Dec 2026)
+- AI-led business transformation to drive enterprise value, make human leadership critical for future workforce: McKinsey - ANI News (Tue, 22 Dec 2026)
 
 ## Morgan Stanley India strategy
 - 2027 outlook: Why stock-specific bets and domestic growth may drive market returns - The Economic Times (Thu, 24 Dec 2026)
-- AI infrastructure deals set to accelerate in 2027 despite higher funding costs - ET CIO (Thu, 24 Dec 2026)
+- AI infrastructure deals set to accelerate in 2027 despite higher funding costs: Morgan Stanley - ET Enterprise AI (Thu, 24 Dec 2026)
 - PVA TePla AG (TPE) Morgan Stanley Reports 14.92% Total Position - TradingView (Fri, 25 Dec 2026)
 - Piyush Goyal concludes Japan visit, pushes for greater Japanese investment in India’s semiconductor, technology sectors - DD News (Fri, 25 Dec 2026)
 

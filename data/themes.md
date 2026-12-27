@@ -4,27 +4,27 @@
 
 | Theme | Stage | 3m vs बाज़ार | 6m vs बाज़ार | 200 DMA ऊपर | ख़बरें 7d | चर्चा/औसत |
 |---|---|---|---|---|---|---|
-| Pharma & CDMO | चल रहा (दाम + चर्चा दोनों) | +7.7% | +17.4% | 72% | 79 | 1.45 |
-| Defence | दाम आगे, चर्चा कम (थक रहा या चुपचाप) | +9.9% | +10.5% | 65% | 105 | 1.26 |
+| Pharma & CDMO | चल रहा (दाम + चर्चा दोनों) | +7.7% | +17.4% | 72% | 81 | 1.49 |
+| Defence | दाम आगे, चर्चा कम (थक रहा या चुपचाप) | +9.9% | +10.5% | 65% | 108 | 1.3 |
 | EV & auto | दाम आगे, चर्चा कम (थक रहा या चुपचाप) | +5.6% | +12.8% | 59% | 127 | 1.01 |
-| Healthcare services | चल रहा (दाम + चर्चा दोनों) | +6.5% | +9.9% | 62% | 105 | 1.35 |
-| Tourism & travel | दाम आगे, चर्चा कम (थक रहा या चुपचाप) | +4.1% | +6.8% | 50% | 101 | 1.22 |
+| Healthcare services | चल रहा (दाम + चर्चा दोनों) | +6.5% | +9.9% | 62% | 103 | 1.32 |
+| Tourism & travel | दाम आगे, चर्चा कम (थक रहा या चुपचाप) | +4.1% | +6.8% | 50% | 103 | 1.24 |
 | Semiconductors & electronics mfg | दाम आगे, चर्चा कम (थक रहा या चुपचाप) | +3.2% | +12.8% | 33% | 97 | 1.12 |
-| Capital markets | चल रहा (दाम + चर्चा दोनों) | +3.8% | +5.4% | 53% | 107 | 1.53 |
-| Consumption & FMCG | चल रहा (दाम + चर्चा दोनों) | +5.2% | +1.2% | 37% | 39 | 1.56 |
+| Capital markets | चल रहा (दाम + चर्चा दोनों) | +3.8% | +5.4% | 53% | 99 | 1.41 |
+| Consumption & FMCG | चल रहा (दाम + चर्चा दोनों) | +5.2% | +1.2% | 37% | 37 | 1.48 |
 | AI & data centres | दाम आगे, चर्चा कम (थक रहा या चुपचाप) | +4.8% | +4.4% | 33% | 198 | 1.27 |
-| Oil & gas | दाम आगे, चर्चा कम (थक रहा या चुपचाप) | -0.1% | +6.1% | 44% | 157 | 1.08 |
-| Shipping & ports | ठंडा | -3.4% | +2.0% | 32% | 128 | 1.17 |
+| Oil & gas | दाम आगे, चर्चा कम (थक रहा या चुपचाप) | -0.1% | +6.1% | 44% | 158 | 1.08 |
+| Shipping & ports | ठंडा | -3.4% | +2.0% | 32% | 134 | 1.22 |
 | Real estate & housing | शुरुआती? (चर्चा बढ़ी, दाम अभी शुरू) | -2.5% | -2.9% | 26% | 110 | 1.44 |
 | Chemicals | सिर्फ़ चर्चा (दाम साथ नहीं = hype) | -4.5% | -2.2% | 31% | 24 | 2.22 |
 | Banks & credit | सिर्फ़ चर्चा (दाम साथ नहीं = hype) | -3.6% | -3.4% | 30% | 104 | 1.48 |
-| Water & agri | ठंडा | -4.9% | -10.4% | 15% | 35 | 1.22 |
+| Water & agri | शुरुआती? (चर्चा बढ़ी, दाम अभी शुरू) | -4.9% | -10.4% | 15% | 38 | 1.33 |
 | Power demand & grid | ठंडा | -5.0% | -9.5% | 15% | 126 | 1.13 |
-| Copper & metals | सिर्फ़ चर्चा (दाम साथ नहीं = hype) | -6.7% | -6.5% | 23% | 138 | 1.39 |
-| Railways & infra | ठंडा | -5.6% | -12.5% | 20% | 120 | 1.27 |
-| Solar & renewables | ठंडा | -9.6% | -20.2% | 9% | 110 | 1.08 |
-| Nuclear energy | ठंडा | +nan% | +nan% | nan% | 97 | 1.25 |
-| Gold & silver | ठंडा | +nan% | +nan% | nan% | 161 | 1.12 |
+| Copper & metals | सिर्फ़ चर्चा (दाम साथ नहीं = hype) | -6.7% | -6.5% | 23% | 139 | 1.4 |
+| Railways & infra | ठंडा | -5.6% | -12.5% | 20% | 124 | 1.31 |
+| Solar & renewables | ठंडा | -9.6% | -20.2% | 9% | 115 | 1.13 |
+| Nuclear energy | ठंडा | +nan% | +nan% | nan% | 91 | 1.17 |
+| Gold & silver | ठंडा | +nan% | +nan% | nan% | 162 | 1.13 |
 
 ## सबसे मज़बूत themes के अच्छे शेयर (A/B, quality ≥6/9, 200 DMA ऊपर, 3m ताकत से)
 - **Pharma & CDMO**: SYNCOMF (+49% 3m, Q7), LAURUSLABS (+45% 3m, Q9), SAILIFE (+41% 3m, Q9), APLLTD (+40% 3m, Q9), DIVISLAB (+38% 3m, Q9)
@@ -48,4 +48,4 @@
 - Tourism & travel: Bharatiya Vayuyan Niyam, 2026: A Modern Rulebook for India’s Skies - Press Information Bureau | India aviation traffic growth likely to turn positive in December as fuel costs ease: Jefferies - ET TravelWor | SpiceJet’s Demise Is Just Another Sign of the Rot in India’s Aviation Sector - TheWire.in
 - Semiconductors & electronics mfg: Semiconductor and AI Revolution - Press Information Bureau | Four semiconductor plants to be ready in India this year, says Ashwini Vaishnaw - DD News | Gujarat launches Semiconductor Policy 2.0 to expand domestic chip manufacturing, attract global investors - AN
 - Capital markets: 2026 in Review: Mutual Funds — SIPs Hold Firm as Debt Fund Outflows Drag Down Inflows - Moneylife | Financial Services led FPI inflows in November 2026 with Rs 83,318 crore: SEBI Bulletin - India's News.Net | Mutual Fund Growth Nearly Halves To 11%, Gold Funds Draw Rs 58,500 Crore: How India Invested In 2026 - NDTV Pr
-- Consumption & FMCG: India's FMCG sector eyes consumption recovery in 2027 as rural demand improves - Storyboard18 | India FMCG: Value-Conscious 2026, Recovery Expected 2027 - Rediff Money | FMCG sector turns value-conscious in 2026, eyes recovery in 2027 - food.economictimes.indiatimes.com
+- Consumption & FMCG: FMCG consumption turns value-conscious in 2026; sector bets on broader recovery in 2027 - The Economic Times | FMCG sector turns value-conscious in 2026, eyes recovery in 2027 - food.economictimes.indiatimes.com | FMCG’s multi-speed consumption year - TradingView
