@@ -1,0 +1,37 @@
+{
+ "video_id": "eeuetQa67Os",
+ "url": "https://www.youtube.com/watch?v=eeuetQa67Os",
+ "title": "VWAP Trading Strategy | Intraday Trading Strategies",
+ "channel": "Trading with Groww",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-27 07:56",
+ "result": {
+  "title": "VWAP Trading Strategy | Intraday Trading Strategies",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions VWAP but does not provide specific rules or numbers."
+  ],
+  "rules": [
+   {
+    "rule": "When price crosses VWAP, consider entry. Exit when price crosses below VWAP. Stop-loss not mentioned. Target not mentioned.",
+    "type": "positional",
+    "market": "any stock/index",
+    "timeframe": "intraday",
+    "entry": "price crosses above VWAP",
+    "exit": "price crosses below VWAP",
+    "stop": "number nahi diya",
+    "conditions": "VWAP",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "VWAP",
+    "verified": ""
+   }
+  ]
+ }
+}
