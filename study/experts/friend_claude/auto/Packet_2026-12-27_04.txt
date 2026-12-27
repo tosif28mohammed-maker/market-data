@@ -1,0 +1,414 @@
+===== INSTRUCTIONS (follow exactly) — Packet_2026-12-27_04, 22 videos =====
+ROLE: You are a meticulous trading-research analyst for an Indian retail trader. Quality over speed. Read EVERYTHING in this file.
+
+CHAT RULE: Do NOT write the answer in the chat. Create ONE downloadable file named Packet_2026-12-27_04_answer.md containing the whole output below. In the chat write only one line: "File ready". (Write more in chat only if something is truly blocking.)
+
+INPUT: Below are 22 stock-market YouTube videos (mostly Indian: Nifty, BankNifty, stocks, options, futures, gold, mutual funds; some global). Each comes in one of two types:
+- GEMINI NOTES: another AI already summarised the video. Check it critically: rewrite the rules into exact testable form, fix vague ones, mark anything that looks wrong or illogical.
+- FILTERED TRANSCRIPT: a robot kept only the transcript lines with numbers/methods ("..." = lines removed). Auto-captions can be wrong: if a number looks wrong, write it as heard + "(transcript may be wrong)".
+
+DO NOT INCLUDE: speaker's life story, money made/lost, portfolio, followers; course/app/Telegram/broker promotion; generic advice everyone repeats (discipline, emotions, 1:2 risk-reward, diversify, long term, don't over-trade) unless it has an unusual specific number or condition.
+
+DO INCLUDE (every number given): setups and how to identify them; timing (time of day, weekday, expiry, month, season, events); entry, stop-loss, target/exit, trailing, position size, option strike/expiry; filters (MAs, indicators, volume, OI, VIX, gap); instruments; speaker's claimed statistics (as CLAIM to test); stock-selection criteria (ROE, debt, growth, promoter, valuation) and themes; logical/qualitative investing principles; forecasts with time frame. If a number is not given write "number not given" — never guess.
+
+OUTPUT (inside the file):
+For each video:
+### Video N: <title> | <channel> | <video_id>
+Useful: YES / PARTLY / NO (if NO: one line why, next video)
+A. Key points (numbered, short, complete)
+B. Rules — Rule / Type (intraday, swing, positional, options, futures, investing, macro, other) / Market / Timeframe / Entry / Stop / Exit / Conditions / Data needed / Testable (yes, partly, no) / Claim / Clarity (high, medium, low)
+C. Forecasts to track (with date)
+D. Your comment (max 3 lines): what is new or unusual, and any weakness in the logic.
+
+At the end:
+1. Top 10 most promising rules across all videos, one line why each.
+2. One CSV block (```csv ... ```), one row per rule, columns exactly:
+packet,video_id,title,rule,type,market,timeframe,entry,stop,exit,conditions,data_needed,testable,claim,clarity
+(packet = Packet_2026-12-27_04; quote any text containing commas.)
+3. Last line: "ALL VIDEOS DONE: 22"
+
+Check yourself before finishing: every video covered? any rule with numbers left out? Do not ask what to do — start now.
+===== END INSTRUCTIONS — VIDEOS START BELOW =====
+
+
+===== VIDEO 1 of 22 =====
+video: https://www.livemint.com/market/stock-market-news/nifty-pharma-stocks-on-a-high-dose-rally-laurus-labs-gland-pharma-and-6-others-rally-up-to-163-what-s-next-in-2027-11798361026015.html
+title: Nifty Pharma stocks on a high-dose rally! Laurus Labs, Gland Pharma and 6 others rally up to 163%; what’s next in 2027?
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Nifty Pharma surged 38.5% outperforming global healthcare benchmarks (S&P 500 Healthcare +16.8%, EURO STOXX +12.6%, Hang Seng Biotech +1%) driven by CDMO expansion, GLP-1 generic launches, and US generic price stabilization.
+- US Biosecure Act catalyst: Washington passing the Biosecure Act restricts US pharmaceutical firms from working with Chinese contract research and manufacturing entities, creating a multi-year outsourcing shift toward Indian CDMO/CRDMO/CRO players (specifically Divi's Laboratories, Syngene International, Laurus Labs, Piramal Pharma, and Blue Jet Healthcare).
+- GLP-1 / Semaglutide patent expiry opportunity: Novo Nordisk's semaglutide patent expiry in India (March 2026) opened an estimated ₹4,500–5,000 crore domestic GLP-1 market by 2030, though heavy generic competition (over 50 brands) may compress margins.
+- Valuation / earnings miss risk filter: After a sector rally of 38%+ where constituents reach historical highs, quarterly earnings must rigorously justify elevated multiples; any quarterly earnings disappointment triggers rapid de-rating and sharp downside corrections.
+- Regulatory risk filter: US policy on pharmaceutical tariffs (e.g. 100% tariffs on patented drugs with generics temporarily exempted under a 1-year review window) creates regulatory overhang for formulation exporters.
+## Niyam
+- [new/no] Invest in Indian CDMO/CRDMO/CRO pharma companies (Divi's, Syngene, Laurus Labs, Piramal Pharma, Blue Jet) as long-term structural beneficiaries when global supply chains diversify away from China driven by US Biosecure Act legislation. | entry: Accumulate leading Indian CDMO/CRDMO players on pullbacks or consolidation bases following supply-chain de-risking catalysts | exit: Exit or trim if global regulatory legislation is repealed or if Chinese competitors regain market access / global client order books slow down | stop: Breakdown below multi-month structural base or significant loss of US outsourcing contracts
+- [new/yes] In high-performing sectoral leaders trading near all-time highs on elevated P/E multiples, exit or strictly hedge positions immediately upon a quarterly earnings miss, as multiple compression causes severe sharp corrections. | entry: Hold positions while quarterly earnings consistently meet or beat expectations | exit: Exit fully on the day of quarterly financial results if EPS or operating margin misses analyst consensus after a multi-quarter steep run-up | stop: Day low of the earnings announcement session or technical breakdown below 50-day EMA
+
+===== VIDEO 2 of 22 =====
+video: https://www.livemint.com/market/stock-market-news/us-stock-markets-this-week-wall-street-ends-2nd-straight-week-in-green-will-santa-rally-extend-another-week-11798376249416.html
+title: US stock markets this week: Wall Street ends 2nd straight week in green - Will Santa rally extend another week?
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** Yeh article US stock market ke general weekly performance, Santa Claus rally, aur macro events (FOMC minutes, US-China trade policy) par aadharit hai. Isme Indian share market ya kisi bhi computer-testable trading setup, entry, exit, stop-loss, ya specific indicator rules ke baare me koi bhi data ya niyam nahi diya gaya hai.
+## Point-by-point
+- US markets posted consecutive weekly gains: Dow up 1.95%, S&P 500 up 1.78%, Nasdaq up 1.20% (transcript galat ho sakti hai).
+- Santa Claus rally and year-end trading behavior are in focus during the last five trading days of the year.
+- Gabelli Funds portfolio manager Justin Bergner notes the S&P 500 may hover between 6,900 and 7,400 with potential to reach high 7,000 range.
+- US Federal Open Market Committee (FOMC) minutes scheduled for release on Wednesday, December 30.
+- US-China trade policy developments and Export Controls Modernisation Act remain key macro watches.
+- AI chip stocks like Nvidia, AMD, and Broadcom experienced quiet and mixed trading.
+## Niyam
+
+===== VIDEO 3 of 22 =====
+video: https://economictimes.indiatimes.com/markets/stocks/news/flat-market-wild-year-the-lesson-2026-offers-for-2027/articleshow/137074927.cms
+title: Flat market, wild year: The lesson 2026 offers for 2027
+channel: ET Markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- 2026 ke dauran Nifty me flat performance (sirf -2.3% giravat) ke bawjood massive intraday/intra-year swings rahe: record high 26,373 se lekar oil shock aur West Asia war ke chalte October me 22,180 tak 15% ki badi giravat aayi, fir foreign inflows (Rs 1.56 lakh crore in Nov) se v-shape recovery hui.
+- Macro Signals: Crude oil sabse bada indicator hai (Brent $138 se normalize ho kar $85-$77 aane par market me tezi aati hai; fresh spike se valuation aur inflation par dabaav padta hai). Domestic repo rate tightening (6%) aur inflation upper limit (>6%) ko monitor karna zaroori hai risk add karne se pehle.
+- Sector Rotation & Catch-Up Strategy: Saal ke dauran sharp uneven performance dekhi gayi. Outperformers (Pharma +39%, Defence +28%) me sentiment pehle se priced in hai. Inhe trim karke laggard sectors (Auto +1%, Metal +2%) me rotate karein, jahan market sentiment sudharne par sabse zyada upside room (catch-up potential) rehta hai.
+## Niyam
+- [new/partly] Annual sector performance ke divergence par rebalance karein: Badi tezi wale sectors (e.g. >25-35% return jaise Pharma, Defence) ko trim karein aur lagging cyclical sectors (e.g. flat 1-2% return jaise Auto, Metal) me rotate karein jab macro headwinds (crude oil) cool-off hone lagein. | entry: Saal ke ant ya major rally ke baad flat/lagging sectors (1-2% annual gain) me tab enter karein jab Brent crude stabilize ya decline hone lage | exit: Jab outperforming sectors 25-40% gain de dein to unse profit trim karein | stop: Agar macro triggers (crude spike above key thresholds) negative bane rahein to entry postpone karein
+
+===== VIDEO 4 of 22 =====
+video: https://www.livemint.com/market/commodities/gold-silver-price-forecast-bullion-rises-ahead-of-new-year-will-precious-metals-shine-brighter-in-2027-experts-view-11798345915117.html
+title: Gold, silver price prediction forecast 2027: Experts forecast rates for New Year as bullion rises before 2026 ends
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- MCX Gold February futures are trading in a tight resistance band between 1,25,000 (R1) and 1,25,600 (R2); a confirmed breakout above 1,25,600 signals the next directional leg up.
+- MCX Silver March futures face resistance between 1,49,000 (R1) and 1,50,500 (R2); a breakout beyond 1,50,500 signals significant upward expansion.
+- International Spot Gold pivots at $3,600, maintaining a range between $3,550 (lower support) and $3,700 (upper boundary) into the year-end.
+- International Silver trades with a defined support near $41 and an immediate resistance band near $43–$44.
+- Macro Filter on Bullion Upside: Elevated US 10-year Treasury yields (>5%) combined with expectations of monetary tightening structurally cap upside momentum in precious metals.
+## Niyam
+- [new/yes] MCX Gold February futures me 1,25,600 ke resistance 2 ke upar breakout aane par tezi (long) ki trade lein, jab tak price 1,25,000 - 1,25,600 ke beech oscillate kare tab tak breakout ka intezar karein. | entry: 1,25,600 ke upar sustained breakout | exit: Trail according to swing highs / momentum exhaustion (target number nahi diya) | stop: 1,25,000 (R1 broken level as support)
+- [new/yes] MCX Silver March futures me 1,50,500 ke resistance 2 ke upar breakout aane par long position banayein; 1,49,000 se 1,50,500 ke resistance zone ke breakout par bada move expect karein. | entry: 1,50,500 ke upar breakout | exit: Target number nahi diya (significant expansion trade) | stop: 1,49,000 (R1 support)
+- [new/yes] Spot Gold me $3,550-$3,700 ki range me trade karein: $3,550 support ke paas aane par buy karein aur $3,700 resistance ke paas profit book karein, jisme $3,600 pivot level ke roop me kaam karega. | entry: Buy near $3,550 support or on reclaim of $3,600 pivot | exit: Target near $3,700 upper resistance | stop: Below $3,550
+- [new/yes] Spot Silver me $41 support level ke paas aane par buy karein aur $43–$44 resistance level par profit book karein. | entry: Buy near $41 support | exit: Sell / take profit at $43 - $44 resistance | stop: Below $41 support level
+- [new/yes] Jab US 10-year Treasury yield 5% ke upar ho aur central bank (Fed) tightening mode me ho, toh gold aur precious metals me aggressive breakout buying se bachein kyunki upside potential limit rehta hai. | entry: Avoid long breakout chasing or trim long positions | exit: When US 10-year yield cools down below 5% | stop: number nahi diya
+
+===== VIDEO 5 of 22 =====
+video: https://www.youtube.com/watch?v=cIqCENXnISw
+title: How to find Multibagger Stock? || Multibagger Stocks Finding Strategy || Prasenjit Paul
+channel: Prasenjit Paul (Bengali Videos)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Multibagger stocks are those that give double or more returns (e.g., 2x, 3x, or multi-fold returns).
+- A stock's price appreciation depends not only on sales and profit growth but also significantly on PE ratio (valuation) expansion, as seen in examples like TVS Motor, Bajaj Auto, and Insulation Energy where PE expanded concurrently with price.
+- Starting investing with a smaller amount of capital is advantageous because initial losses are easier to bounce back from compared to larger amounts which cause severe psychological distress and lead to abandoning the stock market.
+- Compounding in the stock market takes time initially (e.g., moving from 1 lakh to 10 lakhs), but subsequent multi-fold growth cycles happen much faster due to the scaling effect (like pedaling a bicycle initially vs coasting).
+- Asset-light business models (such as CDSL, platforms, software, and IT companies) are superior for multibagger returns because they can double their sales and profits without needing a proportional doubling of capital, manpower, offices, or debt, unlike asset-heavy or EPC/real estate/contractor businesses.
+## Niyam
+- [new/no] Invest in asset-light businesses where sales and profits can double without requiring a proportional doubling of capital, manpower, or office infrastructure (e.g., CDSL, software, platforms, IT companies vs asset-heavy EPC, real estate, or road contractors). | entry: Not applicable | exit: Not applicable | stop: number nahi diya
+
+===== VIDEO 6 of 22 =====
+video: https://www.youtube.com/watch?v=cob4EgXWlP8
+title: 🔴Top 20 Stocks Picks LIVE | Stock Market | Top 20 Stocks | Business News | Anuj Singhal | CNBC Awaaz
+channel: CNBC Awaaz.
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+## Niyam
+
+===== VIDEO 7 of 22 =====
+video: https://www.youtube.com/watch?v=csbUw3boCyQ
+title: How to Backtest a Trading Strategy in Python (Step-by-Step Quant Tutorial)
+channel: Code & Kapital
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Python me BT (Backtest) library ka upyog karke historical data par trading strategies (buy and hold, risk parity, aur combined) ko simulate aur evaluate kiya jata hai.
+- Buy and Hold strategy ke liye: flow algo = run once, selection algo = select all, weighting algo = weight equally, aur rebalance algo = rebalance ka upyog hota hai.
+- Risk Parity strategy ke liye: historical covariance matrix ke liye 6 mahine (6 * 20 days) ka lookback, run after days algo (lag ke sath), monthly rebalancing (run monthly), aur equal risk contribution weighting (weight ESC) ka upyog hota hai.
+- Combined strategy ke liye: do sub-portfolios (jaise buy and hold aur risk parity) ko ek list me daal kar, unhe monthly rebalance aur equal weight (weight equally) kiya jata hai.
+- Backtest results se annualized return, daily volatility, max drawdown, Sharpe ratio, aur winning percentage jaise risk-adjusted metrics nikaale ja sakte hain.
+## Niyam
+- [new/yes] Python BT library me buy and hold strategy ke liye run once, select all, aur weight equally algorithms ka upyog karein | entry: first day execution | exit: buy and hold | stop: number nahi diya
+- [new/yes] Risk parity strategy ke liye 6 mahine (120 days) ka lookback period, monthly rebalancing, aur weight ESC (equal risk contribution) weighting algorithm ka upyog karein | entry: after 6 months wait / monthly rebalance date | exit: monthly rebalance | stop: number nahi diya
+- [new/yes] Combined strategy ke liye buy and hold aur risk parity sub-portfolios ko mila kar monthly rebalance aur equal weight (50-50) assign karein | entry: strategy combination setup | exit: monthly rebalance | stop: number nahi diya
+
+===== VIDEO 8 of 22 =====
+video: https://www.youtube.com/watch?v=eFNI32yce0M
+title: Buy the Ugliest Close? IBS Trading Strategy Backtest on QQQ
+channel: Indicator on Trial
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Internal Bar Strength (IBS) strategy tests buying daily candles closing in the bottom 9% of their range (IBS < 0.09) while price is above the 220-day simple moving average.
+- Position sizing uses half the account on the first buy signal, and adds the second half if another ugly close occurs at a lower price.
+- Exit strategy triggers when a candle closes in the top 1.5% of its range (IBS > 0.985) or exactly 14 trading days after the last buy signal.
+- The published code checks the previous day's completed candle instead of the current day's candle, introducing a one-day execution delay.
+- Testing the exact same strategy on shorter timeframes (5-minute and 15-minute Nasdaq charts) resulted in net losses (-21.8% and -15.4% respectively), while 4-hour charts yielded +46.6%.
+- Author description parameters (buy below 0.2, sell above 0.9, 252-day average) differed from the actual script code defaults (buy below 0.09, sell above 0.985, 220-day average).
+## Niyam
+- [new/yes] Buy QQQ/NDQ/SPY dips using Internal Bar Strength (IBS) below 0.09 when price is above 220-day moving average | entry: Buy half account when daily close is in the bottom 9% of its range (IBS < 0.09) and price > 220-day SMA; add remaining half if a lower ugly close occurs | exit: Exit all when daily close reaches top 1.5% of its range (IBS > 0.985) or 14 trading days elapse after last buy | stop: 14-day time stop or market structure
+
+===== VIDEO 9 of 22 =====
+video: https://www.youtube.com/watch?v=eInkBYxinRg
+title: Class 32 – Pudumjee Paper Analysis | Multibagger Formula Course (Hindi)
+channel: Wealth Shala
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+अगर 23 के पीई मल्टीपल पे कंपनी चली तो एक और 9 का ही पीई मल्टीपल रहा तो ₹1 मतलब 1 लाख के हमारे बन सकते हैं 6 करोड़ 12 लाख। और अगर 22 के पीई मल्टी मतलब रीरेट करके न्यूट्रल पीई पर चली जाती है कंपनी तो हमारे बन जाएंगे 14 करोड़ 24 लाख मतलब यहां पे भी 6 करोड़ बन रहे हैं बहुत अच्छा रिटर्न माना जाएगा और कंपनी का 5 साल का है 41 अगर 41 के पीई मल्टीपल पर कंपनी आ जाती है सॉरी प्रॉफिट ग्रोथ पे आ जाती है 1 लाख के बन जाएंगे 422 करोड़ 1 लाख के और रीरेट हो गई तो 982 करोड़ 1 लाख आपके सो 41 मतलब बहुत ही ज्यादा अनरियलिस्टिक प्रॉफिट ग्रोथ होगा। ... और 22 के पीई मल्टीपल पे आ गई तो 14 करोड़ बन जाएंगे। ... बट इस साल वापस 3 करोड़ मतलब कंपनी अपना कर्जा कम करती जा रही है। ... कल को कंपनी सोचे कि हमें कंपनी बंद कर देनी है तो हमारे हिस्से में आएंगे 547 करोड़ और अभी कंपनी मिल रही है 927 में तो अराउंड अराउंड 1.7 का पीबी रेशियो है तो ऊपर जितना भी हो हमें ज्यादा फर्क नहीं पड़ता क्योंकि पीई रेशियो कितना है 9 1/2 का अब हम देखते हैं कंपनी के बिजनेस के बारे में पुडुमजी पेपर्स जैसा इसका नाम है वही उसका बिजनेस है हम इसकी वेबसाइट पे जाते हैं कंपनी के बिनेस हमें पता चल जाएगा सो कंपनी यहां पे देखो पेपर प्रोडक्ट्स में कंपनी के पास इतने ये प्रोडक्ट्स पे ही चले जाते हैं। ... अब अगर कंपनी के अबाउट अस में जाए वैल्यू कैपेबिलिटी मतलब 72000 मेट्रिक टन पर एनम कंपनी की मैन्युफैक्चरिंग कैपेसिटी है और कंपनी के अगर बोर्ड ऑफ डायरेक्टर्स में हम देखें तो ए के जाटिया वीपी लीखा एंड एस के बंसल्स अब इन सबको हम नहीं जानते बट इनके बारे में कभी कुछ बुरा हमने सुना भी नहीं है अनएथिकल एक्टिविटी वगैरह फिर देखते हैं कंपनी की इन्वेस्टर्स होल्डिंग सो प्रमोटर की होल्डिंग कितनी? 71% थी वह हो गई है 71.31 यहां से कंटीन्यूअसली प्रमोटर की होल्डिंग बढ़ती जा रही है। बहुत ही अच्छी साइन है अगर प्रमोटर होल्ड कर रहे हैं तो एंड प्रमोटर ऑलमोस्ट 71% होल्ड कर रहे बहुत ही अच्छी साइन मानी जाएगी। ... तो मतलब दोनों मेजर पैरामीटर प्रमोटर एंड एफआईआई दोनों ने बाय किया है। ... एंड टोटल कितने 53000 लोगों के पास ही पुडुमजी पेपर के शेयर्स हैं।
+
+===== VIDEO 10 of 22 =====
+video: https://www.youtube.com/watch?v=ernYPt-BFUQ
+title: Top 10 Mid-Cap Stocks | Tomorrow's Market Leaders? | Stock Market Analysis
+channel: Alphamojo
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Action Construction Equipment (ACE): Discussed as a construction and capital goods play with presence in mobile cranes, tower cranes, and material handling equipment, reporting Q2 FY27 revenue of 886 crore (19% YoY growth) and net profit of 164 crore (82% YoY growth, including 50 crore exceptional gain from JV transfer).
+- Shaily Engineering Plastics: Engaged in precision plastic components and health care devices (insulin delivery pens, GLP-1 therapy auto-injectors), reporting Q2 FY27 revenue of 320 crore, EBITDA of 102 crore (32% margin), and net profit of 61 crore, with healthcare contribution reaching 55%.
+- Yatharth Hospital: Operates specialty hospitals in North India with Q2 FY27 revenue of 431 crore (52% YoY growth), EBITDA of 102 crore (23% margin), net profit of 48 crore, ARPOB around 35,000, and bed occupancy at 72%.
+- Shilpa Medicare: Engaged in API, formulations, and biologics (oncology medicines), reporting Q2 FY27 revenue of 529 crore, EBITDA of 151 crore (28.5% margin), and net profit of 79 crore (80% YoY jump).
+- PVR Inox: Multiplex chain with Q2 FY27 revenue of 2,133 crore (17% YoY growth), EBITDA of 475 crore (22.3% margin), adjusted net profit of 273 crore, average ticket price 298, food & beverages spend per head 153, occupancy 30-31%, and net cash position of 141 crore.
+- Sudeep Pharma: Manufactures specialized mineral ingredients and excipients for pharma and nutrition industries, reporting Q2 FY27 revenue of 197 crore (21% YoY growth), EBITDA of 73 crore (37% margin), and net profit of 52 crore.
+- Welspun Enterprises: Operates in water infrastructure, highways, and tunneling projects with a consolidated order book of 18,708 crore as of Sept 2026 (water infra contribution 54%), and Q2 FY27 revenue of 1,035 crore (32% YoY growth) including divestment gains.
+- WeWork India (VWK India): Flexible workspace provider backed by Embassy Group, operating 85 centers and 1.45 lakh desks with Q2 FY27 total revenue of 269 crore (31.6% YoY growth) and statutory net profit of 20 crore, where Global Capability Centers (GCCs) contribute 40.8% of core revenue.
+- Balkrishna Industries / Bell Rise Industries (referred as Bell Rise Industries / Budhve Engineering): Manufactures chassis, vehicle frames, suspension and sheet metal parts for two/three-wheelers (80% contribution), reporting Q2 FY27 manufacturing revenue of 2,344 crore (26% YoY growth), EBITDA of 331 crore (12% margin), and adjusted net profit of 166 crore.
+- TD Power Systems: Manufactures specialized generators and electrical motors for power generation, data centers, and industrial infrastructure, reporting Q2 FY27 revenue of 841 crore (86% YoY growth), EBITDA of 174 crore (20% margin), net profit of 124 crore (106% YoY growth), and an order book of 2,309 crore with exports/dismantled exports contributing 74%.
+## Niyam
+- [new/no] Action Construction Equipment fundamental business tracking based on infrastructure and capital expenditure spending | entry: Fundamental evaluation on dips/value | exit: Long-term holding / structural shift | stop: number nahi diya
+- [new/no] Shaily Engineering Plastics investment tracking based on healthcare device and GLP-1 delivery segment transition | entry: Fundamental evaluation | exit: Long-term holding | stop: number nahi diya
+- [new/no] Yatharth Hospital fundamental tracking using bed occupancy rate and Average Revenue Per Occupied Bed (ARPOB) | entry: Fundamental evaluation | exit: Long-term holding | stop: number nahi diya
+- [new/no] Shilpa Medicare investment based on specialized oncology, biologic, and complex pharmaceutical entry barriers | entry: Fundamental evaluation | exit: Long-term holding | stop: number nahi diya
+- [new/no] PVR Inox fundamental tracking based on footfalls, average ticket price (ATP), and spend per head on food & beverages (SPH) | entry: Fundamental evaluation | exit: Long-term holding | stop: number nahi diya
+- [new/no] Sudeep Pharma investment tracking based on specialized mineral ingredients and pharmaceutical excipients demand | entry: Fundamental evaluation | exit: Long-term holding | stop: number nahi diya
+- [new/no] Welspun Enterprises investment based on water infrastructure and urban project order book execution | entry: Fundamental evaluation | exit: Long-term holding | stop: number nahi diya
+- [new/no] WeWork India investment framework based on flexible workspace leasing, desk capacity, and GCC demand | entry: Fundamental evaluation | exit: Long-term holding | stop: number nahi diya
+- [new/no] Balkrishna Industries / Bell Rise Industries investment tracking in automotive components and structural frames | entry: Fundamental evaluation | exit: Long-term holding | stop: number nahi diya
+- [new/no] TD Power Systems investment based on electrical generator demand for data centers and international infrastructure | entry: Fundamental evaluation | exit: Long-term holding | stop: number nahi diya
+
+===== VIDEO 11 of 22 =====
+video: https://www.youtube.com/watch?v=h0fSYKGW-08
+title: 3 under-utilized techniques to build dramatically better trading strategies - Brian Miller
+channel: Better System Trader
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Market classification approach: Break down market conditions into a minimum of 64 distinct classifications using multiple frequencies and types of analytics (moving averages, slope/angles, price expansion/contraction).
+- Tailor distinct trading models specifically for each market classification rather than trying to force one model to work across all conditions.
+- Trade frequency: Maintain a higher trade frequency to quickly identify whether a model or strategy is behaving correctly or incorrectly.
+- Multiple entries strategy: Allow multiple entry points per position (e.g., up to 20-25 entries) using rules like percentage multipliers or close/open ratios to mitigate the randomness of initial entries.
+- Order of strategy design: First design the initial entry logic for a specific market condition, then design the additional entry logic, and finally build the money management/allocation logic to work in unison.
+- Value concepts approach: Focus on 'buying low and selling high' using reverting value or cyclical value rather than heavily relying on momentum or breakout concepts, especially for mean-reverting assets.
+- Correlation analytics: Utilize correlation between the asset and a major index (like SPY or equally weighted RSP) as part of market classification or conditional statements.
+- Strategy drawdown/cutoff threshold: Allow a loss or drawdown threshold up to 140% to 161% (below 200%) of how a model performed historically before cutting off or re-evaluating the strategy.
+## Niyam
+- [new/yes] Classify the market into at least 64 distinct environments using moving averages, momentum, expansion, and contraction metrics, and build separate models for each classification. | entry: Condition-specific entry logic based on the active market classification | exit: Classification-specific exit model or general condition exit overlay | stop: number nahi diya
+- [new/yes] Deploy a multi-entry strategy allowing up to 20-25 entries per position, scaling position size incrementally or using price-ratio multipliers. | entry: Initial entry followed by additional entries when price moves against the position in a structured manner | exit: Model-specific exit targets or profit marks (e.g., $1600 profit mark for ES futures) | stop: number nahi diya
+- [new/yes] Build mean-reverting value strategies for heavy mean-reverting assets by buying on downward price moves using open/close ratios rather than relying on momentum. | entry: Enter long on downward moves or when close is less than open based on ratio calculations | exit: Target based on value reversion or general condition exit | stop: number nahi diya
+
+===== VIDEO 12 of 22 =====
+video: https://www.youtube.com/watch?v=mXe1aXz8zlE
+title: How My Checklist Helps Me Find Multibagger Stocks | Mohnish Pabrai | Investment
+channel: The Financial Economics
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Mohnish Pabrai uses a 213-question checklist before investing, where most questions focus on three core areas: Leverage (debt levels), Economic Moat (sustainable competitive advantage), and Management/Owner Quality (competence and compensation).
+- Avoid capital-intensive businesses with high competition and disruptive technological shifts (e.g., automobile manufacturing like Hyundai, where long-term predictability is difficult and capital returns are suspect).
+- Avoid businesses that are universally recognized as great and priced accordingly (e.g., Mastercard, Moody's, S&P Global) unless an overlooked opportunity arises.
+- Look for excellent businesses that are currently ignored or undervalued by the universal market (e.g., overlooked geographical markets like Turkey, stable rental/real estate businesses with high capital allocation skill by management).
+- Focus on boring, cash-generating businesses with healthy balance sheets and steady free cash flows during periods of market hype in trendy technologies (like AI or dot-com bubbles).
+## Niyam
+- [new/no] Avoid investing in highly capital-intensive, highly competitive businesses facing rapid technological disruptions like EVs where long-term 10-15 year moats are unpredictable. | entry: not applicable | exit: avoid or exit capital-intensive, heavily disrupted sectors | stop: number nahi diya
+- [new/no] Target overlooked and deeply undervalued businesses in stable sectors (like rental/real estate or steady cash-flow generators) managed by exceptional capital allocators, rather than chasing universally hyped high-valuation stocks. | entry: Buy when valuation is deeply discounted and market ignores the business greatness | exit: Hold for long-term passive income / multi-year compounding without active trading | stop: number nahi diya
+
+===== VIDEO 13 of 22 =====
+video: https://www.youtube.com/watch?v=nKLxDG1cLlQ
+title: Option Selling Strategy with High Reward Limited Risk? | Consistent Income Setup!
+channel: THE OPTION SCHOOL
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Monthly option strategy setup executed on the 1st of April morning around 9:30 AM when Nifty was around 22,900 - 23,000.
+- Bullish option spread construction using only call options: Buy 1 lot of 24,000 CE, Sell 2 lots of 24,500 CE, and Buy 1 lot of 25,000 CE.
+- Target return expectation is set to a rational 2% to 3% (or up to 3.6% to 9% during favorable swings) per month rather than unrealistic high percentages.
+- Partial booking of 50% lots is suggested as a method to remove the red area from the payoff zone when profits accumulate.
+- Adjustment technique when market moves up significantly: Book profits in deep ITM/ATM long call (e.g., 24,000 CE), shift the lower long call strike higher (e.g., to 24,200 CE) to reduce debit, and shift the upper long call strike lower (e.g., from 25,000 CE to 24,900 CE) to cap upside risk and limit max loss.
+- Adjustment to lock payoff as all green: Bring the upper long call strike further down once the market crosses specific thresholds to eliminate upside loss entirely.
+## Niyam
+- [new/yes] Execute a monthly bullish call spread option setup on the 1st of the month by buying 1 lot ITM/ATM Call, selling 2 lots OTM Call, and buying 1 lot further OTM Call as a hedge | entry: Buy 1 lot 24000 CE, Sell 2 lots 24500 CE, Buy 1 lot 25000 CE (when market is around 23,000) | exit: Book profit when trade achieves 3% to 9% return or rational profit targets instead of holding for max theoretical profit | stop: Max loss limited by structure (defined risk setup around 3,300 to 16,000 depending on lot multiplier)
+- [new/yes] Adjust monthly option spread when market rallies by booking profits on lower long calls, shifting the lower buy strike up, and bringing the upper hedge strike down to eliminate upside risk | entry: Book profit on initial lower long CE, buy higher strike CE (e.g., 24,200 CE), and shift upper long CE lower (e.g., to 24,900 CE) | exit: Square off entire trade when rational profit threshold (3% to 9%) is reached | stop: Adjusted max loss kept restricted via dynamic strike shifting
+
+===== VIDEO 14 of 22 =====
+video: https://www.youtube.com/watch?v=oO0F1ItpFso
+title: Mutual Fund Review 2026: Small Cap Funds का कमाल, निवेशकों को क्या मिली सीख?
+channel: Zee Business
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** Video me mutual fund categories ke 2026 ke historical returns, SIP data, aur aam nivesh salah (discipline, diversification, asset allocation) ki charcha ki gayi hai. Koi bhi testable technical setup, entry, exit, stop-loss, ya specific trading/investing stock rules maujood nahi hain.
+## Point-by-point
+- 1 जनवरी से 30 नवंबर 2026 के बीच स्मॉल कैप फंड्स ने 14.99% एवरेज रिटर्न (बेंचमार्क 8.18%) दिया।
+- मिड कैप फंड्स ने 8.33% एवरेज रिटर्न (बेंचमार्क 4.07%) दिया।
+- फ्लेक्सी कैप फंड्स ने 7.27% एवरेज रिटर्न (बेंचमार्क 3.07%) दिया।
+- लार्ज कैप फंड्स ने 4.60% एवरेज रिटर्न (बेंचमार्क 2.21%) दिया।
+- नवंबर 2026 में मंथली एसआईपी निवेश बढ़कर 31,965 करोड़ रुपये हो गया और एसआईपी खातों की संख्या 10.79 करोड़ (कुल एएमयू 19.47 लाख करोड़) तक पहुंची।
+- नवंबर 2026 में पैसिव फंड्स में 14,685 करोड़ और हाइब्रिड फंड्स में 2,783 करोड़ का इनफ्लो आया, जबकि डेट फंड्स से 28,667 करोड़ की निकासी हुई।
+## Niyam
+
+===== VIDEO 15 of 22 =====
+video: https://www.youtube.com/watch?v=p6VoV06YdYE
+title: ₹850 Crore Wealth Manager Reveals What The Top 1% Do Differently
+channel: Moneytalks by Groww
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Retain core large cap allocation at 70% and mid cap allocation at 30% for balance and growth, avoiding small cap investments unless actively managed tactically.
+- Allocate maximum 10% to gold for a first-time investor and up to 15% for moderate risk or HNI investors, using staggered purchases over 10-12 months during price dips rather than lump sum.
+- Prefer gold ETFs or gold mutual funds over physical gold to avoid theft, locker risks, and high making charges or purity deductions.
+- Avoid direct silver investments or standalone silver ETFs for long-term compounding, treating silver strictly as a tactical asset due to industrial substitution risks.
+- Maintain a portfolio asset allocation framework of 80% risk assets (equity, global equity, gold/silver) and 20% stable assets (hybrid funds, arbitrage funds, short-term funds) even for younger investors to cushion against behavioural panic during market drops.
+- Use hybrid funds like equity savings funds or balanced advantage funds within the stable asset bucket to enjoy equity taxation benefits while maintaining debt-like stability.
+- Rebalance portfolio asset allocation every 6 months to 1 year to trim outperforming assets and add to underperforming assets based on valuation and original goals.
+- Keep PMS (Portfolio Management Services) investment to a maximum of 10% of total portfolio value, ensuring total net worth is at least ₹5 crore before allocating ₹50 lakh to a single PMS.
+- Keep AIF (Alternative Investment Fund) investment to a maximum of 10% of total portfolio value, ensuring total net worth is at least ₹10 crore before allocating ₹1 crore.
+- Allocate a maximum of 1% to 2% of the overall portfolio to unlisted stocks only if necessary for high risk appetite, otherwise avoid them entirely.
+- Exit a stock or fund immediately if fundamental factors or management styles deteriorate and no longer match the initial investment thesis.
+- Exit an investment theme if macro or local policy drivers change and the anticipated growth thesis fails to play out over the medium to long term.
+- Exit an existing investment to switch into a better alternative opportunity when higher growth potential is identified elsewhere.
+## Niyam
+- [new/yes] Allocate 70% in large cap and 30% in mid cap, avoiding small cap entirely unless managed tactically. | entry: Staggered lump sum or SIP in large/mid caps | exit: Rebalancing or thesis change | stop: number nahi diya
+- [new/yes] Allocate 10% to 15% of portfolio to gold, building positions gradually over 10-12 months during dips. | entry: Staggered purchases over 10-12 months | exit: Rebalancing or goal maturity | stop: number nahi diya
+- [new/yes] Maintain 80% risk assets and 20% stable assets in the portfolio across all age groups. | entry: Initial asset allocation setup | exit: Periodic rebalancing | stop: number nahi diya
+- [new/yes] Rebalance portfolio asset allocation every 6 months to 1 year to reset weights. | entry: When asset class deviation occurs | exit: Reallocation to target weights | stop: number nahi diya
+- [new/yes] Limit PMS or AIF allocation to a maximum of 10% of total portfolio value. | entry: When total portfolio is at least ₹5 crore for PMS or ₹10 crore for AIF | exit: Rebalancing or poor fund performance | stop: number nahi diya
+- [new/yes] Limit unlisted stock exposure to a maximum of 1% to 2% of the overall portfolio. | entry: Speculative allocation | exit: Listing or capital loss / thesis break | stop: number nahi diya
+- [new/no] Exit investment immediately if fundamentals deteriorate, promoter management changes, or original investment thesis fails. | entry: Not applicable | exit: Immediate exit on thesis breakdown | stop: number nahi diya
+
+===== VIDEO 16 of 22 =====
+video: https://www.youtube.com/watch?v=qtEclqU8jmo
+title: NIFTY & BANK NIFTY ANALYSIS FOR TOMORROW | MONDAY MARKET | 28 DECEMBER 2026
+channel: Dev Invisible Trading
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- India VIX (IV) determines the amount of movement/volatility in the market, regardless of direction.
+- When India VIX is at 14, Nifty can move approximately 0.75% in a single day.
+- For every 20-point decrease in VIX (e.g., from 14 to 13.80), the expected daily movement decreases by approximately 0.05% (e.g., from 0.75% to 0.70%).
+- When India VIX drops to 12, the expected daily movement of Nifty is approximately 0.50% up or down.
+- Formula to calculate expected upper range limit using VIX percentage: Current Price + (Current Price * Expected VIX percentage movement). For example, at Nifty 25,280 and 0.50% VIX move, upper limit = 25,280 + (25,280 * 0.50%) = 25,406.
+- Formula to calculate expected lower range limit using VIX percentage: Current Price - (Current Price * Expected VIX percentage movement). For example, at Nifty 25,280 and 0.50% VIX move, lower limit = 25,280 - (25,280 * 0.50%) = 25,153.
+- Weekly support footprint for Nifty is identified around 24,800 and 24,450 levels where previous pullbacks or swing lows occurred.
+- Buffering zone calculation mentioned: multiplying digits and adding a constant (e.g., 25 * 2 + 32 = 82, adjusted to around 50 points) added to the upper coming level.
+- Weekly resistance/upside level for Nifty is calculated at 25,480 to 25,540.
+- Weekly downside break level is 24,800, and with a buffer, a close below 24,750 (sustained for 1 hour) confirms the break of the 24,800 support.
+- Intraday setup for Monday: If Nifty opens flat between 25,250 (lower range) and 25,350 (upper range): breaking 25,350 leads towards 25,480/25,540, while breaking 25,250 leads towards 25,150, 25,100, 25,050, and psychological 25,000.
+- Market pattern recognition: Markets often make three supports/tops before breaking out, and may create a fake breakout near ranges before making a real move in the trend direction.
+## Niyam
+- [new/yes] Calculate maximum expected daily movement of Nifty using India VIX percentage (e.g., VIX 12 equates to roughly 0.50% movement range). | entry: Not applicable (calculation/filter rule) | exit: Not applicable | stop: Not applicable
+- [new/yes] Calculate Nifty upper price range limit by adding VIX percentage movement to current spot price. | entry: Current Price + (Current Price * VIX expected movement %) | exit: Target calculated range limit | stop: Not applicable
+- [new/yes] Calculate Nifty lower price range limit by subtracting VIX percentage movement from current spot price. | entry: Current Price - (Current Price * VIX expected movement %) | exit: Target calculated range limit | stop: Not applicable
+- [new/yes] Confirm weekly support breakdown on Nifty when price breaches support level (e.g., 24,800) by 50 points and sustains below it (e.g., 24,750) for 1 hour. | entry: Short / Exit long when price breaks support minus buffer and sustains for 1 hour | exit: Next major support level | stop: Above broken support level
+- [new/yes] Intraday trading range boundary setup: Monitor opening between upper boundary (25,350) and lower boundary (25,250) for directional breakout. | entry: Enter long if price breaks above 25,350 targeting 25,480-25,540; enter short if price breaks below 25,250 targeting 25,150, 25,100, 25,050, and 25,000 | exit: Target levels or opposite range boundary | stop: Opposite side of the opening range boundary
+
+===== VIDEO 17 of 22 =====
+video: https://www.youtube.com/watch?v=twplrOXdfsY
+title: HUGE SILVER NEWS FROM TRUMP! LLOYD BLANKFEIN REVEALS WHAT SILVER OWNERS MUST KNOW NOW!
+channel: Bullion Market Watch
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Silver acts as a dual-nature asset: serving both as a monetary metal (hedge against fiat currency debasement, loss of trust in central banks, and government debt cycles) and as a critical industrial commodity (used in solar panel manufacturing, electronics, EVs, and green energy technologies).
+- Macroeconomic correlation with copper and tariffs: Copper tariffs and Section 232 critical minerals reviews impact industrial demand correlation, spilling over into silver price volatility.
+- Interest rate impact: Fed rate cuts reduce the opportunity cost of holding non-yielding precious metals like gold and silver, making them more attractive compared to cash or bonds.
+- Political pressure on central bank independence (e.g., pressure for rate cuts) erodes fiat currency trust, driving smart money into precious metals.
+- Historical parallels (e.g., 1970s and 2008 liquidity crisis): During severe short-term liquidity crunches, precious metals can temporarily fall alongside other assets to meet margin calls before embarking on multi-year secular bull markets driven by currency debasement.
+## Niyam
+- [known/no] Accumulate physical silver or silver-backed ETFs in modest single-digit portfolio percentages (e.g., small fixed amounts every quarter) as a long-term insurance hedge rather than short-term trading. | entry: Regular periodic accumulation (dollar-cost averaging) regardless of short-term price swings | exit: Long-term holding / insurance allocation | stop: number nahi diya
+
+===== VIDEO 18 of 22 =====
+video: https://www.youtube.com/watch?v=vE1TgHgBblU
+title: ALERT: Gold to Silver Ratio COLLAPSING Back to 14-to-1 FAST! - Mike Maloney
+channel: The Silver Sense
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Gold to silver ratio is currently above 85 ounces of silver needed for 1 ounce of gold, which is historically very high compared to the 14-to-1 ratio seen in 1980.
+- Silver demand is surging due to technology, data centers, and solar applications, while current low prices fail to incentivize sufficient future mining and supply.
+- Central banks and large entities like China and Texas are actively accumulating physical gold during price dips, viewing it as a safe asset against escalating national debt and fiat currency depreciation.
+- Citigroup is increasing loans backed by physical gold bars as wealthy clients hedge against cyber and fiat risks.
+- Australia sold approximately 45% to 50% of its gold reserves (around $4.7 billion), contrasting with major global accumulators.
+## Niyam
+- [known/yes] Gold to Silver Ratio accumulation strategy: Accumulate physical silver or silver assets when the gold-to-silver ratio is exceptionally high (above 85 ounces of silver per ounce of gold) anticipating a historical reversion towards lower ratios like 14-to-1. | entry: When gold-to-silver ratio exceeds 85 | exit: Not specified | stop: number nahi diya
+- [known/no] Buy gold or physical bullion during price dips when central banks or institutional buyers increase accumulation, particularly when debt-to-gold valuation metrics scale significantly over decades. | entry: Accumulate on price dips during active central bank/institutional buying phases | exit: Not specified | stop: number nahi diya
+
+===== VIDEO 19 of 22 =====
+video: https://www.youtube.com/watch?v=wLP8CeYai48
+title: EMA STRATEGY को use करके बड़ा पैसा कमाओ 🔥| HOW TO USE EMA | OPTION TRADING STRATEGY | SAGAR SINHA
+channel: The Millionaires Mind
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Use 21 Exponential Moving Average (EMA) on 5-minute charts as a dynamic support/resistance line.
+- For a long/buy setup, wait for a 5-minute candle to close entirely above the 21 EMA line.
+- After the breakout candle, wait for up to 2 to 3 candles for a pullback/down-close (red) candle to form, ensuring the close stays above the EMA.
+- Place a buy-stop entry order at the high of the pullback red candle.
+- Place the stop loss at the low of the pullback red candle.
+- Target 1 is set at 1.5R (1.5 times the risk), and Target 2 is set at the previous major swing high.
+- Position management rule: Book 50% quantity at Target 1 and move stop loss to entry; hold the remaining 50% for Target 2 or until price closes below the EMA.
+## Niyam
+- [new/yes] 21 EMA 5-minute long setup: Enter long when price breaks above 21 EMA with a green candle close, wait for a pullback red candle within 3 candles, and buy on break of its high with stop at its low | entry: Buy stop order at the high of the pullback red candle that occurs within 3 candles following a 21 EMA upside breakout | exit: Target 1 at 1.5R (book 50% qty), Target 2 at previous major high or exit when price closes below 21 EMA | stop: Low of the pullback red candle
+
+===== VIDEO 20 of 22 =====
+video: https://www.youtube.com/watch?v=w_tNqcVOy0E
+title: Option Chain Analysis | Open Interest | OI Data
+channel: The Brain Titans
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Video mentions the importance of using open interest data for position building and support and resistance levels marking.
+- No specific trading rules are mentioned in the video.
+## Niyam
+- [known/partly] Use in-week Nifty options for holding positions overnight, as in-the-money options have lower theta value and higher intrinsic value, reducing theta decay damage. | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+
+===== VIDEO 21 of 22 =====
+video: https://www.youtube.com/watch?v=yAeqYYP8Kqs
+title: “Systematic Crypto Trading Strategies” – Adrian Reid
+channel: Better System Trader
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Crypto me daily aur weekly bars par trade karein, short-term intraday se bachein kyunki ecosystem abhi portfolio intraday ke liye tayar nahi hai.
+- Data ke liye Brave New Coin ka data NASDAQ data se daily bars ke roop me use karein jo inception se saara data saaf aur aggregate karke deta hai.
+- Backtesting aur portfolio management ke liye AmiBroker ka upyog karein jisme portfolio-based backtesting engine hota hai.
+- Crypto me breakout, rotational momentum, aur mean reversion systems ka upyog karein jo crypto ki volatility ke anusaar design kiye gaye hon.
+- Crypto me in-market stop-loss ka upyog karne se bachein kyunki lambe wicks ki wajah se stops jaldi hit ho jaate hain; iske bajaye daily bar ke close hone par exit karein.
+- Market regime filter ke roop me Bitcoin ka upyog karein taaki market ke trend ya sideways hone ka pata chal sake.
+- Parameter optimization karte samay sabse best parameter dhoondne ke bajaye yeh dekhein ki system alag-alag parameters (jaise 20 se 80) par broad stability de raha hai ya nahi.
+- Binance aur FTX jaise exchanges ka upyog karein jahan volume aur liquidity sabse zyada ho.
+- Liquidity filter lagayein aur unhi tokens ko trade karein jinka daily turnover kai million dollars ho.
+- Position size choti rakhein aur diversified portfolio system banayein taaki kisi ek token ya exchange par nirbhar na rehna pade.
+## Niyam
+- [new/yes] Use daily or weekly bars for crypto systematic trading and avoid intraday unless portfolio tools support it | entry: daily bar close hone par system signals ke aadhar par | exit: system rules ke aadhar par daily bar close hone par | stop: daily close ke aadhar par exit, in-market stop-loss nahi
+- [new/yes] Filter crypto universe by setting minimum daily liquidity of multiple millions of dollars in turnover | entry: liquidity filter paas karne wale tokens me trade execute karein | exit: number nahi diya | stop: number nahi diya
+- [new/yes] Test parameter stability across a wide range (e.g. 20 to 80) and reject systems that only work on a single optimized setting | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+
+===== VIDEO 22 of 22 =====
+video: https://www.youtube.com/watch?v=yfXNP0erGGo
+title: No Santa Claus Rally? Anurag Warns Of More Pain For US Markets In 2027 | Business News | ET Now
+channel: ET Now
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- S&P 500 me 6,500 aur 7,000 ke beech ke star ko 'sachchai ka kshan' (truth of the moment) bataya gaya hai, aur jaise hi market 7,000 ki seema ko paar kare (ya iske beech dip de), kharidari (buying) karne ki salah di gayi hai.
+- US markets me Q1 (pehli tihaayi) tak market ke shaant hone aur semiconductor/memory companies ki कमाई me giravat ki ummeed hai.
+- Bade 4 banks me 33% ki giravat mandi (recession) ki or ishara kar rahi hai, aur discretionary kharch me sudhar dekhne ko mila hai.
+- Bharat ke sandarbh me, AI sharon me tezi aane ya AI pravah dheema hone par IT stocks aur paramparik (traditional) banks ke liye ise sakaratmak mana gaya hai.
+- Agle do saal Bharat me mahatvapurna chunaav ke hain, isliye sarkar se adhik loklubhavanvad (populism) aur kam punjiwyay (capex) ki ummeed rakhne ki salah di gayi hai.
+- Small-mid cap returns 2020 ke 30% se kam hokar 15-16% par aa gaye hain aur inhe aur thoda niche aane ki jarurat batayi gayi hai, jabki Nifty apna 10% return banaye rakh sakta hai.
+## Niyam
+- [new/yes] S&P 500 ke 6,500 aur 7,000 ke beech ke level par ya 7,000 ki seema ko paar karne par long position ya kharidari karein | entry: 7,000 ke star ko paar karne par ya 6,500-7,000 ke beech dip par | exit: Number nahi diya | stop: Number nahi diya
+
+===== END OF Packet_2026-12-27_04 - ALL 22 VIDEOS ABOVE =====
