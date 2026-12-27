@@ -1,0 +1,38 @@
+{
+ "video_id": "mYoalK_g7jw",
+ "url": "https://www.youtube.com/watch?v=mYoalK_g7jw",
+ "title": "Trading View : 200 DMA (Moving Average Trading Strategy)",
+ "channel": "Trading Chanakya",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-27 07:07",
+ "result": {
+  "title": "Trading View : 200 DMA (Moving Average Trading Strategy)",
+  "useful": false,
+  "why_not_useful": "The video is more of a historical and educational discussion about the 200 DMA rather than providing specific trading rules.",
+  "detailed_notes": [
+   "The video discusses the history and importance of moving averages but does not provide specific trading rules.",
+   "It mentions that the 200 DMA is used to identify the overall one-year trend, but does not provide specific setups, entries, exits, or stop-losses."
+  ],
+  "rules": [
+   {
+    "rule": "200 DMA is used to identify the overall one-year trend. When a stock/index crosses above the 200 DMA, consider buying. When it crosses below, consider selling.",
+    "type": "positional",
+    "market": "index",
+    "timeframe": "daily",
+    "entry": "200 DMA crossing above",
+    "exit": "200 DMA crossing below",
+    "stop": "number nahi diya",
+    "conditions": "200 DMA, daily",
+    "testable": "partly",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "low",
+    "kind": "positional",
+    "group": "trend-following",
+    "verified": ""
+   }
+  ]
+ }
+}
