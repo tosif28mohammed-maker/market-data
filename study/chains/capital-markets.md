@@ -23,3 +23,10 @@ Side: पिछले 3 महीने में listings की भीड़ (
 - Budget 2027 LTCG-change buzz (REPORTED, Business Today closing report; no official word) lifted ANGELONE, BSE, CAMS, CDSL. Who benefits from the buzz: brokers/exchanges (volume). Idea i321: pre-budget tax buzz run-up -> fade after budget day? (event study on past budgets).
 - SEBI may ease FPI disclosure norms, decision due 22 Dec (REPORTED, same source).
 Source: https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-close-on-flat-note-trent-itc-infosys-among-top-losers-573177-2026-12-14
+
+## 27 Dec 2026 (r511) — IPO supply ka maap
+- Naya auzaar: mahine ka IPO supply ratio = pichhle 3 mahine issue amount / (36 mahine avg x3) — study/research/r511_ipo_supply/r511.py (chittorgarh 1,036 mainboard IPO 2005-26).
+- Aaj: Sep 3.3, Oct 2.7, Nov 2.7, Dec 2.1 = HOT (>=2). 2026 me ~₹1.97 lakh cr (Jul-Oct ₹1.33 lakh cr). Dec listings ~₹29,860 cr; 28-30 Dec: Anjali Labtech ₹1,100 cr, Sagar Defence ₹3,409 cr (65% OFS); 4 Jan: Oswal Cables, Transline (100% OFS), Shriram Food.
+- Itihaas: HOT ke baad smallcap100−Nifty 3m dev −0.3 vs +1.0 (chance 0.30), holdout −8.7 (2024-25 ka ek samooh) → UNCLEAR. 2007-15 me HOT = 2008/2010 crash se pehle ki bheed.
+- Kaun fayda: KFINTECH/CAMS (registrar), CDSL, BSE (listing fee), merchant bankers (JM FIN, MOTILALOFS, NUVAMA) — HOT daur me inka revenue badhta (UNVERIFIED %); nuksaan: mid/small secondary (paisa sokhna) — forward/2026-12-27-ipo-hot (31 Mar 2027).
+- Agla kadam: i440 OFS-bhaari mahine alag; KFINTECH/CAMS ka HOT ratio se 3m excess (registrar = seedha labh?).

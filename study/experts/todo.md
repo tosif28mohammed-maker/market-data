@@ -707,7 +707,7 @@ Updated: 2026-12-16 raat (r278+)
 - [ ] forward NEWS-GLOAN22D: RBI gold-loan नियम — Muthoot/Manappuram/City Union/Capri 22 Dec बंद से 20/60 सत्र vs top-500 EW (~20 Jan 2027)
 - [ ] r350 forward में Nifty IT (9 सत्र −7.5%, 22 Dec) जोड़ना
 - [ ] AI-751C86 weekly RSI>80 आधा बेचो / <55 बाकी: exit-rule batch में indicator_lab robot को
-- [ ] r381 आगे: PE percentile (fixed नहीं) "सस्ता बाज़ार" flag champion में — HISSA 4 के साथ
+- [x] r381 आगे: PE percentile (fixed नहीं) "सस्ता बाज़ार" flag champion में — HISSA 4 के साथ → r510 (27 Dec) FAIL: PE aadhar 2021 toota
 - [ ] Quant India 403 अब रुक-रुक कर (22 Dec 07:00 ठीक) — type off नहीं, देखते रहना
 
 ## 23 Dec 20:41 research run (r383-r384)
@@ -795,3 +795,10 @@ Updated: 2026-12-16 raat (r278+)
 - [ ] data_gaps G-CRED: RBI bank credit growth itihaas (AI-768184 'credit growth 15-18% + largecap −20% par bank')
 - [ ] i439 (post-hoc, kam): 10 lower-low ke baad positive skew — sirf aarthik kaaran mile to replay
 - [ ] Naye sources CXO Advisory / Newfound feed: agle collector_status me items aaye ya nahi
+
+## 27 Dec 2026 20:41 run (r510-r511)
+- [x] r510 champion ERP tilt FAIL; [x] r511 IPO supply UNCLEAR → forward 31 Mar 2027
+- [ ] i439 (HOT ≥2.5 par PLAYBOOK/COMBO-MID nayi mid/small kharid rokna — replay), i440 OFS-bhaari mahine, i441 Fed+BoJ ek saath
+- [ ] data_gaps: Nifty/Sensex PE ek hi aadhar par lamba itihaas (standalone vs consolidated 2021 tootna) — BSE Sensex PE 1999+?
+- [ ] d07: naye checklist line ab field checklist_more (string) me db_str_replace se
+- [ ] 28 Dec: forward psubank-fdi bharna; 28 Dec ke ghaate wale paper sauda review

@@ -1,0 +1,26 @@
+signal itihaas 2012-02-29 2026-12-31 | aaj PE 20.59 DY 1.35 10Y 7.39 pS1 0.66 pS2 0.42
+champion-3 dev {'CAGR': np.float64(14.1), 'DD': np.float64(-21.3), 'Sh': np.float64(0.69), 'worstY': np.float64(-1.4)} hold {'CAGR': np.float64(12.0), 'DD': np.float64(-15.4), 'Sh': np.float64(0.48), 'worstY': np.float64(-3.2)}
+S1 dev {'CAGR': np.float64(14.9), 'DD': np.float64(-21.3), 'Sh': np.float64(0.73), 'worstY': np.float64(-1.2)} hold {'CAGR': np.float64(8.6), 'DD': np.float64(-14.4), 'Sh': np.float64(0.25), 'worstY': np.float64(-3.6)}
+   dev farq %/saal 0.71 t 1.51
+   hold farq %/saal -3.1 t -1.55
+  mahine CHEAP/EXP (dev): 23 18 | hold: 25 0
+  EXP mahine: ['2015-03', '2015-07', '2015-08', '2018-02', '2018-04', '2018-05', '2018-06', '2018-07', '2018-08', '2018-09', '2018-10', '2018-11', '2018-12', '2019-01', '2019-04', '2019-05', '2019-06', '2019-07']
+  CHEAP mahine: ['2016-03', '2016-11', '2016-12', '2017-01', '2017-02', '2020-04', '2020-05', '2020-06', '2020-07', '2020-08', '2021-08', '2021-09', '2021-10', '2021-11', '2021-12', '2022-01', '2022-02', '2022-03', '2022-04', '2022-05', '2022-06', '2022-07', '2023-11', '2024-11', '2024-12', '2025-01', '2025-02', '2025-03', '2025-04', '2025-05', '2025-06', '2025-07', '2025-08', '2025-09', '2025-10', '2025-11', '2025-12', '2026-01', '2026-02', '2026-03']
+S2 dev {'CAGR': np.float64(14.4), 'DD': np.float64(-26.3), 'Sh': np.float64(0.67), 'worstY': np.float64(-1.2)} hold {'CAGR': np.float64(8.2), 'DD': np.float64(-15.2), 'Sh': np.float64(0.22), 'worstY': np.float64(-4.8)}
+   dev farq %/saal 0.31 t 0.55
+   hold farq %/saal -3.44 t -2.11
+  mahine CHEAP/EXP (dev): 64 0 | hold: 11 0
+  EXP mahine: []
+  CHEAP mahine: ['2015-04', '2015-05', '2015-06', '2015-07', '2015-08', '2015-09', '2015-10', '2015-11', '2015-12', '2016-01', '2016-02', '2016-03', '2016-04', '2016-05', '2016-06', '2016-07', '2016-08', '2016-09', '2016-10', '2016-11', '2016-12', '2017-01', '2017-02', '2017-03', '2017-04', '2017-05', '2017-06', '2017-07', '2017-08', '2017-09', '2017-10', '2017-11', '2017-12', '2019-08', '2019-09', '2019-10', '2019-11', '2019-12', '2020-01', '2020-02']
+S1 dev n 38 {'N': {'mehnga': np.float64(0.69), 'beech': np.float64(0.16), 'sasta': np.float64(7.57)}, 'C': {'mehnga': np.float64(2.38), 'beech': np.float64(1.65), 'sasta': np.float64(7.87)}, 'G': {'mehnga': np.float64(3.97), 'beech': np.float64(4.46), 'sasta': np.float64(1.28)}}
+    N sasta-mehnga 6.88 chance-pctile 0.99
+    C sasta-mehnga 5.49 chance-pctile 0.98
+S1 hold n 9 {'N': {'mehnga': nan, 'beech': np.float64(-4.09), 'sasta': np.float64(0.96)}, 'C': {'mehnga': nan, 'beech': np.float64(-7.9), 'sasta': np.float64(-0.26)}, 'G': {'mehnga': nan, 'beech': np.float64(5.84), 'sasta': np.float64(7.72)}}
+S2 dev n 38 {'N': {'mehnga': nan, 'beech': np.float64(4.09), 'sasta': np.float64(3.09)}, 'C': {'mehnga': nan, 'beech': np.float64(6.6), 'sasta': np.float64(3.45)}, 'G': {'mehnga': nan, 'beech': np.float64(4.02), 'sasta': np.float64(2.54)}}
+    N sasta-mehnga nan chance-pctile 0.0
+    C sasta-mehnga nan chance-pctile 0.0
+S2 hold n 9 {'N': {'mehnga': nan, 'beech': np.float64(3.38), 'sasta': np.float64(-0.46)}, 'C': {'mehnga': nan, 'beech': np.float64(1.48), 'sasta': np.float64(-1.85)}, 'G': {'mehnga': nan, 'beech': np.float64(-6.53), 'sasta': np.float64(11.52)}}
+sensitivity 0.7 0.3 S1 dev {'CAGR': np.float64(14.9), 'DD': np.float64(-21.3), 'Sh': np.float64(0.73), 'worstY': np.float64(-1.2)} hold {'CAGR': np.float64(8.6), 'DD': np.float64(-14.4), 'Sh': np.float64(0.25), 'worstY': np.float64(-3.6)}
+sensitivity 0.7 0.3 S2 dev {'CAGR': np.float64(14.4), 'DD': np.float64(-26.3), 'Sh': np.float64(0.67), 'worstY': np.float64(-1.4)} hold {'CAGR': np.float64(7.8), 'DD': np.float64(-15.2), 'Sh': np.float64(0.19), 'worstY': np.float64(-5.2)}
+sensitivity 0.9 0.1 S1 dev {'CAGR': np.float64(14.4), 'DD': np.float64(-21.3), 'Sh': np.float64(0.7), 'worstY': np.float64(-1.4)} hold {'CAGR': np.float64(8.8), 'DD': np.float64(-15.7), 'Sh': np.float64(0.26), 'worstY': np.float64(-3.1)}
+sensitivity 0.9 0.1 S2 dev {'CAGR': np.float64(14.3), 'DD': np.float64(-26.3), 'Sh': np.float64(0.68), 'worstY': np.float64(-0.6)} hold {'CAGR': np.float64(9.6), 'DD': np.float64(-15.4), 'Sh': np.float64(0.32), 'worstY': np.float64(-3.1)}

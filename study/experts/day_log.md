@@ -772,3 +772,10 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - r509 T2 overnight drift Nifty: 9:15 open par dev net 25%/yr, par 9:20 par 10.9% (BH 11.9%), holdout −1.0/−5.7% vs BH −0.5 → बेकार.
 - r509 T3 Hull Suite 55 Nifty timing: dev 5.9% vs BH 8.7% (n35-89 sab kam), holdout −3.7 vs +2.5 → बेकार.
 - Sources +2 (CXO Advisory, Newfound). काम का: kuch nahi; PLAYBOOK/paper nahi badla.
+
+## 27 Dec 2026 20:41 research run (r510-r511)
+- r510 CHAMPION-3 + ERP valuation tilt (100/PE−10Y ya DY−10Y ka percentile; sasta 40/40/20, mehnga 25/25/50): dev +0.7%/saal (t 1.5) par holdout −3.1%/saal → FAIL. Kaaran: NSE PE aadhar 2021 me badla → 2024-26 nakli 'sasta', gold ghataya jabki gold sabse aage. Champion nahi badla; d07 #45.
+- r511 (i423 jugaad) IPO supply HOT (3m issue / 36m avg ≥2): dev Nifty 3m −1.8 vs baaki (chance 0.22), small−Nifty chance 0.30; holdout small−Nifty −8.7 (chance 0.00) → UNCLEAR, forward/2026-12-27-ipo-hot (31 Mar 2027). Aaj ratio 2.1 (HOT).
+- Books: sab 24/25 Dec tak update (CHAMPION-3 ₹9,90,936; r318 15 share + 4 pending; mom 10 share; COMBO-MID/PLAYBOOK 31 Dec signal ka intezaar). Loss review: 24 Dec pehle hi; 28 Dec kal.
+- Event log +6, chain capital-markets (IPO supply), naye idea i439-i441 (r01b ideas_more). d07 ab naye field checklist_more/changes_more (array bahut bade).
+- Data: nse_hist + universe500 branch cloud me clone kiye (champion sim ke liye zaroori).
