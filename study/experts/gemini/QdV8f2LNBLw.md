@@ -1,12 +1,12 @@
-# PR Sundar - Market Realities and Option Selling Mindset
-स्रोत: PR Sundar · https://www.youtube.com/watch?v=QdV8f2LNBLw · Gemini ने पढ़ा 2026-12-26 20:28 UTC
+# PR Sundar: Money Lending, Option Selling, and Risk-Reward Reality Check
+स्रोत: PR Sundar · https://www.youtube.com/watch?v=QdV8f2LNBLw · Gemini ने पढ़ा 2026-12-26 22:39 UTC
 
 ## Point-by-point
-- Option selling is compared to money lending where the return is limited (e.g., 2% per month) but risk is unlimited if the borrower defaults or market moves violently against the position.
-- When trading index options like Nifty and Bank Nifty around expiry, the discrepancy between exchange official closing price and actual settlement can create unexpected PnL variations that option sellers must factor into risk management.
-- In highly active holiday or pre-expiry weeks (e.g., late December into January), market consolidation followed by directional breakout requires traders to transition from short-term non-directional option selling to directional or mixed strategies.
+- Option selling is structurally similar to money lending: you lend margin capital for a limited pre-determined return per month and face limited profit with potentially large or unlimited risk if things go wrong.
+- Greedy investors expecting unrealistically high returns (like 1% per week or 50%+ per year) from short-term directional option selling without proper risk management often face severe losses during trending markets.
+- Index selection matters in option selling: avoid trading Sensex on expiry days due to violent moves, and limit Bank Nifty trades to at most 10% of total trades, keeping 90% focus on Nifty.
+- A sound investment mindset requires a mix of long-term and short-term strategies, maintaining adequate capital (at least Rs 25 lakh for serious option trading), and accepting that losses are part of the game.
 
 ## Niyam
-- [new/yes] Avoid trading Sensex options on expiry days due to violent moves that go against option sellers | entry: Do not enter short option positions on Sensex expiry | exit: N/A | stop: N/A
-- [new/yes] Ensure Bank Nifty option trades do not exceed 10% of total weekly F&O trades, keeping at least 90% allocation in Nifty | entry: Limit Bank Nifty trade frequency to <=10% of total trades | exit: N/A | stop: N/A
-- [new/yes] Plan long-term investments in the first week of January after identifying trend direction following December consolidation | entry: Initiate long-term positional or investment buying | exit: N/A | stop: N/A
+- [new/yes] Avoid trading Sensex options on expiry days due to extreme volatile moves that work against option sellers | entry: Avoid entry | exit: N/A | stop: N/A
+- [new/yes] Keep Bank Nifty trades to a maximum of 10% of total trades, concentrating at least 90% on Nifty options | entry: Allocate max 10% trades to Bank Nifty | exit: N/A | stop: N/A
