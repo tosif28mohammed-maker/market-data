@@ -1,0 +1,38 @@
+{
+ "video_id": "raSibH7cvN0",
+ "url": "https://www.youtube.com/watch?v=raSibH7cvN0",
+ "title": "Nifty Stress Free Option Selling Strategy | Adjust Only Once | Best for Volatile Markets",
+ "channel": "Option Seekho Academy",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-27 09:07",
+ "result": {
+  "title": "Nifty Stress Free Option Selling Strategy | Adjust Only Once | Best for Volatile Markets",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "The strategy involves selling 4 lots of calls and 4 lots of puts in the next weekly expiry, then selling 3 lots of calls and 3 lots of puts in the next weekly expiry, and finally selling 1 lot of call and 1 lot of put in the monthly expiry.",
+   "Stop loss is set at 4%."
+  ],
+  "rules": [
+   {
+    "rule": "Sell 4 lots of calls and 4 lots of puts in the next weekly expiry, then sell 3 lots of calls and 3 lots of puts in the next weekly expiry, and finally sell 1 lot of call and 1 lot of put in the monthly expiry. Adjust only once when the stop loss is hit or before the next weekly expiry. Close 3 lots of calls and 3 lots of puts at 3 lots from point 1 and 4.",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "weekly, monthly",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "4%",
+    "conditions": "weekly expiry, monthly expiry",
+    "testable": "yes",
+    "data_needed": "weekly expiry data",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high",
+    "kind": "options",
+    "group": "option selling strategy",
+    "verified": "true"
+   }
+  ]
+ }
+}
