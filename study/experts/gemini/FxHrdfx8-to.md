@@ -1,0 +1,16 @@
+# 월요일에 주식 사? 말아? 배당의 함정! 2027년 1월 코스피 어디로? / 강관우
+स्रोत: transcript: 강관우의 의식주주  · https://www.youtube.com/watch?v=FxHrdfx8-to · Gemini ने पढ़ा 2026-12-27 15:30 UTC
+
+## Point-by-point
+- Dividends strategy based on holding period: For short-term traders, calculate taxes and expected ex-dividend drop before deciding; for medium/long-term holders, holding through dividend and waiting approximately one month (trading days) usually allows the stock price to fully recover the ex-dividend drop.
+- Sector rotation into physical AI and robotics: Capital shifts from stagnant semiconductors to automotive and robotics ahead of the January CES event (e.g., Hyundai Motor, Kia, Mobix, AutoEver, Rainbow Robotics), driven by expectations rather than immediate core traditional earnings recovery.
+- Secondary battery sector caution: Despite expectations of Energy Storage Systems (ESS) constituting 40-50% of revenue by 2027, avoid chasing recent rallies in battery stocks because their base earnings and profitability in 2026 were extremely low.
+- January Effect & Samsung Electronics catalyst: Anticipate potential January effect driven by Samsung Electronics due to specific January catalysts: January 12 (gift tax valuation deadline for shares gifted by Hong Ra-hee to Chairman Lee Jae-yong) and late January board meeting announcing shareholder return specifics.
+- SK Hynix monitoring: Monitor SK Hynix closely due to high revenue exposure in China factories and equipment license expiration deadlines by January 31.
+- Samsung Electronics Q4 preliminary earnings trigger: Track Samsung's preliminary Q4 earnings release around January 8; lowered expectations beforehand mean even slightly better actual figures (e.g., 123-125 trillion won or higher) can trigger positive market surprises, while falling below 120 trillion won risks severe disappointment.
+- Macro Fed rate peak outlook: Treat late January FOMC meeting (Jan 26-29) as a crucial indicator to check for further rate hike signals and whether January marks the peak of the rate cycle.
+
+## Niyam
+- [new/partly] Short-term dividend avoidance vs long-term holding rule: Do not take short-term dividend trades if tax deductions and expected ex-dividend drops outweigh yields; hold through dividends only if maintaining a medium-to-long-term horizon where prices typically recover within a month. | entry: Before ex-dividend date for long-term holding | exit: After 1 month post ex-dividend date once price recovers drop | stop: number nahi diya
+- [new/no] January CES anticipation sector rotation: Allocate attention/funds into robotics and physical AI themed automotive stocks (e.g., Hyundai Motor, Mobis, AutoEver) ahead of the January CES event, while avoiding chasing low-profit secondary battery rallies. | entry: Ahead of January CES event on institutional rotation | exit:  | stop: number nahi diya
+- [new/partly] Samsung Electronics Q4 earnings surprise trade: Buy/accumulate Samsung Electronics ahead of January catalysts (gift tax valuation deadline Jan 12 and late-Jan shareholder return board meeting) and Q4 preliminary earnings around Jan 8 if expectations are suitably lowered. | entry: Early January ahead of earnings and corporate events | exit: Post earnings announcement / late January | stop: number nahi diya
