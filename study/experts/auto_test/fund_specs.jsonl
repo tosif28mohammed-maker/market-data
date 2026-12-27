@@ -1450,3 +1450,28 @@
 {"rule_id": "AI-1A114E", "spec": {"entry": "(rev_g>20)&(np_g>=40)&(mcap>8000)&(peg<1)", "side": "long", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
 {"rule_id": "AI-015974", "spec": null, "partial": "requires order‑book size change data not in variable list; core cannot be tested", "model": "openai/gpt-oss-120b"}
 {"rule_id": "AI-BEB213", "spec": null, "partial": "requires R&D % of sales which is not among the provided variables", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-F29838", "spec": {"entry": "(pb<0.7)&(mom3<=-21)", "side": "long", "hold_months": 12}, "partial": "Forward FY28E P/BV and target price not available; using current pb and 3‑month return as proxy.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-41EBDE", "spec": {"entry": "(opm>30)&(pe<20)", "side": "long", "hold_months": 12}, "partial": "Sector‑wide margin comparison and institutional positioning not available; using opm>30% and pe<20 as proxy.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-895BC5", "spec": null, "partial": "EBITDA‑per‑ton, realization‑per‑ton and volume growth not in data.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-F14297", "spec": null, "partial": "OCF to EBITDA ratio and promoter holding not available.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-8CA6DB", "spec": {"entry": "(rev_cagr>=14)", "side": "long", "hold_months": 12}, "partial": "Export market exposure and tariff advantage not in data; using rev_cagr>=14% as proxy.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-9E1E92", "spec": null, "partial": "AS9100 certification, operator training, capital machinery not in data.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-6FDE02", "spec": null, "partial": "Defense program exposure not in data.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-81BA99", "spec": {"entry": "(rev_g<0)&(opm_chg<0)", "side": "avoid", "hold_months": 12}, "partial": "Long‑term negative revenue growth horizon not captured; using rev_g<0 and opm_chg<0.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-607927", "spec": null, "partial": "Bond rating/default probability not in data.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-2F7890", "spec": null, "partial": "Regulatory capital requirement not in data.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-768184", "spec": null, "partial": "Missing credit growth and valuation correction data; cannot test with available variables.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-8DD4FE", "spec": {"entry": "(mom12<0)", "side": "avoid", "hold_months": 12}, "partial": "Price cap information not available; only momentum (mom12) can be tested.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-49029B", "spec": {"entry": "(rev_g>0)", "side": "avoid", "hold_months": 12}, "partial": "International revenue QoQ, AI revenue share, and earnings expectation data missing; using overall revenue growth as proxy.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-538CCA", "spec": {"entry": "(mcap>=1000)&(mcap<=4000)", "side": "long", "hold_months": 12}, "partial": "Operating profit over 3 years and IPO lot size not available; only market cap range can be tested.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-FA03D4", "spec": null, "partial": "Debt reduction magnitude and promoter pledge removal not represented in variables; cannot test.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-8D6ACE", "spec": {"entry": "(mom12>0)", "side": "long", "hold_months": 12}, "partial": "Anti-dumping duty detail missing; using positive 12‑month momentum as proxy.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-7C0F4A", "spec": {"entry": "(mom12>0)", "side": "long", "hold_months": 12}, "partial": "Specific order inflow data not available; using positive 12‑month momentum as proxy.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-9006A4", "spec": {"entry": "(mom12>0)", "side": "long", "hold_months": 12}, "partial": "Import restriction details not in variables; using positive 12‑month momentum as proxy.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-FFA081", "spec": null, "partial": "Term sheet and project rights information not present in variables; cannot test.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-790B28", "spec": {"entry": "(loss==0)", "side": "long", "hold_months": 12}, "partial": "Gold‑loan NPA and sell‑off recovery metrics missing; using loss flag as proxy.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-A53742", "spec": null, "partial": "order book, project order, recurring transmission charges not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-1D708C", "spec": null, "partial": "analyst report, tariff order, upfront capex cost not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-76360E", "spec": null, "partial": "deposit composition and excess liquidity metrics not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-BF32C6", "spec": null, "partial": "monthly electricity traded volumes and day-ahead/real-time volume data not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-16B83F", "spec": {"entry": "(mcap < 500) & (rev_g > 0) & (np_g > 0)", "side": "long", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
