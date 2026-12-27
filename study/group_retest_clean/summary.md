@@ -1,6 +1,6 @@
-# Group + per-share re-test — robot (2026-12-26) — SAAF data (survfree, delisted sahit, size-kharch, group-EW benchmark, holdout shart)
+# Group + per-share re-test — robot (2026-12-27) — SAAF data (survfree, delisted sahit, size-kharch, group-EW benchmark, holdout shart)
 
-Niyam jaanche: 886 | SUCCESS (koi group ya kai shares par, placebo se zyada): 96 | FAIL: 779
+Niyam jaanche: 918 | SUCCESS (koi group ya kai shares par, placebo se zyada): 98 | FAIL: 809
 
 ## SUCCESS list (aage Claude judge kare; holdout column dekho)
 
@@ -100,6 +100,8 @@ Niyam jaanche: 886 | SUCCESS (koi group ya kai shares par, placebo se zyada): 96
 - AI-365AEF close above 200 sma rsi 5 below 30 buy: groups [nan] | shares 35 (tukke se ~2.0)
 - AI-48F3AF close above 200 sma rsi 5 declining below 30 buy: groups [nan] | shares 35 (tukke se ~1.0)
 - AI-621E75 close above 200 sma triple rsi 5 below 30 buy: groups [nan] | shares 31 (tukke se ~2.3)
+- AI-DC2391 adani enterprises support breakdown short: groups [nan] | shares 7 (tukke se ~1.3)
+- AI-B6ED3B outperformance and all time high momentum long: groups [nan] | shares 6 (tukke se ~0.7)
 
 ## FAIL list (kahin nahi chala — kisi group me bhi nahi, shares placebo jitne)
 
@@ -882,3 +884,33 @@ Niyam jaanche: 886 | SUCCESS (koi group ya kai shares par, placebo se zyada): 96
 - AI-B3C0F6 volume > 3x avgvol(20) breakout
 - AI-308AE8 silver breakout 52.5 3 days volume > avgvol
 - AI-05CF64 martingale overbought oversold reversal
+- AI-06A717 silver two-day close breakout above 43.5
+- AI-9070BD silver break below 40 for consecutive days
+- AI-BFC170 buy large-cap private sector banks on market correction
+- AI-C2D528 Gold futures higher low breakout
+- AI-044C8E Spot gold higher low breakout
+- AI-AD0EC7 Gold June low break triggers short
+- AI-485A19 momentum stock selection relative strength volume breakout rsi
+- AI-FB5154 hull suite 55 daily long entry and exit
+- AI-F13030 long pullback to 21 ema with 8 ema above 21 ema
+- AI-F3302B short pullback to 21 ema with 8 ema below 21 ema
+- AI-C24EC2 pullback and tight congestion breakout entry
+- AI-03E0EC tight flag long breakout after rally
+- AI-682BDA gold bullish recovery above 3800
+- AI-E688AF vcp pattern with decreasing volume
+- AI-83AACF short bharti airtel below 20 and 50 dma
+- AI-B6540D sell bajaj finance below 10 and 20 dma
+- AI-C03A07 short havells lower top lower bottom pattern
+- AI-F45F34 techno electric sideways range bullish bias buy
+- AI-60F801 axis bank bearish engulfing pullback short
+- AI-B8B1E0 divis lab bullish flag continuation buy
+- AI-86E6D7 glenmark life rounding bottom breakout buy
+- AI-5AF8F0 rec futures momentum continuation buy
+- AI-A28D2C dmart short on weak structural trend
+- AI-93858A close above hh 20 volume surge buy
+- AI-61167E close above hh 20 buy
+- AI-283EEB max healthcare long position setup
+- AI-16CC7A mankind pharma long position setup
+- AI-4A403D mahindra and mahindra buy on dips
+- AI-D1BE3A fixed price breakout long trade
+- AI-876350 sensibull heatmap volume spike intraday stocks filter
