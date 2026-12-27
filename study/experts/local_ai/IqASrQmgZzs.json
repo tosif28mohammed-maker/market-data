@@ -1,0 +1,38 @@
+{
+ "video_id": "IqASrQmgZzs",
+ "url": "https://www.youtube.com/watch?v=IqASrQmgZzs",
+ "title": "How to Create Your Own Stock Screener on Chartink | Swing Trading",
+ "channel": "Vikas Agrawal ",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-27 06:18",
+ "result": {
+  "title": "How to Create Your Own Stock Screener on Chartink | Swing Trading",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Explains how to create a stock screener using Chartink, focusing on swing trading.",
+   "Provides a simple example of a swing stock based on Nifty's recent trend and candlestick analysis."
+  ],
+  "rules": [
+   {
+    "rule": "If a stock is above the level where Nifty has been falling recently, and the stock is above its 1215% level, it is a strong stock.",
+    "type": "positional",
+    "market": "index",
+    "timeframe": "daily",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "Nifty 1215% level, stock above recent Nifty fall",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "swing",
+    "verified": ""
+   }
+  ]
+ }
+}
