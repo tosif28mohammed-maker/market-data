@@ -802,3 +802,9 @@ Updated: 2026-12-16 raat (r278+)
 - [ ] data_gaps: Nifty/Sensex PE ek hi aadhar par lamba itihaas (standalone vs consolidated 2021 tootna) — BSE Sensex PE 1999+?
 - [ ] d07: naye checklist line ab field checklist_more (string) me db_str_replace se
 - [ ] 28 Dec: forward psubank-fdi bharna; 28 Dec ke ghaate wale paper sauda review
+
+## 27 Dec 21:11 source run (r512)
+- [x] r512 VIX stretch, sector 12m ulat, EOM pullback — teeno बेकार
+- [ ] TOM (r306) holdout kamzor (−0.28 n29): 2027 ke har mahine forward log, Mar 2027 me dobara jaanch
+- [ ] i442 risk parity ERC (120d, monthly) vs CHAMPION-3 weights — robot replay (dev only)
+- [ ] AI-5DBD0B/0A4BFB Nifty monthly double calendar / 1-2-1 butterfly — AI-043445 ke saath HF option data robot test

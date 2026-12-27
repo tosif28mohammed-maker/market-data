@@ -779,3 +779,11 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - Books: sab 24/25 Dec tak update (CHAMPION-3 ₹9,90,936; r318 15 share + 4 pending; mom 10 share; COMBO-MID/PLAYBOOK 31 Dec signal ka intezaar). Loss review: 24 Dec pehle hi; 28 Dec kal.
 - Event log +6, chain capital-markets (IPO supply), naye idea i439-i441 (r01b ideas_more). d07 ab naye field checklist_more/changes_more (array bahut bade).
 - Data: nse_hist + universe500 branch cloud me clone kiye (champion sim ke liye zaroori).
+
+## 27 Dec 2026 21:11 source run (r512)
+- Robot: collector 87 source, 108 naye, sirf Quant India (403) fail; AI padhai chalu (rules_ai 27 Dec 183 niyam).
+- 183 AI-niyam dekhe, 14 claim darj (Double Seven/RSI2 jod/IBS/Stage-2/gold Christmas pehle se jaanche; ~40 level tips chhode).
+- r512 T1 VIX stretch (VIX>=1.05×SMA10 + Nifty>200DMA): +0.05%/sauda t0.3, portfolio 5.0% vs B&H 10.7 → बेकार.
+- r512 T2 sector 12m ulat (pichhde 3 sector kharid): +0.8pp t0.2, holdout −1.4 → बेकार.
+- r512 T3 EOM pullback (25 ke baad 2 laal din): saade TOM se kamzor → बेकार. Dhyan: saada TOM holdout me −0.28%/sauda (dev +0.70 t3.1).
+- काम का: kuch nahi; PLAYBOOK/paper nahi badla. Naya idea i442 risk parity ERC vs champion.
