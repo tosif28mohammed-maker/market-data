@@ -1,0 +1,38 @@
+{
+ "video_id": "aufr9DnBk6I",
+ "url": "https://www.youtube.com/watch?v=aufr9DnBk6I",
+ "title": "VWAP INDICATOR | 100% Profitable For Intraday Trading ? | Trading Chanakya Hindi",
+ "channel": "Trading Chanakya",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-27 06:33",
+ "result": {
+  "title": "VWAP INDICATOR | 100% Profitable For Intraday Trading ? | Trading Chanakya Hindi",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions VWAP indicator for intraday trading, but no specific rules are provided.",
+   "No numerical values or exact setups are given in the video."
+  ],
+  "rules": [
+   {
+    "rule": "Use VWAP indicator for intraday trading direction. Short put when VWAP crosses below the price, exit when profit is achieved.",
+    "type": "positional",
+    "market": "index",
+    "timeframe": "intraday",
+    "entry": "VWAP crosses below price",
+    "exit": "Profit achieved",
+    "stop": "number nahi diya",
+    "conditions": "VWAP, price",
+    "testable": "partly",
+    "data_needed": "daily OHLC",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "low",
+    "kind": "positional",
+    "group": "intraday",
+    "verified": ""
+   }
+  ]
+ }
+}
