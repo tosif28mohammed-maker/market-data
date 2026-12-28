@@ -1,0 +1,58 @@
+{
+ "video_id": "mewBzLB7IsE",
+ "url": "https://www.youtube.com/watch?v=mewBzLB7IsE",
+ "title": "Top Cash Calls of the Day by Market Experts | Stocks to Watch Today | Intraday Stocks | Anuj Singhal",
+ "channel": "CNBC Awaaz.",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-28 07:20",
+ "result": {
+  "title": "Top Cash Calls of the Day by Market Experts | Stocks to Watch Today | Intraday Stocks | Anuj Singhal",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Company Jaiswal Nickel is recommended for purchase with a stop loss at ₹86 and a target of ₹150.",
+   "Jubilant Farmova is recommended for purchase with a stop loss at ₹950 and targets of ₹1000 and ₹1020."
+  ],
+  "rules": [
+   {
+    "rule": "Jaiswal Nickel is recommended for purchase with a stop loss at ₹86 and a target of ₹150.",
+    "type": "positional",
+    "market": "share",
+    "timeframe": "intraday",
+    "entry": "₹86",
+    "exit": "₹150",
+    "stop": "₹86",
+    "target": "₹150",
+    "conditions": "volume, price action",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "numerical",
+    "group": "intraday",
+    "verified": ""
+   },
+   {
+    "rule": "Jubilant Farmova is recommended for purchase with a stop loss at ₹950 and targets of ₹1000 and ₹1020.",
+    "type": "positional",
+    "market": "share",
+    "timeframe": "intraday",
+    "entry": "₹950",
+    "exit": "₹1000 or ₹1020",
+    "stop": "₹950",
+    "target": "₹1000 or ₹1020",
+    "conditions": "volume, price action",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "numerical",
+    "group": "intraday",
+    "verified": ""
+   }
+  ]
+ }
+}
