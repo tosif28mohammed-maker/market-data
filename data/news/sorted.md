@@ -1,45 +1,44 @@
-# छँटी हुई खबरें — 2026-12-27 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
+# छँटी हुई खबरें — 2026-12-28 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
 
-कुल headlines 1201, छँटी 350, काम की (ताकत ≥3, fact, एक कहानी एक बार) 108, अफ़वाह/राय/clickbait 86
+कुल headlines 997, छँटी 270, काम की (ताकत ≥3, fact, एक कहानी एक बार) 98, अफ़वाह/राय/clickbait 72
 
-- [5/negative] : Sensex crashes 786 points, Nifty slips below 25,300 - cfo.economictimes.indiatimes.com
-- [5/negative] : Sensex falls 786 points, Nifty sheds 1.74pc as foreign investors withdraw Rs 13,805 crore - Telangana Today
-- [4/negative] : Sensex, Nifty plunge over 2% as Trump’s speech gives no timeline for conflict end - DD News
-- [4/negative] : Sensex, Nifty log steepest weekly losses in two months amid FII selling, rising US bond yields - Moneycontrol.com
-- [4/negative] : Sensex, Nifty fall nearly 2 percent amid US–Iran war - DD News
-- [4/positive] HLEGLAS: HLE Glascoat stock gains as record ₹1,087.3 crore orders build - Multibagg AI
-- [4/positive] Currency: RBI turns net seller of dollars in October, sells USD 23.84 billion - ANI News
-- [4/positive] Finance: GST cuts driving consumption; economy remains buoyant, says FM Sitharaman - A2Z Taxcorp LLP
-- [4/positive] Defence: Big-ticket buys, procurement reform and drones reshape India’s defence strategy in 2026 - The Economic Times
-- [4/positive] Trade: India-US trade deal targets $500 bn by 2030, cuts tariffs to 17% - Mathrubhumi English
-- [4/negative] indices: भारतीय शेयर बाजार में बड़ी गिरावट, सेंसेक्स 923 अंक टूटा; निफ्टी 25,700 के नीचे फिसला - DD News
-- [4/negative] indices: Stock Market Crash: सेंसेक्स करीब 900 अंक टूटा, निफ्टी 25300 के पास; महंगे कच्चे तेल समेत ये ट्रिगर्स बना रहे दबाव - Business Standard
-- [4/positive] Banking: RBI Repo Rate Hike Impact: RBI ने बढ़ाई रीपो दर तो दौड़े बैंकिंग शेयर, सेंसेक्स-निफ्टी भी बढ़त के साथ बंद - Business Standard
-- [4/negative] Gold: Gold Falls Over 16% This Year, Biggest Annual Drop in 13 Years, Yet Goldman Sachs and UBS See $4,650–$5,000 an Ounce by 2027 - BigGo Finance
-- [4/positive] Venture Capital: AI pushes global 2026 venture capital mega rounds to record $410 billion: S&P Global - ETHRWorld
-- [4/negative] AMBJ,IRFC,INFY: Up to 41% loss this year! Ambuja Cements, IRFC, Infosys among top 10 worst-performing NIFTY100 stocks in 2026 - Dailyhunt
-- [4/positive] HIKAL: Hikal Q2FY27: EBITDA jumps 6x to ₹45 crore, margin hits 10.34% - scanx.trade
-- [4/positive] Semiconductor: Semiconductor and AI Revolution - Press Information Bureau
-- [4/negative] Data Center: Data Centers and Debt: The Financial Cost Threatening to Reshape the AI Business - International Business Times
-- [4/positive] Digital Infrastructure: PM Modi welcomes AirTrunk’s Rs 3 lakh crore investment plan in India’s digital infrastructure - DD News
-- [4/positive] OMPOWER: Om Power Transmission to wholly own OPTL Green for Rs 44,000 - Multibagg AI
-- [4/positive] Renewable Energy: ENGIE Secures Preferred Bidder Status For 300 MW Renewable Energy And Battery Storage Projects In India - SolarQuarter
-- [4/positive] ABRENEW: Aditya Birla Renewables Completes INR 17,200 Crore Sprng Energy Acquisition, Expands Portfolio To 9.3 GWp - SolarQuarter  
-  जाँच: *   Headline: "Aditya Birla Renewables Completes INR 17,200 Crore Sprng Energy Acquisition, Expands Portfolio To 9.3 GWp - SolarQuarter"     *   Current Date: 2026-12-27     *   Task: Verify if this news is true, fake, old, or unknown using Google Search.     *   Format: One line: [SACH / AFWAH / PU
-- [4/negative] Penny Stocks: ITAT Delhi Upholds Section 68 Addition on Penny Stock LTCG Based on SEBI Findings and Broker Involvement - TaxGuru
-- [4/negative] KITEX: Kerala High Court Admits Kitex Group's Appeal Against Order On Shareholder's Plea Alleging Financial... - Live Law
-- [4/negative] securities: Sebi bans 12 entities over unregistered advisory services; impounds Rs 47.59 cr - cfo.economictimes.indiatimes.com
-- [4/negative] securities: SEBI Proposes Automatic PAN Freezing for All UPSI Events During Trading Window Closure - TaxGuru
-- [3/negative] : Your Weekend Brew: Sensex stumbles, FIIs up shorts & 6 stocks debut - The Financial Express
-- [3/negative] : Stock Market Today: Nifty Falls 0.96%, Sensex Drops 786 Points - Multibagg AI
-- [3/negative] Financials, Metals: Sensex Falls Over 150 Points As Financial, Metal Stocks Weigh: 10 Things To Know - NDTV Profit
-- [3/negative] : Sensex, Nifty post notable losses over global tensions - DD News
-- [3/positive] Metals, Pharma: Sensex, Nifty end higher in volatile trade; metal and pharma stocks lead gains - DD News
-- [3/negative] : Indian Equity Markets Fall 1.74% as FIIs Sell ₹13,805 Crore - Multibagg AI
-- [3/negative] market: FII-DII Data: FIIs sell Rs 13,805 crore in Christmas week, highest in 2 months; DIIs step in - Zee Business
-- [3/negative] market: FIIs Sell ₹13,805 Crore as Sensex, Nifty Slip Again - TechnoSports Media Group
-- [3/mixed] rates: RBI injects short-term funds as call rate climbs above repo rate - Decode Civils
-- [3/negative] index: Sensex falls, snaps 2-day rally as RBI policy stance, high crude prices dent sentiment - DD News
-- [3/negative] rates: More rate hikes loom as RBI officials warn inflation is becoming entrenched and broad-based - Business Today
-- [3/negative] rates: RBI rejects 182 and 364-day Treasury bill bids amid liquidity deficit - bfsi.economictimes.indiatimes.com
-- [3/negative] rates: Tokyo’s $7bn India bet runs into rising rates - IntelliNews
+- [5/negative] Indices: Markets snap 3-day rally; Sensex drops 318 points, Nifty slips below 25,150 - DD News
+- [5/negative] Indices: Sensex falls over 250 points in early trade, Nifty slips below 25,200 - Telangana Today
+- [4/positive] Indices,Commodity: GIFT Nifty up over 100 pts, signals positive start for Sensex, Nifty; crude oil eases, Asian markets slip - Moneycontrol.com
+- [4/negative] SHRIRAMFIN,POWERGRID,TITAN: BT Opening Bell: Sensex falls 200 pts, Nifty below 25,250; Shriram Finance, PowerGrid, Titan top losers - Business Today
+- [4/negative] Indices: Indian Equity Markets Fall 1.74% as FIIs Sell ₹13,805 Crore - Multibagg AI
+- [4/positive] Indices: Foreign investors pump Rs 45,960 crore this week in Indian stock market - DD News
+- [4/negative] Index: Rs 13,805 Crore FII Selling Drags Sensex, Nifty Down 1.7% - informeia.com
+- [4/negative] Rates: RBI raises repo rate by 50 basis points to 6% amid rising inflation - DD News
+- [4/positive] YESBANK: Japan's SMFG set to acquire India's Yes Bank - Nikkei Asia
+- [4/negative] FX: India rupee hits lifetime low, bond yields spike tracking oil - cfo.economictimes.indiatimes.com
+- [4/positive] Policy: GST Council removes arrest powers of tax officers, eases compliance rules for businesses - DD News
+- [4/positive] Policy: Govt eases business compliance in 2026, decriminalises offences under Legal Metrology Act - The Economic Times
+- [4/positive] SBI,BOB,PNB: SBI, Bank Of Baroda, PNB: Jefferies Sees FPI Inflow Potential As Govt Plans 49% Foreign Ownership Cap - NDTV Profit
+- [4/positive] trade: India’s US export tariff burden may fall to 11.5% under trade deal: RBI - The Statesman
+- [4/positive] trade: India-US trade deal targets $500 bn by 2030, cuts tariffs to 17% - Mathrubhumi English
+- [4/negative] Market: शेयर बाजार की शुरुआत गिरावट से; सेंसेक्स 200 अंक से ज्यादा टूटा, निफ्टी 25,250 के नीचे - ETV Bharat
+- [4/negative] Market: Business News:शेयर बाजार में फिर बिकवाली! सेंसेक्स 82 हजार के नीचे, निफ्टी भी फिसला - swadesh news
+- [4/negative] Banking,IT: शेयर बाजार में चौतरफा बिकवाली, सेंसेक्स-निफ्टी हुए धड़ाम; बैंकिंग से लेकर IT तक सभी सेक्टर लाल निशान में - India TV Hindi
+- [4/mixed] ANJALILAB: सेंसेक्स 300 अंक गिरने के बाद अब 250 अंक ऊपर: निफ्टी में भी 50 अंकों की तेजी; अंजलि लैबटेक के शेयर करीब 50%... - Dainik Bhaskar
+- [4/mixed] Market: करीब 500 अंक गिरने के बाद संभला बाजार: सेंसेक्स 134 अंक ऊपर 82965 पर बंद, निफ्टी में 61 अंकों की तेजी; रियल... - Dainik Bhaskar
+- [4/negative] Market: कमजोर वैश्विक संकेतों से घरेलू बाजार दबाव में, सेंसेक्स-निफ्टी 0.56% तक लुढ़के - DD News
+- [4/positive] Oil: कच्चे तेल में गिरावट से भारतीय शेयर बाजार में जोरदार तेजी, सेंसेक्स 906 अंक उछला - DD News
+- [4/positive] Real Estate: बाजार में मुनाफावसूली के बीच रियल्टी शेयर चमके, सेंसेक्स-निफ्टी हरे निशान में बंद - DD News
+- [4/negative] Commodities: Gold falls 16%, silver drops 41% in 2026: What drove the sharp correction in metal prices and what investors should know - Livemint
+- [4/negative] Commodities: Gold slips as Fed rate-hike bets dampen appeal - The Economic Times
+- [4/positive] Commodities: Gold ETFs Attract Record ₹58,476 Crore in 2026 Despite Sharp Price Correction - https://ascendants.in/
+- [4/negative] Commodities: Forecast 2027: MCX Gold rates on losing streak for 3rd week; down 31% from 2026 peak - What do technical indicators say? - Livemint
+- [4/negative] YESBANK: Japan's SMFG eyes 51% stake in Yes Bank in a deal worth over $8 billion - The Times of India
+- [4/positive] BRITFORGE,BEML: Data Patterns, Bharat Forge, BEML: Defence stocks in focus after securing lowest bid for AMCA stealth fighter jet - Upstox
+- [4/positive] BRITFORGE: Bharat Forge AMCA Consortium Wins L1 Bid for India's Fifth-Generation Fighter Aircraft Development Programme - Kotak Neo
+- [4/positive] BEL: Weekly Recap: BEL secures ₹1,035 crore in orders and wins ₹440 crore Navy contract - TradingView
+- [4/positive] STELITE: Sterlite Technologies shares jump 5% on securing multiple orders worth $108 million; stock up 468% YTD - Upstox
+- [4/positive] YESBANK: YES Bank shares advance 7.5%: Board to meet on Dec 30; is a change in ownership on the cards? - Upstox
+- [4/negative] BHDY: Bharat Dynamics FY26 Revenue Falls 27%; Order Book Stands at ₹26,176 Crore - scanx.trade
+- [4/positive] OLECTRA: Olectra Greentech shares rally 8% on bagging order worth ₹800 crore from BMTC; check details - Upstox
+- [4/positive] General: Sensex surges over 1,100 points, Nifty crosses 25,350 as oil prices decline - DD News
+- [3/negative] AXISBANK,POWERGRID: Stock Market Today: Sensex Falls, Nifty Around 25,200 As Metals, Banks Drag; BSE, Axis Bank, PowerGrid Top Losers - NDTV Profit
+- [3/negative] HDFCBANK,TCS: Sensex Today Trades Lower | Nifty Below 25,200 | HDFC Bank & TCS Top Losers - Equitymaster
+- [3/positive] Indices: Sensex, Nifty end higher ahead of Fed decision - DD News
+- [3/positive] Real Estate: WeWork India signs ₹464 crore workspace deal with Amgen Tech to set up Hyderabad office; stock in focus - Upstox
