@@ -1,18 +1,18 @@
-# Auto test — saar (2026-12-27 20:32 UTC)
+# Auto test — saar (2026-12-28 13:05 UTC)
 
-test_queue me waiting: 6902 | AI ne chhaante (specs): 7760 | is run me naye: 252 (test 38)
+test_queue me waiting: 7434 | AI ne chhaante (specs): 7883 | is run me naye: 123 (test 7)
 
 | nateeja | ginti |
 |---|---|
-| TEST NAHI HO SAKTA | 3324 |
-| DATA: macro_cross | 1266 |
-| FAIL | 1238 |
-| DATA: intraday | 921 |
-| DATA: options | 686 |
+| TEST NAHI HO SAKTA | 3380 |
+| DATA: macro_cross | 1283 |
+| FAIL | 1250 |
+| DATA: intraday | 947 |
+| DATA: options | 699 |
 | KAM DATA | 142 |
-| WEAK | 92 |
-| PASS | 37 |
-| DATA: fundamentals | 27 |
+| WEAK | 93 |
+| PASS | 38 |
+| DATA: fundamentals | 24 |
 | ERROR | 17 |
 | DATA: daily_price | 8 |
 | PASS-AVOID | 1 |
@@ -26,6 +26,7 @@ PASS = sirf umeedwar: Claude jaanch -> forward/paper. WEAK = kuch ishara, pakka 
 | FC-880746 | STOCKS short | `(close < 0.985*((high + low + close)/3))` | 1 | 6043 | 0.303 | 58.117 | 0.359 | 31.017 | 0.6 | PASS |
 | FC-1A3061 | STOCKS long | `(rsi(2) < 25)` | 10 | 608 | 0.289 | 63.322 | 0.258 | 7.215 | 1.0 | WEAK |
 | FC-279FA9 | STOCKS long | `(rsi(2) < 10)` | 10 | 608 | 0.425 | 63.322 | 0.348 | 6.236 | 1.0 | PASS |
+| AI-A492E6 | STOCKS long | `(rsi(2)<10)` | 10 | 608 | 0.296 | 62.5 | 0.294 | 6.061 | 1.0 | WEAK |
 | FC-EC14C9 | STOCKS long | `(close <= (hh(20) - 0.618 * (hh(20) - ll(20))))` | 15 | 403 | 0.273 | 51.613 | 0.196 | 5.924 | 1.0 | WEAK |
 | AI-8EECAF | STOCKS long | `(rsi(2) < 10) & (close > sma(close, 200))` | 5 | 1097 | 0.197 | 63.719 | 0.325 | 5.691 | 1.0 | PASS |
 | AI-29782A | STOCKS long | `(rsi(3) < 22) & (ema(close, 100) > prev(ema(close, 100), 5))` | 10 | 595 | 0.383 | 63.025 | 0.41 | 5.236 | 1.0 | PASS |
@@ -62,4 +63,3 @@ PASS = sirf umeedwar: Claude jaanch -> forward/paper. WEAK = kuch ishara, pakka 
 | AI-147E92 | FUND long | `(mom12>=100)` | 12 | 42 | 2.55 | 71.429 | 0.78 | 3.057 | 1.0 | PASS |
 | AI-A4AB52 | STOCKS short | `(close < ema(close, 200)) & (rsi(2) > 90)` | 10 | 574 | -0.669 | 48.606 | 0.557 | 3.016 | 0.667 | WEAK |
 | AI-F3302B | STOCKS short | `(close < ema(close, 50)) & (ema(close, 8) < ema(close, 21)) & (high >=` | 10 | 600 | -1.137 | 39.333 | 0.26 | 3.005 | 0.9 | WEAK |
-| FC-175C38 | STOCKS long | `(close > sma(close,200)) & (sma(close,50) > sma(close,150)) & (sma(clo` | 21 | 272 | 1.994 | 62.132 | 0.64 | 3.0 | 0.917 | PASS |

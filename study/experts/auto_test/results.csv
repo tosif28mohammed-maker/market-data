@@ -9249,3 +9249,140 @@ AI-BBB0F1,risk maximum two to four percent capital,not_testable,,,,,,,,,TEST NAH
 AI-E791A0,short nifty resistance zone stop loss,daily_price,NIFTY,short,"(close < prev(close, 1))",close,10,,2.0,2.0,FAIL,424,-0.117,47.877,0.079,-0.313,0.854,0.179,-0.021,0.5,2026-12-27 20:32,2 variants 0s
 AI-1E81EB,it sector relative strength rebound buy,daily_price,STOCKS,long,"(close > prev(close,1)) & (rsi(14) > 50)",close,10,,3.0,6.0,FAIL,606,-0.103,45.545,-0.155,-0.106,-6.788,-0.224,-0.087,0.0,2026-12-27 20:32,6 variants 22s
 AI-0BBB98,breakout above first 15 minute range high buy,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-27 20:32,
+AI-97DD29,invest in Moil long-term fundamentals,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:03,fund: No testable fundamentals; rule refers to a specific stock target.
+AI-47F48D,GARP Stock Screener,fundamentals,FUND,long,(mcap > 1000) & (peg > 0) & (peg < 2) & (rev_g >= 15) & (rev_cagr >= 15) & (np_g >= 15) & (np_cagr >= 15),,12,,,,FAIL,30,0.245,50.0,-0.355,-0.0,-0.884,-0.502,-0.167,0.0,2026-12-28 13:03,"mahine 2024-06..2026-11, ausat 189 share; FY2022-26 sirf ~4 saal, aaj ke shares (survivor) - pakka nahi; Annual sales amount and upcoming quarter profit data are missing; used available proxies (rev_g, rev_cagr, np_g, np_cagr)."
+AI-38FDF9,Capacity Expansion Stock Screener,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:03,"fund: Core criteria (gross block, promoter holding, investing cash flow) are not present in the variable list."
+AI-DD6F50,Avoid low free cash flow with long capex payback,fundamentals,FUND,avoid,(fcf <= 0),,12,,,,FAIL,42,-0.261,38.095,-0.261,-0.155,-1.672,-0.317,-0.164,0.0,2026-12-28 13:03,"mahine 2023-06..2026-11, ausat 517 share; FY2022-26 sirf ~4 saal, aaj ke shares (survivor) - pakka nahi; Capital expenditure payback period is not available; only negative free cash flow is tested."
+AI-02B8BD,price growth outpaces earnings growth,fundamentals,FUND,avoid,(mom12 > 2 * np_g),,12,,,,FAIL,33,0.695,54.545,0.695,0.264,1.157,1.299,0.166,1.0,2026-12-28 13:04,"mahine 2024-03..2026-11, ausat 404 share; FY2022-26 sirf ~4 saal, aaj ke shares (survivor) - pakka nahi; Sector information is missing; used price momentum vs profit growth as a proxy for momentum outpacing earnings."
+AI-0F147D,outperforming stocks with rsi > 50 buy,fundamentals,FUND,long,(mcap > 1000),,12,,,,FAIL,48,1.627,29.167,-0.318,-0.132,-1.836,-0.487,-0.107,0.0,2026-12-28 13:04,"mahine 2022-12..2026-11, ausat 979 share; FY2022-26 sirf ~4 saal, aaj ke shares (survivor) - pakka nahi; Nifty swing‑low return, RSI and Supertrend values are not in the dataset; only market‑cap condition is applied."
+AI-99D74A,rotate sector leaders to lagging cyclical on macro,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:04,fund: Rule is sector‑level rotation; no per‑stock fundamentals can be evaluated.
+AI-B004F9,exit high pe sector leader on earnings miss,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:04,fund: All‑time‑high price and earnings‑miss signals are not available in the variable list.
+AI-6A2C99,samsung electronics q4 earnings catalyst buy,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:04,fund: Rule pertains to Samsung Electronics and specific calendar events; not testable with Indian stock fundamentals.
+AI-F50450,low pe high growth roe screening,fundamentals,FUND,long,(pe < 15) & (roe > 15) & (np_g > 15) & (cr > 1.5),,12,,,,FAIL,30,-0.314,40.0,-0.914,-1.168,-1.811,-1.106,-0.681,0.0,2026-12-28 13:04,"mahine 2024-06..2026-11, ausat 29 share; FY2022-26 sirf ~4 saal, aaj ke shares (survivor) - pakka nahi; Thresholds for ""low"" PE, ""high"" growth, and ""low"" risk are assumed; exact cut‑offs were not specified."
+AI-F555C4,use median pe instead of average,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:04,"fund: The rule advises using median PE instead of average PE, which is a methodological guideline and cannot be evaluated on a per‑stock basis with the provided fundamentals."
+AI-784091,multiple regression pe validation buy undervalued,fundamentals,FUND,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:04,"fund: The rule requires a regression model to predict PE from growth and risk variables, which cannot be derived from the listed single‑stock metrics alone."
+AI-92F078,invest in high barrier high roce companies,fundamentals,FUND,long,(roce>15)&(de<0.5),,12,,,,FAIL,45,1.635,42.222,-0.505,-0.237,-1.6,-0.781,-0.2,0.0,2026-12-28 13:04,"mahine 2023-03..2026-11, ausat 424 share; FY2022-26 sirf ~4 saal, aaj ke shares (survivor) - pakka nahi; Entry‑barrier factors (switching costs, regulatory certifications, scarcity) are not represented in the available data; only the ROCE component is tested."
+AI-F8ECBA,target high growth structural tailwind companies,fundamentals,FUND,long,(opm>=21)&(opm<=23),,12,,,,FAIL,42,1.129,42.857,-0.642,-0.253,-1.51,-0.803,-0.439,0.0,2026-12-28 13:04,"mahine 2023-06..2026-11, ausat 41 share; FY2022-26 sirf ~4 saal, aaj ke shares (survivor) - pakka nahi; Sector/industry tailwinds (semiconductors, data centers, clean energy/LNG) cannot be identified from the given variables; only the operating‑margin stability is tested."
+AI-42628B,maintain minimum 5% physical gold allocation,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:04,
+AI-F9FA11,scale gold allocation up to 12% when volatility low,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:04,
+AI-348997,four‑way 25% asset allocation with monthly gold DCA,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:04,
+AI-8B0F8A,15% safety gold plus 10% active mining exposure,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:04,
+AI-2E1B04,overweight silver and mining stocks in gold bull trends,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:04,
+AI-CE8349,add gold when US core inflation exceeds 2.5%,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-28 13:04,
+AI-5632FE,0DTE iron condor using 1‑day expected move levels,options,,,,,,,,,DATA: options,,,,,,,,,,2026-12-28 13:04,
+AI-22EC1F,mean‑reversion trades at daily volatility extremes,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-28 13:04,
+AI-5252C7,use peak call/put gamma strikes as targets and supports,options,,,,,,,,,DATA: options,,,,,,,,,,2026-12-28 13:04,
+AI-D73F6B,accumulate gold during Indian election cycles,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-28 13:04,
+AI-A4B86E,gold momentum pause after PBoC reserve halt,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-28 13:04,
+AI-C21634,mega bond issuance caps gold price,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-28 13:04,
+AI-1AC930,short on inverted hammer break low,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-28 13:04,
+AI-F709DA,long on hammer break high,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-28 13:04,
+AI-2B58E9,engulfing candle entry near band,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-28 13:04,
+AI-FAD8A6,sell ATM option hedge far OTM,options,,,,,,,,,DATA: options,,,,,,,,,,2026-12-28 13:04,
+AI-388EBC,buy ATM or ITM option with margin,options,,,,,,,,,DATA: options,,,,,,,,,,2026-12-28 13:04,
+AI-D89F30,dual momentum floor and rank selection,daily_price,STOCKS,long,(ret(126) > 0),close,60,,,,FAIL,98,7.056,69.388,0.07,0.606,0.083,-0.312,0.453,0.2,2026-12-28 13:04,5 variants 35s
+AI-BDD0BB,buy Tata Tea on low price demand gap,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:05,
+AI-FD6282,buy Sesa Goa at 28 rupees,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:05,
+AI-CB14BF,budget panic sell then buy,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:05,
+AI-B1B681,accumulate low-price brand stocks long-term,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-28 13:05,
+AI-A5A01E,50-30-20 asset allocation,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:05,
+AI-432C4E,sector allocation based on policies,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:05,
+AI-6B7A6D,buy ITM options with delta 0.7-0.8,options,,,,,,,,,DATA: options,,,,,,,,,,2026-12-28 13:05,
+AI-AE1F3C,sell ATM/OTM options for theta decay,options,,,,,,,,,DATA: options,,,,,,,,,,2026-12-28 13:05,
+AI-DD5B50,first half bias using previous swing and open,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-28 13:05,
+AI-CBC2FB,second half intraday bounce using morning swing,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-28 13:05,
+AI-66AE84,candle body win filter before option entry,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-28 13:05,
+AI-46CB29,gold breakout confirmed by other asset,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-28 13:05,
+AI-BA3568,weak monday long capture next four days,daily_price,STOCKS,long,(dow==0)&(close<open),next_open,4,,,,FAIL,1191,-0.19,48.615,-0.042,-0.031,-3.84,-0.1,0.016,0.0,2026-12-28 13:05,4 variants 5s
+AI-A492E6,2 period rsi buy below 10 sell above 70,daily_price,STOCKS,long,(rsi(2)<10),close,10,(rsi(2)>70),,,WEAK,608,0.296,62.5,0.294,0.413,6.061,0.379,0.209,1.0,2026-12-28 13:05,4 variants 13s
+AI-EC2689,new moon buy full moon avoid,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:05,
+AI-9FEBC4,monthly rotation to asset with highest momentum,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:05,
+AI-CEB6A0,intraday short at open close at close,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-28 13:05,
+AI-E42E80,intraday heikin ashi trend with ema filters,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-28 13:05,
+AI-3C07A9,intraday short heikin ashi below ema,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-28 13:05,
+AI-DE1779,filter sideways market using adx below 20,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:05,
+AI-F198C2,option chain reversal near strikes with volume oi,options,,,,,,,,,DATA: options,,,,,,,,,,2026-12-28 13:05,
+AI-3048D5,option chain reversal at index level support resistance,options,,,,,,,,,DATA: options,,,,,,,,,,2026-12-28 13:05,
+AI-C498F3,select ITM/ATM strike to reduce theta,options,,,,,,,,,DATA: options,,,,,,,,,,2026-12-28 13:05,
+AI-353628,use OI to identify support/resistance,options,,,,,,,,,DATA: options,,,,,,,,,,2026-12-28 13:05,
+AI-A4A1E7,cap daily portfolio risk to 5%,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:05,
+AI-E371E4,maintain 1:2 risk reward ratio,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:05,
+AI-12250D,buy Nifty futures on rising P/C OI,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-28 13:05,
+AI-23A7D2,short Nifty futures on falling P/C OI,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-28 13:05,
+AI-BFBC7B,buy Nifty if November close > 25500,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:05,
+AI-FAF892,buy Bank Nifty at 70k target,daily_price,BANKNIFTY,long,(close > 0),close,60,(close >= 70000),,,FAIL,79,4.11,60.759,0.644,-0.266,0.313,1.551,-0.24,0.0,2026-12-28 13:05,3 variants 0s
+AI-8986EA,short Dollar Index below 93,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-28 13:05,
+AI-7DCF14,short on overvaluation and downside momentum,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-28 13:05,
+AI-CB1066,Nifty intraday long support zone 25350-25450,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-28 13:05,
+AI-AAD570,Nifty intraday short resistance zone 25600-25700,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-28 13:05,
+AI-387FBD,Bank Nifty intraday long support zone 62325-62600,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-28 13:05,
+AI-6BDEB1,Bank Nifty intraday short resistance zone 63250-63700,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-28 13:05,
+AI-7B43CB,Midcap Index positional buy support zone 14050-14300,daily_price,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:05,fixed price level (ek share ka bhaav) - har share par lagu nahi
+AI-B74B7E,Smallcap Index positional buy support zone 19325-19525,daily_price,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:05,fixed price level (ek share ka bhaav) - har share par lagu nahi
+AI-51ABF9,Nifty IT Index positional buy support zone 32000-32350,daily_price,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:05,fixed price level (ek share ka bhaav) - har share par lagu nahi
+AI-07E4C8,Persistent Systems sell/short breaking support,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-28 13:05,
+AI-5C77B0,Bharti Airtel sell/short open=high formation,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-28 13:05,
+AI-D63DB2,Union Bank 195 Call Option buy,options,,,,,,,,,DATA: options,,,,,,,,,,2026-12-28 13:05,
+AI-E5EB3C,accumulate IIFL Finance 410-425 long,daily_price,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:05,fixed price level (ek share ka bhaav) - har share par lagu nahi
+AI-067FB7,sell Nifty weak trend short,daily_price,NIFTY,short,"(close < sma(close,50))",close,1,(close <= 23100),,,FAIL,1754,-0.065,46.807,0.03,0.014,0.761,0.046,0.013,0.333,2026-12-28 13:05,3 variants 0s
+AI-388D85,Renko 5-min price action trade,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-28 13:05,
+AI-83A403,SMI Renko cross long short,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-28 13:05,
+AI-DB4A27,Price Step Channel Renko breakout,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-28 13:05,
+AI-6092EB,sell Nifty near resistance 23500-23650 short,daily_price,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:05,fixed price level (ek share ka bhaav) - har share par lagu nahi
+AI-3321E1,RBA buy SSSG outperform,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-28 13:05,
+AI-D3B2A5,Ramkrishna Forgings buy growth expansion,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-28 13:05,
+AI-2CC692,Tata Chemicals buy beta alpha play,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-28 13:05,
+AI-7407BD,Heritage Foods buy capacity expansion,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-28 13:05,
+AI-DBBD01,multi year low stock nifty high short,daily_price,STOCKS,short,(close <= llc(756)) & (nifty >= hhc(252)),close,60,,,,PASS,55,0.977,52.727,5.743,3.106,2.405,7.298,4.243,0.6,2026-12-28 13:05,5 variants 39s
+AI-FE4791,volume profile poc breakout after 12 pm,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-28 13:05,
+AI-950E83,track us cpi inflation and wage growth,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-28 13:05,
+AI-682006,track crude oil prices brent below 90,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-28 13:05,
+AI-E3B55A,track fpi flows and short positioning data,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-28 13:05,
+AI-8BF5B5,buy stock around fixed price level dividend yield,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:05,
+AI-6461F5,buy stock based on brokerage target report,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:05,
+AI-F52ED2,buy stock based on brokerage news report,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:05,
+AI-6C2803,buy stock around fixed price on block deal,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:05,
+AI-2EA32D,track bulk block deals institutional accumulation,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:05,
+AI-AA1D58,accumulate mining stocks during commodity price washouts,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-28 13:05,
+AI-F6F1E0,buy breakout above fixed resistance zone,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:05,
+AI-89A80E,buy stock near fixed price range cross above 50 and 200 sma,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:05,
+AI-70E499,long banknifty bounce off 40 sma near fixed price,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:05,
+AI-D52129,buy psu bank stocks on dips lower pe,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-28 13:05,
+AI-8B459C,backtest swing strategies with ten years historical data,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:05,
+AI-EA5AAE,nifty intraday long trailing stop target,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-28 13:05,
+AI-120AAC,exit stock on rally due to high pe ratio,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-28 13:05,
+AI-B9CB48,buy stock with fixed support stop loss and target,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:05,
+AI-566781,hold stock with fixed price support level stop loss,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:05,
+AI-D968BD,buy support bounce fixed price stop loss,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:05,
+AI-3A3EC9,consolidation breakout target fixed price stop loss,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:05,
+AI-1B6975,weekly momentum fixed trailing stop loss,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:05,
+AI-ED7334,open low formation near fixed price support buy,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:05,
+AI-AD11AE,multi week resistance breakout target fixed stop,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:05,
+AI-9F1A33,short crude oil near resistance target fixed stop,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-28 13:05,
+AI-B2A36A,buy gold on dips near support fixed target stop,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-28 13:05,
+AI-D16A70,buy silver on dips near support fixed target stop,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-28 13:05,
+AI-FFF2BD,buy earnings revenue growth fundamental breakout,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-28 13:05,
+AI-7DC6DD,buy quarterly results fundamental strength,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-28 13:05,
+AI-AFB85B,buy lupin positional trend following setup,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:05,
+AI-B7A198,buy infosys put option target and stop loss,options,,,,,,,,,DATA: options,,,,,,,,,,2026-12-28 13:05,
+AI-D7C0F5,buy mcx call option following financial results,options,,,,,,,,,DATA: options,,,,,,,,,,2026-12-28 13:05,
+AI-5FB4D7,buy yatharth hospital breakout above price resistance,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:05,
+AI-1690AD,buy macrotech developers after base formation breakout,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:05,
+AI-5C2EE3,buy kpr mill support bounce on weekly chart,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:05,
+AI-482B62,buy dabur india pullback near fixed support level,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:05,
+AI-195248,short kpit technologies in weak structural trend,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:05,
+AI-3D9D96,buy hdfc amc dip near fixed support level,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:05,
+AI-FDB5EB,buy lt pullback near fixed price support level,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:05,
+AI-FF22BE,specialty chemicals high asset turnover synthesis invest,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2026-12-28 13:05,
+AI-740B38,market recovery crude decline buy banknifty,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-28 13:05,
+AI-BA7FB5,buy bank nifty support range or breakout resistance,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:05,
+AI-368D39,sell short crude oil rallies overhead resistance,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-28 13:05,
+AI-A5B92F,accumulate gold sip tranches price range dips,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-28 13:05,
+AI-55C9B8,accumulate silver sip tranches price range dips,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-28 13:05,
+AI-B784F4,gap down hourly red candle no followthrough long,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-28 13:05,
+AI-CADF76,short silver rally exhaustion near resistance,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-28 13:05,
+AI-E65770,triple bottom technical structure buy triveni turbine,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:05,
+AI-31673A,short avoid below fixed level lower lows weekly,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:05,
+AI-1CCEDF,close below 20 sma short,daily_price,NIFTY,short,"crossdown(close, sma(close, 20))",close,10,,,,FAIL,175,-0.782,42.857,-0.295,-0.066,-1.043,-0.07,-0.516,0.0,2026-12-28 13:05,4 variants 0s
+AI-B5B446,support zone fixed price level,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-28 13:05,
+AI-799D86,short nifty pullback 5min ohlc,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2026-12-28 13:05,
