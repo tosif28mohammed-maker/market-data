@@ -1,0 +1,58 @@
+{
+ "video_id": "mJqnG6-7kSs",
+ "url": "https://www.youtube.com/watch?v=mJqnG6-7kSs",
+ "title": "How She Made MILLIONS Using The MACD",
+ "channel": "TradingLab",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-28 11:18",
+ "result": {
+  "title": "How She Made MILLIONS Using The MACD",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Linda uses the MACD in a unique way, changing its default settings and following specific rules.",
+   "The strategy works for all markets and timeframes."
+  ],
+  "rules": [
+   {
+    "rule": "MACD line makes a new high, signal line moves upwards, MACD line reverts back to signal line, both moving in opposite direction, set stop loss below recent low, take profit at recent high (long trade)",
+    "type": "positional",
+    "market": "any",
+    "timeframe": "any",
+    "entry": "MACD line makes a new high",
+    "exit": "number nahi diya",
+    "stop": "below recent low",
+    "target": "recent high",
+    "conditions": "MACD line and signal line cross, move in opposite direction",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "numerical",
+    "group": "MACD-based",
+    "verified": ""
+   },
+   {
+    "rule": "MACD line makes a new low, signal line moves downwards, MACD line reverts back to signal line, both moving in opposite direction, set stop loss above recent high, take profit at recent low (short trade)",
+    "type": "positional",
+    "market": "any",
+    "timeframe": "any",
+    "entry": "MACD line makes a new low",
+    "exit": "number nahi diya",
+    "stop": "above recent high",
+    "target": "recent low",
+    "conditions": "MACD line and signal line cross, move in opposite direction",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "numerical",
+    "group": "MACD-based",
+    "verified": ""
+   }
+  ]
+ }
+}
