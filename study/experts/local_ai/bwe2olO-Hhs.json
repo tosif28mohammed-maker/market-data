@@ -1,0 +1,38 @@
+{
+ "video_id": "bwe2olO-Hhs",
+ "url": "https://www.youtube.com/watch?v=bwe2olO-Hhs",
+ "title": "Sensex Scalping Strategy Revealed | The Technique Most Traders Miss",
+ "channel": "Dhan ⚡",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-28 08:25",
+ "result": {
+  "title": "Sensex Scalping Strategy Revealed | The Technique Most Traders Miss",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "The video focuses on a simple 1-minute trading strategy for scalping on the Sensex index.",
+   "The strategy involves using exponential moving averages (EMA) and volume-based boundaries."
+  ],
+  "rules": [
+   {
+    "rule": "When the price crosses above the 10 EMA and below the 20 EMA and 20 EMA is below the VWAP, enter a short position. Exit when the price crosses below the 10 EMA. Target 20 points. Stop loss is placed at the EMA or VWAP where the close scenario is clear.",
+    "type": "positional",
+    "market": "Sensex",
+    "timeframe": "1-minute",
+    "entry": "Price crosses above 10 EMA and below 20 EMA",
+    "exit": "Price crosses below 10 EMA",
+    "stop": "Number not given",
+    "conditions": "VWAP, 10 EMA, 20 EMA",
+    "testable": "yes",
+    "data_needed": "1-minute OHLC",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "scalping",
+    "verified": ""
+   }
+  ]
+ }
+}
