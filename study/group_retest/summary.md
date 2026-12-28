@@ -1,6 +1,6 @@
-# Group + per-share re-test — robot (2026-12-27)
+# Group + per-share re-test — robot (2026-12-28)
 
-Niyam jaanche: 918 | SUCCESS (koi group ya kai shares par, placebo se zyada): 295 | FAIL: 612
+Niyam jaanche: 981 | SUCCESS (koi group ya kai shares par, placebo se zyada): 315 | FAIL: 654
 
 ## SUCCESS list (aage Claude judge kare; holdout column dekho)
 
@@ -299,6 +299,26 @@ Niyam jaanche: 918 | SUCCESS (koi group ya kai shares par, placebo se zyada): 29
 - AI-C03A07 short havells lower top lower bottom pattern: groups [TOP50(V+0.53/H0.134)] | shares 19 (tukke se ~15.7)
 - AI-DC2391 adani enterprises support breakdown short: groups [TOP50(V+1.03/H-0.034)] | shares 28 (tukke se ~19.0)
 - AI-A28D2C dmart short on weak structural trend: groups [TOP50(V+5.96/H2.97);LARGE(V+4.43/H1.986)] | shares 21 (tukke se ~16.3)
+- AI-3DBA22 silver long on 32% below 200 DMA: groups [SMALL(V+1.81/H0.334);IND:Financial Services(V+0.90/H3.474);IND:Telecommunication(V+1.78/H0.555);IND:Construction Materials(V+1.29/Hna)] | shares 8 (tukke se ~1.0)
+- AI-2F58F6 close below 200 ema sell: groups [TOP50(V+0.57/H0.264);LARGE(V+0.74/H-0.021);MID(V+0.57/H0.062);IND:Healthcare(V+0.09/H-0.63)] | shares 19 (tukke se ~15.3)
+- AI-34E6B1 buy stock on open low reversal oversold bounce: groups [IND:Construction(V+7.94/H1.812)] | shares 1 (tukke se ~1.0)
+- AI-4BAA82 buy Metropolis Healthcare on support pullback: groups [IND:Construction Materials(V+0.43/H-0.085)] | shares 17 (tukke se ~4.0)
+- AI-75DED4 buy HCL Tech on dip: groups [IND:Construction Materials(V+0.43/H-0.085)] | shares 17 (tukke se ~5.3)
+- AI-4C0506 buy Mahindra & Mahindra on dip: groups [IND:Construction Materials(V+0.43/H-0.085)] | shares 17 (tukke se ~3.3)
+- AI-B4EC7A buy Bharat Electronics pullback from 10-day EMA: groups [SMALL(V+0.08/H0.073);IND:Construction(V+0.28/H-0.79)] | shares 13 (tukke se ~4.3)
+- AI-E6BDB3 buy HDFC AMC pullback from 20-day EMA: groups [IND:Construction(V+0.46/H-0.663);IND:Consumer Durables(V+0.39/H0.466)] | shares 15 (tukke se ~3.0)
+- AI-77A39D breakout above 50 and 200 day MAs: groups [SMALL(V+0.26/H0.091)] | shares 7 (tukke se ~4.0)
+- AI-D66BB6 buy stock on reversal near 20 sma: groups [IND:Construction(V+0.20/H-0.718)] | shares 1 (tukke se ~3.3)
+- AI-44D3EB ibs below 0.09 and close above 220 sma buy: groups [IND:Consumer Durables(V+0.26/H0.627)] | shares 12 (tukke se ~6.0)
+- AI-18A2D4 exit long when close below 200 sma: groups [SMALL(V+1.95/H-0.44);IND:Metals & Mining(V+2.12/H0.191)] | shares 8 (tukke se ~4.3)
+- AI-D94E20 stage 2 trend screener buy: groups [nan] | shares 7 (tukke se ~1.0)
+- AI-B1D5A1 end of month pullback stock buy: groups [nan] | shares 8 (tukke se ~2.0)
+- AI-102180 build mean reverting value strategies buying downward moves: groups [nan] | shares 9 (tukke se ~2.7)
+- AI-9B96EF pullback between 20 ema and 50 ema buy: groups [SMALL(V+0.16/H-0.171);IND:Construction(V+0.07/H-1.607);IND:Consumer Durables(V+0.98/H-1.044);IND:Chemicals(V+0.85/H-0.439)] | shares 17 (tukke se ~6.7)
+- AI-B7677E top momentum stocks 6 month lookback: groups [nan] | shares 10 (tukke se ~1.7)
+- AI-DB6303 2 day rsi strategy buy below 10: groups [IND:Telecommunication(V+0.49/H0.567);IND:Consumer Durables(V+0.76/H-0.061);IND:Healthcare(V+0.45/H0.196)] | shares 68 (tukke se ~27.3)
+- AI-C33DBB equal volatility portfolio weighting strategy: groups [SMALL(V+1.33/H0.827)] | shares 2 (tukke se ~2.0)
+- AI-1E81EB it sector relative strength rebound buy: groups [IND:Consumer Durables(V+0.06/H-0.029)] | shares 16 (tukke se ~22.3)
 
 ## FAIL list (kahin nahi chala — kisi group me bhi nahi, shares placebo jitne)
 
@@ -914,3 +934,45 @@ Niyam jaanche: 918 | SUCCESS (koi group ya kai shares par, placebo se zyada): 29
 - AI-D1BE3A fixed price breakout long trade
 - AI-B6ED3B outperformance and all time high momentum long
 - AI-876350 sensibull heatmap volume spike intraday stocks filter
+- AI-34BE2F Short silver near $45 resistance aiming $40 target
+- AI-93A094 long position with SL 611 target 680
+- AI-D48805 long position with SL 2100 target 2420
+- AI-E74B90 long position with SL 390 target 440
+- AI-95785F long position with SL 1740 target 1890
+- AI-AEECE2 long position with SL 3670 target 4300
+- AI-9EAFCE long position with SL 2160 target 2290
+- AI-2371CF long position with SL 930 target 1150
+- AI-9B2061 long position with SL 190 target 225
+- AI-AF5785 long position with SL 1690 target 1870
+- AI-52BC55 Nifty IT Index dip 32,000-32,300 buy
+- AI-61949E Biocon buy on dips 428 stop 452 target
+- AI-0C106D Shriram Finance pullback buy 865 stop 900 target
+- AI-73A073 BSES buy 4260 stop 4500 target
+- AI-0CB6EE bounce from 20 ema buy
+- AI-4934C3 defending 5 and 20 ema buy
+- AI-284A0E low higher than low 4 days ago buy
+- AI-D8F302 inside day breakout buy
+- AI-189712 buy near 200 sma support
+- AI-F9AE42 buy on bullish range breakout and volume expansion
+- AI-11DEE0 buy Kingfa Science target 6990-7150
+- AI-A68A6E buy Bharat Dynamics breakout above weekly averages
+- AI-011CAD channel breakout after base stabilization
+- AI-BA3B30 buy near support around 210 with 100 DMA target
+- AI-13BED0 pullback above 20 EMA
+- AI-0FFE8A accumulation zone around 303.50
+- AI-3A373B 50% retracement reversal buy
+- AI-4E2C6E buy on 50dma support reversal
+- AI-935093 buy on momentum
+- AI-B4C1EE buy on strong momentum continuation
+- AI-A569F9 buy on support at 5550
+- AI-BB699B buy on bounce from previous bottom support
+- AI-603ED2 alkem labs regaining 100 day moving average buy
+- AI-3D05A4 lic housing finance near 50 sma support buy
+- AI-1A6154 shoppers stop higher highs higher lows buy
+- AI-AEB60D buy stocks above recent highs
+- AI-1C3A46 buy stocks above 20 ema consolidation
+- AI-497A8E buy stocks on high volume continuation
+- AI-F626EF classify market into distinct environments using moving averages
+- AI-2CD3F4 deploy multi entry strategy scaling position size
+- AI-C467C3 roc with ema smoothing momentum stability
+- AI-ED1906 rsi divergence strategy buy sell
