@@ -1,0 +1,32 @@
+name: friend_auto_ai
+# 28 Dec 2026 (Tosif): dost-Claude ke pending packets muft AI (Gemini -> NVIDIA) se padhwao, kuch pending na rahe. Claude usage zero.
+on:
+  schedule:
+    - cron: '23 */3 * * *'   # har 3 ghante, har run 4 packet (free quota ke andar)
+  workflow_dispatch:
+    inputs:
+      maxn: { description: 'is run me kitne packet', default: '4' }
+permissions:
+  contents: write
+  models: read
+concurrency: { group: friend_auto_ai, cancel-in-progress: false }
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      NVIDIA_KEY: ${{ secrets.NVIDIA_KEY }}
+      GITHUB_TOKEN: ${{ github.token }}
+      MAXN: ${{ github.event.inputs.maxn || '4' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: python scripts/friend_auto_ai.py
+      - name: save
+        run: |
+          git config user.name "market-data-bot"; git config user.email "actions@users.noreply.github.com"
+          git add study/experts
+          git commit -m "friend packets robot-AI $(date -u +%Y-%m-%d_%H%M)" || exit 0
+          for i in 1 2 3 4; do git pull --rebase -X theirs && git push && break; sleep 9; done
