@@ -1,6 +1,6 @@
-# Group + per-share re-test — robot (2026-12-27) — SAAF data (survfree, delisted sahit, size-kharch, group-EW benchmark, holdout shart)
+# Group + per-share re-test — robot (2026-12-28) — SAAF data (survfree, delisted sahit, size-kharch, group-EW benchmark, holdout shart)
 
-Niyam jaanche: 918 | SUCCESS (koi group ya kai shares par, placebo se zyada): 98 | FAIL: 809
+Niyam jaanche: 981 | SUCCESS (koi group ya kai shares par, placebo se zyada): 105 | FAIL: 864
 
 ## SUCCESS list (aage Claude judge kare; holdout column dekho)
 
@@ -102,6 +102,13 @@ Niyam jaanche: 918 | SUCCESS (koi group ya kai shares par, placebo se zyada): 98
 - AI-621E75 close above 200 sma triple rsi 5 below 30 buy: groups [nan] | shares 31 (tukke se ~2.3)
 - AI-DC2391 adani enterprises support breakdown short: groups [nan] | shares 7 (tukke se ~1.3)
 - AI-B6ED3B outperformance and all time high momentum long: groups [nan] | shares 6 (tukke se ~0.7)
+- AI-3DBA22 silver long on 32% below 200 DMA: groups [nan] | shares 8 (tukke se ~0.7)
+- AI-F9AE42 buy on bullish range breakout and volume expansion: groups [nan] | shares 5 (tukke se ~0.7)
+- AI-4BAA82 buy Metropolis Healthcare on support pullback: groups [nan] | shares 13 (tukke se ~3.0)
+- AI-75DED4 buy HCL Tech on dip: groups [nan] | shares 13 (tukke se ~2.0)
+- AI-4C0506 buy Mahindra & Mahindra on dip: groups [nan] | shares 13 (tukke se ~1.7)
+- AI-D94E20 stage 2 trend screener buy: groups [nan] | shares 19 (tukke se ~4.0)
+- AI-DB6303 2 day rsi strategy buy below 10: groups [nan] | shares 5 (tukke se ~0.7)
 
 ## FAIL list (kahin nahi chala — kisi group me bhi nahi, shares placebo jitne)
 
@@ -914,3 +921,58 @@ Niyam jaanche: 918 | SUCCESS (koi group ya kai shares par, placebo se zyada): 98
 - AI-4A403D mahindra and mahindra buy on dips
 - AI-D1BE3A fixed price breakout long trade
 - AI-876350 sensibull heatmap volume spike intraday stocks filter
+- AI-34BE2F Short silver near $45 resistance aiming $40 target
+- AI-93A094 long position with SL 611 target 680
+- AI-D48805 long position with SL 2100 target 2420
+- AI-E74B90 long position with SL 390 target 440
+- AI-95785F long position with SL 1740 target 1890
+- AI-AEECE2 long position with SL 3670 target 4300
+- AI-9EAFCE long position with SL 2160 target 2290
+- AI-2371CF long position with SL 930 target 1150
+- AI-9B2061 long position with SL 190 target 225
+- AI-AF5785 long position with SL 1690 target 1870
+- AI-52BC55 Nifty IT Index dip 32,000-32,300 buy
+- AI-61949E Biocon buy on dips 428 stop 452 target
+- AI-0C106D Shriram Finance pullback buy 865 stop 900 target
+- AI-73A073 BSES buy 4260 stop 4500 target
+- AI-0CB6EE bounce from 20 ema buy
+- AI-4934C3 defending 5 and 20 ema buy
+- AI-2F58F6 close below 200 ema sell
+- AI-284A0E low higher than low 4 days ago buy
+- AI-D8F302 inside day breakout buy
+- AI-34E6B1 buy stock on open low reversal oversold bounce
+- AI-189712 buy near 200 sma support
+- AI-11DEE0 buy Kingfa Science target 6990-7150
+- AI-B4EC7A buy Bharat Electronics pullback from 10-day EMA
+- AI-E6BDB3 buy HDFC AMC pullback from 20-day EMA
+- AI-A68A6E buy Bharat Dynamics breakout above weekly averages
+- AI-011CAD channel breakout after base stabilization
+- AI-77A39D breakout above 50 and 200 day MAs
+- AI-BA3B30 buy near support around 210 with 100 DMA target
+- AI-13BED0 pullback above 20 EMA
+- AI-0FFE8A accumulation zone around 303.50
+- AI-3A373B 50% retracement reversal buy
+- AI-4E2C6E buy on 50dma support reversal
+- AI-935093 buy on momentum
+- AI-B4C1EE buy on strong momentum continuation
+- AI-A569F9 buy on support at 5550
+- AI-BB699B buy on bounce from previous bottom support
+- AI-D66BB6 buy stock on reversal near 20 sma
+- AI-603ED2 alkem labs regaining 100 day moving average buy
+- AI-3D05A4 lic housing finance near 50 sma support buy
+- AI-1A6154 shoppers stop higher highs higher lows buy
+- AI-AEB60D buy stocks above recent highs
+- AI-1C3A46 buy stocks above 20 ema consolidation
+- AI-497A8E buy stocks on high volume continuation
+- AI-44D3EB ibs below 0.09 and close above 220 sma buy
+- AI-18A2D4 exit long when close below 200 sma
+- AI-B1D5A1 end of month pullback stock buy
+- AI-F626EF classify market into distinct environments using moving averages
+- AI-2CD3F4 deploy multi entry strategy scaling position size
+- AI-102180 build mean reverting value strategies buying downward moves
+- AI-9B96EF pullback between 20 ema and 50 ema buy
+- AI-B7677E top momentum stocks 6 month lookback
+- AI-C467C3 roc with ema smoothing momentum stability
+- AI-ED1906 rsi divergence strategy buy sell
+- AI-C33DBB equal volatility portfolio weighting strategy
+- AI-1E81EB it sector relative strength rebound buy
