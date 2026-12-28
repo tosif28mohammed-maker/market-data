@@ -787,3 +787,10 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - r512 T2 sector 12m ulat (pichhde 3 sector kharid): +0.8pp t0.2, holdout −1.4 → बेकार.
 - r512 T3 EOM pullback (25 ke baad 2 laal din): saade TOM se kamzor → बेकार. Dhyan: saada TOM holdout me −0.28%/sauda (dev +0.70 t3.1).
 - काम का: kuch nahi; PLAYBOOK/paper nahi badla. Naya idea i442 risk parity ERC vs champion.
+
+## 28 Dec 2026 20:41 research run (r514)
+- r514 CHAMPION i442 risk parity (ERC 60/120/250, masik) vs CHAMPION-3 1/3 saalana: ERC120 dev 14.4% vs 14.1% (t 0.6), holdout 10.6 vs 12.0 → FAIL. r514b i443 hisson ka momentum: RANK −0.3%/yr, TREND (12m<0 → cash) −3.1%/yr t −2.7 → FAIL. Champion vazan nahi badle; d07 #46.
+- Forward psubank-fdi 5d ✗ (MAHABANK −6.8%, SBIN −0.9% vs BankNifty −0.8%); 20d 18 Jan.
+- BUG/ROBOT: 28 Dec champion_paper/playbook/ipo_lh schedule (12:43-13:23 UTC) chala hi nahi → 17:47 UTC haath se dispatch, teeno 28 Dec tak update (CHAMPION-3 ₹9,90,852).
+- Loss review 28 Dec: ORB short −8,105; GAPFADE 4 SL −2,120 har ek, 1 jeet +4,480. 480 GAPFADE saude: Nifty-upar din bhi +₹122 ausat → koi badlaav nahi.
+- World: FPI Dec (19 Dec tak) +30,683 cr (33% primary); 21-24 Dec FII −13,805 cr; PBoC 25va mahina; Poland 700t. Event log +4, chain fii-rotation gehri, idea i444/i445 (data_gaps G-PBOC, G-NSDLSEC).

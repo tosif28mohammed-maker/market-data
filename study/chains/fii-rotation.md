@@ -24,3 +24,11 @@ Sources: https://compoundingai.in/fii-dii-data/2026-12 ; https://www.kotakneo.co
 - 8 Dec: FII −10,230 cr, DII +14,879 cr (tapetide, पक्का); Nifty सपाट. बड़ा हिस्सा GQG → Adani Power 2.91% (~₹10,153 cr) block (REPORTED, airnews) = FII दिन-आँकड़ा एक सौदे से बिगड़ा, आम बिकवाली नहीं.
 - कड़ी: विदेशी exit → block में MF/insurance (DII) ख़रीदार → शेयर पर दबाव कितने दिन? r192 (2003-26, top-300, n 4664): ≥5x volume वाली गिरावट के बाद 5d −0.41% excess (सब दौर), 20d chance जितना, weekly 12w −1.6 (2013-26 −2.7). यानी block के बाद "सब बिक गया, अब उछलेगा" नहीं; कुछ दिन/हफ़्ते भारी.
 - UNVERIFIED: FII दिन-आँकड़े से block हटाकर "असली" flow — NSE block/bulk deal इतिहास चाहिए (data_gaps G-BLOCK).
+
+## 28 Dec 2026 — Dec का दूसरा हिस्सा: ख़रीद से बिकवाली, primary का बड़ा हिस्सा
+- NSDL FPI Dec (19 Dec तक) +₹30,683 cr = exchange से ₹20,457 cr + primary (IPO/QIP) ₹10,226 cr → primary हिस्सा ~33%. [पक्का: FPJ 20 Dec, NSDL]
+- कहाँ गया (1-15 Dec): ख़रीद financial services (सबसे बड़ा), consumer services, IT; बिकवाली power, oil & gas. [FPJ, एक source]
+- 15-19 Dec हफ़्ता: NSE FII रोज़ ख़रीदार (+1,742/+1,068/+1,984/+1,473/+4,126 cr); फिर 21-24 Dec −₹13,805 cr (21 Dec अकेले −9,430 cr; DII +7,655) और 28 Dec +1,298 cr. [पक्का: data/fii_dii.csv]
+- कड़ी: primary में बड़ा FPI पैसा = secondary से पैसा खिंचना (i423/r511: IPO भीड़ HOT 2.1 → smallcap कमज़ोर का इशारा, UNCLEAR). 21 Dec की बड़ी बिकवाली block थी या नहीं — UNVERIFIED (G-BLOCK data gap).
+- ख़तरे की लाइन (Geojit): US 10Y >4.9% / DXY >106 पर FPI ख़रीद रुक सकती (i431; r506 में असर नहीं मिला).
+Sources: https://freepressjournal.in/business/fpi-inflows-hit-30683-crore-in-december-strong-fundamentals-weakening-ai-trade-may-sustain-foreign-buying ; data/fii_dii.csv

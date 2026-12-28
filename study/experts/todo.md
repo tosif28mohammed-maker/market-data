@@ -535,6 +535,7 @@ Updated: 2026-12-16 raat (r278+)
 - [x] v1 robot: study/champion/champion_v1.py + .github/workflows/champion.yml (Shanivaar). Pehla nateeja: walk-forward 2008-26 CAGR 16.0% / DD −25% vs Sensex 9.2% / −49%; LOCKED holdout 2024H2-aaj −6.5% vs Sensex +4.1% (FAIL abhi). EW universe 25.8% vs Sensex 15% = survivorship ~10%/saal ki hawa.
 - [x] v2 (18 Dec, r320: F&O 476 share delisted sahit + NSE factor index; UNCLEAR, holdout ulta): survivorship-free data — NSE index constituent history (Nifty 500/Smallcap, purane members incl. delisted) ya NSE index TRI series (Nifty200 Momentum30, Alpha LowVol30, LowVol50 — ETF mil jaate hain) se wahi test.
 - [~] v2: quality + valuation + kharch/tax → r329 (19 Dec): UNCLEAR, champion nahi badla. Asli RoE/debt ka lamba itihaas abhi bhi nahi.
+- [x] (r514, 28 Dec) CHAMPION-3 vazan: ERC risk parity + hisson ka momentum/trend → sab FAIL; vazan-sudhaar raasta band (r369/r496/r506/r510/r514). Agla: COMBO sleeve khud (holdout −1.4%) ya r318 B52+SECTOR sleeve se badalne ki survfree tulna.
 - [~] v3 (pehla model r322 FAIL; agla volatility model i378 + 1-min data) (F&O/intraday, Tosif: 5% jeetne walon me jaana hai): single-rule ki jagah features (gap, VIX, US raat, FII, OI, breadth, time) ka walk-forward model (logistic/GBM), cost+slippage ke baad expectancy; ek locked holdout.
 
 ## 17 Dec 21:11 run
@@ -808,3 +809,10 @@ Updated: 2026-12-16 raat (r278+)
 - [ ] TOM (r306) holdout kamzor (−0.28 n29): 2027 ke har mahine forward log, Mar 2027 me dobara jaanch
 - [ ] i442 risk parity ERC (120d, monthly) vs CHAMPION-3 weights — robot replay (dev only)
 - [ ] AI-5DBD0B/0A4BFB Nifty monthly double calendar / 1-2-1 butterfly — AI-043445 ke saath HF option data robot test
+
+## 28 Dec 20:41 research run (r514)
+- [x] r514 i442 ERC FAIL; r514b i443 sleeve momentum FAIL; forward psubank-fdi 5d ✗
+- [ ] 18 Jan 2027: forward psubank-fdi 20d bharna (PSU Bank index data chahiye — u1000 branch 18 Dec tak hi; nse index data ya web)
+- [ ] ROBOT: 28 Dec champion_paper/playbook/ipo_lh schedule chhoota (GitHub cron drop). 29 Dec subah 02:30 UTC fallback chala ya nahi dekhna; baar baar ho to workflow me 2 aur cron samay (jaise 14:13 UTC) jodna
+- [ ] i444 (G-PBOC) / i445 (G-NSDLSEC) data aane par test
+- [ ] Agla champion: COMBO20 sleeve vs r318 B52+SECTOR sleeve survivorship-free, CHAMPION-3 ke andar (dev only)
