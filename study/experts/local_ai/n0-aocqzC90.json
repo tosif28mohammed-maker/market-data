@@ -1,0 +1,31 @@
+{
+ "video_id": "n0-aocqzC90",
+ "url": "https://www.youtube.com/watch?v=n0-aocqzC90",
+ "title": "3 Biggest Lessons from Chart Trader to Algo Hedge Fund Manager - Tomas Nesnidal",
+ "channel": "Better System Trader",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-28 06:00",
+ "result": {
+  "title": "3 Biggest Lessons from Chart Trader to Algo Hedge Fund Manager - Tomas Nesnidal",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "The trader started with discretionary trading and later switched to algorithmic trading.",
+   "The trader used a simple momentum strategy initially.",
+   "The trader switched to a more complex model as he grew older, focusing on trading strategies that suited his 30s and 40s personality."
+  ],
+  "rules": [
+   {
+    "rule": "Setup: Breakout from a support level; Entry: When CCI crosses above 100; Exit: When CCI crosses below 100; Stop: Number nahi diya; Target: 50-55% profit; Market: Index; Timeframe: Daily; Conditions: CCI above 100; Testable: Yes; Data Needed: Daily OHLC; New or Known: New; Confidence: Medium; Kind: Numerical; Group: Breakout Strategy; Verified: No",
+    "type": "positional",
+    "market": "Index",
+    "timeframe": "Daily",
+    "entry": "CCI crosses above 100",
+    "exit": "CCI crosses below 100",
+    "stop": "Number nahi diya",
+    "target": "50-55% profit"
+   }
+  ]
+ }
+}
