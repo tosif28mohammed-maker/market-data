@@ -1,0 +1,79 @@
+{
+ "video_id": "kIsudWMKFSI",
+ "url": "https://www.youtube.com/watch?v=kIsudWMKFSI",
+ "title": "तेल और गैस की सप्लाई संकट से लुढ़का Market! | कहाँ जाकर रुकेंगे Nifty और Bank Nifty? | RMoney",
+ "channel": "Market Movers With RMoney",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-28 11:04",
+ "result": {
+  "title": "Tel aur Gas ki Supply Sankat se Ludka Market! | Jan Jaga Rukenge Nifty aur Bank Nifty? | RMoney",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Global market had a negative session, with Asian markets also trading in the negative territory.",
+   "Crude oil prices are at $99 and WTI crude oil is trading above 93.",
+   "FII flow has been positive but there is continuous selling pressure at every level.",
+   "Rupee has weakened slightly."
+  ],
+  "rules": [
+   {
+    "rule": "If the price falls below 23600, a further decline to around 23600 is expected. If the price sustains above 23600, short covering may occur. However, the RSI is around 30, so caution is advised.",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "daily",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "target": "number nahi diya",
+    "conditions": "RSI around 30, support at 23600, resistance at 23750",
+    "testable": "partly",
+    "data_needed": "daily OHLC",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "numerical",
+    "group": "Nifty",
+    "verified": ""
+   },
+   {
+    "rule": "Support zone for Nifty is around 56530 and 56000, with resistance at around 57100.",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "daily",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "target": "number nahi diya",
+    "conditions": "Support at 56530 and 56000, resistance at 57100",
+    "testable": "partly",
+    "data_needed": "daily OHLC",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "numerical",
+    "group": "Nifty",
+    "verified": ""
+   },
+   {
+    "rule": "Brand crude is around $99, and if it breaks above $100, it could have a significant impact on the market.",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "daily",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "target": "number nahi diya",
+    "conditions": "Crude oil price around $99, resistance at $100",
+    "testable": "partly",
+    "data_needed": "daily OHLC",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "numerical",
+    "group": "Nifty",
+    "verified": ""
+   }
+  ]
+ }
+}
