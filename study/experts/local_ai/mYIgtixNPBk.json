@@ -1,0 +1,54 @@
+{
+ "video_id": "mYIgtixNPBk",
+ "url": "https://www.youtube.com/watch?v=mYIgtixNPBk",
+ "title": "How to Build a Trading Strategy Using Claude AI (Step-by-Step)",
+ "channel": "Trading with Groww",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-28 11:27",
+ "result": {
+  "strategy_name": "9 EMA Over 21 EMA Strategy",
+  "entry_time": "9:15 AM",
+  "exit_time": "3:00 PM",
+  "backtest_period": "September 2024 (2 years of data)",
+  "total_trades": 382,
+  "winning_trades": 194,
+  "losing_trades": 188,
+  "win_rate": 50.79,
+  "expected_profit": 139,
+  "net_profit": 53,
+  "max_drawdown": 35,
+  "gross_profit_factor": 1.14,
+  "backtest_start_date": "September 2024",
+  "backtest_end_date": "September 2026",
+  "strategy_description": "A strategy that involves selling ATM options when the 9 EMA crosses above the 21 EMA, and exiting the trade when the 9 EMA crosses below the 21 EMA. The strategy uses a 30-minute time frame and includes slippage and broker charges in the calculations.",
+  "performance_metrics": {
+   "net_profit": 53,
+   "max_drawdown": 35,
+   "gross_profit_factor": 1.14
+  },
+  "backtest_results": {
+   "third_september": {
+    "value": 54,
+    "gross_profit": 130,
+    "net_profit": 54
+   }
+  },
+  "trading_view_integration": true,
+  "filters": {
+   "slippage": 0.5,
+   "brokerage_charges": "NSE",
+   "exchange_charges": "NSE"
+  },
+  "strategy_trades": [
+   {
+    "date": "September 2024",
+    "entry_time": "13:30",
+    "exit_time": "25299",
+    "strike_price": "25300",
+    "option_type": "PUT",
+    "profit": 54
+   }
+  ]
+ }
+}
