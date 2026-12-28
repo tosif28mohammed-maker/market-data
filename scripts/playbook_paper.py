@@ -7,7 +7,8 @@ Sabut (survfree, delisted sahit, kharch+tax): r339 101-500 CR 2007-24H1 20.9%/DD
  Seema: COMBO se farq t<2 (umeedwar, pakka nahi); N15 theek-waisa roop r346 me jaancha: 50/50 kitaab 2017-24H1 28.3%/DD-35, Nifty se t1.9; 2007-24H1 DD-67. ISLIYE PAPER. Niyam d06 guardrail ke bina nahi badlega.
 Out: paper/playbook_{state.json,history.csv,trades.csv,report.md}. Shuru: 31 Dec 2026 ka signal."""
 import os,sys,json,numpy as np,pandas as pd
-R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));P=R+'/paper/playbook_';N=15
+R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));MODE=os.environ.get('MODE','PB');N=15
+P=R+('/paper/m52_' if MODE=='M52' else '/paper/playbook_')   # 28 Dec 2026 Tosif HAA: M52 shadow (r392/r393: MOM12-1 + 52w-high, N15+15) - same machine, alag kitaab
 SLEEVES={'MID':dict(lo=100,hi=500,cost=.004,cap=500_000,guard=False),'SMALL':dict(lo=500,hi=1000,cost=.008,cap=500_000,guard=True)}
 U=os.environ.get('U500','/home/claude/universe500');syms=pd.read_csv(f'{U}/u1000/list1000.csv').symbol.tolist();cl,vo={},{}
 SRC=os.environ.get('SRC','yahoo')
@@ -51,6 +52,7 @@ def ranks(i):
             b=np.polyfit(mk[f],y[f],1);e=(y-(b[0]*mk+b[1]));z=e.iloc[-12:-1].dropna()
             if len(z)>=8 and z.std()>0: res[s]=z.sum()/z.std()
         res=pd.Series(res,dtype=float);sc=(m.rank(pct=True)+(-v).rank(pct=True)+res.reindex(c).rank(pct=True)).dropna()
+        if MODE=='M52': sc=(m.rank(pct=True)+(F.iloc[i][c]/F.iloc[i-250:i+1][c].max()).rank(pct=True)).dropna()
         if sv['guard'] and DL is not None:
             g=DL.reindex(c);low=g.rank(pct=True)<=.2;sc=sc[~low.reindex(sc.index).fillna(False)]
         out[nm]=sc.sort_values(ascending=False)
@@ -85,7 +87,7 @@ h=h[h.date!=str(D[-1].date())];h.loc[len(h)+1000]=[str(D[-1].date()),round(tot),
 if tr: q=P+'trades.csv';pd.DataFrame(tr).to_csv(q,mode='a',header=not os.path.exists(q),index=False)
 # aaj ka preview: abhi rebalance hota to kya chunte (sirf jaankari; asli badlav mahine ke ant par)
 PV=ranks(len(D)-1)
-L=[f"# PLAYBOOK paper — {D[-1].date()} (asli paisa nahi)",f"- Kitaab Rs {tot:,.0f} (MID {eq['MID']:,.0f}, SMALL {eq['SMALL']:,.0f}) | NIFTYBEES Rs {b:,.0f} | shuru {st['start'] or '31 Dec 2026 ke signal ke agle din'}",
+L=[f"# {'M52 shadow' if MODE=='M52' else 'PLAYBOOK'} paper — {D[-1].date()} (asli paisa nahi)",f"- Kitaab Rs {tot:,.0f} (MID {eq['MID']:,.0f}, SMALL {eq['SMALL']:,.0f}) | NIFTYBEES Rs {b:,.0f} | shuru {st['start'] or '31 Dec 2026 ke signal ke agle din'}",
    f"- Niyam: har mahine ke aakhri din signal, agle din close par sauda; har hisse me top {N}, rank {2*N} se bahar hone par hi becho; SMALL me kam-delivery share bahar.",
    f"- Aaj ke saude: {len(tr)}"+(': '+', '.join(f"{t['side']} {t['symbol']} @{t['price']}" for t in tr) if tr else '')]
 for nm in SLEEVES:

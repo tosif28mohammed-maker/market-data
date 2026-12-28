@@ -317,10 +317,11 @@ if os.path.isdir(GD) and len(GU):
             if gap>=0.02 and z.high.iloc[0]>z.low.iloc[0]: cands.append((gap,sym,z))   # r366 (21 Dec 2026): pehli candle high==low = upper circuit me jam -> short mat karo (cover nahi hota)
         cands.sort(key=lambda c:-c[0]); done_today=[]
         for gap,sym,z in cands[:5]:
-            entry=float(z.close.iloc[0]); stop=float(z.high.iloc[0])*1.005; qty=int(100000//entry); ex=None
+            entry=float(z.close.iloc[0]); stop=entry*1.02;   # 28 Dec 2026 Tosif HAA (A11-1, r196-209): stop entry+2% (pehle 5m-high+0.5%), target nahi
+            qty=int(100000//entry); ex=None
             for r in z.iloc[1:].itertuples():
                 if r.time.strftime('%H:%M')>'15:15': break
-                if r.high>=stop: ex=(stop,'SL (5-मिनट high+0.5%)'); break
+                if r.high>=stop: ex=(stop,'SL (entry+2%)'); break
                 if r.time.strftime('%H:%M')=='15:15': ex=(float(r.close),'15:15 बंद'); break
             if ex is None: ex=(float(z[z.time.dt.strftime('%H:%M')<='15:15'].close.iloc[-1]),'15:15 बंद')
             zz=z[z.time.dt.strftime('%H:%M')<='15:15']
