@@ -1,5 +1,5 @@
 # Best Nifty Intraday Trading Strategy || Beginner’s Guide
-स्रोत: transcript: Booming Bulls [local qwen2.5:7b] · https://www.youtube.com/watch?v=iTWMIaqYLJg · Gemini ने पढ़ा 2026-12-28 17:52 UTC
+स्रोत: transcript: Booming Bulls [local qwen2.5:7b] · https://www.youtube.com/watch?v=iTWMIaqYLJg · Gemini ने पढ़ा 2026-12-28 20:04 UTC
 
 ## Point-by-point
 - Video mentions liquidity sweep, but does not provide specific points for entry or exit.

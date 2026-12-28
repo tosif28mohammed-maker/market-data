@@ -1,5 +1,5 @@
 # I Track 100+ Sectors, Only THESE Breakouts Rarely Fail? | Ft. Uday Chandra
-स्रोत: transcript: Upsurge Club [local qwen2.5:7b] · https://www.youtube.com/watch?v=OvKG7NB4WMQ · Gemini ने पढ़ा 2026-12-28 17:52 UTC
+स्रोत: transcript: Upsurge Club [local qwen2.5:7b] · https://www.youtube.com/watch?v=OvKG7NB4WMQ · Gemini ने पढ़ा 2026-12-28 20:04 UTC
 
 ## Point-by-point
 - The video discusses tracking 100+ sectors and identifying successful breakouts, but does not provide specific rules or numbers.

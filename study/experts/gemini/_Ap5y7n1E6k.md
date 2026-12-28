@@ -1,5 +1,5 @@
 # Nifty की Closing किस Level पर होगी? 25700-25800 की रेंज में क्या करें?
-स्रोत: transcript: Zee Business [local qwen2.5:7b] · https://www.youtube.com/watch?v=_Ap5y7n1E6k · Gemini ने पढ़ा 2026-12-28 17:52 UTC
+स्रोत: transcript: Zee Business [local qwen2.5:7b] · https://www.youtube.com/watch?v=_Ap5y7n1E6k · Gemini ने पढ़ा 2026-12-28 20:04 UTC
 
 ## Point-by-point
 - Video mein 25,600, 25,700, 25,800 level ke support and resistance mention kiye gaye hain.

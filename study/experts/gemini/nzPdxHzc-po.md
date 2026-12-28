@@ -1,5 +1,5 @@
 # DEMA Indicator Explained: Double Exponential Moving Average (DEMA) Explained
-स्रोत: transcript: Dhan ⚡ [local qwen2.5:7b] · https://www.youtube.com/watch?v=nzPdxHzc-po · Gemini ने पढ़ा 2026-12-28 17:52 UTC
+स्रोत: transcript: Dhan ⚡ [local qwen2.5:7b] · https://www.youtube.com/watch?v=nzPdxHzc-po · Gemini ने पढ़ा 2026-12-28 20:04 UTC
 
 **काम का नहीं:** The video does not provide specific trading/investing rules, but rather explains the DEMA indicator and its benefits.
 

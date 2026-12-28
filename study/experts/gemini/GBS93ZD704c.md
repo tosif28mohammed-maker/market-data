@@ -1,5 +1,5 @@
 # Why Is GIFT Nifty Weak Despite Falling Crude? Market Strategy by Anil Singhvi
-स्रोत: transcript: Zee Business [local qwen2.5:7b] · https://www.youtube.com/watch?v=GBS93ZD704c · Gemini ने पढ़ा 2026-12-28 17:52 UTC
+स्रोत: transcript: Zee Business [local qwen2.5:7b] · https://www.youtube.com/watch?v=GBS93ZD704c · Gemini ने पढ़ा 2026-12-28 20:04 UTC
 
 ## Point-by-point
 - Discussed support and resistance levels for Nifty and Bank Nifty, but no specific rules were provided.

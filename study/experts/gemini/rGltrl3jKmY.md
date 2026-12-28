@@ -1,5 +1,5 @@
 # 30 Billion FII Inflow Coming? Saurabh Mukherjea Names His Top Stocks For 2027 | Business News
-स्रोत: transcript: ET Now [local qwen2.5:7b] · https://www.youtube.com/watch?v=rGltrl3jKmY · Gemini ने पढ़ा 2026-12-28 17:52 UTC
+स्रोत: transcript: ET Now [local qwen2.5:7b] · https://www.youtube.com/watch?v=rGltrl3jKmY · Gemini ने पढ़ा 2026-12-28 20:04 UTC
 
 ## Point-by-point
 - Discusses global vs. Indian market investment, 50-50 allocation, and potential 30 billion USD inflow by 2027.

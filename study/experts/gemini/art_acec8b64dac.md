@@ -1,14 +1,13 @@
 # Gold slips as Fed rate-hike bets dampen appeal
-स्रोत: transcript: ET Markets (article) · https://economictimes.indiatimes.com/markets/commodities/news/gold-slips-as-fed-rate-hike-bets-dampen-appeal/articleshow/137094790.cms · Gemini ने पढ़ा 2026-12-28 17:52 UTC
-
-**काम का नहीं:** Is article me sirf samachar aur macro market update (Gold prices, Fed rate hike probabilities, Japanese inflation) hain. Isme koi actionable trading setup, concrete entry/exit levels, ya testable mechanical strategy nahi di gayi hai.
+स्रोत: transcript: ET Markets (article) · https://economictimes.indiatimes.com/markets/commodities/news/gold-slips-as-fed-rate-hike-bets-dampen-appeal/articleshow/137094790.cms · Gemini ने पढ़ा 2026-12-28 20:04 UTC
 
 ## Point-by-point
-- US inflation ke chalte US Federal Reserve dwara January me interest rate badhane ki 85% sambhavna hai (CME FedWatch tool ke anusar).
-- Spot Gold 0.5% gir kar $3,621.48 per ounce par aaya aur US gold futures (Feb delivery) 0.3% gir kar $3,635.60 par aaye.
-- Higher interest rates ke karan non-yielding metal (Gold) ki aakarshakta kam ho jaati hai kyunki interest-bearing assets par return badh jaate hain.
-- Gold saal 2013 ke baad apni sabse badi vaarshik giravat (16% se zyada ki giravat) ki taraf badh raha hai.
-- Spot Silver $42.47 per ounce, Platinum $1,378.01 per ounce, aur Palladium 0.2% badhkar $932.03 per ounce par steady rahe.
-- Japan ki capital core inflation December me lagataar chauthe mahine Bank of Japan ke 2% target se upar rahi.
+- Gold prices fell in early Asian trading on Monday due to persistent US inflation reinforcing expectations of further Federal Reserve interest rate hikes.
+- Traders assigned an 85% probability to a January rate increase based on CME's FedWatch Tool.
+- Bullion posted its third straight weekly loss and was down over 16% for the year.
+- Indian gold buyers stayed active as prices eased, whereas Chinese trade was subdued ahead of holidays.
+- Japan's annual core inflation accelerated in December, exceeding the 2% target for a fourth straight month.
 
 ## Niyam
+- [new/yes] Take short or defensive posture on gold when markets assign an 85% or higher probability of a Federal Reserve rate hike in January based on FedWatch data | entry: Short when Fed rate hike probability exceeds 85% | exit: Exit when rate hike expectations peak or reverse | stop: number nahi diya
+- [new/yes] Accumulate physical gold or enter local buying in India when international bullion posts a multi-week decline (e.g., three consecutive weekly losses) and local retail prices ease | entry: Buy physical gold on dips when bullion falls for 3 consecutive weeks and retail prices ease in India | exit: number nahi diya | stop: number nahi diya

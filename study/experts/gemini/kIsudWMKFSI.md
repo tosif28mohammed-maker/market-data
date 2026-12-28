@@ -1,5 +1,5 @@
 # Tel aur Gas ki Supply Sankat se Ludka Market! | Jan Jaga Rukenge Nifty aur Bank Nifty? | RMoney
-स्रोत: transcript: Market Movers With RMoney [local qwen2.5:7b] · https://www.youtube.com/watch?v=kIsudWMKFSI · Gemini ने पढ़ा 2026-12-28 17:52 UTC
+स्रोत: transcript: Market Movers With RMoney [local qwen2.5:7b] · https://www.youtube.com/watch?v=kIsudWMKFSI · Gemini ने पढ़ा 2026-12-28 20:04 UTC
 
 ## Point-by-point
 - Global market had a negative session, with Asian markets also trading in the negative territory.

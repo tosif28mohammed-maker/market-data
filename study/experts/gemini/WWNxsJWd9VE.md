@@ -1,5 +1,5 @@
 # How to find multibagger stocks by investing in micro cap companies? | Market ki baat with Atul Raval
-स्रोत: transcript: Groww [local qwen2.5:7b] · https://www.youtube.com/watch?v=WWNxsJWd9VE · Gemini ने पढ़ा 2026-12-28 17:52 UTC
+स्रोत: transcript: Groww [local qwen2.5:7b] · https://www.youtube.com/watch?v=WWNxsJWd9VE · Gemini ने पढ़ा 2026-12-28 20:04 UTC
 
 ## Point-by-point
 - Atul Raval shares his experience and journey in micro-cap investing.

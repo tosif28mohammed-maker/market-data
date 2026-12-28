@@ -1,5 +1,5 @@
 # Why Is Nifty Struggling to Hold 26,000? Positive & Negative Triggers | Anil Singhvi
-स्रोत: transcript: Zee Business [local qwen2.5:7b] · https://www.youtube.com/watch?v=5BdKFsxi20I · Gemini ने पढ़ा 2026-12-28 17:52 UTC
+स्रोत: transcript: Zee Business [local qwen2.5:7b] · https://www.youtube.com/watch?v=5BdKFsxi20I · Gemini ने पढ़ा 2026-12-28 20:04 UTC
 
 **काम का नहीं:** The video primarily discusses market triggers and global events without providing specific trading/investing rules.
 

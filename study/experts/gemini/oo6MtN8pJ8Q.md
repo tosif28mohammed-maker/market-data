@@ -1,5 +1,5 @@
 # Check 5 Things BEFORE Entering a Trade | Price Action Trading Strategies | Trading For Beginners
-स्रोत: transcript: Neeraj joshi [local qwen2.5:7b] · https://www.youtube.com/watch?v=oo6MtN8pJ8Q · Gemini ने पढ़ा 2026-12-28 17:52 UTC
+स्रोत: transcript: Neeraj joshi [local qwen2.5:7b] · https://www.youtube.com/watch?v=oo6MtN8pJ8Q · Gemini ने पढ़ा 2026-12-28 20:04 UTC
 
 ## Point-by-point
 - Video mentions 200 DMA and 50 DMA, but no specific numbers are given for entry, exit, stop-loss, or target.

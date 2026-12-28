@@ -1,5 +1,5 @@
 # Nifty BTST STRATEGY | How to Identify Market Gap-Up & Gap-Down?
-स्रोत: transcript: Trading Edge by PhonePe Invest [local qwen2.5:7b] · https://www.youtube.com/watch?v=V9tLfoGi3ag · Gemini ने पढ़ा 2026-12-28 17:52 UTC
+स्रोत: transcript: Trading Edge by PhonePe Invest [local qwen2.5:7b] · https://www.youtube.com/watch?v=V9tLfoGi3ag · Gemini ने पढ़ा 2026-12-28 20:04 UTC
 
 ## Point-by-point
 - Identify market gap-up or gap-down setup 15-20 minutes before the market opens.

@@ -1,5 +1,5 @@
 # Share Market Crash: बाजार में क्यों आई तेज गिरावट? 2 वजहें जान लें | Anil Singhvi
-स्रोत: transcript: Zee Business [local qwen2.5:7b] · https://www.youtube.com/watch?v=kniHWSLnG9g · Gemini ने पढ़ा 2026-12-28 17:52 UTC
+स्रोत: transcript: Zee Business [local qwen2.5:7b] · https://www.youtube.com/watch?v=kniHWSLnG9g · Gemini ने पढ़ा 2026-12-28 20:04 UTC
 
 **काम का नहीं:** Video mein specific trading/investing rules nahi diye gaye, aam khabar aur raaye ke saath hain.
 

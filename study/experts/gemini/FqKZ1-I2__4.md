@@ -1,5 +1,5 @@
 # The Most Powerful Moving Average Strategy for Intraday Trading
-स्रोत: transcript: Dhan ⚡ [local qwen2.5:7b] · https://www.youtube.com/watch?v=FqKZ1-I2__4 · Gemini ने पढ़ा 2026-12-28 17:52 UTC
+स्रोत: transcript: Dhan ⚡ [local qwen2.5:7b] · https://www.youtube.com/watch?v=FqKZ1-I2__4 · Gemini ने पढ़ा 2026-12-28 20:04 UTC
 
 ## Point-by-point
 - Explains a basic strategy using 200 DMA and 20 EMA, but no specific entry or exit points are provided.

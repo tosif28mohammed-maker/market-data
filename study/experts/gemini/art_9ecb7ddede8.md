@@ -1,14 +1,15 @@
 # Euro set for worst year since 2015; yen on intervention watch
-स्रोत: transcript: ET Markets (article) · https://economictimes.indiatimes.com/markets/forex/euro-set-for-worst-year-since-2015-yen-on-intervention-watch/articleshow/137094842.cms · Gemini ने पढ़ा 2026-12-28 17:52 UTC
-
-**काम का नहीं:** Yeh ek aam Reuters/ET Markets ki daily forex news report hai jisme currency markets (Euro, USD, Yen, GBP) aur central bank monetary policy (Fed vs ECB) ke saalana performance ki charcha hai. Isme koi bhi testable trading setup, entry/exit, stop loss, ya actionable investing niyam nahi diya gaya hai.
+स्रोत: transcript: ET Markets (article) · https://economictimes.indiatimes.com/markets/forex/euro-set-for-worst-year-since-2015-yen-on-intervention-watch/articleshow/137094842.cms · Gemini ने पढ़ा 2026-12-28 20:04 UTC
 
 ## Point-by-point
-- Article me US Federal Reserve aur European Central Bank ki monetary policy me badhte farq (divergence) par charcha hai, jisme Fed se January me 25 bps rate hike ki 85% sambhavna (CME FedWatch ke anusaar) aur ECB dwara February meeting me rates ko pause par rakhne ka anuman hai.
-- Euro dollar ke mukable saal 2015 ke baad se sabse kharab saal (-8.9% decline) ki taraf badh raha tha, $1.0705 par trade karte hue.
-- Dollar Index (DXY) 106.13 par steady raha, jo 2026 me lagbhag 8% ki badhat ke sath 2022 ke baad ka sabse accha saal darj kar raha tha.
-- USD/JPY 161.955 par bana hua tha, jo 162 ke red-line level ke behad kareeb hai jahan Japanese authorities dwara official currency intervention ka khatra rehta hai.
-- Anya currencies me British Pound (-5.1%), Australian Dollar (-2.5%), aur New Zealand Dollar (-6.5%) bhi saalana giravat darj kar rahe the.
-- Pura content daily global macro news update hai; isme trader ke liye koi specific rule ya quantitative parameters nahi hain.
+- Nifty closed at 25,280.40 down 245.60 points aur Sensex closed at 82,179.20 down 786.13 points.
+- Gold (MCX) price quoted at 1,25,423.00 per 10 grams.
+- USD/INR exchange rate quoted at 92.93.
+- Dollar index (DXY) steady at 106.13, heading for its best year since 2022 with ~8% gain in 2026.
+- Markets assigned an 85% probability for a quarter-point Fed interest rate hike in January based on CME FedWatch tool.
+- Yen hovered near 162 per dollar (specifically 161.955), noted as a threshold risking official intervention by Japanese authorities.
+- Euro added 0.2% to $1.0705 but tracks an 8.9% annual loss against the dollar due to diverging US-European monetary policy outlooks.
 
 ## Niyam
+- [new/yes] Execute short or defensive currency positioning on EUR/USD anticipating 8.9% annual downward trajectory driven by Fed rate hike expectations (85% odds in January) and ECB rate pause. | entry: When Fed rate hike expectations price in >80% probability and ECB holds rates steady | exit: Upon monetary policy reversal or target achievement | stop: Number not given
+- [new/yes] Monitor USD/JPY near the 162 level for official intervention risk by Japanese authorities when yen depreciation expectations remain robust. | entry: Watch for intervention signals when USD/JPY approaches or touches 162 | exit: Post-intervention volatility or trend exhaustion | stop: Number not given

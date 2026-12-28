@@ -1,5 +1,5 @@
 # Silver Price Alert: ₹1.50 लाख टूटेगा या ₹1.65 लाख तक जाएगी चांदी? Expert से समझें | Meenu Sharma
-स्रोत: transcript: Zee Business [local qwen2.5:7b] · https://www.youtube.com/watch?v=u5TkDEhJNlM · Gemini ने पढ़ा 2026-12-28 17:52 UTC
+स्रोत: transcript: Zee Business [local qwen2.5:7b] · https://www.youtube.com/watch?v=u5TkDEhJNlM · Gemini ने पढ़ा 2026-12-28 20:04 UTC
 
 ## Point-by-point
 - Video mentions support and resistance levels but does not provide specific trading rules.
