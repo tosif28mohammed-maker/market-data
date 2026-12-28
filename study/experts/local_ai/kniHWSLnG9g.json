@@ -1,0 +1,65 @@
+{
+ "video_id": "kniHWSLnG9g",
+ "url": "https://www.youtube.com/watch?v=kniHWSLnG9g",
+ "title": "Share Market Crash: बाजार में क्यों आई तेज गिरावट? 2 वजहें जान लें | Anil Singhvi",
+ "channel": "Zee Business",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-28 07:15",
+ "result": {
+  "title": "Share Market Crash: बाजार में क्यों आई तेज गिरावट? 2 वजहें जान लें | Anil Singhvi",
+  "useful": false,
+  "why_not_useful": "Video mein specific trading/investing rules nahi diye gaye, aam khabar aur raaye ke saath hain.",
+  "detailed_notes": [
+   "Video mein aur saari baatein numbers ke saath specific rules nahi di gaye hain, aam khabar aur raaye ke saath hain.",
+   "Ek testable rule nahi hai, video mein kuch aam khabar aur raaye ke saath hain."
+  ],
+  "rules": [
+   {
+    "rule": "Nifty and Bank Nifty have shown weak charts, with Nifty showing a fall of 2%.",
+    "type": "positional",
+    "market": "index",
+    "timeframe": "daily",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "Nifty and Bank Nifty charts are weak, small-cap indices are weak, and large-cap indices are strong.",
+    "testable": "no",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "low"
+   },
+   {
+    "rule": "Crude oil is around $18, which is a positive sign.",
+    "type": "macro",
+    "market": "global",
+    "timeframe": "daily",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "Crude oil is around $18, which is a positive sign.",
+    "testable": "no",
+    "data_needed": "global crude oil price",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "low"
+   },
+   {
+    "rule": "Nifty Put Call Ratio is over-sold, indicating a potential rebound.",
+    "type": "options",
+    "market": "Nifty",
+    "timeframe": "weekly",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "Nifty Put Call Ratio is 0.668, which is very close to over-sold levels.",
+    "testable": "no",
+    "data_needed": "Nifty Put Call Ratio",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "low"
+   }
+  ]
+ }
+}
