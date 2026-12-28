@@ -1,0 +1,38 @@
+{
+ "video_id": "iTWMIaqYLJg",
+ "url": "https://www.youtube.com/watch?v=iTWMIaqYLJg",
+ "title": "Best Nifty Intraday Trading Strategy || Beginner’s Guide",
+ "channel": "Booming Bulls",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-28 08:31",
+ "result": {
+  "title": "Best Nifty Intraday Trading Strategy || Beginner’s Guide",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions liquidity sweep, but does not provide specific points for entry or exit.",
+   "Video suggests using PDF examples, but does not provide detailed rules."
+  ],
+  "rules": [
+   {
+    "rule": "Liquidity sweep occurs when the market crashes. Enter at the point where the market crashes, i.e., where orders are placed.",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "intraday",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "volume, 200 DMA",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "numerical",
+    "group": "liquidity",
+    "verified": ""
+   }
+  ]
+ }
+}
