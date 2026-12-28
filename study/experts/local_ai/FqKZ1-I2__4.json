@@ -1,0 +1,38 @@
+{
+ "video_id": "FqKZ1-I2__4",
+ "url": "https://www.youtube.com/watch?v=FqKZ1-I2__4",
+ "title": "The Most Powerful Moving Average Strategy for Intraday Trading",
+ "channel": "Dhan ⚡",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-28 13:22",
+ "result": {
+  "title": "The Most Powerful Moving Average Strategy for Intraday Trading",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Explains a basic strategy using 200 DMA and 20 EMA, but no specific entry or exit points are provided.",
+   "The video suggests backtesting any strategy, but no specific testable rules are given."
+  ],
+  "rules": [
+   {
+    "rule": "If price is above 200 DMA, go long. If price is below 200 DMA, go short.",
+    "type": "positional",
+    "market": "index",
+    "timeframe": "intraday",
+    "entry": "200 DMA",
+    "exit": "number nahi diya",
+    "stop": "200 DMA",
+    "conditions": "20 EMA 20",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "moving average",
+    "verified": ""
+   }
+  ]
+ }
+}
