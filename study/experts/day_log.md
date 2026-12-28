@@ -794,3 +794,11 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - BUG/ROBOT: 28 Dec champion_paper/playbook/ipo_lh schedule (12:43-13:23 UTC) chala hi nahi → 17:47 UTC haath se dispatch, teeno 28 Dec tak update (CHAMPION-3 ₹9,90,852).
 - Loss review 28 Dec: ORB short −8,105; GAPFADE 4 SL −2,120 har ek, 1 jeet +4,480. 480 GAPFADE saude: Nifty-upar din bhi +₹122 ausat → koi badlaav nahi.
 - World: FPI Dec (19 Dec tak) +30,683 cr (33% primary); 21-24 Dec FII −13,805 cr; PBoC 25va mahina; Poland 700t. Event log +4, chain fii-rotation gehri, idea i444/i445 (data_gaps G-PBOC, G-NSDLSEC).
+
+## 28 Dec 2026 21:11 source run (r515)
+- Robot: collector 87 source, 315 naye (202 rakhe), sirf Quant India (403) fail; AI padhai chalu (rules_ai 28 Dec 191 niyam).
+- 191 AI-niyam dekhe, 14 claim darj (~90 level tips chhode; IC/straddle/ORB family pehle se jaanchi).
+- r515 T1 Moneytalks 'Nifty P/B 4 par bahar, 2.5 par andar': 2013-26 sirf 1 exit (Jan 2021), wapas kabhi nahi → 10.0% vs B&H 13.3% → बेकार.
+- r515 T2 CNBC '6 hafte tezi + ATH': 60d excess DEV +3.0 (t3.7) HOLD +4.0, par ATH-bina-streak +2.35/+2.36; portfolio 49% survivorship se phoola → अभी analysis में (i446).
+- r515 T3 'Bank Nifty 10DMA dip kharid': +0.15%/5d = placebo, holdout −0.55% → बेकार.
+- काम का: kuch nahi; champion/PLAYBOOK/paper nahi badla.

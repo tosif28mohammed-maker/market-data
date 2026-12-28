@@ -15,6 +15,9 @@ Updated: 2026-12-16 raat (r278+)
 - [ ] FII/DII रोज़ाना इतिहास (NW-01 के लिए) — robot script: NSE/NSDL archive से data/fii_dii.csv भरना
 
 ## Claude — हल्का (अभी/अगला run)
+- [ ] i446 (r515): survivorship-मुक्त panel पर '6 हफ़्ते तेज़ी + ATH' बनाम सिर्फ़ ATH अंतर का t-stat; ≥3 हो तो champion momentum sleeve filter जाँच
+- [ ] AI-57F889/22E465 (5-min सबसे कम volume उलटी candle) — intraday_hist stock 5-min हो तो robot test
+- [ ] Quant India (Substack) लगातार 403 — sources.csv में बंद करने पर विचार / दूसरा feed
 - [x] queue के 282 new पढ़े; WCS 12 पूरा पढ़ा (22 Nov 18:11)
 - [x] WCS 13-17 Key Findings पढ़े (22 Nov 21:11; ज़्यादातर MO-01..11 जैसे; नए MO-12, MO-13)
 - [x] WCS 18-21 पढ़े (23 Nov 02:11; MO-14..17)
