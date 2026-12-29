@@ -73,6 +73,25 @@ for r in (j or {}).get('workflow_runs', []):
     if r['name'] not in fails: fails.append(r['name'])
 # daily ke andar chupe fail (step 'xyz failed' echo karta hai) -> data/DAILY_FAILS.txt
 inner = [l.strip() for l in read('data', 'DAILY_FAILS.txt').split('\n') if l.strip()]
+# 29 Dec 2026: file 'taaza' dikh rahi thi par usme bhav ek din purana tha -> asli data ka aakhri din bhi jaancho
+import gzip
+def _exp_day():   # aakhri poora bazaar din jo ab tak aa jaana chahiye (18:00 IST ke baad aaj; NSE chhutti nahi ginta)
+    d = now.date() if now.hour * 60 + now.minute >= 18 * 60 else now.date() - dt.timedelta(days=1)
+    while d.weekday() >= 5: d -= dt.timedelta(days=1)
+    return d
+def _lastday(rel):
+    try:
+        f = P(*rel.split('/')); txt = gzip.open(f, 'rt').read() if f.endswith('.gz') else open(f, encoding='utf-8').read()
+        L = [l for l in txt.strip().split('\n') if l[:4].isdigit()]
+        return dt.date.fromisoformat(L[-1][:10]) if L else None
+    except Exception: return None
+EXP = _exp_day(); dline = []
+for name, rel in (('Nifty/index', 'data/NIFTY.csv'), ('sab share (faisla isi se)', 'data/daily_all/close.csv.gz'), ('Nifty 5-min', 'data/intraday/NIFTY_5m.csv')):
+    d = _lastday(rel); ok = d is not None and d >= EXP; stale += (not ok)
+    dline.append(f"- {'✅' if ok else '⚠️'} bhav {name}: {d:%d %b}" if d else f'- ⚠️ bhav {name}: nahi mila')
+    if not ok: dline[-1] += f' — {EXP:%d %b} ka chahiye tha (chhutti ho to theek)'
+if stale: o += [f'> ⚠️ DHYAN: {stale} cheez purani ya adhoori hai (neeche ⚠️ dekho). Is page ka faisla us hisaab se padho.', '']
+sehat = dline + sehat
 o += ['## 1. Robot sehat', f"- Fail run (24 ghante): {', '.join(fails) if fails else 'koi nahi ✅'}" if TOK else '- Fail run: (token nahi, jaanch nahi hui)']
 if inner: o += [f"- daily ke andar fail hisse: {', '.join(inner)}"]
 o += sehat + ['']

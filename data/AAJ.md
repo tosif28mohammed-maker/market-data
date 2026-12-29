@@ -1,17 +1,22 @@
-# Aaj kya hai — robot ka ek page (30 Dec 2026, 00:42 IST)
+# Aaj kya hai — robot ka ek page (30 Dec 2026, 00:56 IST)
 
 Yeh page khud banta hai (scripts/aaj_report.py). Sirf saar; poori jaankari har line ki file me.
 
+> ⚠️ DHYAN: 1 cheez purani ya adhoori hai (neeche ⚠️ dekho). Is page ka faisla us hisaab se padho.
+
 ## 1. Robot sehat
 - Fail run (24 ghante): koi nahi ✅
-- ✅ faisla (holdings + khareed): 30 Dec 00:25
+- ⚠️ bhav Nifty/index: 28 Dec — 29 Dec ka chahiye tha (chhutti ho to theek)
+- ✅ bhav sab share (faisla isi se): 29 Dec
+- ✅ bhav Nifty 5-min: 29 Dec
+- ✅ faisla (holdings + khareed): 30 Dec 00:44
 - ✅ chhanti khabar: 29 Dec 13:21
-- ✅ kyun card: 30 Dec 00:25
-- ✅ andaza: 30 Dec 00:25
-- ✅ saste share: 30 Dec 00:25
-- ✅ bada mauka (futures paper): 30 Dec 00:25
+- ✅ kyun card: 30 Dec 00:44
+- ✅ andaza: 30 Dec 00:44
+- ✅ saste share: 30 Dec 00:44
+- ✅ bada mauka (futures paper): 30 Dec 00:44
 - ✅ intraday paper: 29 Dec 21:01
-- ✅ IPO faisla-patra: 29 Dec 23:46
+- ✅ IPO faisla-patra: 30 Dec 00:43
 - ✅ paper scoreboard: 26 Dec 23:01
 - ✅ niyam jaanch (saaf data): 29 Dec 12:49
 
