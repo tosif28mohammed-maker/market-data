@@ -1,0 +1,15 @@
+# Indian Markets Offer Resilience In Oversold Markets, Interview With Atul Suri, ET NOW
+स्रोत: transcript: Marathon Trends  · https://www.youtube.com/watch?v=VUIUKfKcakw · Gemini ने पढ़ा 2026-12-28 23:29 UTC
+
+## Point-by-point
+- Atul Suri highlights that during broad market corrections (like global/US markets falling 7-11%), stocks or sectors that fall less than the overall benchmark (e.g., Nifty or small caps falling significantly less than expected) exhibit underlying leadership and should be monitored or bought for strength.
+- The speaker emphasizes a buy-strength approach rather than trying to bottom-fish laggards or dogs of the last decade across all sectors, focusing on portfolio momentum in trending segments.
+- Key favored themes and sectors where strength is visible include capital goods, infrastructure, engineering, electrical equipment, real estate, healthcare/hospitals, select midcap IT, wealth management, asset management companies (AMCs), brokerages, and capital marketplaces.
+- Avoid or remain underweight on large private sector banks and large-cap IT stocks based on structural sector shifts away from the previous decade's dominant leaders.
+- Long-term structural thesis: Look for multi-year industrial revivals reminiscent of 2003-2008 where neglected mid and small-cap industrial/manufacturing/infrastructure stocks outperform significantly.
+
+## Niyam
+- [new/yes] Identify relative strength during market corrections by tracking sectors or small caps that drop significantly less than the main index (e.g., Nifty falls 7% while small caps fall only 3-5%) and take long positions in those relative strength leaders. | entry: Buy leading stocks in sectors showing lower drawdown compared to benchmark indices during a correction | exit: Exit when relative strength breaks or trend reverses | stop: Use volatility-based or structural swing lows
+- [new/no] Invest in wealth management, asset management companies (AMCs), brokerages, and capital marketplaces as a structural play on the financialization and wealth creation boom in India. | entry: Accumulate leading wealth creation and capital market proxy players on dips | exit: Long-term holding based on continuous earnings growth and strong money flows | stop: number nahi diya
+- [new/no] Maintain overweight exposure to industrial, capital goods, infrastructure, electrical equipment, and real estate sectors while remaining underweight or avoiding large private sector banks and large-cap IT. | entry: Allocate portfolio weight heavily to capital goods, infra, electrical equipment, and real estate stocks showing strength | exit: Rotate out if sectoral momentum or earnings growth stalls | stop: number nahi diya
+- [new/no] In the pharma and healthcare space, prefer hospital stocks and specialized healthcare plays over traditional pharma stocks facing US FDA headwinds. | entry: Accumulate hospital and secular healthcare service stocks showing under-the-radar strength | exit: Long-term positional exit on valuation extremes | stop: number nahi diya

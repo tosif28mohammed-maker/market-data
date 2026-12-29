@@ -1,0 +1,16 @@
+# LLOYD BLANKFEIN: 100+ OZ SILVER HOLDERS — COMEX JUST SENT A MAJOR WARNING!
+स्रोत: transcript: THE METAL OUTLOOK · https://www.youtube.com/watch?v=RAre0F9370M · Gemini ने पढ़ा 2026-12-28 23:29 UTC
+
+## Point-by-point
+- Comex silver registered inventory tracking: monitored changes in registered deliverable silver (e.g., dropping from 101M ounces to 72M ounces over a ~30-day period) alongside total warehouse inventory (approx 281 million ounces) to assess physical delivery pressure.
+- Silver delivery period monitoring: tracking major futures contract delivery months (such as December delivery standing with over 47 million ounces) and physical silver requested for delivery as key indicators of supply tightness.
+- Precious metals exchange risk management: monitoring changes in exchange margin requirements, leverage triggers, and forced liquidations during sharp volatility phases to avoid cascading price corrections.
+- Portfolio asset allocation rule for precious metals: maintaining a fixed percentage allocation to precious metals (e.g., ~8% of total savings) and automatically rebalancing or taking partial profits when surging prices increase asset weighting beyond the target limit.
+- Emergency liquidity reserve rule: holding sufficient cash and short-term liquid investments (such as covering at least 2 years of living expenses) to prevent forced selling of volatile assets during market drawdowns.
+- Systematic dollar-cost averaging (DCA) in commodities: purchasing a fixed amount of physical silver regularly on a monthly schedule, regardless of market peaks or corrections, to smooth out purchase pricing without timing the absolute bottom.
+- Macro and debt indicator tracking for metals: monitoring US government debt burdens (exceeding $40 trillion), interest refinancing costs, benchmark bond yields, Federal Reserve monetary policy/interest rate decisions, and the US dollar index as key drivers of opportunity cost for non-interest-bearing precious metals.
+
+## Niyam
+- [new/yes] Monitor Comex registered silver warehouse inventory drops (such as a decline towards 72 million ounces or lower) alongside major delivery month standing contracts to gauge immediately deliverable physical supply tightness before taking positions. | entry: Monitor inventory levels as delivery months approach | exit: Exit or adjust exposure if registered inventory stabilizes or supply pressures ease | stop: Number not given
+- [new/no] Execute periodic Dollar-Cost Averaging (DCA) by purchasing a fixed amount of physical silver at regular monthly intervals while strictly maintaining at least 2 years of living expenses in separate emergency cash reserves. | entry: Fixed date every month irrespective of market highs or lows | exit: Hold long-term with emergency cash buffer protecting against forced liquidation | stop: Number not given
+- [new/yes] Rebalance portfolio precious metals allocation back to the target percentage (e.g., 8% of total savings) by selling partial holdings whenever asset price surges push the weighting significantly above the predetermined threshold. | entry: Regular allocation or rebalancing entry | exit: Sell partial holdings when precious metals exceed target percentage due to sharp rallies | stop: Number not given
