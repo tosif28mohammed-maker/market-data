@@ -32,7 +32,10 @@ Output: {"items": [ ... ]}
 """
 out = []
 import time
+T0 = time.time(); BUDGET = float(os.environ.get('NEWS_BUDGET_MIN', '30')) * 60   # 29 Dec: 2 ghante atakna band — budget ke baad jo chhanta wahi likho
 for i in range(0, len(items), 30):
+    if time.time() - T0 > BUDGET:
+        print(f'time budget khatam: {i}/{len(items)} headlines chhanti, baaki agli run'); break
     batch = items[i:i + 30]
     if i: time.sleep(int(os.environ.get('GROQ_GAP_S', '20')))   # free tier ~8k tokens/min
     txt, info = groq(PROMPT + '\n'.join(f'{i + j}: {b["title"]}' for j, b in enumerate(batch)), json_out=True)

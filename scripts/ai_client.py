@@ -17,6 +17,7 @@ OLLAMA_MODELS = ['glm-5.3-flash', 'deepseek-v4.1-flash', 'minimax-m3.1-flash', '
 ZAI_MODELS = ['glm-4.7-flash']  # 10 Dec: Z.ai free Flash (secret ZAI_KEY), keytest se pakka karna
 GHM_MODELS = ['openai/gpt-4.1-mini', 'meta/Llama-3.3-70B-Instruct']  # 10 Dec: nano hataya (quality)  # 10 Dec: GitHub Models free (GITHUB_TOKEN + permissions models: read)   # free 'Experiment' plan (3 Dec 2026) = backup
 _dead = set()   # providers out of quota in this run
+_strikes = {}   # 29 Dec: (provider, model) -> timeout/khaali jawab ginti
 _dead_models = set()   # 9 Dec: (provider, model) jinka quota is run me khatam - baaki models chalte rahen
 
 def _post(url, body, headers, timeout):
@@ -61,6 +62,9 @@ def _call(provider, models, fn, tries=2):
                 if e.code == 429:
                     n429 += 1
                     if n429 >= 2: _dead_models.add((provider, m)); _log(provider, m, False, 'model quota 429 x2 -> next model'); break
+                    try: ra = float(e.headers.get('retry-after') or 0)   # 29 Dec: per-minute limit ho to thoda ruk kar wahi model
+                    except Exception: ra = 0
+                    if 0 < ra <= 30: time.sleep(ra)
                 if e.code in (401, 402, 403): _dead.add(provider); _log(provider, m, False, f'HTTP {e.code} -> stop'); return None, last   # no plan/card -> skip fast
                 if e.code == 404: _dead_models.add((provider, m)); break   # model hai hi nahi -> is run me dobara nahi
                 if e.code == 400: break                 # is input ke liye nahi (jaise gemma + video) -> next model
@@ -68,6 +72,12 @@ def _call(provider, models, fn, tries=2):
             except Exception as e:
                 last = str(e)[:120]
             print(f'  [{provider} {m}] fail {time.time()-t0:.0f}s: {last}', flush=True)
+            # 29 Dec 2026: timeout/khaali jawab par wahi model dobara nahi; 2 baar (kisi bhi call me) aisa ho to is run ke liye band.
+            # Pehle NVIDIA ke 3 model har batch me 18 min khaate the -> ai_manager 130 min timeout se cancel, news sort kabhi poora nahi.
+            if last == 'empty answer' or 'timed out' in last or 'timeout' in last.lower():
+                _strikes[(provider, m)] = _strikes.get((provider, m), 0) + 1
+                if _strikes[(provider, m)] >= 2: _dead_models.add((provider, m)); _log(provider, m, False, 'timeout/empty x2 -> band is run')
+                break
             time.sleep(4 * (a + 1))
         else:
             _log(provider, m, False, last); continue
