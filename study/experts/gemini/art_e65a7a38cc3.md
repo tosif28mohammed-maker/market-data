@@ -1,0 +1,20 @@
+# 2027 commodity outlook: Why gold, silver and copper could take different paths
+स्रोत: transcript: CNBC-TV18 market (article) · https://www.cnbctv18.com/market/commodities/2027-commodity-outlook-gold-silver-copper-crude-oil-20062332.htm · Gemini ने पढ़ा 2026-12-29 18:16 UTC
+
+## Point-by-point
+- 2026 me precious metals me badi giravat aayi: Domestic gold ₹1.8 lakh se girkar ₹1.25 lakh aur silver ₹4.2 lakh se girkar ₹1.5 lakh tak aa gayi, jabki crude oil ne 48% gain kiya.
+- Ajay Kedia ke mutabiq Silver ka Gold-to-Silver ratio low hone ke chalte silver gold ko outperform kar sakti hai, aur 2027 me Silver ka target $80 hai.
+- Navneet Damani ke mutabiq Silver ki high volatility portfolio alpha chheen sakti hai, isliye low volatility risk profile walon ko 70% Gold aur 30% Silver allocate karna chahiye, jabki high risk profile walon ko 50:50 allocation rakhna chahiye.
+- Sunil Katke ke anusar precious metals ka portfolio allocation 15% se 20% hona chahiye. H1 2027 me US Fed rate hikes ke chalte gold/silver par dabav rahega, par H2 2027 me dollar kamzor hone par bottoming aur recovery aayegi.
+- Crude Oil me US production ~14.2 million barrels hone aur alternative energy/stockpiling se supply badhne ke aasaar hain; Kedia ke mutabiq Brent aur WTI $72-$75 ki range me rahenge, aur agar spread narrow hua toh $70 ke neeche ja sakte hain.
+- Copper me Treatment and Refining Charges (TCRCs) lagbhag 1 saal se zero ya negative hain, jisse smelters par operational dabav hai; smelter output girne se supply squeeze aayega jisse Damani aur Singh copper me 15-20% upside expect kar rahe hain.
+- Sunil Katke ke anusar copper 2027 me domestic level par ₹1,150 ke aas-paas sideways rahega kyunki tariff premium khatam ho raha hai aur tight monetary policy industrial demand dabayegi.
+- Natural Gas me winter demand kamzor hone aur curve ke backwardation me hone par price spikes ko buying ke bajaye shorting/selling opportunity maana chahiye.
+- Agricultural commodities me El Niño weather conditions 2027 me trading/investing ka bada driver ban sakti hain.
+
+## Niyam
+- [new/partly] Copper TCRC Supply-Squeeze Rule: Jab copper smelters ke Treatment and Refining Charges (TCRCs) zero ya negative ho jayein aur 1 saal tak bane rahein, to smelting supply ghatne ki wajah se copper me aane wali badi giravat par 15% se 20% upside target ke liye positional long accumulate karein. | entry: Copper me significant correction aane par aur TCRC negative/zero hone par accumulation | exit: 15% se 20% upside gain par | stop: number nahi diya
+- [new/yes] Natural Gas Backwardation Spike Fade Setup: Agar natural gas futures contract backwardation me ho aur seasonal winter demand kamzor ho, toh aane wale temporary price spikes par buying na karein balki unhe selling/shorting opportunity ke roop me trade karein. | entry: Contract backwardation me hone par sharp upward price spike aane par short entry | exit: Spike subside hone aur range low retest par | stop: Spike high ke upar (number nahi diya)
+- [new/yes] Crude Oil Benchmark Narrowing Breakdown Trade: US production 14.2 mbpd hone aur supply surplus aane par crude oil ko $72-$75 range me bechein, aur agar Brent-WTI spread narrow ho toh $70 ke neeche target ke liye short position banayein. | entry: Brent/WTI $72-$75 resistance zone ke paas short ya Brent-WTI spread narrow hone par short | exit: $70 ke neeche | stop: $75 ke upar sustained close (number nahi diya)
+- [new/yes] Silver $80 Outperformance Target Setup: 60%+ correction (₹4.2 lakh se ₹1.5 lakh drop) ke baad aur Gold-Silver ratio low hone par Silver me long position hold karein, target $80 per ounce. | entry: Post 60% correction accumulation zone near $25-$30 / ₹1.5 lakh | exit: Target $80 per ounce | stop: number nahi diya
+- [new/yes] Precious Metals Risk-Adjusted Allocation Rule: Commodity basket me low-volatility profile ke liye 70% Gold aur 30% Silver rakhein; aggressive/young investors 50% Gold aur 50% Silver allocate karein, jisme overall portfolio me total precious metals weight 15% se 20% ho. | entry: Precious metals allocation ke dauran rebalancing | exit: Periodic annual rebalance | stop: None
