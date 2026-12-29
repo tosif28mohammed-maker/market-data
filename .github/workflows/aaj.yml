@@ -1,0 +1,26 @@
+name: aaj
+# 29 Dec 2026 (Tosif): roz ka ek-page saar data/AAJ.md — subah bazaar se pehle (khabar chhantne ke baad) taaza.
+# Shaam ko daily.yml bhi yahi page banata hai. Sirf Python, koi AI quota nahi.
+on:
+  schedule:
+    - cron: '11 2 * * 1-5'    # 7:41 AM India
+  workflow_dispatch: {}
+permissions:
+  contents: write
+  actions: read
+concurrency: { group: aaj, cancel-in-progress: false }
+jobs:
+  page:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: python scripts/aaj_report.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: |
+          git config user.name "market-data-bot"; git config user.email "actions@users.noreply.github.com"
+          git add data/AAJ.md; git commit -m "aaj page $(date -u +%Y-%m-%d_%H%M)" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs && git push && break; sleep $((RANDOM % 20 + 5)); done

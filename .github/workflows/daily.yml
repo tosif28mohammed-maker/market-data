@@ -9,6 +9,7 @@ on:
   workflow_dispatch: {}        # also a "Run workflow" button for manual runs
 permissions:
   contents: write
+  actions: read
 concurrency: { group: daily, cancel-in-progress: false }
 jobs:
   guard:
@@ -33,31 +34,35 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: '3.11' }
       - run: pip install yfinance pandas
+      - run: ': > data/DAILY_FAILS.txt'   # 29 Dec: andar ke fail hisse yahan likhe jaate hain (AAJ.md me dikhte)
       - run: PYTHONPATH=scripts python scripts/fetch.py
       # 29 Dec: sab A/B share ki taaza table (pehle alag scan.yml karta tha, uske late/adhoore chalne se decision khaali bana)
       - run: python scripts/fetch_daily_all.py || echo 'daily_all failed (purani table se chalega)'
-      - run: python scripts/gapday.py || echo 'gapday failed'
-      - run: pip install requests && python scripts/fii_dii.py || echo 'fii failed'
-      - run: python scripts/corp_actions.py || echo 'corp failed'
+      - run: python scripts/gapday.py || { echo 'gapday failed'; echo 'gapday' >> data/DAILY_FAILS.txt; }
+      - run: pip install requests && python scripts/fii_dii.py || { echo 'fii failed'; echo 'fii' >> data/DAILY_FAILS.txt; }
+      - run: python scripts/corp_actions.py || { echo 'corp failed'; echo 'corp' >> data/DAILY_FAILS.txt; }
       - run: python paper/engine.py
-      - run: python scripts/mom_paper.py || echo 'mom failed'
-      - run: python scripts/breadth_paper.py || echo 'breadth failed'
-      - run: python scripts/tips_tracker.py || echo 'tips failed'
-      - run: python scripts/div_paper.py || echo 'div paper failed'
-      - run: python scripts/tf_scan.py || echo 'tf scan failed'
-      - run: python scripts/daily_checklist.py || echo 'checklist failed'
-      - run: pip install requests && python scripts/deliv_daily.py || echo 'delivery failed'
-      - run: pip install requests && python scripts/movers_review.py || echo 'movers failed'
-      - run: pip install requests && python scripts/decision.py || echo 'decision failed'
-      - run: python scripts/value_list.py || echo 'value failed'
-      - run: pip install requests && python scripts/rare_setup.py || echo 'rare setup failed'
-      - run: python scripts/shock_watch.py || echo 'shock watch failed'
-      - run: pip install scikit-learn==1.9.1 joblib && python scripts/andaza.py || echo 'andaza failed'
-      - run: python scripts/penny_watch.py || echo 'penny failed'
-      - run: python scripts/why_card.py || echo 'why failed'
+      - run: python scripts/mom_paper.py || { echo 'mom failed'; echo 'mom' >> data/DAILY_FAILS.txt; }
+      - run: python scripts/breadth_paper.py || { echo 'breadth failed'; echo 'breadth' >> data/DAILY_FAILS.txt; }
+      - run: python scripts/tips_tracker.py || { echo 'tips failed'; echo 'tips' >> data/DAILY_FAILS.txt; }
+      - run: python scripts/div_paper.py || { echo 'div paper failed'; echo 'div paper' >> data/DAILY_FAILS.txt; }
+      - run: python scripts/tf_scan.py || { echo 'tf scan failed'; echo 'tf scan' >> data/DAILY_FAILS.txt; }
+      - run: python scripts/daily_checklist.py || { echo 'checklist failed'; echo 'checklist' >> data/DAILY_FAILS.txt; }
+      - run: pip install requests && python scripts/deliv_daily.py || { echo 'delivery failed'; echo 'delivery' >> data/DAILY_FAILS.txt; }
+      - run: pip install requests && python scripts/movers_review.py || { echo 'movers failed'; echo 'movers' >> data/DAILY_FAILS.txt; }
+      - run: pip install requests && python scripts/decision.py || { echo 'decision failed'; echo 'decision' >> data/DAILY_FAILS.txt; }
+      - run: python scripts/value_list.py || { echo 'value failed'; echo 'value' >> data/DAILY_FAILS.txt; }
+      - run: pip install requests && python scripts/rare_setup.py || { echo 'rare setup failed'; echo 'rare setup' >> data/DAILY_FAILS.txt; }
+      - run: python scripts/shock_watch.py || { echo 'shock watch failed'; echo 'shock watch' >> data/DAILY_FAILS.txt; }
+      - run: pip install scikit-learn==1.9.1 joblib && python scripts/andaza.py || { echo 'andaza failed'; echo 'andaza' >> data/DAILY_FAILS.txt; }
+      - run: python scripts/penny_watch.py || { echo 'penny failed'; echo 'penny' >> data/DAILY_FAILS.txt; }
+      - run: python scripts/why_card.py || { echo 'why failed'; echo 'why' >> data/DAILY_FAILS.txt; }
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT: ${{ secrets.TELEGRAM_CHAT }}
+      - run: python scripts/aaj_report.py || echo 'aaj report failed'   # 29 Dec: data/AAJ.md ek-page saar
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
       - run: |
           git config user.name "market-data-bot"
           git config user.email "actions@users.noreply.github.com"
