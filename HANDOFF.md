@@ -66,6 +66,7 @@ Sach: kachchi group_retest ke 351 'SUCCESS' me zyada tar tukka/survivor-bias; sa
 - Nateeja (115 niyam): ghatna me jeet ~5 point kam (placebo ghata kar), par edge (size-group se farq) sirf 11 niyam ka kharab, 35 ka behtar = haar zyada tar bazaar ka girna.
   Momentum/trend niyam (ATH momentum, stage-2, 50>150>200) hi ghatna me sach me tootte. FII futures long kam / Nifty 5d -4% par niyam BEHTAR (dip kharid).
   Tike filter (DISC chuna, VAL+HOLD +, placebo p<0.05): skip top-20% volatility, top-20% 20din chaal, bada gap-down din, volume spike, mara volume din.
+  29 Dec raat: 5 filter paper kitaabon par d06 jaanch -> RSI2 dip me har filter OOS kharab (BASE HOLD 17.4%/yr, filter 10.5-15.8, paancho -0.4) -> KOI PAPER BADLAAV NAHI. study/fail_why/paper_filter_test.md
   SABAK: ghatna ko saude ki lambai (exit tak) se jodna = jhootha nateeja (lambe saude zyada haarte, har tareekh chhoote) — budget 'pakki chetavni' placebo me utni hi nikli. Fixed 10 din khidki + placebo calendar.
 
 # >>> 29 Dec 2026 — QURAN NUMBER LAB (hypothetical stream, Tosif ka idea)
