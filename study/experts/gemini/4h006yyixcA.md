@@ -1,0 +1,19 @@
+# Can Budget Unlock India's Electronics Boom Amid China's Machinery Curbs?
+स्रोत: NDTV Profit (YouTube) · https://www.youtube.com/watch?v=4h006yyixcA · Gemini ने पढ़ा 2026-12-29 20:55 UTC
+
+## Point-by-point
+- LEKHAK ASAL ME KYA KEH RAHA: China ki machinery aur component restrictions ke baawajood India ko apni electronic manufacturing aur domestic capital goods ecosystem ko mazboot karne ke liye upcoming Budget me duty rationalisation aur component/machinery incentives par zor dena hoga.
+- PAISA KAISE: Electronic component, capital goods, aur precision machinery manufacturing sector me invest karein; kab tak: 3-5 years (Budget 2027 tak); kya sach hona chahiye: Duty structures correct hon aur local machinery/component production ko incentives milen; kya galat kar dega: Imported finished machinery par 0% duty aur local raw material/components par high import duties (inverted duty structure) barkarar rehna.
+- India ke electronics exports me shandar tezi aayi hai aur exports lagbhag 47% badh kar $46.3 billion tak pahunch gaye hain (FY26 span me sirf 8 mahine ke andar), aur $60 billion mark ki taraf race chal rahi hai.
+- Paradox yeh hai ki India me smartphones aur electronics ki assembly badh rahi hai, par domestic value addition smartphones me abhi bhi sirf 18-23% ke beech simit hai, aur hum apne products aur unhe banane wali machines ke liye China par bhari roop se nirbhar hain (China ka share electronics imports me 44.2% se zyada hai).
+- Inverted Duty Structure Problem: Finished imported machinery par potential 0% import duty lagti hai, jabki ussi machinery ko India me banane ke liye use hone wale imported components par 20% tak import duty lag sakti hai, jo local manufacturing ko penalize karti hai.
+- Budget priorities to unlock electronic boom: (1) Duty Reset: Inverted duty structures ko correct karna, (2) Machinery Push: Domestic capital equipment aur machinery manufacturing ko incentivize karna, (3) Components: High-value component exports ko support karna, (4) Technology: R&D, JVs aur technology transfers ko badhava dena, (5) Industrial Scale: Manufacturing clusters, testing, aur tooling ki facilities create karna.
+- China ki restrictions (jaise surface-mount technology lines, camera-module assembly systems, aur precision tooling par export licensing aur restrictions) India ke factory expansions aur advanced robotics/automation ko khatre me daal rahi hain.
+- Alternative equipment non-China sources se lene par cost 3 se 4 guna zyada pad sakti hai, jisse export-oriented businesses par cost ka dabav padega.
+- Capital goods aur machinery sector ke liye land cost bahut zyada hai; isliye government ko manufacturing sites ke paas workers' hostels aur plug-and-play facilities (power availability ke sath) provide karke structural changes lane chahiye.
+- R&D spending comparison: Germany ki machinery industry apni turnover ka 6.5% se 7% R&D par spend karti hai, jabki Indian companies sirf 0.3% se 0.5% spend karti hain, isliye government ko R&D ke liye zyada incentives dene honge.
+- India ko electronic components (jaise printed circuit boards, capacitors, inductors, transformers, display panels, aur semiconductor components) ke liye domestic ecosystem aur component manufacturing ko localise karna hoga, sirf final assembly par nirbhar nahi rehna chahiye.
+
+## Niyam
+- [new/no] Invest in domestic electronic component and precision machinery manufacturing companies benefiting from duty rationalisation and local capital goods incentives in Budget policies. | entry: Accumulate during policy announcements or budget corrections addressing inverted duty structures | exit: Exit if import duty differentials remain unfavorable or local value addition stalls | stop: NA
+- [new/no] Avoid heavy reliance on pure final-assembly electronics players unless they demonstrate clear roadmaps for local component sourcing and indigenous machinery adoption. | entry: Avoid or underweight | exit: NA | stop: NA

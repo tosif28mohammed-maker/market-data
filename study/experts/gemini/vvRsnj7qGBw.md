@@ -1,0 +1,17 @@
+# NIFTY & BANK NIFTY Analysis for Tomorrow | Stock Market Outlook | 30 December 2026, Wednesday
+स्रोत: transcript: Be Sensibull · https://www.youtube.com/watch?v=vvRsnj7qGBw · Gemini ने पढ़ा 2026-12-29 20:55 UTC
+
+## Point-by-point
+- LEKHAK ASAL ME KYA KEH RAHA: Nifty aur Bank Nifty me saal ke aakhri dino me daily chart par bearish engulfing candle bani hai aur index long-term uptrend trendline ko tod chuka hai, jisse yeh market 'sell on upticks' yaani uchhal par bechne ka banta hai.
+- PAISA KAISE: Nifty me short positions banakar ya gap fill aur channels ke adhaar par (target 24,300 aur 22,000) niche ki taraf lamba downside capture karein, jab tak index tuti hui trendline ke niche sustain kar raha hai.
+- Daily timeframe par bearish engulfing pattern banta hai, lekin agar usme volume nahi hai toh usko akela major reversal signal na maanein jab tak trendline breakdown confirm na ho.
+- Nifty aur Bank Nifty me yearly charts par bearish candles (jaise hanging man ya small red body) ka aana, pichle kayi saalo me pehli baar lagataar kamzor saal darshata hai, jisse bada structural downtrend shuru ho sakta hai.
+- Gold me downward trending channel ke tahat short trade tabhi achhi chalti hai jab tak price channel ke andar lower highs aur lower lows bana raha ho, lekin isme USD/INR (rupee) ki movement ko net return calculate karne ke liye dhyan me rakhein.
+- Gold prices me agar bhari giravat aati hai, toh sarkar import duty kam kar sakti hai, jisse gold price me aur tezi se giravat aa sakti hai (duty reduction catalyst).
+- Jay Mohite ke RSI divergence setup ke anusar, daily aur weekly charts par RSI divergence dekhkar index me swing short trade li ja sakti hai, jisme stop-loss recent higher high ke upar aur targets gap fill ya primary support zones par rakhe jate hain.
+
+## Niyam
+- [new/yes] Nifty me jab tak price tuti hui upward trendline ke niche aur 25,800 ke aas-paas ya usse niche trade kare, tab tak long position na banayein aur ise 'sell on upticks' (uchhal par bechne) market maanein. | entry: Uptick ya bounces par jab price trendline ke niche resistance face kare | exit: Gap fill target (24,300) ya lower channel boundary (22,000) | stop: Tuti hui trendline ke upar ya recent swing high
+- [new/yes] Gold me downward trending channel ke dauran short position banayein jab tak price channel ke upper boundary ya resistance line ko respect karte hue niche gir raha ho. | entry: Channel ke upper trendline/resistance ke paas short karein | exit: Channel ki lower boundary ya support levels | stop: Channel ke upper resistance line ke thoda upar
+- [new/yes] Jay Mohite RSI Divergence Setup: Daily aur weekly timeframes par index me RSI divergence (higher high in price with lower high in RSI) dikhne par short position lein. | entry: Resistance zone ya divergence confirm hone par short karein (jaise ~25,550) | exit: Gap fill target ya primary support (jaise 24,900 - 23,200) | stop: Recent swing high ke upar (jaise 26,150)
+- [new/no] Gold import duty reduction impact rule: Agar gold prices me bhari giravat aaye aur import duty kam hone ke policy changes ki khabar/sanket mile, toh gold me short positions ko aur aggressive karein kyunki duty cut se domestic prices me aur tezi se giravat aati hai. | entry: Gold price correction aur duty reduction announcement ke baad short continuation | exit: Downside price targets | stop: Recent swing high ya duty structure reversal par

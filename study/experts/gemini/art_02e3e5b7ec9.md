@@ -1,0 +1,13 @@
+# All that glitter is still gold: Gold lost lustre in 2026, but China’s betting big on its enduring value to challenge the dollar
+स्रोत: transcript: ET Opinion (columns) (article) · https://economictimes.indiatimes.com/opinion/et-commentary/all-that-glitter-is-still-gold-gold-lost-lustre-in-2026-but-chinas-betting-big-on-its-enduring-value-to-challenge-the-dollar/articleshow/137046216.cms · Gemini ने पढ़ा 2026-12-29 20:55 UTC
+
+## Point-by-point
+- LEKHAK ASAL ME KYA KEH RAHA: China apna naya Hong Kong gold trading platform aur Shanghai Gold Exchange ka istemal karke dollar ka vikalp khada kar raha hai aur physical gold demand ke adhar par global gold prices ko control karne ki taiyari me hai.
+- PAISA KAISE: Physical Gold, Gold ETFs, aur Hong Kong gold platform se jude assets, Q1 2027 ke dauran jab Hong Kong platform foreign institutions ke liye khulega tab gold prices $7,000/toz tak pahunch sakte hain, basharte China ka parallel gold system global financial institutions dwara sweekar kar liya jaye aur US dollar ki sthiti kamzor ho.
+- Gold prices 2026 ke dauran January ke high $5,600/toz se girkar December me $3,710/toz par aa gaye, jiska mukhya karan central banks ki bikri, stock market margin calls, aur US Fed dwara interest rate hikes the.
+- China me deflation aur debt-deflation trap se bachne ke liye consumers ne gold ko safe-haven investment ke roop me apnaya hai, jiske chalte 2026 me 1,560 tonnes gold import kiya gaya.
+- China ne Western market volatility se bachne ke liye gold ETF trading ko ban kar diya hai aur ek parallel physical-backed gold system banaya hai jisme Hong Kong clearing platform Q1 2027 me foreign investors ke liye shuru hoga.
+
+## Niyam
+- [new/no] LEKHAK ASAL ME KYA KEH RAHA: China apna naya Hong Kong gold trading platform aur Shanghai Gold Exchange ke istemal karke dollar ka vikalp khada kar raha hai aur physical gold demand ke adhar par global gold prices ko control karne ki taiyari me hai. | entry: Q1 2027 me Hong Kong gold trading platform khulne par physical gold ya gold assets me long position banayein. | exit: Target price $7,000/toz par ya jab system ki acceptance fail ho jaye. | stop: number nahi diya
+- [new/no] PAISA KAISE: Physical Gold, Gold ETFs, aur Hong Kong gold platform se jude assets, Q1 2027 ke dauran jab Hong Kong platform foreign institutions ke liye khulega tab gold prices $7,000/toz tak pahunch sakte hain, basharte China ka parallel gold system global financial institutions dwara sweekar kar liya jaye aur US dollar ki sthiti kamzor ho. | entry: Gold prices me accumulation karein jab Q1 2027 me Hong Kong gold platform operational ho. | exit: $7,000/toz target price. | stop: number nahi diya
