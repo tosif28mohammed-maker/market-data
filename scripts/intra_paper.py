@@ -132,8 +132,9 @@ def run_day(day, S, prev, N, Nprev, V, spx, n20, final):
             add(strat=strat, sym=f'NIFTY {K}{"CE" if call else "PE"} {exp:%d%b}', side=side, instr='OPT', i0=i0, bars=N, ref=sp, entry=sp,
                 stop=sp * (1 - 0.006 * side), target=None, qty=LOT, exitT=exitT, K=K, call=call, exp=exp, vix=vix,
                 t_sig=N.time.iloc[k[0]], why=why)
-        if spx is not None and spx >= 1.0: opt_trade('USNIGHT', False, '09:15', '12:15', f'S&P raat {spx:+.1f}% -> India subah kamzor (f54)')
-        if spx is not None and spx <= -1.0: opt_trade('USNIGHT', True, '10:15', '15:10', f'S&P raat {spx:+.1f}% -> 10:15 ke baad Nifty sambhalta (f54)')
+        USN_ON = str(pd.Timestamp(day).date()) <= '2026-12-29'   # 29 Dec 2026: USNIGHT nayi entry BAND (live 11 saude -Rs332, 36% jeet; r212 bhi fail). Purana journal waisa hi.
+        if USN_ON and spx is not None and spx >= 1.0: opt_trade('USNIGHT', False, '09:15', '12:15', f'S&P raat {spx:+.1f}% -> India subah kamzor (f54)')
+        if USN_ON and spx is not None and spx <= -1.0: opt_trade('USNIGHT', True, '10:15', '15:10', f'S&P raat {spx:+.1f}% -> 10:15 ke baad Nifty sambhalta (f54)')
         # TRENDDAY at 10:15 close
         k = np.where(hm.values == '10:15')[0]
         if len(k) and k[0] + 1 < len(N):
