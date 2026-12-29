@@ -1,0 +1,38 @@
+name: quran_numbers
+# Quran Number Lab (Tosif 29 Dec 2026, hypothetical study): Quran ke numbers + 'numerical miracle' kitabon ke tareeke
+# -> har NSE share (survfree, delisted sahit), size group, sector, Nifty/Sensex/BankNifty, US/Japan/Korea/duniya index, gold/silver.
+# Luck control: placebo number + RAND/RANDX set. Code: study/quran_numbers/qn_lab.py, NUMBERS.md. Out: study/quran_numbers/results/
+on:
+  workflow_dispatch:
+  push:
+    paths: ['study/quran_numbers/qn_lab.py', '.github/workflows/quran_numbers.yml']
+  schedule:
+    - cron: '41 21 * * 6'   # har Shanivaar raat 12:41 AM Kuwait (naya data aane par dobara)
+permissions:
+  contents: write
+concurrency: { group: quran_numbers, cancel-in-progress: false }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: pip install -q pandas numpy pyarrow
+      - name: data branches
+        run: |
+          R="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
+          git clone -q --depth 1 --single-branch --branch survfree "$R" /home/runner/survfree
+          git clone -q --depth 1 --single-branch --branch nse_hist "$R" /home/runner/nse_hist
+          git clone -q --depth 1 --filter=blob:none --sparse --branch universe500 "$R" /home/runner/u500 && (cd /home/runner/u500 && git sparse-checkout set u1000 u2000/daily)
+      - env: { PANEL: survfree, SURV: '/home/runner/survfree', NSEH: '/home/runner/nse_hist', U500: '/home/runner/u500', NPL_GROUP: '1000', NPL_SHARE: '200' }
+        timeout-minutes: 320
+        run: python study/quran_numbers/qn_lab.py
+      - if: always()
+        run: |
+          git config user.name "market-data-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add study/quran_numbers/results
+          git commit -m "quran number lab $(date -u +%Y-%m-%d_%H%M)" || echo "no change"
+          for i in 1 2 3 4 5; do git pull --rebase --autostash && git push && break; sleep 7; done

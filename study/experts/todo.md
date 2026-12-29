@@ -832,3 +832,4 @@ Updated: 2026-12-29 raat (r518)
 - [ ] r518 v2: aakhri din 2:30 PM QIB (robot log se) vs final ka farq naapna jab 20+ IPO jama hon; 50x line theek karo.
 - [ ] Small savings Jan-Mar 2027 dar (31 Dec ghoshna) + FRSB Jan-Jun 2027 dar checklist me bharo.
 - [ ] PSU IPO (SECL, NLC India Renewables) khulne par A-checklist.
+- [29 Dec] Quran Number Lab (study/quran_numbers): full survfree run ka nateeja padhna -> agar koi Quran set RAND/RANDX se saaf upar ho to us share/group par sandeh-jaanch (padosi number, timeframe, HOLD). Pending: intraday fasla, surah:aayat->tareekh duniya index par, 19-saal Metonic chakra.

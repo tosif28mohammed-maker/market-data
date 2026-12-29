@@ -1,3 +1,10 @@
+# >>> 29 Dec 2026 — QURAN NUMBER LAB (hypothetical stream, Tosif ka idea)
+- Kya: Quran ke numbers (seedhe aaye 1-12,19,40,309,1000.. ; kitabon ke shabd-ginti daave 365,115,88..; dhancha 114,286,29..; gune 7xN,19xN,40xN; lunar 354/309/235)
+  ko har NSE share, size group, sector, Nifty/Sensex/BankNifty, US/Japan/Korea/duniya index + gold/silver par jaancha: mod ke beech fasla (din/hafte), chaal ka %, retracement, streak, MA lambai, tareekh/Hijri tareekh.
+- Luck control: har number ki jagah usi size ka placebo number (1000x) + RAND1-6 / RANDX11-37 (random aur random-gune set) = tukka-dar. Daur DISC/VAL/HOLD.
+- Code study/quran_numbers/qn_lab.py, sources + tareeke study/quran_numbers/NUMBERS.md, robot .github/workflows/quran_numbers.yml, nateeja study/quran_numbers/results/summary.md.
+- Purani jaanch (f13 7/19/40 chakra, f14 abjad, f18 Quran shabd->tareekh, f19 lags, f78 number lab) sab FAIL thi.
+
 # >>> 29 Dec 2026 — IPO + chhote nivesh ke mauke (share-market channel thread)
 - Tosif: roz "aaj kya hai" me khule IPO ka apply/skip (kyon) + SGB jaise sarkari/khaas mauke bhi.
 - NAYA robot: scripts/ipo_verdict.py (ipo.yml me; nayi run 2:30 PM IST) -> data/ipo/today.md: har khule IPO ki taaza NSE boli + r518 ishara, aane wale buyback.
