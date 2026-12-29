@@ -1,0 +1,93 @@
+{
+ "video_id": "mX9vpbn9nmk",
+ "url": "https://www.youtube.com/watch?v=mX9vpbn9nmk",
+ "title": "I Backtested 100 Nasdaq Stocks to Find the Best Day Trading Stock",
+ "channel": "Quantified Strategies",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-29 11:51",
+ "result": {
+  "title": "I Backtested 100 Nasdaq Stocks to Find the Best Day Trading Stock",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Backtested 100 Nasdaq stocks using 4 trading strategies.",
+   "QQQ benchmark had a combined profit factor of 2.41 and average trade of 0.139%.",
+   "Top 10 stocks by overall strength: KLAC, NVDA, TSLA, SNPS, PDD, BIDU, IQ, CERN, CBOE, BABA."
+  ],
+  "rules": [
+   {
+    "rule": "Morning Gap Fail Short: Look for a failed morning gap and short it.",
+    "type": "positional",
+    "market": "NASDAQ",
+    "timeframe": "daily",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "Morning gap fail",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "trading_strategy",
+    "verified": "yes"
+   },
+   {
+    "rule": "Morning Momentum Long: Look for continuation momentum in the initial session.",
+    "type": "positional",
+    "market": "NASDAQ",
+    "timeframe": "daily",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "Morning momentum",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "trading_strategy",
+    "verified": "yes"
+   },
+   {
+    "rule": "Strong Trend Day Long: Look for continuation trend in the later sessions when strength is already established.",
+    "type": "positional",
+    "market": "NASDAQ",
+    "timeframe": "daily",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "Strong trend day",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "trading_strategy",
+    "verified": "yes"
+   },
+   {
+    "rule": "Late Reversal Short: Look for a setup in the late session for a short trade.",
+    "type": "positional",
+    "market": "NASDAQ",
+    "timeframe": "daily",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "Late reversal",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "trading_strategy",
+    "verified": "yes"
+   }
+  ]
+ }
+}
