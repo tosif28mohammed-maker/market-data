@@ -1,0 +1,40 @@
+name: fail_why
+# 29 Dec 2026 (Tosif): har pass niyam ke HAAR wale saude — kis ghatna/mahaul me haare, chetavni filter (DISC chuna, VAL pakka, HOLD + placebo).
+# group_retest_clean ke baad apne aap + har Ravivaar. Out: study/fail_why/
+on:
+  workflow_run:
+    workflows: [group_retest_clean]
+    types: [completed]
+  schedule:
+    - cron: '41 21 * * 6'   # Ravivaar 12:41 AM Kuwait
+  workflow_dispatch:
+    inputs:
+      only: { description: 'rule ids (comma)', required: false, default: '' }
+permissions:
+  contents: write
+concurrency: { group: fail_why, cancel-in-progress: false }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: pip install -q pandas numpy pyarrow
+      - name: data branches
+        run: |
+          R="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
+          git clone -q --depth 1 --single-branch --branch survfree "$R" /home/runner/survfree
+          git clone -q --depth 1 --single-branch --branch nse_hist "$R" /home/runner/nse_hist
+          git clone -q --depth 1 --filter=blob:none --sparse --branch universe500 "$R" /home/runner/u500 && (cd /home/runner/u500 && git sparse-checkout set u1000 u2000/daily)
+      - env: { PANEL: survfree, SURV: '/home/runner/survfree', NSEH: '/home/runner/nse_hist', U500: '/home/runner/u500', ONLY: '${{ github.event.inputs.only }}' }
+        timeout-minutes: 280
+        run: python scripts/fail_why.py
+      - if: always()
+        run: |
+          git config user.name "market-data-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add study/fail_why
+          git commit -m "fail_why $(date -u +%Y-%m-%d_%H%M)" || echo "no change"
+          for i in 1 2 3 4 5; do git pull --rebase --autostash && git push && break; sleep 7; done
