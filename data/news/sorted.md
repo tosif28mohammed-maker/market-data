@@ -1,44 +1,44 @@
-# छँटी हुई खबरें — 2026-12-28 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
+# छँटी हुई खबरें — 2026-12-29 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
 
-कुल headlines 997, छँटी 270, काम की (ताकत ≥3, fact, एक कहानी एक बार) 98, अफ़वाह/राय/clickbait 72
+कुल headlines 1111, छँटी 303, काम की (ताकत ≥3, fact, एक कहानी एक बार) 111, अफ़वाह/राय/clickbait 70
 
-- [5/negative] Indices: Markets snap 3-day rally; Sensex drops 318 points, Nifty slips below 25,150 - DD News
-- [5/negative] Indices: Sensex falls over 250 points in early trade, Nifty slips below 25,200 - Telangana Today
-- [4/positive] Indices,Commodity: GIFT Nifty up over 100 pts, signals positive start for Sensex, Nifty; crude oil eases, Asian markets slip - Moneycontrol.com
-- [4/negative] SHRIRAMFIN,POWERGRID,TITAN: BT Opening Bell: Sensex falls 200 pts, Nifty below 25,250; Shriram Finance, PowerGrid, Titan top losers - Business Today
-- [4/negative] Indices: Indian Equity Markets Fall 1.74% as FIIs Sell ₹13,805 Crore - Multibagg AI
-- [4/positive] Indices: Foreign investors pump Rs 45,960 crore this week in Indian stock market - DD News
-- [4/negative] Index: Rs 13,805 Crore FII Selling Drags Sensex, Nifty Down 1.7% - informeia.com
-- [4/negative] Rates: RBI raises repo rate by 50 basis points to 6% amid rising inflation - DD News
-- [4/positive] YESBANK: Japan's SMFG set to acquire India's Yes Bank - Nikkei Asia
-- [4/negative] FX: India rupee hits lifetime low, bond yields spike tracking oil - cfo.economictimes.indiatimes.com
-- [4/positive] Policy: GST Council removes arrest powers of tax officers, eases compliance rules for businesses - DD News
-- [4/positive] Policy: Govt eases business compliance in 2026, decriminalises offences under Legal Metrology Act - The Economic Times
-- [4/positive] SBI,BOB,PNB: SBI, Bank Of Baroda, PNB: Jefferies Sees FPI Inflow Potential As Govt Plans 49% Foreign Ownership Cap - NDTV Profit
-- [4/positive] trade: India’s US export tariff burden may fall to 11.5% under trade deal: RBI - The Statesman
-- [4/positive] trade: India-US trade deal targets $500 bn by 2030, cuts tariffs to 17% - Mathrubhumi English
-- [4/negative] Market: शेयर बाजार की शुरुआत गिरावट से; सेंसेक्स 200 अंक से ज्यादा टूटा, निफ्टी 25,250 के नीचे - ETV Bharat
-- [4/negative] Market: Business News:शेयर बाजार में फिर बिकवाली! सेंसेक्स 82 हजार के नीचे, निफ्टी भी फिसला - swadesh news
-- [4/negative] Banking,IT: शेयर बाजार में चौतरफा बिकवाली, सेंसेक्स-निफ्टी हुए धड़ाम; बैंकिंग से लेकर IT तक सभी सेक्टर लाल निशान में - India TV Hindi
-- [4/mixed] ANJALILAB: सेंसेक्स 300 अंक गिरने के बाद अब 250 अंक ऊपर: निफ्टी में भी 50 अंकों की तेजी; अंजलि लैबटेक के शेयर करीब 50%... - Dainik Bhaskar
-- [4/mixed] Market: करीब 500 अंक गिरने के बाद संभला बाजार: सेंसेक्स 134 अंक ऊपर 82965 पर बंद, निफ्टी में 61 अंकों की तेजी; रियल... - Dainik Bhaskar
-- [4/negative] Market: कमजोर वैश्विक संकेतों से घरेलू बाजार दबाव में, सेंसेक्स-निफ्टी 0.56% तक लुढ़के - DD News
-- [4/positive] Oil: कच्चे तेल में गिरावट से भारतीय शेयर बाजार में जोरदार तेजी, सेंसेक्स 906 अंक उछला - DD News
-- [4/positive] Real Estate: बाजार में मुनाफावसूली के बीच रियल्टी शेयर चमके, सेंसेक्स-निफ्टी हरे निशान में बंद - DD News
-- [4/negative] Commodities: Gold falls 16%, silver drops 41% in 2026: What drove the sharp correction in metal prices and what investors should know - Livemint
-- [4/negative] Commodities: Gold slips as Fed rate-hike bets dampen appeal - The Economic Times
-- [4/positive] Commodities: Gold ETFs Attract Record ₹58,476 Crore in 2026 Despite Sharp Price Correction - https://ascendants.in/
-- [4/negative] Commodities: Forecast 2027: MCX Gold rates on losing streak for 3rd week; down 31% from 2026 peak - What do technical indicators say? - Livemint
-- [4/negative] YESBANK: Japan's SMFG eyes 51% stake in Yes Bank in a deal worth over $8 billion - The Times of India
-- [4/positive] BRITFORGE,BEML: Data Patterns, Bharat Forge, BEML: Defence stocks in focus after securing lowest bid for AMCA stealth fighter jet - Upstox
-- [4/positive] BRITFORGE: Bharat Forge AMCA Consortium Wins L1 Bid for India's Fifth-Generation Fighter Aircraft Development Programme - Kotak Neo
-- [4/positive] BEL: Weekly Recap: BEL secures ₹1,035 crore in orders and wins ₹440 crore Navy contract - TradingView
-- [4/positive] STELITE: Sterlite Technologies shares jump 5% on securing multiple orders worth $108 million; stock up 468% YTD - Upstox
-- [4/positive] YESBANK: YES Bank shares advance 7.5%: Board to meet on Dec 30; is a change in ownership on the cards? - Upstox
-- [4/negative] BHDY: Bharat Dynamics FY26 Revenue Falls 27%; Order Book Stands at ₹26,176 Crore - scanx.trade
-- [4/positive] OLECTRA: Olectra Greentech shares rally 8% on bagging order worth ₹800 crore from BMTC; check details - Upstox
-- [4/positive] General: Sensex surges over 1,100 points, Nifty crosses 25,350 as oil prices decline - DD News
-- [3/negative] AXISBANK,POWERGRID: Stock Market Today: Sensex Falls, Nifty Around 25,200 As Metals, Banks Drag; BSE, Axis Bank, PowerGrid Top Losers - NDTV Profit
-- [3/negative] HDFCBANK,TCS: Sensex Today Trades Lower | Nifty Below 25,200 | HDFC Bank & TCS Top Losers - Equitymaster
-- [3/positive] Indices: Sensex, Nifty end higher ahead of Fed decision - DD News
-- [3/positive] Real Estate: WeWork India signs ₹464 crore workspace deal with Amgen Tech to set up Hyderabad office; stock in focus - Upstox
+- [5/positive] : Sensex rebounds 430 points, Nifty tops 25,650 as RBI’s rate hike boosts sentiment - DD News
+- [4/negative] TATACONSUM,BEL,SBIN: Stock Market Today: Sensex Tanks 500 Points, Nifty 50 Near 25,200; Tata Consumer, BEL, SBI Top Losers - NDTV Profit
+- [4/negative] : Sensex falls 350 pts from day's high, Nifty near 25,300: 3 key reasons behind market decline - Moneycontrol.com
+- [4/positive] : Sensex rises 400 pts from day’s low, Nifty reclaims 25,400: Positive global cues among key factors... - Moneycontrol.com
+- [4/negative] Monetary Policy: RBI raises repo rate by 50 basis points to 6% amid rising inflation - DD News
+- [4/negative] Index: Sensex falls, snaps 2-day rally as RBI policy stance, high crude prices dent sentiment - DD News
+- [4/negative] Index: Markets snap 3-day rally; Sensex drops 318 points, Nifty slips below 25,150 - DD News
+- [4/mixed] SUZLON: Suzlon Energy Shares Jump 7% In Trade Today, But Remain 39% Down In 2026.; Here's What Investors Need To Know - NDTV Profit
+- [4/positive] MSME/consumer: Parliament passes three GST amendment Bills; MSMEs, consumers to benefit, says FM - Fortune India
+- [4/positive] exports: India Export Stocks Poised For A U.S. Tariff Reset - Yahoo Finance
+- [4/positive] exports: India’s US export tariff burden may fall to 11.5% under trade deal: RBI - The Statesman
+- [4/positive] trade: 18 Trade Deals, USD 862.8bn Exports: How India’s trade diplomacy is reshaping global manufacturing & supply chains - Organiser
+- [4/positive] trade: India-US trade pact would be concluded at earliest, in interest of global trade: FM Sitharaman - DD News
+- [4/positive] ADANIPORTS,BAJFINANCE,TECHM: भारी उतार-चढ़ाव के बाद हरे निशान में बंद हुए शेयर बाजार- अडाणी पोर्ट्स, बजाज फाइनेंस, टेक महिंद्रा के शेयरो - India TV Hindi
+- [4/mixed] precious metals: Gold could fall to $3,300 before rallying to $5,000 in 2027, silver could hit $80 – MKS PAMP - Kitco
+- [4/negative] precious metals: Gold falls 16%, silver drops 41% in 2026: What drove the sharp correction in metal prices and what investors should know - Livemint
+- [4/positive] Metals: Money will flow to metals as US economy and dollar weaken, with silver poised for biggest gains in 2027 – Barchart’s Newsom - Kitco
+- [4/positive] Technology: India's Biggest Startup Funding Deals of 2026: AI, Fintech and EVs Lead Investments - BW Disrupt
+- [4/positive] Technology: India's deeptech funding in 2026 hits $3.1 bn, physical AI to drive 2027 growth - ET CIO
+- [4/positive] Equities: Indian equities poised for stronger 2027 as earnings recovery, trade deals boost outlook: Motilal Oswal - Fortune India
+- [4/positive] Technology: Zaggle Prepaid shares jump 4% after deal with Dabur India for Zaggle Zoyer platform - The Economic Times
+- [4/negative] CYIENT: Cyient DLM continues to bleed; stock crashes 34% in two sessions after Q3 warning — what you need to know - Upstox
+- [4/negative] Banking: Loan-related frauds account for over 85% of bank fraud amount in FY26: RBI data - CNBC TV18
+- [4/negative] SZL: Suzlon shareholders face biggest loss in seven years, here's what brokerages say - Business Today
+- [4/positive] MANAKCOAT: Manaksia Coated Metals & Industries Limited raises capacity 174% - Multibagg AI
+- [4/positive] Pharma: Pharma Stocks Rally Over 35% in 2026; Outperform Nifty as Divi's Labs, Laurus Labs and Gland Pharma Lead Gains - Kotak Neo
+- [4/positive] EVR: Everest Medicines secures China rights to experimental antibody drug for inflammatory diseases - ETPharma
+- [4/positive] PHRM: PharmaTher (PHRM) Receives FDA Rare Pediatric Disease Designation for Creatine Monohydrate in GAMT Deficiency - kalkine.ca
+- [4/positive] IOLCP: IOL Chemicals shares jump 4% after this USFDA update; stock up 90% in one year - ET Now
+- [4/positive] TATAMOTORS: Tata Motors Car and SUV Sales Cross 700,000 for the First Time in CY2026, Sierra Grabs 11% Share - Autocar Professional
+- [4/positive] M&M: This Rs 21.40 lakh SUV accounts for 54% of Mahindra's electric car sales - India Today
+- [3/negative] : Market Midday, 29 December 2026: BSE Sensex and Nifty 50 Trade in the Red on Rising Geopolitical Worries - Kotak Neo
+- [3/positive] bank: Sensex Today | Stock Market Live: Sensex extends gains to over 300 pts, Nifty above 25,350; banks ga - IndiaIPO
+- [3/positive] BEL,INFY: Sensex Today Trades Higher | Nifty Above 25,400 | Bharat Elec & Infosys Top Gainer - Equitymaster
+- [3/positive] bank: Sensex, Nifty rebound after early losses on foreign fund inflows, bank stock buying - The Pioneer
+- [3/positive] Trade: US trade deal to cut effective tariff on Indian exports to 11.5%: RBI - Fibre2Fashion
+- [3/negative] GDP: FICCI survey sees GDP growth slowing to 7% in Q4, repo rate rising to 6.25% by March - Moneycontrol.com
+- [3/none] Monetary Policy: RBI MPC begins three-day review amid divided calls for 25-50 bps rate hike - DD News
+- [3/negative] Banking: Banks' profit growth slows to 7.8% in FY26, NIM falls to 2.9%: RBI - bfsi.economictimes.indiatimes.com
+- [3/positive] Banking: RBI's Unified Lending Interface brings 139 lenders on board; plans to add more products, data sources - bfsi.economictimes.indiatimes.com
