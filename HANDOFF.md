@@ -1,3 +1,11 @@
+# >>> 29 Dec 2026 raat — HYPO LAB (kabhi band nahi, Tosif) + Quran number v2
+- Tosif: hypothetical study kabhi band nahi; sainkdon miracle number + unke tareeke (+,-,x,/), pehle Reliance/top shares par khel ke, phir sab par; naam ka abjad (alif-be), Islami achhe matlab wale naam; duniya ke creative idea (cricket, accounting, 80/20) — jadugar/makkaar/kufr-shirk srot NAHI.
+- study/quran_numbers/number_bank.py -> number_bank.csv (4,406 srot-line, 728 number; badlaav ke baad 2-1000 ke 722 integer 'Quran-number' = isliye jaanch number-agnostic + srot tag).
+- study/quran_numbers/deep_shares.py: har N 2-400, 9 angle (bade up/down din ke N din baad, shaant din, 52w high/low ke baad, 60-din low se N%, mahine/saal ka N-va trading din, bade dino ke beech fasla), DISC chunav -> VAL -> HOLD, placebo circular shift. Pehla run 11 bade share: survivor 7 vs tukka 5.9 = FAIL.
+- study/quran_numbers/name_abjad.py: naam -> Arabi akshar -> abjad; %19, %7, %12, ank-jod, 786/313; achhe Arabi shabd (Amal, Amanta, Barak, Nureca, Shukra, Taj..). Placebo share-ulat-pulat.
+- study/hypo_lab/hypo_lab.py + ideas.csv (naya idea = ek line + function): prime tareekh, 13, Friday-13, 7/10/18 jersey, Nelson 111 (Nifty/Sensex), Pareto 80/20, Lindy, Benford turnover, bhaav ke aakhri ank 786/313/19. ledger.csv me har run.
+- Robot .github/workflows/hypo_lab.yml: Somvaar + Guruvaar raat 1:17 AM Kuwait (+ push par). Nateeja chup-chaap; sirf kuch bada mile to batana.
+
 # >>> SHURU YAHAN SE (29 Dec 2026 audit ke baad) — har nayi Claude chat pehle yeh padhe
 
 ## Roz ki jaankari: sirf EK page -> data/AAJ.md
