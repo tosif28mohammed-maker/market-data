@@ -59,6 +59,15 @@ Sach: kachchi group_retest ke 351 'SUCCESS' me zyada tar tukka/survivor-bias; sa
 
 ---
 
+# >>> 29 Dec 2026 — 'KYON FAIL HUA?' jaanch (Tosif: har study me haar wale saude bhi dekho) — study/fail_why/summary.md
+- Ab HAR study ka zaroori aakhri kadam (CLAUDE.md): scripts/fail_why_lib.py check(trades) — ghatna-daur me jeet% vs baaki, mahaul tag, 5 bade ghaate kis ghatna me, placebo farq.
+- Calendar study/fail_why/events_calendar.csv (49 daur 2008-2026, 2026 Bigdata.com se) + event_days.csv (budget/chunav). Nayi badi ghatna -> yahan jodo.
+- Robot scripts/fail_why.py + fail_why.yml (group_retest_clean ke baad + Ravivaar): 113 saaf SUCCESS + Playbook saral roop.
+- Nateeja (115 niyam): ghatna me jeet ~5 point kam (placebo ghata kar), par edge (size-group se farq) sirf 11 niyam ka kharab, 35 ka behtar = haar zyada tar bazaar ka girna.
+  Momentum/trend niyam (ATH momentum, stage-2, 50>150>200) hi ghatna me sach me tootte. FII futures long kam / Nifty 5d -4% par niyam BEHTAR (dip kharid).
+  Tike filter (DISC chuna, VAL+HOLD +, placebo p<0.05): skip top-20% volatility, top-20% 20din chaal, bada gap-down din, volume spike, mara volume din.
+  SABAK: ghatna ko saude ki lambai (exit tak) se jodna = jhootha nateeja (lambe saude zyada haarte, har tareekh chhoote) — budget 'pakki chetavni' placebo me utni hi nikli. Fixed 10 din khidki + placebo calendar.
+
 # >>> 29 Dec 2026 — QURAN NUMBER LAB (hypothetical stream, Tosif ka idea)
 - Kya: Quran ke numbers (seedhe aaye 1-12,19,40,309,1000.. ; kitabon ke shabd-ginti daave 365,115,88..; dhancha 114,286,29..; gune 7xN,19xN,40xN; lunar 354/309/235)
   ko har NSE share, size group, sector, Nifty/Sensex/BankNifty, US/Japan/Korea/duniya index + gold/silver par jaancha: mod ke beech fasla (din/hafte), chaal ka %, retracement, streak, MA lambai, tareekh/Hijri tareekh.

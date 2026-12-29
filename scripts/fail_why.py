@@ -79,6 +79,7 @@ for r in EVC.itertuples():
     if r.direction == 'neg':
         neg |= m; typ.setdefault(r.type, np.zeros(T, bool)); typ[r.type] |= m
         if r.severity >= 3: sev3 |= m
+WIN = 10; NEGP_CUM = [np.r_[0, np.cumsum(np.roll(neg, k))] for k in (375, -375, 750, -750)]; EVDP_CUM = np.r_[0, np.cumsum(np.roll(evd, 37))]
 NEG_CUM = np.r_[0, np.cumsum(neg)]; SEV3_CUM = np.r_[0, np.cumsum(sev3)]; TYP_CUM = {k: np.r_[0, np.cumsum(v)] for k, v in typ.items()}
 def ev_name(t):
     d = ix[t]; h = EVC[(EVC.start <= d) & (EVC.end >= d) & (EVC.direction == 'neg')]
@@ -99,10 +100,15 @@ def frame_trades(tt, jj, net, edge, kx, rid, passset):
     df['pass_share'] = df.share.isin(passset)
     for k, A in FEAT.items(): df[k] = A[tt, jj]
     for k, A in TAG.items(): df['T:' + k] = A[tt]
-    df['T:budget/chunav_beech'] = (EVD_CUM[te + 1] - EVD_CUM[tt + 1]) > 0
-    df['EV_DURING'] = (NEG_CUM[te + 1] - NEG_CUM[tt]) > 0
-    df['EV_DURING_bada'] = (SEV3_CUM[te + 1] - SEV3_CUM[tt]) > 0
-    for k, cu in TYP_CUM.items(): df['EV:' + k] = (cu[te + 1] - cu[tt]) > 0
+    # 30 Dec fix: ghatna/budget ko SAUDE KI LAMBAI (kx) se nahi, entry se FIXED 10 din ki khidki se jodo — warna lambe (jo target tak nahi
+    # pahunche, zyada tar haare) saude har tareekh ko zyada 'chhoote' hain: random tareekh par bhi ~70% niyam 'kharab' dikhte the (placebo se pakda)
+    tf = np.clip(tt + WIN, 0, T - 1)
+    df['T:budget/chunav_10din'] = (EVD_CUM[tf + 1] - EVD_CUM[tt + 1]) > 0
+    df['T:PLACEBO_budget_khiska'] = (EVDP_CUM[tf + 1] - EVDP_CUM[tt + 1]) > 0   # jaanch: random khiskaye din — isse farq nahi aana chahiye
+    df['EV_DURING'] = (NEG_CUM[tf + 1] - NEG_CUM[tt]) > 0
+    df['EV_DURING_bada'] = (SEV3_CUM[tf + 1] - SEV3_CUM[tt]) > 0
+    for i, cu in enumerate(NEGP_CUM): df[f'PL:ev{i}'] = (cu[tf + 1] - cu[tt]) > 0   # placebo calendar (1.5/3 saal khiska)
+    for k, cu in TYP_CUM.items(): df['EV:' + k] = (cu[tf + 1] - cu[tt]) > 0
     df['win'] = df.net > 0; df['rule'] = rid
     return df[df.per != '']
 
@@ -159,6 +165,9 @@ def analyze(df, rid, key):
                          edge_in=ae(df[m]), edge_out=ae(df[~m]), haar_me_hissa=round(100 * L[c].mean(), 1) if len(L) else np.nan,
                          lift=round(L[c].mean() / max(m.mean(), 1e-9), 2) if len(L) else np.nan))
     TG = pd.DataFrame(tags)
+    pg = [wr(df[~df[c]]) - wr(df[df[c]]) for c in df.columns if c.startswith('PL:') and df[c].sum() >= 10]
+    pe = [ae(df[~df[c]]) - ae(df[df[c]]) for c in df.columns if c.startswith('PL:') and df[c].sum() >= 10]
+    base['placebo_win_gap'] = round(float(np.mean(pg)), 1) if pg else np.nan; base['placebo_edge_gap'] = round(float(np.mean(pe)), 3) if pe else np.nan
     evr = TG[TG.tag == 'EV_DURING']
     if len(evr):
         e = evr.iloc[0]; base.update(ev_share=e.share_in, ev_win_in=e.win_in, ev_win_out=e.win_out, ev_haar_hissa=e.haar_me_hissa, ev_lift=e.lift,
@@ -251,15 +260,16 @@ def main():
     write_summary(R, TG, FL, GL)
 
 def write_summary(R, TG, FL, GL):
-    R = R.copy(); R['ev_gap'] = R.ev_win_out - R.ev_win_in
-    R['edge_gap'] = R.ev_edge_out - R.ev_edge_in   # edge = size-group EW se farq: bazaar ka girna hata kar bhi kharab?
+    R = R.copy(); R['ev_gap'] = (R.ev_win_out - R.ev_win_in) - R.placebo_win_gap.fillna(0)   # placebo calendar ka farq ghata kar
+    R['edge_gap'] = (R.ev_edge_out - R.ev_edge_in) - R.placebo_edge_gap.fillna(0)   # edge = size-group EW se farq: bazaar ka girna hata kar bhi kharab?
     R['kaaran'] = np.where(R.bug_shak, 'BUG-shak (pehle code jaancho)', np.where((R.ev_gap >= 8) & (R.ev_haar_hissa >= 15) & (R.edge_gap >= 0.3), 'GHATNA-daur me zyada haar (bazaar se bhi kharab)',
                   np.where((R.ev_gap >= 8) & (R.ev_haar_hissa >= 15), 'GHATNA-daur me haar = sirf bazaar gira (edge theek)',
                   np.where(R.ev_gap <= -5, 'ghatna-daur me ULTA zyada jeet', 'ghatna ka asar kam -> doosra kaaran'))))
     tika = FL[FL.verdict == 'TIKA'] if len(FL) else FL
     L = [f'# Kyon fail hua? — robot ({time.strftime("%Y-%m-%d")})', '',
          'Har pass niyam ke saude: badi ghatna (COVID, yudh, Iran-Israel, India-Pak, budget/chunav, FII bikri...) ke daur me jeet% kitni vs baaki din.',
-         'Daur: DISC 2003-16 (filter chuna) | VAL 2017-24H1 (pakka) | HOLD 2024H2-aaj (locked jaanch). Placebo = wahi filter random dino par 100 baar.', '',
+         'Daur: DISC 2003-16 (filter chuna) | VAL 2017-24H1 (pakka) | HOLD 2024H2-aaj (locked jaanch). Placebo = wahi filter random dino par 100 baar.',
+         'Ghatna = entry ke 10 kaarobaari din ke andar ghatna-daur. Farq me se placebo calendar (1.5/3 saal khiska) ka farq ghataya. PLACEBO_budget_khiska tag = jaanch (isme farq aaya to tareeka galat).', '',
          f'Niyam jaanche: {len(R)} | ghatna-daur me zyada haar: {(R.kaaran.str.startswith("GHATNA")).sum()} | ulta (ghatna me jeet): {(R.kaaran.str.contains("ULTA")).sum()} | '
          f'(inme bazaar se bhi kharab: {(R.kaaran.str.contains("bazaar se bhi")).sum()}) | doosra kaaran: {(R.kaaran.str.startswith("ghatna ka")).sum()} | bug-shak: {R.bug_shak.sum()} | tukka-shak (shares ~ placebo): {R.tukka_shak.sum()}', '',
          '## Sab par lagu chetavni (mahaul tag, har niyam barabar) — pakki = DISC, VAL, HOLD teeno me >=60% niyam kharab', '']

@@ -24,8 +24,15 @@ def events():
 def check(trades, name='niyam'):
     t = trades.copy(); t['entry_date'] = pd.to_datetime(t.entry_date); t['exit_date'] = pd.to_datetime(t.exit_date); t['win'] = t.ret > 0
     E = events(); TG = tags_daily()
-    t['ghatna'] = [E[(E.start <= b) & (E.end >= a)].name.str.cat(sep=' + ') for a, b in zip(t.entry_date, t.exit_date)]
+    # entry se FIXED 14 din (10 kaarobaari din) — saude ki lambai se nahi: lambe saude (zyada tar haare) har tareekh ko zyada chhoote hain (30 Dec placebo se pakda)
+    end = t.entry_date + pd.Timedelta(days=14)
+    t['ghatna'] = [E[(E.start <= b) & (E.end >= a)].name.str.cat(sep=' + ') for a, b in zip(t.entry_date, end)]
     t['EV'] = t.ghatna != ''
+    pg = []   # placebo: calendar 1.5 / 3 saal khiska ke wahi farq — asli farq isse bada ho tabhi ghatna ka asar maano
+    for sh in (548, -548, 1096, -1096):
+        Es = E.assign(start=E.start + pd.Timedelta(days=sh), end=E.end + pd.Timedelta(days=sh))
+        m = pd.Series([((Es.start <= b) & (Es.end >= a)).any() for a, b in zip(t.entry_date, end)], index=t.index)
+        if m.sum() >= 5 and (~m).sum() >= 5: pg.append(100 * (t[~m].win.mean() - t[m].win.mean()))
     tg = TG.reindex(TG.index.union(t.entry_date)).ffill().reindex(t.entry_date).fillna(False).reset_index(drop=True)
     w = lambda x: round(100 * x.win.mean(), 1) if len(x) else float('nan')
     rows = [dict(tag='GHATNA daur (saude ke beech)', n_in=int(t.EV.sum()), win_in=w(t[t.EV]), win_out=w(t[~t.EV]),
@@ -34,7 +41,7 @@ def check(trades, name='niyam'):
         m = tg[c].values.astype(bool)
         if m.sum() >= 5: rows.append(dict(tag=c, n_in=int(m.sum()), win_in=w(t[m]), win_out=w(t[~m]), haar_hissa=round(100 * m[~t.win.values].mean(), 1) if (~t.win).any() else float('nan')))
     R = pd.DataFrame(rows); L = t.nsmallest(5, 'ret')
-    txt = [f'Kyon fail hua? — {name}: saude {len(t)}, jeet {w(t)}%']
+    txt = [f'Kyon fail hua? — {name}: saude {len(t)}, jeet {w(t)}% | placebo calendar ka jeet-farq {np.mean(pg):.1f} point (asli farq isse bada ho tabhi ghatna ka asar)' if pg else f'Kyon fail hua? — {name}: saude {len(t)}, jeet {w(t)}%']
     for r in R.itertuples(): txt.append(f'- {r.tag}: andar jeet {r.win_in}% (n {r.n_in}) vs bahar {r.win_out}% | haar ka {r.haar_hissa}% yahan')
     txt.append('- 5 bade ghaate: ' + '; '.join(f"{d.date()} {x:.1f}% {g or '-'}" for d, x, g in zip(L.entry_date, L.ret, L.ghatna)))
     return dict(table=R, trades=t, text='\n'.join(txt))
