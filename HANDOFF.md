@@ -46,6 +46,13 @@ kitni purani, kaunsa run fail), bazaar mode, holdings faisla, khareed, paper me 
    (saaf robot ke top 'pakke' AI-D1947D, AI-343E86 isi se the). FIX abs(); 4 niyam dobara jaanch me. Sabak: t>30 ya 100% jeet = pehle bug dhoondho.
 Sach: kachchi group_retest ke 351 'SUCCESS' me zyada tar tukka/survivor-bias; saaf data + holdout par abhi sirf ~2 niyam tikte hain (AAJ.md section 5).
 
+## Pending fixes
+- 29 Dec: self-check routine (22:23 Kuwait) ke run me repo attach nahi hota -> push nahi kar paata. Prompt me clone se pehle yeh step chahiye:
+  `mcp__claude-code-remote__add_repo` (owner tosif28mohammed-maker, repo market-data, access push), phir jo clone command woh tool de wahi chalao.
+  (Routine ka prompt sirf main chat badle.)
+- 29 Dec theek kiya: DAILY_DONE me galat 2026-12-30 tha (aadhi raat ke baad wali run ne likha) -> 30 Dec ke teeno daily run skip hote; ab 'adhoora' + guard sirf poore data par likhta hai.
+  Yahoo ne 29 Dec ka index/50-share din nahi diya -> fetch.py ab apne 5-min data se bar banata hai. AAJ.md ab bhav ka asli din jaanchta hai (DHYAN banner).
+
 ## Khule (Tosif ke jawab baaki)
 - 29 Dec: Tosif ne study/paper ke liye poori permission di (har baar poochna nahi). A11 faisla TOSIF_LIST me: USNIGHT band; baaki live nateeje par chalu.
 - Yahoo ka roz ka din kabhi ghanton late/adhoora aata hai (29 Dec: 18:19 UTC poora, 19:00 UTC nahi). daily ab tabhi 'ho gaya' likhta hai jab Nifty + daily_all dono me aaj ka din ho.
