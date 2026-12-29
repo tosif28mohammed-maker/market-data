@@ -1,4 +1,4 @@
-# Hypo lab — aakhri run 2026-12-29 19:01
+# Hypo lab — aakhri run 2026-12-29 19:09
 
 eff: DAY/INDEX = bps/din farq; YEAR = top20% - bottom20% agle saal % . p = placebo (din/share ulat-pulat).
 

@@ -1,4 +1,4 @@
-# Deep share number lab (top) — 2026-12-29 18:55 UTC
+# Deep share number lab (top) — 2026-12-29 19:04 UTC
 
 Units 11. Har angle par DISC ke top-3 N chune (|t|>=2), VAL me same disha t>=1.5 = VAL_ok, HOLD bhi same disha = HOLD_ok.
 Placebo: return 20 baar 250+ din khiska ke wahi chunav. Asli survivor tabhi kaam ka jab placebo ausat se saaf zyada.
@@ -16,6 +16,9 @@ Placebo: return 20 baar 250+ din khiska ke wahi chunav. Asli survivor tabhi kaam
 | tdom | 15 | 2 | 2 | 0.60 | 0.15 |
 
 KUL (gap_big chhod ke): asli VAL_ok 7, HOLD_ok 2 | placebo VAL_ok ausat 5.9 (max 12), HOLD_ok ausat 1.3 (max 4).
+
+
+NUMBER-KHAAS hissa (N>5, mahine ka trading din chhod ke — N=1-2 aur 1st trading din pehle se jaane-maane asar hain): asli VAL_ok 5, HOLD_ok 0 | placebo VAL_ok ausat 2.9, HOLD_ok ausat 0.3
 
 ## Teeno daur me tike (HOLD_ok) — number aur uska Quran-srot
 
