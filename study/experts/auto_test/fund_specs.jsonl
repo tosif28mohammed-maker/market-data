@@ -1592,3 +1592,28 @@
 {"rule_id": "FC-16D991", "spec": null, "partial": "Technical bounce rule requiring EMAs, quarterly PAT, and FII shareholding trends", "model": "gemini-3.7-flash"}
 {"rule_id": "FC-ACF044", "spec": null, "partial": "Single-stock IPO recommendation based on volume CAGR and target prices", "model": "gemini-3.7-flash"}
 {"rule_id": "FC-A7C640", "spec": null, "partial": "Pair trading strategy based on quarterly NIM expectations", "model": "gemini-3.7-flash"}
+{"rule_id": "FC-45F8BF", "spec": null, "partial": "requires contract confirmation and order size >30% of annual revenue, which are not in the available fundamentals", "model": "openai/gpt-oss-120b"}
+{"rule_id": "FC-593E2B", "spec": null, "partial": "requires record order size and news of state order win, data not present in the fundamentals list", "model": "openai/gpt-oss-120b"}
+{"rule_id": "FC-F3A495", "spec": null, "partial": "requires bond YTM >8%, not available among listed variables", "model": "openai/gpt-oss-120b"}
+{"rule_id": "FC-160F36", "spec": null, "partial": "relies on macro variables (household debt/GDP, large‑cap valuation) not in the fundamentals list", "model": "openai/gpt-oss-120b"}
+{"rule_id": "FC-CADFF2", "spec": null, "partial": "depends on portfolio metals allocation percentages, not part of company fundamentals", "model": "openai/gpt-oss-120b"}
+{"rule_id": "FC-B02A43", "spec": null, "partial": "needs IPO age and initial valuation metrics, which are not included in the provided variables", "model": "openai/gpt-oss-120b"}
+{"rule_id": "FC-50C4EB", "spec": null, "partial": "requires cash reserves >₹50000 cr, a metric not present in the list", "model": "openai/gpt-oss-120b"}
+{"rule_id": "FC-69118B", "spec": null, "partial": "needs consecutive‑quarter NPA or earnings decline data, unavailable in the fundamentals list", "model": "openai/gpt-oss-120b"}
+{"rule_id": "FC-5B8A93", "spec": {"entry": "(div_y > 5) & (pb <= 1.0)", "side": "long", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "FC-FA6A62", "spec": null, "partial": "needs quarterly loan growth figures, which are not among the listed variables", "model": "openai/gpt-oss-120b"}
+{"rule_id": "FC-EC3F83", "spec": null, "partial": "Volatility-adjusted momentum cannot be tested with available fundamentals", "model": "openai/gpt-oss-120b"}
+{"rule_id": "FC-91E4B9", "spec": null, "partial": "Sector drawdown and structural theme cannot be tested with available fundamentals", "model": "openai/gpt-oss-120b"}
+{"rule_id": "FC-FE26AC", "spec": null, "partial": "Price rally and valuation thresholds cannot be tested with available fundamentals", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-F43D57", "spec": null, "partial": "Sector relative strength cannot be tested with available fundamentals", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-D1B45D", "spec": null, "partial": "Target price and margin growth expectations cannot be tested with available fundamentals", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-556A31", "spec": null, "partial": "Fund stake changes and volume expectations cannot be tested with available fundamentals", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-CF9075", "spec": {"entry": "(opm_chg > 0) & (np_g > 0)", "side": "long", "hold_months": 12}, "partial": "Fund accumulation and sales contraction not testable; core tested: operating margin improvement and net profit growth", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-5A9591", "spec": null, "partial": "Index removal and quality ranking cannot be tested with available fundamentals", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-B5736B", "spec": null, "partial": "Dividend amount and record date cannot be tested; dividend yield alone insufficient", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-E9C4C3", "spec": null, "partial": "Credit growth vs GDP and NPA provisioning cannot be tested with available fundamentals", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-1E8156", "spec": null, "partial": "Rule requires annual revenue guidance change data, which is not present in the provided fundamentals list.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-BCE43D", "spec": {"entry": "(pe < 20) & (pb < 3) & (mcap_rank <= 200)", "side": "long", "hold_months": 12}, "partial": "Forward earnings stability cannot be directly tested with the available variables.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-DF638F", "spec": {"entry": "(mom3 > 20)", "side": "long", "hold_months": 12}, "partial": "Thinly‑traded status, analyst coverage, and earnings‑beat information are not available in the dataset.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-AA9D9C", "spec": null, "partial": "Credit/deposit growth, GNPA, and CRAR are not part of the provided fundamentals, so the core filter cannot be expressed.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-9902BB", "spec": null, "partial": "The rule is sector‑based (Auto, FMCG, Banks) and does not map to any numeric fundamentals in the list.", "model": "openai/gpt-oss-120b"}
