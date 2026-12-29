@@ -1,18 +1,18 @@
-# Auto test — saar (2026-12-29 01:06 UTC)
+# Auto test — saar (2026-12-29 12:41 UTC)
 
-test_queue me waiting: 7547 | AI ne chhaante (specs): 8382 | is run me naye: 499 (test 78)
+test_queue me waiting: 7634 | AI ne chhaante (specs): 8556 | is run me naye: 174 (test 15)
 
 | nateeja | ginti |
 |---|---|
-| TEST NAHI HO SAKTA | 3535 |
-| DATA: macro_cross | 1351 |
-| FAIL | 1326 |
-| DATA: intraday | 995 |
-| DATA: options | 742 |
-| KAM DATA | 146 |
-| DATA: fundamentals | 117 |
-| WEAK | 97 |
+| TEST NAHI HO SAKTA | 3674 |
+| DATA: macro_cross | 1390 |
+| FAIL | 1365 |
+| DATA: intraday | 1019 |
+| DATA: options | 748 |
+| KAM DATA | 149 |
+| WEAK | 100 |
 | PASS | 46 |
+| DATA: fundamentals | 38 |
 | ERROR | 17 |
 | DATA: daily_price | 8 |
 | PASS-AVOID | 1 |
