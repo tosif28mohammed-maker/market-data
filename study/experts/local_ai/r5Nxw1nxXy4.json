@@ -1,0 +1,40 @@
+{
+ "video_id": "r5Nxw1nxXy4",
+ "url": "https://www.youtube.com/watch?v=r5Nxw1nxXy4",
+ "title": "NIFTY & BANKNIFTY: BIG MOVE AHEAD? | 17 DEC DAILY MARKET UPDATE | Key Levels & Outlook",
+ "channel": "TradeWithSarthak",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-29 05:39",
+ "result": {
+  "title": "NIFTY & BANKNIFTY: BIG MOVE AHEAD? | 17 DEC DAILY MARKET UPDATE | Key Levels & Outlook",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions the importance of support and resistance levels, particularly the lower Bollinger Band at around 25300.",
+   "Discusses the potential for a reversal at the lower band of the Bollinger Bands, around 25300, with a possible decline of 300 points.",
+   "Mentions the importance of confirming a reversal before entering trades, especially with the current market conditions."
+  ],
+  "rules": [
+   {
+    "rule": "If the market breaks below the lower Bollinger Band (around 25300), there is a possibility of a decline of 300 points.",
+    "type": "positional",
+    "market": "Nifty 50",
+    "timeframe": "daily",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "target": "300 points",
+    "conditions": "Bollinger Bands",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "numerical",
+    "group": "support/resistance",
+    "verified": ""
+   }
+  ]
+ }
+}
