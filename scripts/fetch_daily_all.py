@@ -37,6 +37,16 @@ if out['Close']:
                     out[k][s] = x[k] if old is None or not len(old) else pd.concat([old[old.index < x.index.min()], x[k]])
             time.sleep(1)
 tabs = {k: pd.DataFrame(v).sort_index().round(3) for k, v in out.items()}
+# 29 Dec (2): Yahoo kabhi pichhli run me poora din deta hai aur agli me nahi -> purani file ki values se khaali jagah bharo
+# (nayi value pehle; purani sirf jahan nayi nahi). Taaki ek kharab download achhi table ko na bigaade.
+for k in tabs:
+    fp = os.path.join(D, f'{k.lower()}.csv.gz')
+    if os.path.exists(fp) and len(tabs[k]):
+        try:
+            old = pd.read_csv(fp, index_col=0, parse_dates=True)
+            old = old.loc[old.index >= tabs[k].index.min()]
+            tabs[k] = tabs[k].combine_first(old)[list(dict.fromkeys(list(tabs[k].columns) + [c for c in old.columns if c in tabs[k].columns]))]
+        except Exception as e: print('purani file', k, e)
 if len(tabs['Close']):
     cov = tabs['Close'].notna().sum(axis=1); ref = cov.iloc[:-5].median() if len(cov) > 10 else cov.max()
     while len(cov) and cov.iloc[-1] < 0.5 * ref:

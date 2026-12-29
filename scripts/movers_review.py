@@ -38,7 +38,7 @@ def short(s):
     return n if len(n) >= 3 else s
 
 # ---- what our robot knew yesterday (state as of the previous close; decision.csv is still yesterday's when this runs) ----
-dec = pd.read_csv(os.path.join(R, 'data', 'decision.csv')).set_index('symbol') if os.path.exists(os.path.join(R, 'data', 'decision.csv')) else pd.DataFrame()
+dec = pd.read_csv(os.path.join(R, 'data', 'decision.csv')).set_index('symbol') if os.path.exists(os.path.join(R, 'data', 'decision.csv')) and os.path.getsize(os.path.join(R, 'data', 'decision.csv')) > 5 else pd.DataFrame()  # 29 Dec: khaali file par crash nahi
 tfz = pd.read_csv(os.path.join(R, 'data', 'tf_zone.csv')) if os.path.exists(os.path.join(R, 'data', 'tf_zone.csv')) else pd.DataFrame()
 TFZ = set(tfz[tfz.get('in_zone', False) == True].symbol) if len(tfz) else set()
 p = c.iloc[:-1]  # up to yesterday
