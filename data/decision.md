@@ -1,19 +1,23 @@
 # फ़ैसला — Tue 29 Dec के लिए (डेटा 2026-12-28)
 
-Mode:  😐 शांत | Nifty 25,391 (200 DMA ऊपर: पूरा size) | VIX 12.9 | breadth 8%
+Mode:  😐 शांत | Nifty 25,391 (200 DMA ऊपर: पूरा size) | VIX 12.9 | breadth 7%
 
 ## आपकी holdings
-- **NAVINFLUOR** 1 @8730.62 → 12005.00 (+37.5%): 🟡 HOLD (तेज़ी trade, fixed target नहीं) — stop 9500 close पर; 20 दिन पर review; 36 दिन हुए — review | Tickertape (2026-12-14): ✅ MF khareed rahe (3m)
-- **SHYAMMETL** 8 @1252.96 → 1258.00 (+0.4%): 🟡 HOLD (तेज़ी trade, fixed target नहीं) — stop 1165 close पर; 20 दिन पर review; 36 दिन हुए — review
-- **SANSERA** 2 @4277.04 → 5393.20 (+26.1%): 🟡 HOLD (तेज़ी trade, fixed target नहीं) — stop 4400 close पर; 20 दिन पर review; 36 दिन हुए — review
-- **WELCORP** 13 @2182.62 → 2286.80 (+4.8%): 🟡 HOLD — LIMIT SELL 13 @2434.0 (day order, TPIN), stop 2090 close पर; 33 दिन हुए — review | Tickertape (2026-12-14): ⚠️ promoter bech raha (3m)
-- **RAYMOND** 10 @1050.09 → 1084.80 (+3.3%): 🟡 HOLD — LIMIT SELL 10 @1272.9 (day order, TPIN), stop 978 close पर | Tickertape (2026-12-14): analyst kam, ✅ MF khareed rahe (3m)
-- **SCHAEFFLER** 10 @3699.75 → 3691.70 (-0.2%): 🟡 HOLD (तेज़ी trade, fixed target नहीं) — stop 3330 close पर; 20 दिन पर review | Tickertape (2026-12-14): insider bikri (3m)
+- **NAVINFLUOR** 1 @8730.62 → 11908.00 (+36.4%): 🟡 HOLD (तेज़ी trade, fixed target नहीं) — stop 9500 close पर; 20 दिन पर review; 36 दिन हुए — review | Tickertape (2026-12-14): ✅ MF khareed rahe (3m)
+- **SHYAMMETL** 8 @1252.96 → 1250.70 (-0.2%): 🟡 HOLD (तेज़ी trade, fixed target नहीं) — stop 1165 close पर; 20 दिन पर review; 36 दिन हुए — review
+- **SANSERA** 2 @4277.04 → 5349.80 (+25.1%): 🟡 HOLD (तेज़ी trade, fixed target नहीं) — stop 4400 close पर; 20 दिन पर review; 36 दिन हुए — review
+- **WELCORP** 13 @2182.62 → 2294.20 (+5.1%): 🟡 HOLD — LIMIT SELL 13 @2434.0 (day order, TPIN), stop 2090 close पर; 33 दिन हुए — review | Tickertape (2026-12-14): ⚠️ promoter bech raha (3m)
+- **RAYMOND** 10 @1050.09 → 1068.90 (+1.8%): 🟡 HOLD — LIMIT SELL 10 @1272.9 (day order, TPIN), stop 978 close पर | Tickertape (2026-12-14): analyst kam, ✅ MF khareed rahe (3m)
+- **SCHAEFFLER** 10 @3699.75 → 3707.40 (+0.2%): 🟡 HOLD (तेज़ी trade, fixed target नहीं) — stop 3330 close पर; 20 दिन पर review | Tickertape (2026-12-14): insider bikri (3m)
 - pending: BUY MCX 10 @3185 (GTT) — expiry 06-Nov-27; bhare to stop 2930 target 3480
 - pending: BUY MAHABANK ? @95 (GTT) — 18 Nov banaya; matra user se poochhni; bhare to stop 82 close (penny niyam -15 pct) target ~110; ACHHA SASTA list
 
 ## खरीद (2+ अलग signal एक साथ, score ≥3; ₹15,000 प्रति शेयर; समय 2:15-3:25 PM)
-- आज कोई शेयर 2+ signal वाला नहीं — नई खरीद नहीं
+- **CUPID** (A) score 6: LIMIT 40 @373.6 | stop 336.2 (close पर) | target 433.8 — uptrend में 2-3 दिन गिरावट, RSI2 4 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); daily 20 DMA से -14%; 52w +308% (f43/f58); (sirf jaankari, score nahi: kharcha ke baad 2017-26 mein +0.3..0.5%/m, t<2) is mahine ka apna mausam: pichhle 5 saal isi mahine bazaar se ausat +16.0%, 3/5 saal upar (f81); (sirf jaankari, score nahi) | Tickertape (2026-12-14): analyst kam
+- **GHCLTEXTIL** (A) score 6: LIMIT 114 @131.5 | stop 118.4 (close पर) | target 147.9 — uptrend में 2-3 दिन गिरावट, RSI2 1 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); daily 20 DMA से -11%; 52w +79% (f43/f58); (sirf jaankari, score nahi) | Tickertape (2026-12-14): analyst kam
+- **MAWANASUG** (B) score 6: LIMIT 102 @146.4 | stop 131.8 (close पर) | target 161.5 — uptrend में 2-3 दिन गिरावट, RSI2 9 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); daily 20 DMA से -8%; 52w +76% (f43/f58)
+- **INDSWFTLAB** (A) score 5: LIMIT 52 @288.2 | stop 259.4 (close पर) | target 319.6 — uptrend में 2-3 दिन गिरावट, RSI2 7 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); daily 20 DMA से -9%; 52w +208% (f43/f58); ⚠️ 5 दिन में volume 2x के साथ -5%+ गिरा = खबर वाली गिरावट, खबर जाँचो (f41); (sirf jaankari, score nahi) | Tickertape (2026-12-14): analyst kam
+- **SPORTKING** (A) score 5: LIMIT 66 @226.4 | stop 203.8 (close पर) | target 248.0 — uptrend में 2-3 दिन गिरावट, RSI2 6 (f52); 4H अपने MA से बहुत नीचे (f56); daily 20 DMA से -9%; 52w +149% (f43/f58); (sirf jaankari, score nahi) | Tickertape (2026-12-14): analyst kam
 
 ## Playbook (mahine ka momentum hissa, paper)
 - Kitaab Rs 1,000,000 (MID 500,000, SMALL 500,000) | NIFTYBEES Rs 1,000,000 | shuru 31 Dec 2026 ke signal ke agle din
