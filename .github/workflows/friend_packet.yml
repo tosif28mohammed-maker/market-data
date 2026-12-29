@@ -1,14 +1,14 @@
 name: friend_packet
 # Dost ke Claude ke video packet robot khud banata hai (Tosif 29 Nov 2026) - sirf Python, koi AI quota nahi.
 # Nayi transcripts aayein / Gemini reader chale / roz raat -> study/experts/friend_claude/auto/Packet_*.txt + LATEST.md
+# 29 Dec 2026: har transcript push par chalna band (laptop robot ek-ek transcript push karta hai -> 4,662 run, aadhe cancel,
+# baaki robots ke push takrate the). Ab har 3 ghante + ai_manager ke baad; packet utna hi banta hai.
 on:
-  push:
-    paths: ['study/experts/transcripts/**']
   workflow_run:
     workflows: [ai_manager]
     types: [completed]
   schedule:
-    - cron: '0 17 * * *'    # 8 PM Kuwait
+    - cron: '5 2-23/3 * * *'   # har 3 ghante (friend_auto_ai :23 par usse pehle)
   workflow_dispatch:
     inputs:
       force: { description: 'abhi packet banao chahe maal kam ho (yes/no)', default: 'no' }
