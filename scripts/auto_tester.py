@@ -99,8 +99,8 @@ def simulate(D, ns, sp):
     T = C.shape[0]; hold = int(min(max(int(sp.get('hold_days') or 10), 1), 60)); s = -1.0 if sp.get('side') == 'short' else 1.0
     E0 = np.vstack([O[1:], np.full((1, C.shape[1]), np.nan)]) if sp.get('entry_at') == 'next_open' else C.copy()
     X = ev(sp.get('exit'), ns, D['c']); X = X.values if X is not None else None
-    st = float(sp['stop_pct']) if sp.get('stop_pct') not in (None, '', 0) else None
-    tg = float(sp['target_pct']) if sp.get('target_pct') not in (None, '', 0) else None
+    st = abs(float(sp['stop_pct'])) if sp.get('stop_pct') not in (None, '', 0) else None   # 29 Dec 2026: abs() — AI ne stop -9.9 likha to purana code
+    tg = abs(float(sp['target_pct'])) if sp.get('target_pct') not in (None, '', 0) else None  # use +9.9% munafa maan leta tha (100% jeet, t~100 = jhootha PASS)
     R = np.full(C.shape, np.nan); alive = np.isfinite(E0) & (E0 > 0); KX = np.zeros(C.shape, dtype=np.int16)   # KX: kitne din baad nikle (r340)
     def sh(A, k): return np.vstack([A[k:], np.full((k, A.shape[1]), np.nan)])
     with np.errstate(invalid='ignore', divide='ignore'):
