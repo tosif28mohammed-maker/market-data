@@ -39,6 +39,10 @@ SETS = {
   'LUNAR': [29,30,59,354,355,309,103,235,19,33,34,11],               # chaand mahina 29/30, Hijri saal 354/355, 300->309, Metonic 19 saal=235 mahine, 33 solar=34 Hijri, 11 din farq
   'RATIO': [29,71,50,33,67,103,200,150],                             # retracement %: zameen/samandar 28.9/71.1 (shabd-ginti), aadha/teehra/dugna, 309/300
   'FIB_REF': [8,13,21,34,55,89,144,233,38,62,79,162],               # tulna ke liye (Quran se nahi): Fibonacci
+  'NATURE_TD': [20,19,61,155,474,402,275,261,252],                   # chaand mahina 29.5 / sidereal 27.3 / Budh 88 / Shukra 225 / Mangal 687 / Shukra syn 584 / Brihaspati syn 399 / Shani syn 378 / saal -> trading din
+  'NATURE_CD': [30,27,88,225,687,584,399,378,365,347],               # wahi chakra calendar din me (+ grahan saal 347)
+  'NATURE_DIG': [15,149,40,401,13,127,35,348,30,384,14,139,30,300,23,17,16,11,27,31,62,88,10,46],   # NASA maan ke pehle 2/3 ank (doori, golaai, vyas, prakash gati, jhukaav, ...)
+  'NUMERO': [90,144,180,360,52,49,45,120,270,16,18,20,54,11,22,33],  # Gann, Benner, Kondratiev, Pythagorean master number
 }
 # TUKKA-GINTI: 6 bilkul random number-set (Quran se koi rishta nahi) — inhe bhi asli set ki tarah poore pipeline se guzaarte hain.
 # Jitna % PASS inhe milta hai = us profile/level ka tukka-dar. Quran set tabhi 'asli' jab RAND se saaf zyada.
@@ -240,7 +244,7 @@ _PC = {}
 def placebo(setname, lo, hi, npl):
     key = (setname, lo, hi, npl)
     if key in _PC: return _PC[key]
-    S = [k for k in SETS[setname] if lo <= k <= hi]
+    S = sorted({k for k in SETS[setname] if lo <= k <= hi})
     if len(S) < 1: _PC[key] = (np.array([], int), None); return _PC[key]
     # Null: koi integer khaas nahi -> placebo = usi size ka KOI bhi number (Quran wale bhi), sirf woh number khud nahi.
     # Chhote domain (tareekh, streak) me size-match ka matlab nahi -> poore domain se random.

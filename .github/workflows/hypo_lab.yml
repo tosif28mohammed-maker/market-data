@@ -27,6 +27,7 @@ jobs:
           git clone -q --depth 1 --filter=blob:none --sparse --branch universe500 "$R" /home/runner/u500 && (cd /home/runner/u500 && git sparse-checkout set u1000 u2000/daily)
       - name: number bank + top shares deep (local data)
         run: |
+          curl -s --max-time 60 -o /tmp/sunspot.csv https://www.sidc.be/SILSO/INFO/snmtotcsv.php || echo 'sunspot fetch fail'
           python study/quran_numbers/number_bank.py
           python study/quran_numbers/deep_shares.py
       - name: all shares (survfree)

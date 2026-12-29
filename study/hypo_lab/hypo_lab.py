@@ -113,6 +113,46 @@ def round_price():  # 'shubh ank': bhaav ke aakhri 3 ank 786 / 313 / 19 jaise ->
     p = (np.sum(np.abs(pl[np.isfinite(pl)]) >= abs(out['DISC'][1])) + 1) / (np.isfinite(pl).sum() + 1)
     return out, p
 IDEAS['price_ends_786_313_19'] = round_price
+
+# ---- saal-chakra (lambi history: S&P 1928+, Nikkei 1965+, Sensex 1997+) — Benner (1875), dashak, US president chakra, sunspot ----
+YPER = [('DISC', 1900, 1975), ('VAL', 1976, 2012), ('HOLD', 2013, 2030)]
+def annual(name):
+    c = idx(name); y = c.resample('YE').last().pct_change() * 100; y.index = y.index.year; return y.dropna()
+def year_flag_test(flag_fn, names=('US_SP500', 'JP_NIKKEI', 'IN_SENSEX'), npl=30):
+    Y = {nm: annual(nm) for nm in names}
+    def pooled(shift=0):
+        res = {}
+        for p, a, b in YPER:
+            xs = []
+            for nm, y in Y.items():
+                yrs = np.array(y.index); f = np.array([flag_fn(yr - shift) for yr in yrs]); m = (yrs >= a) & (yrs <= b)
+                if (f & m).sum() >= 2 and (~f & m).sum() >= 2: xs += list(y.values[f & m] - y.values[~f & m].mean())
+            x = np.array(xs); res[p] = (x.mean(), x.mean() / (x.std(ddof=1) / np.sqrt(len(x))) if len(x) > 2 else np.nan, len(x)) if len(x) else (np.nan, np.nan, 0)
+        return res
+    out = pooled(); pl = np.array([pooled(k)['DISC'][1] for k in range(1, npl + 1)])
+    p = (np.sum(np.abs(pl[np.isfinite(pl)]) >= abs(out['DISC'][1])) + 1) / (np.isfinite(pl).sum() + 1) if np.isfinite(out['DISC'][1]) else np.nan
+    return out, p
+BENNER_C = [1924, 1931, 1942, 1951, 1958, 1969, 1978, 1985, 1996, 2005, 2012, 2023, 2032]   # 'hard times' = kharido (Benner ki table)
+BENNER_B = [1926, 1935, 1945, 1953, 1962, 1972, 1980, 1989, 1999, 2007, 2016, 2026]         # 'good times' = becho
+IDEAS['benner_buy_year_next'] = lambda: year_flag_test(lambda yr: (yr - 1) in BENNER_C)       # C-saal ke baad wala saal achha?
+IDEAS['benner_sell_year_next'] = lambda: year_flag_test(lambda yr: (yr - 1) in BENNER_B)      # B-saal ke baad wala saal bura?
+IDEAS['decennial_5'] = lambda: year_flag_test(lambda yr: yr % 10 == 5)                        # dashak chakra: 5 se khatam saal
+IDEAS['decennial_7'] = lambda: year_flag_test(lambda yr: yr % 10 == 7)                        # 7 se khatam saal (1987, 2007 jhatke?)
+IDEAS['us_president_year3'] = lambda: year_flag_test(lambda yr: yr % 4 == 3)                  # US chunav se pehle ka saal
+def sunspot():
+    f = os.environ.get('SUNSPOT', '/tmp/sunspot.csv')
+    if not os.path.exists(f): raise RuntimeError('sunspot data nahi')
+    d = pd.read_csv(f, sep=';', header=None); d = d[d[3] >= 0]; d.index = pd.to_datetime(dict(year=d[0], month=d[1], day=1)) + pd.offsets.MonthEnd(0)
+    sm = d[3].rolling(13, center=True).mean(); rising = (sm.diff(6) > 0).shift(7)   # 13-mahine smooth, 7 mahine deri (bina aage dekhe)
+    out = {}
+    for nm in ('US_SP500',):
+        c = idx(nm); m = c.resample('ME').last().pct_change() * 100; r = rising.reindex(m.index)
+        for p, a, b in YPER:
+            q = (m.index.year >= a) & (m.index.year <= b) & r.notna()
+            x = m[q & (r == True)]; z = m[q & (r == False)]
+            out[p] = (x.mean() - z.mean(), (x.mean() - z.mean()) / np.sqrt(x.var() / len(x) + z.var() / len(z)) if len(x) > 5 and len(z) > 5 else np.nan, len(x))
+    return out, np.nan
+IDEAS['sunspot_rising'] = sunspot
 t0 = time.time(); IL = pd.read_csv(os.path.join(HERE, 'ideas.csv')); rows = []
 for _, it in IL[IL.status == 'active'].iterrows():
     fn = IDEAS.get(it.id)

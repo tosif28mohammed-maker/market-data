@@ -50,12 +50,38 @@ for b in (7, 19, 40, 12, 30, 70, 313, 11, 9, 13):
     for k in range(1, 1000 // b + 1): add(b * k, f'{b} x {k}', 'guna')
 for b in (2, 3, 7, 19):
     for e in range(2, 6): add(b ** e, f'{b}^{e}', 'ghaat')
+
+# 10) PRAKRITI / NASA ke number (Tosif 29 Dec raat: suraj-prithvi doori, prithvi ki golaai, chaand-suraj ka size...) — NASA fact sheet ke maan
+#     Bade number ko numerology ki tarah chhota karte hain: pehle 2/3 ank, ank-jod; aur din wale chakra trading din me (x252/365)
+NAT = [(149.6e6, 'suraj-prithvi doori km'), (40075, 'prithvi golaai km (bhoomadhya)'), (12742, 'prithvi vyas km'), (6371, 'prithvi trijya km'),
+       (3474.8, 'chaand vyas km'), (384400, 'chaand doori km'), (1392700, 'suraj vyas km'), (299792, 'prakash gati km/s'), (23.44, 'prithvi jhukaav degree'),
+       (1674, 'prithvi ghoomne ki gati km/h'), (107000, 'prithvi orbit gati km/h'), (9.81, 'gurutv m/s2'), (3.14159, 'pi'), (2.71828, 'e'), (1.61803, 'golden ratio'),
+       (8848, 'Everest m'), (10935, 'Mariana gehrai m'), (5.972e24, 'prithvi bhaar kg'), (4.6e9, 'prithvi umar saal'), (8.3, 'suraj ki roshni pahunchne me minute')]
+for v, b in NAT:
+    st = f'{v:.6e}'.replace('.', '').lstrip('0'); d = st.split('e')[0]
+    for k in (2, 3): add(int(d[:k]), f'prakriti: {b} ({v:g}) pehle {k} ank', 'prakriti/NASA')
+    add(sum(int(c) for c in d.rstrip('0')), f'prakriti: {b} ank-jod', 'prakriti/NASA')
+    if 2 <= v <= 5000: add(round(v), f'prakriti: {b}', 'prakriti/NASA')
+CYC = [(29.53, 'chaand ka mahina (synodic) din'), (27.32, 'chaand sidereal din'), (365.24, 'saal din'), (87.97, 'Budh orbit din'), (224.7, 'Shukra orbit din'),
+       (686.98, 'Mangal orbit din'), (4332.6, 'Brihaspati orbit din (11.86 saal)'), (10759, 'Shani orbit din (29.46 saal)'), (583.9, 'Shukra synodic din'),
+       (779.9, 'Mangal synodic din'), (398.9, 'Brihaspati synodic din'), (378.1, 'Shani synodic din'), (6585.3, 'Saros grahan chakra din (18 saal)'),
+       (4018, 'suraj-dhabbe (sunspot) 11 saal din'), (6940, 'Metonic 19 saal din'), (346.6, 'grahan (eclipse) saal din')]
+for v, b in CYC:
+    add(round(v), f'chakra: {b}', 'prakriti chakra (calendar din)'); add(round(v * 252 / 365.25), f'chakra: {b} -> trading din', 'prakriti chakra (trading din)')
+    add(round(v / 7), f'chakra: {b} -> hafte', 'prakriti chakra (hafte)')
+# 11) doosre numerology / ganit-pattern lekhak (bazaar se jude): Gann, Benner, Kondratiev, Juglar, Kitchin, Elliott, Pythagoras
+NUMERO = [(90, 'Gann: 90 degree'), (144, 'Gann: 144 (12x12)'), (180, 'Gann'), (360, 'Gann: 360 degree / din'), (52, 'Gann: 52 hafte'), (49, 'Gann: 7x7 din'),
+          (30, 'Gann'), (45, 'Gann'), (120, 'Gann'), (270, 'Gann'), (16, 'Benner chakra saal'), (18, 'Benner chakra saal'), (20, 'Benner / Kuznets saal'),
+          (54, 'Kondratiev saal'), (9, 'Juglar ~9 saal'), (40, 'Kitchin 40 mahine'), (5, 'Elliott 5 lehar'), (3, 'Elliott 3 lehar'), (8, 'Elliott 5+3'),
+          (13, 'Fibonacci'), (21, 'Fibonacci'), (34, 'Fibonacci'), (55, 'Fibonacci'), (89, 'Fibonacci'), (233, 'Fibonacci'), (377, 'Fibonacci'),
+          (11, 'Pythagorean master number'), (22, 'Pythagorean master number'), (33, 'Pythagorean master number'), (4, 'presidential chakra US saal'), (10, 'dashak (decennial) chakra')]
+for v, b in NUMERO: add(v, f'numerology/ganit: {b}', 'doosre lekhak')
 base = sorted({n for n, _, _ in B if n <= 1000})
 rows = [(n, b, m, 'asli') for n, b, m in B]
 # 9) badlaav (Tosif: /2, x2, +2, -2, +1, -1)
 seen = {(n) for n, _, _ in B}
 for n, b, m in list(B):
-    if m in ('guna', 'ghaat') or n > 1000: continue
+    if m in ('guna', 'ghaat') or m.startswith('prakriti chakra') or n > 1000: continue
     for t, v in (('x2', n * 2), ('/2', n / 2), ('+1', n + 1), ('-1', n - 1), ('+2', n + 2), ('-2', n - 2), ('x3', n * 3), ('/3', n / 3)):
         if v == int(v) and 2 <= v <= 1000: rows.append((int(v), b, m, t))
 with open(OUT, 'w', newline='') as f:
