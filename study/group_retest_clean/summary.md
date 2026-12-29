@@ -1,6 +1,6 @@
-# Group + per-share re-test — robot (2026-12-28) — SAAF data (survfree, delisted sahit, size-kharch, group-EW benchmark, holdout shart)
+# Group + per-share re-test — robot (2026-12-29) — SAAF data (survfree, delisted sahit, size-kharch, group-EW benchmark, holdout shart)
 
-Niyam jaanche: 981 | SUCCESS (koi group ya kai shares par, placebo se zyada): 105 | FAIL: 864
+Niyam jaanche: 1083 | SUCCESS (koi group ya kai shares par, placebo se zyada): 117 | FAIL: 954
 
 ## SUCCESS list (aage Claude judge kare; holdout column dekho)
 
@@ -109,6 +109,18 @@ Niyam jaanche: 981 | SUCCESS (koi group ya kai shares par, placebo se zyada): 10
 - AI-4C0506 buy Mahindra & Mahindra on dip: groups [nan] | shares 13 (tukke se ~1.7)
 - AI-D94E20 stage 2 trend screener buy: groups [nan] | shares 19 (tukke se ~4.0)
 - AI-DB6303 2 day rsi strategy buy below 10: groups [nan] | shares 5 (tukke se ~0.7)
+- AI-A492E6 2 period rsi buy below 10 sell above 70: groups [nan] | shares 61 (tukke se ~1.7)
+- AI-07E4C8 Persistent Systems sell/short breaking support: groups [nan] | shares 8 (tukke se ~0.3)
+- FC-2C7EF9 close above 200 sma and rsi2 below 5 buy: groups [nan] | shares 39 (tukke se ~3.7)
+- FC-7896EB msci index rebalance high volume short: groups [nan] | shares 27 (tukke se ~2.0)
+- FC-C1A2D7 close above 200 sma and below 25 sma buy: groups [nan] | shares 43 (tukke se ~5.0)
+- FC-697F48 rsi mean reversion gap down entry: groups [nan] | shares 19 (tukke se ~1.3)
+- FC-7F1FC2 friday oversold mean reversion buy: groups [nan] | shares 10 (tukke se ~2.7)
+- FC-740839 volatility compression breakout buy: groups [nan] | shares 6 (tukke se ~1.0)
+- FC-3B92D5 buy spy 200 sma 2 rsi < 10: groups [nan] | shares 30 (tukke se ~1.3)
+- FC-03EF8C connors rsi 2 long setup above 200 ema: groups [nan] | shares 8 (tukke se ~1.7)
+- FC-128B6F z-score below -1.0 standard deviation buy: groups [nan] | shares 15 (tukke se ~1.0)
+- FC-AAE877 3-period rsi below 20 mean reversion buy: groups [nan] | shares 28 (tukke se ~0.3)
 
 ## FAIL list (kahin nahi chala — kisi group me bhi nahi, shares placebo jitne)
 
@@ -976,3 +988,93 @@ Niyam jaanche: 981 | SUCCESS (koi group ya kai shares par, placebo se zyada): 10
 - AI-ED1906 rsi divergence strategy buy sell
 - AI-C33DBB equal volatility portfolio weighting strategy
 - AI-1E81EB it sector relative strength rebound buy
+- AI-D89F30 dual momentum floor and rank selection
+- AI-BA3568 weak monday long capture next four days
+- AI-7B43CB Midcap Index positional buy support zone 14050-14300
+- AI-B74B7E Smallcap Index positional buy support zone 19325-19525
+- AI-51ABF9 Nifty IT Index positional buy support zone 32000-32350
+- AI-5C77B0 Bharti Airtel sell/short open=high formation
+- AI-E5EB3C accumulate IIFL Finance 410-425 long
+- AI-DBBD01 multi year low stock nifty high short
+- AI-60ED61 hold cdsl trailing stop 1340 retest 1500
+- AI-3C00E0 exit apar industries below 14400 support
+- AI-855A1E hold siemens energy stop 3300 target 3600
+- AI-9728E1 trail stop upwards every 100 points momentum stocks
+- AI-3FD93A hold indusind bank stop 360 target 380
+- AI-99D726 exit infosys below 1090 stop loss
+- AI-5897D5 enter positional swing on golden cross macd adx bullish
+- AI-668460 exit positional trades when close below 20ema or 10ema
+- AI-2DF33F ICICI Bank break above 1360 long
+- AI-160F0F book profits near 3100 and re-enter on pullback
+- AI-404DBE long on bearish/doji pullback above 20 EMA
+- AI-C159E2 close above 20 day high buy
+- AI-7E6B75 sbi breakout from bearish structure buy
+- AI-5857ED maruti suzuki reversal confirmation long term buy
+- AI-A02CC0 tata consumer breakout buy target 1500
+- AI-8C17F3 hal breakout weekly strong closing long
+- AI-555AB1 short below 9 and 20 ema pullback
+- AI-200D0B exit stock on minus 20 percent drop
+- AI-D08BB9 ema 10 and ema 20 crossover positional trade
+- AI-E9405D zaggle breakout above 180 buy
+- AI-EBB13A buy cohesion momentum near 533
+- AI-F65262 buy gnfc swing after correction
+- AI-7C329A buy redington positional reversal near 323
+- AI-A33CFE buy kolte patil range breakout
+- AI-6B41B5 buy kei industries 200 ema support
+- AI-9B1F04 buy mrs bectors food sector rebound
+- AI-DD9CA6 buy godawari power ispat breakout
+- AI-85E5B7 buy syngene international near 467
+- AI-064046 buy raymond positional trend continuation
+- AI-98A540 buy 3 day base after correction
+- AI-27E6BE buy 20 dma and 200 dma recapture
+- AI-086872 long futures breakout from sideways range
+- AI-9A9165 buy on dips swing target
+- AI-7710A7 buy continuation strong move target highs
+- AI-33C122 year end final week tactical buying
+- AI-D0D792 all time high breakout six weeks rally buy
+- AI-D256D3 ipo listing day high breakout buy
+- AI-4F5772 inverse head and shoulder breakout buy
+- AI-9B3515 support bounce on corrected stock buy
+- AI-5EFEB0 nifty it above 100 and 200 weekly ema long
+- AI-70BF37 interarch building solutions breakout buy level
+- AI-68F0EA close above 210 buy with target
+- AI-5E0827 close above 1100 buy with target
+- AI-59C8F1 close above 1080 buy with target
+- AI-531481 buy on dip long term hold
+- AI-178CB5 close above 310 buy with target
+- AI-B26A6F close above 375 buy with target
+- AI-A0D0E9 long term hold with stoploss
+- AI-CC41F0 close above 1200 buy with target
+- AI-F74739 high volume breakout above swing high
+- AI-214484 avoid stocks after block deal supply absorption
+- FC-6F9958 breakout above 294 and 200 ema
+- FC-3F583E cyient consolidation breakout near 1502
+- FC-45B3A9 firstsource symmetrical triangle breakout 305
+- FC-72EDA4 beml support zone bounce 2442
+- FC-39FBFD aster dm horizontal resistance breakout 875
+- FC-095CD2 high momentum defence pullback entry
+- FC-D1A4E4 extreme rsi partial profit booking
+- FC-EE6531 sector relative strength four dma filter
+- FC-E6F352 quarterly earnings surge volume breakout buy
+- FC-762933 rsi oversold chandelier trailing stop buy
+- FC-A8DEB6 buy 20 day low fakeout long
+- FC-1605AA 3 consecutive down closes buy
+- FC-134781 10 sma cross above 100 sma buy
+- FC-A3289B 10 sma cross above 500 sma buy
+- FC-09AD6C exit former market leader top out
+- FC-CF4D2E screen price >= 30 volume rvol setup
+- FC-7CBF9A high sharpe stock breakout above previous swing high
+- FC-6FE110 pyramid into winning position swing breakout
+- FC-5DB1C1 connors rsi 2 short setup below 200 ema
+- FC-1FB12D calendar year end broader market rally
+- FC-5A8246 cross above 200 sma buy
+- FC-207750 top 3 to 12 month momentum buy
+- FC-77600D nifty realty index rebound above 920 buy
+- AI-29E2FB track sectors for breakouts with money flow
+- AI-B45FBD macd line new high signal line crossover long
+- AI-A4EAF0 macd reversal short trade
+- AI-12BA7A death cross 50 dma below 200 dma
+- AI-7BF24E price above 20 50 100 200 sma buy
+- AI-C4CFC3 high volume and strong price gain buy
+- AI-A19EE4 sell on rise below key moving averages
+- AI-FCE452 sell on rise below dema levels
