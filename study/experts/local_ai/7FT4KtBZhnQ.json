@@ -1,0 +1,35 @@
+{
+ "video_id": "7FT4KtBZhnQ",
+ "url": "https://www.youtube.com/watch?v=7FT4KtBZhnQ",
+ "title": "",
+ "channel": "",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-29 08:27",
+ "result": {
+  "title": "Options Trading with Vap",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Volume is a key factor in applying Vap, but not explicitly mentioned in the video.",
+   "The video does not provide specific rules or conditions for applying Vap."
+  ],
+  "rules": [
+   {
+    "rule": "Apply Vap on indices or options where volume is high, entry when market is above Vap, exit when market is below Vap, stop loss not mentioned, target not mentioned",
+    "type": "positional",
+    "market": "index/options",
+    "timeframe": "5-min",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "high volume",
+    "testable": "partly",
+    "data_needed": "daily OHLC",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "low"
+   }
+  ]
+ }
+}
