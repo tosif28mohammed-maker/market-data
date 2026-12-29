@@ -25,7 +25,7 @@ jobs:
           git clone -q --depth 1 --filter=blob:none --sparse --branch universe500 "$R" /home/runner/u500 && (cd /home/runner/u500 && git sparse-checkout set u1000 u2000/daily)
       - env: { SURV: '/home/runner/survfree', NSEH: '/home/runner/nse_hist', U500: '/home/runner/u500' }
         timeout-minutes: 280
-        run: python study/research/r519_ta_exits/r519.py 2>&1 | tee study/research/r519_ta_exits/out.txt
+        run: python study/research/r519_ta_exits/${R519:-r519b}.py 2>&1 | tee study/research/r519_ta_exits/out_${R519:-r519b}.txt
       - if: always()
         run: |
           git config user.name "market-data-bot"; git config user.email "actions@users.noreply.github.com"
