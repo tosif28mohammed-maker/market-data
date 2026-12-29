@@ -20,5 +20,6 @@
 
 ## Purane niyam (HANDOFF.md, notebook notes/n42) bhi lagu
 - Study kabhi andhe ek-angle par khatam nahi; parameters khud badlo, sab index/share par failao, Gemini/Groq se cross-check.
+- 'KYON FAIL HUA?' har study ka zaroori aakhri kadam (Tosif 29 Dec): jeet% 52 ho ya 80, haar wale (aur jeet wale) saude dekho — kis ghatna/mahaul me (scripts/fail_why_lib.py check(), calendar study/fail_why/events_calendar.csv; nayi badi ghatna aaye to calendar me jodo). Filter tabhi jab DISC me chuna, VAL+HOLD me chala, placebo se behtar (scripts/fail_why.py).
 - Numbers sirf code se. Model/andaze ko andaza likho. Galti pakdi to Tosif ko seedha batao (jaise 27 Nov jackpot option theta galti).
 - Claude-heavy kaam raat ~9 PM Kuwait ke baad; Budhvaar raat bachi usage poori study par.
