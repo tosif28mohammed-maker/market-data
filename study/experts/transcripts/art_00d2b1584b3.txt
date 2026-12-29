@@ -1,0 +1,15 @@
+video: https://tradingqna.com/t/nifty-options-no-longer-settle-at-the-nifty-close-numbers-from-the-last-3-expiries/200454
+title: Nifty options no longer settle at the Nifty close: numbers from the last 3 expiries
+channel: TradingQnA (article)
+
+Trading Q&A by Zerodha - All your queries on trading and markets answered Nifty options no longer settle at the Nifty close: numbers from the last 3 expiries
+CHIRAG_PATEL23595 December 29, 2026, 2:50am 1 If you hold a Nifty option or future to expiry, don’t use the Nifty close to work out your P&L. Since 7 December, expiring contracts settle at a different number.
+Nifty close: comes from the closing auction (CAS), after 3:30 pm.
+Expiry settlement: comes from the average prices (VWAP) of the Nifty stocks between 3:00 and 3:30 pm.
+Zerodha explains the change here . I wanted to see how big the gap really is, so I compared the two in NSE’s daily F&O files:
+On 22 December this decided the 25,450 strike. Going by the close, the call was worth ₹15.20 and the put nothing. In fact the call settled at 0 and the put at ₹23.25, about ₹1,500 on one lot of 65.
+To look up your own: NSE website → All Reports → Derivatives → “F&O - UDiFF Common Bhavcopy Final”. On the rows of the contract that expired that day, SttlmPric is the settlement value and UndrlygPric is the Nifty close.
+Expired options don’t show up in the Zerodha tradebook. If you work out your P&L from it, add that closing trade yourself, at the settled value.
+29 December is the first monthly expiry under the new rule, so it applies to Bank Nifty for the first time.
+I noticed this because I’m building a trading journal (TradingJournalHero), and it has to close expired contracts at the right value.
+If you held something to expiry this month, does the P&L in Console match the “settled at” number?
