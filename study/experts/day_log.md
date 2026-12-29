@@ -802,3 +802,9 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - r515 T2 CNBC '6 hafte tezi + ATH': 60d excess DEV +3.0 (t3.7) HOLD +4.0, par ATH-bina-streak +2.35/+2.36; portfolio 49% survivorship se phoola → अभी analysis में (i446).
 - r515 T3 'Bank Nifty 10DMA dip kharid': +0.15%/5d = placebo, holdout −0.55% → बेकार.
 - काम का: kuch nahi; champion/PLAYBOOK/paper nahi badla.
+
+## 29 Dec 2026 20:41 research run (r516-r517)
+- r516 CHAMPION v3: r322 index model + participant OI (FII long%, FII net 1d, client/pro) → Sharpe +0.05..+0.25 par net t<1 → FAIL. Akela FII-net-1d IC 0.063 (t3.3) par sauda sirf 2013-16 me kamaata, 2021-24 ghaata → edge khatam; d07 #47.
+- r517 (i447) Santa window (Dec aakhri 5 + Jan pehle 2): Sensex excess +2.36% t4.4, Nifty +1.46 t2.6, par 2012-23 ~+1%, holdout 2024 +1.4 / 2025 0.0 → UNCLEAR, forward/2026-12-29-santa (4 Jan 2027).
+- Books: sab robot samay par (champion_paper 12:52 Kuwait); loss review 29 Dec: 1 intraday sauda GAPBOUNCE +570, koi ghaata nahi. Forward due aaj: koi nahi.
+- World: FPI Dec +31,958 cr (primary 46%), 2026 −1.06 lakh cr. Event log +5, chain fii-rotation gehri, idea i447-i450 (r01b-idea-bank-extra).

@@ -572,7 +572,7 @@ Updated: 2026-12-16 raat (r278+)
 - [x] r321 CHAMPION-3 paper robot (champion_paper.yml, som-shukra). Roz dekhna: champion_history.csv badh raha? 21 Dec ko 20 share + Nifty + gold khareede?
 - [x] (r390, 23 Dec deep) Purane F&O test r151/r278/r309/r310 fo_clean se dobara: faisle nahi badle (farq <=0.7 ank); r317 pehle se saaf tha
 - [x] i378 (r326/r326b), i379, i380 (r324) — 18 Dec raat: i379 बेकार, baaki analysis
-- [ ] r322 me PCR/futures OI features jodna (nse_hist fo/) aur 9:45 ke baad ka roop (intraday_long)
+- [x] (r516, 29 Dec: participant OI jodna FAIL, edge 2017 ke baad khatam) r322 me PCR/futures OI features jodna; [ ] PCR (nse_hist fo/) aur 9:45 ke baad ka roop (intraday_long) baaki
 - [ ] Quality factor: fundamentals itihaas sirf ~4 saal → lamba source chahiye (data_gaps)
 - [x] forward 2026-11-20-decouple: bhara (galat nikla); psubank-fdi: 28 Dec
 - [x] scan-data robot push fail (16:29 UTC) → retry loop lagaya; agla run jaanchna
@@ -819,3 +819,9 @@ Updated: 2026-12-16 raat (r278+)
 - [ ] ROBOT: 28 Dec champion_paper/playbook/ipo_lh schedule chhoota (GitHub cron drop). 29 Dec subah 02:30 UTC fallback chala ya nahi dekhna; baar baar ho to workflow me 2 aur cron samay (jaise 14:13 UTC) jodna
 - [ ] i444 (G-PBOC) / i445 (G-NSDLSEC) data aane par test
 - [ ] Agla champion: COMBO20 sleeve vs r318 B52+SECTOR sleeve survivorship-free, CHAMPION-3 ke andar (dev only)
+
+## 29 Dec 2026 (r516-r517)
+- [x] r516 v3 + participant OI → FAIL; agla v3 raasta: share-star cross-section ya options vol (i378), index daily model band
+- [ ] forward 2026-12-29-santa: 4 Jan 2027 ko bharna
+- [ ] i448: survfree panel me market cap (shares outstanding) itihaas → data_gaps; tab COMBO me turnover/mcap filter
+- [ ] i449: fii_monthly_tapetide 2014-26 se 'saal bhar bikri + aakhri 2 mahine kharid' ke baad agla saal (n chhota)

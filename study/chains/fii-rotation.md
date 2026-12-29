@@ -32,3 +32,11 @@ Sources: https://compoundingai.in/fii-dii-data/2026-12 ; https://www.kotakneo.co
 - कड़ी: primary में बड़ा FPI पैसा = secondary से पैसा खिंचना (i423/r511: IPO भीड़ HOT 2.1 → smallcap कमज़ोर का इशारा, UNCLEAR). 21 Dec की बड़ी बिकवाली block थी या नहीं — UNVERIFIED (G-BLOCK data gap).
 - ख़तरे की लाइन (Geojit): US 10Y >4.9% / DXY >106 पर FPI ख़रीद रुक सकती (i431; r506 में असर नहीं मिला).
 Sources: https://freepressjournal.in/business/fpi-inflows-hit-30683-crore-in-december-strong-fundamentals-weakening-ai-trade-may-sustain-foreign-buying ; data/fii_dii.csv
+
+## 29 Dec 2026 — साल का हिसाब: Nov-Dec ख़रीद ने साल की बिकवाली आधी भी नहीं मिटाई; primary हिस्सा बढ़ा
+- NSDL FPI Dec "so far" (27 Dec ख़बर) +₹31,958 cr = exchange ₹17,265 cr + primary ₹14,693 cr → primary हिस्सा ~46% (19 Dec तक 33% था). यानी 19 Dec के बाद exchange पर FPI ने ~₹3,200 cr **बेचे** और नया पैसा IPO/QIP में गया. [पक्का: newsonair 27 Dec; 28 Dec chain से गणित]
+- 2026 कुल FPI equity: −₹1.06 लाख cr (24 Dec तक; 2025 −₹1.66 लाख cr रिकॉर्ड); Nov 2026 +₹1.56 लाख cr रिकॉर्ड ख़रीद. Debt में +₹62-65k cr. [पक्का: PTI/YourStory 27 Dec]
+- राय: JM Financial — 2027 में FPI net ख़रीदार, base case $10-15 bn; SAHI — कमज़ोर रुपया FPI के डॉलर return खाता है, triggers global रहे. [REPORTED, राय]
+- कड़ी (हमारे लिए): FPI पैसा primary में ज़्यादा → secondary mid/small पर supply दबाव (r511 IPO-HOT UNCLEAR, forward 31 Mar 2027). नया idea i449: 'साल भर बिकवाली + आख़िरी 2 महीने भारी ख़रीद' के बाद अगला साल.
+- r516 (आज): FII के index-futures रुख़ (participant OI) का 1-दिन बदलाव 2013-16 में अगले दिन की दिशा बताता था, 2017 के बाद नहीं → FII futures data से intraday नहीं.
+Sources: https://newsonair.gov.in/fpis-invest-%E2%82%B931958-crore-in-indian-equities-in-december-so-far/ ; https://yourstory.com/2026/12/fpis-pull-out-over-rs-1-lakh-cr-from-indian-equities-in-2026
