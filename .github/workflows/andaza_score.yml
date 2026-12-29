@@ -1,11 +1,13 @@
 name: andaza_score
-# 29 Dec 2026: har andaza (paper/forecasts.csv) ka samay poora hone par nateeja + Brier khud bharo -> data/andaza_score.md (seekhne ka loop)
+# 29 Dec 2026: (1) har andaza (paper/forecasts.csv) ka samay poora hone par nateeja + Brier khud bharo -> data/andaza_score.md (seekhne ka loop)
+# (2) RSI2 dip-kharid roz ki list + paper (scripts/rsi2_dip.py -> data/rsi2_dip.md, paper/rsi2_paper.csv)
 on:
   schedule:
     - cron: '20 13 * * 1-5'   # 4:20 PM Kuwait, bazaar band hone ke baad
+    - cron: '40 17 * * 1-5'   # 8:40 PM Kuwait backup (daily data late ho to)
   workflow_dispatch:
   push:
-    paths: ['paper/forecasts.csv', 'scripts/andaza_score.py']
+    paths: ['paper/forecasts.csv', 'scripts/andaza_score.py', 'scripts/rsi2_dip.py']
 permissions:
   contents: write
 concurrency: { group: andaza_score, cancel-in-progress: false }
@@ -19,7 +21,8 @@ jobs:
         with: { python-version: '3.11' }
       - run: pip install -q pandas numpy
       - run: python scripts/andaza_score.py
+      - run: python scripts/rsi2_dip.py || echo 'rsi2_dip failed'
       - run: |
           git config user.name "market-data-bot"; git config user.email "actions@users.noreply.github.com"
-          git add paper/forecasts_scored.csv data/andaza_score.md; git commit -m "andaza score $(date -u +%Y-%m-%d)" || echo "no change"
+          git add paper/forecasts_scored.csv data/andaza_score.md data/rsi2_dip.md paper/rsi2_paper.csv; git commit -m "andaza score $(date -u +%Y-%m-%d)" || echo "no change"
           for i in 1 2 3 4 5; do git pull --rebase --autostash && git push && break; sleep 7; done

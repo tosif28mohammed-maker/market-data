@@ -1,6 +1,6 @@
 # Andaza ka hisaab (robot, 2026-12-29)
 
-Kul andaze 7 | nateeja aa gaya 7 | baaki 0
+Kul andaze 12 | nateeja aa gaya 7 | baaki 5
 
 - Hamara Brier 0.165 (0.25 = sikka uchhalna, kam = behtar)
 - Jin 6 andazon ka base rate tha: hamara Brier 0.191 vs sirf base rate 0.180 -> hamari "jod-tod" ne NUKSAAN kiya / koi fark nahi
