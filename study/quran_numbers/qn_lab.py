@@ -332,7 +332,7 @@ for c_ in ['p_DISC', 'p_VAL', 'p_HOLD', 'score_DISC', 'score_VAL', 'score_HOLD']
     if c_ not in W: W[c_] = np.nan
 W['PASS'] = (W.p_DISC < 0.05) & (W.p_VAL < 0.20) & (W.score_VAL > 0)
 W['HOLD_OK'] = W.PASS & (W.p_HOLD < 0.20)
-W.to_csv(f'{OUT}/verdict.csv', index=False, float_format='%.4g')
+W.to_csv(f'{OUT}/verdict.csv.gz', index=False, float_format='%.4g')
 W['QSET'] = ~W.set.str.startswith(('RAND', 'FIB'))
 lines = [f'# Quran Number Lab — robot nateeja ({time.strftime("%Y-%m-%d %H:%M")} UTC)', '',
          'Hypothesis Tosif ka: Quran ke numbers / unke gune market ki chaal me dikhte hain. Yeh sirf data jaanch hai, Quran par koi daawa nahi.',

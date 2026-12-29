@@ -50,5 +50,14 @@ PASS = DISC p<0.05 aur VAL bhi same disha (p<0.20). HOLD alag report. Quran set 
 
 ## Robot
 - Code: study/quran_numbers/qn_lab.py, workflow .github/workflows/quran_numbers.yml (dispatch + har Shanivaar raat).
-- Nateeja: study/quran_numbers/results/summary.md, verdict.csv (har unit x profile x set, PASS/HOLD_OK), units.csv.gz, numbers.csv.gz (har number alag, padosi se p).
+- Nateeja: study/quran_numbers/results/summary.md, verdict.csv.gz (har unit x profile x set, PASS/HOLD_OK), units.csv.gz, numbers.csv.gz (har number alag, padosi se p).
 - Agla (pending): intraday timeframe (5m/1h) par fasla; Quran ke surah:aayat -> tareekh (f18 jaisa) duniya ke index par; Hijri saal ke 19-saal Metonic chakra (S&P 1928+).
+
+## Pehla full run (29 Dec 2026, run 52584735760): NATEEJA = FAIL
+- 3,098 NSE share, 42 group/sector, 72 duniya index/share/commodity. Share-level PASS: Quran set 0.52% vs RANDX (random gune) 0.64%, RAND 0.27%, FIB 0.77%; teeno daur me tika: 0.06% vs 0.07%.
+- EXPLICIT 0.11%, WORDCOUNT 0.18% (random se bhi kam). 7, 19, 40, 114, 309, 365 akele: random jitne.
+- Jo pass jaise dikhe (asli wajah): swing 33%/50% micro me = bonus 1:2 / split 1:1 ke bhaav-sudhaar (Jul 2024 baad gayab);
+  retracement 30/40 ke gune micro me = circuit limit; tareekh 12/24 = CPI din aur expiry hafta (HOLD fail).
+- Sandeh-list (paisa nahi, aage jaanch): Tesla turn_td_z5 X7; silver turn_td_z5 LUNAR; NSE Technology/IT turn_td_z10 X19 + retr X40;
+  MA X7 Nikkei/Nasdaq/gold; MA X40 JPM, US industrial ETF; MID turn_td_z20 LUNAR. Agla: padosi parameter (zigzag 4/6%, 15%), 1h/weekly timeframe.
+- Doc: Claude Doc "Quran number lab — market jaanch" (https://claude.ai/artifact/93hgL7wisE8btAA3UUjRLs).
