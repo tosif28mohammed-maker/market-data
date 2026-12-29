@@ -1,4 +1,4 @@
-# Deep share number lab (top) — 2026-12-29 19:04 UTC
+# Deep share number lab (top) — 2026-12-29 19:15 UTC
 
 Units 11. Har angle par DISC ke top-3 N chune (|t|>=2), VAL me same disha t>=1.5 = VAL_ok, HOLD bhi same disha = HOLD_ok.
 Placebo: return 20 baar 250+ din khiska ke wahi chunav. Asli survivor tabhi kaam ka jab placebo ausat se saaf zyada.
@@ -25,4 +25,4 @@ NUMBER-KHAAS hissa (N>5, mahine ka trading din chhod ke — N=1-2 aur 1st tradin
 | share | angle | N | t DISC | t VAL | t HOLD | srot |
 |---|---|---|---|---|---|---|
 | SBIN | tdom | 15 | -2.8 | -1.5 | -1.8 | asli: Quran dhancha: sajda aayat; surah 91 aayat ginti; surah number 15 |
-| BHARTIARTL | tdom | 8 | -2.2 | -2.8 | -0.3 | asli: 2^3; Quran 69:17; surah 1 + 7 aayat |
+| BHARTIARTL | tdom | 8 | -2.2 | -2.8 | -0.3 | asli: 2^3; Quran 69:17; numerology/ganit: Elliott 5+3 |
