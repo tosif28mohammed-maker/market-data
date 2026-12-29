@@ -151,6 +151,11 @@ for an in sorted(set(R.angle) | set(Pl.angle)):
 tv = R[R.angle != 'gap_big'].VAL_ok.sum(); th = R[R.angle != 'gap_big'].HOLD_ok.sum()
 pv = Pl.groupby('plac').VAL_ok.sum().reindex(range(NPL), fill_value=0); ph = Pl.groupby('plac').HOLD_ok.sum().reindex(range(NPL), fill_value=0)
 L += ['', f'KUL (gap_big chhod ke): asli VAL_ok {tv}, HOLD_ok {th} | placebo VAL_ok ausat {pv.mean():.1f} (max {pv.max()}), HOLD_ok ausat {ph.mean():.1f} (max {ph.max()}).', '',
+      '',
+      f'NUMBER-KHAAS hissa (N>5, mahine ka trading din chhod ke — N=1-2 aur 1st trading din pehle se jaane-maane asar hain): '
+      f'asli VAL_ok {int(R[(R.N > 5) & ~R.angle.isin(["tdom", "gap_big"])].VAL_ok.sum())}, HOLD_ok {int(R[(R.N > 5) & ~R.angle.isin(["tdom", "gap_big"])].HOLD_ok.sum())} | '
+      f'placebo VAL_ok ausat {Pl[(Pl.N > 5) & (Pl.angle != "tdom")].groupby("plac").VAL_ok.sum().reindex(range(NPL), fill_value=0).mean():.1f}, '
+      f'HOLD_ok ausat {Pl[(Pl.N > 5) & (Pl.angle != "tdom")].groupby("plac").HOLD_ok.sum().reindex(range(NPL), fill_value=0).mean():.1f}', '',
       '## Teeno daur me tike (HOLD_ok) — number aur uska Quran-srot', '', '| share | angle | N | t DISC | t VAL | t HOLD | srot |', '|---|---|---|---|---|---|---|']
 for _, x in R[R.HOLD_ok].sort_values('t_HOLD', key=abs, ascending=False).head(60).iterrows():
     L.append(f'| {x.unit} | {x.angle} | {x.N} | {x.t_DISC:.1f} | {x.t_VAL:.1f} | {x.t_HOLD:.1f} | {x.srot} |')
