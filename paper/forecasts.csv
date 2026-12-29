@@ -1,0 +1,8 @@
+id,made,asset,metric,op,threshold,horizon_days,prob,base_rate,asset2,why
+Q1-2611,2026-11-25,NIFTY,close_h,>,25819.2,5,0.56,0.529,,base rate VIX 16-18 & >200DMA + expiry tilt
+Q2-2611,2026-11-25,NIFTY,ret_h,>,2.0,20,0.38,0.372,,same bucket base rate
+Q3-2611,2026-11-25,BANKNIFTY,rel_ret_h,>,0.0,5,0.50,0.508,NIFTY,BankNifty vs Nifty 5d
+Q4-2611,2026-11-25,INDIAVIX,close_h,>,17.70,5,0.47,0.452,,VIX above median + event risk
+Q5-2611,2026-11-25,NIFTY,min_close_within,<=,25044.6,10,0.27,0.265,,-3% touch in 10 days
+Q6-2611,2026-11-25,NIFTY,absret_h,>,2.0,5,0.38,0.378,,big 5d move
+E1-2611,2026-11-25,CMD_GOLD,close_h,>=,3400,2,0.92,,,gold weekly close 27 Nov

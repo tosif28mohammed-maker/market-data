@@ -1,3 +1,10 @@
+# >>> 29 Dec 2026 raat — ANDAZA LAB (Tosif: 'andaza kyun chookta hai, khud sudharo')
+- Seekhne ka loop: paper/forecasts.csv (machine-check andaze) -> scripts/andaza_score.py -> data/andaza_score.md (Brier, base rate se tulna). Robot andaza_score.yml roz 4:20 PM Kuwait.
+  Purane 7 andaze (26 Nov) jaanche: Brier 0.191 vs sirf base rate 0.180 -> khabar wali 'jod-tod' ne madad NAHI ki (n chhota). Har hafte 5+ naye andaze likhna.
+- r519 study/research/r519_ta_exits: TA entry + asli nikas (ATR trailing / SMA50 / fix 20) + 10-saude portfolio + Nifty 200 DMA gate, saaf data, RANDOM-entry placebo.
+- r520 study/research/r520_jackpot_alert: kai ishaare ek saath (US-fade + 9:15-9:30 ORB + 20 DMA trend + VIX<=20) asli option bhaav par: ATM kharid / debit spread / futures.
+- Robot andaza_lab.yml (push par / haath se). Doc: 'Behtar andaza' Claude Doc.
+
 # >>> 29 Dec 2026 raat — HYPO LAB (kabhi band nahi, Tosif) + Quran number v2
 - Tosif: hypothetical study kabhi band nahi; sainkdon miracle number + unke tareeke (+,-,x,/), pehle Reliance/top shares par khel ke, phir sab par; naam ka abjad (alif-be), Islami achhe matlab wale naam; duniya ke creative idea (cricket, accounting, 80/20) — jadugar/makkaar/kufr-shirk srot NAHI.
 - study/quran_numbers/number_bank.py -> number_bank.csv (4,406 srot-line, 728 number; badlaav ke baad 2-1000 ke 722 integer 'Quran-number' = isliye jaanch number-agnostic + srot tag).

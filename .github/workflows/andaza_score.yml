@@ -1,0 +1,25 @@
+name: andaza_score
+# 29 Dec 2026: har andaza (paper/forecasts.csv) ka samay poora hone par nateeja + Brier khud bharo -> data/andaza_score.md (seekhne ka loop)
+on:
+  schedule:
+    - cron: '20 13 * * 1-5'   # 4:20 PM Kuwait, bazaar band hone ke baad
+  workflow_dispatch:
+  push:
+    paths: ['paper/forecasts.csv', 'scripts/andaza_score.py']
+permissions:
+  contents: write
+concurrency: { group: andaza_score, cancel-in-progress: false }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: pip install -q pandas numpy
+      - run: python scripts/andaza_score.py
+      - run: |
+          git config user.name "market-data-bot"; git config user.email "actions@users.noreply.github.com"
+          git add paper/forecasts_scored.csv data/andaza_score.md; git commit -m "andaza score $(date -u +%Y-%m-%d)" || echo "no change"
+          for i in 1 2 3 4 5; do git pull --rebase --autostash && git push && break; sleep 7; done

@@ -1,0 +1,8 @@
+id,made,asset,metric,op,threshold,horizon_days,prob,base_rate,asset2,why,outcome,value,brier,brier_base
+Q1-2611,2026-11-25,NIFTY,close_h,>,25819.2,5,0.56,0.529,,base rate VIX 16-18 & >200DMA + expiry tilt,0.0,25670.00,0.31360000000000005,0.279841
+Q2-2611,2026-11-25,NIFTY,ret_h,>,2.0,20,0.38,0.372,,same bucket base rate,0.0,-1.14,0.1444,0.138384
+Q3-2611,2026-11-25,BANKNIFTY,rel_ret_h,>,0.0,5,0.5,0.508,NIFTY,BankNifty vs Nifty 5d,1.0,0.71,0.25,0.242064
+Q4-2611,2026-11-25,INDIAVIX,close_h,>,17.7,5,0.47,0.452,,VIX above median + event risk,0.0,16.10,0.22089999999999999,0.204304
+Q5-2611,2026-11-25,NIFTY,min_close_within,<=,25044.6,10,0.27,0.265,,-3% touch in 10 days,0.0,25607.20,0.0729,0.07022500000000001
+Q6-2611,2026-11-25,NIFTY,absret_h,>,2.0,5,0.38,0.378,,big 5d move,0.0,0.58,0.1444,0.142884
+E1-2611,2026-11-25,CMD_GOLD,close_h,>=,3400.0,2,0.92,,,gold weekly close 27 Nov,1.0,3639.60,0.006399999999999993,
