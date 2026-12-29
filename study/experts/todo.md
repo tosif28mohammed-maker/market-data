@@ -827,3 +827,8 @@ Updated: 2026-12-29 raat (r518)
 - [ ] forward 2026-12-29-santa: 4 Jan 2027 ko bharna
 - [ ] i448: survfree panel me market cap (shares outstanding) itihaas → data_gaps; tab COMBO me turnover/mcap filter
 - [ ] i449: fii_monthly_tapetide 2014-26 se 'saal bhar bikri + aakhri 2 mahine kharid' ke baad agla saal (n chhota)
+
+## IPO (29 Dec 2026)
+- [ ] r518 v2: aakhri din 2:30 PM QIB (robot log se) vs final ka farq naapna jab 20+ IPO jama hon; 50x line theek karo.
+- [ ] Small savings Jan-Mar 2027 dar (31 Dec ghoshna) + FRSB Jan-Jun 2027 dar checklist me bharo.
+- [ ] PSU IPO (SECL, NLC India Renewables) khulne par A-checklist.

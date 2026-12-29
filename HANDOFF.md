@@ -1,3 +1,10 @@
+# >>> 29 Dec 2026 — IPO + chhote nivesh ke mauke (share-market channel thread)
+- Tosif: roz "aaj kya hai" me khule IPO ka apply/skip (kyon) + SGB jaise sarkari/khaas mauke bhi.
+- NAYA robot: scripts/ipo_verdict.py (ipo.yml me; nayi run 2:30 PM IST) -> data/ipo/today.md: har khule IPO ki taaza NSE boli + r518 ishara, aane wale buyback.
+- r518 (717 mainboard IPO 2010-26): aakhri din QIB >=50x -> 87-100% baar listing munafa; QIB <5x -> sikka uchhal. Din-2 ka QIB bekaar (aakhri din chadhta).
+- Checklist: study/ipo_schemes_checklist.md (IPO 10 sawal + schemes table). Claude Doc "IPO aur sarkari nivesh mauke" bhi.
+- 29 Dec faisla: Oswal Cables, Transline -> SKIP jab tak aakhri din QIB >=20x na ho; Shriram Food -> sirf listing (QIB >=50x ho to 1 lot); Conceptia SME -> skip.
+
 # 17 Dec 2026 — research stream (notebook notes/h-research)
 
 17 Dec 2026 handoff (research chat — Tosif ki narazgi ke baad DISHA BADLI). Pehle n00-hub, research/r00-plan (method_v2_datascience_17dec, rule_pass_keep_flex_17dec, rule_main_job_groups_17dec) aur repo study/experts/todo.md (CHAMPION / INDICATOR LAB / GROUP RETEST sections) padho.
