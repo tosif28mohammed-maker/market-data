@@ -15,7 +15,7 @@ MAX = int(os.environ.get('MAX_ARTICLES', '40'))
 UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36',
       'Accept-Language': 'en-IN,en;q=0.9,hi;q=0.8'}
 # kaun sa item poora padhne layak: blog/govt score>=4, news score>=7 (Google News links = redirect, skip)
-MIN_SCORE = {'blog': 4, 'govt': 4, 'news_rss': 7, 'podcast': 6, 'social': 6}
+MIN_SCORE = {'blog': 4, 'govt': 4, 'column': 3, 'news_rss': 7, 'podcast': 6, 'social': 6}   # 29 Dec: column = op-ed/economy lekh
 
 
 def aid(url): return 'art_' + hashlib.sha1(url.encode()).hexdigest()[:11]
@@ -59,7 +59,7 @@ def main():
         try: sc = int(float(r.get('score') or 0))
         except ValueError: sc = 0
         if sc < MIN_SCORE[t] or aid(link) in done: continue
-        cand.append((0 if t in ('govt', 'blog') else 1, -sc, r))
+        cand.append((0 if t in ('govt', 'blog', 'column') else 1, -sc, r))
     cand.sort(key=lambda x: (x[0], x[1]))                    # govt/blog pehle, phir score (stable: naya pehle)
     ok = fail = 0; log = open(DONE, 'a', encoding='utf-8')
     for _, _, r in cand[:MAX]:

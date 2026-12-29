@@ -16,7 +16,9 @@ MAX_TR = int(os.environ.get('MAX_TRANSCRIPTS', '0'))  # 10 Dec 2026 Tosif: cloud
 KEEP = r'(\d+%|\d+ ?(?:dma|ema|sma|rsi|day|din|मिनट|minute|candle)|setup|strategy|stop ?loss|target|entry|exit|breakout|backtest|rule|nifty|bank ?nifty|sensex|' \
        r'rbi|sebi|circular|repo|rate|inflation|cpi|gdp|tariff|export|import|policy|budget|tax|gst|fii|dii|delivery|volume|oi|option|expiry|' \
        r'momentum|value|factor|earnings|results|q[1-4]|margin|crude|gold|silver|copper|dollar|yield|fed|sector|psu|defence|pharma|it |bank|' \
-       r'swing|intraday|scalp|vwap|supertrend|fibonacci|support|resistance|trend|screen|filter|anomal|seasonal|study|data|research|framework)'
+       r'swing|intraday|scalp|vwap|supertrend|fibonacci|support|resistance|trend|screen|filter|anomal|seasonal|study|data|research|framework|' \
+       r'economy|economic|outlook|growth|capex|demand|consumption|manufactur|infrastructure|future|2030|decade|theme|transition|shortage|' \
+       r'arthvyavastha|अर्थव्यवस्था|मंदी|महंगाई|निवेश|remittance|opec|oil)'   # 29 Dec: columns/economy/future bhi rakho
 DROP = r'(motivat|life ?story|journey|struggle|debt|कर्ज|crore se|lakh se|zero to|from \d+ to|millionaire|\brich\b|luxury|car tour|house tour|vlog|' \
        r'podcast with|my story|meri kahani|giveaway|course launch|webinar|join (?:my|our)|telegram|referral|shorts|#shorts|reaction|roast|' \
        r'live stream|livestream|q ?& ?a|\bama\b|celebrat|birthday|wedding|reels|meme|funny|prank|interview with (?:the )?(?:richest|youngest)|' \

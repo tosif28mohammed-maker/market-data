@@ -48,6 +48,7 @@ BILKUL MAT LIKHO: bolne wale ki life story, kitna kamaya/karz ('X se Y crore'), 
 aur aam salah jo sab dete hain (discipline, emotions, 1:2 risk-reward, diversify, long term).
 LOGICAL baatein bhi nikalo (Tosif 28 Nov): agar koi khaas soch/siddhant hai jo number se test na ho par investment chunne me kaam aaye
 (jaise 'aise business chuno jo saalon tak nahi badalte - food/FMCG; tez badalti technology wale auto me lambi kamai kam'), to use kind='logical' rakho, testable='no'.
+COLUMN/ARTICLE/REPORT ho (economy, policy, future, op-ed) to detailed_notes ke PEHLE 2 point ye ho (Tosif 29 Dec): 'LEKHAK ASAL ME KYA KEH RAHA: <ek line>' aur 'PAISA KAISE: <kaun sa sector/share/asset, kab tak, kya sach hona chahiye, kya galat kar dega>'. Is soch ko kind='logical', group='long_term' ya 'macro' ke rule me bhi daalo.
 Har niyam ka group bhi do: long_term | buy_sell | multibagger | fno | intraday | futures | gold | macro | other.
 Bade naam (Buffett, Jhunjhunwala...) ka quote ho to verified='source me saaf' ya 'sirf kaha-suna' likho.
 Har niyam ko point-by-point, numbers ke saath likho (jaise '20 EMA ke upar 3 din close', 'subah 9:15-9:30 ke high ke upar entry').
