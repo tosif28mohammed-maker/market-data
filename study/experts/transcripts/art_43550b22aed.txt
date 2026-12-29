@@ -1,0 +1,14 @@
+video: https://tradingqna.com/t/understanding-new-things-added-in-market-depth-and-stock-options-expiry/200473
+title: Understanding new things added in market depth and stock options expiry
+channel: TradingQnA (article)
+
+Trading Q&A by Zerodha - All your queries on trading and markets answered Understanding new things added in market depth and stock options expiry
+Aditya_Gupta December 29, 2026, 10:53am 1 There are three things which are added in market depth. Reference price, Indicative close, and indicative settlement. Indicative close is i believe the post CAS rate. Reference price should be the VWAP of last 30 minutes. And if that is the case then indicative settlement and reference price should be same. But they are not. For almost every stock, there is difference between Indicative settlement and reference price. For example, check SBIN today’s market depth. Indicative settlement is at 1080.60 but reference price comes out to be 1081.80. Indicative settlement must also be derived from last 30 minutes average then why it is not equal to reference price. Please elaborate.
+And secondly, the options trading getting stopped at 3.30pm is only for index options? Because stock options could be traded till 3.45pm.
+And further, stock will be physically settled at which price. Reference price?
+The reference price for the Closing Auction Session (CAS) is the Volume-Weighted Average Price (VWAP) of trades executed between 3:15 PM and 3:30 PM , which sets the ±3% price band for the auction.
+The indicative settlement price is based on the last 30 min VWAP.
+Stocks will settle at the indicative settlement price.
+Stock option and future will tade till 3.45 PM.
+thanks. so for stock option expiry days, i have to look at indicative settlement price only? and that is the price at which contracts got settled?
+December 29, 2026, 11:39am 4 Yes, it’s correct. Additionally can check here too.
