@@ -47,7 +47,8 @@ kitni purani, kaunsa run fail), bazaar mode, holdings faisla, khareed, paper me 
 Sach: kachchi group_retest ke 351 'SUCCESS' me zyada tar tukka/survivor-bias; saaf data + holdout par abhi sirf ~2 niyam tikte hain (AAJ.md section 5).
 
 ## Khule (Tosif ke jawab baaki)
-- TOSIF_LIST A11 (2)-(9): paper lines band karna (USNIGHT, GAPBOUNCE, TRENDDAY, EQ_DIP, Nifty USFADE, ORB...). 28 Dec: sirf (1) GAPFADE stop haan; baaki alag se poochna.
+- 29 Dec: Tosif ne study/paper ke liye poori permission di (har baar poochna nahi). A11 faisla TOSIF_LIST me: USNIGHT band; baaki live nateeje par chalu.
+- Yahoo ka roz ka din kabhi ghanton late/adhoora aata hai (29 Dec: 18:19 UTC poora, 19:00 UTC nahi). daily ab tabhi 'ho gaya' likhta hai jab Nifty + daily_all dono me aaj ka din ho.
 
 ---
 

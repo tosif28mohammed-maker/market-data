@@ -66,7 +66,8 @@ jobs:
       - run: |
           git config user.name "market-data-bot"
           git config user.email "actions@users.noreply.github.com"
-          TZ=Asia/Kolkata date +%F > data/DAILY_DONE.txt
+          # 'ho gaya' tabhi jab aaj ka poora data aa gaya (Yahoo kabhi ghanton baad deta hai) -> warna agla backup samay phir chalega
+          python -c "import pandas as pd,datetime as d;t=(d.datetime.utcnow()+d.timedelta(hours=5.5)).date();n=pd.read_csv('data/NIFTY.csv').date.iloc[-1][:10];a=str(pd.read_csv('data/daily_all/close.csv.gz',usecols=[0]).iloc[-1,0])[:10];print('nifty',n,'daily_all',a);open('data/DAILY_DONE.txt','w').write(str(t) if n==a==str(t) else 'adhoora '+str(t))"
           git add data paper
           git commit -m "data $(date -u +%Y-%m-%d)" || echo "no change"
           for i in 1 2 3 4 5; do git pull --rebase -X theirs && git push && break; echo "push retry $i"; sleep $((i*15)); done
