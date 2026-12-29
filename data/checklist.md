@@ -8,8 +8,8 @@
 - अगली monthly expiry: Tue 29 Dec → अगला दिन Wed 30 Dec (Up दिन). छुट्टियाँ: 
 
 ## 2. बाज़ार की हालत (mode)
-- Nifty 25,391: 200 DMA 24,021 से +5.7% (ऊपर — पूरा size); 10 दिन -2.0%; 52w high से -3.6%; 10-महीने SMA ऊपर (ETF रखो)
-- VIX 12.9 → Nifty अगले 20 दिन ±5% में रहने का मौका ~83% (f29); असल हलचल VIX से कम ~79% बार (f30)
+- Nifty 25,223: 200 DMA 24,024 से +5.0% (ऊपर — पूरा size); 10 दिन -2.7%; 52w high से -4.2%; 10-महीने SMA ऊपर (ETF रखो)
+- VIX 13.1 → Nifty अगले 20 दिन ±5% में रहने का मौका ~83% (f29); असल हलचल VIX से कम ~79% बार (f30)
 - 🟢 Sensex 18-महीने ROC -2% (−10..+10 = लंबी खरीद का अच्छा zone: इतिहास में अगले 12 महीने औसत +20%, 89% बार ऊपर, f84) → core/ETF किश्तें जारी
 - Breadth (गहरे dip वाले शेयर) 6.8%; पिछले 5: 8%, 7%, 8%, 8%, 7%
 
@@ -31,15 +31,15 @@
   - BBOX: 1H+2H+3H+4H | भाव 984.8 | बेच (MA) ~1060.42 | 52w +91%
   - NELCAST: 1H+2H+3H+4H | भाव 189.31 | बेच (MA) ~205.32 | 52w +80%
   - KRISHNADEF: 1H+2H+3H+4H | भाव 1401.3 | बेच (MA) ~1491.53 | 52w +76%
-  - IDEAFORGE: 1H+2H+3H+4H | भाव 825.5 | बेच (MA) ~872.58 | 52w +74%
+  - IDEAFORGE: 1H+2H+3H+4H | भाव 825.5 | बेच (MA) ~873.05 | 52w +74%
   - FCL: 1H+2H+3H+4H | भाव 42.44 | बेच (MA) ~45.79 | 52w +73%
   - MAWANASUG: 1H+2H+3H+4H | भाव 144.97 | बेच (MA) ~157.59 | 52w +70%
   - CNL: 1H+2H+3H+4H | भाव 1179.5 | बेच (MA) ~1271.8 | 52w +60%
-- ज़ोन के पास (2% के अंदर) — यहाँ LIMIT BUY लगा सकते हो: IDEAFORGE 1H SMA50 @825.39; NH 4H SMA20 @1920.98; LGEINDIA 4H EMA10 @1621.43; BLUSPRING 1H EMA50 @132.13; GRAPHITE 1H SMA50 @769.35; MANGLMCEM 4H EMA10 @923.35; PATELRMART 4H EMA10 @232.76; CEIGALL 1H SMA50 @368.19; HAL 1H EMA50 @5446.23; KRISHNADEF 1H EMA50 @1399.87
+- ज़ोन के पास (2% के अंदर) — यहाँ LIMIT BUY लगा सकते हो: BLUSPRING 1H EMA50 @132.12; NH 4H SMA20 @1921.07; GRAPHITE 1H SMA50 @769.39; CEIGALL 4H SMA20 @368.24; HAL 1H EMA50 @5447.14; MANGLMCEM 4H EMA10 @923.37; PATELRMART 4H EMA10 @232.78; KRISHNADEF 1H EMA50 @1400.04; ZENTEC 1H EMA50 @1820.81; KAPSTON 1H EMA50 @119.44
 - नियम: 4H SMA20 और 1H EMA50 पक्के (2021-26 + Nov23 दोनों में); 2H/3H अभी जाँच बाकी. बेच = उस MA पर, या 20 कारोबारी दिन; stop -8%. MA को ऊपर पार करना (cross) = फेल, उस पर नहीं खरीदना.
 
 ## 3c. Option / Future — सिर्फ़ सुरक्षित (defined-risk)
-- Weekly expiry Tue 05 Jan. VIX 12.9. 1 दिन का 1σ = ±207 अंक
+- Weekly expiry Tue 05 Jan. VIX 13.1. 1 दिन का 1σ = ±208 अंक
 - आज option का दिन नहीं — iron condor सिर्फ़ weekly expiry से ठीक पहले वाले दिन की closing पर (f75: 5 दिन पहले लेने पर घाटा)
 - नहीं करना: naked option बेचना, option खरीदना (study फेल), future (आपकी पूँजी के हिसाब से margin/जोखिम बड़ा). share के options (spread भी) नहीं — study में bull put/iron condor घाटे में. Paper में पुराना नियम (8-25 दिन): naked strangle -₹10.5k, iron condor -₹7.1k
 

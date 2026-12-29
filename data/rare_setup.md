@@ -2,7 +2,7 @@
 
 Niyam (user 13 Nov): intraday/futures roz NAHI. Sirf jab kai cheezein ek saath milein. Ye PAPER hai, asli order nahi.
 
-Bazaar: Nifty 200 DMA upar ✅ | 10 din -2.0%  | breadth 7%  → bazaar shart adhoori — aaj bada mauka nahi
+Bazaar: Nifty 200 DMA upar ✅ | 10 din -2.7%  | breadth 7%  → bazaar shart adhoori — aaj bada mauka nahi
 
 ## Aaj bada mauka: NAHI — bazaar shart nahi; koi share saari shartein poori nahi karta
 

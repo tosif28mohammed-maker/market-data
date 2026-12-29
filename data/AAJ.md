@@ -1,12 +1,10 @@
-# Aaj kya hai — robot ka ek page (30 Dec 2026, 00:56 IST)
+# Aaj kya hai — robot ka ek page (30 Dec 2026, 01:12 IST)
 
 Yeh page khud banta hai (scripts/aaj_report.py). Sirf saar; poori jaankari har line ki file me.
 
-> ⚠️ DHYAN: 1 cheez purani ya adhoori hai (neeche ⚠️ dekho). Is page ka faisla us hisaab se padho.
-
 ## 1. Robot sehat
 - Fail run (24 ghante): koi nahi ✅
-- ⚠️ bhav Nifty/index: 28 Dec — 29 Dec ka chahiye tha (chhutti ho to theek)
+- ✅ bhav Nifty/index: 29 Dec
 - ✅ bhav sab share (faisla isi se): 29 Dec
 - ✅ bhav Nifty 5-min: 29 Dec
 - ✅ faisla (holdings + khareed): 30 Dec 00:44
@@ -21,7 +19,7 @@ Yeh page khud banta hai (scripts/aaj_report.py). Sirf saar; poori jaankari har l
 - ✅ niyam jaanch (saaf data): 29 Dec 12:49
 
 ## 2. Bazaar aur aapki holdings
-Mode:  😐 शांत | Nifty 25,391 (200 DMA ऊपर: पूरा size) | VIX 12.9 | breadth 7%
+Mode:  😐 शांत | Nifty 25,223 (200 DMA ऊपर: पूरा size) | VIX 13.1 | breadth 7%
 
 - **NAVINFLUOR** 1 @8730.62 → 11730.00 (+34.4%): 🟡 HOLD (तेज़ी trade, fixed target नहीं) — stop 9500 close पर; 20 दिन पर review; 37 दिन हुए — review
 - **SHYAMMETL** 8 @1252.96 → 1241.50 (-0.9%): 🟡 HOLD (तेज़ी trade, fixed target नहीं) — stop 1165 close पर; 20 दिन पर review; 37 दिन हुए — review
@@ -37,7 +35,7 @@ Mode:  😐 शांत | Nifty 25,391 (200 DMA ऊपर: पूरा size) |
 - **MAWANASUG** (B) score 6: LIMIT 103 @145.0 | stop 130.5 (close पर) | target 161.4 — uptrend में 2-3 दिन गिरावट, RSI2 6 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); daily 20 DMA से -10%; 52w +70% (f43/f58)
 - **INDSWFTLAB** (A) score 5: LIMIT 52 @284.4 | stop 256.0 (close पर) | target 318.0 — uptrend में 2-3 दिन गिरावट, RSI2 4 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); daily 20 DMA से -11%; 52w +206% (f43/f58); ⚠️ 5 दिन में volume 2x के साथ -5%+ गिरा = खबर वाली गिरावट, खबर जाँचो (f41); (sirf jaankari, score nahi) | Tickertape (2026-12-14): analyst kam
 - **SHREEJISPG** (A) score 5: LIMIT 19 @760.0 | stop 684.0 (close पर) | target 910.9 — uptrend में 2-3 दिन गिरावट, RSI2 6 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); daily 20 DMA से -17%; 52w +137% (f43/f58); ⚠️ 5 दिन में volume 2x के साथ -5%+ गिरा = खबर वाली गिरावट, खबर जाँचो (f41); (sirf jaankari, score nahi) | Tickertape (2026-12-14): ⚠️ promoter bech raha (3m), insider bikri (3m), analyst kam
-- **WHEELS** (A) score 5: LIMIT 7 @2066.7 | stop 1860.0 (close पर) | target 2201.1 — uptrend में 2-3 दिन गिरावट, RSI2 2 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); 52w +141% (f43/f58); (sirf jaankari, score nahi) | Tickertape (2026-12-14): ⚠️ promoter bech raha (3m), analyst kam
+- **WHEELS** (A) score 5: LIMIT 7 @2067.1 | stop 1860.4 (close पर) | target 2201.1 — uptrend में 2-3 दिन गिरावट, RSI2 2 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); 52w +141% (f43/f58); (sirf jaankari, score nahi) | Tickertape (2026-12-14): ⚠️ promoter bech raha (3m), analyst kam
 - नतीजे पास होने से रुको: STYLEBAAZA (नतीजे 01 Jan)
 
 ## 4. Paper trading (asli samay)

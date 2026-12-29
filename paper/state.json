@@ -1,5 +1,5 @@
 {
- "last": "2026-12-28",
+ "last": "2026-12-29",
  "open": [
   {
    "id": "T00599",
@@ -9,12 +9,12 @@
    "qty": 531,
    "signal_date": "2026-11-19",
    "sl": 171.68,
-   "target": 190.31,
+   "target": 189.88,
    "note": "SMA 56: दूरी -6.4% (सीमा -6.1%); 2021-26 जीत 71%; RSI 40; MACD नीचे (मुड़ रहा); BB %B 0.15; 50 SMA नीचे, 200 SMA नीचे; 52w high से -27%; support 185.3 / resistance 208.9, volume 1.1x",
    "entry_date": "2026-11-20",
    "entry_price": 188.05,
-   "days": 24,
-   "mark": -5857.0
+   "days": 25,
+   "mark": -4540.0
   },
   {
    "id": "T00774",
@@ -28,7 +28,7 @@
    "note": "dist -2.9% (limit -2.4%)",
    "entry_date": "2026-12-11",
    "entry_price": 1985.1,
-   "days": 11
+   "days": 12
   },
   {
    "id": "T00817",
@@ -42,7 +42,7 @@
    "note": "dist -3.4% (limit -3.4%)",
    "entry_date": "2026-12-17",
    "entry_price": 1074.0,
-   "days": 7
+   "days": 8
   },
   {
    "id": "T00821",
@@ -56,7 +56,7 @@
    "note": "dist -6.0% (limit -4.9%)",
    "entry_date": "2026-12-18",
    "entry_price": 1098.2,
-   "days": 6
+   "days": 7
   },
   {
    "id": "T00822",
@@ -70,79 +70,7 @@
    "note": "dist -4.6% (limit -4.2%)",
    "entry_date": "2026-12-18",
    "entry_price": 885.0,
-   "days": 6
-  },
-  {
-   "id": "T00880",
-   "strategy": "OPT_SELL",
-   "symbol": "NIFTY 24950PE/25950CE",
-   "side": "Sell",
-   "qty": 65,
-   "entry_date": "2026-12-22",
-   "entry_price": 68.52,
-   "entry_val": -68.51665611074714,
-   "legs": [
-    [
-     "C",
-     25950,
-     -1,
-     "2026-12-29"
-    ],
-    [
-     "P",
-     24950,
-     -1,
-     "2026-12-29"
-    ]
-   ],
-   "expiry": "2026-12-29",
-   "days": 3,
-   "sl": null,
-   "target": null,
-   "note": "credit 68.5 pts, VIX 13.4",
-   "mark": 4342.0
-  },
-  {
-   "id": "T00881",
-   "strategy": "HEDGE_IC",
-   "symbol": "NIFTY 24950PE/25950CE +wings",
-   "side": "Sell",
-   "qty": 65,
-   "entry_date": "2026-12-22",
-   "entry_price": 50.52,
-   "entry_val": -50.52117772896702,
-   "legs": [
-    [
-     "C",
-     25950,
-     -1,
-     "2026-12-29"
-    ],
-    [
-     "P",
-     24950,
-     -1,
-     "2026-12-29"
-    ],
-    [
-     "C",
-     26250,
-     1,
-     "2026-12-29"
-    ],
-    [
-     "P",
-     24650,
-     1,
-     "2026-12-29"
-    ]
-   ],
-   "expiry": "2026-12-29",
-   "days": 3,
-   "sl": null,
-   "target": null,
-   "note": "credit 50.5 pts, VIX 13.4",
-   "mark": 3175.0
+   "days": 7
   },
   {
    "id": "T00882",
@@ -156,7 +84,7 @@
    "note": "dist -5.5% (limit -4.9%)",
    "entry_date": "2026-12-23",
    "entry_price": 201.78,
-   "days": 3
+   "days": 4
   },
   {
    "id": "T00895",
@@ -170,14 +98,68 @@
    "note": "dist -6.4% (limit -4.6%)",
    "entry_date": "2026-12-28",
    "entry_price": 894.3,
-   "days": 1
+   "days": 2
+  },
+  {
+   "id": "T00914",
+   "strategy": "FUT_EXP",
+   "symbol": "NIFTY",
+   "side": "Long",
+   "qty": 65,
+   "entry_date": "2026-12-29",
+   "entry_price": 25223.3,
+   "sl": null,
+   "target": null,
+   "days": 0,
+   "note": "expiry-day close (mahina)"
+  },
+  {
+   "id": "T00915",
+   "strategy": "HEDGE_IC",
+   "symbol": "NIFTY 24750PE/25700CE +wings",
+   "side": "Sell",
+   "qty": 65,
+   "entry_date": "2026-12-29",
+   "entry_price": 40.71,
+   "entry_val": -40.71265601019809,
+   "legs": [
+    [
+     "C",
+     25700,
+     -1,
+     "2027-01-05"
+    ],
+    [
+     "P",
+     24750,
+     -1,
+     "2027-01-05"
+    ],
+    [
+     "C",
+     25900,
+     1,
+     "2027-01-05"
+    ],
+    [
+     "P",
+     24550,
+     1,
+     "2027-01-05"
+    ]
+   ],
+   "expiry": "2027-01-05",
+   "days": 0,
+   "sl": null,
+   "target": null,
+   "note": "credit 40.7 pts, VIX 13.1"
   }
  ],
  "pending": [],
- "seq": 912,
+ "seq": 915,
  "gap_last": "2026-12-29",
- "usfade_last_BANKNIFTY": "2026-12-28",
- "usfade_last_NIFTY": "2026-12-28",
- "usfadeopt_last": "2026-12-28",
- "usfadeS_last_BANKNIFTY": "2026-12-28"
+ "usfade_last_BANKNIFTY": "2026-12-29",
+ "usfade_last_NIFTY": "2026-12-29",
+ "usfadeopt_last": "2026-12-29",
+ "usfadeS_last_BANKNIFTY": "2026-12-29"
 }
