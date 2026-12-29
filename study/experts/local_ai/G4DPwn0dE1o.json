@@ -1,0 +1,38 @@
+{
+ "video_id": "G4DPwn0dE1o",
+ "url": "https://www.youtube.com/watch?v=G4DPwn0dE1o",
+ "title": "10 and 20 EMA Bumper strategy",
+ "channel": "Anant Ladha",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-29 12:09",
+ "result": {
+  "title": "10 and 20 EMA Bumper strategy",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Explanation of EMA and how to calculate 10-day and 20-day EMA.",
+   "Importance of 10-day and 20-day EMA in identifying trends and potential trades."
+  ],
+  "rules": [
+   {
+    "rule": "When 10-day EMA is below 20-day EMA, it indicates a negative momentum and a bearish setup. Entry is made when a green candle appears, and the stop-loss is placed at the previous candle's close. Target is 1:2 or 1:3 risk-reward ratio.",
+    "type": "positional",
+    "market": "stock/index",
+    "timeframe": "daily/swing",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "previous candle's close",
+    "conditions": "10-day EMA below 20-day EMA, green candle",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "momentum",
+    "verified": ""
+   }
+  ]
+ }
+}
