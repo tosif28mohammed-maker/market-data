@@ -1,5 +1,5 @@
 # Source study — todo (कुछ भी भूलना नहीं)
-Updated: 2026-12-16 raat (r278+)
+Updated: 2026-12-29 raat (r518)
 
 ## Robot (GitHub) — दिया हुआ
 - [x] 22 Nov 22:15 Tosif: **पहले किताबें, YouTube बाद में.** gemini_reader अब: Tosif links → books (हर run 8 हिस्से तक) → YouTube queue सिर्फ़ सारी किताबें ख़त्म होने के बाद. World scan reader के बाद.
@@ -15,6 +15,8 @@ Updated: 2026-12-16 raat (r278+)
 - [ ] FII/DII रोज़ाना इतिहास (NW-01 के लिए) — robot script: NSE/NSDL archive से data/fii_dii.csv भरना
 
 ## Claude — हल्का (अभी/अगला run)
+- [ ] r518 T2 (AI-D00476 F&O inclusion): asli NSE ghoshna tareekhen (data_gaps G-FNOADD) aane par dobara test; post-inclusion 60d underperformance (HOLD −3.6% t−2) forward watch
+- [ ] AI-7652F6 (VIX 3 din gire + 1m low → crash nahi): TQ-VIX200 ke saath robot test
 - [ ] i446 (r515): survivorship-मुक्त panel पर '6 हफ़्ते तेज़ी + ATH' बनाम सिर्फ़ ATH अंतर का t-stat; ≥3 हो तो champion momentum sleeve filter जाँच
 - [ ] AI-57F889/22E465 (5-min सबसे कम volume उलटी candle) — intraday_hist stock 5-min हो तो robot test
 - [ ] Quant India (Substack) लगातार 403 — sources.csv में बंद करने पर विचार / दूसरा feed

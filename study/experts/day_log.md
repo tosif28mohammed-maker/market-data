@@ -808,3 +808,11 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - r517 (i447) Santa window (Dec aakhri 5 + Jan pehle 2): Sensex excess +2.36% t4.4, Nifty +1.46 t2.6, par 2012-23 ~+1%, holdout 2024 +1.4 / 2025 0.0 → UNCLEAR, forward/2026-12-29-santa (4 Jan 2027).
 - Books: sab robot samay par (champion_paper 12:52 Kuwait); loss review 29 Dec: 1 intraday sauda GAPBOUNCE +570, koi ghaata nahi. Forward due aaj: koi nahi.
 - World: FPI Dec +31,958 cr (primary 46%), 2026 −1.06 lakh cr. Event log +5, chain fii-rotation gehri, idea i447-i450 (r01b-idea-bank-extra).
+
+## 29 Dec 2026 21:11 source run (r518)
+- Robot: collector 87 source, 325 naye (205 rakhe), sirf Quant India (403) fail; AI padhai chalu (rules_ai 29 Dec 255 niyam).
+- 255 AI-niyam dekhe, 15 claim darj (~110 level tips chhode; RSI2/sweep/short-option family pehle se jaanchi).
+- r518 T1 Trading Chanakya ETF momentum (1/3/6/12m rank, top2/top6 masik): 55 index 2016-26 TOP2 9.6% / TOP6 14.1% vs Nifty 13.6%, random se behtar nahi, HOLD −2.3/−0.7 vs +2.3 → बेकार.
+- r518 T2 CNBC 'F&O inclusion ghoshna par kharid': shamil se pehle 22d excess +4.1% t5.1 (DEV), momentum-matched control ke baad +1.85% t2.5, HOLD −0.44%; shamil ke baad 60d HOLD −3.6% t−2 → अभी analysis में (asli ghoshna tareekh chahiye, G-FNOADD).
+- r518 T3 'bank lagataar 7-10 din gire to kharid': 5/20d excess −0.4/−0.95% (t −1.8/−2.2), bounce nahi → बेकार.
+- काम का: kuch nahi; champion/PLAYBOOK/paper nahi badla.
