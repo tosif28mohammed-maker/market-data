@@ -54,6 +54,8 @@ for s in U:
     rows.append(dict(symbol=s, company=names.get(s, ''), price=round(px[s], 2), liq=liq.get(s), industry=g('industry', ''), sector=g('sector', ''),
                      trend=trend, hi52_pct=round(hi52.get(s, np.nan) * 100), andaza_dec=dec, fscore=fscore, cls=cls,
                      achha='; '.join(good), kharab='; '.join(bad), mcap_cr=round(g('marketCap', 0) / 1e7) if pd.notna(g('marketCap')) else np.nan))
+if not rows:   # 29 Dec: adhoora data -> purani penny list mat mitao
+    print('penny: aaj koi share nahi mila (data adhoora?), skip'); raise SystemExit(0)
 D = pd.DataFrame(rows).sort_values(['cls', 'fscore'], ascending=[True, False])
 D.to_csv(P('data', 'penny.csv'), index=False)
 # ---- kaam + chalane wale (Yahoo profile), sirf achhe/nazar wale, 30 din cache ----

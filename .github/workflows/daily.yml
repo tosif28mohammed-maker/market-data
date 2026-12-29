@@ -1,19 +1,41 @@
 name: daily-market-data
 on:
   schedule:
-    - cron: '30 11 * * 1-5'   # 11:30 UTC = 5:00 PM India, Monday-Friday (after market close)
+    # 29 Dec 2026: ':30' wala cron GitHub par 6-10 ghante late chalta tha aur kuch din (19 Dec, 26 Dec) chala hi nahi.
+    # Ab 3 alag samay (bheed se bache minute); jo pehle chale wahi kaam kare, baaki 'guard' se ruk jaate hain.
+    - cron: '7 11 * * 1-5'    # 4:37 PM India
+    - cron: '41 13 * * 1-5'   # 7:11 PM India (backup)
+    - cron: '19 16 * * 1-5'   # 9:49 PM India (backup)
   workflow_dispatch: {}        # also a "Run workflow" button for manual runs
 permissions:
   contents: write
+concurrency: { group: daily, cancel-in-progress: false }
 jobs:
-  fetch:
+  guard:
     runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.g.outputs.run }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: data/DAILY_DONE.txt, sparse-checkout-cone-mode: false }
+      - id: g
+        run: |
+          today=$(TZ=Asia/Kolkata date +%F)
+          done_=$(cat data/DAILY_DONE.txt 2>/dev/null | head -1)
+          if [ "${{ github.event_name }}" = schedule ] && [ "$done_" = "$today" ]; then echo "aaj ($today) ho chuka - skip"; echo "run=false" >> $GITHUB_OUTPUT; else echo "run=true" >> $GITHUB_OUTPUT; fi
+  fetch:
+    needs: guard
+    if: needs.guard.outputs.run == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: '3.11' }
       - run: pip install yfinance pandas
       - run: PYTHONPATH=scripts python scripts/fetch.py
+      # 29 Dec: sab A/B share ki taaza table (pehle alag scan.yml karta tha, uske late/adhoore chalne se decision khaali bana)
+      - run: python scripts/fetch_daily_all.py || echo 'daily_all failed (purani table se chalega)'
       - run: python scripts/gapday.py || echo 'gapday failed'
       - run: pip install requests && python scripts/fii_dii.py || echo 'fii failed'
       - run: python scripts/corp_actions.py || echo 'corp failed'
@@ -39,6 +61,7 @@ jobs:
       - run: |
           git config user.name "market-data-bot"
           git config user.email "actions@users.noreply.github.com"
+          TZ=Asia/Kolkata date +%F > data/DAILY_DONE.txt
           git add data paper
           git commit -m "data $(date -u +%Y-%m-%d)" || echo "no change"
           for i in 1 2 3 4 5; do git pull --rebase -X theirs && git push && break; echo "push retry $i"; sleep $((i*15)); done

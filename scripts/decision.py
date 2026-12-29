@@ -139,7 +139,7 @@ for s in AB:
     rows.append(dict(symbol=s, liq=liq[s], score=sc, families=len(fam), fam='+'.join(sorted(fam)), close=round(px, 2), entry=entry,
                      stop=stop, target=tgt, qty=int(cfg['per_trade'] // entry), plan=plan, why='; '.join(why),
                      results=(res.strftime('%d %b') if res is not None and not pd.isna(res) else ''), ret52=round(float(np.nan_to_num(r250.get(s, 0))) * 100)))
-D = pd.DataFrame(rows)
+D = pd.DataFrame(rows, columns=['symbol', 'liq', 'score', 'families', 'fam', 'close', 'entry', 'stop', 'target', 'qty', 'plan', 'why', 'results', 'ret52'])  # 29 Dec: khaali din par bhi header (warna 4 robot fail)
 if len(D):
     D = D.sort_values(['score', 'families', 'ret52'], ascending=False)
 D.to_csv(os.path.join(R, 'data', 'decision.csv'), index=False)

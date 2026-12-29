@@ -1,7 +1,6 @@
 name: scan-data
 on:
-  schedule:
-    - cron: '45 10 * * 1-5'   # 4:15 PM India
+  # 29 Dec 2026: roz ka kaam ab daily.yml khud karta hai (fetch_daily_all.py) - yeh sirf haath se chalane ke liye
   workflow_dispatch: {}
 permissions: { contents: write }
 jobs:

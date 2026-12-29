@@ -16,5 +16,31 @@ for i in range(0, len(syms), 100):
         x.index = pd.to_datetime(x.index).tz_localize(None).normalize()
         for k in out: out[k][s] = x[k]
     time.sleep(1)
-for k, v in out.items(): pd.DataFrame(v).sort_index().round(3).to_csv(os.path.join(D, f'{k.lower()}.csv.gz'), compression='gzip')
-print('stocks', len(out['Close']))
+# 29 Dec 2026 fix: Yahoo ki batch download kabhi aakhri din sirf 2-4 share deti hai (28 Dec: 2/1415) -> poori table ka aakhri din
+# khaali, decision.csv khaali, aage ke 4 robot fail. (1) jin share ka aakhri din nahi aaya unhe chhote batch me dobara lo,
+# (2) phir bhi jo aakhri din(s) aadhe se kam share par hon unhe hata do (agli run me poora aa jaayega).
+if out['Close']:
+    last = max(x.index.max() for x in out['Close'].values() if len(x))
+    miss = [s for s, x in out['Close'].items() if not len(x) or x.index.max() < last]
+    if 0 < len(miss) < len(out['Close']):
+        print('aakhri din', last.date(), 'nahi aaya', len(miss), 'share -> chhote batch me dobara')
+        for i in range(0, len(miss), 20):
+            part = miss[i:i + 20]
+            try: df = yf.download([f'{s}.NS' for s in part], period='1mo', interval='1d', auto_adjust=False, progress=False, threads=False, group_by='ticker')
+            except Exception as e: print(e); continue
+            for s in part:
+                try: x = df[f'{s}.NS'].dropna(subset=['Close'])
+                except Exception: continue
+                x.index = pd.to_datetime(x.index).tz_localize(None).normalize()
+                for k in out:
+                    old = out[k].get(s)
+                    out[k][s] = x[k] if old is None or not len(old) else pd.concat([old[old.index < x.index.min()], x[k]])
+            time.sleep(1)
+tabs = {k: pd.DataFrame(v).sort_index().round(3) for k, v in out.items()}
+if len(tabs['Close']):
+    cov = tabs['Close'].notna().sum(axis=1); ref = cov.iloc[:-5].median() if len(cov) > 10 else cov.max()
+    while len(cov) and cov.iloc[-1] < 0.5 * ref:
+        print('adhoora aakhri din hataya:', cov.index[-1].date(), int(cov.iloc[-1]), 'share /', int(ref)); cov = cov.iloc[:-1]
+    tabs = {k: t.loc[t.index <= cov.index[-1]] for k, t in tabs.items()}
+for k, t in tabs.items(): t.to_csv(os.path.join(D, f'{k.lower()}.csv.gz'), compression='gzip')
+print('stocks', len(out['Close']), 'last day', tabs['Close'].index[-1].date() if len(tabs['Close']) else '-')

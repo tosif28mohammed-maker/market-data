@@ -66,7 +66,7 @@ JF = P('paper', 'rare_fut_journal.csv')
 cols = ['open_date', 'symbol', 'lot', 'lot_src', 'entry', 'stop', 'target', 'margin', 'status', 'close_date', 'exit', 'days',
         'fut_pnl', 'fut_pct_margin', 'cash_pnl', 'why']
 def load_update(JF):
-    J = pd.read_csv(JF) if os.path.exists(JF) else pd.DataFrame(columns=cols)
+    J = pd.read_csv(JF, dtype={k: 'object' for k in ('open_date', 'symbol', 'lot_src', 'status', 'close_date', 'why')}) if os.path.exists(JF) else pd.DataFrame(columns=cols)  # 29 Dec: pandas 3 me khaali close_date float ban kar 4 Dec se robot tod raha tha
     for i, t in J[J.status == 'OPEN'].iterrows():
         s = t.symbol
         if s not in C.columns: continue

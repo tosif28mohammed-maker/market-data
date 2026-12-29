@@ -33,6 +33,8 @@ r63 = last(ret(63)); m = last(liq) & r63.notna()
 indm = r63[m].groupby(ind[m]).transform('median')
 FE['ind_r63'] = indm.reindex(a.columns); FE['r63_vs_ind'] = r63 - FE['ind_r63']
 D = pd.DataFrame(FE)[m].replace([np.inf, -np.inf], np.nan)
+if len(D) < 50:   # 29 Dec: adhoora data (aakhri din kuch hi share) -> purana andaza mat mitao
+    print('andaza: sirf', len(D), 'share ka data, aaj skip'); raise SystemExit(0)
 for k in X: D[k] = D[k].rank(pct=True)
 D[X] = D[X].fillna(0.5)
 today = a.index[-1]
