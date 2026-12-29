@@ -1,0 +1,38 @@
+{
+ "video_id": "qEvmcSZVbf8",
+ "url": "https://www.youtube.com/watch?v=qEvmcSZVbf8",
+ "title": "SECRET LOW RISK OPTION SELLING STRATEGY | NIFTY | SENSEX | INTRADAY | STOCKSHODH",
+ "channel": "StockShodh",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-29 13:49",
+ "result": {
+  "title": "SECRET LOW RISK OPTION SELLING STRATEGY | NIFTY | SENSEX | INTRADAY | STOCKSHODH",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions the importance of using OI data, especially for 1-2 days.",
+   "The strategy involves selling options based on OI and price bias."
+  ],
+  "rules": [
+   {
+    "rule": "At 9:40, read OI data. If OI bias is bearish and price bias is bullish, sell a single ATM straddle.",
+    "type": "positional",
+    "market": "NIFTY, SENSEX",
+    "timeframe": "intraday",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "70% of the trade",
+    "conditions": "OI data, price bias",
+    "testable": "yes",
+    "data_needed": "daily OI data",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "numerical",
+    "group": "options",
+    "verified": ""
+   }
+  ]
+ }
+}
