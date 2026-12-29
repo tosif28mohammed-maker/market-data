@@ -1,0 +1,38 @@
+{
+ "video_id": "pOAgjAHFpko",
+ "url": "https://www.youtube.com/watch?v=pOAgjAHFpko",
+ "title": "9:30 AM Intraday Trading Setup for Beginners | Simple Strategy (Hindi)",
+ "channel": "Vicky Side",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-29 08:47",
+ "result": {
+  "title": "9:30 AM Intraday Trading Setup for Beginners | Simple Strategy (Hindi)",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Volume was considered as an important factor, but specific numbers were not mentioned.",
+   "The video did not provide specific stop-loss or target levels."
+  ],
+  "rules": [
+   {
+    "rule": "9:25 AM setup, sell at red candle, stop loss at previous candle, target 15,538 (daily timeframe)",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "daily",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "volume, red candle",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "numerical",
+    "group": "intraday",
+    "verified": ""
+   }
+  ]
+ }
+}
