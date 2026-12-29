@@ -1,0 +1,16 @@
+# Michael Oliver: Silver Will Go Parabolic & Gold Resumes Uptrend Amid Sovereign Debt Crisis
+स्रोत: transcript: Hot Commodities  · https://www.youtube.com/watch?v=6oZl-06CYA0 · Gemini ने पढ़ा 2026-12-29 02:01 UTC
+
+## Point-by-point
+- Michael Oliver (MSA) ke anusar Gold aur Silver me chal raha intermediate correction ab samapt ho raha hai aur momentum metrics upturn ka sanket de rahe hain.
+- Gold me $4,250 zone ke upar wapsi aur Silver me low $50s ($50-$52) ke upar breakout price chart par chota dikhega par momentum ke hisab se ye long-term bull run resume hone ka pakka confirm signal hai.
+- Bade institutional fund managers jinhe physical gold/silver futures khareedne ki permission nahi hoti, woh sabse pehle blue-chip gold/silver mining stocks (jaise Newmont, Wheaton Precious Metals) me paisa daalte hain. Jab miners apne purane highs ko retest karein aur bullion peeche ho, toh yeh institutional rotation ka leading indicator hota hai.
+- US T-Bond futures agar 104 level ke neeche girte hain, toh yeh government paper se trust khatam hone ka sanket hai. Iss baar bonds safe-haven nahi rahenge aur poora institutional capital exclusively Gold aur Silver me shift hoga.
+- Tech sector (semiconductors/Nvidia) me ~50% drop aur margin calls ke karan gold me temporary sell-off dekha gaya (jaise October 2008 me hua tha). Margin call wave khatam hone ke baad Gold/Silver rapid recovery karke naye highs banate hain.
+- Silver ke lambe samay ke structural drivers: 6 saal se chal raha supply deficit, 70% silver byproduct ke roop me nikalta hai (jis se higher price par bhi supply turant nahi badh sakti), aur central banks dwara M2 money supply ki aggressive printing.
+
+## Niyam
+- [new/yes] Gold aur Silver me intermediate correction samapt hone aur momentum upturn confirm hone ke liye Gold ka $4,250 ke upar aur Silver ka low $50s ($50-$52) ke upar close hona zaroori hai. | entry: Jab Gold $4,250 ke upar ya Silver $50-$52 range ke upar momentum breakout de tab long position banayein | exit: Long-term multi-year macro targets (Silver $250 - $500 projection) | stop: number nahi diya (previous pullback low ke neeche)
+- [new/yes] Institutional capital flow track karne ke liye blue-chip mining stocks (Newmont, Wheaton) ke price action ko bullion se compare karein: agar miners purane 52-week/all-time high ko retest karein jabki metal spot peeche ho, toh bullion me aggressive long entry lein. | entry: Jab blue-chip miners apne highs ko retest karein aur metal spot me lag chal raha ho | exit: number nahi diya | stop: number nahi diya
+- [new/yes] US T-Bond futures me 109 ke resistance se rejection ke baad agar price 104 level ke neeche slip hota hai, toh government bonds se safe-haven flow khatam hoga aur Gold/Silver me parabolic spike aayega. | entry: US T-Bond futures 104 break hone par Gold/Silver futures me aggressive long position lein | exit: number nahi diya | stop: number nahi diya
+- [known/no] Long-term ongoing bull market me intermediate correction ke waqt 'buying on weakness' strategy apnayein aur 'chasing breakouts on strength' se bachein. | entry: Market sentiment extreme bearish/skeptical hone par aur pullback low par khareedein | exit: Parabolic expansion phase par | stop: number nahi diya
