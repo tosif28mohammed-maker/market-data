@@ -1,3 +1,41 @@
+# >>> SHURU YAHAN SE (29 Dec 2026 audit ke baad) — har nayi Claude chat pehle yeh padhe
+
+## Roz ki jaankari: sirf EK page -> data/AAJ.md
+Robot khud banata hai (scripts/aaj_report.py; shaam daily.yml ke aakhir me + subah 7:41 IST aaj.yml). Usme: robot sehat (kaunsi file
+kitni purani, kaunsa run fail), bazaar mode, holdings faisla, khareed, paper me kaun kama raha, pakke niyam, badi khabar, IPO, Tosif se kya chahiye.
+'Aaj kya hai' ka jawab yahin se shuru karo; detail ke liye neeche wali files. AAJ.md me ⚠️ dikhe to pehle robot theek karo.
+
+## Robot naksha (.github/workflows) — kaun kya karta hai
+| Kaam | Workflow (samay IST) | Nateeja |
+|---|---|---|
+| Roz ka data + faisla | daily.yml (4:37 PM, backup 7:11 PM, 9:49 PM; guard se din me 1 baar) | data/decision.md, why.md, checklist.md, value.md, andaza.md, penny.md, rare_setup.md, AAJ.md |
+| Subah ka saar | aaj.yml (7:41 AM) | data/AAJ.md |
+| Khabar | news.yml (5:50 AM) + ai_manager.yml (Groq chhanti) | data/news/latest.md, sorted.md, themes.md |
+| Intraday | intraday.yml (har 15 min), intra_paper.yml | data/intraday/*, paper/intra_today.md |
+| Paper kitaabein | champion_paper, playbook_paper, ipo_lh_paper, metals52w_paper, combo_mid_paper, condor_paper, r318_paper | paper/* , data/scoreboard.md (Shanivaar) |
+| Niyam jaanch | auto_test.yml -> group_retest_clean.yml (SAAF data, holdout shart = asli) ; group_retest.yml (kachcha, survivor-bias) | study/group_retest_clean/summary.md (isi ko maano) |
+| Gyaan ikattha | source_collector, ai_manager (Gemini reader), friend_packet (har 3 ghante), friend_auto_ai | study/experts/* |
+| Hafte ke | ideas, indicator_lab, champion, metals, fundamentals, news_edge, dead_sector | data/ideas.md, study/* |
+| IPO | ipo.yml | data/ipo/today.md |
+| Sirf haath se (koi schedule nahi) | scan, corp, events, world, sideways, mausam, streak, tf, fo_list, intra_all, universe*, angel_data, add_symbols, zenodo_options, kaggle_*, ai_keytest, ai_review | — |
+
+## 29 Dec 2026 audit — kya toota tha, kya theek kiya (Claude)
+1. 28 Dec: Yahoo batch ne 1,415 me se sirf 2 share ka din diya -> data/daily_all ka aakhri din khaali -> decision.csv khaali -> rare_setup, andaza, penny, why roz fail
+   (daily 'success' dikhata tha kyunki har step '|| echo failed' tha). FIX: fetch_daily_all.py chhoot gaye share dobara leta hai, adhoora aakhri din hatata hai;
+   decision.py khaali din par bhi header; andaza/penny adhoore data par purana nateeja nahi mitate. Ab andar ke fail data/DAILY_FAILS.txt -> AAJ.md me dikhte.
+2. rare_setup.py 4 Dec se band tha (pandas 3: khaali close_date column float) -> futures paper ke 4 khule saude update nahi hue. FIX dtype.
+3. daily.yml ka cron (5 PM) GitHub par 6-10 ghante late chalta tha, 19 Dec aur 26 Dec chala hi nahi. FIX: 3 samay + guard (DAILY_DONE.txt); daily_all ab daily khud banata hai.
+4. ai_manager 21 me se 14 run 130 min timeout se cancel (NVIDIA backup har batch 18 min). FIX ai_client: timeout/khaali jawab wala model run me band; news sort 30 min budget.
+5. friend_packet har transcript push par chalta tha (4,662 run, aadhe cancel, baaki robots ke push takrate). FIX: har 3 ghante.
+6. BUG auto_tester.simulate: AI ne stop_pct negative (-9.9) likha to stop ki jagah +9.9% munafa ginta tha -> 100% jeet, t~100 = JHOOTHA PASS
+   (saaf robot ke top 'pakke' AI-D1947D, AI-343E86 isi se the). FIX abs(); 4 niyam dobara jaanch me. Sabak: t>30 ya 100% jeet = pehle bug dhoondho.
+Sach: kachchi group_retest ke 351 'SUCCESS' me zyada tar tukka/survivor-bias; saaf data + holdout par abhi sirf ~2 niyam tikte hain (AAJ.md section 5).
+
+## Khule (Tosif ke jawab baaki)
+- TOSIF_LIST A11 (2)-(9): paper lines band karna (USNIGHT, GAPBOUNCE, TRENDDAY, EQ_DIP, Nifty USFADE, ORB...). 28 Dec: sirf (1) GAPFADE stop haan; baaki alag se poochna.
+
+---
+
 # >>> 29 Dec 2026 — QURAN NUMBER LAB (hypothetical stream, Tosif ka idea)
 - Kya: Quran ke numbers (seedhe aaye 1-12,19,40,309,1000.. ; kitabon ke shabd-ginti daave 365,115,88..; dhancha 114,286,29..; gune 7xN,19xN,40xN; lunar 354/309/235)
   ko har NSE share, size group, sector, Nifty/Sensex/BankNifty, US/Japan/Korea/duniya index + gold/silver par jaancha: mod ke beech fasla (din/hafte), chaal ka %, retracement, streak, MA lambai, tareekh/Hijri tareekh.
