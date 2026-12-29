@@ -1,0 +1,12 @@
+# How to Identify Multibagger Stocks Using Fundamental Analysis | ScanX
+स्रोत: transcript: Investing with Dhan · https://www.youtube.com/watch?v=8_I4Cenm2Tc · Gemini ने पढ़ा 2026-12-29 04:30 UTC
+
+## Point-by-point
+- Elcon Engineering (Industrial gear systems and material handling equipment for cement, mining, steel, power plants) revenue grew from Rs 1186 crore in FY2018 to Rs 2287 crore in FY2025, net profit grew from Rs 8 crore to Rs 415 crore, operating margin improved from 11% to 23-24%, and total assets grew from around Rs 700 crore to Rs 700 crore (transcript galat ho sakti hai) with consistently positive operating cash flows.
+- Karur Vysya Bank (Mid-size private sector bank focusing on SME lending, retail banking, and regional franchise) revenue grew from Rs 6600 crore in FY2018 to Rs 11,500 crore in FY2025, net profit grew from Rs 346 crore to Rs 1942 crore, total assets grew from Rs 61,808 crore in FY2017 to Rs 1,19,367 crore in FY2025, OPM/operating profit efficiency improved from 50-55% to 65%, and operating cash flow in FY2025 reached Rs 4487 crore.
+- Data Patterns (Defense electronics segment, radar systems, warfare systems, satellite electronics) revenue historically in Rs 86 to 1 crore (transcript galat ho sakti hai) range, operating profit margins in mid-teens range of 13% to 18%, total assets increased from Rs 211 crore to Rs 253 crore, maintaining a historically low leverage profile.
+
+## Niyam
+- [new/no] Invest in Elcon Engineering as an industrial capital expenditure and gear systems cycle play backed by rising revenues, expanding net profits from 8 to 415 crores, and operating margins reaching 23-24% | entry: Fundamental accumulation based on industrial capex cycle | exit: Long-term holding based on earnings growth | stop: number nahi diya
+- [new/no] Invest in Karur Vysya Bank as a mid-size private banking play backed by improving profitability, scaling asset growth from 61,808 crore to 1,19,367 crore, and positive operating cash flows | entry: Fundamental accumulation during credit growth cycles | exit: Long-term holding based on earnings momentum | stop: number nahi diya
+- [new/no] Invest in Data Patterns as a specialized defense electronics play with high entry barriers, low leverage profile, and operating margins in the 13% to 18% range | entry: Fundamental accumulation in indigenous defense manufacturing theme | exit: Long-term holding based on order book and execution | stop: number nahi diya

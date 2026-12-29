@@ -1,0 +1,14 @@
+# LLOYD BLANKFEIN: TRUMP'S SILVER BET COULD PUT INVESTORS IN DANGER! $1,500 OR $50,000 SILVER?
+स्रोत: transcript: Bullion Market Watch · https://www.youtube.com/watch?v=QKskLbocxGo · Gemini ने पढ़ा 2026-12-29 04:30 UTC
+
+## Point-by-point
+- Silver ke vertical run-up ke baad unwinding: Price $121 se $42 tak 60%+ gir chuka hai. Narrative (critical minerals list, Project Vault) par over-leveraged betting se bachein jab tak government direct cash checkbook lekar market me buyer na bane.
+- Real Interest Rates ka precious metals par asar: Jab real interest rates (nominal yields minus inflation) positive aur rising hote hain, aur US Dollar majboot hota hai, tab gold aur silver underperform karte hain kyunki unme koi interest/dividend yield nahi milti.
+- Liquidity crisis aur margin calls: Geopolitical shocks ya panic ke dauran jab overall market liquidity sukhti hai, toh leveraged traders margin calls poori karne ke liye gold aur silver jaise liquid assets ko bhi aggressively bechte hain.
+- Central Banks vs Silver: Central banks gold kharidte hain (Q3 me 321 tons, 9M me 675 tons jaise China aur Poland) kyunki gold sovereign reserve asset hai jisme counterparty risk nahi hota. Central banks silver nahi kharidte; silver 50%+ industrial demand aur chhote market size ke karan violent cyclical crash dikhata hai.
+- Gold-to-Silver Ratio trap: 86:1 ya extreme ratio hone par bina confirmation aggressive bet mat lagao, kyunki ratio bina mean-revert hue saalon tak stretched reh sakta hai.
+
+## Niyam
+- [new/yes] Jab real interest rates (Bond Yield minus CPI Inflation) positive aur rising hon, aur US Dollar Index (DXY) majboot ho, tab Gold aur Silver me fresh aggressive long positions na banayein ya defensive stance lein. | entry: Jab 10-year US Treasury yield minus CPI inflation rate > 0% ho aur lagatar badh raha ho, tab precious metals me exposure reduce karein ya hedge karein | exit: Jab real rates wapas neutral ya negative territory me slip hone lagein | stop: Real rates drop below 0%
+- [twist/yes] Gold to Silver Ratio (GSR) ke extreme level (jaise 86:1 ya upar) par sirf mean-reversion ki aashanka me leveraged silver buy trade na lein, kyunki supply-demand dynamic aur lack of central bank buying ke chalte ratio saalon tak stretched reh sakta hai. | entry: Akele high GSR ko standalone buy trigger na maanein; tabhi entry karein jab actual industrial consumption pickup aur physical demand reversal confirm ho | exit: number nahi diya | stop: number nahi diya
+- [new/partly] Sovereign reserve hedging ke liye Gold ko Silver par prathmikta dein, kyunki central banks sirf Gold ko sanction-proof sovereign asset ke roop me kharidte hain jabki Silver industrial metal hone ke chalte recession aur tight liquidity me crash hota hai. | entry: Geopolitical risk aur currency debasement se bachne ke liye physical metal bucket me Gold ko primary allocation dein | exit: number nahi diya | stop: number nahi diya
