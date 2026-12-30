@@ -1,20 +1,20 @@
-# IPO faisla-patra — 30 Dec 2026 00:43 IST
+# IPO faisla-patra — 30 Dec 2026 19:24 IST
 
 ## Conceptia Technologies Limited (CONCEPTIA) SME | Rs.77 to Rs.81 | band 30-Dec-2026
-- Boli (2026-12-30_0043): QIB 0.00x, NII 0.00x, Retail -, Kul 180.66x
+- Boli (2026-12-30_1924): QIB 0.00x, NII 0.00x, Retail -, Kul 965.23x
 - Ishara: SME — r518 niyam lagu nahi; bada lot, kam liquidity, sirf jaankari
 
 ## Oswal Cables Limited (OSWALCABLE) Mainboard | Rs.100 to Rs.106 | band 30-Dec-2026
-- Boli (2026-12-30_0043): QIB 0.46x, NII 1.74x, Retail 1.67x, Kul 1.35x
-- Ishara: RUKO — aakhri din 2:30 PM ka QIB dekho (abhi 0.5x; QIB aksar aakhri din aata hai)
+- Boli (2026-12-30_1924): QIB 1.44x, NII 14.01x, Retail 4.89x, Kul 5.89x
+- Ishara: SKIP — QIB kamzor; itihaas me sikka uchhal, 11-13% baar 10%+ ghaata
 
 ## Shriram Food Industry Limited (SFIL) Mainboard | Rs.52 to Rs.57 | band 30-Dec-2026
-- Boli (2026-12-30_0043): QIB 15.81x, NII 13.84x, Retail 2.21x, Kul 5.71x
-- Ishara: RUKO — aakhri din 2:30 PM ka QIB dekho (abhi 15.8x; QIB aksar aakhri din aata hai)
+- Boli (2026-12-30_1924): QIB 23.03x, NII 24.68x, Retail 7.34x, Kul 12.51x
+- Ishara: APPLY 1 lot ho sakta — 68-87% baar munafa; business/valuation bhi dekho
 
 ## Transline Technologies Limited (TRANSLINE) Mainboard | Rs.252 to Rs.265 | band 30-Dec-2026
-- Boli (2026-12-30_0043): QIB 0.79x, NII 9.12x, Retail 2.24x, Kul 3.30x
-- Ishara: RUKO — aakhri din 2:30 PM ka QIB dekho (abhi 0.8x; QIB aksar aakhri din aata hai)
+- Boli (2026-12-30_1924): QIB 1.64x, NII 36.42x, Retail 7.86x, Kul 12.20x
+- Ishara: SKIP — QIB kamzor; itihaas me sikka uchhal, 11-13% baar 10%+ ghaata
 
 Note: ishara sirf boli (QIB) par; Claude business, valuation, OFS, karz alag se jaanche. GMP sirf kamzor hint.
 
