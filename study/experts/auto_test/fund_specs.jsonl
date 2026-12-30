@@ -1639,3 +1639,29 @@
 {"rule_id": "AI-822F3E", "spec": null, "partial": "new center addition data not available", "model": "openai/gpt-oss-120b"}
 {"rule_id": "AI-7D2A0A", "spec": {"entry": "(rev_g > 0) & (np_g > 0)", "side": "long", "hold_months": 12}, "partial": "Only revenue and profit growth are tested; qualitative brand recovery and specific Domino's/Popeyes dynamics are not captured.", "model": "openai/gpt-oss-120b"}
 {"rule_id": "AI-794404", "spec": {"entry": "(rev_cagr > 7) & (np_cagr > 15)", "side": "long", "hold_months": 12}, "partial": "EBITDA growth target cannot be directly tested; profit CAGR is used as a proxy for EBITDA growth.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-16FED0", "spec": {"entry": "(rev_g>0)", "side": "long", "hold_months": 12}, "partial": "AI‑specific contract/revenue data not available; using positive revenue growth as proxy", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-0ABB46", "spec": null, "partial": "Rule refers to cybersecurity/BFSI‑tech focus which cannot be derived from the provided fundamentals", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-91C6D6", "spec": null, "partial": "Monitoring rule for earnings reset and volume recovery cannot be expressed with the available numeric fields", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-35CDE0", "spec": {"entry": "(opm_chg>0)", "side": "long", "hold_months": 12}, "partial": "Cigarette volume data not present; using operating‑margin improvement as a proxy", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-E19A84", "spec": {"entry": "(opm_chg<0)", "side": "avoid", "hold_months": 12}, "partial": "Trading vs manufacturing revenue split not available; using margin compression as proxy", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-A349C4", "spec": {"entry": "(pe>18)", "side": "avoid", "hold_months": 12}, "partial": "Peer‑average PE not provided; using absolute PE >18 as the avoidance threshold", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-DDBD3E", "spec": null, "partial": "Rule depends on market‑level forward PE and target index level, which are not part of the stock fundamentals list", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-EEF28F", "spec": null, "partial": "No quantitative upside or valuation criteria given for the listed private banks", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-21A7C5", "spec": null, "partial": "Attractive valuation threshold not defined for AMCs/broking stocks", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-BE77AA", "spec": null, "partial": "Valuation comparison with Apollo/Max cannot be quantified with the available variables", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-10F3FA", "spec": {"entry": "(roce>14)&(roe>15)", "side": "long", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-6E4F47", "spec": {"entry": "(np_cagr>15)", "side": "long", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-D26D41", "spec": {"entry": "(fcf>0)&(np_cagr>20)", "side": "long", "hold_months": 12}, "partial": "sector classification not available, so sector part omitted", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-0D81BD", "spec": {"entry": "(de<0.2)", "side": "long", "hold_months": 12}, "partial": "roadmap/funded plan not testable with available data", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-2488CC", "spec": null, "partial": "cannot test asset‑play valuation without hidden‑asset data", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-5D4716", "spec": {"entry": "(inv_g-rev_g>20)", "side": "avoid", "hold_months": 12}, "partial": "sector filter (manufacturing/retail) not testable", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-96D511", "spec": null, "partial": "insider‑trading data not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-128EFC", "spec": {"entry": "(np_g>0)&(opm_chg>0)", "side": "long", "hold_months": 12}, "partial": "cup‑and‑handle chart pattern not testable", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-43D9CE", "spec": {"entry": "(np_g>=23)&(np_g<=25)", "side": "long", "hold_months": 12}, "partial": "JP Morgan rating and target price not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-D55ED8", "spec": null, "partial": "RevPAR growth data not in provided variables", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-D909BC", "spec": null, "partial": "Missing EV/EBITDA and explicit profitability thresholds; cannot test with available variables", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-F276BD", "spec": null, "partial": "No quantitative thresholds for interest cycles, credit growth or valuations; large‑cap status not defined in available variables", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-843CCD", "spec": null, "partial": "Rule is sector‑based without numeric criteria; cannot be expressed with given fundamentals", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-86F8AF", "spec": null, "partial": "Requires order‑book and valuation metrics not present in the variable list", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-95B928", "spec": {"entry": "(roce>17)&((rev_g>20)|(np_g>20))&(div_y>1)", "side": "long", "hold_months": 12}, "partial": "Core criteria (ROCE, growth and dividend yield) are testable; other target‑price details omitted", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-9A4E87", "spec": {"entry": "(roce>=33)&(roce<=35)", "side": "long", "hold_months": 12}, "partial": "Tests high ROCE range; market‑share, JV and cash‑rich balance‑sheet aspects cannot be quantified with given data", "model": "openai/gpt-oss-120b"}
