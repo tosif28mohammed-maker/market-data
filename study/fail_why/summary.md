@@ -1,25 +1,25 @@
-# Kyon fail hua? — robot (2026-12-29)
+# Kyon fail hua? — robot (2026-12-30)
 
 Har pass niyam ke saude: badi ghatna (COVID, yudh, Iran-Israel, India-Pak, budget/chunav, FII bikri...) ke daur me jeet% kitni vs baaki din.
 Daur: DISC 2003-16 (filter chuna) | VAL 2017-24H1 (pakka) | HOLD 2024H2-aaj (locked jaanch). Placebo = wahi filter random dino par 100 baar.
 Ghatna = entry ke 10 kaarobaari din ke andar ghatna-daur. Farq me se placebo calendar (1.5/3 saal khiska) ka farq ghataya. PLACEBO_budget_khiska tag = jaanch (isme farq aaya to tareeka galat).
 
-Niyam jaanche: 115 | ghatna-daur me zyada haar: 60 | ulta (ghatna me jeet): 10 | (inme bazaar se bhi kharab: 11) | doosra kaaran: 45 | bug-shak: 0 | tukka-shak (shares ~ placebo): 1
+Niyam jaanche: 117 | ghatna-daur me zyada haar: 62 | ulta (ghatna me jeet): 10 | (inme bazaar se bhi kharab: 12) | doosra kaaran: 45 | bug-shak: 0 | tukka-shak (shares ~ placebo): 2
 
 ## Sab par lagu chetavni (mahaul tag, har niyam barabar) — pakki = DISC, VAL, HOLD teeno me >=60% niyam kharab
 
-- Nifty_high_se_-20%: kharab niyam DISC 53.5% / VAL 70.9% / HOLD nan% (median farq edge VAL -0.658) 
-- Brent_20din_+15%: kharab niyam DISC 48.7% / VAL 65.2% / HOLD 42.0% (median farq edge VAL -0.177) 
-- Nifty_high_se_-10%: kharab niyam DISC 44.3% / VAL 60.7% / HOLD 48.2% (median farq edge VAL -0.206) 
-- VIX>25: kharab niyam DISC 44.3% / VAL 58.4% / HOLD 67.0% (median farq edge VAL -0.174) 
-- Nifty_200DMA_neeche: kharab niyam DISC 24.3% / VAL 46.1% / HOLD 37.4% (median farq edge VAL 0.033) 
-- SP500_high_se_-10%: kharab niyam DISC 52.6% / VAL 28.7% / HOLD 56.5% (median farq edge VAL 0.164) 
-- Nifty_5din_-4%: kharab niyam DISC 25.7% / VAL 27.7% / HOLD 53.8% (median farq edge VAL 0.292) 
-- budget/chunav_10din: kharab niyam DISC 72.1% / VAL 26.5% / HOLD 46.4% (median farq edge VAL 0.194) 
-- SP500_5din_-3%: kharab niyam DISC 20.2% / VAL 23.0% / HOLD 61.5% (median farq edge VAL 0.303) 
-- VIX_5din_+20%: kharab niyam DISC 41.4% / VAL 22.8% / HOLD 51.4% (median farq edge VAL 0.386) 
-- PLACEBO_budget_khiska: kharab niyam DISC 72.1% / VAL 21.1% / HOLD 65.2% (median farq edge VAL 0.328) 
-- FII_futures_long_kam: kharab niyam DISC 28.9% / VAL 20.0% / HOLD 20.5% (median farq edge VAL 0.196) 
+- Nifty_high_se_-20%: kharab niyam DISC 54.3% / VAL 71.4% / HOLD nan% (median farq edge VAL -0.677) 
+- Brent_20din_+15%: kharab niyam DISC 48.7% / VAL 64.9% / HOLD 42.1% (median farq edge VAL -0.177) 
+- Nifty_high_se_-10%: kharab niyam DISC 43.6% / VAL 61.4% / HOLD 49.1% (median farq edge VAL -0.231) 
+- VIX>25: kharab niyam DISC 44.4% / VAL 58.3% / HOLD 67.0% (median farq edge VAL -0.174) 
+- Nifty_200DMA_neeche: kharab niyam DISC 23.9% / VAL 47.0% / HOLD 38.5% (median farq edge VAL 0.025) 
+- SP500_high_se_-10%: kharab niyam DISC 53.4% / VAL 29.1% / HOLD 57.3% (median farq edge VAL 0.163) 
+- Nifty_5din_-4%: kharab niyam DISC 27.0% / VAL 28.1% / HOLD 53.8% (median farq edge VAL 0.269) 
+- budget/chunav_10din: kharab niyam DISC 70.8% / VAL 27.0% / HOLD 47.3% (median farq edge VAL 0.193) 
+- SP500_5din_-3%: kharab niyam DISC 21.6% / VAL 23.5% / HOLD 62.2% (median farq edge VAL 0.294) 
+- VIX_5din_+20%: kharab niyam DISC 41.6% / VAL 22.4% / HOLD 51.3% (median farq edge VAL 0.38) 
+- PLACEBO_budget_khiska: kharab niyam DISC 70.8% / VAL 20.7% / HOLD 65.8% (median farq edge VAL 0.356) 
+- FII_futures_long_kam: kharab niyam DISC 28.4% / VAL 19.7% / HOLD 21.9% (median farq edge VAL 0.196) 
 
 ## Har niyam (jeet% kul | ghatna-daur andar / bahar | haar ka % ghatna me | kaaran | TIKA filter)
 
@@ -34,17 +34,19 @@ Niyam jaanche: 115 | ghatna-daur me zyada haar: 60 | ulta (ghatna me jeet): 10 |
 - FC-47D19B consecutive higher high and higher low buy: jeet 45.1% (n 40000) | ghatna 36.6% / baaki 47.5% (edge -1.12 / -1.08) | haar me ghatna 25.8% (lift 1.16) | GHATNA-daur me haar = sirf bazaar gira (edge theek) | filter: skip volatility_20d_% hissa 5, skip volume_anupaat hissa 5
 - AI-621E75 close above 200 sma triple rsi 5 below 30 buy: jeet 60.6% (n 40000) | ghatna 53.2% / baaki 63.2% (edge -0.52 / -0.33) | haar me ghatna 30.9% (lift 1.19) | GHATNA-daur me haar = sirf bazaar gira (edge theek) | filter: skip gap_% hissa 1
 - AI-58CE6F rsi pullback in 44 55 zone above 200 ema: jeet 52.1% (n 40000) | ghatna 43.7% / baaki 54.5% (edge -0.04 / +0.48) | haar me ghatna 25.7% (lift 1.18) | GHATNA-daur me zyada haar (bazaar se bhi kharab) | filter: skip volatility_20d_% hissa 5, skip volume_anupaat hissa 1
-- AI-BDEEBF rising 20 ma pullback bounce long: jeet 45.0% (n 40000) | ghatna 36.8% / baaki 47.2% (edge -0.55 / -0.52) | haar me ghatna 24.8% (lift 1.15) | GHATNA-daur me haar = sirf bazaar gira (edge theek) | filter: -
 - FC-05F59A higher highs higher lows daily weekly hold: jeet 52.7% (n 40000) | ghatna 43.3% / baaki 54.7% (edge +0.05 / +0.18) | haar me ghatna 21.2% (lift 1.2) | GHATNA-daur me zyada haar (bazaar se bhi kharab) | filter: skip volatility_20d_% hissa 5, skip volume_anupaat hissa 5
+- AI-BDEEBF rising 20 ma pullback bounce long: jeet 45.0% (n 40000) | ghatna 36.8% / baaki 47.2% (edge -0.55 / -0.52) | haar me ghatna 24.8% (lift 1.15) | GHATNA-daur me haar = sirf bazaar gira (edge theek) | filter: -
 - AI-8C6A46 stocks making new 52‑week highs: jeet 45.8% (n 40000) | ghatna 37.1% / baaki 47.5% (edge -0.75 / -0.73) | haar me ghatna 18.8% (lift 1.16) | GHATNA-daur me haar = sirf bazaar gira (edge theek) | filter: skip volatility_20d_% hissa 5, skip volume_anupaat hissa 5
 - AI-F67D46 inverse head and shoulders neckline breakout buy: jeet 45.4% (n 40000) | ghatna 36.9% / baaki 47.2% (edge -0.98 / -1.15) | haar me ghatna 20.8% (lift 1.15) | GHATNA-daur me haar = sirf bazaar gira (edge theek) | filter: skip volume_anupaat hissa 5, skip volatility_20d_% hissa 5
 - PB_SMALL Playbook momentum SMALL (saral roop): jeet 45.8% (n 4110) | ghatna 37.3% / baaki 48.5% (edge +0.09 / -1.15) | haar me ghatna 27.4% (lift 1.16) | GHATNA-daur me haar = sirf bazaar gira (edge theek) | filter: T:VIX>25, skip 200dma_doori_% hissa 1
+- AI-E3DC2E RSI2 below 5 and price above 200 SMA: jeet 47.0% (n 40000) | ghatna 39.8% / baaki 49.4% (edge -0.73 / -0.39) | haar me ghatna 28.7% (lift 1.14) | GHATNA-daur me zyada haar (bazaar se bhi kharab) | filter: skip gap_% hissa 1, skip volume_anupaat hissa 1
 - AI-04B60A buy stock close above 50 sma 50 above 150 200 sma: jeet 52.2% (n 40000) | ghatna 44.2% / baaki 53.9% (edge -0.71 / +0.31) | haar me ghatna 20.9% (lift 1.17) | GHATNA-daur me zyada haar (bazaar se bhi kharab) | filter: skip volatility_20d_% hissa 5, skip volume_anupaat hissa 5
 - FC-7F3ACD Stage-2 52-week-high sector entry: jeet 45.8% (n 40000) | ghatna 37.3% / baaki 47.4% (edge -0.75 / -0.73) | haar me ghatna 18.7% (lift 1.16) | GHATNA-daur me zyada haar (bazaar se bhi kharab) | filter: skip volatility_20d_% hissa 5, skip volume_anupaat hissa 5
 - AI-BF8D42 swing long with EMA SuperTrend RSI 55-70 ADX rising ROC >5% high volume: jeet 45.5% (n 40000) | ghatna 36.6% / baaki 47.4% (edge -0.64 / -0.70) | haar me ghatna 20.3% (lift 1.16) | GHATNA-daur me haar = sirf bazaar gira (edge theek) | filter: skip chaal_20d_% hissa 5, skip volatility_20d_% hissa 5
 - AI-7A53BA five sessions higher high higher low long entry: jeet 45.9% (n 21661) | ghatna 38.7% / baaki 47.8% (edge +0.07 / -0.76) | haar me ghatna 24.1% (lift 1.13) | GHATNA-daur me haar = sirf bazaar gira (edge theek) | filter: skip volume_anupaat hissa 5, skip volatility_20d_% hissa 5
 - AI-586282 rising 50 ema breakout volume dry up: jeet 45.9% (n 40000) | ghatna 37.6% / baaki 47.7% (edge -0.55 / -0.91) | haar me ghatna 20.7% (lift 1.15) | GHATNA-daur me haar = sirf bazaar gira (edge theek) | filter: skip volume_anupaat hissa 5, T:SP500_high_se_-10%
 - FC-22E590 vcp breakout above dmas consolidating volatility: jeet 45.0% (n 40000) | ghatna 36.9% / baaki 46.7% (edge -1.00 / -1.27) | haar me ghatna 20.5% (lift 1.15) | GHATNA-daur me haar = sirf bazaar gira (edge theek) | filter: skip volume_anupaat hissa 5, skip volatility_20d_% hissa 5
+- AI-ABFB96 copper accumulate near ₹1040: jeet 50.5% (n 2958) | ghatna 45.5% / baaki 53.2% (edge -0.48 / -0.45) | haar me ghatna 39.2% (lift 1.1) | GHATNA-daur me haar = sirf bazaar gira (edge theek) | TUKKA-shak | filter: -
 - FC-03EF8C connors rsi 2 long setup above 200 ema: jeet 53.2% (n 34473) | ghatna 46.5% / baaki 55.7% (edge -0.28 / -0.54) | haar me ghatna 30.9% (lift 1.14) | GHATNA-daur me haar = sirf bazaar gira (edge theek) | filter: skip volatility_20d_% hissa 5
 - AI-F9AE42 buy on bullish range breakout and volume expansion: jeet 44.6% (n 40000) | ghatna 36.3% / baaki 46.4% (edge -1.26 / -1.35) | haar me ghatna 20.8% (lift 1.15) | GHATNA-daur me haar = sirf bazaar gira (edge theek) | filter: skip volatility_20d_% hissa 5, skip volume_anupaat hissa 5
 - AI-9C84D2 uptrend pull back rsi oversold buy: jeet 60.3% (n 40000) | ghatna 54.0% / baaki 62.5% (edge -0.41 / -0.33) | haar me ghatna 30.5% (lift 1.16) | GHATNA-daur me haar = sirf bazaar gira (edge theek) | filter: skip gap_% hissa 1
@@ -66,8 +68,8 @@ Niyam jaanche: 115 | ghatna-daur me zyada haar: 60 | ulta (ghatna me jeet): 10 |
 - AI-41841B SPY RSI2 cross below 10 buy, cross above 80 sell: jeet 55.3% (n 40000) | ghatna 49.2% / baaki 57.9% (edge -0.21 / -0.25) | haar me ghatna 33.9% (lift 1.14) | GHATNA-daur me haar = sirf bazaar gira (edge theek) | filter: -
 - AI-365AEF close above 200 sma rsi 5 below 30 buy: jeet 60.7% (n 40000) | ghatna 55.3% / baaki 62.6% (edge -0.35 / -0.36) | haar me ghatna 29.5% (lift 1.14) | GHATNA-daur me haar = sirf bazaar gira (edge theek) | filter: skip gap_% hissa 1
 - AI-42661A close below 8 sma when 8 sma above 25 sma buy: jeet 58.4% (n 40000) | ghatna 51.6% / baaki 60.4% (edge -0.53 / -0.57) | haar me ghatna 25.5% (lift 1.16) | GHATNA-daur me haar = sirf bazaar gira (edge theek) | filter: skip chaal_20d_% hissa 5
-- AI-29782A qqq rsi3 low ema rising dip buy exit rsi55: jeet 58.7% (n 40000) | ghatna 52.9% / baaki 60.5% (edge -0.35 / -0.39) | haar me ghatna 27.5% (lift 1.14) | GHATNA-daur me haar = sirf bazaar gira (edge theek) | filter: skip gap_% hissa 1
 - FC-2C29BE rsi2 below 10 buy exit above prior high: jeet 55.0% (n 40000) | ghatna 49.3% / baaki 57.4% (edge -0.16 / -0.25) | haar me ghatna 34.0% (lift 1.13) | GHATNA-daur me haar = sirf bazaar gira (edge theek) | filter: -
+- AI-29782A qqq rsi3 low ema rising dip buy exit rsi55: jeet 58.7% (n 40000) | ghatna 52.9% / baaki 60.5% (edge -0.35 / -0.39) | haar me ghatna 27.5% (lift 1.14) | GHATNA-daur me haar = sirf bazaar gira (edge theek) | filter: skip gap_% hissa 1
 - AI-ED0502 buy stock close above 200 ema near 52 week high: jeet 51.5% (n 40000) | ghatna 45.5% / baaki 52.9% (edge -0.51 / -0.21) | haar me ghatna 21.6% (lift 1.12) | GHATNA-daur me zyada haar (bazaar se bhi kharab) | filter: skip volatility_20d_% hissa 5, skip chaal_20d_% hissa 5
 - FC-3B92D5 buy spy 200 sma 2 rsi < 10: jeet 56.4% (n 40000) | ghatna 50.9% / baaki 58.2% (edge -0.54 / -0.38) | haar me ghatna 27.4% (lift 1.13) | GHATNA-daur me haar = sirf bazaar gira (edge theek) | filter: skip gap_% hissa 1
 - AI-10B7D6 pullback buy above 200 sma: jeet 50.5% (n 31179) | ghatna 46.3% / baaki 52.5% (edge -0.41 / -0.42) | haar me ghatna 34.7% (lift 1.08) | GHATNA-daur me haar = sirf bazaar gira (edge theek) | filter: skip gap_% hissa 1, skip volatility_20d_% hissa 5
@@ -76,8 +78,8 @@ Niyam jaanche: 115 | ghatna-daur me zyada haar: 60 | ulta (ghatna me jeet): 10 |
 - FC-5D83FA rsi2 below 10 buy prior high exit: jeet 54.9% (n 40000) | ghatna 49.6% / baaki 57.2% (edge -0.17 / -0.33) | haar me ghatna 33.6% (lift 1.12) | GHATNA-daur me haar = sirf bazaar gira (edge theek) | filter: -
 - AI-E59255 rsi 2 oversold buy and overbought exit: jeet 47.7% (n 40000) | ghatna 42.7% / baaki 49.8% (edge -0.72 / -0.97) | haar me ghatna 33.1% (lift 1.1) | GHATNA-daur me haar = sirf bazaar gira (edge theek) | filter: -
 - AI-4C0506 buy Mahindra & Mahindra on dip: jeet 44.9% (n 40000) | ghatna 40.1% / baaki 47.7% (edge -0.61 / -0.66) | haar me ghatna 40.5% (lift 1.09) | GHATNA-daur me haar = sirf bazaar gira (edge theek) | filter: skip gap_% hissa 1
-- AI-8EECAF qqq short term mean reversion dip buy: jeet 53.9% (n 40000) | ghatna 48.7% / baaki 55.5% (edge -0.66 / -0.45) | haar me ghatna 27.1% (lift 1.11) | GHATNA-daur me haar = sirf bazaar gira (edge theek) | filter: skip gap_% hissa 1
 - AI-75DED4 buy HCL Tech on dip: jeet 45.0% (n 40000) | ghatna 40.1% / baaki 47.9% (edge -0.61 / -0.70) | haar me ghatna 40.6% (lift 1.09) | GHATNA-daur me haar = sirf bazaar gira (edge theek) | filter: -
+- AI-8EECAF qqq short term mean reversion dip buy: jeet 53.9% (n 40000) | ghatna 48.7% / baaki 55.5% (edge -0.66 / -0.45) | haar me ghatna 27.1% (lift 1.11) | GHATNA-daur me haar = sirf bazaar gira (edge theek) | filter: skip gap_% hissa 1
 - FC-434667 rsi2 below 10 above 200 sma buy: jeet 56.0% (n 40000) | ghatna 50.8% / baaki 57.6% (edge -0.46 / -0.37) | haar me ghatna 27.0% (lift 1.12) | GHATNA-daur me haar = sirf bazaar gira (edge theek) | filter: skip gap_% hissa 1
 - AI-95FE85 buy stock close above 150 200 sma 200 sma sloping up: jeet 53.6% (n 40000) | ghatna 47.8% / baaki 55.0% (edge -0.20 / +0.47) | haar me ghatna 22.5% (lift 1.13) | GHATNA-daur me zyada haar (bazaar se bhi kharab) | filter: skip volatility_20d_% hissa 5, skip chaal_20d_% hissa 5
 - FC-279FA9 rsi2 below 10 buy: jeet 55.5% (n 40000) | ghatna 50.5% / baaki 57.7% (edge -0.11 / -0.39) | haar me ghatna 33.4% (lift 1.11) | GHATNA-daur me haar = sirf bazaar gira (edge theek) | filter: -
@@ -181,11 +183,12 @@ Niyam jaanche: 115 | ghatna-daur me zyada haar: 60 | ulta (ghatna me jeet): 10 |
 - AI-586282: skip volume_anupaat hissa 5 | hatate 20.0% saude | edge +0.228 DISC / +0.306 VAL / +0.333 HOLD | p 0.0
 - AI-F67D46: skip volume_anupaat hissa 5 | hatate 20.0% saude | edge +0.461 DISC / +0.476 VAL / +0.328 HOLD | p 0.0
 - FC-6883DA: skip volatility_20d_% hissa 5 | hatate 20.7% saude | edge +0.699 DISC / +0.611 VAL / +0.327 HOLD | p 0.0
-- FC-05F59A: skip gap_% hissa 4 | hatate 20.0% saude | edge +0.174 DISC / +0.073 VAL / +0.325 HOLD | p 0.03
 - FC-3B92D5: skip gap_% hissa 1 | hatate 20.0% saude | edge +0.226 DISC / +0.329 VAL / +0.325 HOLD | p 0.0
+- FC-05F59A: skip gap_% hissa 4 | hatate 20.0% saude | edge +0.174 DISC / +0.073 VAL / +0.325 HOLD | p 0.03
 - AI-29782A: skip gap_% hissa 1 | hatate 20.0% saude | edge +0.19 DISC / +0.316 VAL / +0.323 HOLD | p 0.0
 - FC-6883DA: skip volume_anupaat hissa 5 | hatate 20.0% saude | edge +0.434 DISC / +0.439 VAL / +0.323 HOLD | p 0.0
 - AI-9C84D2: skip gap_% hissa 1 | hatate 20.0% saude | edge +0.185 DISC / +0.29 VAL / +0.318 HOLD | p 0.0
+- AI-E3DC2E: skip volume_anupaat hissa 1 | hatate 20.0% saude | edge +0.211 DISC / +0.341 VAL / +0.313 HOLD | p 0.0
 - AI-6AD283: skip gap_% hissa 1 | hatate 20.0% saude | edge +0.218 DISC / +0.318 VAL / +0.313 HOLD | p 0.0
 - PB_MID: T:VIX>25 | hatate 20.5% saude | edge +0.5260000228881836 DISC / +0.2540000081062317 VAL / +0.3109999895095825 HOLD | p 0.0
 - PB_SMALL: T:VIX>25 | hatate 20.5% saude | edge +0.30399999022483826 DISC / +0.3449999988079071 VAL / +0.3070000112056732 HOLD | p 0.03
@@ -194,10 +197,9 @@ Niyam jaanche: 115 | ghatna-daur me zyada haar: 60 | ulta (ghatna me jeet): 10 |
 - AI-621E75: skip gap_% hissa 1 | hatate 20.0% saude | edge +0.291 DISC / +0.295 VAL / +0.299 HOLD | p 0.0
 - AI-7A53BA: skip volatility_20d_% hissa 5 | hatate 20.9% saude | edge +0.513 DISC / +0.384 VAL / +0.297 HOLD | p 0.0
 - AI-DF2B39: skip volatility_20d_% hissa 5 | hatate 22.8% saude | edge +1.124 DISC / +0.742 VAL / +0.292 HOLD | p 0.0
+- AI-E3DC2E: skip gap_% hissa 1 | hatate 20.0% saude | edge +0.257 DISC / +0.447 VAL / +0.291 HOLD | p 0.0
 - AI-5A0296: skip gap_% hissa 1 | hatate 20.0% saude | edge +0.188 DISC / +0.356 VAL / +0.278 HOLD | p 0.0
 - FC-22E590: skip volume_anupaat hissa 5 | hatate 20.0% saude | edge +0.461 DISC / +0.501 VAL / +0.273 HOLD | p 0.0
 - AI-D94E20: skip chaal_20d_% hissa 5 | hatate 20.0% saude | edge +0.62 DISC / +0.291 VAL / +0.269 HOLD | p 0.0
 - AI-58CE6F: skip volatility_20d_% hissa 5 | hatate 21.3% saude | edge +0.601 DISC / +0.617 VAL / +0.268 HOLD | p 0.0
 - AI-265529: skip chaal_20d_% hissa 4 | hatate 20.0% saude | edge +0.167 DISC / +0.121 VAL / +0.264 HOLD | p 0.0
-- FC-26E3D9: skip volume_anupaat hissa 5 | hatate 20.0% saude | edge +0.415 DISC / +0.316 VAL / +0.263 HOLD | p 0.0
-- AI-E86DBE: skip chaal_20d_% hissa 5 | hatate 20.0% saude | edge +0.48 DISC / +0.535 VAL / +0.262 HOLD | p 0.0
