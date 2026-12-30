@@ -3,53 +3,53 @@
 Sawaal: kya hum pehle jaan sakte the? kahan galti hui? kaun si khabar/source hamare paas nahi tha?
 
 ## Top 20 chadhe
-- **RBZJEWEL** +10.1% (Luxury Goods, sector -2.5%) — wajah: pata nahi (khabar nahi mili). HALKA ISHAARA — 200 DMA ke neeche tha. Khabar: Harit Zaveri Jewellers expands its Gujarat presence with a new flagship store in Rajkot - The Retail Jeweller India [The Retail Jeweller India]
-- **AXISCADES** +9.4% (Engineering & Construction, sector -3.2%) — wajah: pata nahi (khabar nahi mili). HALKA ISHAARA — RSI2 bahut neeche tha (bounce). Khabar: Defence stocks: HAL, Mazagon, GRSE among 10 shares rally up to 2,400% in five years; should you buy? - Business Today [Business Today]
-- **CPPLUS** +7.3% (Building Products & Equipment, sector -2.3%) — wajah: nateeje (results). NAHI — koi signal/khabar nahi thi (khabar source: MarketsMojo). Khabar: Aditya Infotech Ltd Surges 7.81% to Day's High of Rs 4840.5 — Outperforms Sector by 10.45 Percentage Points - MarketsMojo [MarketsMojo]
-- **GENESYS** +6.9% (Software - Application, sector -1.4%) — wajah: pata nahi (khabar nahi mili). HALKA ISHAARA — 200 DMA ke neeche tha. Khabar: 44% down in a year! Small-cap IT stock skyrockets 17% amid huge trading volume | Do you own? Check stock returns - Livemint [Livemint]
-- **TBOTEK** +6.8% (Travel Services, sector -0.6%) — wajah: nateeje (results). NAHI — koi signal/khabar nahi thi (khabar source: Univest). Khabar: TBO Tek Ltd. Share Price Today: Travel Services Context - Univest [Univest]
-- **FLUOROCHEM** +6.7% (Specialty Chemicals, sector -1.8%) — wajah: corporate action. HAAN — robot ki list mein tha (sahi disha). Khabar: Gujarat Fluorochemicals shares jump 7%, eye biggest single-day gain in 8 months: What triggered the surge? - Livemint [Livemint]
-- **SUMICHEM** +6.2% (Agricultural Inputs, sector -2.2%) — wajah: deal / M&A / stake. HALKA ISHAARA — RSI2 bahut neeche tha (bounce). Khabar: Sumitomo Chemical India Ltd Surges 7.32% to Day's High of Rs - MarketsMojo [MarketsMojo]
-- **NGLFINE** +5.7% (Drug Manufacturers - General, sector -1.0%) — wajah: pata nahi (khabar nahi mili). HALKA ISHAARA — 20-din high ke paas tha (breakout). Khabar: Trading in Himadri Speciality Chemical shares rises; clarification available on NSE - Traders Union [Traders Union]
-- **ELECTHERM** +5.5% (Steel, sector -2.6%) — wajah: pata nahi (khabar nahi mili). HALKA ISHAARA — 200 DMA ke neeche tha. Khabar: Markets Rally, But Electrotherm (India) Ltd Sinks to 52-Week Low in Stock-Specific Sell-Off - MarketsMojo [MarketsMojo]
-- **SYRMA** +5.4% (Electronic Components, sector -2.9%) — wajah: brokerage call / target. KHABAR THI — hamari news files mein 9:15 se pehle thi, par score mein nahi judi. Khabar: Syrma, CDSL and 14 other picks for 2027: Brokerages see up to 36% upside - The Financial Express [The Financial Express]
-- **SANSERA** +4.7% (Auto Parts, sector -1.5%) — wajah: pata nahi (khabar nahi mili). NAHI — koi signal/khabar nahi thi (khabar source: Equitymaster). Khabar: SANSERA ENGINEERING Share Price Today Up 6% - Equitymaster [Equitymaster]
-- **PAYTM** +4.6% (Software - Infrastructure, sector -0.6%) — wajah: nateeje (results). KHABAR THI — hamari news files mein 9:15 se pehle thi, par score mein nahi judi. Khabar: One 97 Communications Share Price in 2026: Month-by-Month Review, High, Low and Q2 FY27 Results - Univest [Univest]
-- **CAPLIPOINT** +4.5% (Drug Manufacturers - Specialty & Generic, sector -1.6%) — wajah: pata nahi (khabar nahi mili). HALKA ISHAARA — RSI2 bahut neeche tha (bounce). Khabar: HEG Advanced Materials among 5 stocks closing below VWAP. Do you own any? - The Economic Times [The Economic Times]
-- **INSECTICID** +4.3% (Agricultural Inputs, sector -2.2%) — wajah: pata nahi (khabar nahi mili). KHABAR THI — hamari news files mein 9:15 se pehle thi, par score mein nahi judi. Khabar: Insecticides 2027: New Active Ingredients and the Future of Agricultural Pest Management - AgroLatam [AgroLatam]
-- **AEQUS** +4.2% (Aerospace & Defense, sector -1.3%) — wajah: nateeje (results). NAHI — koi signal/khabar nahi thi (khabar source: scanx.trade). Khabar: Aequs sets EGM for Oct 22 to approve ₹650 crore warrant issue - scanx.trade [scanx.trade]
-- **PTCIL** +4.2% (Metal Fabrication, sector -3.1%) — wajah: pata nahi (khabar nahi mili). HAAN — robot ki list mein tha (sahi disha). Khabar: Godrej Ventures Leases 270,000 Sq Ft to PTC Software in Pune - Construction World [Construction World]
-- **LENSKART** +4.1% (Medical Instruments & Supplies, sector -2.9%) — wajah: brokerage call / target. KHABAR THI — hamari news files mein 9:15 se pehle thi, par score mein nahi judi. Khabar: Lenskart, Groww and Cupid Join NSE F&O Segment as Seven Stocks Become Eligible for Derivatives Trading From Today - Kotak Neo [Kotak Neo]
-- **SPECTRUM** +4.1% (Electrical Equipment & Parts, sector -3.0%) — wajah: pata nahi (khabar nahi mili). KHABAR THI — hamari news files mein 9:15 se pehle thi, par score mein nahi judi. Khabar: Spectrum Electrical Trader Analysis | StockIQ - The Economic Times [The Economic Times]
-- **CRAFTSMAN** +4.0% (Auto Parts, sector -1.5%) — wajah: nateeje (results). HALKA ISHAARA — 20-din high ke paas tha (breakout). Khabar: Nifty500 Multicap Infrastructure 50:30:20 index - The Economic Times [The Economic Times]
-- **DYNAMATECH** +4.0% (Auto Parts, sector -1.5%) — wajah: nateeje (results). HALKA ISHAARA — RSI2 bahut neeche tha (bounce). Khabar: Dynamatic Technologies Net Profit Surges 93% in Q1FY27 on Aerospace Strength - scanx.trade [scanx.trade]
+- **RBZJEWEL** +10.1% (Luxury Goods, sector -2.5%) — wajah: pata nahi (khabar nahi mili). HALKA ISHAARA — 200 DMA ke neeche tha. 
+- **AXISCADES** +9.4% (Engineering & Construction, sector -3.2%) — wajah: pata nahi (khabar nahi mili). HALKA ISHAARA — RSI2 bahut neeche tha (bounce). 
+- **CPPLUS** +7.3% (Building Products & Equipment, sector -2.3%) — wajah: pata nahi (khabar nahi mili). NAHI — koi signal/khabar nahi thi. 
+- **GENESYS** +6.9% (Software - Application, sector -1.4%) — wajah: pata nahi (khabar nahi mili). HALKA ISHAARA — 200 DMA ke neeche tha. 
+- **TBOTEK** +6.8% (Travel Services, sector -0.6%) — wajah: pata nahi (khabar nahi mili). NAHI — koi signal/khabar nahi thi. 
+- **FLUOROCHEM** +6.7% (Specialty Chemicals, sector -1.8%) — wajah: pata nahi (khabar nahi mili). HALKA ISHAARA — RSI2 bahut neeche tha (bounce). 
+- **SUMICHEM** +6.2% (Agricultural Inputs, sector -2.2%) — wajah: pata nahi (khabar nahi mili). HALKA ISHAARA — RSI2 bahut neeche tha (bounce). 
+- **NGLFINE** +5.7% (Drug Manufacturers - General, sector -1.0%) — wajah: pata nahi (khabar nahi mili). HALKA ISHAARA — 20-din high ke paas tha (breakout). 
+- **ELECTHERM** +5.5% (Steel, sector -2.6%) — wajah: pata nahi (khabar nahi mili). HALKA ISHAARA — 200 DMA ke neeche tha. 
+- **SYRMA** +5.4% (Electronic Components, sector -2.9%) — wajah: brokerage call / target. KHABAR THI — hamari news files mein 9:15 se pehle thi, par score mein nahi judi. 
+- **SANSERA** +4.7% (Auto Parts, sector -1.5%) — wajah: pata nahi (khabar nahi mili). NAHI — koi signal/khabar nahi thi. 
+- **PAYTM** +4.6% (Software - Infrastructure, sector -0.6%) — wajah: order / contract. KHABAR THI — hamari news files mein 9:15 se pehle thi, par score mein nahi judi. 
+- **CAPLIPOINT** +4.5% (Drug Manufacturers - Specialty & Generic, sector -1.6%) — wajah: pata nahi (khabar nahi mili). HALKA ISHAARA — RSI2 bahut neeche tha (bounce). 
+- **INSECTICID** +4.3% (Agricultural Inputs, sector -2.2%) — wajah: pata nahi (khabar nahi mili). KHABAR THI — hamari news files mein 9:15 se pehle thi, par score mein nahi judi. 
+- **AEQUS** +4.2% (Aerospace & Defense, sector -1.3%) — wajah: pata nahi (khabar nahi mili). NAHI — koi signal/khabar nahi thi. 
+- **PTCIL** +4.2% (Metal Fabrication, sector -3.1%) — wajah: pata nahi (khabar nahi mili). HALKA ISHAARA — RSI2 bahut neeche tha (bounce). 
+- **LENSKART** +4.1% (Medical Instruments & Supplies, sector -2.9%) — wajah: brokerage call / target. KHABAR THI — hamari news files mein 9:15 se pehle thi, par score mein nahi judi. 
+- **SPECTRUM** +4.1% (Electrical Equipment & Parts, sector -3.0%) — wajah: pata nahi (khabar nahi mili). KHABAR THI — hamari news files mein 9:15 se pehle thi, par score mein nahi judi. 
+- **CRAFTSMAN** +4.0% (Auto Parts, sector -1.5%) — wajah: pata nahi (khabar nahi mili). HALKA ISHAARA — 20-din high ke paas tha (breakout). 
+- **DYNAMATECH** +4.0% (Auto Parts, sector -1.5%) — wajah: pata nahi (khabar nahi mili). HALKA ISHAARA — RSI2 bahut neeche tha (bounce). 
 
 ## Top 20 gire
-- **PATANJALI** -23.1% (Packaged Foods, sector -1.9%) — wajah: corporate action. NAHI — koi signal/khabar nahi thi (khabar source: Kotak Neo). Khabar: Patanjali Foods Share Price Crashes 18% in Record Intraday Fall as Buyback Uncertainty Triggers Heavy Selling - Kotak Neo [Kotak Neo]
-- **CUPID** -23.0% (Household & Personal Products, sector -2.1%) — wajah: poora sector. HAAN — robot ki list mein tha (ULTA gaya — galti). Khabar: Cupid Share Price Crashes Around 20% After Rebound as Stock Faces Fresh Selling Pressure Despite Over 250% Gains in 2026 - Kotak Neo [Kotak Neo]
+- **PATANJALI** -23.1% (Packaged Foods, sector -1.9%) — wajah: pata nahi (khabar nahi mili). NAHI — koi signal/khabar nahi thi. 
+- **CUPID** -23.0% (Household & Personal Products, sector -2.1%) — wajah: poora sector. HAAN — robot ki list mein tha (ULTA gaya — galti). 
 - **TFCILTD** -19.8% (Credit Services, sector -1.7%) — wajah: pata nahi (khabar nahi mili). HAAN — robot ki list mein tha (ULTA gaya — galti). 
-- **JSLL** -19.3% (Medical Care Facilities, sector -0.7%) — wajah: nateeje (results). NAHI — koi signal/khabar nahi thi (khabar source: scanx.trade). Khabar: Jeena Sikho Lifecare Co-Promoter Buys 11,000 Shares, Stake Rises to 0.45% - scanx.trade [scanx.trade]
-- **SBC** -16.8% (Apparel Manufacturing, sector -2.4%) — wajah: poora sector. HAAN — robot ki list mein tha (ULTA gaya — galti). Khabar: SBC Exports Share Price Fall: Valuation and Sector View - Univest [Univest]
-- **ONIDA** -13.5% (Furnishings, Fixtures & Appliances, sector -3.0%) — wajah: poora sector. NAHI — koi signal/khabar nahi thi (khabar source: MarketsMojo). Khabar: Onida Electronics Ltd Falls to 52-Week Low of Rs 18.84 as Sell-Off Deepens - MarketsMojo [MarketsMojo]
-- **GOODLUCK** -10.6% (Steel, sector -2.6%) — wajah: order / contract. KHABAR THI — hamari news files mein 9:15 se pehle thi, par score mein nahi judi. Khabar: Goodluck India shares fall over 5% after board approves merger of defence, green energy arms - The Economic Times [The Economic Times]
-- **BHARATWIRE** -10.3% (Steel, sector -2.6%) — wajah: poora sector. NAHI — koi signal/khabar nahi thi (khabar source: MarketsMojo). Khabar: Bharat Wire Ropes Ltd Falls to 52-Week Low of Rs 128.1 as Sell-Off Deepens - MarketsMojo [MarketsMojo]
-- **HUBTOWN** -10.0% (Real Estate - Development, sector -2.2%) — wajah: poora sector. KHABAR THI — hamari news files mein 9:15 se pehle thi, par score mein nahi judi. Khabar: Lower circuits: HFCL, Sterlite, TFCIL, Sri Lotus, Hubtown tank up to 20% - Business Standard [Business Standard]
-- **LOTUSDEV** -10.0% (Engineering & Construction, sector -3.2%) — wajah: nateeje (results). HALKA ISHAARA — 4H/1H zone mein tha. Khabar: Smallcap realty stock tanks 24% in 6 days despite 55-60% revenue, PAT growth outlook in FY27, ₹20K cr project pipeline - Livemint [Livemint]
-- **ONEPOINT** -10.0% (Specialty Business Services, sector -3.2%) — wajah: poora sector. HALKA ISHAARA — 5 din se volume 4.26x (koi jaanta tha?). Khabar: One Point One Solutions Shares Crash Over 41% in Five Days; What Triggered This Massive Sell-Off - Equitypandit [Equitypandit]
-- **STYLEBAAZA** -10.0% (Apparel Retail, sector -2.6%) — wajah: corporate action. HAAN — robot ki list mein tha (ULTA gaya — galti). Khabar: Baazar Style Retail to Consider 1:5 Stock Split - Equitypandit [Equitypandit]
-- **HMAAGRO** -10.0% (Packaged Foods, sector -1.9%) — wajah: nateeje (results). HALKA ISHAARA — 4H/1H zone mein tha. Khabar: HMA Agro Industries Q1FY27 net profit jumps 8,361% YoY to ₹505M - scanx.trade [scanx.trade]
-- **GCSL** -10.0% (Capital Markets, sector -2.2%) — wajah: sector / policy. HAAN — robot ki list mein tha (ULTA gaya — galti). Khabar: Gretex Corporate Services Share Price Fall Streak Explained - Univest [Univest]
-- **KAYNES** -9.9% (Electronic Components, sector -2.9%) — wajah: regulator / court / FDA. NAHI — koi signal/khabar nahi thi (khabar source: Upstox). Khabar: Kaynes Technology Share Price - Upstox [Upstox]
-- **BAJAJHCARE** -9.9% (Drug Manufacturers - Specialty & Generic, sector -1.6%) — wajah: pata nahi (khabar nahi mili). KHABAR THI — hamari news files mein 9:15 se pehle thi, par score mein nahi judi. Khabar: BAJAJ HEALTHCARE Share Price Today Down 9% - Equitymaster [Equitymaster]
+- **JSLL** -19.3% (Medical Care Facilities, sector -0.7%) — wajah: pata nahi (khabar nahi mili). NAHI — koi signal/khabar nahi thi. 
+- **SBC** -16.8% (Apparel Manufacturing, sector -2.4%) — wajah: poora sector. HAAN — robot ki list mein tha (ULTA gaya — galti). 
+- **ONIDA** -13.5% (Furnishings, Fixtures & Appliances, sector -3.0%) — wajah: poora sector. NAHI — koi signal/khabar nahi thi. 
+- **GOODLUCK** -10.6% (Steel, sector -2.6%) — wajah: order / contract. KHABAR THI — hamari news files mein 9:15 se pehle thi, par score mein nahi judi. 
+- **BHARATWIRE** -10.3% (Steel, sector -2.6%) — wajah: poora sector. NAHI — koi signal/khabar nahi thi. 
+- **HUBTOWN** -10.0% (Real Estate - Development, sector -2.2%) — wajah: poora sector. KHABAR THI — hamari news files mein 9:15 se pehle thi, par score mein nahi judi. 
+- **LOTUSDEV** -10.0% (Engineering & Construction, sector -3.2%) — wajah: poora sector. HALKA ISHAARA — 4H/1H zone mein tha. 
+- **ONEPOINT** -10.0% (Specialty Business Services, sector -3.2%) — wajah: poora sector. HALKA ISHAARA — 5 din se volume 4.26x (koi jaanta tha?). 
+- **STYLEBAAZA** -10.0% (Apparel Retail, sector -2.6%) — wajah: poora sector. HAAN — robot ki list mein tha (ULTA gaya — galti). 
+- **HMAAGRO** -10.0% (Packaged Foods, sector -1.9%) — wajah: pata nahi (khabar nahi mili). HALKA ISHAARA — 4H/1H zone mein tha. 
+- **GCSL** -10.0% (Capital Markets, sector -2.2%) — wajah: poora sector. HALKA ISHAARA — 5 din se volume 2.02x (koi jaanta tha?). 
+- **KAYNES** -9.9% (Electronic Components, sector -2.9%) — wajah: poora sector. NAHI — koi signal/khabar nahi thi. 
+- **BAJAJHCARE** -9.9% (Drug Manufacturers - Specialty & Generic, sector -1.6%) — wajah: pata nahi (khabar nahi mili). KHABAR THI — hamari news files mein 9:15 se pehle thi, par score mein nahi judi. 
 - **RAILTEL** -9.8% (Telecom Services, sector -2.6%) — wajah: order / contract. KHABAR THI — hamari news files mein 9:15 se pehle thi, par score mein nahi judi. 
-- **IIFL** -9.5% (Credit Services, sector -1.7%) — wajah: brokerage call / target. KHABAR THI — hamari news files mein 9:15 se pehle thi, par score mein nahi judi. Khabar: IIFL Finance gets interim tax relief, but re-rating triggers remain scarce - Livemint [Livemint]
-- **GALAPREC** -9.0% (Specialty Industrial Machinery, sector -2.7%) — wajah: poora sector. HALKA ISHAARA — 4H/1H zone mein tha. Khabar: Broad-Based Technical Strength Lifts Gala Precision Engineering Ltd to 52-Week High of Rs 1532.35 - MarketsMojo [MarketsMojo]
-- **GENCON** -8.7% (Engineering & Construction, sector -3.2%) — wajah: nateeje (results). HALKA ISHAARA — 5 din se volume 3.56x (koi jaanta tha?). Khabar: GENCON Trading Window Closed Ahead of Q3 FY27 Results - Kalkine India [Kalkine India]
+- **IIFL** -9.5% (Credit Services, sector -1.7%) — wajah: brokerage call / target. KHABAR THI — hamari news files mein 9:15 se pehle thi, par score mein nahi judi. 
+- **GALAPREC** -9.0% (Specialty Industrial Machinery, sector -2.7%) — wajah: poora sector. HALKA ISHAARA — 4H/1H zone mein tha. 
+- **GENCON** -8.7% (Engineering & Construction, sector -3.2%) — wajah: poora sector. HALKA ISHAARA — 5 din se volume 3.56x (koi jaanta tha?). 
 
 ## Aaj ka sabak
-- Top 20 chadhe mein se robot ki list mein: 2; khabar pehle se files mein: 5; tareekh pata thi (results/ex-date): 0; bilkul andhera: 4
-- Wajah ginti (40 shares): pata nahi (khabar nahi mili) 12, nateeje (results) 10, poora sector 7, corporate action 3, brokerage call / target 3, order / contract 2, deal / M&A / stake 1, sector / policy 1, regulator / court / FDA 1
-- Gire shares jo robot ki list mein the (galti): CUPID, TFCILTD, SBC, STYLEBAAZA, GCSL
+- Top 20 chadhe mein se robot ki list mein: 0; khabar pehle se files mein: 5; tareekh pata thi (results/ex-date): 0; bilkul andhera: 4
+- Wajah ginti (40 shares): pata nahi (khabar nahi mili) 22, poora sector 12, brokerage call / target 3, order / contract 3
+- Gire shares jo robot ki list mein the (galti): CUPID, TFCILTD, SBC, STYLEBAAZA
 
 ## Hafte ke (5 din) top 15 chadhe / gire — 5 din pehle kaise dikhte the
 - **chadhe**: YESBANK +20% (RS 22, 200DMA neeche, vol 0.9x); TRUALT +18% (RS 1, 200DMA neeche, vol 5.9x); RBZJEWEL +16% (RS 27, 200DMA neeche, vol 0.8x); INDOCO +14% (RS 46, 200DMA neeche, vol 0.3x); TENNIND +14% (RS 40, 200DMA neeche, vol 0.8x); RPEL +14% (RS 77, 200DMA upar, vol 1.6x); LUMAXTECH +13% (RS 88, 200DMA upar, vol 0.6x); CPPLUS +13% (RS 94, 200DMA upar, vol 0.7x); BBL +12% (RS 84, 200DMA neeche, vol 1.0x); RIR +12% (RS 1, 200DMA neeche, vol 0.4x); BHARATRAS +12% (RS 6, 200DMA neeche, vol 0.9x); IMAGICAA +11% (RS 3, 200DMA neeche, vol 1.2x); TCPLPACK +11% (RS 87, 200DMA upar, vol 0.6x); NGLFINE +10% (RS 79, 200DMA upar, vol 0.3x); JAINREC +10% (RS 67, 200DMA neeche, vol 0.4x)

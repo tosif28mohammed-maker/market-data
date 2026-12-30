@@ -35,7 +35,7 @@
   - ROSSTECH: 1H+2H+3H+4H | भाव 1524.5 | बेच (MA) ~1652.2 | 52w +140%
   - WHEELS: 1H+2H+3H+4H | भाव 2032.3 | बेच (MA) ~2144.43 | 52w +133%
   - SBC: 1H+2H+3H+4H | भाव 65.1 | बेच (MA) ~79.09 | 52w +129%
-- ज़ोन के पास (2% के अंदर) — यहाँ LIMIT BUY लगा सकते हो: JASH 4H SMA20 @508.24; GESHIP 4H EMA10 @1516.45; ROLEXRINGS 1H EMA50 @185.45; CEMPRO 1H EMA50 @1289.43; PARAS 4H EMA10 @1477.28; AARTIDRUGS 1H EMA50 @515.72; CHOLAFIN 4H EMA10 @1684.73; WHEELS 4H SMA20 @2030.4; BHEL 4H EMA10 @434.49; IOLCP 4H EMA10 @150.52
+- ज़ोन के पास (2% के अंदर) — यहाँ LIMIT BUY लगा सकते हो: INOXINDIA 4H EMA10 @2612.92; JASH 4H SMA20 @508.25; ROLEXRINGS 1H EMA50 @185.47; CEMPRO 1H EMA50 @1289.61; NITINSPIN 1H SMA50 @721.95; WHEELS 4H SMA20 @2031.19; AARTIDRUGS 1H EMA50 @515.73; CHOLAFIN 4H EMA10 @1685.0; BHEL 4H EMA10 @434.53; YATHARTH 4H SMA20 @1038.76
 - नियम: 4H SMA20 और 1H EMA50 पक्के (2021-26 + Nov23 दोनों में); 2H/3H अभी जाँच बाकी. बेच = उस MA पर, या 20 कारोबारी दिन; stop -8%. MA को ऊपर पार करना (cross) = फेल, उस पर नहीं खरीदना.
 
 ## 3c. Option / Future — सिर्फ़ सुरक्षित (defined-risk)

@@ -18,16 +18,16 @@ Mode:  😐 शांत | Nifty 25,079 (200 DMA ऊपर: पूरा size) |
 - **TFCILTD** (A) score 6: LIMIT 120 @124.9 | stop 112.4 (close पर) | target 165.9 — uptrend में 2-3 दिन गिरावट, RSI2 1 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); daily 20 DMA से -25%; 52w +93% (f43/f58); (sirf jaankari, score nahi) | Tickertape (2026-12-14): analyst kam
 - **MARINE** (A) score 6: LIMIT 37 @395.9 | stop 356.3 (close पर) | target 442.4 — uptrend में 2-3 दिन गिरावट, RSI2 2 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); daily 20 DMA से -11%; 52w +87% (f43/f58); (sirf jaankari, score nahi) | Tickertape (2026-12-14): ⚠️ promoter bech raha (3m), analyst kam
 - **GHCLTEXTIL** (A) score 6: LIMIT 118 @126.2 | stop 113.6 (close पर) | target 145.3 — uptrend में 2-3 दिन गिरावट, RSI2 0 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); daily 20 DMA से -13%; 52w +73% (f43/f58); (sirf jaankari, score nahi) | Tickertape (2026-12-14): analyst kam
-- नतीजे पास होने से रुको: STYLEBAAZA (नतीजे 01 Jan), MMP (नतीजे 30 Dec)
+- नतीजे पास होने से रुको: STYLEBAAZA (नतीजे 01 Jan)
 
 ## Playbook (mahine ka momentum hissa, paper)
 - Kitaab Rs 1,000,000 (MID 500,000, SMALL 500,000) | NIFTYBEES Rs 1,000,000 | shuru 31 Dec 2026 ke signal ke agle din
 - Niyam: har mahine ke aakhri din signal, agle din close par sauda; har hisse me top 15, rank 30 se bahar hone par hi becho; SMALL me kam-delivery share bahar.
 - Aaj ke saude: 0
 - MID ke share (0): abhi koi nahi
-- MID abhi ke top 15 (agar aaj rebalance hota): SBC, AUROPHARMA, SONACOMS, HONASA, ANANDRATHI, GRANULES, AKUMS, GLAND, AJANTPHARM, PVRINOX, LALPATHLAB, STARHEALTH, SHYAMMETL, IPCALAB, NYKAA
+- MID abhi ke top 15 (agar aaj rebalance hota): SBC, AUROPHARMA, SONACOMS, HONASA, ANANDRATHI, GRANULES, AKUMS, GLAND, AJANTPHARM, PVRINOX, LALPATHLAB, SHYAMMETL, IPCALAB, NYKAA, ZYDUSLIFE
 - SMALL ke share (0): abhi koi nahi
-- SMALL abhi ke top 15 (agar aaj rebalance hota): CEIGALL, SATIN, ALIVUS, MBAPL, QUESS, VIJAYA, SEAMECLTD, SUNDRMFAST, GHCLTEXTIL, TMB, STYLAMIND, GRINDWELL, KRISHANA, HAPPYFORGE, UNIPARTS
+- SMALL abhi ke top 15 (agar aaj rebalance hota): CEIGALL, SATIN, ALIVUS, STARHEALTH, MBAPL, QUESS, VIJAYA, SEAMECLTD, SUNDRMFAST, GHCLTEXTIL, TMB, STYLAMIND, GRINDWELL, KRISHANA, HAPPYFORGE
 
 ## Khabar ka asar (shuruati jaanch)
 Ghatna 1374 | din 20 | (100+ ghatna aur 3+ mahine se pehle nateeja sirf shuruati)
