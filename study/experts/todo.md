@@ -29,7 +29,7 @@ Updated: 2026-12-30 raat Budhvaar deep (r524+)
 - [x] WCS 27, 28 पढ़े (24 Nov 02:11; MO-25..27)
 - [x] 24 Nov 18:11: queue 108 पढ़े; Dhan पूरे transcripts (theta trap, MTF scan) → r062 दोनों बेकार; test_queue 40 waiting निपटाए
 - [x] 24 Nov 21:11: PC के 16 transcripts में से बाकी 8 पढ़े (कुछ नया testable नहीं)
-- [ ] Tosif link jYqDEE5QL-w: Gemini HTTP 404 — अगले run में browser/PC transcript से पढ़ना
+- [x] Tosif link jYqDEE5QL-w: Gemini ne 24 Nov padha (MCP demo); 200 EMA exit → r531 बेकार
 - [x] 29 Nov 18:11: laptop robot के 50 transcripts (multibagger/fundamental) पढ़े → r097 (MB-01..04), MB-F blocked
 - [ ] MB-02 (लंबा base + ≥3x volume breakout) forward watch; margin-expansion screen (41H-qqoMpHQ) के लिए quarterly margins इतिहास चाहिए
 - [ ] बाकी PC transcripts (~100) आने पर पढ़ना (Tosif PC script धीमा चलाए — IpBlocked)
@@ -855,3 +855,4 @@ Updated: 2026-12-30 raat Budhvaar deep (r524+)
 - [x] r528 i436 PLAYBOOK B5 mausam-chhanni → बेकार
 - [x] r529 i439 IPO-HOT par PLAYBOOK cash → बेकार (ulta)
 - [x] r530 i440 OFS-bhaari → बेकार (ulta: tezi). [ ] i457 (post-hoc) OFS hissa tercile = bull-daur pehchaan? sirf dusre data (2005-15 OFS bharke) se
+- [x] r531 PLAYBOOK 200 EMA exit (jYqDEE5QL-w) → बेकार
