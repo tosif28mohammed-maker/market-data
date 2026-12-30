@@ -1,0 +1,29 @@
+{
+ "video_id": "8m5LByi6pdI",
+ "url": "https://www.youtube.com/watch?v=8m5LByi6pdI",
+ "title": "एक Indicator बताएगा Entry, SL और Target | Best Intraday Trading Indicator | Works In Every Market",
+ "channel": "HOLD with Priyank",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-30 06:17",
+ "result": {
+  "strategy": "5-minute chart trading with 1.5 ATR target and 2% risk management",
+  "timeframe": "5-minute chart for Indian markets",
+  "risk_management": "Set stop loss at 2% of capital, target at 1.5 ATR",
+  "example": {
+   "capital": "₹1,00,000",
+   "risk_per_trade": "2% of ₹1,00,000 = ₹2,000",
+   "stop_loss": "50 points below entry price",
+   "lot_size": "1 lot for Nifty 50",
+   "potential_profit": "₹3,000 per target",
+   "worst_case_loss": "₹2,000 per trade",
+   "max_loss": "₹1,00,000 (50 trades at ₹2,000 loss each)"
+  },
+  "expected_results": {
+   "best_case": "₹35,000 profit after 100 trades",
+   "worst_case": "₹2,000 loss per trade, 50 trades = ₹1,00,000 loss",
+   "average_case": "₹50,000 profit after 60 target trades, 40 loss trades"
+  },
+  "advice": "Follow the strategy for 90 days, paper trade 100 trades, and share your results in the comments."
+ }
+}
