@@ -9,31 +9,31 @@ UP       426           4          17       18
 
 ## Wajah (sab din)
 cause
-pata nahi (khabar nahi mili)    343
-nateeje (results)               214
-poora sector                     57
-order / contract                 54
+pata nahi (khabar nahi mili)    334
+nateeje (results)               226
 deal / M&A / stake               54
+order / contract                 53
+poora sector                     52
 brokerage call / target          36
 regulator / court / FDA          30
 poora bazaar                     27
-sector / policy                  20
-corporate action                 17
+sector / policy                  21
+corporate action                 19
 
 ## Jin sources ne khabar di (andhere wale shares) — inhe news robot mein jodna
 g_source
-scanx.trade           27
-MarketsMojo           19
-Univest               17
-The Economic Times    11
+scanx.trade           29
+MarketsMojo           21
+Univest               18
+The Economic Times    12
 CNBC TV18             10
-                       9
 HDFC Sky               8
 Business Standard      8
 TradingView            7
 Yahoo Finance UK       6
+Equitymaster           6
 Livemint               5
 Kalkine India          5
 Multibagg AI           5
-Equitymaster           5
-Upstox                 3
+Upstox                 4
+Kotak Neo              4

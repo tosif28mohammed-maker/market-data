@@ -1,4 +1,4 @@
-# Aaj kya hai — robot ka ek page (31 Dec 2026, 02:14 IST)
+# Aaj kya hai — robot ka ek page (31 Dec 2026, 03:50 IST)
 
 Yeh page khud banta hai (scripts/aaj_report.py). Sirf saar; poori jaankari har line ki file me.
 
@@ -7,7 +7,7 @@ Yeh page khud banta hai (scripts/aaj_report.py). Sirf saar; poori jaankari har l
 - ✅ bhav Nifty/index: 30 Dec
 - ✅ bhav sab share (faisla isi se): 30 Dec
 - ✅ bhav Nifty 5-min: 30 Dec
-- ✅ faisla (holdings + khareed): 31 Dec 00:05
+- ✅ faisla (holdings + khareed): 31 Dec 02:15
 - ✅ chhanti khabar: 30 Dec 13:37
 - ✅ kyun card: 31 Dec 00:05
 - ✅ andaza: 31 Dec 00:05
