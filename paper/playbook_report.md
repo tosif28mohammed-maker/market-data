@@ -3,6 +3,6 @@
 - Niyam: har mahine ke aakhri din signal, agle din close par sauda; har hisse me top 15, rank 30 se bahar hone par hi becho; SMALL me kam-delivery share bahar.
 - Aaj ke saude: 0
 - MID ke share (0): abhi koi nahi
-- MID abhi ke top 15 (agar aaj rebalance hota): SBC, AUROPHARMA, SONACOMS, HONASA, ANANDRATHI, GRANULES, AKUMS, GLAND, AJANTPHARM, PVRINOX, LALPATHLAB, STARHEALTH, SHYAMMETL, IPCALAB, NYKAA
+- MID abhi ke top 15 (agar aaj rebalance hota): SBC, AUROPHARMA, SONACOMS, HONASA, ANANDRATHI, GRANULES, AKUMS, GLAND, AJANTPHARM, PVRINOX, LALPATHLAB, SHYAMMETL, IPCALAB, NYKAA, ZYDUSLIFE
 - SMALL ke share (0): abhi koi nahi
-- SMALL abhi ke top 15 (agar aaj rebalance hota): CEIGALL, SATIN, ALIVUS, MBAPL, QUESS, VIJAYA, SEAMECLTD, SUNDRMFAST, GHCLTEXTIL, TMB, STYLAMIND, GRINDWELL, KRISHANA, HAPPYFORGE, UNIPARTS
+- SMALL abhi ke top 15 (agar aaj rebalance hota): CEIGALL, SATIN, ALIVUS, STARHEALTH, MBAPL, QUESS, VIJAYA, SEAMECLTD, SUNDRMFAST, GHCLTEXTIL, TMB, STYLAMIND, GRINDWELL, KRISHANA, HAPPYFORGE
