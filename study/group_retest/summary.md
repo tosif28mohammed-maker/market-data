@@ -1,6 +1,6 @@
-# Group + per-share re-test — robot (2026-12-29)
+# Group + per-share re-test — robot (2026-12-30)
 
-Niyam jaanche: 1083 | SUCCESS (koi group ya kai shares par, placebo se zyada): 351 | FAIL: 720
+Niyam jaanche: 1125 | SUCCESS (koi group ya kai shares par, placebo se zyada): 358 | FAIL: 755
 
 ## SUCCESS list (aage Claude judge kare; holdout column dekho)
 
@@ -355,6 +355,13 @@ Niyam jaanche: 1083 | SUCCESS (koi group ya kai shares par, placebo se zyada): 3
 - AI-12BA7A death cross 50 dma below 200 dma: groups [MID(V+2.25/H3.105)] | shares 3 (tukke se ~3.3)
 - AI-A19EE4 sell on rise below key moving averages: groups [LARGE(V+0.65/H0.266);MID(V+0.63/H0.141);IND:Consumer Services(V+0.38/H-0.107)] | shares 17 (tukke se ~14.0)
 - AI-FCE452 sell on rise below dema levels: groups [LARGE(V+0.65/H0.266);MID(V+0.63/H0.141);IND:Consumer Services(V+0.38/H-0.107)] | shares 17 (tukke se ~14.7)
+- AI-AFFFE4 price > 50 DMA > 150 DMA > 200 DMA: groups [nan] | shares 12 (tukke se ~3.0)
+- AI-72CBE2 2-period rsi cross below 10 buy: groups [IND:Consumer Durables(V+0.62/H0.604);IND:Chemicals(V+0.20/H-0.161)] | shares 33 (tukke se ~5.3)
+- AI-E3DC2E RSI2 below 5 and price above 200 SMA: groups [IND:Automobile and Auto Comp(V+0.44/H0.713);IND:Construction(V+2.20/H-1.035);IND:Capital Goods(V+0.68/H-0.79);IND:Construction Materials(V+0.27/H-0.185)] | shares 22 (tukke se ~6.0)
+- AI-5B5065 RSI2 below 25 and price above 200 SMA: groups [IND:Consumer Services(V+0.54/H0.818);IND:Consumer Durables(V+0.21/H0.718)] | shares 12 (tukke se ~3.3)
+- AI-6854A7 RSI2 below 10 long entry: groups [IND:Capital Goods(V+0.30/H0.865)] | shares 33 (tukke se ~5.3)
+- AI-CE075A role reversal breakout HAL 5600 entry: groups [MID(V+0.44/H0.443);IND:Automobile and Auto Comp(V+0.45/H0.841)] | shares 2 (tukke se ~0.0)
+- AI-E5ED75 White marubozu pattern long scan: groups [IND:Automobile and Auto Comp(V+3.08/H8.796);IND:Power(V+2.87/H1.864)] | shares 7 (tukke se ~2.3)
 
 ## FAIL list (kahin nahi chala — kisi group me bhi nahi, shares placebo jitne)
 
@@ -505,9 +512,6 @@ Niyam jaanche: 1083 | SUCCESS (koi group ya kai shares par, placebo se zyada): 3
 - AI-54A44B 200 DMA above entry long
 - AI-677244 gold support 3700 buy, resistance 3850 exit
 - AI-814D0A Sensex long on dip to 83,000-83,500
-- AI-FCA0E8 Hindalco buy on breakout, target 990 stop 890
-- AI-D1947D Axis Bank bullish continuation pattern buy
-- AI-343E86 Nykaa short-term moving average consolidation buy
 - AI-3AFD7A Gold support level $3,700 buy on dips
 - AI-49D838 Volatility-based position sizing 3 ATR stop
 - AI-DCA9C9 supertrend and pivot points buy
@@ -692,7 +696,6 @@ Niyam jaanche: 1083 | SUCCESS (koi group ya kai shares par, placebo se zyada): 3
 - AI-27C7A0 close above 20 and 200 sma high volume buy
 - AI-E9F4C9 enter long stock pullback to 21 ema or 50 ema bounce
 - AI-19CA3F enter long shakeout break below moving average reclaim
-- AI-14885C Fractal Analytics higher bases buy
 - AI-84BA84 L&T buy with stop 4239 target 4400
 - AI-8911A3 buy crompton with stop loss target
 - AI-C2019F buy syrma sgs tech with stop loss target
@@ -1078,3 +1081,42 @@ Niyam jaanche: 1083 | SUCCESS (koi group ya kai shares par, placebo se zyada): 3
 - AI-A4EAF0 macd reversal short trade
 - AI-7BF24E price above 20 50 100 200 sma buy
 - AI-C4CFC3 high volume and strong price gain buy
+- AI-FCA0E8 Hindalco buy on breakout, target 990 stop 890
+- AI-D1947D Axis Bank bullish continuation pattern buy
+- AI-343E86 Nykaa short-term moving average consolidation buy
+- AI-14885C Fractal Analytics higher bases buy
+- AI-0733F5 buy near support zone
+- AI-202ECA buy near support zone
+- AI-88F58D buy on breakout above resistance
+- AI-4EF938 price above 400 sustained recovery
+- AI-32A874 buy HEG Advanced Materials near 323
+- AI-0381E1 buy LIC Housing Finance near 572
+- AI-218E61 buy Eternal at 410-412 higher highs
+- AI-3DBBE3 buy Cipla at 1560-1565 higher highs
+- AI-927FC8 yes bank breakout above 25 with strong volume long
+- AI-D7BCBD yes bank long with stop 18.20 target 21.70‑23
+- AI-4EB99C VCP breakout with low volume contraction
+- AI-F91111 avoid breakout chasing beyond 4%
+- AI-0D6584 sell-on-rise MCX Gold below resistance
+- AI-A9FC25 short silver on annual decline and below 200 DMA
+- AI-88E863 rangebound Brent between 88 and 91
+- AI-F36CDF short US natural gas below 3.22
+- AI-DD6DC1 short Malaysian palm oil below 4700
+- AI-A8C8C2 silver accumulate dips $39-40
+- AI-ABFB96 copper accumulate near ₹1040
+- AI-810C90 crude oil short to $73
+- AI-297CB3 gold trade range 3500-3550 to 3850
+- AI-4B3659 silver long above 20dma $43.60
+- AI-78327E silver long near $40.71 support
+- AI-D7FC52 silver short below $38.20
+- AI-0C65DC Hazoor intraday long on news spike
+- AI-A36E01 accumulate oversold stocks after extended consecutive losing streak
+- AI-4E62FA enter long on stocks with >8% gap up after contract award
+- AI-63B2A5 kfin buy 975-985 stop 955 target 1050-1100
+- AI-A77ABD pngs buy on close above 560 with ADX RSI
+- AI-FFD231 pngs hold above 200 EMA near 500
+- AI-497CCC timken accumulate 3080-3160 stop 2680 target 3500-3800
+- AI-E1F13B Kirloskar Ferrous bounce off 52-week low long
+- AI-55953A breakout above 420 buy
+- AI-61DEC1 close above 200dma and >1.5% up
+- AI-CE46CE Exit long when RSI2 above 70
