@@ -851,3 +851,4 @@ Updated: 2026-12-30 raat Budhvaar deep (r524+)
 - [x] r525 HISSA 4 (pehla batch): growth screen/PEG/turnaround/dilution/PE>100 बेकार, loss-maker avoid analysis (t<2). 7 test_queue niyam done.
 - [ ] HISSA 4 baaki: ROE/ROCE/debt wale (~260) — balance sheet itihaas chahiye (data_gaps); S5b 2018-20 gayab timahi bharne par dobara
 - [x] r526 i446 streak+ATH survfree → बेकार
+- [x] r527 i453 Brent boom ke baad pehli girawat → crude-users बेकार
