@@ -147,7 +147,8 @@ while d <= today:
             else:
                 p = [l.open if np.isfinite(l.open) else l.px for l in legs]
                 cr = round(p[0] + p[1] - p[2] - p[3] - 4 * SLIP, 2)
-                if cr > 0:
+                # 30 Dec 2026 (Tosif, halal shart): is din se sirf cash share; naye F&O / intraday-short paper saude band, purane record rahenge
+                if cr > 0 and str(d) < '2026-12-31':
                     for bk in ('A', 'B'):
                         state['books'][bk] = dict(entry=str(d), exp=str(near), vix=round(vix, 2), S=round(Sx, 1), sCE=sc, sPE=sp, bCE=bc, bPE=bp,
                                                   credit=cr, legs_open=[round(x, 2) for x in p])

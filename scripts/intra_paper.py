@@ -91,6 +91,8 @@ def run_day(day, S, prev, N, Nprev, V, spx, n20, final):
     """S: {sym: today's 5m bars}, prev: {sym: prev close}, N: Nifty 5m today (or None), V: VIX 5m (or None)."""
     trades = []
     def add(**k):
+        # 30 Dec 2026 (Tosif, halal shart): is din se sirf cash share; naye F&O / intraday-short paper saude band, purane record rahenge
+        if str(day)[:10] >= '2026-12-31' and (k.get('instr') != 'EQ' or k.get('side') == -1): return
         if len(trades) < MAXT and k['strat'] not in {t['strat'] for t in trades}: trades.append(k)
     DISABLED = {'GAPFADE'}  # 19 Nov 2026: paper se hataya (Claude, user ki paper-chhoot)
     first15 = lambda x: x[x.time.dt.strftime('%H:%M') <= '09:25']

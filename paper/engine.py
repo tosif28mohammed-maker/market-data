@@ -402,6 +402,11 @@ if os.path.exists(USF) and 'NIFTY' in DAY and 'INDIAVIX' in DAY:
                 journal.append(j); USFADE_TODAY.setdefault(str(day.date()),[]).append(j)
         state[key]=str(day.date())
 # ---------- save ----------
+# 30 Dec 2026 (Tosif, halal shart): is din se sirf cash share; naye F&O / intraday-short paper saude band, purane record rahenge
+CASH_FROM='2026-12-31'; CASH_OK={'EQ_DIP','EQ_FOCUS'}
+_new=lambda o: str(o.get('entry_date') or o.get('signal_date') or '')[:10]>=CASH_FROM
+journal=[j for j in journal if j.get('strategy') in CASH_OK or not _new(j)]
+for _k in ('open','pending'): state[_k]=[o for o in state.get(_k,[]) if o.get('strategy') in CASH_OK or not _new(o)]
 J=pd.DataFrame(journal); J.to_csv(JF,index=False)
 json.dump(state,open(SF,'w'),ensure_ascii=False,indent=1,default=str)
 NAME={'EQ_DIP':'Equity swing (dip)','EQ_FOCUS':'Focus शेयर (Top-1000 नियम)','FUT_DIP':'Nifty future (dip)','FUT_EXP':'Nifty future (expiry के बाद)','INTRA_ORB':'Intraday Nifty ORB',

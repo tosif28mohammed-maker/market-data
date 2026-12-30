@@ -1,3 +1,8 @@
+# >>> 30 Dec 2026 — SIRF CASH SHARE (Tosif ki halal shart)
+- 31 Dec 2026 se naye F&O (futures, options, condor, IC) aur intraday-SHORT paper saude band: paper/engine.py (sirf EQ_DIP, EQ_FOCUS naye), scripts/intra_paper.py (sirf EQ long),
+  scripts/rare_setup.py (dono futures kitaab), scripts/condor_paper.py. Purane record/khule saude waise hi chalte/band hote rahenge, kuch delete nahi.
+- Aage ki study: sirf cash share aur bina byaaj wale tareeke. Option/futures research (r520 jackpot) sirf record ke liye.
+
 # >>> 29 Dec 2026 raat — ANDAZA LAB (Tosif: 'andaza kyun chookta hai, khud sudharo')
 - Seekhne ka loop: paper/forecasts.csv (machine-check andaze) -> scripts/andaza_score.py -> data/andaza_score.md (Brier, base rate se tulna). Robot andaza_score.yml roz 4:20 PM Kuwait.
   Purane 7 andaze (26 Nov) jaanche: Brier 0.191 vs sirf base rate 0.180 -> khabar wali 'jod-tod' ne madad NAHI ki (n chhota). Har hafte 5+ naye andaze likhna.

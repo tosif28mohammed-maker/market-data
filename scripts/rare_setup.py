@@ -107,7 +107,9 @@ cand = cand[cand.rr >= MIN_RR].sort_values(['score', 'families'], ascending=Fals
 
 near = D[(D.score >= 4) & (D.liq == 'A') & D.symbol.isin(fo)].head(5)
 new = None
-if mode_ok and len(cand) and open_n == 0 and month_n < 2 and not pause:
+# 30 Dec 2026 (Tosif, halal shart): is din se sirf cash share; naye F&O / intraday-short paper saude band, purane record rahenge
+CASH_ONLY = today.date().isoformat() >= '2026-12-31'
+if mode_ok and len(cand) and open_n == 0 and month_n < 2 and not pause and not CASH_ONLY:
     r = cand.iloc[0]; lot, real = lot_of(r.symbol, r.entry)
     new = dict(open_date=today.date().isoformat(), symbol=r.symbol, lot=lot, lot_src='NSE' if real else 'andaza',
                entry=r.entry, stop=r.stop, target=r.target, margin=round(MARGIN * lot * r.entry), status='OPEN',
@@ -135,7 +137,7 @@ op_l = JL[JL.status == 'OPEN']; cl_l = JL[JL.status != 'OPEN'].sort_values('clos
 if len(cl_l) >= 3 and (cl_l.fut_pnl.tail(3) < 0).all():
     pause_l = len(C.index[C.index > pd.Timestamp(cl_l.close_date.iloc[-1])]) < 5
 new_l = None
-if mode_ok and not pause_l and len(op_l) < 4 and not (JL.open_date == today.date().isoformat()).any():
+if mode_ok and not pause_l and not CASH_ONLY and len(op_l) < 4 and not (JL.open_date == today.date().isoformat()).any():
     for sym, en, stp, tg, why_ in lc:
         if sym in set(JL.symbol): continue
         lot, real = lot_of(sym, en)
