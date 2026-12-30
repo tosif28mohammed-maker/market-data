@@ -19,3 +19,7 @@ Label: L0 = आज की list1000 industry (496 शेयर, सिर्फ�
 - KYON (fail_why, महीना-excess L1−बाज़ार-gate): dev जीत 50% (H13)/59% (H26); डर के दौर में हारता — Nifty 200DMA नीचे जीत 36% vs 53%, VIX>25 34% vs 53%, Nifty high से −10% 33% vs 54%. Holdout H13 की 71% हार घटना-दौर में (FII sell-off Nov-24/Feb-25, Iran-Hormuz Mar-26, IT AI-डर Jun-26). साल-वार H13: 2021 −15, 2024 −7, 2026 −25.
 - **फ़ैसला: अभी analysis में** (H26+SL15 रूप dev PASS + holdout हल्का +; H13 holdout fail). r318 paper का H13 रूप ठीक नहीं दिखता — H26+SL15 को paper में दूसरी line बनाने का सुझाव (Tosif से, d06 नियम). Champion नहीं बदला.
 - सीमा: dead_sector label AI का अंदाज़ा (low 1124/2082); 1071 UNKNOWN; sector index अब भी sirf labelled शेयर से.
+
+## Label जाँच (हाथ से, 30 Dec रात, नमूना)
+- low confidence 25 नमूने: ~12 साफ़ ग़लत (KIRLOSKCUM, TATATELECM, SITICABLE, OTIS, GMRINDSTRS, NAVKARCORP, PANORAMUNI, PENIND…), ~3 पता नहीं → ~50% सही. medium 20 नमूने: ~4 ग़लत (TATASPONGE, SKSMICRO, TATAGOLD ETF, GRINDWELL सीमा पर) → ~75-80% सही.
+- इसलिए L1 (high+medium) मुख्य रखा सही; L2 (low भी) में शोर. L2 का नतीजा L1 जैसा = नतीजा label-शोर से बहुत नहीं हिलता. dead_sector robot में TATAGOLD जैसे ETF नाम छूटे — ETF filter में 'GOLD' नाम पहले से हटते हैं (r327 filter में 'GOLD1' था, TATAGOLD नहीं) → छोटा असर.
