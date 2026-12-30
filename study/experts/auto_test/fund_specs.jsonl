@@ -1617,3 +1617,25 @@
 {"rule_id": "AI-DF638F", "spec": {"entry": "(mom3 > 20)", "side": "long", "hold_months": 12}, "partial": "Thinly‑traded status, analyst coverage, and earnings‑beat information are not available in the dataset.", "model": "openai/gpt-oss-120b"}
 {"rule_id": "AI-AA9D9C", "spec": null, "partial": "Credit/deposit growth, GNPA, and CRAR are not part of the provided fundamentals, so the core filter cannot be expressed.", "model": "openai/gpt-oss-120b"}
 {"rule_id": "AI-9902BB", "spec": null, "partial": "The rule is sector‑based (Auto, FMCG, Banks) and does not map to any numeric fundamentals in the list.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-B9996A", "spec": null, "partial": "Event-based IRDAI approval for general insurance not represented in the provided fundamentals.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-258D49", "spec": null, "partial": "PPA signing and projected revenue figures are not available in the listed variables.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-ECC4F4", "spec": null, "partial": "Port berth construction news cannot be tested with the given financial metrics.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-B93021", "spec": {"entry": "(rev_g > 15)", "side": "long", "hold_months": 12}, "partial": "Specific industrial‑production sub‑segment growth (15.3% & 9.3%) is not captured; overall revenue growth is used as a proxy.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-68838D", "spec": {"entry": "(pb <= 1.5)", "side": "long", "hold_months": 12}, "partial": "Previous valuation highs (5‑6x book) are not testable; only the current price‑to‑book compression is evaluated.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-564C39", "spec": null, "partial": "Regulatory relief (tax liability reductions, penalties dropped) is not reflected in the available data.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-288AD0", "spec": null, "partial": "Maharatna/Navratna status upgrades are external events not represented in the financial variables.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-516A66", "spec": null, "partial": "Successful vessel class launches are operational milestones not captured by the listed fundamentals.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-E0A1A9", "spec": {"entry": "(rev_cagr > 40) & (np_cagr > 80) & (ocf_np > 1)", "side": "long", "hold_months": 12}, "partial": "EBITDA CAGR is unavailable; profit CAGR (np_cagr) is used as a proxy for EBITDA growth.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-42E813", "spec": null, "partial": "FII buying flows, credit‑growth figures, and deposit‑cost data are not part of the provided metrics.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-089377", "spec": null, "partial": "sector (Pharmaceutical/Healthcare) and export/tariff data not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-40DF4F", "spec": null, "partial": "order filing/delivery data not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-30B382", "spec": null, "partial": "semiconductor revenue percentage not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-950874", "spec": null, "partial": "forward EV/EBITDA and valuation discount data not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-68EFA8", "spec": {"entry": "(rev_cagr > 25)", "side": "long", "hold_months": 12}, "partial": "EBITDA growth not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-EE8B26", "spec": null, "partial": "growth guidance and EBITDA margin expansion data not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-E0DDF3", "spec": {"entry": "(de == 0)", "side": "long", "hold_months": 12}, "partial": "EBITDA margin not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-B2B175", "spec": null, "partial": "segment-specific CAGR for advanced materials and textiles not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-34AFA4", "spec": null, "partial": "ownership/management model data not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-822F3E", "spec": null, "partial": "new center addition data not available", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-7D2A0A", "spec": {"entry": "(rev_g > 0) & (np_g > 0)", "side": "long", "hold_months": 12}, "partial": "Only revenue and profit growth are tested; qualitative brand recovery and specific Domino's/Popeyes dynamics are not captured.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-794404", "spec": {"entry": "(rev_cagr > 7) & (np_cagr > 15)", "side": "long", "hold_months": 12}, "partial": "EBITDA growth target cannot be directly tested; profit CAGR is used as a proxy for EBITDA growth.", "model": "openai/gpt-oss-120b"}
