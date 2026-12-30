@@ -848,3 +848,5 @@ Updated: 2026-12-30 raat Budhvaar deep (r524+)
 - [x] r524 HISSA 1: B52+SECTOR dead_sector label ke saath — dev PASS (+7.5 H13 / +9.1 H26, shuffle 0.95-1.00); H13 holdout −1.1% (L0 ka 13% look-ahead tha) → अभी analysis में. GALTI: r521 B52SEC holdout 15% bharose layak nahi.
 - [ ] i455: r318 paper me H26+SL15 L1 shadow line — Tosif/d06 se poochhna (TOSIF_LIST)
 - [ ] dead_sector low-confidence label 20 namoone haath se jaanchna; 1071 UNKNOWN baaki
+- [x] r525 HISSA 4 (pehla batch): growth screen/PEG/turnaround/dilution/PE>100 बेकार, loss-maker avoid analysis (t<2). 7 test_queue niyam done.
+- [ ] HISSA 4 baaki: ROE/ROCE/debt wale (~260) — balance sheet itihaas chahiye (data_gaps); S5b 2018-20 gayab timahi bharne par dobara
