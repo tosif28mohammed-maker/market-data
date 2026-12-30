@@ -807,7 +807,7 @@ Updated: 2026-12-30 raat Budhvaar deep (r524+)
 
 ## 27 Dec 2026 20:41 run (r510-r511)
 - [x] r510 champion ERP tilt FAIL; [x] r511 IPO supply UNCLEAR → forward 31 Mar 2027
-- [x] i439 → r529 (30 Dec deep): PLAYBOOK HOT par cash बेकार (−2.6..−6.8%/saal). [x] i440 → r530 बेकार (ulta). [ ] i441 Fed+BoJ ek saath
+- [x] i439 → r529 (30 Dec deep): PLAYBOOK HOT par cash बेकार (−2.6..−6.8%/saal). [x] i440 → r530 बेकार (ulta). [ ] i441 Fed+BoJ ek saath (BoJ tareekh data nahi → data_gaps G-BOJ, 30 Dec)
 - [ ] data_gaps: Nifty/Sensex PE ek hi aadhar par lamba itihaas (standalone vs consolidated 2021 tootna) — BSE Sensex PE 1999+?
 - [ ] d07: naye checklist line ab field checklist_more (string) me db_str_replace se
 - [ ] 28 Dec: forward psubank-fdi bharna; 28 Dec ke ghaate wale paper sauda review
@@ -857,3 +857,4 @@ Updated: 2026-12-30 raat Budhvaar deep (r524+)
 - [x] r530 i440 OFS-bhaari → बेकार (ulta: tezi). [ ] i457 (post-hoc) OFS hissa tercile = bull-daur pehchaan? sirf dusre data (2005-15 OFS bharke) se
 - [x] r531 PLAYBOOK 200 EMA exit (jYqDEE5QL-w) → बेकार
 - [x] r532 r503 mazbooti: liquidity/circuit/noise/kharch theek, top-2 hata t1.1 (nazuk) → FY_TAXLOSS paper me POORI tokri, TO>=5cr, chhoti poonji
+- [ ] SHOR- guardrail apne Groq feed par: abhi sirf ~2 mahine news (data/news 85 din) — Mar 2027 tak ruko
