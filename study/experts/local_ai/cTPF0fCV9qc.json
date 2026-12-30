@@ -1,0 +1,38 @@
+{
+ "video_id": "cTPF0fCV9qc",
+ "url": "https://www.youtube.com/watch?v=cTPF0fCV9qc",
+ "title": "Advanced NIFTY Option Selling Strategy | Low Risk | StockShodh",
+ "channel": "StockShodh",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-30 12:53",
+ "result": {
+  "title": "Advanced NIFTY Option Selling Strategy | Low Risk | StockShodh",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions the use of Bollinger Bands and Delta settings for trading, but no specific numbers are provided.",
+   "The strategy involves selling options based on price closing outside the Bollinger Bands, but no specific setup or entry/exit points are given."
+  ],
+  "rules": [
+   {
+    "rule": "Sell calls when price closes above the upper Bollinger Band and sell puts when price closes below the lower Bollinger Band. Entry is when the price closes outside the Bollinger Bands, and exit is when the target is hit or stop-loss is hit. Target is 40 points, stop-loss is 10 points.",
+    "type": "positional",
+    "market": "NIFTY",
+    "timeframe": "3-minute",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "10 points",
+    "conditions": "Bollinger Bands, Delta settings, 3-minute timeframe",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "options",
+    "verified": ""
+   }
+  ]
+ }
+}
