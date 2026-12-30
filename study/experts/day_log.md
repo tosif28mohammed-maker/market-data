@@ -839,3 +839,4 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - r527 i453 (Brent 1 saal >=+30% boom ke baad pehli 20d <=-10% girawat, 12 trigger 2008-26): crude-user tokri 60d +1.5% vs aam din +2.9 (shuffle 0.30) → बेकार; aviation +6.4% (n10, post-hoc) sirf jaankari.
 - r528 i436 PLAYBOOK me B5 mausam-chhanni (5 saal isi mahine sabse kamzor 10% bahar): 2017-24 −0.72%/saal (t−0.95), 2007-24 −0.53 (t−1.2), Sharpe 0-1/4 → बेकार. KYON: turnover badha (5.9→6.7), kharch kha gaya.
 - r529 i439 IPO supply HOT par PLAYBOOK mid/small cash: TH2.5 −2.6/−3.6%/saal, TH2.0 −6.8 (t−2.2)/−6.0 (t−2.4), Sharpe 0/4 → बेकार (ulta). KYON: garam IPO mahine hi momentum kitaab ke kamaai ke mahine. forward ipo-hot sirf jaankari.
+- r530 i440 OFS-bhaari IPO mahine: agla 3m Nifty +5.9% vs +0.4 (dawa ka ulta, pct 0.99), small−Nifty +2.9 → बेकार; 2007-15 me OFS-bhaari mahina hi nahi (daur ka ghaalmel), 2016+ me OFS lahar = tezi ka daur.
