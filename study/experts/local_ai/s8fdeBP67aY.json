@@ -1,0 +1,44 @@
+{
+ "video_id": "s8fdeBP67aY",
+ "url": "https://www.youtube.com/watch?v=s8fdeBP67aY",
+ "title": "This Trading Strategy Could Help You Ride Long-Term Trends!",
+ "channel": "Trading Edge by PhonePe Invest",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-30 11:41",
+ "result": {
+  "strategy": "Trend Following System with Moving Averages",
+  "key_points": [
+   "The system uses 5, 15, and 45-period EMAs to identify potential entry points.",
+   "A green candle followed by crossovers of 5, 15, and 45 EMAs signals a potential entry.",
+   "The 45 EMA acts as a trailing stop loss.",
+   "If the price breaches the 45 EMA, the trade is closed at a loss.",
+   "The system uses 15-period EMAs to determine the target price.",
+   "The 45 EMA is the final target, especially if the price fails to reach the 45 EMA.",
+   "The system is backtested from 2003 to 2007, showing consistent long positions during a bull market.",
+   "During the 2008 crisis, the system exited the market, protecting capital.",
+   "From 2009 to 2011, the system only provided two entry points, with the second failing.",
+   "In 2023, gold crossed above the 45 EMA at around $1850, signaling a potential entry."
+  ],
+  "example": {
+   "2003-2007": {
+    "description": "A bull market with multiple long entries, capturing market gains.",
+    "entries": 5,
+    "returns": "Approx. 6x return over 4 years"
+   },
+   "2008": {
+    "description": "Market exit during the crisis, protecting capital.",
+    "entries": 0
+   },
+   "2009-2011": {
+    "description": "Only two entry points, with the second failing.",
+    "entries": 2,
+    "success": 1
+   },
+   "2023": {
+    "description": "Potential entry signal for gold at $1850.",
+    "entries": 1
+   }
+  }
+ }
+}
