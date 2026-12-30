@@ -1,0 +1,28 @@
+name: online_kamai
+# Halal online-kamai research (Tosif 30 Dec 2026): har Shukravaar ~9:37 PM Kuwait. Sirf padhna; koi account/sign-up/kharid nahi.
+on:
+  schedule:
+    - cron: '37 18 * * 5'
+  workflow_dispatch: {}
+permissions:
+  contents: write
+  models: read
+concurrency: { group: online_kamai, cancel-in-progress: false }
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: python scripts/online_kamai.py
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: |
+          git config user.name "market-data-bot"; git config user.email "actions@users.noreply.github.com"
+          git add online-kamai study/ai/usage.csv 2>/dev/null || git add online-kamai
+          git commit -qm "online-kamai $(date -u +%Y-%m-%d)" || exit 0
+          for i in 1 2 3; do git pull -q --rebase --autostash -X theirs && git push -q && exit 0; sleep 5; done
