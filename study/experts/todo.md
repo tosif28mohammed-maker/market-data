@@ -870,5 +870,5 @@ Updated: 2026-12-30 raat Budhvaar deep (r524+)
 - [x] r539 option batch: AI-BD057F VWAP straddle, AI-4A1C15 mahina fly, AI-CE8177 VIX<15 IC बेकार; AI-8FDB58 9:20 straddle 45% SL analysis (kamaai ~ kharch); AI-BA3B81 range 70% jaankari. [x] r540 FC-36FF66 tang mahina बेकार (ulta)
 - [ ] i458: paper HEDGE_IC VIX neechli seema 11→14/15 (r539 B5: DEV VIX>=15 +28.8 t4.9 vs <15 −1.1; HOLD n5) — agle research run me walk-forward + d06 prastaav sirf tab jab 2026 paper journal bhi yahi kahe
 - [x] r541 intraday option batch: FC-B1AACD, AI-D53726, FC-D2B8A7 बेकार; AI-06ECBD expiry 10:00 straddle 30% SL analysis
-- [ ] 'ATM straddle + tang SL' parivaar (r539 B3 9:20 + r541 C2 expiry 10:00): dono daur me + par kamaai ~kharch — asli kharch naap (Zerodha brokerage calc + expiry din bid-ask) se breakeven tay karna; tab hi paper prastaav (d06)
+- [x] 'ATM straddle + tang SL' parivaar kharch → r542: asli ~4.5pt/straddle (1 lot) par B3 DEV +1.6, C2 DEV +3.0 (t1.2-1.6) → bharose layak nahi; paper badlaav nahi. [ ] (kam) C2 expiry-din roop ka 1-lot paper sirf Tosif chahein to (TOSIF_LIST nahi — chhota)
 - [ ] Agla deep run: i457 (OFS 2005-15 data), HISSA 4 balance-sheet (G-BALSHEET), r318 paper H26 shadow (Tosif haan par), AI-0A4BFB butterfly
