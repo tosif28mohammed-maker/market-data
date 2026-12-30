@@ -750,7 +750,7 @@ Updated: 2026-12-30 raat Budhvaar deep (r524+)
 - [x] r404 WEEKLY_IC plateau PASS 9/9 (paper niyam nahi badla)
 - [x] r406 buyback record ke baad: halki girawat (20d −1.7, t −2.4) analysis. SABAK: ev_lib excess me 0.5 kharch — AVOID jaanch hamesha cost=0 (d07 me likhna; r385/r394 disha same)
 - [x] ev_lib docstring me cost/AVOID chetavni joda
-- [~] i427 AVOID cost audit: r385 apna fut() (ev_lib nahi) — dekha; r394 BAAKI ev_lib cost 0.5 ke saath tha (120d −4.14 → bina kharch ~−3.6, t thoda kam) — verdict analysis hi; r336/r312 baaki
+- [x] i427 AVOID cost audit: r385/r394 dekhe; r336 → r534 (30 Dec): cost0 par dir+KMP bikri 60d −1.58 t−2.7, verdict wahi (analysis); r312 band
 
 ## 23-24 Dec raat DEEP — doosra session (r490-r494; r401-r407 pehle session ke)
 - [x] r490 P25 insider cluster bikri FAIL; r491 AI-F0D533/3A015D FAIL; r492 AI-F503FE FAIL; r493 (E01C89, 54CD96, CC73A3, B34185, 458E34) FAIL; r494 (448067, 2B24DD, 88BAC2, B40EE6, 29AFFD) FAIL
@@ -859,3 +859,4 @@ Updated: 2026-12-30 raat Budhvaar deep (r524+)
 - [x] r532 r503 mazbooti: liquidity/circuit/noise/kharch theek, top-2 hata t1.1 (nazuk) → FY_TAXLOSS paper me POORI tokri, TO>=5cr, chhoti poonji
 - [ ] SHOR- guardrail apne Groq feed par: abhi sirf ~2 mahine news (data/news 85 din) — Mar 2027 tak ruko
 - [x] r533 CHAMPION B52SEC L1 H26 → FAIL (dev t0.09); r521 holdout look-ahead pakka
+- [x] r534 i427 AVOID kharch audit → verdict nahi badla
