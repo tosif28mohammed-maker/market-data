@@ -1,5 +1,5 @@
 # Source study — todo (कुछ भी भूलना नहीं)
-Updated: 2026-12-30 raat (r523)
+Updated: 2026-12-30 raat Budhvaar deep (r524+)
 
 ## Robot (GitHub) — दिया हुआ
 - [x] 22 Nov 22:15 Tosif: **पहले किताबें, YouTube बाद में.** gemini_reader अब: Tosif links → books (हर run 8 हिस्से तक) → YouTube queue सिर्फ़ सारी किताबें ख़त्म होने के बाद. World scan reader के बाद.
@@ -613,7 +613,7 @@ Updated: 2026-12-30 raat (r523)
 - [x] r335 IPO: 3-12 mah base breakout बेकार; listing-close breakout analysis → paper IPO-LH (ipo_lh_paper.yml, som-shukra 4:23 PM Kuwait). [ ] 22-24 Dec ko jaanchna: chala? signal/kharid sahi? 30 band saude ya 12 mah par faisla.
 - [ ] SAAF BAAT (IPO-LH holdout): robot ke code ki jaanch karte hue galti se Feb-Oct 2026 ka nateeja dikh gaya (kitaab +62% vs Nifty -9%, code-jaanch roop). Isliye 2026 ka hissa ab holdout nahi gina jayega; Jul24-Jan26 abhi band. Sabut sirf aage ke paper se.
 - [x] r336: 5-saal base ATH = taaza ATH jaisa; insider bikri asar chhota (holdout usi disha, t -1.0), COMBO-MID me fayda nahi → kitaab me nahi joda; loss-maker hatana chhota.
-- [ ] HISSA 1 abhi bhi ruka: dead_sector 543/2,082 label (~300/din) → ~22-23 Dec tak 1,200.
+- [x] HISSA 1 → r524 (30 Dec deep): dead_sector 1011 label + list1000 → dev PASS, H13 holdout palta (L0 look-ahead), H26+SL15 holdout +4.5 → analysis
 - [ ] HISSA 2 baaki: r089 MOM top-500, r070 hi-yield bear (survfree DIV_AMOUNT se). HISSA 3: auto_tester/group_retest ko surv_panel par. HISSA 4: results_financials se EPS-growth/PE niyam.
 - [ ] indicator_lab 18 Dec raat fail tha (MA 1W, fix 19 Dec) → 19 Dec ko dobara chalaya; lab_MA_1W.csv bana ya nahi dekhna.
 
@@ -843,3 +843,8 @@ Updated: 2026-12-30 raat (r523)
 - [ ] r523 T3 (AI-FAC02C) forward: Mar-May 2027 refrigerant gas (NAVINFLUOR+SRF+FLUOROCHEM) − AC (VOLTAS+BLUESTARCO+WHIRLPOOL) spread — 31 May 2027 dekhna
 - [ ] collector: 30 Dec naye fail feeds (Business Standard Opinion, Indian Express Explained Economics, IMF blog, Google News Kuwait Gulf) — 31 Dec bhi fail ho to URL badlo/band karo
 - [ ] AI-55EB27 (strategy drawdown me band, momentum wali badhao): paper books ka 6+ mahine itihas hone par test
+
+## 30 Dec Budhvaar raat DEEP (r524+)
+- [x] r524 HISSA 1: B52+SECTOR dead_sector label ke saath — dev PASS (+7.5 H13 / +9.1 H26, shuffle 0.95-1.00); H13 holdout −1.1% (L0 ka 13% look-ahead tha) → अभी analysis में. GALTI: r521 B52SEC holdout 15% bharose layak nahi.
+- [ ] i455: r318 paper me H26+SL15 L1 shadow line — Tosif/d06 se poochhna (TOSIF_LIST)
+- [ ] dead_sector low-confidence label 20 namoone haath se jaanchna; 1071 UNKNOWN baaki

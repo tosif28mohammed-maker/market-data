@@ -831,3 +831,6 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - r523 T2 CodeTrading ADX regime switch: Nifty DEV 1.1%/yr vs B&H 8.7%, BankNifty 5.7 vs 10.7, HOLD manfi → बेकार.
 - r523 T3 CNBC Awaaz 'garmi me refrigerant gas > AC makers': Mar-May +1.4%/m vs baaki +0.2 (t~1), 14/19 saal → अभी analysis में, forward Mar-May 2027.
 - काम का: kuch nahi; champion/PLAYBOOK/paper nahi badla. Notebook research/r523 + d10.last_source_summary likha.
+
+## 30 Dec 2026 Budhvaar raat DEEP study (r524+)
+- r524 HISSA 1 (B52+SECTOR mare share ke sector label ke saath, dead_sector 1011 label): sector-pata signal 40%→81%. Dev PASS: H13 23.9% vs bazaar-gate 15.3% (+7.5/saal t2.7, shuffle pct 1.00); H26+SL15 +9.1 t3.7. Holdout: H13 −1.1% (purane L0 label par 13.0% tha = look-ahead), H26 +4.5 t1.1 → अभी analysis में. GALTI pakdi: r521 ka B52SEC holdout 15% aaj ki Nifty500 list se phoola tha. KYON: dar ke daur me haarta (Nifty<200DMA jeet 36% vs 53%).
