@@ -1,0 +1,52 @@
+{
+ "video_id": "fjiUBWeLYlk",
+ "url": "https://www.youtube.com/watch?v=fjiUBWeLYlk",
+ "title": "VWAP & MACD Intraday Strategy That Works in 2027 | Nifty 5-Min Option Selling Setup",
+ "channel": "Trader CA Mohit",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-30 13:04",
+ "result": {
+  "title": "VWAP & MACD Intraday Strategy That Works in 2027 | Nifty 5-Min Option Selling Setup",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Time frame: 5-minute",
+   "Market: Nifty options",
+   "Setup: VWAP below closing price",
+   "Entry: VWAP below closing price",
+   "Exit: Not explicitly mentioned, but implies when price moves above VWAP",
+   "Stop: 1:3 target, stop loss not explicitly mentioned",
+   "Target: 25,820 (1:3 target from 25,980)",
+   "Filters: Volume, Fast and Slow EMA (12 and 26)",
+   "Testable: Yes",
+   "Data needed: Daily OHLC",
+   "New or known: New",
+   "Duplicate of: None",
+   "Confidence: Medium",
+   "Kind: Positional",
+   "Group: Intraday",
+   "Verified: Yes"
+  ],
+  "rules": [
+   {
+    "rule": "When VWAP is below the closing price, enter the trade. Exit when price moves above VWAP. Target is 1:3 from VWAP level, stop loss not explicitly mentioned.",
+    "type": "positional",
+    "market": "Nifty options",
+    "timeframe": "5-minute",
+    "entry": "VWAP below closing price",
+    "exit": "Price moves above VWAP",
+    "stop": "number nahi diya",
+    "conditions": "Fast and Slow EMA (12 and 26)",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "intraday",
+    "verified": "yes"
+   }
+  ]
+ }
+}
