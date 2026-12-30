@@ -788,7 +788,7 @@ Updated: 2026-12-30 raat Budhvaar deep (r524+)
 - [x] r505 T1 per-stock month seasonality बेकार; T2 year-end small-large analysis; r505c Laguerre बेकार
 - [ ] 6 Jan 2027: forward/2026-12-24-yearend-small jaanchna (24 Dec 2026 close → 5 Jan 2027 close, rank 251-750 − 1-100; r505.py win(2026,12) chalao)
 - [x] i436 → r528 (30 Dec deep): PLAYBOOK B5 chhanni बेकार (−0.7%/saal)
-- [ ] i437: noise-robustness test HEDGE_IC + r503 par
+- [~] i437: r503 noise → r532 (30 Dec) theek; HEDGE_IC baaki
 - [ ] data_gaps: FRED DFII10 (US TIPS real yield) itihaas (AI-D2F6E1); open-market buyback ghoshna tareekhen (AI-9F6377) → i428
 - [ ] note: surv_panel ke liye pyarrow install chahiye (pip --break-system-packages pyarrow); survfree/nse_hist/universe500 /home/claude me clone
 
@@ -856,3 +856,4 @@ Updated: 2026-12-30 raat Budhvaar deep (r524+)
 - [x] r529 i439 IPO-HOT par PLAYBOOK cash → बेकार (ulta)
 - [x] r530 i440 OFS-bhaari → बेकार (ulta: tezi). [ ] i457 (post-hoc) OFS hissa tercile = bull-daur pehchaan? sirf dusre data (2005-15 OFS bharke) se
 - [x] r531 PLAYBOOK 200 EMA exit (jYqDEE5QL-w) → बेकार
+- [x] r532 r503 mazbooti: liquidity/circuit/noise/kharch theek, top-2 hata t1.1 (nazuk) → FY_TAXLOSS paper me POORI tokri, TO>=5cr, chhoti poonji
