@@ -1,0 +1,12 @@
+# The India–US Trade Deal: A diplomatic breakthrough with global implications
+स्रोत: transcript: ET Opinion (columns) (article) · https://economictimes.indiatimes.com/opinion/et-commentary/the-indiaus-trade-deal-a-diplomatic-breakthrough-with-global-implications/articleshow/136810577.cms · Gemini ने पढ़ा 2026-12-29 23:50 UTC
+
+## Point-by-point
+- LEKHAK ASAL ME KYA KEH RAHA: India aur US ke beech trade negotiations conclude ho gayi hain, jisse tariff tensions khatam hokar artificial intelligence, semiconductors, quantum computing, energy, advanced manufacturing, aur space exploration jaise sectors me strategic convergence ka rasta khula hai.
+- PAISA KAISE: Artificial intelligence, semiconductors, quantum computing, energy, advanced manufacturing, aur space exploration se jude sectors aur companies me long-term positions banayein, kyunki India-US trade deal ke baad in sectors me bilateral cooperation aur growth ke naye avsar banenge.
+- India aur US ke beech diplomatic breakthrough ke chalte technological sovereignty, computational power, intellectual capital, aur demographic scale par adharit naye global architecture se jude thelon me invest karein.
+- US Ambassador Sergio Gor aur leaders Donald Trump & Narendra Modi ke dwara advanced negotiations ke tahat advanced manufacturing aur energy security sectors ko long-term portfolio me shamil karein.
+
+## Niyam
+- [new/no] LEKHAK ASAL ME KYA KEH RAHA: India aur US ke beech trade deal finalize hone ke baad AI, semiconductors, quantum computing, energy, advanced manufacturing, aur space sectors me strategic cooperation badhega. | entry: AI, semiconductors, quantum computing, energy, advanced manufacturing aur space sector ki leading companies me dips par long-term accumulation karein. | exit: Strategic growth targets ya structural trend reversal par. | stop: Fundamental thesis invalidation ya sector growth slowdown par.
+- [new/no] PAISA KAISE: Artificial Intelligence, Semiconductors, Quantum Computing, Energy Security, Advanced Manufacturing, aur Space Exploration sectors ki companies me invest karein jo India-US trade convergence ka fayda uthayengi. | entry: Unhin companies me entry lein jo AI, semiconductors, quantum computing, energy, advanced manufacturing, aur space exploration me direct business aur technology integration rakhti hain. | exit: Target valuation ya tech leadership shift hone par. | stop: Global supply chain disruption ya policy rollback par.
