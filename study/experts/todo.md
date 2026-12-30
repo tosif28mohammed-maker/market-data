@@ -860,3 +860,5 @@ Updated: 2026-12-30 raat Budhvaar deep (r524+)
 - [ ] SHOR- guardrail apne Groq feed par: abhi sirf ~2 mahine news (data/news 85 din) — Mar 2027 tak ruko
 - [x] r533 CHAMPION B52SEC L1 H26 → FAIL (dev t0.09); r521 holdout look-ahead pakka
 - [x] r534 i427 AVOID kharch audit → verdict nahi badla
+- [x] i428 corporate-action battery: tukdon me ho chuka (buyback r406, rights r407, bonus/split r296/r313, demerger r334) — PLAYBOOK report line baaki nahi (sab बेकार/chhota)
+- [ ] Agla deep run: HEDGE_IC noise (i437, HF option data), i457 (OFS 2005-15 data), HISSA 4 balance-sheet (G-BALSHEET), r318 paper H26 shadow (Tosif haan par)
