@@ -61,3 +61,5 @@ Updated: 2026-12-09 23:59 Kuwait. Tosif poochhein "kya pending hai" -> ye list (
 - (24 Dec, source run) Office-PC local AI (qwen2.5:7b) ke ~15% jawab Chinese bhasha me aa rahe (bekaar). Jab samay ho: PC script ke prompt me 'sirf JSON, English/Hinglish' joden ya model llama3.1:8b / qwen2.5:14b karein. -> 27 Dec: Claude ne GitHub wale prompt me 'sirf English/Hinglish' jod diya (PC script prompt GitHub se leti hai) aur Chinese jawab ab cloud robot nahi jodta. Tosif ko PC par kuch nahi karna; phir bhi Chinese aaye to hi model badalna.
 
 - (28 Dec) Tosif HAA: GAPFADE stop entry+2% (engine.py) + M52 shadow paper (playbook_paper.yml MODE=M52 -> paper/m52_*, shuru 31 Dec signal). PREEX pehle se DIV_RUNUP me (10 Dec).
+
+- (30 Dec raat deep, r524) Sawal: r318 paper (B52+SECTOR) abhi H13 roop hai; imaandar sector label par H13 ka holdout −1.1% nikla, H26+stop15 roop +6.0% (Nifty-gate se +4.5). Kya paper me H26+SL15 ki 'shadow' line jodein? (champion me nahi — r533 FAIL). GALTI bhi: r521 ka holdout 15% aaj ki Nifty500 list ki look-ahead se phoola tha.
