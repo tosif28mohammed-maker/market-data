@@ -1,4 +1,4 @@
-# Aaj kya hai — robot ka ek page (30 Dec 2026, 01:12 IST)
+# Aaj kya hai — robot ka ek page (30 Dec 2026, 14:44 IST)
 
 Yeh page khud banta hai (scripts/aaj_report.py). Sirf saar; poori jaankari har line ki file me.
 
@@ -6,17 +6,17 @@ Yeh page khud banta hai (scripts/aaj_report.py). Sirf saar; poori jaankari har l
 - Fail run (24 ghante): koi nahi ✅
 - ✅ bhav Nifty/index: 29 Dec
 - ✅ bhav sab share (faisla isi se): 29 Dec
-- ✅ bhav Nifty 5-min: 29 Dec
-- ✅ faisla (holdings + khareed): 30 Dec 00:44
-- ✅ chhanti khabar: 29 Dec 13:21
-- ✅ kyun card: 30 Dec 00:44
+- ✅ bhav Nifty 5-min: 30 Dec
+- ✅ faisla (holdings + khareed): 30 Dec 01:13
+- ✅ chhanti khabar: 30 Dec 13:37
+- ✅ kyun card: 30 Dec 01:13
 - ✅ andaza: 30 Dec 00:44
 - ✅ saste share: 30 Dec 00:44
-- ✅ bada mauka (futures paper): 30 Dec 00:44
+- ✅ bada mauka (futures paper): 30 Dec 01:13
 - ✅ intraday paper: 29 Dec 21:01
 - ✅ IPO faisla-patra: 30 Dec 00:43
 - ✅ paper scoreboard: 26 Dec 23:01
-- ✅ niyam jaanch (saaf data): 29 Dec 12:49
+- ✅ niyam jaanch (saaf data): 30 Dec 11:43
 
 ## 2. Bazaar aur aapki holdings
 Mode:  😐 शांत | Nifty 25,223 (200 DMA ऊपर: पूरा size) | VIX 13.1 | breadth 7%
@@ -50,15 +50,16 @@ Mode:  😐 शांत | Nifty 25,223 (200 DMA ऊपर: पूरा size) |
 - FC-26E3D9 four session higher highs and higher lows: MICRO +1.45%
 - FC-0E0A71 long when close above doji high: SMALL +0.22%, MICRO +1.86%, IND:Basic Materials +0.15%
 - FC-ED4FA0 below 200 ema rsi cross 40 short: IND:Telecommunication +0.23%
+- AI-ABFB96 copper accumulate near ₹1040: MICRO +0.15%
 - Kachchi list (survivor-bias wala data, sirf ishara): study/group_retest/summary.md
 
 ## 6. Badi khabar (Groq chhanti, taakat ≥4)
-- [5/positive] : Sensex rebounds 430 points, Nifty tops 25,650 as RBI’s rate hike boosts sentiment - DD News
-- [4/negative] TATACONSUM,BEL,SBIN: Stock Market Today: Sensex Tanks 500 Points, Nifty 50 Near 25,200; Tata Consumer, BEL, SBI Top Losers - NDTV Profit
-- [4/negative] : Sensex falls 350 pts from day's high, Nifty near 25,300: 3 key reasons behind market decline - Moneycontrol.com
-- [4/positive] : Sensex rises 400 pts from day’s low, Nifty reclaims 25,400: Positive global cues among key factors... - Moneycontrol.com
-- [4/negative] Monetary Policy: RBI raises repo rate by 50 basis points to 6% amid rising inflation - DD News
-- [4/negative] Index: Sensex falls, snaps 2-day rally as RBI policy stance, high crude prices dent sentiment - DD News
+- [5/positive] defence: Solar Industries and Subsidiary Bag ₹3,400 Cr Defence Export Orders Over Five Years, Expanding Global Footprint - Defence.in
+- [5/positive] defence: Rs 1,642-crore order book: Premier Explosives shares rise 13% on fresh order win - Business Today
+- [5/positive] DIVISLAB,LAURUSLABS,GLAND: Pharma Stocks Rally Over 35% in 2026; Outperform Nifty as Divi's Labs, Laurus Labs and Gland Pharma Lead Gains - Kotak Neo
+- [5/positive] Power & Renewable Energy: Power & Instrumentation Gujarat Ltd Secures ₹225.11 Cr Order to Build 44 MW Solar Plants for Maharashtra’s Green Highway Projects
+- [5/negative] OMEX: SEBI bans Omaxe from securities market for 3 months over MPS breach - scanx.trade
+- [5/negative] Gold: Gold Plunges More Than 1% Under Twin Pressure From Dollar and Treasuries; Annual Decline Could Be Worst Since 2013 - BigGo Finance
 
 ## 7. IPO
 - Conceptia Technologies Limited (CONCEPTIA) SME | Rs.77 to Rs.81 | band 30-Dec-2026
