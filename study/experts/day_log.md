@@ -823,3 +823,11 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - Forward brent-reversal (23 Dec se, 29 Dec tak): OMC +1.63 vs Nifty ✓, INDIGO -0.9 (6 Jan).
 - Books: champion 29 Dec, ipo_lh 30 Dec theek; combo_mid + m52 cash (niyam se 31 Dec signal) — 1-2 Jan pehle saude jaanchne. Loss 29 Dec: ORB long SL −8,121 (ORB kul 78 saude, jeet 55%, +1.16 lakh) → badlaav nahi.
 - World: Brent $85.03 (−4.9% 1 din, 2027 surplus dar; Iraq-OPEC RUMOUR), FII cash 29 Dec +4,731 cr, gold 2026 ~−18%. Event log +5, chain crude-users gehri, idea i453/i454 (r01b). Expert item: is run me nahi (samay champion par).
+
+## 30 Dec 2026 21:11 source run (r523)
+- Robot: collector 100 source, 349 naye (241 rakhe); fail 5: Quant India (403, purana) + aaj naye BS Opinion, IE Explained Economics, IMF blog, Google News Kuwait (ek din — agle run dekhna). AI padhai chalu (rules_ai 30 Dec 267 niyam).
+- 267 AI-niyam dekhe, 15 claim darj (~150 level tips chhode; ORB/crude-bank/gold-loan/GSR/PCR/ETF-momentum family pehle se jaanchi).
+- r523 T1 Zee 'expiry din, pichhla close day-high par → subah uchhal becho': Nifty 1-min DEV n23 short −0.10% (t −0.9), HOLD −0.10%, placebo pct 26 → बेकार.
+- r523 T2 CodeTrading ADX regime switch: Nifty DEV 1.1%/yr vs B&H 8.7%, BankNifty 5.7 vs 10.7, HOLD manfi → बेकार.
+- r523 T3 CNBC Awaaz 'garmi me refrigerant gas > AC makers': Mar-May +1.4%/m vs baaki +0.2 (t~1), 14/19 saal → अभी analysis में, forward Mar-May 2027.
+- काम का: kuch nahi; champion/PLAYBOOK/paper nahi badla. Notebook research/r523 + d10.last_source_summary likha.

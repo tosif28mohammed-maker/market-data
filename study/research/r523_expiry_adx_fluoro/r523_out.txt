@@ -1,0 +1,57 @@
+=== T1 expiry-day prev-close-at-high -> sell morning bounce (Nifty) ===
+  DEV 2015-Jun24
+  SETUP exp & prev_top & bounce              n=  23 mean=-0.101% t=-0.92 win=39%
+  ctrl: exp & prev_top (no bounce cond)      n=  60 mean=-0.070% t=-0.88 win=45%
+  ctrl: non-exp & prev_top & bounce          n= 124 mean=-0.035% t=-0.70 win=42%
+  ctrl: all expiry days                      n= 329 mean=+0.001% t=+0.03 win=52%
+  ctrl: all days                             n=2309 mean=-0.007% t=-0.42 win=49%
+  HOLD Jul24-Dec26
+  SETUP exp & prev_top & bounce              n=   6 mean=-0.099% t=-0.55 win=50%
+  ctrl: exp & prev_top (no bounce cond)      n=  18 mean=+0.018% t=+0.13 win=56%
+  ctrl: non-exp & prev_top & bounce          n=  20 mean=-0.217% t=-1.99 win=25%
+  ctrl: all expiry days                      n= 117 mean=-0.033% t=-0.59 win=50%
+  ctrl: all days                             n= 558 mean=-0.028% t=-1.18 win=48%
+  weekly era 2019+ DEV
+  SETUP exp & prev_top & bounce              n=  19 mean=-0.094% t=-0.79 win=42%
+  ctrl: exp & prev_top (no bounce cond)      n=  53 mean=-0.053% t=-0.63 win=45%
+  ctrl: non-exp & prev_top & bounce          n=  74 mean=-0.037% t=-0.54 win=41%
+  ctrl: all expiry days                      n= 280 mean=+0.011% t=+0.25 win=53%
+  ctrl: all days                             n=1325 mean=-0.020% t=-0.78 win=48%
+  placebo (random 23 days DEV): real -0.101 pct-rank 26
+Kyon fail hua? — T1 expiry sell: saude 29, jeet 41.4% | placebo calendar ka jeet-farq -9.6 point (asli farq isse bada ho tabhi ghatna ka asar)
+- GHATNA daur (saude ke beech): andar jeet 33.3% (n 9) vs bahar 45.0% | haar ka 35.3% yahan
+- Nifty_high_se_-10%: andar jeet 16.7% (n 6) vs bahar 47.8% | haar ka 29.4% yahan
+- Nifty_200DMA_neeche: andar jeet 14.3% (n 7) vs bahar 50.0% | haar ka 35.3% yahan
+- 5 bade ghaate: 2024-05-23 -1.3% Election result shock (Sensex -5.7% on 4 Jun); 2017-01-25 -1.0% -; 2026-11-03 -0.8% -; 2020-05-28 -0.7% -; 2020-04-23 -0.6% -
+
+=== T2 ADX regime switch (daily) ===
+NIFTY
+  ADX switch             DEV: CAGR   1.1% maxDD  -15.2% worst-yr   -7.2% in-mkt  18% sw/yr 13.0
+  ADX switch             HOLD: CAGR  -1.7% maxDD   -5.9% worst-yr   -2.6% in-mkt  10% sw/yr  8.0
+  plain trend LR50       DEV: CAGR   2.5% maxDD  -20.4% worst-yr   -9.8% in-mkt  29% sw/yr 20.5
+  plain trend LR50       HOLD: CAGR  -0.7% maxDD   -6.9% worst-yr   -2.9% in-mkt  22% sw/yr 16.5
+  buy&hold               DEV: CAGR   8.7% maxDD  -59.9% worst-yr  -51.8% in-mkt 100% sw/yr  0.0
+  buy&hold               HOLD: CAGR   2.0% maxDD  -15.8% worst-yr   -3.5% in-mkt 100% sw/yr  0.0
+BANKNIFTY
+  ADX switch             DEV: CAGR   5.7% maxDD  -16.6% worst-yr  -11.0% in-mkt  19% sw/yr 12.5
+  ADX switch             HOLD: CAGR  -2.6% maxDD  -10.7% worst-yr   -6.0% in-mkt  16% sw/yr 15.3
+  plain trend LR50       DEV: CAGR   6.3% maxDD  -31.4% worst-yr  -16.5% in-mkt  27% sw/yr 18.3
+  plain trend LR50       HOLD: CAGR  -1.3% maxDD  -10.2% worst-yr   -4.6% in-mkt  23% sw/yr 19.7
+  buy&hold               DEV: CAGR  10.7% maxDD  -68.8% worst-yr  -49.3% in-mkt 100% sw/yr  0.0
+  buy&hold               HOLD: CAGR   7.6% maxDD  -18.3% worst-yr   -2.8% in-mkt 100% sw/yr  0.0
+
+=== T3 refrigerant gas vs cooling appliance, Mar-May ===
+/home/claude/market-data/study/research/r523_expiry_adx_fluoro/r523.py:105: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  gas = pd.concat({s: ld(s) for s in ['NAVINFLUOR', 'SRF', 'FLUOROCHEM']}, axis=1).resample('ME').last().pct_change(fill_method=None)
+  DEV <Jul24
+  gas-cool spread Mar-May (monthly)          n=  51 mean=+1.385% t=+0.99 win=57%
+  gas-cool spread other months               n= 147 mean=+0.210% t=+0.15 win=56%
+  NAVINFLUOR - Nifty Mar-May                 n=  51 mean=+4.300% t=+2.56 win=69%
+  NAVINFLUOR - Nifty other                   n= 147 mean=+1.449% t=+1.64 win=48%
+  HOLD
+  gas-cool spread Mar-May (monthly)          n=   6 mean=+4.158% t=+1.18 win=67%
+  gas-cool spread other months               n=  24 mean=+2.653% t=+1.20 win=62%
+  NAVINFLUOR - Nifty Mar-May                 n=   6 mean=+3.581% t=+1.49 win=83%
+  NAVINFLUOR - Nifty other                   n=  24 mean=+4.518% t=+2.38 win=71%
+  per-year Mar-May spread sum: 2008:+17 2009:+8 2010:-21 2011:+10 2012:+2 2013:-18 2014:+16 2015:+4 2016:+4 2017:-8 2018:-2 2019:+11 2020:+15 2021:+35 2022:+14 2023:+12 2024:-28 2025:+2 2026:+23
+  years positive: 14 / 19

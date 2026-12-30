@@ -1,5 +1,5 @@
 # Source study — todo (कुछ भी भूलना नहीं)
-Updated: 2026-12-29 raat (r518)
+Updated: 2026-12-30 raat (r523)
 
 ## Robot (GitHub) — दिया हुआ
 - [x] 22 Nov 22:15 Tosif: **पहले किताबें, YouTube बाद में.** gemini_reader अब: Tosif links → books (हर run 8 हिस्से तक) → YouTube queue सिर्फ़ सारी किताबें ख़त्म होने के बाद. World scan reader के बाद.
@@ -837,3 +837,9 @@ Updated: 2026-12-29 raat (r518)
 - [ ] PSU IPO (SECL, NLC India Renewables) khulne par A-checklist.
 - [29 Dec] Quran Number Lab (study/quran_numbers): full survfree run ka nateeja padhna -> agar koi Quran set RAND/RANDX se saaf upar ho to us share/group par sandeh-jaanch (padosi number, timeframe, HOLD). Pending: intraday fasla, surah:aayat->tareekh duniya index par, 19-saal Metonic chakra.
 - [29 Dec raat] Hypo lab: har run ke baad study/hypo_lab/summary.md + quran_numbers/results/deep_all_summary.md, name_abjad_summary.md dekhna; naye idea ideas.csv me jodte rehna (Tosif: kabhi band nahi). Agle idea: Quran surah:aayat -> tareekh duniya index par, 19-saal Metonic chakra S&P 1928+, 1h/5m par bade jump ke N candle baad, shabd-ginti ke jode (115/115) ke anupaat se pair-trade.
+
+## 30 Dec 21:11 source run (r523)
+- [x] r523 expiry-din uchhal bechna, ADX regime switch — dono बेकार
+- [ ] r523 T3 (AI-FAC02C) forward: Mar-May 2027 refrigerant gas (NAVINFLUOR+SRF+FLUOROCHEM) − AC (VOLTAS+BLUESTARCO+WHIRLPOOL) spread — 31 May 2027 dekhna
+- [ ] collector: 30 Dec naye fail feeds (Business Standard Opinion, Indian Express Explained Economics, IMF blog, Google News Kuwait Gulf) — 31 Dec bhi fail ho to URL badlo/band karo
+- [ ] AI-55EB27 (strategy drawdown me band, momentum wali badhao): paper books ka 6+ mahine itihas hone par test
