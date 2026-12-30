@@ -6,9 +6,9 @@ sys.path.insert(0, os.path.join(ROOT, 'scripts'))
 D = os.path.join(ROOT, 'online-kamai')
 import ai_client
 
-def fetch(q, lang):
+def fetch(q, lang, days=7):
     hl, gl, ceid = ('hi', 'IN', 'IN:hi') if lang == 'hi' else ('en-IN', 'IN', 'IN:en')
-    url = 'https://news.google.com/rss/search?' + urllib.parse.urlencode({'q': q + ' when:7d', 'hl': hl, 'gl': gl, 'ceid': ceid})
+    url = 'https://news.google.com/rss/search?' + urllib.parse.urlencode({'q': q + f' when:{days}d', 'hl': hl, 'gl': gl, 'ceid': ceid})
     req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (market-data online-kamai research)'})
     for a in range(3):
         try:
@@ -28,7 +28,8 @@ def main():
     qs = list(csv.DictReader(open(os.path.join(D, 'queries.csv'), encoding='utf-8')))
     rows, seen = [], set()
     for q in qs:
-        for it in fetch(q['query'], q.get('lang', 'en')):
+        items = fetch(q['query'], q.get('lang', 'en')) or fetch(q['query'], q.get('lang', 'en'), days=30)   # 7 din me kuch nahi -> 30 din
+        for it in items:
             k = it['title'].lower()[:90]
             if k in seen: continue
             seen.add(k); rows.append(dict(topic=q['topic'], query=q['query'], **it))
@@ -48,7 +49,7 @@ Kaam: Hinglish (Roman Hindi) me chhota saar likho, Markdown me, bina intro ke. S
 ## Naye scam / chetavni (max 4 bullets)
 ## Chhodo (haram ya shaky): riba, juaa, crypto trading, MLM jaisi cheezein jo khabron me dikhi (max 3 bullets; na ho to 'kuch nahi').
 ## Is hafte ka ek chhota kadam: ek line, jo sirf padhne/seekhne/taiyaari ka ho (koi sign-up, payment ya account kholna nahi).
-Niyam: sirf headlines me jo hai wahi likho, andaza ho to 'andaza' likho. Koi link mat likho. Agar kuch naya nahi to saaf 'is hafte kuch naya nahi' likho.
+Niyam: press release ya bade kamai ke daave ko 'daava, pakka nahi' likho. Sirf headlines me jo hai wahi likho, andaza ho to 'andaza' likho. Koi link mat likho. Agar kuch naya nahi to saaf 'is hafte kuch naya nahi' likho.
 
 Headlines:
 {listing[:14000]}"""
