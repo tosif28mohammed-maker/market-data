@@ -1,51 +1,51 @@
-# Themes / बड़े रुझान — 2026-12-29
+# Themes / बड़े रुझान — 2026-12-30
 
-दाम (India टोकरी, सब शेयरों के median से फ़र्क) + चर्चा (7 दिन की ख़बरें). चर्चा का इतिहास 45 दिन — 6-8 हफ़्ते बाद "बढ़ती चर्चा" भरोसेमंद होगी.
+दाम (India टोकरी, सब शेयरों के median से फ़र्क) + चर्चा (7 दिन की ख़बरें). चर्चा का इतिहास 46 दिन — 6-8 हफ़्ते बाद "बढ़ती चर्चा" भरोसेमंद होगी.
 
 | Theme | Stage | 3m vs बाज़ार | 6m vs बाज़ार | 200 DMA ऊपर | ख़बरें 7d | चर्चा/औसत |
 |---|---|---|---|---|---|---|
-| Pharma & CDMO | चल रहा (दाम + चर्चा दोनों) | +8.8% | +18.1% | 72% | 71 | 1.26 |
-| Defence | दाम आगे, चर्चा कम (थक रहा या चुपचाप) | +11.4% | +11.5% | 65% | 104 | 1.21 |
-| Healthcare services | दाम आगे, चर्चा कम (थक रहा या चुपचाप) | +6.7% | +10.1% | 62% | 92 | 1.14 |
-| EV & auto | दाम आगे, चर्चा कम (थक रहा या चुपचाप) | +4.7% | +13.1% | 59% | 132 | 1.04 |
-| Tourism & travel | दाम आगे, चर्चा कम (थक रहा या चुपचाप) | +5.3% | +6.8% | 50% | 101 | 1.18 |
-| AI & data centres | दाम आगे, चर्चा कम (थक रहा या चुपचाप) | +5.8% | +4.0% | 33% | 186 | 1.17 |
-| Capital markets | चल रहा (दाम + चर्चा दोनों) | +3.6% | +6.8% | 53% | 110 | 1.51 |
-| Semiconductors & electronics mfg | दाम आगे, चर्चा कम (थक रहा या चुपचाप) | +1.7% | +11.8% | 33% | 105 | 1.19 |
-| Consumption & FMCG | दाम आगे, चर्चा कम (थक रहा या चुपचाप) | +4.9% | +0.9% | 37% | 30 | 1.18 |
-| Oil & gas | ठंडा | +0.6% | +4.1% | 44% | 178 | 1.19 |
-| Shipping & ports | सिर्फ़ चर्चा (दाम साथ नहीं = hype) | -1.3% | +2.1% | 32% | 140 | 1.25 |
-| Real estate & housing | शुरुआती? (चर्चा बढ़ी, दाम अभी शुरू) | -2.8% | -3.3% | 26% | 108 | 1.36 |
-| Banks & credit | शुरुआती? (चर्चा बढ़ी, दाम अभी शुरू) | -3.1% | -4.4% | 30% | 102 | 1.38 |
-| Chemicals | सिर्फ़ चर्चा (दाम साथ नहीं = hype) | -4.9% | -3.0% | 31% | 21 | 1.91 |
-| Water & agri | शुरुआती? (चर्चा बढ़ी, दाम अभी शुरू) | -4.4% | -10.8% | 15% | 46 | 1.55 |
-| Power demand & grid | ठंडा | -4.8% | -10.0% | 15% | 111 | 0.97 |
-| Copper & metals | सिर्फ़ चर्चा (दाम साथ नहीं = hype) | -8.0% | -6.9% | 23% | 136 | 1.34 |
-| Railways & infra | शुरुआती? (चर्चा बढ़ी, दाम अभी शुरू) | -4.9% | -13.6% | 20% | 139 | 1.42 |
-| Solar & renewables | ठंडा | -8.4% | -21.3% | 9% | 122 | 1.17 |
-| Nuclear energy | ठंडा | +nan% | +nan% | nan% | 90 | 1.14 |
-| Gold & silver | ठंडा | +nan% | +nan% | nan% | 160 | 1.1 |
+| Pharma & CDMO | चल रहा (दाम + चर्चा दोनों) | +10.3% | +19.4% | 70% | 72 | 1.26 |
+| Defence | दाम आगे, चर्चा कम (थक रहा या चुपचाप) | +11.1% | +9.6% | 53% | 106 | 1.22 |
+| EV & auto | दाम आगे, चर्चा कम (थक रहा या चुपचाप) | +6.6% | +12.2% | 55% | 127 | 0.99 |
+| Healthcare services | दाम आगे, चर्चा कम (थक रहा या चुपचाप) | +7.6% | +7.8% | 58% | 99 | 1.22 |
+| Tourism & travel | दाम आगे, चर्चा कम (थक रहा या चुपचाप) | +6.6% | +5.9% | 50% | 93 | 1.07 |
+| Capital markets | चल रहा (दाम + चर्चा दोनों) | +2.6% | +8.0% | 47% | 98 | 1.32 |
+| Semiconductors & electronics mfg | चल रहा (दाम + चर्चा दोनों) | +0.8% | +10.6% | 42% | 112 | 1.25 |
+| Consumption & FMCG | चल रहा (दाम + चर्चा दोनों) | +6.0% | +1.7% | 39% | 37 | 1.44 |
+| AI & data centres | दाम आगे, चर्चा कम (थक रहा या चुपचाप) | +4.2% | +3.6% | 33% | 179 | 1.12 |
+| Oil & gas | ठंडा | -0.6% | +5.0% | 44% | 152 | 1.0 |
+| Banks & credit | ठंडा | -1.4% | -3.9% | 30% | 90 | 1.19 |
+| Shipping & ports | ठंडा | -3.3% | +0.9% | 36% | 136 | 1.2 |
+| Real estate & housing | शुरुआती? (चर्चा बढ़ी, दाम अभी शुरू) | -2.9% | -4.4% | 22% | 105 | 1.3 |
+| Chemicals | सिर्फ़ चर्चा (दाम साथ नहीं = hype) | -5.0% | -3.7% | 29% | 14 | 1.26 |
+| Water & agri | शुरुआती? (चर्चा बढ़ी, दाम अभी शुरू) | -3.1% | -10.5% | 15% | 54 | 1.78 |
+| Power demand & grid | ठंडा | -4.7% | -9.5% | 15% | 108 | 0.94 |
+| Railways & infra | शुरुआती? (चर्चा बढ़ी, दाम अभी शुरू) | -4.8% | -12.9% | 19% | 130 | 1.3 |
+| Copper & metals | ठंडा | -7.2% | -5.5% | 19% | 122 | 1.18 |
+| Solar & renewables | ठंडा | -8.4% | -22.3% | 9% | 122 | 1.15 |
+| Nuclear energy | ठंडा | +nan% | +nan% | nan% | 86 | 1.07 |
+| Gold & silver | ठंडा | +nan% | +nan% | nan% | 164 | 1.12 |
 
 ## सबसे मज़बूत themes के अच्छे शेयर (A/B, quality ≥6/9, 200 DMA ऊपर, 3m ताकत से)
-- **Pharma & CDMO**: SYNCOMF (+52% 3m, Q7), LAURUSLABS (+43% 3m, Q9), SAILIFE (+40% 3m, Q9), APLLTD (+39% 3m, Q9), DIVISLAB (+34% 3m, Q9)
-- **Defence**: DATAPATTNS (+18% 3m, Q8), HAL (+17% 3m, Q8), ROSSTECH (+15% 3m, Q6), PARAS (+14% 3m, Q8), BEL (+4% 3m, Q8)
-- **Healthcare services**: POLYMED (+14% 3m, Q7), JLHL (+14% 3m, Q8), MEDANTA (+5% 3m, Q9), APOLLOHOSP (+4% 3m, Q8), LENSKART (+4% 3m, Q6)
-- **EV & auto**: FORCEMOT (+53% 3m, Q9), SSWL (+28% 3m, Q6), LUMAXTECH (+27% 3m, Q8), MENONBE (+23% 3m, Q9), CRAFTSMAN (+22% 3m, Q7)
-- **Tourism & travel**: ORIENTHOT (+21% 3m, Q8), INDHOTEL (+18% 3m, Q9), EIHOTEL (+15% 3m, Q7), CHALET (+5% 3m, Q8), ITDC (-11% 3m, Q6)
+- **Pharma & CDMO**: SYNCOMF (+61% 3m, Q7), LAURUSLABS (+42% 3m, Q9), SAILIFE (+40% 3m, Q9), DIVISLAB (+38% 3m, Q9), APLLTD (+38% 3m, Q9)
+- **Defence**: DATAPATTNS (+15% 3m, Q8), HAL (+14% 3m, Q8), PARAS (+13% 3m, Q8), ROSSTECH (+11% 3m, Q6), APOLLO (+3% 3m, Q7)
+- **EV & auto**: FORCEMOT (+57% 3m, Q9), LUMAXTECH (+33% 3m, Q8), CRAFTSMAN (+27% 3m, Q7), MENONBE (+27% 3m, Q9), SSWL (+26% 3m, Q6)
+- **Healthcare services**: JLHL (+16% 3m, Q8), POLYMED (+16% 3m, Q7), MEDANTA (+7% 3m, Q9), APOLLOHOSP (+6% 3m, Q8), MAXHEALTH (+6% 3m, Q9)
+- **Tourism & travel**: ORIENTHOT (+28% 3m, Q8), INDHOTEL (+25% 3m, Q9), EIHOTEL (+17% 3m, Q7), CHALET (+6% 3m, Q8), TBOTEK (-12% 3m, Q7)
 
 ## Value chain (ग्राहक कंपनी मज़बूत → सप्लायर पीछे से चलते हैं; auto/power में असर, telecom में नहीं)
-- **auto**: ग्राहक (anchor) पिछला महीना बाज़ार से -2.6% → अभी कोई chain signal नहीं
-- **defence**: ग्राहक (anchor) पिछला महीना बाज़ार से +11.3% → मज़बूत: पीछे रहे अच्छे सप्लायर देखो: ASTRAMICRO (+17%), DATAPATTNS (+26%), PARAS (+27%)
-- **housing**: ग्राहक (anchor) पिछला महीना बाज़ार से -4.2% → अभी कोई chain signal नहीं
-- **power**: ग्राहक (anchor) पिछला महीना बाज़ार से +0.9% → अभी कोई chain signal नहीं
-- **telecom**: ग्राहक (anchor) पिछला महीना बाज़ार से -4.7% → अभी कोई chain signal नहीं
+- **auto**: ग्राहक (anchor) पिछला महीना बाज़ार से -0.3% → अभी कोई chain signal नहीं
+- **defence**: ग्राहक (anchor) पिछला महीना बाज़ार से +6.5% → मज़बूत: पीछे रहे अच्छे सप्लायर देखो: ASTRAMICRO (+9%), PARAS (+16%), DATAPATTNS (+17%)
+- **housing**: ग्राहक (anchor) पिछला महीना बाज़ार से -2.1% → अभी कोई chain signal नहीं
+- **power**: ग्राहक (anchor) पिछला महीना बाज़ार से +3.4% → मज़बूत: पीछे रहे अच्छे सप्लायर देखो: APARINDS (+4%), SIEMENS (+5%), BHEL (+8%), ABB (+8%)
+- **telecom**: ग्राहक (anchor) पिछला महीना बाज़ार से -3.0% → अभी कोई chain signal नहीं
 
 ## आज की चर्चा के नमूने
-- Pharma & CDMO: Unannounced inspections of Indian pharma plants by US FDA hit 87% - Business Standard | US FDA grants priority review to Merck, Moderna's personalized cancer vaccine - ETPharma | IOL Chemicals completes USFDA inspection at Barnala facility with one observation - Express Pharma
-- Defence: India's Defence Strength Powering National Security through Self-Reliance - Press Information Bureau | Bharat Electronics Secures ₹440 Crore Defence Contract to Supply Two Shakti Electronic Warfare Systems to Indi | India’s Naval Indigenisation Push Puts Focus On Reliability Of Critical Support Systems - BW Businessworld
-- Healthcare services: India's Hospital Expansion Boom: Beds To Close Hospital Bed Gap? - BW Healthcare World | PB Health acquires 430-bed hospital in Jaipur, eyes pan-India expansion - ET HealthWorld | Hospital chains look beyond metros; smaller cities may get 40% of new beds - Business Standard
-- EV & auto: India’s EV companies are exploring revenue streams beyond vehicle sales - YourStory.com | Electric Car Sales Surge 107% in November 2026; Tata Leads, Mahindra Gains Ground - Autopunditz | PM E-DRIVE accelerates India’s electric mobility push with 26.59 lakh EV sales, ₹11,900-crore outlay - DD News
-- Tourism & travel: Bharatiya Vayuyan Niyam, 2026: A Modern Rulebook for India’s Skies - Press Information Bureau | India aviation traffic growth likely to turn positive in December as fuel costs ease: Jefferies - ET TravelWor | SpiceJet’s Demise Is Just Another Sign of the Rot in India’s Aviation Sector - TheWire.in
-- AI & data centres: Argentina approves tax breaks to attract AI data centre investment - Al Jazeera | CoreWeave plans $6.1 billion AI data center in Mississippi - ET Datacenters | CoreWeave plans US$ 6.1 billion, 140 MW AI data center in Mississippi - W.Media
-- Capital markets: 2026 in Review: Mutual Funds — SIPs Hold Firm as Debt Fund Outflows Drag Down Inflows - Moneylife | IPO Fundraising 2026: Record Rs 1.97 Trillion, Biggest IPOs Ranked - Univest | Financial Services led FPI inflows in November 2026 with Rs 83,318 crore: SEBI Bulletin - India's News.Net
-- Semiconductors & electronics mfg: Semiconductor and AI Revolution - Press Information Bureau | Four semiconductor plants to be ready in India this year, says Ashwini Vaishnaw - DD News | India’s semiconductor production and Semicon 2.0 support - Vision IAS
+- Pharma & CDMO: Unannounced inspections of Indian pharma plants by US FDA hit 87% - Business Standard | IOL Chemicals completes USFDA inspection at Barnala facility with one observation - Express Pharma | US FDA approves Gilead's blood cancer cell therapy from nearly $8 Bn deal - pharma.economictimes.indiatimes.co
+- Defence: India's Defence Strength Powering National Security through Self-Reliance - Press Information Bureau | Defence Ministry signs over ₹810 crore contract with BDL for 160 SAT | Akashvani News - News On AIR | India’s Naval Indigenisation Push Puts Focus On Reliability Of Critical Support Systems - BW Businessworld
+- EV & auto: New Models Account For 23 Percent Of India's 2026 EV Sales - Autocar India | Electric Car Sales Surge 107% in November 2026; Tata Leads, Mahindra Gains Ground - Autopunditz | India’s EV companies are exploring revenue streams beyond vehicle sales - YourStory.com
+- Healthcare services: India's Hospital Expansion Boom: Beds To Close Hospital Bed Gap? - BW Healthcare World | Hospital chains look beyond metros; smaller cities may get 40% of new beds - Business Standard | Sankara Eye Hospital invests ₹40 crore in new Bengaluru facility - ET HealthWorld
+- Tourism & travel: Bharatiya Vayuyan Niyam, 2026: A Modern Rulebook for India’s Skies - Press Information Bureau | India aviation traffic growth likely to turn positive in December as fuel costs ease: Jefferies - ET TravelWor | Indian airlines' overseas passenger traffic drops 16% as foreign rivals grow 6% - The Economic Times
+- Capital markets: 2026 in Review: Mutual Funds — SIPs Hold Firm as Debt Fund Outflows Drag down Inflows - Moneylife | Equity Mutual Fund Inflows Fall 79% to 42-Month Low Despite Resilient SIP Contributions - HDFC Sky | IPO Fundraising 2026: Record Rs 1.97 Trillion, Biggest IPOs Ranked - Univest
+- Semiconductors & electronics mfg: Semiconductor and AI Revolution - Press Information Bureau | Four semiconductor plants to be ready in India this year, says Ashwini Vaishnaw - DD News | Assam approves ₹1,618-crore semiconductor wafer plant in Dibrugarh - electronics.economictimes.indiatimes.com
+- Consumption & FMCG: FMCG in 2026: Rural resilience, urban recovery keep growth on track - Business Standard | ETBE 2026 in review: How premiumisation, price sensitivity shaped FMCG's growth playbook - ET BrandEquity | India’s consumer economy in 2027: Five shifts set to redefine the sector - The Economic Times

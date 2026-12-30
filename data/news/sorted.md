@@ -1,44 +1,44 @@
-# छँटी हुई खबरें — 2026-12-29 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
+# छँटी हुई खबरें — 2026-12-30 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
 
-कुल headlines 1111, छँटी 746, काम की (ताकत ≥3, fact, एक कहानी एक बार) 227, अफ़वाह/राय/clickbait 187
+कुल headlines 1150, छँटी 400, काम की (ताकत ≥3, fact, एक कहानी एक बार) 189, अफ़वाह/राय/clickbait 99
 
-- [5/positive] HAL,MTAR,MAZDOCK: HAL, MTAR, Mazagon: Nifty Defence Gains 26% In 2026, Outpaces Nifty 50; These Five Stocks Deliver Up To 404% Returns - NDTV Profit
-- [5/negative] CYIENT: Cyient DLM continues to bleed; stock crashes 34% in two sessions after Q3 warning — what you need to know - Upstox
-- [5/positive] POWERGRID: Vijay Kedia Stock Jumps 10% After Securing ₹532 Cr POWERGRID Order: Check Key Details - Trade Brains
-- [5/positive] PCJEWELLER: PC Jeweller Shares Rise Over 2% as Company Launches ₹480-Crore QIP at ₹13.41 Floor Price to Complete Fundraising Plan - Kotak Neo
-- [5/positive] PCJEWELLER: PC Jeweller Launches QIP to Raise Rs 480 Cr for Growth - Rediff MoneyWiz
-- [5/positive] PCJEWELLER: PC Jeweller Opens QIP With ₹13.41 Per Share Floor Price - Multibagg AI
-- [5/positive] PCJEWELLER: PC Jeweller Opens Qualified Institutions Placement Issue To Raise Equity Capital - Sahi
-- [5/negative] HDFCBANK: HDFC Bank shares fall over 14% so far in 2026 - NewsBytes
-- [4/positive] : Sensex rebounds 430 points, Nifty tops 25,650 as RBI’s rate hike boosts sentiment - DD News
-- [4/positive] Rates: RBI raises repo rate by 50 basis points to 6% amid rising inflation - DD News
-- [4/positive] SUZLON: Suzlon Energy Shares Jump 7% In Trade Today, But Remain 39% Down In 2026.; Here's What Investors Need To Know - NDTV Profit
-- [4/positive] Chemicals: Ceigall India Limited Gets ₹1,000 Crore Fundraise Approval - Multibagg AI
+- [5/positive] BAJAJFINSV,INDIGO: Stock Market Today: Sensex Jumps Over 700 Points, Nifty 50 Above 25,400; IT, Banks Lead; Bajaj Finserv, IndiGo Top Gainers - NDTV Profit
+- [5/positive] Export: Trade deal to lift Himadri Speciality’s US export volumes by 15-20% on tariff certainty, says CMD - TradingView
+- [5/positive] Pharma: U.S. to Continue Preferential Tariff-Free Access for India's Generic Drugs and Pharmaceutical Ingredients - Press Information Bureau
+- [5/positive] Market: Stock Market Today: शेयर बाजार में आज तेजी, सेंसेक्स 564 अंक उछला, निफ्टी 25400 अंक के ऊपर - Jansatta
+- [5/negative] Market: Share Market Closing Bell: शेयर बाजार में भारी गिरावट, 337 अंक टूटकर बंद हुआ सेंसेक्स; निफ्टी भी 115 अंक फिसला - Jagran
+- [5/positive] STEL,HFCL: Massive AI spending sends Sterlite Tech, HFCL stock rallying 475% in 2026. Can the dream run continue? - The Economic Times
+- [5/positive] Defence: Solar Industries Secures ₹3,400 Crore Defence Export Orders for Delivery to International Clients Over Five Years - Kotak Neo
+- [4/negative] Indices: Sensex Dips Over 500 Points, Nifty 50 Also Slumps: Why is the Stock Market Down Today? - Kotak Neo
+- [4/negative] General: Cupid shares: Multibagger stock hits 20% lower circuit despite Sensex, Nifty rally | What should investors do? - Livemint
+- [4/positive] HCLTECH,BAJFINANCE: Sensex Today Rallies 522 Points | Nifty Above 25,400 | HCL Tech & Bajaj Finance Top Gainer - Equitymaster
+- [4/negative] KBL: Kirloskar Industries opposes Sanjay Kirloskar's reappointment as KBL MD, flags governance concerns - ET Manufacturing
+- [4/negative] derivatives: BSE to Impose 15% Additional Margin on Select F&O Stocks From January 1, 2027; Check Applicability and Rules - Kotak Neo
+- [4/positive] TATAMOTORS: Tata Motors, Ola Electric, Meesho, 4 other stocks to enter NSE's F&O segment from Jan 27 - The Economic Times
+- [4/positive] TATACONSUM: Tata Consumer Q2FY27 Results: Net profit up 16.3% to ₹470 crore - scanx.trade
+- [4/negative] Currency: Rupee may deepen slide with year-end dollar bids, oil prices in focus - cfo.economictimes.indiatimes.com
+- [4/positive] Taxation: LS passes three GST amendment bills to provide greater relief to taxpayers | Akashvani News - News On AIR
 - [4/positive] Taxation: Parliament clears three GST amendment bills scrapping arrest powers of tax officers - Goa Chronicle
-- [4/positive] Taxation: Three GST Bills 2026: Features, benefits and concerns explained - Mathrubhumi English
-- [4/positive] Taxation: Parliament passes 3 GST bills: How it affects businesses - NewsBytes
-- [4/positive] Taxation: Sasmit Patra Seeks GST Relief For Odisha’s SHGs, Weavers & Artisans - Ommcom News
-- [4/positive] : India Exports 2026: Navigating Tariffs, West Asia Crisis & Growth - Mathrubhumi English
-- [4/mixed] : Donald Trump threw tariffs, visa hurdles and tantrums at India. Then came the trade deal - The Economic Times
-- [4/positive] : Amendments reflect shared understandings: MEA on reports of changes in US factsheet on interim trade deal with India - DD News
-- [4/positive] : PM Modi Holds EAC-PM Meeting to Discuss Trade Deals, Export Growth - DD India
-- [4/positive] : India Export Stocks Poised For A U.S. Tariff Reset - Yahoo Finance
-- [4/positive] : India’s US export tariff burden may fall to 11.5% under trade deal: RBI - The Statesman
-- [4/positive] textile: Trade deals may spin a recovery for textile sector after a turbulent 2026 - Business Standard
-- [4/positive] : 18 Trade Deals, USD 862.8bn Exports: How India’s trade diplomacy is reshaping global manufacturing & supply chains - Organiser
-- [4/positive] : India-US trade pact would be concluded at earliest, in interest of global trade: FM Sitharaman - DD News
-- [4/positive] : India eyes $85 trillion preferential market access as 8-9 trade pacts loom in 2027 - The Economic Times
-- [4/mixed] precious metals: Gold could fall to $3,300 before rallying to $5,000 in 2027, silver could hit $80 – MKS PAMP - Kitco
-- [4/positive] Commodities: Gold's record rally reshapes Indian buying trends in 2026; experts see Rs 2 lakh/10gm as possible but not ba.. - bfsi.economictimes.indiatimes.com
-- [4/negative] Commodities: How Gold & Silver Went From Record Highs To Heavy Losses; Will Bullion Regain Its Shine In 2027? - ETV Bharat
-- [4/positive] Commodities: Money will flow to metals as US economy and dollar weaken, with silver poised for biggest gains in 2027 – Barchart’s Newsom - Kitco
-- [4/positive] Commodities: Gold prices surge to ₹1.63 lakh per 10 grams: Experts predict a rally to ₹1.70 lakh per 10 grams by December - Bhaskar English
-- [4/positive] Technology: India's Biggest Startup Funding Deals of 2026: AI, Fintech and EVs Lead Investments - BW Disrupt
-- [4/positive] Technology: India's deeptech funding in 2026 hits $3.1 bn, physical AI to drive 2027 growth - ET CIO
-- [4/positive] Equities: Indian equities poised for stronger 2027 as earnings recovery, trade deals boost outlook: Motilal Oswal - Fortune India
-- [4/positive] Technology: Zaggle Prepaid shares jump 4% after deal with Dabur India for Zaggle Zoyer platform - The Economic Times
-- [4/positive] IT: These 3 IT stocks defy sectoral rout in 2026, rally up to 38% as Nifty IT tanks 17%; what's next? - The Economic Times
-- [4/negative] IT: India's $315 billion IT industry faces AI-led disruption in 2027 as growth slows, visa curbs raise costs - The Economic Times
-- [4/positive] PREMEX: Premier Explosives rallies 13% on securing defence orders worth ₹375 crore - Business Standard
-- [4/positive] PREMEX: Premier Explosives shares surge 11% on ₹375 crore Defence Ministry order - CNBC TV18
-- [4/positive] STEL: Sterlite Technologies shares jump 5% on securing multiple orders worth $108 million; stock up 468% YTD - Upstox
+- [4/positive] Taxation: GST relief for businesses: Parliament scraps arrest powers, raises prosecution threshold - DhanamOnline
+- [4/mixed] Finance: Upcoming Changes From January To December 2027: Financial Calendar, Budget, ITR Deadlines, Credit Card Fees And RBI Rules For Taxpayers And Salaried Employees -
+- [4/mixed] Trade: India-US trade deal: Competitive edge, but at a cost - Forbes India
+- [4/mixed] Commodity: India-US trade deal: 17% tariff opens a door, but aluminium must clear three gates - AL Circle
+- [4/negative] Manufacturing: Trade topping on a turbulent year marked by US tariff threats, anti-India rhetoric - ET Manufacturing
+- [4/positive] Trade: India’s trade deals in 2026: EU signed, UK in force, US still pending - The Siasat Daily
+- [4/mixed] Export: A trade-up for India’s exporters, but there’s a catch - The Economic Times
+- [4/positive] Trade: Canada and India Rebuild Ties With Major Trade Deal Amid US Tariff Pressure - globalpost.com
+- [4/positive] Trade: 2026: The year India answered tariff shocks with trade deals | Hindustan Times - Hindustan Times
+- [4/positive] Trade: India-US trade pact would be concluded at earliest, in interest of global trade: FM Sitharaman - DD News
+- [4/positive] Trade: India eyes trade boosts as US, EU, Canada deals open avenues - Daily Finland
+- [4/positive] Trade: India-U.S. Trade Deal Nears Completion, Commerce Minister Piyush Goyal Says - INDIA New England News
+- [4/mixed] ADANIPORTS,BAJFINANCE,TCS: भारी उतार-चढ़ाव के बाद हरे निशान में बंद हुए शेयर बाजार- अडाणी पोर्ट्स, बजाज फाइनेंस, टेक महिंद्रा के शेयरो - India TV Hindi
+- [4/positive] commodity: Gold and Silver Break Out, Joining Copper and Bitcoin - FXEmpire
+- [4/negative] commodity: Copper Selloff Masks a Supply Crunch — Watch COPP - ETF Database
+- [4/negative] commodity: Aluminium Hits 18-Month Low On Supply Glut Fears And AI Jitters - BusinessToday Malaysia
+- [4/negative] commodity: Gold, silver, copper, aluminium, precious metals hit multi-year lows. What’s in store for 2027? - The Economic Times
+- [4/positive] Gold: Gold price outlook 2027: Prices could hit fresh record highs as US Fed runs out of room to raise interest rates - Livemint
+- [4/positive] Gold: Gold Price Forecast 2027: What Goldman Sachs, UBS, BofA, Standard Chartered Predict - TradingView
+- [4/positive] Gold: Gold Price Forecast: Could Gold Reach $5,000 in 2027? - CryptoRank
+- [4/positive] Gold: Gold Price Forecast 2027: Top Investor Predictions Range from $3,000 to $10,000 - CoinCodex
+- [4/negative] Gold: Gold, Silver prices forecast 2027: Dollar strength, Fed rate hike bets cloud recovery prospects | Experts shares rates - Livemint
+- [4/negative] Gold: Gold and Silver Price Forecast: Metals Slide Ahead of Fed Minutes - FXEmpire
