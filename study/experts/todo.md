@@ -787,7 +787,7 @@ Updated: 2026-12-30 raat Budhvaar deep (r524+)
 ## 25 Dec 21:11 source run (r505)
 - [x] r505 T1 per-stock month seasonality बेकार; T2 year-end small-large analysis; r505c Laguerre बेकार
 - [ ] 6 Jan 2027: forward/2026-12-24-yearend-small jaanchna (24 Dec 2026 close → 5 Jan 2027 close, rank 251-750 − 1-100; r505.py win(2026,12) chalao)
-- [ ] i436: B5 (pichhle 5 saal same-month sabse kamzor 10%) ko PLAYBOOK avoid-chhanni ke roop me portfolio replay
+- [x] i436 → r528 (30 Dec deep): PLAYBOOK B5 chhanni बेकार (−0.7%/saal)
 - [ ] i437: noise-robustness test HEDGE_IC + r503 par
 - [ ] data_gaps: FRED DFII10 (US TIPS real yield) itihaas (AI-D2F6E1); open-market buyback ghoshna tareekhen (AI-9F6377) → i428
 - [ ] note: surv_panel ke liye pyarrow install chahiye (pip --break-system-packages pyarrow); survfree/nse_hist/universe500 /home/claude me clone
@@ -852,3 +852,4 @@ Updated: 2026-12-30 raat Budhvaar deep (r524+)
 - [ ] HISSA 4 baaki: ROE/ROCE/debt wale (~260) — balance sheet itihaas chahiye (data_gaps); S5b 2018-20 gayab timahi bharne par dobara
 - [x] r526 i446 streak+ATH survfree → बेकार
 - [x] r527 i453 Brent boom ke baad pehli girawat → crude-users बेकार
+- [x] r528 i436 PLAYBOOK B5 mausam-chhanni → बेकार
