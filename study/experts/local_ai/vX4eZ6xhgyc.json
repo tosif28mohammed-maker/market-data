@@ -1,0 +1,56 @@
+{
+ "video_id": "vX4eZ6xhgyc",
+ "url": "https://www.youtube.com/watch?v=vX4eZ6xhgyc",
+ "title": "Top Cash Calls of the Day by Market Experts | Stocks to Watch Today | Intraday Stocks | Anuj Singhal",
+ "channel": "CNBC Awaaz.",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-30 09:16",
+ "result": {
+  "title": "Top Cash Calls of the Day by Market Experts | Stocks to Watch Today | Intraday Stocks | Anuj Singhal",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Stop-loss and target not explicitly mentioned for JSEcAEL Textiles.",
+   "Stop-loss and target not explicitly mentioned for Narayana Reserve NHC."
+  ],
+  "rules": [
+   {
+    "rule": "JSEcAEL Textiles: Buy at 161, stop-loss at 140, target at 161+20 points.",
+    "type": "positional",
+    "market": "share",
+    "timeframe": "intraday",
+    "entry": "161",
+    "exit": "140",
+    "stop": "140",
+    "conditions": "volume, DMA, RSI, VIX, FII",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "numerical",
+    "group": "textiles",
+    "verified": ""
+   },
+   {
+    "rule": "Narayana Reserve NHC: Buy at 2125, stop-loss at 2100, target at 2000.",
+    "type": "positional",
+    "market": "share",
+    "timeframe": "intraday",
+    "entry": "2125",
+    "exit": "2100",
+    "stop": "2100",
+    "conditions": "volume, DMA, RSI, VIX, FII",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "numerical",
+    "group": "banking",
+    "verified": ""
+   }
+  ]
+ }
+}
