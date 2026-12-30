@@ -1,0 +1,38 @@
+{
+ "video_id": "zqr_tq5_Pfc",
+ "url": "https://www.youtube.com/watch?v=zqr_tq5_Pfc",
+ "title": "Easiest Intraday Strategy || Fully Backtested || Honest Review",
+ "channel": "TradBuilder",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-30 11:26",
+ "result": {
+  "title": "Easiest Intraday Strategy || Fully Backtested || Honest Review",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Backtested data for over 250 days, including options backtesting.",
+   "Strategy works only on specific candlestick patterns."
+  ],
+  "rules": [
+   {
+    "rule": "Red candle in the first 15 minutes of the trading session, followed by a close below the first candle's high within the next 15 minutes. Entry at the close of the second candle, stop loss at the high of the first candle, exit at 3:00 PM.",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "15-minutes",
+    "entry": "25,467",
+    "exit": "25,311",
+    "stop": "25,583",
+    "conditions": "Red candle in the first 15 minutes, close below the first candle's high in the next 15 minutes",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "intraday",
+    "verified": ""
+   }
+  ]
+ }
+}
