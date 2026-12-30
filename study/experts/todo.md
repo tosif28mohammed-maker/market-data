@@ -858,3 +858,4 @@ Updated: 2026-12-30 raat Budhvaar deep (r524+)
 - [x] r531 PLAYBOOK 200 EMA exit (jYqDEE5QL-w) → बेकार
 - [x] r532 r503 mazbooti: liquidity/circuit/noise/kharch theek, top-2 hata t1.1 (nazuk) → FY_TAXLOSS paper me POORI tokri, TO>=5cr, chhoti poonji
 - [ ] SHOR- guardrail apne Groq feed par: abhi sirf ~2 mahine news (data/news 85 din) — Mar 2027 tak ruko
+- [x] r533 CHAMPION B52SEC L1 H26 → FAIL (dev t0.09); r521 holdout look-ahead pakka
