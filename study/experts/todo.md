@@ -807,7 +807,7 @@ Updated: 2026-12-30 raat Budhvaar deep (r524+)
 
 ## 27 Dec 2026 20:41 run (r510-r511)
 - [x] r510 champion ERP tilt FAIL; [x] r511 IPO supply UNCLEAR → forward 31 Mar 2027
-- [ ] i439 (HOT ≥2.5 par PLAYBOOK/COMBO-MID nayi mid/small kharid rokna — replay), i440 OFS-bhaari mahine, i441 Fed+BoJ ek saath
+- [x] i439 → r529 (30 Dec deep): PLAYBOOK HOT par cash बेकार (−2.6..−6.8%/saal). [ ] i440 OFS-bhaari mahine, i441 Fed+BoJ ek saath
 - [ ] data_gaps: Nifty/Sensex PE ek hi aadhar par lamba itihaas (standalone vs consolidated 2021 tootna) — BSE Sensex PE 1999+?
 - [ ] d07: naye checklist line ab field checklist_more (string) me db_str_replace se
 - [ ] 28 Dec: forward psubank-fdi bharna; 28 Dec ke ghaate wale paper sauda review
@@ -853,3 +853,4 @@ Updated: 2026-12-30 raat Budhvaar deep (r524+)
 - [x] r526 i446 streak+ATH survfree → बेकार
 - [x] r527 i453 Brent boom ke baad pehli girawat → crude-users बेकार
 - [x] r528 i436 PLAYBOOK B5 mausam-chhanni → बेकार
+- [x] r529 i439 IPO-HOT par PLAYBOOK cash → बेकार (ulta)
