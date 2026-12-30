@@ -17,7 +17,7 @@ Updated: 2026-12-30 raat Budhvaar deep (r524+)
 ## Claude — हल्का (अभी/अगला run)
 - [ ] r518 T2 (AI-D00476 F&O inclusion): asli NSE ghoshna tareekhen (data_gaps G-FNOADD) aane par dobara test; post-inclusion 60d underperformance (HOLD −3.6% t−2) forward watch
 - [ ] AI-7652F6 (VIX 3 din gire + 1m low → crash nahi): TQ-VIX200 ke saath robot test
-- [ ] i446 (r515): survivorship-मुक्त panel पर '6 हफ़्ते तेज़ी + ATH' बनाम सिर्फ़ ATH अंतर का t-stat; ≥3 हो तो champion momentum sleeve filter जाँच
+- [x] i446 → r526 (30 Dec deep): survfree farq +0.62% t0.9 → बेकार, champion filter nahi
 - [ ] AI-57F889/22E465 (5-min सबसे कम volume उलटी candle) — intraday_hist stock 5-min हो तो robot test
 - [ ] Quant India (Substack) लगातार 403 — sources.csv में बंद करने पर विचार / दूसरा feed
 - [x] queue के 282 new पढ़े; WCS 12 पूरा पढ़ा (22 Nov 18:11)
@@ -850,3 +850,4 @@ Updated: 2026-12-30 raat Budhvaar deep (r524+)
 - [ ] dead_sector low-confidence label 20 namoone haath se jaanchna; 1071 UNKNOWN baaki
 - [x] r525 HISSA 4 (pehla batch): growth screen/PEG/turnaround/dilution/PE>100 बेकार, loss-maker avoid analysis (t<2). 7 test_queue niyam done.
 - [ ] HISSA 4 baaki: ROE/ROCE/debt wale (~260) — balance sheet itihaas chahiye (data_gaps); S5b 2018-20 gayab timahi bharne par dobara
+- [x] r526 i446 streak+ATH survfree → बेकार
