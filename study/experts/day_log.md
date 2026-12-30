@@ -845,3 +845,8 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - r533 CHAMPION-3 me COMBO20 → B52+SECTOR (imaandar L1 label, H26+SL15): dev 14.4% vs 14.3% (t0.09) → FAIL; r521 ka holdout 15% → L1 par 12.9 (H26)/10.1 (H13) = look-ahead pakka. Champion nahi badla. KYON: Nifty<200DMA mahino me B −5.5%/saal.
 - r534 i427 AVOID kharch-audit (r336 insider bikri cost 0): dir+KMP >=1cr 60d −1.58% t−2.7 (pehle −2.08 t−3.4), sirf 2020-24 me; promoter bikri ~0 → verdict wahi (analysis).
 - काम का (deep run): kuch naya nahi; champion/PLAYBOOK/paper nahi badla. GALTI pakdi: r521/r318 B52SEC holdout aaj ki list1000 sector label se phoola (r524/r533). Tosif se sawal (TOSIF_LIST): r318 paper me H26+SL15 shadow line. Notebook research r524-r534 likhe.
+
+## 30 Dec 2026 Budhvaar raat DEEP — doosra hissa (r535-r536, ~23:45 Kuwait)
+- r535 i437 HEDGE_IC noise (HF WEEK 1-min, paper roop 1σ+wing200+stop): BASE DEV +14.0pt/hafta t3.5, HOLD +13.9 t1.4; kharch 8pt par t2.5 (breakeven ~18pt), strike ±100 jhatka 5pct +6.6, bootstrap P 0.001 → pehle-likhe niyam se 3/4 PASS. CHETAAVNI: 9:45 entry DEV aadha (t1.5), ek din baad entry +3.6 (t1.0) — kamaai ka bada hissa naye weekly ke khulte 9:20 bhaav se (fill artifact ho sakta) → अभी analysis में; paper jaari, asli paisa nahi.
+- r536 AI-043445 IBBM mahina put sell (delta<=25, 10:00, weekly hedge 5%): naked DEV +103pt t5.4 par HOLD +12 t0.15; beta hata kar HOLD −14; jeet 90% par Oct 2024 −1,380 (10x credit, Iran + record FII bikri); hedge data me ~115pt/mahina (5% budget ban hi nahi sakta) → बेकार. Naked put paper band (24 Dec) sahi tha.
+- काम का: kuch naya nahi; champion/PLAYBOOK/paper nahi badla. Notebook research r535-r536.

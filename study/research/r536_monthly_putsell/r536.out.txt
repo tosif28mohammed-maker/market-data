@@ -1,0 +1,21 @@
+mahine 60 delta ausat -0.263 delta>-0.25 nahi mila (ATM-10 liya) 33 doori ausat 453.0 credit ausat 140.6
+DEV A: n42 ausat +103.5pt t +5.39 jeet 93% ausat-jeet +133.8 ausat-haar -290.0 bura -412 | margin%/mahina ~+4.98
+DEV B: n42 ausat +103.5pt t +5.39 jeet 93% ausat-jeet +133.8 ausat-haar -290.0 bura -412 | margin%/mahina ~+4.98
+DEV C: n42 ausat +6.4pt t +0.34 jeet 67% ausat-jeet +59.2 ausat-haar -99.0 bura -464 | margin%/mahina ~+0.36
+DEV D: n42 ausat +6.5pt t +0.35 jeet 67% ausat-jeet +59.3 ausat-haar -99.0 bura -464 | margin%/mahina ~+0.36
+  DEV hedge khud ausat -97.1; Nifty fut ausat +213.6 (corr A~fut 0.51)
+HOLD A: n18 ausat +12.4pt t +0.15 jeet 83% ausat-jeet +126.9 ausat-haar -560.1 bura -1380 | margin%/mahina ~+0.61
+HOLD B: n18 ausat -2.5pt t -0.03 jeet 78% ausat-jeet +132.2 ausat-haar -473.8 bura -1380 | margin%/mahina ~+0.10
+HOLD C: n18 ausat -143.6pt t -1.53 jeet 50% ausat-jeet +54.5 ausat-haar -341.6 bura -1591 | margin%/mahina ~-4.71
+HOLD D: n18 ausat -143.5pt t -1.53 jeet 50% ausat-jeet +54.6 ausat-haar -341.6 bura -1591 | margin%/mahina ~-4.71
+  HOLD hedge khud ausat -156.0; Nifty fut ausat +91.4 (corr A~fut 0.72)
+saal {2021: {'A': 1627.0, 'B': 1627.0, 'C': 432.0, 'D': 433.0}, 2022: {'A': 1097.0, 'B': 1097.0, 'C': -499.0, 'D': -499.0}, 2023: {'A': 689.0, 'B': 689.0, 'C': 125.0, 'D': 127.0}, 2024: {'A': 369.0, 'B': 369.0, 'C': -1256.0, 'D': -1256.0}, 2025: {'A': 789.0, 'B': 520.0, 'C': -1117.0, 'D': -1116.0}}
+sabse bure 5 (A)
+/home/claude/market-data/study/research/r536_monthly_putsell/r536.py:86: UserWarning: obj.round has no effect with datetime, timedelta, or period dtypes. Use obj.dt.round(...) instead.
+  print('sabse bure 5 (A)');print(R.nsmallest(5,'A')[['e','S','K','cr','A','B','C','mv']].round(1).to_string())
+            e        S        K     cr       A       B       C   mv
+45 2024-10-31  26257.2  25750.0  152.8 -1380.4 -1380.4 -1591.2 -0.1
+16 2022-05-26  17263.1  16750.0  164.2  -411.6  -411.6  -464.0 -0.1
+33 2023-10-26  19580.8  19200.0   95.0  -247.5  -247.5  -107.8 -0.0
+20 2022-09-29  17658.4  17200.0  160.6  -210.9  -210.9  -282.3 -0.0
+54 2025-07-31  25548.4  25100.0  175.0  -168.1  -168.1  -298.9 -0.0

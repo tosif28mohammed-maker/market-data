@@ -800,7 +800,7 @@ Updated: 2026-12-30 raat Budhvaar deep (r524+)
 
 ## 26 Dec 21:11 source run (r509)
 - [x] r509 falling-knife, overnight drift, Hull55 — teeno बेकार
-- [ ] AI-043445 IBBM monthly put sell (expiry ke agle din 10:00, delta<=25, weekly OTM put hedge 5% premium) — HF option data par robot test (naked put paper band hai, hedge wala roop jaanchna)
+- [x] AI-043445 IBBM monthly put sell → r536 (30 Dec deep) बेकार
 - [ ] data_gaps G-CRED: RBI bank credit growth itihaas (AI-768184 'credit growth 15-18% + largecap −20% par bank')
 - [ ] i439 (post-hoc, kam): 10 lower-low ke baad positive skew — sirf aarthik kaaran mile to replay
 - [ ] Naye sources CXO Advisory / Newfound feed: agle collector_status me items aaye ya nahi
@@ -861,4 +861,7 @@ Updated: 2026-12-30 raat Budhvaar deep (r524+)
 - [x] r533 CHAMPION B52SEC L1 H26 → FAIL (dev t0.09); r521 holdout look-ahead pakka
 - [x] r534 i427 AVOID kharch audit → verdict nahi badla
 - [x] i428 corporate-action battery: tukdon me ho chuka (buyback r406, rights r407, bonus/split r296/r313, demerger r334) — PLAYBOOK report line baaki nahi (sab बेकार/chhota)
-- [ ] Agla deep run: HEDGE_IC noise (i437, HF option data), i457 (OFS 2005-15 data), HISSA 4 balance-sheet (G-BALSHEET), r318 paper H26 shadow (Tosif haan par)
+- [x] HEDGE_IC noise (i437) → r535 (30 Dec deep, doosra hissa): 3/4 PASS par edge ka bada hissa expiry-agle-din 9:20 bhaav se (9:45 t1.5, din+1 t1.0) → अभी analysis में. [ ] Mar 2027: paper HEDGE_IC ka ausat r535 ke 9:45/10:30 (+6..+11pt/hafta) se milana
+- [x] AI-043445 IBBM mahina put sell + weekly hedge → r536 बेकार (beta + tail; hedge data se nahi banta)
+- [ ] AI-5DBD0B double calendar: HF MONTH file me sirf chalu mahina (agla mahina nahi) → is data se nahi; AI-0A4BFB 1-2-1 butterfly (ATM/+250/+500 chhota roop) agle deep run me
+- [ ] Agla deep run: i457 (OFS 2005-15 data), HISSA 4 balance-sheet (G-BALSHEET), r318 paper H26 shadow (Tosif haan par), AI-0A4BFB butterfly

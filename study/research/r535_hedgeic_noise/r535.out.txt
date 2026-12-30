@@ -1,0 +1,26 @@
+hafte 262
+BASE DEV +14.0 (t3.49, n135) | HOLD +13.9 (t1.42, n53)
+== N1 entry samay
+  920 DEV +14.0 (t3.49, n135) | HOLD +13.9 (t1.42, n53)
+  945 DEV +6.0 (t1.47, n134) | HOLD +16.2 (t1.93, n54)
+  1030 DEV +11.0 (t2.97, n136) | HOLD +8.9 (t1.18, n56)
+  1200 DEV +10.1 (t2.65, n137) | HOLD +6.8 (t0.91, n56)
+ N1 pass 3
+== N3 kharch
+  4 DEV +14.0 (t3.49, n135) | HOLD +13.9 (t1.42, n53)
+  8 DEV +10.0 (t2.49, n135) | HOLD +9.9 (t1.01, n53)
+  12 DEV +6.0 (t1.49, n135) | HOLD +5.9 (t0.60, n53)
+  16 DEV +2.0 (t0.49, n135) | HOLD +1.9 (t0.20, n53)
+  breakeven kharch DEV ~ 18.0 HOLD ~ 17.9
+== N2 strike jhatka (200 seed)
+  DEV ausat 5/50/95 pct +6.6/+11.3/+15.6; t>=2 78%; HOLD>0 97%
+== N4 bhaav noise sd 3pt (200 seed)
+  DEV 5/50/95 +14.0/+14.2/+14.4; HOLD 5pct +14.0
+== N5 random entry-din placebo (200 seed)
+  placebo DEV 5/50/95 +0.7/+4.6/+9.1; asli +14.0 pct 100%
+  entry din +1 DEV +3.6 (t0.98, n119) | HOLD +15.3 (t2.08, n53)
+  entry din +2 DEV -0.8 (t-0.21, n122) | HOLD +8.5 (t1.24, n49)
+== N6 block bootstrap
+  ausat +14.0, P(<=0) 0.0008, 5pct +6.4
+saal-war {2021: {'count': 37, 'mean': 18.3, 'sum': 677.6}, 2022: {'count': 35, 'mean': 21.2, 'sum': 743.0}, 2023: {'count': 45, 'mean': 4.2, 'sum': 188.0}, 2024: {'count': 39, 'mean': 12.8, 'sum': 498.8}, 2025: {'count': 32, 'mean': 16.1, 'sum': 515.3}}
+jeet 75% ausat jeet 39.6 ausat haar -63.1
