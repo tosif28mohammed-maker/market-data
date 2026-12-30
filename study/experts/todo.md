@@ -865,4 +865,6 @@ Updated: 2026-12-30 raat Budhvaar deep (r524+)
 - [x] AI-043445 IBBM mahina put sell + weekly hedge → r536 बेकार (beta + tail; hedge data se nahi banta)
 - [ ] AI-5DBD0B double calendar: HF MONTH file me sirf chalu mahina (agla mahina nahi) → is data se nahi; AI-0A4BFB 1-2-1 butterfly (ATM/+250/+500 chhota roop) agle deep run me
 - [x] AI-6820D9/FC-5578B9 straddle 3DTE→1DTE → r537 बेकार (DEV t1.2, sirf 2024-25 shaant daur)
+- [x] r538 FC-EFDC71 ₹50 strangle, AI-288FD8/29C545 joshiQuant BTST — teeno बेकार (HF WEEK)
+- [ ] HF WEEK data se baaki option niyam (test_queue me ~160 'waiting' option rule): agle deep run me batch — pehle claims_log se dohraav hatao
 - [ ] Agla deep run: i457 (OFS 2005-15 data), HISSA 4 balance-sheet (G-BALSHEET), r318 paper H26 shadow (Tosif haan par), AI-0A4BFB butterfly
