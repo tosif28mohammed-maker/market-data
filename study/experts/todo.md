@@ -540,6 +540,9 @@ Updated: 2026-12-29 raat (r518)
 - [x] v1 robot: study/champion/champion_v1.py + .github/workflows/champion.yml (Shanivaar). Pehla nateeja: walk-forward 2008-26 CAGR 16.0% / DD −25% vs Sensex 9.2% / −49%; LOCKED holdout 2024H2-aaj −6.5% vs Sensex +4.1% (FAIL abhi). EW universe 25.8% vs Sensex 15% = survivorship ~10%/saal ki hawa.
 - [x] v2 (18 Dec, r320: F&O 476 share delisted sahit + NSE factor index; UNCLEAR, holdout ulta): survivorship-free data — NSE index constituent history (Nifty 500/Smallcap, purane members incl. delisted) ya NSE index TRI series (Nifty200 Momentum30, Alpha LowVol30, LowVol50 — ETF mil jaate hain) se wahi test.
 - [~] v2: quality + valuation + kharch/tax → r329 (19 Dec): UNCLEAR, champion nahi badla. Asli RoE/debt ka lamba itihaas abhi bhi nahi.
+- [x] (r521, 30 Dec) COMBO -> B52+SECTOR sleeve / 200DMA switch: dono FAIL (dev +0.5%/yr t0.45; switch placebo 94pct). Sleeve-badlaav raasta bhi band. Agla: v3 share-star cross-section ya i378 options vol.
+- [ ] 1-2 Jan 2027: COMBO-MID aur M52 paper ne 31 Dec signal par sach me pehle saude kiye? (combo_mid cron 1-6 tareekh 13:13 UTC) — nahi to haath se dispatch.
+- [ ] i453 Brent boom ke baad pehla 20d −10% → crude-users 60d (r093/r181 code pehle dekho)
 - [x] (r514, 28 Dec) CHAMPION-3 vazan: ERC risk parity + hisson ka momentum/trend → sab FAIL; vazan-sudhaar raasta band (r369/r496/r506/r510/r514). Agla: COMBO sleeve khud (holdout −1.4%) ya r318 B52+SECTOR sleeve se badalne ki survfree tulna.
 - [~] v3 (pehla model r322 FAIL; agla volatility model i378 + 1-min data) (F&O/intraday, Tosif: 5% jeetne walon me jaana hai): single-rule ki jagah features (gap, VIX, US raat, FII, OI, breadth, time) ka walk-forward model (logistic/GBM), cost+slippage ke baad expectancy; ek locked holdout.
 

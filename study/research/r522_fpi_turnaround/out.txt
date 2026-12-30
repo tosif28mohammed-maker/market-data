@@ -1,0 +1,24 @@
+signal mahine: ['2019-02', '2020-05', '2022-08', '2023-04', '2024-07', '2025-04', '2026-11']
+           N3m    N6m   N12m  L-M3m  L-M6m
+date                                      
+2019-02  10.47   2.14   3.79  -2.71   0.89
+2020-05  18.86  35.37  62.65 -15.92 -14.40
+2022-08   5.63  -2.56   8.42   0.05  -3.43
+2023-04   9.35   5.62  25.13  -7.60 -13.22
+2024-07  -2.99  -5.78  -0.73  -5.74  -3.66
+2025-04   1.78   5.70  -1.38  -6.67  -4.25
+2026-11    NaN    NaN    NaN    NaN    NaN
+N3m: dev n4 ausat +11.08 vs sab mahine +3.98 | p(mauka>=) 0.023 | jeet% 100
+N6m: dev n4 ausat +10.14 vs sab mahine +7.57 | p(mauka>=) 0.308 | jeet% 75
+N12m: dev n4 ausat +25.00 vs sab mahine +14.81 | p(mauka>=) 0.110 | jeet% 100
+L-M3m: dev n4 ausat -6.55 vs sab mahine -1.24 | p(mauka>=) 0.987 | jeet% 25
+L-M6m: dev n4 ausat -7.54 vs sab mahine -2.63 | p(mauka>=) 0.947 | jeet% 25
+aaj: {Period('2026-08', 'M'): -7532.0, Period('2026-09', 'M'): -44013.0, Period('2026-10', 'M'): -45162.0, Period('2026-11', 'M'): 111949.0} S12 -457264 B2 66787
+HOLDOUT: {Period('2024-07', 'M'): {'N3m': -2.99, 'N6m': -5.78, 'N12m': -0.73, 'L-M3m': -5.74, 'L-M6m': -3.66}, Period('2025-04', 'M'): {'N3m': 1.78, 'N6m': 5.7, 'N12m': -1.38, 'L-M3m': -6.67, 'L-M6m': -4.25}, Period('2026-11', 'M'): {'N3m': nan, 'N6m': nan, 'N12m': nan, 'L-M3m': nan, 'L-M6m': nan}}
+2019-02 200DMA neeche | high se -8.1 %
+2020-05 200DMA neeche | high se -22.5 %
+2022-08 Nifty 200DMA upar | high se -3.9 %
+2023-04 Nifty 200DMA upar | high se -4.0 %
+2024-07 Nifty 200DMA upar | high se 0.0 %
+2025-04 Nifty 200DMA upar | high se -7.2 %
+2026-11 Nifty 200DMA upar | high se -0.7 %

@@ -46,3 +46,9 @@ Sources: https://hdfcsky.com/news/global-markets-today-december-23-2026-asia-ris
 - Brent $93.90 (22 Dec) → $90.65 (23 Dec) → $87.65 (24 Dec, अधूरा दिन) = दो दिन में −6.7%. USDINR 92.82 (20 दिन में बदलाव ~0%).
 - r499: OMC टोकरी का Nifty से excess उसी 20-दिन खिड़की में Brent से जुड़ा (beta −0.18, t −3.5), पर Brent(INR) और Brent(USD) बराबर समझाते हैं; रुपया कमज़ोर होने पर असर बड़ा नहीं होता; पिछले 20 दिन के crude से अगले 20 दिन का अंदाज़ा नहीं (t −0.5). → "कमज़ोर रुपया = दोगुना दबाव" वाली कड़ी बेकार, सिर्फ़ उसी समय का वर्णन.
 - Forward जारी: 23 Dec close से OMC टोकरी + INDIGO बनाम Nifty, 30 Dec / 6 Jan (i225b).
+
+## 30 Dec 2026 — Brent ka 'boom ke baad pehla tez girna' + forward bhara (code: data/global, data/daily_all)
+- Brent 29 Dec $89.37 → 30 Dec $85.03 (−4.9% ek din; 20d −10.3%, 63d −16.9%, par 1 saal +37%). Karan REPORTED: 2027 me supply surplus ka dar (IEA/EIA), Iraq ke OPEC chhodne ki RUMOUR.
+- Forward i225b (23 Dec close se, 29 Dec tak 3 kaarobaari din): OMC tokri +0.44% vs Nifty −1.19% = **+1.63% aage** (itihaas ka +1.6/5d jaisa); INDIGO −2.08% = −0.9 peeche (10d jaanch 6 Jan).
+- Kadi: crude-user ka munafa = (bechne ka bhaav − crude INR). r499: asar usi khidki me bhaav me aa jaata hai, aage ka signal nahi → girte Brent par 'baad me' OMC kharidna saabit nahi. Agla sawal (i453): 1 saal +30% ke baad pehla 20d −10% — kya users (paints/tyre/aviation) ka 60d rerating alag hai? (r507 sirf chadhte Brent par tha.)
+Sources: https://oilprice.com/Energy/Crude-Oil/Brent-Buckles-Under-the-Weight-of-2027-Oversupply-Fears.html ; https://www.fxempire.com/forecasts/article/brent-oil-forecast-iraq-eyes-opec-exit-is-the-2027-supply-glut-priced-in-1649548

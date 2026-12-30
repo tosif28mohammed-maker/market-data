@@ -816,3 +816,10 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - r518 T2 CNBC 'F&O inclusion ghoshna par kharid': shamil se pehle 22d excess +4.1% t5.1 (DEV), momentum-matched control ke baad +1.85% t2.5, HOLD −0.44%; shamil ke baad 60d HOLD −3.6% t−2 → अभी analysis में (asli ghoshna tareekh chahiye, G-FNOADD).
 - r518 T3 'bank lagataar 7-10 din gire to kharid': 5/20d excess −0.4/−0.95% (t −1.8/−2.2), bounce nahi → बेकार.
 - काम का: kuch nahi; champion/PLAYBOOK/paper nahi badla.
+
+## 30 Dec 2026 20:41 research run (r521-r522)
+- r521 CHAMPION: stock-hissa COMBO20 -> B52+SECTOR H13 (survfree, tax): dev 14.8% vs 14.3%, Sh 0.74 vs 0.73, +0.5%/saal t0.45, DD -20 vs -17 → FAIL (holdout 15.0 vs 10.1 par pehle dekha holdout). fail_why: breakout dar-mahino me haarta (jeet 32-37% vs 53%). r521b 200DMA switch: 2nd aadha t0.3, placebo 94pct → FAIL. Champion nahi badla; d07 #48.
+- r522 (i449) FPI palta saal: dev Nifty 3m +11.1 (n4, p.023), holdout -3.0/+1.8; bade-mid/small 3m 6 me 5 baar negative → UNCLEAR, forward/2026-12-30-fpi-turnaround (26 Feb 2027).
+- Forward brent-reversal (23 Dec se, 29 Dec tak): OMC +1.63 vs Nifty ✓, INDIGO -0.9 (6 Jan).
+- Books: champion 29 Dec, ipo_lh 30 Dec theek; combo_mid + m52 cash (niyam se 31 Dec signal) — 1-2 Jan pehle saude jaanchne. Loss 29 Dec: ORB long SL −8,121 (ORB kul 78 saude, jeet 55%, +1.16 lakh) → badlaav nahi.
+- World: Brent $85.03 (−4.9% 1 din, 2027 surplus dar; Iraq-OPEC RUMOUR), FII cash 29 Dec +4,731 cr, gold 2026 ~−18%. Event log +5, chain crude-users gehri, idea i453/i454 (r01b). Expert item: is run me nahi (samay champion par).
