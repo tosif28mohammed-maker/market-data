@@ -8,10 +8,10 @@
 - अगली monthly expiry: Tue 29 Dec → अगला दिन Wed 30 Dec (Up दिन). छुट्टियाँ: 
 
 ## 2. बाज़ार की हालत (mode)
-- Nifty 25,079: 200 DMA 24,027 से +4.4% (ऊपर — पूरा size); 10 दिन -3.2%; 52w high से -4.7%; 10-महीने SMA ऊपर (ETF रखो)
+- Nifty 25,259: 200 DMA 24,033 से +5.1% (ऊपर — पूरा size); 10 दिन -1.6%; 52w high से -4.1%; 10-महीने SMA ऊपर (ETF रखो)
 - VIX 13.4 → Nifty अगले 20 दिन ±5% में रहने का मौका ~83% (f29); असल हलचल VIX से कम ~79% बार (f30)
 - 🟢 Sensex 18-महीने ROC -2% (−10..+10 = लंबी खरीद का अच्छा zone: इतिहास में अगले 12 महीने औसत +20%, 89% बार ऊपर, f84) → core/ETF किश्तें जारी
-- Breadth (गहरे dip वाले शेयर) 15.7%; पिछले 5: 7%, 8%, 8%, 7%, 16%
+- Breadth (गहरे dip वाले शेयर) 14.5%; पिछले 5: 8%, 8%, 7%, 16%, 14%
 
 ## 3. तेज़ी वाले शेयर (A/B liquidity, 200 DMA ऊपर)
 - **RS top 10% + 52w high के 5% अंदर (f62)** — 23 शेयर, सबसे मज़बूत 12: FORCEMOT (+53% 3m), ALICON (+47% 3m), GLENMARK (+43% 3m), ATHERENERG (+40% 3m), SAILIFE (+40% 3m), THELEELA (+39% 3m), DIVISLAB (+38% 3m), NAVINFLUOR (+36% 3m), GROWW (+36% 3m), LUMAXTECH (+36% 3m), KRISHANA (+34% 3m), GOKEX (+33% 3m)
@@ -22,24 +22,24 @@
 - 52w trend 60%+ वाले 121 शेयर (अगले 6-12 महीने बाज़ार से +3..5%, f43/f58) — ऊपर की सूचियों को इनसे मिलाओ
 
 ## 3b. छोटे timeframe (1H / 2H / 3H / 4H) — अपने MA से बहुत नीचे = खरीद ज़ोन (f56)
-- अभी ज़ोन में (200 DMA ऊपर, 52w ≥0): 93 शेयर. सबसे ज़्यादा timeframe एक साथ:
-  - BLISSGVS: 1H+2H+3H+4H | भाव 704.05 | बेच (MA) ~747.01 | 52w +300%
-  - MENONBE: 1H+2H+3H+4H | भाव 351.0 | बेच (MA) ~381.31 | 52w +228%
-  - CUPID: 1H+2H+3H+4H | भाव 296.0 | बेच (MA) ~402.32 | 52w +209%
-  - INDSWFTLAB: 1H+2H+3H+4H | भाव 277.75 | बेच (MA) ~308.31 | 52w +202%
-  - KAPSTON: 1H+2H+3H+4H | भाव 115.55 | बेच (MA) ~122.54 | 52w +192%
-  - ACUTAAS: 1H+2H+3H+4H | भाव 4280.1 | बेच (MA) ~4458.64 | 52w +154%
-  - AVALON: 1H+2H+3H+4H | भाव 2142.2 | बेच (MA) ~2285.9 | 52w +144%
-  - SPORTKING: 1H+2H+3H+4H | भाव 220.1 | बेच (MA) ~235.92 | 52w +144%
-  - LAURUSLABS: 1H+2H+3H+4H | भाव 2697.4 | बेच (MA) ~2830.22 | 52w +143%
-  - ROSSTECH: 1H+2H+3H+4H | भाव 1524.5 | बेच (MA) ~1652.2 | 52w +140%
-  - WHEELS: 1H+2H+3H+4H | भाव 2032.3 | बेच (MA) ~2144.43 | 52w +133%
-  - SBC: 1H+2H+3H+4H | भाव 65.1 | बेच (MA) ~79.09 | 52w +129%
-- ज़ोन के पास (2% के अंदर) — यहाँ LIMIT BUY लगा सकते हो: JASH 4H SMA20 @508.24; GESHIP 4H EMA10 @1516.45; ROLEXRINGS 1H EMA50 @185.45; CEMPRO 1H EMA50 @1289.43; PARAS 4H EMA10 @1477.28; AARTIDRUGS 1H EMA50 @515.72; CHOLAFIN 4H EMA10 @1684.73; WHEELS 4H SMA20 @2030.4; BHEL 4H EMA10 @434.49; IOLCP 4H EMA10 @150.52
+- अभी ज़ोन में (200 DMA ऊपर, 52w ≥0): 51 शेयर. सबसे ज़्यादा timeframe एक साथ:
+  - SETL: 1H+2H+3H+4H | भाव 502.95 | बेच (MA) ~547.96 | 52w +256%
+  - CUPID: 1H+2H+3H+4H | भाव 204.25 | बेच (MA) ~378.93 | 52w +209%
+  - ACUTAAS: 1H+2H+3H+4H | भाव 4252.9 | बेच (MA) ~4422.94 | 52w +154%
+  - AVALON: 1H+2H+3H+4H | भाव 2095.0 | बेच (MA) ~2262.17 | 52w +144%
+  - LAURUSLABS: 1H+2H+3H+4H | भाव 2672.0 | बेच (MA) ~2805.45 | 52w +143%
+  - WHEELS: 1H+2H+3H+4H | भाव 1994.8 | बेच (MA) ~2133.29 | 52w +133%
+  - SBC: 1H+2H+3H+4H | भाव 58.82 | बेच (MA) ~77.0 | 52w +129%
+  - SYNCOMF: 1H+2H+3H+4H | भाव 28.9 | बेच (MA) ~30.35 | 52w +106%
+  - SHREEJISPG: 1H+2H+3H+4H | भाव 685.95 | बेच (MA) ~867.06 | 52w +105%
+  - AKUMS: 1H+2H+3H+4H | भाव 903.0 | बेच (MA) ~939.49 | 52w +100%
+  - NAVINFLUOR: 1H+2H+3H+4H | भाव 11149.0 | बेच (MA) ~11757.75 | 52w +99%
+  - TFCILTD: 1H+2H+3H+4H | भाव 99.9 | बेच (MA) ~153.16 | 52w +93%
+- ज़ोन के पास (2% के अंदर) — यहाँ LIMIT BUY लगा सकते हो: DHANBANK 1H EMA50 @37.19; ROSSTECH 1H EMA50 @1535.56; DALMIASUG 4H EMA10 @468.56; ACUTAAS 1H EMA50 @4250.64; ROTO 4H SMA20 @74.16; GUFICBIO 1H EMA50 @391.54; PARAS 1H SMA50 @1480.19; GALAPREC 4H EMA10 @1347.9; ORCHPHARMA 4H SMA20 @1011.98; AZAD 4H EMA10 @2546.88
 - नियम: 4H SMA20 और 1H EMA50 पक्के (2021-26 + Nov23 दोनों में); 2H/3H अभी जाँच बाकी. बेच = उस MA पर, या 20 कारोबारी दिन; stop -8%. MA को ऊपर पार करना (cross) = फेल, उस पर नहीं खरीदना.
 
 ## 3c. Option / Future — सिर्फ़ सुरक्षित (defined-risk)
-- Weekly expiry Tue 05 Jan. VIX 13.4. 1 दिन का 1σ = ±211 अंक
+- Weekly expiry Tue 05 Jan. VIX 13.4. 1 दिन का 1σ = ±214 अंक
 - आज option का दिन नहीं — iron condor सिर्फ़ weekly expiry से ठीक पहले वाले दिन की closing पर (f75: 5 दिन पहले लेने पर घाटा)
 - नहीं करना: naked option बेचना, option खरीदना (study फेल), future (आपकी पूँजी के हिसाब से margin/जोखिम बड़ा). share के options (spread भी) नहीं — study में bull put/iron condor घाटे में. Paper में पुराना नियम (8-25 दिन): naked strangle -₹10.5k, iron condor -₹7.1k
 

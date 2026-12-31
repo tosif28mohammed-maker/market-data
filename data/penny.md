@@ -4,13 +4,11 @@ Itihaas (f88): sasta share = lottery. Ausat achha dikhta (kuch multibagger) par 
 Uptrend (200 DMA upar + 52w high ke 10% andar) wale har bhaav mein kaafi behtar; "bahut gira" wale bure. Data mein doobe share kam hain
 (survivor bias) -> asli nateeja aur kharab. NIYAM: sirf ACHHA SASTA, chhota paisa (portfolio ka max ~5%), stop -15% close, 6-12 mahine.
 
-Kul 193 saste A/B share: DOOR RAHO 100, NAZAR MEIN (trend ka intezaar) 61, theek-thaak 30, ACHHA SASTA 2
+Kul 193 saste A/B share: DOOR RAHO 101, NAZAR MEIN (trend ka intezaar) 61, theek-thaak 30, ACHHA SASTA 1
 
-## ACHHA SASTA (2)
+## ACHHA SASTA (1)
 - **NHPC** ₹78.53 (A) — NHPC Limited | Utilities - Renewable | mcap ~₹76,824 cr | 52w high ka 92% | andaza 8/10
   ✅ koi ghaate ka saal nahi; bikri +12%; munafa +25%; munafa cash mein aata; promoter 62%; PE 18
-- **SYNCOMF** ₹30.23 (B) — Syncom Formulations (India) Limited | Drug Manufacturers - Specialty & Generic | mcap ~₹2,850 cr | 52w high ka 94% | andaza 3/10
-  ✅ quality 7/9; koi ghaate ka saal nahi; karz kam (D/E 0.0); munafa +55%; ROE 20%; promoter 51%
 
 ## NAZAR MEIN (trend ka intezaar) (61)
 - **NMDC** ₹62.56 (A) — NMDC Limited | Steel | mcap ~₹57,235 cr | 52w high ka 65% | andaza 7/10
@@ -31,7 +29,7 @@ Kul 193 saste A/B share: DOOR RAHO 100, NAZAR MEIN (trend ka intezaar) 61, theek
   ✅ quality 8/9; koi ghaate ka saal nahi; karz kam (D/E 0.0); munafa +29%; ROE 22%; munafa cash mein aata; promoter 52%; PE 12
 - **SAGILITY** ₹39.51 (A) — SAGILITY LIMITED | Health Information Services | mcap ~₹19,044 cr | 52w high ka 73% | andaza 5/10
   ✅ quality 8/9; koi ghaate ka saal nahi; karz kam (D/E 0.1); bikri +29%; munafa +72%; munafa cash mein aata; PE 18
-- **IDBI** ₹70.53 (A) — IDBI Bank Limited | Banks - Regional | mcap ~₹78,041 cr | 52w high ka 61% | andaza 8/10
+- **IDBI** ₹70.53 (A) — IDBI Bank Limited | Banks - Regional | mcap ~₹78,041 cr | 52w high ka 61% | andaza 9/10
   ✅ quality 7/9; koi ghaate ka saal nahi; karz kam (D/E 0.3); munafa +21%; munafa cash mein aata; promoter 46%; PE 9
 - **GREENPOWER** ₹7.3 (B) — Orient Green Power Company Limited | Utilities - Independent Power Producers | mcap ~₹918 cr | 52w high ka 57% | andaza 9/10
   ✅ quality 6/9; koi ghaate ka saal nahi; karz kam (D/E 0.5); bikri +13%; munafa +79%; munafa cash mein aata; PE 14
@@ -44,19 +42,19 @@ Kul 193 saste A/B share: DOOR RAHO 100, NAZAR MEIN (trend ka intezaar) 61, theek
 - **MUNJALAU** ₹84.88 (B) — Munjal Auto Industries Limited | Auto Parts | mcap ~₹900 cr | 52w high ka 70%
   ✅ quality 6/9; koi ghaate ka saal nahi; bikri +11%; munafa +10%; munafa cash mein aata; promoter 79%; PE 20
 
-## DOOR RAHO (100) — sabse kharab 15
+## DOOR RAHO (101) — sabse kharab 15
 - CAMLINFINE ₹73.58: 2 saal ghaata; PE nahi (ghaata?); 52w high se 59% neeche (bahut gira); AVOID list (f86); andaza kamzor (1/10)
-- MTNL ₹22.49: 4 saal ghaata; bikri -15%; PE nahi (ghaata?); AVOID list (f86); andaza kamzor (1/10)
 - TIRUMALCHM ₹96.3: 3 saal ghaata; bikri -15%; PE nahi (ghaata?); 52w high se 60% neeche (bahut gira)
+- MTNL ₹22.49: 4 saal ghaata; bikri -15%; PE nahi (ghaata?); AVOID list (f86); andaza kamzor (1/10)
 - OLAELEC ₹27.24: 4 saal ghaata; bikri -50%; PE nahi (ghaata?); AVOID list (f86)
-- HIMATSEIDE ₹57.01: bikri -9%; 52w high se 53% neeche (bahut gira); AVOID list (f86); andaza kamzor (1/10)
-- DIGITIDE ₹57.09: bikri -6%; PE nahi (ghaata?); 52w high se 59% neeche (bahut gira); andaza kamzor (1/10)
 - ONIDA ₹16.97: 4 saal ghaata; bikri -12%; PE nahi (ghaata?); 52w high se 63% neeche (bahut gira)
 - UNITECH ₹3.89: 4 saal ghaata; promoter sirf 16%; PE nahi (ghaata?); AVOID list (f86); andaza kamzor (2/10)
+- DIGITIDE ₹57.09: bikri -6%; PE nahi (ghaata?); 52w high se 59% neeche (bahut gira); andaza kamzor (2/10)
 - FINOPB ₹97.37: karz zyada (D/E 1.9); munafa cash mein nahi; PE nahi (ghaata?); 52w high se 63% neeche (bahut gira); AVOID list (f86)
-- NITCO ₹70.95: 3 saal ghaata; PE nahi (ghaata?); andaza kamzor (1/10)
-- RPOWER ₹14.2: 3 saal ghaata; PE nahi (ghaata?); 52w high se 63% neeche (bahut gira)
-- SERVOTECH ₹53.48: munafa cash mein nahi; promoter sirf 0%; 52w high se 52% neeche (bahut gira)
+- HIMATSEIDE ₹57.01: bikri -9%; 52w high se 53% neeche (bahut gira); AVOID list (f86); andaza kamzor (1/10)
 - STLNETWORK ₹42.62: 2 saal ghaata; bikri -19%; PE nahi (ghaata?)
+- NETWORK18 ₹22.01: 3 saal ghaata; bikri -69%; PE nahi (ghaata?)
+- SEPC ₹2.95: munafa cash mein nahi; promoter sirf 7%; PE nahi (ghaata?); 52w high se 72% neeche (bahut gira); AVOID list (f86)
+- RENUKA ₹17.06: 4 saal ghaata; bikri -16%; PE nahi (ghaata?); AVOID list (f86)
 - TTML ₹27.07: 4 saal ghaata; bikri -11%; AVOID list (f86); andaza kamzor (2/10)
-- VEDPOWER ₹32.37: 3 saal ghaata; PE nahi (ghaata?); AVOID list (f86); andaza kamzor (1/10)
+- ALOKINDS ₹7.01: 4 saal ghaata; PE nahi (ghaata?); 52w high se 58% neeche (bahut gira)

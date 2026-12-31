@@ -3,37 +3,37 @@
       shares  robot_list  news_pehle  andhera
 side                                         
 DOWN     426          13          19       39
-UP       426           4          17       18
+UP       426           4          16       18
 
 (%) robot_list = hamari kharid list mein the; news_pehle = 9:15 se pehle hamari files mein khabar; andhera = koi ishaara nahi
 
 ## Wajah (sab din)
 cause
-pata nahi (khabar nahi mili)    334
-nateeje (results)               226
-deal / M&A / stake               54
-order / contract                 53
-poora sector                     52
-brokerage call / target          36
-regulator / court / FDA          30
+pata nahi (khabar nahi mili)    338
+nateeje (results)               221
+deal / M&A / stake               56
+order / contract                 52
+poora sector                     50
+brokerage call / target          37
+regulator / court / FDA          31
 poora bazaar                     27
 sector / policy                  21
 corporate action                 19
 
 ## Jin sources ne khabar di (andhere wale shares) — inhe news robot mein jodna
 g_source
-scanx.trade           29
-MarketsMojo           21
+scanx.trade           28
+MarketsMojo           20
 Univest               18
-The Economic Times    12
+The Economic Times    13
 CNBC TV18             10
 HDFC Sky               8
 Business Standard      8
+Livemint               7
 TradingView            7
 Yahoo Finance UK       6
 Equitymaster           6
-Livemint               5
 Kalkine India          5
 Multibagg AI           5
-Upstox                 4
-Kotak Neo              4
+Upstox                 3
+Kotak Neo              3

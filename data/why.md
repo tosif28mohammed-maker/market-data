@@ -6,23 +6,37 @@
 - 🟢 हेमंत ऋतु (15 Nov-14 Jan) — मज़बूत मौसम (सब शेयर +0.2%/दिन, हर दौर, f79)
 - 🟢 इस महीने का पहला हफ़्ता (सब शेयर औसत) +0.6% ऊपर → बाकी महीना आम तौर पर +1.1% (61% बार ऊपर), mid/small cap के लिए ठीक (f82)
 - अगली monthly expiry: Tue 29 Dec → अगला दिन Wed 30 Dec (Up दिन). छुट्टियाँ:
-- Nifty 25,079: 200 DMA 24,027 से +4.4% (ऊपर — पूरा size); 10 दिन -3.2%; 52w high से -4.7%; 10-महीने SMA ऊपर (ETF रखो)
+- Nifty 25,259: 200 DMA 24,033 से +5.1% (ऊपर — पूरा size); 10 दिन -1.6%; 52w high से -4.1%; 10-महीने SMA ऊपर (ETF रखो)
 - VIX 13.4 → Nifty अगले 20 दिन ±5% में रहने का मौका ~83% (f29); असल हलचल VIX से कम ~79% बार (f30)
 - 🟢 Sensex 18-महीने ROC -2% (−10..+10 = लंबी खरीद का अच्छा zone: इतिहास में अगले 12 महीने औसत +20%, 89% बार ऊपर, f84) → core/ETF किश्तें जारी
-- Breadth (गहरे dip वाले शेयर) 15.7%; पिछले 5: 7%, 8%, 8%, 7%, 16%
+- Breadth (गहरे dip वाले शेयर) 14.5%; पिछले 5: 8%, 8%, 7%, 16%, 14%
 
 ## Khareed ke kaaran
-### INDSWFTLAB — score 6, signal: uptrend में 2-3 दिन गिरावट, RSI2 2 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); daily 20 DMA से -12%; 52w +202% (f43/f58); (sirf jaankari, score nahi) | Tickertape (2026-12-14): analyst kam
+### NAVINFLUOR — score 6, signal: सबसे मज़बूत RS + 52w high पास (f62); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); steady riser (f48); 52w +99% (f43/f58); (sirf jaankari, score nahi) | Tickertape (2026-12-14): ✅ MF khareed rahe (3m)
 - **Plan**: dip: आधा entry पर, आधा 3% नीचे; बेच MA पर; 20 दिन
-- 200 DMA 255.9 se +8.5% (200 DMA khud chadh rahi)
-- 20 DMA se -12.1% (tez giravat — dip zone, f41)
-- 52w high se -34.9%, 1 saal +202%
-- 3 mahine ki taakat (RS): 100 mein 8 (100 = sabse mazboot)
-- kaam: Drug Manufacturers - Specialty & Generic
-- bikri 1 saal +8%, munafa 1 saal -83%, pichhli timahi munafa +328%, ROE 3%, karz/equity 0.01, PE 31, quality 5/9
+- 200 DMA 8,115.0 se +43.7% (200 DMA khud chadh rahi)
+- 20 DMA se +1.0%
+- 52w high se -3.5%, 1 saal +99%
+- 3 mahine ki taakat (RS): 100 mein 98 (100 = sabse mazboot)
+- kaam: Chemicals
+- bikri 1 saal +41%, munafa 1 saal +130%, pichhli timahi munafa +130%, ROE 20%, karz/equity 0.32, PE 68, quality 9/9
 - aaj ki khabron mein naam nahi (koi bada jhatka nahi dikha)
 
-### SPORTKING — score 6, signal: uptrend में 2-3 दिन गिरावट, RSI2 8 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); daily 20 DMA से -10%; 52w +144% (f43/f58); (sirf jaankari, score nahi) | Tickertape (2026-12-14): analyst kam
+### CUPID — score 5, signal: uptrend में 2-3 दिन गिरावट, RSI2 3 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); daily 20 DMA से -31%; 52w +209% (f43/f58); ⚠️ 5 दिन में volume 2x के साथ -5%+ गिरा = खबर वाली गिरावट, खबर जाँचो (f41); (sirf jaankari, score nahi: kharcha ke baad 2017-26 mein +0.3..0.5%/m, t<2) is mahine ka apna mausam: pichhle 5 saal isi mahine bazaar se ausat +16.0%, 3/5 saal upar (f81); (sirf jaankari, score nahi) | Tickertape (2026-12-14): analyst kam
+- **Plan**: dip: आधा entry पर, आधा 3% नीचे; बेच MA पर; 20 दिन
+- 200 DMA 239.7 se +21.8% (200 DMA khud chadh rahi)
+- 20 DMA se -31.2% (tez giravat — dip zone, f41)
+- 52w high se -38.5%, 1 saal +209%
+- 3 mahine ki taakat (RS): 100 mein 84 (100 = sabse mazboot)
+- aaj volume 20 din ke ausat ka 5.2x
+- kaam: Household & Personal Products
+- bikri 1 saal +95%, munafa 1 saal +165%, pichhli timahi munafa +194%, ROE 27%, karz/equity 0.13, PE 344, quality 8/9
+- ⚠️ bahut mehnga (PE 80+)
+- khabar: Cupid Share Price - Upstox
+- khabar: Multibagger Cupid jumps over 8% ahead of F&O entry; expert shares outlook - Business Standard
+- khabar: Cupid crash rattles TFCI, PC Jeweller, V2 Retail and Baazar Style as stocks tumble up to 37% in 2 days. Wh - The Economic Times
+
+### SPORTKING — score 5, signal: uptrend में 2-3 दिन गिरावट, RSI2 8 (f52); 4H अपने MA से बहुत नीचे (f56); daily 20 DMA से -10%; 52w +144% (f43/f58); (sirf jaankari, score nahi) | Tickertape (2026-12-14): analyst kam
 - **Plan**: dip: आधा entry पर, आधा 3% नीचे; बेच MA पर; 20 दिन
 - 200 DMA 190.2 se +15.5% (200 DMA khud chadh rahi)
 - 20 DMA se -9.9% (tez giravat — dip zone, f41)
@@ -33,34 +47,28 @@
 - bikri 1 saal -1%, munafa 1 saal +6%, pichhli timahi munafa +241%, ROE 11%, karz/equity 0.42, PE 13, quality 6/9
 - aaj ki khabron mein naam nahi (koi bada jhatka nahi dikha)
 
-### TFCILTD — score 6, signal: uptrend में 2-3 दिन गिरावट, RSI2 1 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); daily 20 DMA से -25%; 52w +93% (f43/f58); (sirf jaankari, score nahi) | Tickertape (2026-12-14): analyst kam
+### LAURUSLABS — score 5, signal: uptrend में 2-3 दिन गिरावट, RSI2 9 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); steady riser (f48); 52w +143% (f43/f58); ⚠️ 5 दिन में volume 2x के साथ -5%+ गिरा = खबर वाली गिरावट, खबर जाँचो (f41)
 - **Plan**: dip: आधा entry पर, आधा 3% नीचे; बेच MA पर; 20 दिन
-- 200 DMA 113.2 se +10.3% (200 DMA khud chadh rahi)
-- 20 DMA se -24.8% (tez giravat — dip zone, f41)
-- 52w high se -29.4%, 1 saal +93%
-- 3 mahine ki taakat (RS): 100 mein 52 (100 = sabse mazboot)
-- kaam: Credit Services
-- bikri 1 saal +9%, munafa 1 saal +19%, pichhli timahi munafa +33%, ROE 10%, karz/equity 0.82, PE 45, quality 5/9
+- 200 DMA 1,758.0 se +49.7% (200 DMA khud chadh rahi)
+- 20 DMA se -4.0%
+- 52w high se -10.2%, 1 saal +143%
+- 3 mahine ki taakat (RS): 100 mein 98 (100 = sabse mazboot)
+- aaj volume 20 din ke ausat ka 3.6x
+- kaam: Drug Manufacturers - Specialty & Generic
+- bikri 1 saal +23%, munafa 1 saal +148%, pichhli timahi munafa +171%, ROE 18%, karz/equity 0.48, PE 118, quality 9/9
+- ⚠️ bahut mehnga (PE 80+)
 - aaj ki khabron mein naam nahi (koi bada jhatka nahi dikha)
 
-### MARINE — score 6, signal: uptrend में 2-3 दिन गिरावट, RSI2 2 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); daily 20 DMA से -11%; 52w +87% (f43/f58); (sirf jaankari, score nahi) | Tickertape (2026-12-14): ⚠️ promoter bech raha (3m), analyst kam
+### SBC — score 5, signal: uptrend में 2-3 दिन गिरावट, RSI2 5 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); daily 20 DMA से -15%; 52w +129% (f43/f58); ⚠️ 5 दिन में volume 2x के साथ -5%+ गिरा = खबर वाली गिरावट, खबर जाँचो (f41); (sirf jaankari, score nahi) | Tickertape (2026-12-14): ⚠️ promoter girvi 10%+, analyst kam
 - **Plan**: dip: आधा entry पर, आधा 3% नीचे; बेच MA पर; 20 दिन
-- 200 DMA 323.5 se +22.4% (200 DMA khud chadh rahi)
-- 20 DMA se -10.5% (tez giravat — dip zone, f41)
-- 52w high se -20.5%, 1 saal +87%
-- 3 mahine ki taakat (RS): 100 mein 66 (100 = sabse mazboot)
-- kaam: Electrical Equipment & Parts
-- bikri 1 saal +14%, munafa 1 saal +52%, pichhli timahi munafa +29%, ROE 13%, karz/equity 0.18, PE 76, quality 8/9
-- aaj ki khabron mein naam nahi (koi bada jhatka nahi dikha)
-
-### GHCLTEXTIL — score 6, signal: uptrend में 2-3 दिन गिरावट, RSI2 0 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); daily 20 DMA से -13%; 52w +73% (f43/f58); (sirf jaankari, score nahi) | Tickertape (2026-12-14): analyst kam
-- **Plan**: dip: आधा entry पर, आधा 3% नीचे; बेच MA पर; 20 दिन
-- 200 DMA 112.8 se +11.9% (200 DMA khud chadh rahi)
-- 20 DMA se -13.2% (tez giravat — dip zone, f41)
-- 52w high se -24.4%, 1 saal +73%
-- 3 mahine ki taakat (RS): 100 mein 53 (100 = sabse mazboot)
-- kaam: Textile Manufacturing
-- bikri 1 saal +14%, munafa 1 saal +26%, pichhli timahi munafa +124%, ROE 5%, karz/equity 0.09, PE 11, quality 6/9
+- 200 DMA 48.2 se +35.3% (200 DMA khud chadh rahi)
+- 20 DMA se -15.2% (tez giravat — dip zone, f41)
+- 52w high se -25.0%, 1 saal +129%
+- 3 mahine ki taakat (RS): 100 mein 94 (100 = sabse mazboot)
+- aaj volume 20 din ke ausat ka 3.1x
+- kaam: Apparel Manufacturing
+- bikri 1 saal +34%, munafa 1 saal +89%, pichhli timahi munafa +37%, ROE 37%, karz/equity 2.83, PE 94, quality 7/9
+- ⚠️ karz zyada, bahut mehnga (PE 80+)
 - aaj ki khabron mein naam nahi (koi bada jhatka nahi dikha)
 
 ## Holdings — rakhna ya bechna kyun

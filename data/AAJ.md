@@ -1,11 +1,13 @@
-# Aaj kya hai — robot ka ek page (31 Dec 2026, 14:48 IST)
+# Aaj kya hai — robot ka ek page (01 Jan 2027, 00:19 IST)
 
 Yeh page khud banta hai (scripts/aaj_report.py). Sirf saar; poori jaankari har line ki file me.
 
+> ⚠️ DHYAN: 1 cheez purani ya adhoori hai (neeche ⚠️ dekho). Is page ka faisla us hisaab se padho.
+
 ## 1. Robot sehat
 - Fail run (24 ghante): koi nahi ✅
-- ✅ bhav Nifty/index: 30 Dec
-- ✅ bhav sab share (faisla isi se): 30 Dec
+- ✅ bhav Nifty/index: 31 Dec
+- ⚠️ bhav sab share (faisla isi se): 30 Dec — 31 Dec ka chahiye tha (chhutti ho to theek)
 - ✅ bhav Nifty 5-min: 31 Dec
 - ✅ faisla (holdings + khareed): 31 Dec 02:15
 - ✅ chhanti khabar: 31 Dec 13:47
@@ -13,13 +15,13 @@ Yeh page khud banta hai (scripts/aaj_report.py). Sirf saar; poori jaankari har l
 - ✅ andaza: 31 Dec 00:05
 - ✅ saste share: 31 Dec 00:05
 - ✅ bada mauka (futures paper): 31 Dec 00:05
-- ✅ intraday paper: 30 Dec 20:16
-- ✅ IPO faisla-patra: 31 Dec 00:14
+- ✅ intraday paper: 31 Dec 20:27
+- ✅ IPO faisla-patra: 31 Dec 22:34
 - ✅ paper scoreboard: 26 Dec 23:01
 - ✅ niyam jaanch (saaf data): 31 Dec 11:49
 
 ## 2. Bazaar aur aapki holdings
-Mode:  😐 शांत | Nifty 25,079 (200 DMA ऊपर: पूरा size) | VIX 13.4 | breadth 16%
+Mode:  😐 शांत | Nifty 25,259 (200 DMA ऊपर: पूरा size) | VIX 13.4 | breadth 14%
 
 - **NAVINFLUOR** 1 @8730.62 → 11665.00 (+33.6%): 🟡 HOLD (तेज़ी trade, fixed target नहीं) — stop 9500 close पर; 20 दिन पर review; 38 दिन हुए — review
 - **SHYAMMETL** 8 @1252.96 → 1254.30 (+0.1%): 🟡 HOLD (तेज़ी trade, fixed target नहीं) — stop 1165 close पर; 20 दिन पर review; 38 दिन हुए — review
@@ -31,11 +33,11 @@ Mode:  😐 शांत | Nifty 25,079 (200 DMA ऊपर: पूरा size) |
 - pending: BUY MAHABANK ? @95 (GTT) — 18 Nov banaya; matra user se poochhni; bhare to stop 82 close (penny niyam -15 pct) target ~110; ACHHA SASTA list
 
 ## 3. Aaj khareed (2+ signal)
-- **INDSWFTLAB** (A) score 6: LIMIT 53 @277.8 | stop 250.0 (close पर) | target 316.0 — uptrend में 2-3 दिन गिरावट, RSI2 2 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); daily 20 DMA से -12%; 52w +202% (f43/f58); (sirf jaankari, score nahi) | Tickertape (2026-12-14): analyst kam
-- **SPORTKING** (A) score 6: LIMIT 68 @219.8 | stop 197.8 (close पर) | target 244.0 — uptrend में 2-3 दिन गिरावट, RSI2 8 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); daily 20 DMA से -10%; 52w +144% (f43/f58); (sirf jaankari, score nahi) | Tickertape (2026-12-14): analyst kam
-- **TFCILTD** (A) score 6: LIMIT 120 @124.9 | stop 112.4 (close पर) | target 165.9 — uptrend में 2-3 दिन गिरावट, RSI2 1 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); daily 20 DMA से -25%; 52w +93% (f43/f58); (sirf jaankari, score nahi) | Tickertape (2026-12-14): analyst kam
-- **MARINE** (A) score 6: LIMIT 37 @395.9 | stop 356.3 (close पर) | target 442.4 — uptrend में 2-3 दिन गिरावट, RSI2 2 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); daily 20 DMA से -11%; 52w +87% (f43/f58); (sirf jaankari, score nahi) | Tickertape (2026-12-14): ⚠️ promoter bech raha (3m), analyst kam
-- **GHCLTEXTIL** (A) score 6: LIMIT 118 @126.2 | stop 113.6 (close पर) | target 145.3 — uptrend में 2-3 दिन गिरावट, RSI2 0 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); daily 20 DMA से -13%; 52w +73% (f43/f58); (sirf jaankari, score nahi) | Tickertape (2026-12-14): analyst kam
+- **NAVINFLUOR** (A) score 6: LIMIT 1 @11345.2 | stop 10210.7 (close पर) | target 11757.8 — सबसे मज़बूत RS + 52w high पास (f62); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); steady riser (f48); 52w +99% (f43/f58); (sirf jaankari, score nahi) | Tickertape (2026-12-14): ✅ MF khareed rahe (3m)
+- **CUPID** (A) score 5: LIMIT 51 @292.1 | stop 262.9 (close पर) | target 424.8 — uptrend में 2-3 दिन गिरावट, RSI2 3 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); daily 20 DMA से -31%; 52w +209% (f43/f58); ⚠️ 5 दिन में volume 2x के साथ -5%+ गिरा = खबर वाली गिरावट, खबर जाँचो (f41); (sirf jaankari, score nahi: kharcha ke baad 2017-26 mein +0.3..0.5%/m, t<2) is mahine ka apna mausam: pichhle 5 saal isi mahine bazaar se ausat +16.0%, 3/5 saal upar (f81); (sirf jaankari, score nahi) | Tickertape (2026-12-14): analyst kam
+- **SPORTKING** (A) score 5: LIMIT 68 @219.8 | stop 197.8 (close पर) | target 244.0 — uptrend में 2-3 दिन गिरावट, RSI2 8 (f52); 4H अपने MA से बहुत नीचे (f56); daily 20 DMA से -10%; 52w +144% (f43/f58); (sirf jaankari, score nahi) | Tickertape (2026-12-14): analyst kam
+- **LAURUSLABS** (A) score 5: LIMIT 5 @2631.3 | stop 2368.2 (close पर) | target 2805.4 — uptrend में 2-3 दिन गिरावट, RSI2 9 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); steady riser (f48); 52w +143% (f43/f58); ⚠️ 5 दिन में volume 2x के साथ -5%+ गिरा = खबर वाली गिरावट, खबर जाँचो (f41)
+- **SBC** (A) score 5: LIMIT 230 @65.2 | stop 58.7 (close पर) | target 77.0 — uptrend में 2-3 दिन गिरावट, RSI2 5 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); daily 20 DMA से -15%; 52w +129% (f43/f58); ⚠️ 5 दिन में volume 2x के साथ -5%+ गिरा = खबर वाली गिरावट, खबर जाँचो (f41); (sirf jaankari, score nahi) | Tickertape (2026-12-14): ⚠️ promoter girvi 10%+, analyst kam
 - नतीजे पास होने से रुको: STYLEBAAZA (नतीजे 01 Jan)
 
 ## 4. Paper trading (asli samay)
