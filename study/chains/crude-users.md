@@ -52,3 +52,10 @@ Sources: https://hdfcsky.com/news/global-markets-today-december-23-2026-asia-ris
 - Forward i225b (23 Dec close se, 29 Dec tak 3 kaarobaari din): OMC tokri +0.44% vs Nifty −1.19% = **+1.63% aage** (itihaas ka +1.6/5d jaisa); INDIGO −2.08% = −0.9 peeche (10d jaanch 6 Jan).
 - Kadi: crude-user ka munafa = (bechne ka bhaav − crude INR). r499: asar usi khidki me bhaav me aa jaata hai, aage ka signal nahi → girte Brent par 'baad me' OMC kharidna saabit nahi. Agla sawal (i453): 1 saal +30% ke baad pehla 20d −10% — kya users (paints/tyre/aviation) ka 60d rerating alag hai? (r507 sirf chadhte Brent par tha.)
 Sources: https://oilprice.com/Energy/Crude-Oil/Brent-Buckles-Under-the-Weight-of-2027-Oversupply-Fears.html ; https://www.fxempire.com/forecasts/article/brent-oil-forecast-iraq-eyes-opec-exit-is-the-2027-supply-glut-priced-in-1649548
+
+## 31 Dec 2026 — Hormuz jahaz hamle → bhaada/beema kadi (naya kadam)
+- REPORTED (HDFC Sky 29 Dec): Strait of Hormuz me jahazon par hamle, us din Brent chadha; Religare: Brent '$91 se upar' (intraday). Hamare data me close: 29 Dec $89.37, 30 Dec $87.03 (pichhli line ka $85.03 data me sudhra), 31 Dec $87.86.
+- Kadi (andaza, UNVERIFIED %): Hormuz khatra → tanker bhaada + war-risk beema ↑ → (a) OMC/refiner ka landed crude mehenga (BPCL/IOC/HPCL, MRPL) aur LPG/LNG import (GAIL, PETRONET) par asar; (b) tanker maalik (GE Shipping, SCI) ko bhaade ka fayda; (c) aviation (INDIGO) ATF ke raaste nuksaan; (d) paints/tyres (crude derivatives) dheere.
+- Pichhla saboot: r181 — Brent ≥+3% jhatke ka asar usi din (p<0.01), aage kuch nahi; r499 — asar usi khidki me. Isliye Hormuz khabar par 'baad me' sauda nahi.
+- Agla kadam: GESHIP/SCI ka daily data repo me nahi (data/ me sirf INDIGO) → data_gaps; phir 'Brent ≥+3% + shipping khabar' din GESHIP excess 1/5d (i461 jaisa, data aane par).
+Sources: https://hdfcsky.com/news/market-close-report-today-december-29-2026-sensex-nifty-end-lower-as-oil-expiry-day-weigh ; https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-give-up-previous-sessions-gains-what-lies-ahead-for-d-street-576239-2026-12-29
