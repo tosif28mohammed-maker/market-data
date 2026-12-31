@@ -1,5 +1,5 @@
 # GLD Day Trading Strategy: A 22-Year Long & Short Backtest
-स्रोत: transcript: Quantified Strategies [local qwen2.5:7b] · https://www.youtube.com/watch?v=fYXRUupZIhg · Gemini ने पढ़ा 2026-12-31 18:15 UTC
+स्रोत: transcript: Quantified Strategies [local qwen2.5:7b] · https://www.youtube.com/watch?v=fYXRUupZIhg · Gemini ने पढ़ा 2026-12-31 19:44 UTC
 
 ## Point-by-point
 - Backtest results are strong with 367 trades and a profit factor of 3.83.

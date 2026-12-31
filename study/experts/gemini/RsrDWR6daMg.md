@@ -1,5 +1,5 @@
 # Stock Of The Day: Lenskart की F&O में Entry, Dixon Tech में बिकवाली की राय क्यों? | Anil Singhvi
-स्रोत: transcript: Zee Business [local qwen2.5:7b] · https://www.youtube.com/watch?v=RsrDWR6daMg · Gemini ने पढ़ा 2026-12-31 18:15 UTC
+स्रोत: transcript: Zee Business [local qwen2.5:7b] · https://www.youtube.com/watch?v=RsrDWR6daMg · Gemini ने पढ़ा 2026-12-31 19:44 UTC
 
 ## Point-by-point
 - Video mentions stop loss and target levels for Lenskart in F&O, but no specific trading rules are provided.
