@@ -1,4 +1,4 @@
-# Company naam ka abjad vs saal ka return (2026-12-29)
+# Company naam ka abjad vs saal ka return (2026-12-31)
 
 Share jinka naam + bhaav mila: 2080. Achhe Arabi shabd wale naam: 4 (Amal Limited, Amanta Healthcare Limited, Barak Valley Cements Limited, Nureca Limited, Shukra Pharmaceuticals Limited, Taj GVK Hotels & Resorts Limited).
 
