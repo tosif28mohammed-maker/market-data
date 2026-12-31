@@ -1,0 +1,1389 @@
+===== INSTRUCTIONS (follow exactly) — Packet_2026-12-31_03, 109 videos =====
+ROLE: You are a meticulous trading-research analyst for an Indian retail trader. Quality over speed. Read EVERYTHING in this file.
+
+CHAT RULE: Do NOT write the answer in the chat. Create ONE downloadable file named Packet_2026-12-31_03_answer.md containing the whole output below. In the chat write only one line: "File ready". (Write more in chat only if something is truly blocking.)
+
+INPUT: Below are 109 stock-market YouTube videos (mostly Indian: Nifty, BankNifty, stocks, options, futures, gold, mutual funds; some global). Each comes in one of two types:
+- GEMINI NOTES: another AI already summarised the video. Check it critically: rewrite the rules into exact testable form, fix vague ones, mark anything that looks wrong or illogical.
+- FILTERED TRANSCRIPT: a robot kept only the transcript lines with numbers/methods ("..." = lines removed). Auto-captions can be wrong: if a number looks wrong, write it as heard + "(transcript may be wrong)".
+
+DO NOT INCLUDE: speaker's life story, money made/lost, portfolio, followers; course/app/Telegram/broker promotion; generic advice everyone repeats (discipline, emotions, 1:2 risk-reward, diversify, long term, don't over-trade) unless it has an unusual specific number or condition.
+
+DO INCLUDE (every number given): setups and how to identify them; timing (time of day, weekday, expiry, month, season, events); entry, stop-loss, target/exit, trailing, position size, option strike/expiry; filters (MAs, indicators, volume, OI, VIX, gap); instruments; speaker's claimed statistics (as CLAIM to test); stock-selection criteria (ROE, debt, growth, promoter, valuation) and themes; logical/qualitative investing principles; forecasts with time frame. If a number is not given write "number not given" — never guess.
+
+OUTPUT (inside the file):
+For each video:
+### Video N: <title> | <channel> | <video_id>
+Useful: YES / PARTLY / NO (if NO: one line why, next video)
+A. Key points (numbered, short, complete)
+B. Rules — Rule / Type (intraday, swing, positional, options, futures, investing, macro, other) / Market / Timeframe / Entry / Stop / Exit / Conditions / Data needed / Testable (yes, partly, no) / Claim / Clarity (high, medium, low)
+C. Forecasts to track (with date)
+D. Your comment (max 3 lines): what is new or unusual, and any weakness in the logic.
+
+At the end:
+1. Top 10 most promising rules across all videos, one line why each.
+2. One CSV block (```csv ... ```), one row per rule, columns exactly:
+packet,video_id,title,rule,type,market,timeframe,entry,stop,exit,conditions,data_needed,testable,claim,clarity
+(packet = Packet_2026-12-31_03; quote any text containing commas.)
+3. Last line: "ALL VIDEOS DONE: 109"
+
+Check yourself before finishing: every video covered? any rule with numbers left out? Do not ask what to do — start now.
+===== END INSTRUCTIONS — VIDEOS START BELOW =====
+
+
+===== VIDEO 1 of 109 =====
+video: https://www.youtube.com/watch?v=-in9mN9rXdk
+title: I Tested 400 Trading Algos, Here's What Made Them Win
+channel: Unbiased Trading
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Backtesting of 400+ trading algorithms, focusing on practical insights.
+- Highlighting the importance of simplicity in trading strategies.
+## Niyam
+- [known/yes] Backtest 400+ trading algorithms, identify the ones that actually make money, and avoid those that don't. | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+- [known/yes] Simplify your trading strategy, as complex strategies often perform poorly in live markets. | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+
+===== VIDEO 2 of 109 =====
+video: https://www.youtube.com/watch?v=0AEc6pWQ_1k
+title: Expiry Day Pe Option Trading: Bazaar Ki Direction Kaise Pehchane? 🔍💹 | CA. Sumeet Mongia
+channel: CA Sumeet Mongia
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Volume is a key indicator in the video, but no specific numbers are mentioned.
+- The video discusses the importance of option chain data but does not provide specific rules or setups.
+## Niyam
+
+===== VIDEO 3 of 109 =====
+video: https://www.youtube.com/watch?v=0KKWmIDHwb0
+title: 033: Fund manager Thomas Stridsman discusses how to create trading strategies. [AUDIO ONLY]
+channel: Better System Trader
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The video does not provide specific trading rules or strategies, but rather discusses general trading concepts and personal trading approaches.
+## Point-by-point
+- Discusses general trading concepts and personal trading approaches.
+- Does not provide specific trading rules or strategies.
+## Niyam
+
+===== VIDEO 4 of 109 =====
+video: https://www.youtube.com/watch?v=0U37HFTdqYU
+title: Option Buying में Momentum Scalping कैसे करें? | Nifty Trading Strategy | Bazar with Bharat
+channel: Bazar with Bharat
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Video mentions that momentum candles are small candles, and a significant candle indicates a change in direction.
+- The video suggests waiting for a pullback after a significant momentum candle before entering a trade.
+## Niyam
+- [known/yes] Wait for a significant momentum candle, then wait for a pullback before entering a trade. Entry is based on the direction of the next few candles. | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+
+===== VIDEO 5 of 109 =====
+video: https://www.youtube.com/watch?v=0rbSuPS4tSI
+title: Algorithmic Trading क्या है और इसमें कितना Risk है? जानिए Paper Trading और Tax के नियम
+channel: Zee Business
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+आमतौर पर किसी मार्केट या इंडेक्स में अपने हाल के हाई से लगभग 20% या उससे ज्यादा की गिरावट को बेयर मार्केट का संकेत माना जाता है। ... इसमें प्रॉफिट ग्रोथ, प्रॉफिट मार्जिन, कंपनी पर कितना कर्ज है और क्या उसका प्रॉफिट कैश फ्लो में बदल रहा है जैसी बातों को देखना चाहिए। ... पीई रेशियो बताता है कि कंपनी के हर ₹1 के सालाना प्रॉफिट के लिए मार्केट कितनी कीमत देने को तैयार है। ... बॉन्ड एक तरह का लोन एग्रीमेंट होता है। ... मान लीजिए आपने एक ऐसा बॉन्ड खरीदा है जिस पर हर साल 7% इंटरेस्ट मिलता है। ... किसी दूसरे देश में इकोनॉमिक स्लोडाउन आने का असर भारत पर भी पड़ सकता है क्योंकि अलग-अलग देशों की इकॉनमीज़ एक दूसरे से जुड़ी हुई हैं। ... दूसरा रास्ता है एक्सपोर्ट बिजनेस। ... जब किसी बड़ी इकॉनमी में स्लोडाउन की आशंका बढ़ती है तो ग्लोबल इन्वेस्टर्स अपने इन्वेस्टमेंट्स को दोबारा देख सकते हैं। ... इसलिए किसी दूसरे देश में स्लोडाउन आने पर यह समझना जरूरी है कि उसका असर कमोडिटी प्राइसेस, एक्सपोर्ट डिमांड और फॉरेन इन्वेस्टमेंट के जरिए भारतीय कंपनियों तक कैसे पहुंच रहा है।
+
+===== VIDEO 6 of 109 =====
+video: https://www.youtube.com/watch?v=1EXmGDS9Lmk
+title: Market Expert Outlook With Sunil Subramaniam & Sahaj Agarwal | 10 Ke Damdar Trades | Trading Stocks
+channel: CNBC Awaaz.
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+## Niyam
+
+===== VIDEO 7 of 109 =====
+video: https://www.youtube.com/watch?v=272GkuvrDh4
+title: 159 - Maximising The Potential Of Portfolios - Adam Butler [AUDIO ONLY]
+channel: Better System Trader
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+## Niyam
+
+===== VIDEO 8 of 109 =====
+video: https://www.youtube.com/watch?v=2ZeqyMO2Hvk
+title: IIFL Finance: ₹9,292 Cr के Tax Notice पर कंपनी की सफाई, Blackstone निवेश पर कायम | Jefferies की राय
+channel: Zee Business
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+हालांकि अभी हम देख रहे हैं कि थोड़े प्रॉफिट बुकिंग यहां पर आ रही है लेकिन शुरुआत मजबूत हुई थी और 2.5% तक की तेजी यहां पर देखने को मिल रही थी। इनकी कौन कॉल हुई थी और उसमें कुछ सफाई आई है मैनेजमेंट की तरफ से वो हम आपके सामने एक-एक करके रखते हैं और यहां पर उनका क्लियरली कहना है कि टैक्स नोटिस पर आईटी विभाग ने 7 साल के ढाई लाख ग्राहकों के रीपेमेंट को क्लब कर दिया है। 21,000 ग्राहकों के सपोर्टिंग और उसके सामने केवल 21,000 सपोर्टिंग डॉक्यूमेंट्स ही यहां पर उन्होंने दिए हैं। ... इसके अलावा और भी कुछ हाईलाइट्स उनके कॉन कॉल में निकल कर आई। ... एलिस कॉल के दौरान यहां पर उनके मैनेजमेंट ने यह भी कहा है कि कंपनी फर्मली यह बिलीव करती है कि उन्हें इसके बाद कोई भी पेनाल्टी रुपी या एक पेनी भी देने की जरूरत नहीं है कंपनी को और यहां पर बॉम्बे हाई कोर्ट की तरफ से भी टैक्स पोजिंग पर फिलहाल रोक लगाई है और आईटी विभाग को भी कहा है कि वह ठीक तरीके से इस मामले पर पूरा अपना रिपोर्ट सौंपे और इस बीच ब्लैक स्टोन 5000 करोड़ का जो इन्वेस्टमेंट करने का एक खबरें निकल कर आ रही थी वह भी बनी हुई है। ... चौथी तिमाही एफवाई 27 तक वो टारगेट लेके चल रहे हैं। ... मैनेजमेंट की क्लेरिफिकेशन से भी वह संतुष्ट हैं और इसी वजह से जेfes जैसे जो ब्रोकरेज हाउस है 650 के टारगेट अपने बरकरार रखे हुए हैं कंपनी पर।
+
+===== VIDEO 9 of 109 =====
+video: https://www.youtube.com/watch?v=2tOob_aaq2w
+title: ZBiz Headlines: Crude $87 के नीचे, Gold-Silver पर दबाव, आज से जनवरी सीरीज की शुरुआत
+channel: Zee Business
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The video is a news update and does not contain any trading/investing rules.
+## Point-by-point
+- The video provides market news and updates, which are not actionable rules for trading or investing.
+- It discusses market trends, IPOs, and company news, but does not provide specific trading strategies.
+## Niyam
+
+===== VIDEO 10 of 109 =====
+video: https://www.youtube.com/watch?v=4R6V_DEpgCA
+title: 100: Ask Jack Schwager [AUDIO ONLY]
+channel: Better System Trader
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+## Niyam
+
+===== VIDEO 11 of 109 =====
+video: https://www.youtube.com/watch?v=6BUatQ10HA4
+title: Victor Haghani - LTCM to Elm Partners
+channel: Patrick Boyle
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The transcript is a conversation about career paths, market environments, and financial strategies. It does not contain specific trading/investing rules.
+## Point-by-point
+- The transcript discusses career paths, market environments, and financial strategies. It does not contain specific trading/investing rules.
+## Niyam
+
+===== VIDEO 12 of 109 =====
+video: https://www.youtube.com/watch?v=6nGWCCZ5lJQ
+title: Brokerages Report 2027: Nirmal Bang की POWER PICKS, नए साल में किन शेयरों में होगी दमदार कमाई?
+channel: Zee Business
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The video does not provide specific trading/investing rules or setups. It only discusses stock picks and their potential growth.
+## Point-by-point
+- The video discusses stock picks and their potential growth but does not provide specific trading/investing rules or setups.
+- The video mentions Nifty and gold but does not provide specific rules based on these indicators.
+## Niyam
+
+===== VIDEO 13 of 109 =====
+video: https://www.youtube.com/watch?v=8brhPSKRYW8
+title: Extreme Silver Revaluation! $500 By This Summer | Michael Oliver Silver Price Forecast 2026
+channel: Metals Business
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The content is a forecast and opinion, not a trading/investing rule.
+## Point-by-point
+- Forecast of silver price to $300-$500 by summer 2026
+- Discussion on historical market behavior and correlation with war
+## Niyam
+
+===== VIDEO 14 of 109 =====
+video: https://www.youtube.com/watch?v=8pVgcAotEYc
+title: Credit Spread Strategy: Know Your Max Loss Before Trading Nifty
+channel: Nivesh With Nikhil
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Explains the concept of credit spreads and how they limit maximum loss.
+- Provides a practical example using Nifty options with strike prices 25,700 and 25,500.
+- Discusses the maximum profit and loss scenarios, break-even points, and trade simulation.
+## Niyam
+- [known/yes] Sell a put at 25,700 (ATM), buy a put at 25,500 (OTM), and keep the credit of 65 points as maximum profit. If both puts become ITM, the loss is limited to the width of the spread minus the credit. | entry: Sell a put at 25,700, buy a put at 25,500 | exit: N/A | stop: Number nahi diya
+
+===== VIDEO 15 of 109 =====
+video: https://www.youtube.com/watch?v=8x6cD3-joc4
+title: VWAP Mastery — The Multi-Timeframe System Most Traders Don't Know | Daily Weekly Monthly Yearly VWAP
+channel: Bharat Jhunjhunwala
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+## Niyam
+
+===== VIDEO 16 of 109 =====
+video: https://www.youtube.com/watch?v=9WUvoReeQf4
+title: Option में 99% आप गलत DATA देख रहे हैं!! | CA Sumeet Mongia
+channel: CA Sumeet Mongia
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Explains the importance of understanding open interest data in options trading, but does not provide specific rules or setups.
+- Focuses on the natural behavior of open interest, suggesting that a decrease in open interest during certain times can be an exciting signal.
+## Niyam
+- [known/partly] If open interest increases during the natural trading hours (9:15 AM to 11:30 AM), it is a sign of a wrong trade. If open interest decreases during the natural trading hours, it is an exciting signal. | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+
+===== VIDEO 17 of 109 =====
+video: https://www.youtube.com/watch?v=9chIKVNvHzM
+title: Smallcap शेयरों में कोहराम क्यों? F&O में एंट्री करते ही टूटा Cupid | Anil Singhvi
+channel: Zee Business
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The video is more of a narrative and opinion piece rather than providing specific trading/investing rules.
+## Point-by-point
+- The video discusses the current market situation and shares, but does not provide specific trading/investing rules.
+- It mentions that small-cap shares are currently performing poorly and F&O entries have resulted in losses.
+## Niyam
+
+===== VIDEO 18 of 109 =====
+video: https://www.youtube.com/watch?v=AKJLln-sxxI
+title: Everything About Full-Time Options Trading with Deepak Wadhwa | Trading Ki Baat
+channel: Trading with Groww
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Deepak Wadhwa shares his trading journey and strategies.
+- Discusses the importance of discipline and stop-loss in trading.
+## Niyam
+- [known/partly] Trade options full-time, relying on news and economic times for insights. Use stop-loss and discipline. | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+
+===== VIDEO 19 of 109 =====
+video: https://www.youtube.com/watch?v=AiaRSRkj9Fs
+title: This Momentum Scanner Finds Winning Stocks Before They Rally! 🔥 (Free Screener)
+channel: Dhan ⚡
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- The video focuses on a momentum scanner tool, not directly providing testable rules.
+- The scanner filters are based on technical indicators and market trends, not specific trading rules.
+## Niyam
+- [new/partly] A stock must be in an upward trend (50 DMA > 150 DMA) and have a positive RSI (above 50) and VIX (14-22) for 10 days. Exit when RSI drops below 50 and VIX rises above 22. | entry: 50 DMA > 150 DMA, RSI > 50, VIX 14-22 | exit: RSI < 50, VIX > 22 | stop: number nahi diya
+
+===== VIDEO 20 of 109 =====
+video: https://www.youtube.com/watch?v=B78WA3g2_p4
+title: Unlocking Trend Following Secrets | ft. Rob Carver | Systematic Investor 234
+channel: Top Traders Unplugged
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Discussed various market positions and strategies, but no specific trading/investing rules were outlined.
+- Focused on macroeconomic trends and overall market performance.
+## Niyam
+
+===== VIDEO 21 of 109 =====
+video: https://www.youtube.com/watch?v=C8auB2zGkSo
+title: Stock Market LIVE Cues: दिग्गज खिलाड़ियों के बीच Portfolio का मुकाबला,कौन मारेगा बाजी?| Khiladi No.1
+channel: CNBC Awaaz.
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Video mentions various stocks and their performance, but does not provide specific rules or strategies.
+- Discusses market trends and individual stock performances, but lacks actionable rules.
+## Niyam
+- [/] Nifty and Sensex are in a limited range, with mid-cap and small-cap stocks showing more activity. Nifty is down, but some mid-cap and small-cap stocks are showing significant action. | entry: Not specified | exit: Not specified | stop: 
+- [/] Arun Kumar's portfolio has shown a 14% gain, with 2.5% gains in two other portfolios. Madhu Bansal's portfolio has shown a 4.34% gain. | entry: Not specified | exit: Not specified | stop: 
+- [/] Stocks like 11199, 27374, and 1688 are performing well, with targets and stop-losses mentioned. | entry: Not specified | exit: Not specified | stop: 
+
+===== VIDEO 22 of 109 =====
+video: https://www.youtube.com/watch?v=CSEieucObw0
+title: कल NIFTY में हाहाकार!Nifty Prediction For Tomorrow THURSDAY 31 DECEMBER | Nifty Tomorrow Analysis
+channel: niftywala
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+## Niyam
+
+===== VIDEO 23 of 109 =====
+video: https://www.youtube.com/watch?v=CmbTrwcF9W8
+title: 🔥 MOON STRATEGY SECRET REVEALED! 🌙 | NIFTY के TARGET कैसे निकालें? | REAL MARKET PROOF #nifty
+channel: The Smart Astrology
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+## Niyam
+
+===== VIDEO 24 of 109 =====
+video: https://www.youtube.com/watch?v=FC_FjEvElHQ
+title: Session 25: Valuation, the final frontiers!
+channel: Aswath Damodaran
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The video does not contain any testable trading/investing rules, but rather focuses on valuation principles and methods.
+## Point-by-point
+- The video discusses valuation principles and methods, not trading/investing rules.
+- It emphasizes that valuation is not just about plugging numbers into an Excel spreadsheet, but about telling a story about the company's growth potential or decline.
+## Niyam
+
+===== VIDEO 25 of 109 =====
+video: https://www.youtube.com/watch?v=FH0dAgV_P34
+title: NIFTY 26,000 BIG MOVE? | Bank Nifty Analysis & 9 Stocks for Next Week #niftyanalysis
+channel: Shreya Singh
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Video mentions various levels and stocks but does not provide specific rules or setups.
+- No testable rules are provided in the video.
+## Niyam
+- [known/partly] If Nifty sustains above 25,781, go bullish; otherwise, go bearish. First target: 25,918, second target: 26,084, third target: 26,201. If Nifty sustains below 25,781, go bearish; first target: 25,546, second target: 25,370, third target: 25,147. | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+- [known/partly] If Bank Nifty sustains above 63,993, go bullish; otherwise, go bearish. First target: 64,617, second target: 65,094. If Bank Nifty opens below 63,993, first target: 63,470, second target: 62,910, third target: 62,482. | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+- [known/partly] Buy HLL if above 5585, ignore entry otherwise. Buy Bajaj Auto if above 10,550, ignore entry otherwise. Buy Eicher Motor if above 8440, ignore entry otherwise. Buy Infosys if above 1105, ignore entry otherwise. | entry: 5585, 10550, 8440, 1105 | exit: number nahi diya | stop: number nahi diya
+- [known/partly] Sell Biocon if below 430, ignore otherwise. Sell Astral if below 1215, ignore otherwise. Sell ICICI Bank if below 1630, ignore otherwise. Sell PI Industries if below 1290, ignore otherwise. Sell Wipro if below 185, ignore otherwise. | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+
+===== VIDEO 26 of 109 =====
+video: https://www.youtube.com/watch?v=FiDwANvx3So
+title: Editors Take: जनवरी सीरीज में तेजी या मंदी? FIIs के रोलओवर का BIG DATA | Anil Singhvi
+channel: Zee Business
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The video does not provide specific trading/investing rules, but rather discusses historical data and analysis.
+## Point-by-point
+- Video discusses historical data and analysis without providing specific trading/investing rules.
+- Discusses FII rollover data and its impact on market performance.
+## Niyam
+
+===== VIDEO 27 of 109 =====
+video: https://www.youtube.com/watch?v=GiElHw0zw1I
+title: 20 EMA Trading Strategy - Institutional Pullback Secret Masterclass | Intraday & Swing
+channel: Market Udaan
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Use daily 5-minute chart for intraday trading.
+- 20 EMA acts as a support line for long trades.
+- Entry is made when price touches 20 EMA from below.
+- Stop loss is set very close to 20 EMA.
+- Exit is when candle closes above 20 EMA for long trades, or below for short trades.
+- Re-entry is allowed after a pullback to 20 EMA.
+- Use 50 EMA for trending stocks.
+- RSI above 50 indicates momentum.
+- Look for candles touching 20 EMA from below.
+- 20 EMA bounce back is a bonus rule.
+## Niyam
+- [new/yes] When price touches 20 EMA from below, enter long. Keep trailing stop loss close to 20 EMA. Exit when price closes above 20 EMA. | entry: price touches 20 EMA from below | exit: price closes above 20 EMA | stop: 20 EMA
+
+===== VIDEO 28 of 109 =====
+video: https://www.youtube.com/watch?v=H5oQsCxNFFc
+title: Beyond Shipyards: Investing Across the Shipbuilding Value Chain | SadhanStocks
+channel: Sadhan
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The video does not provide specific trading/investing rules or numbers.
+## Point-by-point
+- The video focuses on the shipbuilding value chain and does not provide specific trading/investing rules or numbers.
+## Niyam
+
+===== VIDEO 29 of 109 =====
+video: https://www.youtube.com/watch?v=Hr1xE5_BhBQ
+title: January Series की कमजोर शुरुआत, Nifty 196 और Sensex 636 अंक टूटे, जानिए Anil Singhvi से वजह
+channel: Zee Business
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** Video mein khabar aur raay hai, testable niyam nahi hai.
+## Point-by-point
+- Video mein kuch numbers bola gaye hain, lekin testable niyam nahi hai.
+## Niyam
+
+===== VIDEO 30 of 109 =====
+video: https://www.youtube.com/watch?v=IhKFBZizYF0
+title: Big Move Kaise Pakde? 🔥 Nifty 400 Point Fall Explained | Opening Price + Round Number Logic
+channel: Derivative Trader Sameer
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Explains the importance of understanding price psychology and round numbers in trading.
+- Discusses the concept of round numbers and how they can create opportunities.
+## Niyam
+- [known/partly] When the price is in a range, look for opportunities around specific points, especially round numbers like 21,500. | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+
+===== VIDEO 31 of 109 =====
+video: https://www.youtube.com/watch?v=IxlZiY5i0So
+title: 2027-ல் Gold Market-ல் அதிரடி! இந்திய பங்குச்சந்தையில் புதிய வாய்ப்புகள்! - Lakshmi Narayanan | IBC
+channel: IBC Tamil
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+## Niyam
+
+===== VIDEO 32 of 109 =====
+video: https://www.youtube.com/watch?v=JMQdbgV4jeg
+title: Lessons From the Most Successful Turtle of All-Time | with Jerry Parker
+channel: Top Traders Unplugged
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+## Niyam
+
+===== VIDEO 33 of 109 =====
+video: https://www.youtube.com/watch?v=K9kNv04Ul2o
+title: Silver Prices Going Crazy? The 1 Truth Every Investor Needs to Know (Before You Buy or Sell)
+channel: Manish Stock Analysis
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Explains the supply dynamics of silver, its industrial demand, and the reasons for its volatility.
+- Discusses the importance of maintaining a balanced portfolio and not overinvesting in silver.
+## Niyam
+- [known/no] Maintain a balanced portfolio and not overinvest in silver. Silver is not a primary investment but a diversifier. | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+
+===== VIDEO 34 of 109 =====
+video: https://www.youtube.com/watch?v=KIxTqboSyyQ
+title: How to Choose Stocks for Long-Term Wealth | Stock Market for Beginners | Stock market telugu
+channel: Telugu Assets
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+## Niyam
+
+===== VIDEO 35 of 109 =====
+video: https://www.youtube.com/watch?v=MDkP3riHDKs
+title: Bazaar Aaj Aur Kal on Zee Business | Siddharth Sedani | Anand Rathi
+channel: Anand Rathi
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Video mentions various market insights and stock recommendations but does not provide specific trading/investing rules.
+- No clear setup, entry, exit, stop-loss, or target levels are provided in the video.
+## Niyam
+
+===== VIDEO 36 of 109 =====
+video: https://www.youtube.com/watch?v=MdLVHsgLMMY
+title: Opening का Hero या Zero: खबरों के दम पर किन शेयरों में तेजी, कौन हुआ धड़ाम? | Anil Singhvi
+channel: Zee Business
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Video mein numbers aur filters kaam ki baat nahi ki thi, video mein share kaam ki baat thi.
+- Video mein kuch numbers bola gaye, lekin woh entry, exit, stop-loss, target ke liye nahi bola gaye.
+## Niyam
+
+===== VIDEO 37 of 109 =====
+video: https://www.youtube.com/watch?v=MfzNJ-y2pBo
+title: Top Cash Calls of the Day by Market Experts | Stocks to Watch Today | Intraday Stocks | Anuj Singhal
+channel: CNBC Awaaz.
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+गाबर सर आप बताइए कैश में कौन सा काउंटर आया रेडार पर? मेरे ध्यान पर है श्रेया ईडल वाइस एडल वाइस ट्रेड कर रहा है ₹13.65 स्टॉप लेंगे 112 का ₹1.65 का टारगेट होना चाहिए 118 118 एडल वाइज एडल वाइज सही पकड़े। वैसे खबरों में है ये काउंटर। मेरे ख्याल से कल शाम को अपडेट आया था कि रशेश शाह साहब ने खुले बाजार से कुछ स्टेक एक्वायर करा है ईडल वाइज का। 6 7 लाख शेयर्स मुझे याद पड़ता है। एक बार मैं खबर खोलूंगा तो डिटेल 6 लाख 65 लाख शेयर्स और बढ़िया मूव दिखाता हुआ ईडल वाइस प्रमोटर्स की बाइंग के इंस्टेंस के बीच में गावा साहब का इस समय का प्रेफर्ड कैश कॉल बंसल [अचानक ज़ोर से सांस लेने की आवाज़] साहब आपका प्रेफर्ड कैश आईडिया आशीष मेरा प्रेफर्ड कैश आईडिया है एलाइवस लाइफ साइंसेस इसको पहले भी दो-तीन बार मैंने रिकमेंड करा हुआ है 1544 के अराउंड चल रहा है यहां पर 1375 का लगाएंगे स्टॉप लॉस 1750 के टारगेट के लिए एलाइवs लाइफ सेंसेस पर खरीदारी की राय है। हम अ लाइव शानदार मूव यहां पर आता हुआ डज़ हाई पर 2.5% ऊपर ... डिस्पाइट सो मच ऑफ़ वोलेटिलिटी ये स्ट्रेंथ पकड़ के बैठा तो लॉन्ग रखेंगे 1280 का स्टॉप लॉस होगा और मेरे हिसाब से आशीष जी इसका जो टारगेट बनेगा वो करीबन 1340 से 1350 तक का स्विंग इसमें मिलना चाहिए। तो आज कोई भी डीप रहेगी तो आई
+
+===== VIDEO 38 of 109 =====
+video: https://www.youtube.com/watch?v=MkMggWTZCh8
+title: Session 13 (of 42): Value Investing - The Passive Screeners
+channel: Aswath Damodaran
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The content is more about qualitative and quantitative screens in value investing rather than specific trading/investing rules.
+## Point-by-point
+- The transcript discusses qualitative and quantitative screens in value investing, focusing on book value, earnings, and cash yield screens. It does not provide specific trading rules.
+- The content does not mention any specific setup, entry, exit, stop-loss, or target points.
+## Niyam
+
+===== VIDEO 39 of 109 =====
+video: https://www.youtube.com/watch?v=N-ZJlcgDh_c
+title: MARK MY WORDS! Something Huge Is Happening to Silver Prices Soon - Jim Rickards
+channel: The Silver Sense
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The video is more of a narrative and opinion piece rather than providing specific trading/investing rules.
+## Point-by-point
+- The video discusses the potential rise in silver prices based on Jim Rickards' analysis and predictions, but does not provide specific trading rules.
+- The video mentions the gold-silver ratio and the potential impact of increased demand for copper, but these are not specific trading rules.
+## Niyam
+
+===== VIDEO 40 of 109 =====
+video: https://www.youtube.com/watch?v=O52_ZJ8qUWs
+title: 2017 Berkshire Hathaway Annual Meeting - Morning Session Viewer Friendly Version with Video Chapters
+channel: Sharing Investing Wisdom
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The transcript is primarily a conversation between Warren Buffett and Charlie Munger, with no specific trading/investing rules or numbers mentioned.
+## Point-by-point
+- The transcript does not contain any specific trading/investing rules or numbers.
+- The conversation is mostly about Berkshire Hathaway's business and investments, with no actionable trading/investing advice.
+## Niyam
+
+===== VIDEO 41 of 109 =====
+video: https://www.youtube.com/watch?v=ONXH32ZYTuM
+title: The Best Stocks May Be Hiding in the Worst Industries | Kenneth Andrade | PrimeInvestor Podcast
+channel: PrimeInvestor
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The transcript is more about the speaker's career and philosophy rather than specific trading/investing rules.
+## Point-by-point
+- The conversation is primarily about the speaker's career journey and investment philosophy, focusing on managing pooled assets and active portfolios.
+- The speaker discusses the performance of different sectors over time, but does not provide specific trading/investing rules.
+## Niyam
+
+===== VIDEO 42 of 109 =====
+video: https://www.youtube.com/watch?v=OeNPfDxmMxI
+title: 2027 में किन शेयरों में होगी कमाई? जानिए ब्रोकरेज की Top Stock Picks
+channel: Zee Business
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The video is a stock recommendation and does not provide specific trading/investing rules.
+## Point-by-point
+- The video provides general stock recommendations without specific trading rules.
+- It discusses potential growth and targets for certain stocks but does not provide actionable trading rules.
+## Niyam
+
+===== VIDEO 43 of 109 =====
+video: https://www.youtube.com/watch?v=OsPkZ3sYpks
+title: Paytm Share में जबरदस्त एक्शन! किस अच्छी खबर से आई तेजी? | Stock Market
+channel: Zee Business
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The video is primarily focused on news and analysis rather than providing specific trading/investing rules.
+## Point-by-point
+- The video discusses positive news and reports about Paytm, but does not provide specific trading/investing rules.
+- It mentions Paytm's strong performance and growth, but does not provide actionable trading strategies.
+## Niyam
+
+===== VIDEO 44 of 109 =====
+video: https://www.youtube.com/watch?v=PJp_NB84IBI
+title: Top Cash Calls of the Day by Market Experts | Stocks to Watch Today | Intraday Stocks | Anuj Singhal
+channel: CNBC Awaaz.
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+कैश के लिए मैंने देखा है FLA इंडिया सेटअप तो मुझे ठीक नजर आता है FL इंडिया का ट्रेड कर रहा है 1590 का ₹20 का स्टॉप लॉस 1570 का टारगेट होना चाहिए 1650 का FL इंडिया हां FLA इंडिया अब हो गया FL 3i ये पसंद आ रहा है गाबा सर को जब से वो इनकी काउंटर बड वापस हो गई इनके एक्विजिशन की तब से वापस मूड माहौल बेहतर होता हुआ इस काउंटर का खैर ये है FL इंडिया इंडिया इस समय का एक प्रेफर्ड कैश ब्रेक मानस जी कैश में कौन सा देखिए कैश में HBL इंजीनियरिंग LED इस पे खरीदारी करने की राय रहेगी। HBL के पैटर्न्स देख तो अभी तक तो यहां पर लोअर टॉप लोअर बॉटम बन रहे थे। ... स्टॉक हमने 1020 डे मूविंग एवरेज के ऊपर निकला है। ... 424 का स्टॉप लॉस लगा लेंगे और माफ़ करिएगा ₹724 का स्टॉप लॉस लगा लेंगे। ₹724 का और ₹760 के टारगेट सेट कर लेंगे। ... 183 का लगाएं स्टॉप लॉस 218 के टारगेट के लिए अपनी क्षमता अनुसार इसको बाय बाय एंड होल्ड करें फॉर अ टारगेट ऑफ़ 28
+
+===== VIDEO 45 of 109 =====
+video: https://www.youtube.com/watch?v=PZbyjFATQk4
+title: Intraday Trading Profit  | stock market Trading | Nifty 50 | Prajwaltrades01
+channel: Prajwaltrades01
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+## Niyam
+
+===== VIDEO 46 of 109 =====
+video: https://www.youtube.com/watch?v=QdF5Y4MSZuI
+title: Why Silver Is Moving Like This (And What Happens Next)
+channel: SilverStackerCracker
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The video primarily discusses market trends, predictions, and general advice rather than specific trading/investing rules.
+## Point-by-point
+- The video discusses market trends and predictions without providing specific trading rules.
+- The speaker advises long-term holding of precious metals as a safe investment.
+## Niyam
+
+===== VIDEO 47 of 109 =====
+video: https://www.youtube.com/watch?v=SDZjUqbxgZc
+title: Ashish Kacholia’s ₹19.5 Crore Bet on a Lesser-Known SME Stock!
+channel: CA Ankit Jain
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The video is more of a narrative and opinion piece rather than providing testable trading/investing rules.
+## Point-by-point
+- The video discusses the investment in a lesser-known SME stock by Ashish Kacholia, but does not provide specific trading/investing rules.
+- It focuses on the company's business model, industry trends, and financial performance, which are not rules.
+## Niyam
+
+===== VIDEO 48 of 109 =====
+video: https://www.youtube.com/watch?v=SRxeeTDKBEs
+title: The Godfather Of Technical Analysis: Your Stop Losses Are Costing You More Than You Think
+channel: Titans Of Tomorrow
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- The video focuses on the effectiveness of stop losses and their impact on performance, but does not provide specific trading rules.
+- Larry Connors discusses the use of stop losses and their limitations, but does not provide a clear strategy.
+## Niyam
+- [known/partly] We statistically showed that any type of stops that were put in place so greater the performance of the methodology. | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+
+===== VIDEO 49 of 109 =====
+video: https://www.youtube.com/watch?v=TJqPy5iS358
+title: Editors Take: जनवरी सीरीज के पहले दिन क्यों गिरा बाजार? | Anil Singhvi
+channel: Zee Business
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Video mein ek specific trading/investing rule nahi diya gaya hai. Video mein market analysis aur predictions ki kahani hai.
+- Video mein kuch numbers diye gaye hain, lekin unhein specific rules mein nahi convert karne mein milti hain.
+## Niyam
+
+===== VIDEO 50 of 109 =====
+video: https://www.youtube.com/watch?v=TNvbFdcgEIo
+title: Global Market Updates: US बाजारों में तीसरे दिन गिरावट, Fed ने दिए Rate Hike के संकेत
+channel: Zee Business
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The video provides market updates and general market trends but does not provide specific trading/investing rules.
+## Point-by-point
+- The video discusses global market updates and trends but does not provide specific trading rules or numbers.
+- It mentions general market trends such as the dollar index, bond yields, and commodity prices but does not provide actionable trading strategies.
+## Niyam
+
+===== VIDEO 51 of 109 =====
+video: https://www.youtube.com/watch?v=URPUON-P3zY
+title: IBS - Internal Bar Strength Trading STRATEGY (Statistic & Backtest)
+channel: Quantified Strategies
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Backtesting on QQQ ETF showed a 12%+ annual return with an average trade profit of 0.79% and an average of 7 trading days per trade. The maximum drawdown was 21%, which is better than 'buy and hold'.
+- 2-day IBS average showed a strategy with simple rules: buy when 2-day IBS is below 0.25 and sell when 2-day IBS is above 0.75. Backtesting on XLP ETF showed an equity curve consistently growing, with equity reaching 413,000. 131 trades provided an annualized 6.3% return, but only 33% of the time was invested, allowing to avoid the worst drawdowns.
+- Combining 3-day RSI with IBS indicator for S&P 500 showed a strategy with buy when 3-day RSI is below 30 and IBS is below 0.2, and sell when closing high or IBS is above 0.9. Seven profitable trades and two losing trades out of nine trades demonstrated the potential of the strategy.
+## Niyam
+- [/] When IBS is below 0.1, buy; when IBS is above 0.9, sell. Backtesting on QQQ ETF showed a 12%+ annual return with an average trade profit of 0.79% and an average of 7 trading days per trade. The maximum drawdown was 21%, which is better than 'buy and hold'. | entry:  | exit:  | stop: 
+- [/] When 2-day IBS average is below 0.25, buy; when 2-day IBS average is above 0.75, sell. Backtesting on XLP ETF showed an equity curve consistently growing, with equity reaching 413,000. 131 trades provided an annualized 6.3% return, but only 33% of the time was invested, allowing to avoid the worst drawdowns. | entry:  | exit:  | stop: 
+- [/] When 3-day RSI is below 30 and IBS is below 0.2, buy; when closing high or IBS is above 0.9, sell. Combining 3-day RSI with IBS indicator for S&P 500 showed a strategy with seven profitable trades and two losing trades out of nine trades. | entry:  | exit:  | stop: 
+
+===== VIDEO 52 of 109 =====
+video: https://www.youtube.com/watch?v=UiimEMmVh1k
+title: How to create Iron Condor?
+channel: Alpha!
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- Video mentions the use of credit spreads and debit spreads, but does not provide specific numbers or rules for trading.
+## Niyam
+- [known/partly] Create a short iron Condor by combining a credit spread on the call side and a credit spread on the put side. | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+
+===== VIDEO 53 of 109 =====
+video: https://www.youtube.com/watch?v=Vv6Df9juveg
+title: TRUMP JUST TURNED SILVER INTO THE NEW OIL? WHAT EVERY SILVER HOLDER MUST WATCH NOW
+channel: Kendall Decoded
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The transcript is more of a narrative and does not contain specific trading/investing rules.
+## Point-by-point
+- The transcript discusses the historical and current price of silver, its importance in the economy, and the impact of government policies. It does not contain specific trading/investing rules.
+- The transcript mentions the importance of understanding the difference between short-term and long-term investments.
+## Niyam
+
+===== VIDEO 54 of 109 =====
+video: https://www.youtube.com/watch?v=W0hXSxtu28U
+title: Options Trading | Pro Tips by Experts | Intraday | Stocks to Buy | Anuj Singhal | Hindalco
+channel: CNBC Awaaz.
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+लेकिन आज हमें एक फ्रेश ब्रेक ब्रेकडाउन देखने को मिला है। तो Sam Finance का जनवरी मंथ का 860 वाला 860 का पुट ऑप्शन जो ₹32 पे ट्रेड हो रहा है उसमें खरीदारी खरीदारी कर सकते हैं। ₹25 का स्टॉप लॉस लगाना है और ₹45 के टारगेट सेट करने हैं। ... प्रेशर [अचानक ज़ोर से सांस लेने की आवाज़] बाकी दिन के लोस पर एक महीने के निश्चय स्तरों पर और वो प्रीवियस लोस की तरफ बढ़ रहा है। ... फिलहाल के लिए 860 का पुट श्रीराम Finance का लेने का मन है। ... यहां पर हम एक ब्रेकडाउन देख रहे हैं। ... तो Halco का J का पुट ऑप्शन लगभग ₹900 का पुट ऑप्शन। ₹900 का पुट ऑप्शन जैन का हमने लेना है। ... स्टॉप लॉस हमने लगाना है ₹12 का और टारगेट्स यहां रहेंगे ₹28 के। Halco आपको ₹900 का पुट लेना है। ... हां जी मेरी तरफ से ICICI बैंक रहेगा जिसमें हम जैन का पीई बाय करेंगे 1650 का उसको हम बाय करेंगे 3536 के आसपास और एसएल लगाएंगे 32 पे और अपसाइड पे हमारा पहला टारगेट होगा 40 एंड सेकंड विल बी 45
+
+===== VIDEO 55 of 109 =====
+video: https://www.youtube.com/watch?v=WZkXcfr4r3c
+title: RSI Indicator in Live #StockMarket | Technical Analysis for Beginners
+channel: Pushkar Raj Thakur: Stock Market Educator 📈
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+आपके लिए वीडियोस बना रहे हैं अभी हमने रिसेंटली एक वीडियो पब्लिश किया था एमएससीडी के ऊपर मूविंग एवरेजेस कन्वर्जेंस डायवर्जेंस और अगर आपने वो वीडियो नहीं देखी है तो आई बटन पे लिंक है आप उस वीडियो को जाकर देख सकते हैं आज इस ... होता आपको सेट ऑफ इंडिकेटर्स पे देखना होता है कि चल क्या रहा है एंड फाइनली सबसे इंपोर्टेंट क्या है प्राइस एक्शन प्राइस एक्शन क्या चल रहा है सपोर्ट रेजिस्टेंस को आप इग्नोर नहीं कर सकते इंडिकेटर को देखते हुए भी तो अगर आपको प्राइस एक्शन के बारे में कुछ नहीं पता टेक्निकल एनालिसिस बेसिक से सीखनी है अगेन आय बटन पे एक लिंक दे देता हूं सपोर्ट रेजिस्टेंस प्राइस एक्शन सब कुछ सिखाया हुआ है तो आई बटन पे जो लिंक है उस वीडियो को आप जाकर देख सकते हैं बट अब हम ... को देखना एक एक तरीका है बट आरएसआईडी इंडिकेटर्स हैं बट आज आप आरएसआईसी किया है अभी लाइव मार्केट चल रही है तो मैंने क्यों किया है इसके ऊपर आपको जानना बहुत जरूरी है बट अब यहां पे आर एसआई देख लीजिए क्योंकि इसके बाद हम इसके बेसिक्स ... जैसे सेटिंग पे क्लिक करेंगे कुछ ऐसा आपके सामने आ जाएगा जो डिफॉल्ट सेटिंग आएगी यहां पे अपर लिमिट आपको दिख रही है आपको लोअर लिमिट दिख रही है जो अपर लिमिट है वो यहां पर देखिए मैंने 60 कर दिया है जबकि डिफॉल्ट सेटिंग में आपको 70 दिखेगी और यहां पे लोअर लिमिट मैंने 40 कर दी आपको डिफॉल्ट सेटिंग में ये 30 दिखेगी अब आप इसे यहां पे चेंज कर सकते हैं मैंने करा हुआ है मैंने क्यों किया हुआ है मैं आपको अभी बताऊंगा बट यहां पे हमने अपनी रेंज को कम कर दिया ... 14 डेज की एक एवरेज आपको दिखाता है जो क्लोज हुआ है प्राइस उसकी एक एवरेज दिखाता है और उसके हिसाब से वैल्यू आ जाती है 0 टू 100 के बीच में अब आपको दिखता क्या है जो डिफॉल्ट सेटिंग है वो 70 30 की होती है 70 यहां पे 30 यहां पे अब ... के बाद खरीदी आती है तो वहां के बाद अगर लोग खरीदेंगे तो जो आपका जो यहां से अगर इसके नीचे गया था तो यहां पे ओवरसोल्ड है और यहां पे अगर कहीं ये सपोर्ट लेकर दोबारा से उठता है तो प्राइस बढ़ने के चांसेस है तो यहां पर आप खरीद सकते हो ऐसा आरएस है जो लोग यूज करते हैं दिस दिस नाउ जब हम बात करते हैं ओवर बॉट जोन की तो ओवर बट क्या हो गया जब प्राइस मूव करता हुआ 70 के ऊपर चला जाए तो 70 के ऊपर क्या हो गया जब ये 70 के ऊपर जा रहा होता है कुछ लोग सोचते हैं भैया ओवर बट हो गया और वो यहां से सेल कर देते हैं ओवर बट तो आपको समझ आ गया कि भैया ज्यादा खरीदा हुआ है बट ज्यादा खरीदने का मतलब यह नहीं है कि अभी वो नीचे आएगा जब तक वो एक रेजिस्टेंस बना के दोबारा से नीचे नहीं आता तो जब वो वहां ... करते हुए आ रहे हैं बट अब मार्केट ने ना थोड़ा सा अपना तरीका बदल दिया है यहां पे जैसे ही आपको दिखता है कि जो वैल्यू है आरएआई की 60 के ऊपर जा रही है तो 60 के ऊपर जब जाती है तो यहां से आपको एक बाइंग ऑप्शन ही दिखता है तो मार्केट ऊपर जाएगी यहां से जब तक वह ऊपर कहीं जाके एक रेजिस्टेंस ना बना ले आपको डबल टॉप जैसा कुछ ना दिख जाए अई डबल टॉप क्या है यहां पे समझिए प्राइस ऐसे ऊपर गया नीचे आ गया फिर ऊपर गया फिर नीचे आ गया मतलब रेजिस्टेंस बार-बार उसे नीचे धकेल रहा है तो यहां से आपको गिरावट मिल सकती है तो यहां पे कहीं आप इसे सेल कर सकते हैं अगर वो रेजिस्टेंस के बाद नीचे आ रहा है एंड सिमिलरली जब प्राइस आपका 40 के नीचे चला जाता है तो यहां से आप देख सकते हो कि यहां से जो प्राइस है वो नीचे जाएगा वैल्यू 40 के नीचे चली गई आर एसआई की तो प्राइस नीचे जाएगा बट वो ऊपर कब उठेगा नीचे जाएगा मतलब गिर रहा है गिरता जा रहा है जब तक वो नीचे कहीं सपोर्ट बना के वो दोबारा से ऊपर ना आ जाए अब जब आप ऊपर m देखते हैं डबल टॉप जब आप नीचे देखते हैं डबल बॉटम जब डबल बॉटम है तो एक कंफर्मेशन है कि यहां से प्राइस ऊपर जा सकता है तो यहां पे अगर आपको ऊपर जाने की उम्मीद लग रही है आपको हाई जाने की उम्मीद लग रही है तो आप क्या कर सकते हैं आप यहां पे बाय कर सकते हैं सो ये आपका आर एसआई सिंपली कहता है बट सिर्फ आर एसआई को यूज करके ट्रेड करना एक बेवकूफी हो सकती है मैं आपको ये कह रहा हूं कुछ लोग सिर्फ आर एसआई को यूज करते हैं बट सिर्फ आर एसआई को यूज नहीं कर सकते क्यों नहीं कर सकते ... है ये ठीक है यहां से नीचे जाएगा प्राइस और जब आपको दिखे कि प्राइस तो नीचे आ रहा है बट यहां से आर एसआई ऊपर जा रहा है तो प्राइस ऊपर जाएगा तो यह आपका एक बुल है तो जहां पे दोनों का आपको यहां पे गैप कम दिखता है यहां पे गैप ज्यादा ... जोन ही है 60 के ऊपर है 60 के ऊपर इसने फिर से सपोर्ट ले लिया 60 के पास तो अभी सपोर्ट लिया हुआ है अगर इसने सपोर्ट लिया हुआ है तो यहां से अभी ऊपर ही जाने के चांसेस के ज्यादा है क्योंकि ओवरऑल इसने इसे बहुत अच्छे मोमेंटम के साथ ... सकते हो मार्केट जब गिरी स्टार्टिंग में तो काफी अच्छे गैप के साथ नीचे गिरी अब वहां पे मैं अपने लिए बता देता हूं तो वहां पे मैंने एक स्टेडल लगाया था अब स्टेडल लगा के हुआ क्या जब मार्केट बहुत ज्यादा मैंने अब आपको क्या बताया ... वेज मूवमेंट है मार्केट के तो अभी देखिए अभी साइड वेज चल रही है मार्केट तो यहां पे कुछ मजेदार नहीं है जब तक वो नीचे आप देखो सपोर्ट लेके ऊपर ना आए बट यस ओवर बट ओवर जॉन कब होगा डिपेंडिंग आप कितने मिनट का देख रहे हो अब देखो 30 मिनट की हम बात कर रहे हैं आप 5 मिनट 10 मिनट 15 मिनट टाइम जोन बहुत मैटर करता है अब टाइम जोन क्यों क्योंकि आरएस आई हर टाइम जन के लिए है अब यहां पर देखो इसने बहुत अच्छी तरीके से ब्रेक किया और उसके बाद ऊपर ही है यहां से ट्रेंड ... इनफैक्ट इस पॉइंट पे दैट वाज 73 तो अगर यह 80 प्लस चला जाता है तो वहां पे हम यह समझ सकते हैं कि यस नाउ प्राइस नीचे आ सकता है तो यहां पे 73 का एक तरीके से देखिए अब मैं यहां पे क्या बोल रहा हूं आप हमेशा सपोर्ट रेजिस्टेंस को यूज़ किया करो तो यहां पे एक बार वह 75 को टच कर चुका है यहां पे 73 आ चुका है तो 73 अभी इसके लिए एक रेजिस्टेंस है आरएआई के लिए अब वह रेजिस्टेंस है सपोर्ट क्या है उसका आपको सपोर्ट भी निकालना पड़ेगा यहां पे बीच में कहीं यह सपोर्ट ले रहा है तो सपोर्ट की वैल्यू उसकी 50 है 50 के ऊपर अगर सपोर्ट ले रहा होता है कोई भी शेयर तो वो अभी आपको एक बाइंग इंडिकेशन दे रहा है कि मार्केट अभी मंदी के दौर पे नहीं है अभी ऊपर जा सकती है 50 के आसपास अगर सपोर्ट ले रहा है सपोर्ट रेजिस्टेंस सब कंबाइन करके सीखना पड़ेगा हो सकता है ये वीडियो बहुत ज्यादा टेक्निकल हो चुकी हो क्योंकि हमने पहले कभी भी इतनी ज्यादा टेक्निकल एनालिसिस नहीं सिखाई थी और टेक्निकल टर्म्स भी इतने ज्यादा यूज नहीं करे थे तो
+
+===== VIDEO 56 of 109 =====
+video: https://www.youtube.com/watch?v=Wk7e_j0Yv4Q
+title: Waaree Energies Share Crash: ₹3900 करोड़ का प्रोजेक्ट रद्द, Vishakha Renewables के साथ करेगी JV
+channel: Zee Business
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** Video में नियम या टेस्टेबल रिकार्ड नहीं है। यह एक खबर/वादा है।
+## Point-by-point
+- Video में नियम या टेस्टेबल रिकार्ड नहीं है। यह एक खबर/वादा है।
+## Niyam
+
+===== VIDEO 57 of 109 =====
+video: https://www.youtube.com/watch?v=WnjHc0wQhqY
+title: Stocks To Buy Now | How to Invest In Small Cap  Stocks | Stock Market For Beginners
+channel: Neeraj joshi
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The video provides information about small cap stocks and their performance but does not provide specific trading/investing rules.
+## Point-by-point
+- The video focuses on the performance of small cap stocks and does not provide specific trading/investing rules.
+- It mentions the Investing Pro website and its strategies but does not provide actionable rules.
+## Niyam
+
+===== VIDEO 58 of 109 =====
+video: https://www.youtube.com/watch?v=XmmY5Kyncdw
+title: SMC + ICT Trading Concepts MASTERCLASS | ICT Trading Strategy | Trading Course (Day 6/10)
+channel: Neeraj joshi
+type: FILTERED TRANSCRIPT (only lines with methods/numbers kept, "..." = lines removed)
+
+एक समय की बात है दो ट्रेडर्स हुआ करते थे। एक का नाम था नीरज और दूसरे का नाम था शुभम। और एक दिन अचानक से दोनों ने एक ही पेयर में ऑपोजिट साइड ट्रेड कर लिया। शुभम ने किया बाय और नीरज ने सेल। कुछ देर बाद शुभम का स्टॉप लॉस हिट ... यूज़ कर पाएंगे। मतलब देखो मैंने आपको प्राइस एक्शन सिखाया है, कैंडलस्टिक पैटर्न सिखाया है। लेकिन अगर आप सिर्फ उनके बेसिस पे ट्रेड करेंगे तो यहां पर आपके स्टॉप लॉस हिट होने के जो चांसेस होंगे वो बहुत ज्यादा होंगे। लेकिन अगर ... बाद मैं आपको लिक्विडिटी के बारे में सिखाने वाला हूं जो और ज्यादा इंपॉर्टेंट है। फिर मैं आपको एक ट्रेडिंग स्ट्रेटजी बताऊंगा। फिर साइकोलॉजी एंड रिस्क मैनेजमेंट के बारे में बताऊंगा जिसको ज्यादातर लोग इग्नोर कर देते हैं। लेकिन ... कि ब्रेक ऑफ स्ट्रक्चर क्या होता है? चेंज ऑफ़ कैरेक्टर क्या होता है? ऑलदो थोड़ा बहुत मैं यहां पर भी डिस्कस कर दूंगा ताकि जो नए लोग इस लेक्चर को देख रहे हैं उनको भी इसके बारे में जानकारी हो क्योंकि इसको समझे बिना आगे की चीजों ... लेक्चर देखे होंगे या फिर आप बेसिक भी ट्रेडिंग के बारे में जानते हैं तो आपको इतना तो पता ही होगा कि जब भी मार्केट मूव करता है अगर अप ट्रेंड होगा तो वहां पर हमें हायर हाईज़ एंड हायर लोस की फॉर्मेशन देखने को मिलती है कुछ इस तरीके से जो कि हमने चार्ट में मार्क कर रखा है। तो इसको हम क्या कहते हैं? इसको हम कहते हैं अप ट्रेंड। तो ये आपको पता होगा। तो इसी तरीके से जब मार्केट गिरता है तो मार्केट एकदम से नहीं गिरता। यहां पर हमें लोअर लोज़ और लोअर हाईज़ की फ़ॉर्मेशन देखने को मिलती है। देखिए, लोअर लो, लोअर हाई, लोअर लो, लोअर हाई। यानी कुछ इस तरीके से आपको मार्केट गिरता हुआ नज़र आता है। तो, यह बेसिक चीज़ है। आपको पता होगी। नहीं भी पता है, तो आप चार्ट में देखेंगे कि आपको कुछ इस तरीके से ही मार्केट गिरता हुआ नज़र आ रहा होगा। तो, यहां पर आप लोअर लो और लोअर हाईज़ को मार्क कर सकते हैं। अगर आपको बिल्कुल भी बेसिक नहीं पता है, तो देखिए, शुरू से लेक्चर देखेंगे, तो सारी चीजें समझ आपको आने लग जाएंगी। तो, इतना आपको पता होना चाहिए। और पिछले लेक्चर में मैंने आपको एक इंपॉर्टेंट चीज थी। दो इंपॉर्टेंट चीज थी। एक था ब्रेक ऑफ स्ट्रक्चर और दूसरा था चेंज ऑफ कैरेक्टर। इसके बारे में भी बताया था। तो सबसे पहले जो नए लोग हैं उनके लिए थोड़ा सा ये ... बताया है कि जब भी अपटेंड में चार्ट जाता है तो हायर हाईज़ एंड हायर लोस की फॉर्मेशन हमें देखने को मिलती है। कुछ इस तरीके से। तो आपने क्या करना है? जैसे ही मान लो प्राइस यहां पर बढ़ते-बढ़ते थोड़ा सा ऊपर गई तो आपने देखा जैसे ही ... तरीके से अगर कभी प्राइस गिर रही होती है तो वहां पे आपको पता है कि लोअर लोस और लोअर हाईज़ की फॉर्मेशन आपको देखने को मिलती है। कुछ इस तरीके से। तो जब भी आपको दिखाई दे रहा है कि डाउन ट्रेंड चल रहा है तो आपने क्या करना है? ये जो लोअर लोज़ है ना इससे लगते हुए इस तरीके से एक लाइन ड्रॉ कर लेनी है। और जैसे ही प्राइस इस लाइन को ब्रेक करके नीचे आ जाएगी तो यहां पर हमारा ब्रेक ऑफ स्ट्रक्चर हो जाएगा जो कि कुछ इस पॉइंट में होता है। इससे हमें पता चल रहा है कि डाउन ट्रेंड कंटिन्यू हो रहा है। मैं आपको चार्ट में भी दिखा देता हूं। यहां पर मैंने आपको लाइन में दिखाया था। अब यहां पर कैंडलस्टिक चार्ट में देखिए। देखिए ये हमारा बना है हायर हाई। हमने हायर हाई से लगते हुए लाइन ड्रॉ की और उसके बाद देखिए कि ये जो कैंडल है हमारी ग्रीन वाली इस कैंडल में हमारा ब्रेक ऑफ स्ट्रक्चर हो चुका है। फिर हायर हाई से लगते हुए लाइन ड्रॉ की यहां पर इस कैंडल ने इस लाइन के ऊपर क्लोजिंग दे दिया ना तो यहां पर हमारा ब्रेक ऑफ स्ट्रक्चर हो गया। इस कैंडल ने ऊपर क्लोजिंग दे दी। यहां पर हमारा ब्रेक ऑफ स्ट्रक्चर हो गया। तो इससे हमें पता चल रहा है कि ट्रेंड कंटिन्यू हो रहा है। और ऐसे ही अगर डाउन ट्रेंड की बात करें तो यहां पर देखिए हमने लोअर लो से लगते हुए इस तरीके से लाइन ड्रॉ की है। ये जो रेड कैंडल है इसने इसके नीचे क्लोजिंग दे दी। तो यहां पर हमारा बेयरिश ब्रेक ऑफ़ स्ट्रक्चर हो गया। अगेन देखिए यहां पर लोअर लो से रखते हुए हमने लाइन ड्रॉ की है। तो यहां पर हमारा जो है वह ... होगा? यहां पर होगा हमारा हायर हाई। तो हम हायर हाई से लगते हुए कुछ इस तरीके से लाइन ड्रॉ करेंगे। जैसे ही हमने लाइन ड्रॉ की तो जब भी प्राइस ने इसके ऊपर क्लोजिंग दे दी तो इस जगह पर हमारा ब्रेक ऑफ स्ट्रक्चर हो गया है। उसके बाद ... कि लोअर लो से लगते हुए हमने लाइन ड्रॉ किया है। उसके बाद फिर से आपने देखा इस तरीके से हुआ। लेकिन इसके बाद आपको दिखाई देता है कि जो हमारा लोअर हाई था प्राइस उससे ऊपर निकल जाती है। तो हमने क्या किया यहां पर देखिए यहां पे हमारा लोअर लो है। यहां पे लोअर हाई है। यहां पे लोअर लो है। यहां पे लोअर हाई है। यहां पे लोअर लो है। यहां पे लोअर हाई है। तो हमने लोअर हाई से लगते हुए इस तरीके से एक लाइन ड्रॉ कर दी। और हमने देखा कि जो प्राइस है वो ले लोअर हाई के ऊपर जाके क्लोजिंग दे देती है। तो इसका मतलब अभी तक डाउन ट्रेंड कंटिन्यू हो रहा था। अब यहां पर सीएचओ सीएच यानी चेंज ऑफ कररेक्टर हो चुका है। मतलब यहां से प्राइस के बढ़ने के चांसेस होंगे। और वही सेम चीज हमने यहां पर आपको चार्ट में भी दिखा रखी है। देखिए अगर आप देखेंगे तो आपको दिखाई देगा कि यहां पर हमारा डाउन ट्रेंड चल रहा था। तो इस जगह पर हमारा क्या था? यहां पर था हमारा लोअर हाई। तो हमने देखा कि थोड़ी देर में ना प्राइस ऊपर को बढ़ने लगी। तो हमने लोअर हाई से लगते हुए लाइन ड्रॉ कर दी और उसके बाद ये वाली जो कैंडल है इसने हमारे लोअर हाई के ऊपर क्लोजिंग दे दी है। तो यहां से हमें समझ आया कि हमारा जो ट्रेंड है वो अब रिवर्स हो चुका है। पहले प्राइस गिर रही थी। अब यहां से ... कोई इंपल्सिव मूव देखने को मिलता है। इंपल्सिव मूव का मतलब है आपको बड़ी-बड़ी रेड कैंडल देखने को मिलती हैं। तो जब भी दो-तीन आपको बड़ी-बड़ी रेड कैंडल देखने को मिलेंगी ना तो आप क्या कर सकते हैं? जैसे यहां पर आप देख सकते हैं कि ये एक रेड कैंडल है। ये भी एक रेड कैंडल है। यानी दो बड़ी-बड़ी रेड कैंडल्स आपको यहां पे दिखाई दे रही है। तो आप इससे पहली जो अपोजिट कलर की कैंडल होगी यानी यहां पर जो ग्रीन कलर की कैंडल है इस ग्रीन कैंडल के क्लोज से लगते हुए ये जो कैंडल है इस कैंडल के क्लोज से लगते हुए इस तरीके से एक लाइन ड्रॉ कर सकते हैं। तो अब आप कहेंगे कि भाई सबसे बड़ी रेड कैंडल तो मुझे यहां पे दिखाई दे रही है। तो आपने यहां से लगते हुए लाइन क्यों नहीं ड्रॉ की? तो आप यहां से ... रही हैं। यानी जहां पर आपको एंट्री मिल रही है। मैं हर जगह पे आपको मार्क करके दिखाता रहूंगा। तो उसका कोई खास सेंस नहीं बनेगा। तो आपको दिखाई देगा। आप हर जगह पे मार्क करो। कोई प्रॉब्लम नहीं है। आप जब रीसेंट चार्ट पे जा रहे होंगे हो सकता है वहां पर आपको दिखाई दे रहा हो। आप वहां पर भी मार्क करो। लेकिन मुझे आपको समझाना है इसलिए मैंने पर्टिकुलर एग्जांपल यहां पे लिया है। अब देखो मैं आपको ये दो रेड कैंडल दिखा रहा हूं। लेकिन आप कहोगे कि भाई रेड कैंडल तो ... और नीचे चली गई तो फिर आप यहां पर भी मार्क कर सकते हैं। यानी आपको जो भी सीआईएसडी है या जो भी मैं आपको स्मार्ट मनी के कांसेप्ट बताने वाला हूं ना ये आपको चार्ट में बहुत बार देखने को मिलेंगे। लेकिन हर बार आपको इनके बेसिस पे एंट्री ... पर आपको एक इंपल्सिव मूव देखने को मिल रहा है। मतलब एक रेड कैंडल मिली है। दूसरी रेड कैंडल बन रखी है। तो जब भी ऐसा मूव आपको देखने को मिलता है तो आपने इससे पहले जो अपोजिट कलर की कैंडल है यानी यहां पर जो ग्रीन कलर की कैंडल है इसके क्लोज से लगते हुए आपने इस तरीके से एक लाइन ड्रॉ कर लेनी है। तो यहां पर आपने लाइन ड्रॉ कर ली। अभी आपका सीआईएसडी कंफर्म नहीं हुआ है। अब अगर मान लो इसके बाद प्राइस यहां पर यह जो आपने लाइन ड्रॉ की है इसको हम सीआईएसडी लाइन कह सकते हैं। तो अगर आपको दिखाई देता है कि कोई भी कैंडल इसके ऊपर क्लोजिंग दे देती है। यानी ये जो ग्रीन कैंडल है इसने इसके ऊपर क्लोजिंग दे दी है इस वाली कैंडल ने तो यहां पर आपका जो सीआईएसडी है ये कंफर्म हो जाता है। तो [नाक से की जाने वाली आवाज़] इस तरीके से आपको यहीं पर समझ आ गया कि शायद यहां से ट्रेंड रिवर्स कर सकता है। अब जरूरी नहीं है कि इसके बाद आपको इसके बेसिस पे एंट्री मिलती लेकिन हम यहां से एक अर्ली वार्निंग साइन की तरह इसको यूज़ कर रहे ... मैं आपको एक बयरिश सीआईएसडी का एग्जांपल भी दिखा देता हूं। तो बयरिश सीआईएसडी के लिए जो हमारी सबसे पहली कंडीशन है वो ये है कि चार्ट अप ट्रेंड में होना चाहिए। तो आपको दिखाई दे रहा है कि यहां पर जो चार्ट चल रहा है वो हमारा अप ट्रेंड में चल रहा है। अब अप ट्रेंड में जब आपको एक इंपल्सिव मूव देखने को मिलता है। अप ट्रेंड में इंपल्सिव मूव हमें कहां देखने को मिलेगा? जब हरी कैंडल्स बन रही हैं और वो भी काफी सारी एक साथ कैंडल्स बन रही हैं। तो ये वाला एग्जांपल मैं लेके चल रहा हूं। तो यहां पर देखो यहां पर आपको एक कैंडल दिखाई दी। दूसरी कैंडल दिखाई दी। तीसरी कैंडल दिखाई दी। यानी यहां पर एक इंपल्सिव अपसाइड का मूव आया है। तो हम क्या करेंगे? हम इससे पहले जो अपोजिट कैंडल होगी यानी जो रेड कैंडल है उस रेड कैंडल के क्लोज से लगते हुए इस तरीके से लाइन ड्रॉ कर सकते हैं। तो यहां पर हमने सीआईएसडी लाइन ड्रॉ की है। इसके बाद मान लो जैसे जब ये आपको दिखाई दिया होगा कि इंपल्सिव मूव आया तो आपने पहले ही लाइन मार्क कर दी होगी। उसके बाद आपको दिखाई देता है कि कोई भी कैंडल इस लाइन के नीचे क्लोजिंग दे देती है। जैसे ये जो हमारी रेड कैंडल है इसने इस लाइन के नीचे क्लोजिंग दे दिया है। तो यहां पर हमारा क्या हुआ? यहां पर हमारा सीआईएसडी कंफर्म हो ... सीखने हैं तो उन कांसेप्ट को भी समझो। तो उनको साथ में मिला दोगे कि तो आपकी जो स्ट्रेटजी होंगी वो बेटर काम करेंगी। लेकिन अगर आप इसके बेसिस पे भी सिर्फ ट्रेड लेना चाहते हो तो यहां पर आप क्या कर सकते हो? यहां पर हमें शॉर्ट पोजीशन देखने का एक एग्जांपल मिलता है। तो हमने यहां पे शॉर्ट पोजीशन सेलेक्ट कर ली। तो आप क्या कर सकते हो? अगर मान लो यहां पर आपका सीआईएसडी कंफर्म हो गया होता तो अगर दोबारा से ये जो सीआईएसडी लाइन है प्राइस इसको रीिटेस्ट करती है तो यहां पर आप अपनी शॉर्ट करने की पोजीशन ले सकते हो। यानी इस केस में आप यहां पर अपनी शॉर्ट करने की पोजीशन लेते। आपका जो स्टॉप लॉस होता वो ये जो स्विंग हाईएस्ट से थोड़ा सा ऊपर आपने अपना स्टॉप लॉस रखा होता और टारगेट के लिए आप 1:2 का टारगेट लेकर चल सकते थे। या फिर आपको कोई स्विंग लो दिखाई देता है आप वहां तक का टारगेट लेकर चल सकते थे। तो 1:2 का जो टारगेट है वो यहीं पर आपका अचीव हो जाता है। इवन इसके बाद अगर आप ध्यान से देखेंगे तो प्राइस यहां पर इतना नीचे तक आ गई थी। यानी अगर आप चाहते तो आप 1:4 का टारगेट भी अचीव कर सकते थे। और ये 1:2 1:3 1:4 क्या है? ये आपको लग रहा होगा कि ये चीज क्या होती है? अगर आपने पहले नहीं सुना है। तो मैं आपको बता दूं यहां पर मैं बात कर रहा हूं ... मान लो अगर आपका एक बार स्टॉप लॉस हिट होता है तो आपने ₹1 गवाए। लेकिन अगर आपका एक बार टारगेट हिट होता है तो आपने ₹4 कमाए। तो इसके बाद अगर मान लो दो बार और आपका स्टॉप लॉस हिट हो जाएगा तो टोटल तीन स्टॉप लॉस हिट हुए तो आपने ₹3 ही गवाए हैं। लेकिन एक ही टारगेट पे आपने ₹4 कमा लिए हैं। तो ओवरऑल इसके बाद भी आपके पास ₹1 का प्रॉफिट बचेगा। तो ये जो रिस्क टू रिवॉर्ड रेशियो है ना ये ट्रेडिंग में सबसे ज्यादा इंपॉर्टेंट चीज है जिसको लोग इग्नोर करते हैं। अगर ... ओपन कर सकते हैं। मैं भी डेल्टा एक्सचेंज में ही ट्रेड करता हूं क्योंकि यहां पर 200 टाइम्स तक का लवरेज मिल जाता है। दूसरा यह इंडिया में एफआईय
+
+===== VIDEO 59 of 109 =====
+video: https://www.youtube.com/watch?v=Xoga1rbZio4
+title: Crazy Silver Price Warning! Most People Have No Idea What's Coming for Silver, MASSIVE Move Ahead!!
+channel: Hot Commodities
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+## Niyam
+
+===== VIDEO 60 of 109 =====
+video: https://www.youtube.com/watch?v=Y63isd6ObJw
+title: Crazy Silver Price Warning! Most People Have No Idea What's Coming for Silver, MASSIVE Move Ahead!!
+channel: Hot Commodities
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The content is primarily a warning and opinion piece about the silver market, not specific trading/investing rules.
+## Point-by-point
+- The transcript discusses market sentiment, central bank buying, and broader economic factors but does not provide specific trading rules.
+- The speaker's opinions and predictions are based on broader market trends and economic factors rather than specific trading strategies.
+## Niyam
+
+===== VIDEO 61 of 109 =====
+video: https://www.youtube.com/watch?v=YkaUne0EZI4
+title: One Up On Wall Street Summary: Use What You Already See
+channel: Creativeland
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The summary focuses on general investment advice rather than specific trading rules.
+## Point-by-point
+- The transcript does not contain any specific trading rules or setups.
+- It emphasizes common sense and local knowledge over technical analysis.
+## Niyam
+- [known/no] Pass a simple test: get a home in place first, have money you will not need for years, and can sit through a decline without panicking. | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+
+===== VIDEO 62 of 109 =====
+video: https://www.youtube.com/watch?v=_sql4lc3GT8
+title: Best Dividend Stocks to Buy for 2023: Bank of America Stock ( BAC Stock ) I Dividend Stock Analysis
+channel: Darth Dividend
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The video is more of a general analysis and does not provide specific trading/investing rules.
+## Point-by-point
+- The video does not provide specific trading rules, only general analysis and information about Bank of America stock.
+## Niyam
+
+===== VIDEO 63 of 109 =====
+video: https://economictimes.indiatimes.com/opinion/et-commentary/india-must-shift-gears-as-a-stronger-china-and-an-uncertain-us-reshape-the-world/articleshow/137118078.cms
+title: India must shift gears as a stronger China and an uncertain US reshape the world
+channel: ET Opinion (columns) (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The article is a commentary on geopolitical and economic trends, not trading/investing rules.
+## Point-by-point
+- The article discusses India's trade agreements and relations with other countries, but does not provide any specific trading/investing rules.
+## Niyam
+
+===== VIDEO 64 of 109 =====
+video: https://www.thehindubusinessline.com/opinion/tax-proposals-to-spur-jobs-research-investment/article71869656.ece
+title: Tax proposals to spur jobs, research, investment
+channel: BusinessLine Opinion (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The transcript is about tax proposals and does not contain any trading/investing rules.
+## Point-by-point
+- The transcript discusses tax proposals for job creation, research, and investment but does not contain any trading/investing rules.
+## Niyam
+
+===== VIDEO 65 of 109 =====
+video: https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-biggest-annual-drop-since-2013-on-hawkish-fed-outlook/articleshow/137185837.cms
+title: Gold heads for biggest annual drop since 2013 on hawkish Fed outlook
+channel: ET Markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- LEKHAK ASAL ME KYA KEH RAHA: US Federal Reserve ke hawkish minutes aur 2027 mein mazeed rate hikes ki aashanka (January hike ki 85% probability) ke beech US Dollar 22-mahine ke high par pahunch gaya hai, jisse non-yielding bullion (Gold) 2013 ke baad sabse badi annual giravat (>18%) aur consecutive 4th monthly/weekly decline darj kar raha hai.
+- PAISA KAISE: Gold, Silver aur Platinum jaise precious metals mein aggressive long positions tab tak avoid karein ya hedge/short karein jab tak Fed policy rate (current 4.00%-4.25%) ka tightening cycle ruk na jaye aur US Dollar Index mein reversal na dikhe; Spot Gold ke $3,518 ke neeche sustain hone par intermediate downtrend jari rahega.
+- Spot Gold 2026 mein apne January ke sarvkalik uchchtam sthar $5,594.82 se 37% se zyada phisal chuka hai aur $3,518.75 par trade kar raha hai.
+- CME FedWatch Tool ke mutabiq traders January 2027 policy meeting mein 25 bps US rate hike ki 85% sambhavna dekh rahe hain.
+- US Federal Reserve ne policy rate ko badhakar 4.00%-4.25% range mein kar diya hai aur minutes ke anusaar lagbhag sabhi officials ne persistent inflation aur resilient demand ke chalte 2027 mein aur hikes ki zaroorat batayi hai.
+- US Dollar 22-month high par bana hua hai, jo foreign currency buyers ke liye gold aur industrial precious metals (Silver $40.38, Platinum $1,372.50, Palladium $897.50) ko mehnga banakar demand dabata hai.
+## Niyam
+- [twist/no] LEKHAK ASAL ME KYA KEH RAHA: Hawkish US Fed policy meeting minutes aur 2027 rate hike projections (85% Jan hike chance) ke chalte US Dollar 22-month high par hai, jisse Gold 2013 ke baad apni sabse badi annual giravat (>18%) dekh raha hai. | entry: Gold aur precious metals mein long positions avoid karein ya underweight rahein | exit: Jab Fed interest rate pause/pivot ka clear signal de aur Dollar Index 22-month high se breakdown kare | stop: Spot Gold ka 4th monthly decline streak todkar monthly pivot ke upar breakout dena
+- [twist/yes] PAISA KAISE: Precious metals (Gold, Silver, Platinum) me tab tak fresh long accumulation avoid karein ya tactical short/hedge banayein jab tak CME FedWatch rate hike probability >80% bani rahe aur US Dollar 22-month high range me sustain kare. | entry: Short/underweight precious metals on pullbacks near resistance levels (e.g., US Feb Gold futures near $3,530) | exit: Cover shorts near support or when rate hike odds drop below 50% | stop: Spot Gold closing above previous month's high
+- [new/yes] Agar Spot Gold consecutive 4 months aur 4 weeks decline streak darj kare aur $3,518 ke critical support level ko decisively breakdown kare, toh aggressive buying se bachein aur downtrend continuation ke liye trade karein. | entry: Sell / Short on weekly close below $3,518 support level | exit: Trailing weekly EMA ya weekly pivot reversal par | stop: Last swing weekly high above $3,530
+
+===== VIDEO 66 of 109 =====
+video: https://www.livemint.com/market/stock-market-news/indian-stock-market-ends-decade-long-winning-streak-in-2026-why-nifty-50-sensex-failed-to-extend-rally-into-11th-year-11798715731591.html
+title: Indian stock market ends decade-long winning streak in 2026: Why Nifty 50, Sensex failed to extend rally into 11th year
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- LEKHAK ASAL ME KYA KEH RAHA: Geopolitical tensions (US-Iran war, energy shock), central bank tightening, high FII outflows, India ke global AI trade exposure ki kami, aur late-year banking cybersecurity incidents ke chalte 2026 me Nifty 50 (-3.14%) aur Sensex (-3.49%) ne 10-saal ki continuous annual winning streak tod di.
+- PAISA KAISE: Q3 FY27 earnings visibility, Union Budget expectations, aur DII support ke adhaar par high relative strength aur reasonable valuation wale Nifty 50 leaders (jaise BSE, Apollo Hospitals, Adani Ports, ICICI Bank, SBI, Trent, Titan) me long-term accumulation karein, par crude oil shock aur FII selling ke dauran aggressive index buying se bachein.
+- November 2026 me record ₹1.5 lakh crore ki FII kharidari se Nifty me 13.4% ki rally aayi thi, par December me banking sector ke cybersecurity events aur fresh sell-off ne saare annual gains mita diye.
+- Asian peer markets ke mukable India me direct global AI exposure kam hone ke karan overseas investors ne AI-heavy Asian markets ko prefer kiya, jisse INR record low par phisal gaya aur FII outflows hue.
+- Nifty 50 ke 18 constituents ne negative market ke bawajood 2026 me 12% se 43% tak ke positive returns diye, jisme BSE (+43.42%) top gainer raha, uske baad Eternal, Apollo Hospitals, aur Adani Ports (+31% se +34%) rahe.
+## Niyam
+- [new/no] LEKHAK ASAL ME KYA KEH RAHA: Global geopolitical tensions, crude oil shock, FII basket selling, aur banking sector cybersecurity incidents ke chalte benchmark indices (Nifty/Sensex) annual negative returns deliver kar sakte hain, isliye broad market buying ke bajaye high relative strength leaders aur domestic demand themes par focus karna chahiye. | entry: Q3 earnings visibility, Union Budget triggers, aur DII support wale valuation-backed leaders me market dips par entry lein | exit: Jab macro headwinds (crude oil shock, global rate hikes, continuous FII selling) exacerbate hon ya earnings growth miss ho | stop: number nahi diya
+- [new/partly] Negative ya volatile annual market environment me broad index buying ke bajaye unhi Nifty 50 constituents me position banayein jo relative strength dikha kar 12% se 43% ki annual growth deliver kar rahe hon (jaise BSE, Apollo Hospitals, Adani Ports, ICICI Bank, SBI, Trent, Titan). | entry: Market consolidation/correction ke dauran top relative performance aur strong earnings growth (reasonable P/E valuation) wale stocks me accumulate karein | exit: Earnings deceleration ya individual trend breakdown par | stop: number nahi diya
+
+===== VIDEO 67 of 109 =====
+video: https://www.cnbctv18.com/market/markets-in-2026-nifty-breaks-10-year-winning-streak-bse-pharma-shine-while-it-drags-20063559.htm
+title: Markets In 2026: Nifty breaks 10-year winning streak; BSE, Pharma shine while IT drags
+channel: CNBC-TV18 market (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- LEKHAK ASAL ME KYA KEH RAHA: 2026 mein 10 saal ki lagatar tezi tootne aur Nifty/Sensex ke 3% girne ke bawajood market broad-based bear market nahi tha, balki extreme divergence tha jisme Pharma (+35%) aur Capital Market (+30%) sectors ne zabardast outperformance dikhaya jabki IT (-16%) aur FMCG/Oil & Gas (-10%) ne drag kiya.
+- PAISA KAISE: Benchmark consolidation ya flat years mein index buying chhodkar sectoral divergence par dhyan dein—Pharma aur Capital Market/Exchange proxies (BSE, MCX, Motilal Oswal) mein long positions banayein, aur lagatar 2 saal se gir rahe IT index (-26% over 2 years) tatha margin pressures wale FMCG/Oil & Gas se bachein jab tak reversal confirmation na mile.
+- Benchmark Indices Performance: Nifty aur Sensex 2026 mein 3% se zyada gire, jo 2015 ke baad unka pehla negative saal tha. Iske viprit, Small-cap index 8% se zyada badha aur Nifty Bank ne 5% se zyada gains diye.
+- Sectoral Outperformers: Pharma sector 2026 mein 35% se zyada chadha (pichle 4 saalon mein teesri baar aisi tezi). Capital market index ne lagbhag 30% ki badhotri darj ki.
+- Sectoral Laggards: Nifty IT index 2026 mein 16% gira aur 2 saal mein kul 26% gir chuka hai. FMCG aur Oil & Gas index 10% se zyada gire, aur PSU index 5% slip hua.
+- Nifty Individual Gainers: BSE (+57%), Eternal (+49%), Apollo Hospitals (+36%), Adani Ports (+26%), Sun Pharma (+24%), ICICI Bank (+21%), Kotak Bank (+18%), Trent/Titan/Eicher Motors (+16-17%).
+- Nifty Individual Losers: TMPV (-33%), Infosys (-33%), Jio Financial Services (-33%), ITC (-27%), HDFC Life (-23%), Maruti Suzuki (-22%), Reliance Industries (-22%), TCS (-22%), Shriram Finance (-16%), SBI Life (-16%), HDFC Bank (-15%).
+- Midcap Extremes: Top gainers mein Laurus Labs (+140%), MCX (+75%), Apar Industries (+72%), Glenmark Pharma (+64%), Aurobindo Pharma (+63%), Lenskart (+60%), Groww (+58%), Motilal Oswal (+58%), BHEL (+53%), Meesho (+53%). Top losers mein PI Industries (-62%), Patanjali Foods (-55%), RVNL (-52%), Swiggy (-48%), Godfrey Phillips (-43%), Suzlon (-41%), UPL (-41%), SBI Cards (-40%), Waaree Energies (-38%), Vishal Mega Mart (-38%).
+- Market Breadth: Nifty ke 50 mein se 25 stocks negative band hue (16 stocks 10% ya zyada gire), jabki 17 stocks ne 10% se zyada gain kiya.
+- Other Market Triggers: Transrail Lighting ko ₹674 crore ke naye orders mile (yearly order intake ₹4,030 crore paar). 360 ONE ke anusaar copper prices 2027 mein US tariffs ke chalte $12,000 per tonne ke upar sustain kar sakti hain.
+## Niyam
+- [new/yes] Pharma aur Capital Market / Exchange infrastructure sectors mein outperformance aur defensive strength dekhkar overweight allocation rakhein jab benchmark large-caps consolidate ya negative return de rahe hon. | entry: Jab benchmark index flat ya negative ho par Pharma index ya Capital Market index 30%+ annual relative strength dikhayein | exit: Jab sectoral earnings momentum slow ho ya consecutive quarterly underperformance shuru ho | stop: Sectoral index apne 50-week EMA ke neeche sustained weekly close de de
+- [new/yes] IT sector mein consecutive 2 saal ki underperformance aur 25%+ sectoral drawdown chalne ke dauran fresh positional long buying avoid karein jab tak trend reversal confirmation na mile. | entry: Avoid long buying / stay underweight in Nifty IT | exit: IT Index 200 DMA aur 50-week EMA ke upar decisive close de | stop: number nahi diya
+- [new/yes] Copper prices ke US tariffs aur supply chain realignments ke chalte 2027 mein $12,000/tonne ke upar bane rehne ki condition par copper exploration/smelting aur commodity plays par long bias rakhein. | entry: LME/Spot Copper price $12,000 per tonne ke upar sustain hone par | exit: Target achieving or breaking below support | stop: Copper price closing below $11,500/tonne
+
+===== VIDEO 68 of 109 =====
+video: https://www.thehindubusinessline.com/markets/forex/rbi-allows-state-run-oil-refiners-to-source-most-dollars-from-open-market/article71871201.ece
+title: RBI allows state-run oil refiners to source most dollars from open market
+channel: BusinessLine markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The article discusses regulatory changes and market conditions, not trading/investing rules.
+## Point-by-point
+- The article discusses regulatory changes and market conditions, not trading/investing rules.
+- It mentions the RBI allowing state-run oil refiners to source most of their dollar needs from the open market, but does not provide any trading/investing rules.
+## Niyam
+
+===== VIDEO 69 of 109 =====
+video: https://economictimes.indiatimes.com/markets/stocks/news/from-liquidity-to-leverage-how-2026-changed-the-risk-return-equation-for-indian-bonds/articleshow/137188740.cms
+title: From Liquidity to Leverage: How 2026 changed the risk-return equation for Indian bonds
+channel: ET Markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- LEKHAK ASAL ME KYA KEH RAHA: 2026 me rising inflation, volatile crude aur US yields ke chalte Indian bond yields me tezi aayi aur AA se A-rated corporate bonds ka credit spread 93 bps se badhkar 132 bps ho gaya, jisse 2027 me investors ko credit quality, company ke debt refinancing schedule aur inverted yield curve (duration strategy) par focus karke fixed-income me better returns lock karne chahiye.
+- PAISA KAISE: Indian Corporate Bonds (AAA aur A-rated bonds) aur bond laddering strategy me invest karein. Inverted yield curve me 1-year AAA (8.30%) ke muqable 5-year AAA (8.05%) lock karein agar inflation cooling se yield girne ka fayda lena ho, ya 132 bps ke wide spread par selective A-rated bonds (10.21% yield) chunein jinka debt repayment schedule safe ho. Agar headline inflation persistent 6.17% se upar rahe ya crude supply shock se RBI rate cut na kare, toh floating debt aur refinancing risk wale issuers par dabav badhega.
+- Surplus liquidity yields ko hold nahi kar sakti: RBI dwara April-Sept ke dauran daily average ₹3.21 lakh crore surplus liquidity absorb karne ke bawajood 3-year AAA corporate bond yields 7.36% (March) se badhkar 7.85% (Sept) aur October end tak 8.13% ho gayi.
+- Credit rating spread dispersion: 3-year corporate bond yields me AAA (8.13%), AA (8.89%), aur A (10.21%) ke beech spread movement alag raha. AAA aur AA ka spread 83 bps se narrow hokar 76 bps reh gaya, jabki AA aur A bonds ka credit spread 93 bps se widen hokar 132 bps ho gaya (A-rated bonds credit risk ke badle significant premium de rahe hain).
+- BBB-minus bonds spread dynamics: 3-year BBB-minus bonds ki yield March ke 11.92% se badhkar October me 12.57% hui, par inka premium AAA ke mukable 456 bps se ghatkar 431 bps reh gaya.
+- Debt-to-equity ratio vs Repayment schedule: Investor ko kewal overall debt nahi, balki repayment maturity profile dekhni chahiye; jaise 8% ka debt agle saal 10% par refinance hone se har ₹400 crore par ₹8 crore ka annual interest burden badh jata hai bina borrowing badhaye.
+- Duration aur yield curve inversion strategy: November me 1-year AAA yield 8.30% thi jabki 5-year AAA yield 8.05% thi (inverted curve). 5-year fixed income seekers ke liye yields lock karna behtar hai kyunki inflation ghatne par long-term yields RBI rate cut se pehle hi gir sakti hain, ya fir maturity laddering karke reinvestment option khula rakha ja sakta hai.
+## Niyam
+- [new/no] LEKHAK ASAL ME KYA KEH RAHA: 2026 me bond yields badhne aur credit spreads widen hone ke baad 2027 me fixed income investors ko credit quality, company ke repayment schedule aur duration laddering par focus karna chahiye. | entry: Bonds jinki yield attractiveness aur credit risk reward behtar ho (jaise AA-A spread 132 bps widen hone par selective A-rated debt ya inverted curve me 5-year AAA debt) | exit: Yield curve normalise hone par capital gains book karein ya maturity tak hold karein | stop: Company ki refinancing ability weak hone ya credit downgrade hone par exit
+- [new/yes] PAISA KAISE: Inverted yield curve me 1-year AAA (8.30%) ke muqable 5-year AAA bonds (8.05%) lock karein ya maturity laddering karein taaki inflation ease hone par yield decline se capital gains milein aur reinvestment risk manage ho sake. | entry: Jab 1-year AAA bond yield (8.30%) 5-year AAA yield (8.05%) se zyada ho (yield inversion) | exit: Inflation fall hone aur yield decline hone ke baad intermediate exit ya maturity par redemption | stop: number nahi diya
+- [new/partly] AA aur A rated corporate bond spread ke 132 basis points tak widen hone par A-rated bonds me tabhi entry lein jab company ki debt refinancing agle 1-2 saal me due na ho aur capex cash flows se aligned ho. | entry: Indicative yield 10.21% par A-rated bonds accumulate karein jab credit spread AA ke muqable >=130 bps ho | exit: Spread narrow hokar historical mean (<95 bps) par aane par ya maturity par | stop: Credit rating downgrade below investment grade (BBB se neeche)
+- [new/no] A-rated ya BBB-rated corporate bonds evaluate karte samay company ke total debt-to-equity ratio ke sath-sath upcoming 12-month debt repayment schedule check karein; aggressive refinancing pipeline wali companies ko avoid karein. | entry: Debt schedule verification: New asset/factory se cash generation debt maturity se pehle shuru honi chahiye | exit: Agar refinancing par interest rate spread 200 bps se zyada expand ho | stop: Default risk ya cash flow mismatch hone par
+
+===== VIDEO 70 of 109 =====
+video: https://economictimes.indiatimes.com/markets/bonds/india-bonds-buckle-on-last-day-of-worst-year-in-four/articleshow/137189462.cms
+title: India bonds buckle on last day of worst year in four
+channel: ET Markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- LEKHAK ASAL ME KYA KEH RAHA: Hawkish US Fed minutes, elevated crude oil ($87/bbl), aur 6% se upar CPI inflation ke chalte Indian government bond yields 2026 ke ant me 7.2964% tak badh gaye hain, jo 2022 ke baad ka sabse kharab saal raha.
+- PAISA KAISE: Fixed income / debt market me short-duration bonds par focus karein ya AAA-rated 10-year corporate bonds (jaise NTPC Green Energy ₹30 billion issuance in Jan 2027) me elevated yields (>7.25%) ka fayda uthane ke liye long-term yield lock-in karein jab RBI 2027 me 25-50 bps rate hike kare.
+- US Federal Reserve dwara January 2027 me 25 bps rate hike ki 80% se zyada probability aur 2027 me 60 bps tightening expectation ke chalte US 10-year Treasury yield 5.0764% tak badh gaya.
+- India ka benchmark 6.94% 2036 bond yield 7.2964% par pahuncha, jo 2026 me total 70 basis points badha; jabki 3-se-5-saal duration bond yields 85 basis points badhe.
+- State Governments Q4 FY27 (Jan-March) me ₹5.5 trillion ki gross market borrowing karenge aur Treasury Bills ke zariye ₹4.2 trillion raise honge, jisse system liquidity aur yields affect hongi.
+- NTPC Green Energy January 2027 me ₹30 billion (₹3,000 crore) ka 10-year AAA-rated corporate bond sale plan kar rahi hai jise long-only investors ke commitments mile hain.
+## Niyam
+- [new/no] CPI inflation continuous 2 mahine tak RBI ke 6% upper limit ke bahar rehne, Brent crude $87/bbl ke upar rehne, aur US 10-year Treasury yield 5% ke upar rehne par Indian debt market me rate hike expectations (25-50 bps in 2027) ke chalte duration risk kam karne ke liye short-to-medium duration bonds me shifted rahein. | entry: US 10-Yr yield >5%, Crude >$87/bbl, CPI Inflation >6% | exit: RBI rate cut cycle start hone ya CPI <4% aane par | stop: number nahi diya
+- [new/yes] High benchmark yield environment (benchmark 10-year bond yield >7.25%) me AAA-rated corporate debt issuances (jaise NTPC Green Energy 10-year ₹30 billion bond in Jan 2027) me primary/secondary market me long-term fixed yield lock-in ke liye buy position banayein. | entry: 10-year benchmark yield >7.25% ke paas aur Crisil/India Ratings AAA rating par issue open hone par | exit: Maturity par ya yield compression/rate cuts ke baad capital gain par exit | stop: number nahi diya
+
+===== VIDEO 71 of 109 =====
+video: https://economictimes.indiatimes.com/opinion/et-commentary/japan-going-down-rabbit-holes-a-trip-through-tokyo-disneyland/articleshow/136882544.cms
+title: Japan & Going Down Rabbit Holes: A trip through Tokyo Disneyland
+channel: ET Opinion (columns) (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The article is a commentary on the history and cultural significance of Tokyo Disneyland, with no trading/investing rules or numerical data.
+## Point-by-point
+- The article discusses the history and layout of Tokyo Disneyland, focusing on its unique features and the cultural context of theme parks in Japan.
+- It does not provide any trading/investing rules or numerical data relevant to the market.
+## Niyam
+
+===== VIDEO 72 of 109 =====
+video: https://www.thehindubusinessline.com/markets/commodities/trump-imposes-15-tariff-on-refined-copper-imports-from-january-2027/article71875215.ece
+title: Trump imposes 15% tariff on refined copper imports from January 2027
+channel: BusinessLine markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- LEKHAK ASAL ME KYA KEH RAHA: US President Donald Trump ne January 1, 2027 se refined copper imports par 15% tariff lagane ki proclamation par sign kiya hai, jo 2028 me badhkar 30% ho jayegi.
+- PAISA KAISE: Refined copper imports par tariffs lagne se global supply chains aur domestic copper pricing par asar padega; iske chalte domestic copper producers aur mining companies ko long-term me import protection ka fayda mil sakta hai, jabki importing/consumer industries par cost pressure aa sakta hai.
+- US President Donald Trump signed a proclamation imposing a 15% tariff on refined copper imports starting January 1, 2027, which will increase to 30% starting January 1, 2028.
+- The policy follows a national security probe into copper imports launched in February 2025, reflecting broader use of trade measures by Washington.
+- India's inflation rose to 6.17% in November, staying above the RBI's comfort zone, impacting macroeconomic sentiment.
+## Niyam
+- [new/no] LEKHAK ASAL ME KYA KEH RAHA: US President Donald Trump ne January 1, 2027 se refined copper imports par 15% import duty (jo 2028 me 30% hogi) lagane ki proclamation jari ki hai. | entry: N/A | exit: N/A | stop: N/A
+- [new/yes] PAISA KAISE: Refined copper par 15% se 30% tak ke US tariffs lagne ke chalte domestic copper producers aur metal mining stocks me long-term positional accumulation karein, jabki copper-consuming downstream sectors me margin pressure par dhyan dein. | entry: Accumulate domestic copper producers and mining stocks on policy announcements and trade protection measures | exit: Exit or reduce exposure when import duties are revised or global demand for copper contracts significantly | stop: Maintain strict stop-loss based on company-specific support levels or break of 200 DMA
+
+===== VIDEO 73 of 109 =====
+video: https://economictimes.indiatimes.com/markets/bonds/indian-bonds-suffer-worst-year-since-2022-on-oil-shock-rate-hikes/articleshow/137201377.cms
+title: Indian bonds suffer worst year since 2022 on oil shock, rate hikes
+channel: ET Markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- LEKHAK ASAL ME KYA KEH RAHA: Indian government bonds ne 2026 me pichle 4 saal ka sabse kharab pradarshan kiya hai, jiska mukhya karan badhte crude oil prices, US Treasury yields me tezi, aur RBI dwara inflation ko rokne ke liye ki gayi aggressive rate hikes (75 bps) hain.
+- PAISA KAISE: High-quality bonds me direct ya tax-efficient hybrid funds ke zariye dheere-dheere exposure badhayein jab 10-year bond yield 7.00% se 7.50% ke range me trade kare aur 2027 me terminal repo rate 6.25% par pahunch kar stabilize ho.
+- Indian 10-year government bond yield me 2026 me 71 basis points ki badhotri hui aur 5-year bond yield me 89 bps ka uchhal aaya, jisse fixed income market me duration risk aur rate tightening ka prabhav saaf dikha.
+- Brent crude prices me 2026 ke dauran 47% ki tezi aakar ~$90 per barrel tak pahunchne se India ka import bill badha, rupee par dabav aaya, aur RBI ko q4 me rate hikes karne pade.
+- RBI ne banking system ki surplus liquidity ko khatam karne ke liye q3 me bonds ki bikri ki, jisse December 30 tak liquidity deficit ~2.6 trillion rupees ($27.81 billion) yaani deposits ke 1% ke kareeb pahunch gaya.
+- Overnight index swap (OIS) rates me 2022 ke baad sabse badi annual jump aayi, jisme 6-mahine se 1-year tenors liquidity tightening aur rate hikes se sabse zyada prabhavit hue.
+## Niyam
+- [new/no] LEKHAK ASAL ME KYA KEH RAHA: 2026 me badhte crude oil prices, US yields, aur domestic inflation ke chalte Indian bonds me 4 saal ki sabse badi giravat aayi, jisme RBI ne 75 bps rate hikes kiye. | entry: Gradual increase in exposure to high-quality bonds directly or via tax-efficient hybrid funds | exit: Hold for accrual income and capital appreciation as rate hiking cycle ends | stop: Number not given
+- [new/partly] PAISA KAISE: 10-year Indian government bonds ya high-quality corporate bonds me accrual-based strategy aur long-end par tactical positions lein jab yields 7.00% - 7.50% range me hon. | entry: Invest in high quality bonds or tax-efficient hybrid funds when 10-year yield is between 7.00% and 7.50% | exit:  | stop: Number not given
+
+===== VIDEO 74 of 109 =====
+video: https://www.cnbctv18.com/market/top-defence-picks-ahead-of-budget-2027-pl-capital-favours-bharat-electronics-solar-industries-alpha-article-20062562.htm
+title: Top defence picks ahead of Budget 2027: PL Capital favours Bharat Electronics, Solar Industries
+channel: CNBC-TV18 market (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The article is focused on market updates and company news rather than trading/investing rules.
+## Point-by-point
+- The article discusses market updates and company news, not trading/investing rules.
+- It mentions PL Capital's picks but does not provide any specific trading/investing rules.
+## Niyam
+
+===== VIDEO 75 of 109 =====
+video: https://www.livemint.com/opinion/online-views/rahul-jacob-a-new-years-wish-list-for-india-dont-let-it-fizzle-out-like-other-resolutions-11798552717203.html
+title: Rahul Jacob: A New Year's wish-list for India—don't let it fizzle out like other resolutions
+channel: Mint Opinion (columns) (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The content is a commentary on economic policy and does not contain any trading/investing rules.
+## Point-by-point
+- The article discusses economic policy and does not provide any specific trading/investing rules or numbers.
+## Niyam
+
+===== VIDEO 76 of 109 =====
+video: https://www.livemint.com/opinion/online-views/cloud-concentration-systemic-risk-india-digital-economy-11798436048332.html
+title: India needs to price the risk of cloud outages
+channel: Mint Opinion (columns) (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The article discusses the risks of cloud outages and their impact on businesses and users, but does not provide any trading/investing rules.
+## Point-by-point
+- The article discusses the risks of cloud outages and their impact on businesses and users, but does not provide any trading/investing rules.
+- It highlights the importance of pricing the risk of cloud outages but does not offer any specific trading strategies or rules.
+## Niyam
+
+===== VIDEO 77 of 109 =====
+video: https://www.cnbctv18.com/market/explained-why-hindustan-copper-shares-are-up-11-on-thursday-20063265.htm
+title: Explained - Why Hindustan Copper shares are up 11% on Thursday
+channel: CNBC-TV18 market (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- LEKHAK ASAL ME KYA KEH RAHA: US tariffs ke chalte global LME copper prices me 16% ki tezi se India ki akeli listed pure-play copper miner Hindustan Copper ke shares me 11% ka surge dekha gaya.
+- PAISA KAISE: Hindustan Copper me long-term ya positional position banayein jab global LME copper prices badhein aur company 5-6 saal me ₹2,000 crore capex dwara mine capacity ko 4 MT se 12 MT tak badha rahi ho.
+- Hindustan Copper India ki akeli listed pure copper play hai, jiske paas desh ke lagbhag 45% copper ore reserves hain.
+- US dwara refined copper imports par phased tariffs lagane se LME copper prices me 16% tak ka sharp spike aaya.
+- Jo companies imported concentrate ke bajaye khud ki domestic ore mining karti hain (jaise Hindustan Copper), unhe global benchmark price hike ka seedha fayda selling prices aur EBITDA margins (~55%) me milta hai.
+- Hindustan Copper ka long-term plan mine capacity ko 4 MT se badhakar 12 MT karne ka hai jiske liye ₹2,000 crore ka capex tayaar kiya gaya hai.
+## Niyam
+- [new/partly] Domestic copper mining companies (jaise Hindustan Copper) me tab long-term ya positional accumulation karein jab global LME copper prices me tezi aaye aur company imported concentrate ki jagah khud ke domestic ore reserves (45% market share) par depend karti ho, jisse top-line growth aur ~55% EBITDA margins ka fayda mile. | entry: Global benchmark (LME) copper prices me sharp surge (jaise 16%) aur mine capacity expansion plan (4 MT se 12 MT capex ₹2,000 cr) par dynamic accumulation karein | exit: LME copper prices me long-term downtrend ya mine expansion execution delays par exit karein | stop: number nahi diya
+
+===== VIDEO 78 of 109 =====
+video: https://www.livemint.com/market/stock-market-news/rr-kabel-shares-rally-5-after-trump-s-tariff-order-can-copper-rally-revive-the-stock-after-37-slump-in-3-months-11798716510615.html
+title: RR Kabel shares rally 5% after Trump’s tariff order- Can copper rally revive the stock after 37% slump in 3 months?
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- LEKHAK ASAL ME KYA KEH RAHA: US dwara refined copper imports par 15% tariff lagane se copper prices me tezi aayi hai, jisse 3 mahine me 37% gire RR Kabel jaise wires and cables stocks me sentiment bounce aaya hai; par ise sustained turnaround tabhi mana ja sakta hai jab copper prices stable hon, dealer restocking ho aur margin pass-through dikhe.
+- PAISA KAISE: Wires & Cables sector (jaise RR Kabel) me position tabhi banayein jab copper prices me stability dikhe aur quarterly numbers me volume growth aur dealer restocking confirm ho; agar badhti copper ke chalte working capital stretch ho jaye aur pass-through na ho sake to tezi tikegi nahi.
+- US Tariff Trigger: US dwara refined copper imports par 15% tariff lagane ke baad London copper 9.02% uchhla aur Shanghai copper 9% upper limit hit kar gaya.
+- Double-edged Sword of Copper Rally: Wires & cables companies ke liye copper mukhya cost base hai; higher copper prices se realisations behtar hoti hain par working capital requirements badh jati hain, isliye key monitorable yeh hai ki company bina demand ya margin giraye price hike pass-through kar pati hai ya nahi.
+- Channel Confidence & Restocking: Motilal Oswal ke mutabik copper aur aluminium ki sharp giravat ne industry ko dabaya tha; commodity prices me thehrav (stability) aane se channel inventory normalisation aur dealer restocking shuru hogi.
+- Stock Context: RR Kabel pichle 3 mahino me 37% gir chuka tha, tariff announcement ke baad ₹1,573 par 5.68% badha (intraday high ₹1,606.40); long-term me power aur infrastructure demand ka upside barkarar hai.
+## Niyam
+- [twist/partly] Wires & Cables stocks (jaise RR Kabel) me sharp copper price rally ke baad short-term bounce par tab tak fresh turnaround trade na karein jab tak commodity prices me thehrav (stability), dealer restocking, aur volume growth quarterly results me confirm na ho jaye. | entry: Jab copper prices me wild swings ruk kar stability aaye aur quarterly results me company price hikes pass-through karke working capital manage karti dikhe | exit: Agar copper price volatility ke chalte working capital stretch ho jaye aur demand ya EBITDA margins par bura asar pade (number nahi diya) | stop: Number nahi diya
+
+===== VIDEO 79 of 109 =====
+video: https://quantpedia.com/top-ten-blog-posts-on-quantpedia-in-2026/
+title: Top Ten Blog Posts on Quantpedia in 2026
+channel: Quantpedia (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The content is a summary of popular articles and does not contain specific trading/investing rules.
+## Point-by-point
+- The article discusses the popularity of simple strategies and the trend-following approach, but does not provide specific rules or setups.
+## Niyam
+
+===== VIDEO 80 of 109 =====
+video: https://www.cnbctv18.com/market/voltas-blue-star-syrma-sgs-lg-electronics-share-price-copper-prices-jump-us-tariffs-january-1-input-costs-implications-20063267.htm
+title: Voltas, Blue Star, LG Electronics shares fall up to 6% on Thursday; here's why
+channel: CNBC-TV18 market (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- LEKHAK ASAL ME KYA KEH RAHA: US dwara refined copper par phased tariffs (15% in 2027, 30% in 2028) ke elaan se copper prices me tezi aayi hai, jisse Voltas, Blue Star, Syrma SGS aur LG Electronics jaise consumer durables aur EMS stocks par input cost pressure aur margin erosion ka risk badh gaya hai.
+- PAISA KAISE: AC manufacturers (Voltas, Blue Star) aur EMS sector me copper price surge ke dauran fresh long buying avoid karein ya short/underweight stance lein; jab tak input cost hike (jaise 15% cost inflation) poori tarah consumers par pass-on (sirf 7-8% pass on ho pa raha hai) na ho aur margins defend na ho sakein.
+- US copper tariff schedule: White House ne refined copper products par 1 January 2027 se 15% tariff aur 1 January 2028 se 30% tariff ka elaan kiya hai.
+- AC aur Electronics supply chain me copper ka mahatva: Copper air conditioners ke heat exchangers aur electrical systems ka mukhya input hai, jiski keemat badhne se raw material procurement costs badhti hain.
+- Blue Star cost dynamics: January se September ke beech input costs 15% badhe the, lekin company sirf 7-8% price hike hi pass on kar payi kyunki market further price hikes absorb karne me asamarth tha.
+- Voltas pricing actions: Voltas ne cost inflation counter karne ke liye September tak 14% price hike kiya, October me 5-7% hike kiya, aur January 1 se room ACs par 6-8% hike ka plan banaya hai.
+## Niyam
+- [new/no] Consumer Durables aur AC Manufacturers (Voltas, Blue Star, LG Electronics) aur EMS stocks (Syrma SGS) me global copper prices surge ya tariff imposition (jaise US 15-30% tariff) ke baad fresh long positions avoid karein ya underweight/short stance lein jab tak raw material price pass-through complete na ho. | entry: US copper tariff announcements ya copper prices surge hone par sell / avoid fresh buying | exit: Jab price hikes completely pass on ho jayein aur operating margins normalize ho jayein | stop: Number nahi diya
+- [new/no] LEKHAK ASAL ME KYA KEH RAHA: US dwara refined copper par tariffs (15% in 2027, 30% in 2028) ke elaan ke baad copper prices badhne se Indian AC manufacturers aur EMS companies (Voltas, Blue Star, Syrma SGS) ke profit margins par dabav aayega. PAISA KAISE: Consumer Durables aur EMS sector me copper price spike ke samay cautious ya short/underweight rahein kyunki input cost 15% badhne par companies sirf 7-8% price hike hi pass-on kar pa rahi hain. | entry: Copper tariffs announce hone par ya commodity input cost 15%+ badhne par sector me short/underweight | exit: Operating margins stabilize hone par | stop: Number nahi diya
+
+===== VIDEO 81 of 109 =====
+video: https://www.livemint.com/opinion/online-views/sticky-inflation-slower-growth-and-policy-tradeoffs-11796874691039.html
+title: Sticky inflation, slower growth and policy tradeoffs
+channel: Mint Opinion (columns) (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The article discusses economic challenges and policy responses but does not provide any trading/investing rules.
+## Point-by-point
+- The article discusses economic challenges such as higher food price inflation, weak kharif crop output, and slower growth due to El Niño conditions and currency depreciation pressures. It does not provide any specific trading/investing rules.
+## Niyam
+
+===== VIDEO 82 of 109 =====
+video: https://www.thehindubusinessline.com/markets/commodities/oil-top-gainer-among-commodities-in-2026-precious-metals-take-a-beating/article71875351.ece
+title: Oil top gainer among commodities in 2026, precious metals take a beating
+channel: BusinessLine markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- LEKHAK ASAL ME KYA KEH RAHA: 2026 me Iran war aur energy supply crisis ke chalte crude oil (Brent aur WTI) sabse bade gainer rahe hain, jabki strong US dollar aur rising interest rates ke chalte gold, silver aur palladium me tezi se giravat aayi hai.
+- PAISA KAISE: Crude oil me supply disruptions aur inventory depletion ke adhaar par long-term ya positional trading karein, jabki precious metals (gold/silver) me 2027 ke dauran easing inflation aur Fed tightening cycle ke ant par recovery ke liye accumulation karein.
+- Trump ne January 2027 se refined copper imports par 15% tariff lagane ki ghoshna ki hai, jisse copper prices me tezi dekhne ko mil sakti hai.
+- El Nino weather pattern aur Iran war ke chalte fertilizer supply tight hone se agricultural commodities jaise natural rubber, cotton, palm oil, soybean, aur sugar prices me 2026 ke dauran achhi badhotri hui hai.
+## Niyam
+- [new/no] LEKHAK ASAL ME KYA KEH RAHA: 2026 me Iran war aur strong dollar ke chalte oil top gainer raha hai jabki precious metals me giravat aayi hai | entry: NA | exit: NA | stop: NA
+- [new/no] PAISA KAISE: Crude oil me inventory depletion aur geopolitical supply risk ke adhaar par trade karein, aur gold/silver me 2027 me Fed tightening ke ant par long-term accumulation karein | entry: Accumulate gold/silver on correction when Fed ends tightening cycle | exit: NA | stop: NA
+- [new/partly] US President Donald Trump ke refined copper imports par January 2027 se 15% tariff lagane ki ghoshna ke baad copper me long position lein | entry: Long position on tariff announcement / implementation | exit: NA | stop: NA
+- [new/partly] El Nino weather pattern aur fertilizer supply constraints ke chalte agricultural commodities (natural rubber, cotton, palm oil, soybean, sugar) me bullish trend par long-term ya positional investment karein | entry: Long position on agricultural commodities affected by El Nino | exit: NA | stop: NA
+
+===== VIDEO 83 of 109 =====
+video: https://economictimes.indiatimes.com/opinion/et-commentary/whose-muse-is-it-anyway-metas-new-ai-agent-raises-questions-of-consent-accountability-and-who-controls-our-digital-lives/articleshow/136993420.cms
+title: Whose Muse is it anyway? Meta's new AI agent raises questions of consent, accountability, and who controls our digital lives
+channel: ET Opinion (columns) (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The article discusses legal and ethical issues related to Meta's AI agent, Muse, and does not provide trading/investing rules.
+## Point-by-point
+- The article discusses legal and ethical issues related to Meta's AI agent, Muse, and does not provide trading/investing rules.
+## Niyam
+
+===== VIDEO 84 of 109 =====
+video: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64284
+title: Money Market Operations as on December 29, 2026
+channel: RBI press releases (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The transcript is about RBI's money market operations and reserve positions, which are not related to trading or investing rules.
+## Point-by-point
+- The transcript provides details about money market operations, liquidity adjustment facility, standing liquidity facility, and reserve positions. These are not related to trading or investing rules.
+- The information provided is about the operations of the Reserve Bank of India and does not contain any trading or investing rules.
+## Niyam
+
+===== VIDEO 85 of 109 =====
+video: https://www.thehindubusinessline.com/opinion/india-holds-its-ground-in-a-difficult-year/article71866038.ece
+title: India holds its ground in a difficult year
+channel: BusinessLine Opinion (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The article discusses macroeconomic and geopolitical events but does not provide any trading or investing rules.
+## Point-by-point
+- The article discusses various macroeconomic and geopolitical events but does not provide any specific trading or investing rules.
+- It mentions India's economic resilience but does not provide actionable strategies or rules.
+## Niyam
+
+===== VIDEO 86 of 109 =====
+video: https://www.livemint.com/market/stock-market-news/ikio-technologies-shares-rally-nearly-11-on-heavy-volumes-whats-driving-the-led-lighting-stock-11798718315606.html
+title: IKIO Technologies shares rally nearly 11% on heavy volumes: What's driving the LED lighting stock?
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- LEKHAK ASAL ME KYA KEH RAHA: IKIO Technologies ke share me 272x weekly average volume ke sath 11% ki tezi Q2 FY27 strong financial performance (27% revenue growth, 18% PAT growth, 52% EBITDA growth), Block II manufacturing capacity expansion, aur international business contribution ke chalte aayi hai.
+- PAISA KAISE: IKIO Technologies (LED lighting sector) me strong operating turnaround (H1 FY27 PAT +80% YoY, EBITDA margins +220 bps to 13.4%), international revenue mix (~50%), aur Block II full commercialisation (Q4 FY27) ke adhaar par multi-year low/correction (63% down from ATH) se recovery ke liye positional ya long-term accumulation track karein, jab tak execution guidelines target par rahein.
+- IKIO Technologies ke shares 31 December 2026 ko 10.63% badh kar ₹173 par band hue, jabki trading volume 26 million shares raha jo weekly average se 272 guna zyada tha.
+- Q2 FY27 me consolidated revenue 27% YoY badh kar ₹208.72 crore, PAT 18% YoY badh kar ₹12.86 crore, aur EBITDA 52% YoY badh kar ₹28 crore (margin 13.4%, +220 bps) raha.
+- H1 FY27 me total revenue ₹378 crore, EBITDA ₹51 crore (+71% YoY), aur PAT ₹24 crore (+80% YoY) raha, jisme international revenue ₹57 crore (~50% share) tha.
+- Block II manufacturing unit ne Q2 me ₹20-22 crore deliver kiya aur Q4 FY27 tak iske full commercialisation ki ummeed hai.
+- IKIO ki subsidiary Royalux FZCO ne Danube Home LLC ke sath 1 saal ka AED 2 million worth exclusive contract sign kiya hai decor aur fit-out projects ke liye.
+## Niyam
+- [new/no] IKIO Technologies me Q2/H1 FY27 earnings recovery (PAT +80% YoY in H1), expanding EBITDA margins (13.4%), capacity addition (Block II commercialisation by Q4 FY27), aur international revenue share (~50%) ke adhaar par long-term investment position track karein. | entry: Current levels ya pullbacks par multi-year correction ke baad | exit: Block II commercialisation delay hone par ya earnings growth slowdown par | stop: number nahi diya
+- [new/yes] Multi-year downtrend (stock >63% below peak) wale small-cap share me jab single day volume weekly average volume se >200 guna (272x) ho aur price >10% rally kare concurrent strong Q2 PAT growth (>15%) ke sath, toh accumulation/reversal trade initiate karein. | entry: Extreme volume surge (>200x weekly avg volume) ke breakout day close par | exit: number nahi diya | stop: number nahi diya
+
+===== VIDEO 87 of 109 =====
+video: https://economictimes.indiatimes.com/opinion/et-commentary/you-thought-film-criticism-was-a-khat-khat-job-good-film-writing-helps-create-good-cinema-but-most-people-dont-get-it/articleshow/137069861.cms
+title: You thought film criticism was a ‘khat khat’ job: Good film writing helps create good cinema, but most people don’t get it
+channel: ET Opinion (columns) (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The article does not contain any trading/investing rules or numerical data relevant to share-market trading.
+## Point-by-point
+- The article discusses the challenges and importance of film criticism, not trading/investing rules.
+- It mentions various aspects of film criticism, such as the FIPRESCI jury, but does not provide any actionable trading/investing strategies.
+## Niyam
+
+===== VIDEO 88 of 109 =====
+video: https://www.livemint.com/market/stock-market-news/stock-market-2026-returns-sensex-nifty-fall-over-3-each-check-top-10-gainers-and-losers-11798720051365.html
+title: Stock Market 2026 Returns: Sensex, Nifty fall over 3% each; check top 10 gainers and losers
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- LEKHAK ASAL ME KYA KEH RAHA: 2026 mein Sensex (3.6% giravat) aur Nifty (3.33% giravat) ne 10 saal ki continuous winning streak todi, lekin 2027 mein reasonable valuations, corporate earnings recovery aur 8th Pay Commission implementation se market turnaround ki ummeed hai.
+- PAISA KAISE: Pharma sector mein overweight position maintain karein (jisne 2026 mein ~37% return diya), jabki IT aur FMCG (dono ~15% gire) mein AI-disruption aur weak tech spending ke chalte tab tak cautious rahein jab tak earnings reversal na dikhe.
+- 2026 mein BSE Sensex 3.6% girkar 82,253.23 par aur Nifty 50 3.33% girkar 25,259.50 par band hua, jisse 10 saal ka positive annual return record toot gaya.
+- Sectoral performance mein Pharma clear leader raha (+37% gain), jabki PSU Banks, Private Banks aur Realty mein 5-7% ka modest gain raha.
+- IT sector AI disruption aur weak global technology spending ke chalte sabse bada drag raha (-15%), aur FMCG mein bhi ~15% ki giravat dekhi gayi.
+- 2027 ke key triggers: Q3 earnings season, Union Budget, RBI monetary policy decisions, US Fed rate trajectory, aur 8th Pay Commission ka implementation.
+## Niyam
+- [new/no] LEKHAK ASAL ME KYA KEH RAHA: 2026 mein 10-saal ki winning streak tutne ke baad 2027 mein Indian equities mein corporate earnings growth recovery, reasonable valuations aur 8th Pay Commission implementation ke adhaar par market recovery expected hai. | entry: 2027 early quarters mein market consolidation/reasonable valuations par accumulate karein | exit: Corporate earnings targets meet hone ya global macro headwinds badhne par review karein | stop: number nahi diya
+- [twist/partly] PAISA KAISE: 2027 portfolio positioning mein Pharma sector (~37% 2026 gain) par overweight rahein aur Banking/Realty (5-7% gain) ko support balance banayein; IT aur FMCG (~15% drop) mein fresh buying avoid karein jab tak AI disruption aur weak spending concerns clear na hon. | entry: Pharma aur Private/PSU Banks mein systematic accumulation; IT & FMCG mein trend reversal tak wait-and-watch | exit: Pharma mein structural slowdown dikhne par ya IT spending recover hone par sector rotation karein | stop: number nahi diya
+
+===== VIDEO 89 of 109 =====
+video: https://www.livemint.com/opinion/online-views/ai-energy-security-global-trade-fragmentation-india-11798434981658.html
+title: AI, energy and trade: the three forces that will shape India's 2027
+channel: Mint Opinion (columns) (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The article discusses geopolitical and economic trends but does not provide any trading/investing rules or specific numbers.
+## Point-by-point
+- The article discusses the global economic and geopolitical trends but does not provide any specific trading/investing rules or numbers.
+- It focuses on the impact of AI, energy, and trade on India's economy and does not contain any actionable investment advice.
+## Niyam
+
+===== VIDEO 90 of 109 =====
+video: https://www.cnbctv18.com/market/stocks/asian-paints-share-price-gets-gst-demand-penalty-itc-dispute-fy23-20062964.htm
+title: Asian Paints faces over ₹120 crore GST demand and penalty for FY23
+channel: CNBC-TV18 market (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** This article is a news report and does not contain any trading/investing rules.
+## Point-by-point
+- This article discusses a legal issue faced by Asian Paints regarding GST demand and penalty, which is not related to trading/investing rules.
+## Niyam
+
+===== VIDEO 91 of 109 =====
+video: https://www.livemint.com/opinion/online-views/good-jobs-how-to-make-india-a-more-worker-friendly-economy-11798557477005.html
+title: Good jobs: How to make India a more worker-friendly economy
+channel: Mint Opinion (columns) (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The article does not contain any trading or investing rules or numerical data.
+## Point-by-point
+- The article discusses the state of the labor market in India and does not provide any trading or investing rules.
+- It focuses on the Prime Minister's comments and a debate on worker-friendly economy, which is not related to trading or investing.
+## Niyam
+
+===== VIDEO 92 of 109 =====
+video: https://www.livemint.com/opinion/online-views/imagined-future-what-would-a-world-led-by-algorithms-look-like-in-the-late-21st-century-11798552809862.html
+title: Imagined future: What would a world led by algorithms look like in the late 21st century?
+channel: Mint Opinion (columns) (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The article does not contain any trading or investing rules or numbers.
+## Point-by-point
+- The article is a discussion on the future of India's economy and does not contain any trading or investing rules or numbers.
+- It discusses economic growth and development but does not provide any actionable trading strategies.
+## Niyam
+
+===== VIDEO 93 of 109 =====
+video: https://www.cnbctv18.com/videos/market/silver-price-outlook-2027-demand-imports-anmol-silver-kishore-roonwal-20062752.htm
+title: Silver may trade in ₹1.7-1.8 lakh range by Diwali 2027, says Anmol Silver CEO Kishore Roonwal
+channel: CNBC-TV18 market (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The transcript is a general market outlook and does not contain specific trading/investing rules.
+## Point-by-point
+- No specific trading/investing rules are mentioned in the transcript.
+- The content is mostly market outlook and general information.
+## Niyam
+
+===== VIDEO 94 of 109 =====
+video: https://freefincal.com/a-letter-from-the-you-of-2050/
+title: A Letter From the You of 2050
+channel: freefincal (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The transcript does not contain any specific trading/investing rules or numbers.
+## Point-by-point
+- The transcript is a letter from the future, discussing financial planning and decision-making. It does not contain any specific trading/investing rules or numbers.
+## Niyam
+
+===== VIDEO 95 of 109 =====
+video: https://www.livemint.com/opinion/online-views/cuba-strikes-does-the-trump-administration-have-an-endgame-in-mind-11798552992102.html
+title: Cuba strikes: Does the Trump administration have an endgame in mind?
+channel: Mint Opinion (columns) (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The article discusses geopolitical events and does not provide any trading/investing rules.
+## Point-by-point
+- The article discusses geopolitical events and does not provide any trading/investing rules.
+- No numbers or trading/investing rules are mentioned in the article.
+## Niyam
+
+===== VIDEO 96 of 109 =====
+video: https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh/articleshow/137185869.cms
+title: Oil prices rise more than 2% after fresh Houthi strikes on Riyadh
+channel: ET Markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- LEKHAK ASAL ME KYA KEH RAHA: Riyadh par fresh Houthi airstrikes aur Saudi oil facilities (Najran, Jazan, Aramco pumping station) par attacks ke chalte Middle East me geopolitical tension badh gayi hai, jisse Brent aur WTI crude oil prices me 2.4% ki tezi aayi hai.
+- PAISA KAISE: Geopolitical risk badhne aur Middle East supply disruption ke dauran crude oil (Brent aur WTI) me long position lein jab Houthi strikes ya energy infrastructure par attacks ki khabrein aaein.
+- Houthi strikes aur Saudi Aramco facilities par attacks ke baad Brent crude futures $86.33 ke aas-pas aur WTI futures $78.18 par trade kar rahe hain (transcript galat ho sakti hai).
+## Niyam
+- [new/no] LEKHAK ASAL ME KYA KEH RAHA: Middle East me geopolitical tensions aur Houthi strikes ke chalte oil supply disruptions par dhyan dein. | entry: Houthi strikes ya energy infrastructure attacks ki news par crude oil me long position | exit: Geopolitical risk calm hone par ya target aane par exit | stop: Number nahi diya
+- [new/partly] PAISA KAISE: Brent crude $86.33 aur WTI $78.18 ke aas-pas Houthi attacks ke baad 2% se zyada tezi aane par crude oil me long position banayein. | entry: Crude oil jump by >2% following Houthi strikes | exit: Number nahi diya | stop: Number nahi diya
+
+===== VIDEO 97 of 109 =====
+video: https://www.cnbctv18.com/market/stock-market-live-updates-sensex-expiry-nifty-50-today-banks-it-cupid-yes-bank-bhel-tejas-ather-irfc-manappuram-share-price-liveblog-20063103.htm
+title: Sensex Today | Stock Market LIVE Updates: Nifty Metal rises 200 points; Vedanta, Nalco top gainers
+channel: CNBC-TV18 market (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- LEKHAK ASAL ME KYA KEH RAHA: 2026 ke aakhri trading session mein market 25,000 Nifty level ko defend kar raha hai, jabki 2027 ke liye global diversification (US financials, European industrials), hospital/diagnostics sector, textile FTAs, aur softening commodity margin expansion me investment opportunities dhyan me aa rahi hain.
+- PAISA KAISE: International diversification (GIFT City se US financials/European industrials), Healthcare mein CDMO ki jagah Hospitals/Diagnostics, specific stock calls (Apar Industries, ICICI Lombard) me long positions aur (RVNL, JSW Steel) me short positions ke saath positional/long-term allocation karein.
+- UltraTech Cement me ₹11,400-11,450 support zone ke paas fresh shorting avoid karein aur existing short positions cover karein (Sacchitanand Uttekar, Tradebulls).
+- PL Capital ne 2027 ke liye 6 stocks buy ki salah di hai: Archean Chemicals, Ramkrishna Forgings, Sona BLW, Welspun Corp, Zensar Tech, aur KEI Industries.
+- Saurabh Mukherjea (Marcellus) ke anusaar Indian investors ko GIFT City ke zariye US financials, European industrials, commodities aur defence shares me global diversification karna chahiye kyunki India global market cap ka sirf 3% hai.
+- India-UK/EU FTAs ke chalte Indian textile sector ko Bangladesh ke barabar competitive parity milegi, jo textile exporters ke liye long-term positive hai.
+- Healthcare sector (Aditya Khemka, InCred) me 2027 ke dauran CDMO stocks me sharp valuation re-rating ke baad caution rakhein aur Hospitals & Diagnostics vertical par overweight rahein.
+- Mitessh Thakkar (Bonanza Portfolio) stock calls: Apar Industries (Buy, SL ₹13,740, Target ₹14,500), ICICI Lombard (Buy, SL ₹1,664, Target ₹1,725), RVNL (Sell, SL ₹180, Target ₹160), JSW Steel (Sell, SL ₹1,315, Target ₹1,250).
+- Sudarshan Sukhani stock call: Bajaj Finance (Buy, SL ₹1,050, Target number nahi diya).
+- Specialty chemicals mein SRF (Fluoropolymers & HFOs se FY29 growth) aur Gujarat Fluorochemicals (LiPF6 battery materials se FY30 tak ₹11,000-12,000 cr revenue target) me long-term structural opportunities hain.
+## Niyam
+- [new/no] LEKHAK ASAL ME KYA KEH RAHA: 2026 end me market range-bound hai, lekin 2027 ke liye global asset diversification, hospital/diagnostics over CDMO, aur chemical/battery material expansion structural growth drivers hain. | entry: Dips ya accumulation zone par entry lein | exit: Target achieve hone ya fundamental guidance drop hone par | stop: number nahi diya
+- [new/yes] PAISA KAISE: GIFT City ke zariye US financials & European industrials me allocation karein, healthcare me hospital/diagnostics stocks chuno, aur specific swing trading levels (Apar, ICICI Lombard long; RVNL, JSW Steel short) follow karein. | entry: Given stop loss aur targets ke adhaar par specific stocks me trade lein | exit: Targets achieve hone par | stop: Mentioned stop losses (Apar ₹13,740, ICICI Lombard ₹1,664, RVNL ₹180, JSW Steel ₹1,315)
+- [new/yes] Apar Industries me buy position lein stop loss ₹13,740 ke sath aur target ₹14,500 ke liye (Mitessh Thakkar recommendation) | entry: CMP par kharidaari karein | exit: ₹14,500 | stop: ₹13,740
+- [new/yes] ICICI Lombard me buy position lein stop loss ₹1,664 ke sath aur target ₹1,725 ke liye (Mitessh Thakkar recommendation) | entry: CMP par kharidaari karein | exit: ₹1,725 | stop: ₹1,664
+- [new/yes] RVNL me short/sell position lein stop loss ₹180 ke sath aur target ₹160 ke liye (Mitessh Thakkar recommendation) | entry: CMP par sell/short karein | exit: ₹160 | stop: ₹180
+- [new/yes] JSW Steel me short/sell position lein stop loss ₹1,315 ke sath aur target ₹1,250 ke liye (Mitessh Thakkar recommendation) | entry: CMP par sell/short karein | exit: ₹1,250 | stop: ₹1,315
+- [new/partly] Bajaj Finance me long buy position lein stop loss ₹1,050 ke sath (target number nahi diya) (Sudarshan Sukhani recommendation) | entry: CMP par buy | exit: number nahi diya | stop: ₹1,050
+- [new/no] Healthcare sector investment strategy: 2027 me valuation re-rating ke baad CDMO stocks me underweight/cautious rahein aur Hospitals & Diagnostics businesses me overweight position banayein. | entry: Hospital & Diagnostics companies me accumulation | exit: Valuation stretch hone par | stop: number nahi diya
+- [new/no] Indian investors portfolio diversification logic: Global exposure ke liye GIFT City route use karke portfolio ka hissa US financial stocks, European industrials, aur defence sector me allocate karein. | entry: GIFT City channels dwara systematic investment | exit: Long-term rebalancing | stop: number nahi diya
+
+===== VIDEO 98 of 109 =====
+video: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm
+title: Minutes of the Federal Open Market Committee, December 8-9, 2026
+channel: US Federal Reserve (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The transcript does not contain any trading or investing rules or numbers related to trading setups, entries, exits, stop-losses, or targets.
+## Point-by-point
+- The transcript is a meeting minutes document and does not contain any numerical data or trading/investing rules.
+## Niyam
+
+===== VIDEO 99 of 109 =====
+video: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64285
+title: Result of the 14-day Variable Rate Repo (VRR) auction held on December 30, 2026
+channel: RBI press releases (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The transcript is about the result of a repo auction and does not contain any trading/investing rules.
+## Point-by-point
+- The transcript provides details about the 14-day Variable Rate Repo auction but does not contain any numerical rules or trading/investing strategies.
+## Niyam
+
+===== VIDEO 100 of 109 =====
+video: https://www.livemint.com/opinion/online-views/the-promise-and-reality-of-climate-action-10-years-on-11798043138590.html
+title: 10 years of climate change: Assess progress based on what's delivered, not just what's promised
+channel: Mint Opinion (columns) (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The article discusses climate change and COP progress, not trading/investing rules.
+## Point-by-point
+- The article focuses on climate change and COP progress, not on trading/investing rules.
+- It does not contain any testable trading/investing rules.
+## Niyam
+
+===== VIDEO 101 of 109 =====
+video: https://www.cnbctv18.com/business/us-fed-december-meeting-minutes-show-strong-lean-to-more-rate-hikes-heightened-inflation-concern-20063138.htm
+title: US Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern
+channel: CNBC-TV18 market (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- LEKHAK ASAL ME KYA KEH RAHA: US Fed ke December meeting minutes se saaf hai ki policy rate 4.00-4.25% pahunchne ke baad bhi AI business capex aur economic strength ke chalte core inflation (Core PCE 3.4%) atka hua hai, jisse 2027 me 2 se 3 aur rate hikes (January aur March/April) hone ki teekhi sambhavna hai.
+- PAISA KAISE: Fed ke hawkish stance aur US 10-year Treasury yield 5.06% ke paas rehne par interest-rate sensitive assets (emerging market equities, high-debt stocks) par hedge/cautious rahein aur US short-term fixed income/dollar assets ko prefer karein; jab tak Core PCE 2% ke target ki taraf na gire tab tak rate cut ki ummeed na lagayein; agar unemployment tezi se badhe ya inflation achanak gir jaye toh yeh view galat ho jayega.
+- Fed ne unanimously quarter-point (25 bps) hike karke federal funds rate ko 4.00% - 4.25% range me badhaya.
+- Economic projections me Fed officials 2027 me aane wale mahino me 2 ya 3 aur 25 bps rate hikes ke beech split hain.
+- Almost sabhi participants ka baseline outlook tha ki federal funds rate me aur badhotri zaroori hogi kyunki inflation par progress stall ho chuki hai aur monetary policy demand ko restrict nahi kar rahi.
+- Inflation ka mukhya kaaran transitory oil/tariff shocks ke bajaye AI technology me massive business capex aur underlying economic resilience ko bataya gaya.
+- November me firms ne 6,000 jobs shed kiye lekin unemployment rate ~4% par stable raha; Core PCE inflation 3.4% annual rate par hai jo 2% target se kafi oopar hai.
+- Kuch participants ne yeh bhi kaha ki agar inflation 2% ki taraf convincing progress nahi dikhata toh quarter-point se bade increments (50 bps) me bhi hike karne ko taiyar hain.
+- Fed Chairman Kevin Warsh forward guidance aur quarterly Summary of Economic Projections (SEP) ko kam ya band karne ke paksh me hain.
+## Niyam
+- [twist/no] LEKHAK ASAL ME KYA KEH RAHA: US Fed ke December meeting minutes se saaf hai ki policy rate 4.00-4.25% pahunchne ke baad bhi AI business capex aur economic strength ke chalte core inflation (Core PCE 3.4%) atka hua hai, jisse 2027 me 2 se 3 aur rate hikes (January aur March/April) hone ki teekhi sambhavna hai. | entry: Fed ke rate hike decisions aur minutes me hawkish consensus track karein | exit: Jab Core PCE inflation consistently 2% target ke kareeb aane lage | stop: Agar US unemployment tezi se badhne lage aur Fed dovish pivot kare
+- [twist/no] PAISA KAISE: Fed ke hawkish stance aur US 10-year yield 5.06% ke paas rehne par interest-rate sensitive assets (emerging market equities, high-debt stocks) par hedge/cautious rahein aur US short-term fixed income/dollar assets ko prefer karein; jab tak Core PCE 2% ke target ki taraf na gire tab tak rate cut ki ummeed na lagayein; agar unemployment tezi se badhe ya inflation achanak gir jaye toh yeh view galat ho jayega. | entry: Fed meeting minutes me sustained hiking cycle aur 2-3 rate hikes ki projection aane par bond yields aur USD me long ya equity exposure hedge karein | exit: Fed pause ya dovish stance lane par positions rebalance karein | stop: Core PCE drop below 2.5% ya US economic growth stalling
+- [new/partly] Jab US Core PCE inflation 3.4% par stall ho aur US Fed rate ko 4.00-4.25% tak badhane ke baad bhi baseline projections me 2-3 further rate hikes signal kare, toh interest-rate futures me rate hike probability badhne par broad market equities (jaise S&P 500) me long-only leverage avoid karein aur defensive/yield allocations maintain karein. | entry: FOMC minutes release ke baad agar rate hike consensus barkarar rahe aur index under pressure rahe | exit: FOMC meeting outcome ya inflation cooling sign par | stop: Index break above recent swing high ya Fed signal pause
+
+===== VIDEO 102 of 109 =====
+video: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64286
+title: 91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off
+channel: RBI press releases (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The transcript is about T-Bill auction results and does not contain any trading/investing rules.
+## Point-by-point
+- The transcript discusses the results of T-Bill auctions and does not provide any trading/investing rules or numbers related to trading strategies.
+## Niyam
+
+===== VIDEO 103 of 109 =====
+video: https://www.cnbctv18.com/market/commodities/copper-price-outlook-2027-us-tariffs-360-one-viral-shah-alpha-article-20063444.htm
+title: Copper prices may stay above $12,000 in 2027 as US tariffs reshape market outlook: 360 ONE
+channel: CNBC-TV18 market (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- LEKHAK ASAL ME KYA KEH RAHA: US dwara refined copper par 15% tariff lagane aur high US dollar/yields ke chalte early 2027 me commodities me time-wise correction rahega, jiske baad H2 2027 me LME Copper $12,000-$14,000 aur Gold $4,500-$4,700 tak ja sakte hain.
+- PAISA KAISE: Q1 2027 me Gold ($3,200-$3,300 base zone) aur Silver ($36-$38 base zone) par accumulation karein, aur H2 2027 me Gold ke $4,500-$4,700 target ke liye hold karein jab US Fed rate pause/cut aur DXY cooling trigger ho.
+- US administration ne refined copper par 1 January 2027 se 15% tariff aur 1 January 2028 se 30% tariff ka elaan kiya hai, jisse US copper prices me 18% aur LME par 10% ki tezi dekhi gayi.
+- LME Copper me $11,000 par bottom ban chuka hai aur 2027 me $12,000 dynamic floor aur $14,000 ceiling ke sath $13,000 tak ki steady badhotri ki ummeed hai.
+- Base metals me aane wale 3-4 mahino (Q1 2027) tak dabav reh sakta hai jab tak Dollar Index 100.5 ke neeche na aaye aur US yields 5% se girkar 4.6%-4.8% ke range me na aa jayein.
+- Precious metals me Q1 2027 me time-wise correction ke dauran Gold me $3,200-$3,300 aur Silver me $36-$38 ka strong base banega, jiske baad H2 2027 me Gold $4,500-$4,700 ke target ko touch kar sakta hai.
+## Niyam
+- [new/no] LEKHAK ASAL ME KYA KEH RAHA: US dwara refined copper par 15% tariff lagane aur high US dollar/yields ke chalte early 2027 me commodities me time-wise correction rahega, jiske baad H2 2027 me LME Copper $12,000-$14,000 aur Gold $4,500-$4,700 tak ja sakte hain. | entry: Q1 2027 me correction ke dauran support levels par accumulation karein | exit: H2 2027 target achievement par | stop: LME Copper $11,000 ke niche, Gold $3,200 ke niche close hone par
+- [new/yes] PAISA KAISE: Q1 2027 me Gold ($3,200-$3,300 base zone) aur Silver ($36-$38 base zone) par accumulation karein, aur H2 2027 me Gold ke $4,500-$4,700 target ke liye hold karein jab US Fed rate pause/cut aur DXY cooling trigger ho. | entry: Gold at $3,200-$3,300 zone, Silver at $36-$38 zone in Q1 2027 | exit: Gold target $4,500-$4,700 in H2 2027 | stop: Gold closing below $3,200, Silver closing below $36
+- [new/yes] LME Copper me $12,000 floor level ko support maankar H2 2027 tak $13,000-$14,000 ke target range ke liye long/positional position banayein jab US DXY 102 ke niche slip kare. | entry: $11,000-$12,000 range ya $12,000 support retest par | exit: Target $13,000-$14,000 | stop: LME Copper closing below $11,000 (organic bottom level)
+- [new/yes] Base metals me structural bull rally ke liye entry tabhi lein jab US Dollar Index 102 (aur aage 100.5) ke niche slip kare aur US 10-year Treasury yields 5% se girkar 4.6%-4.8% range me aayein. | entry: US DXY < 102 aur US Yields 4.6-4.8% me aane par base metals me buy | exit: 15-20% correction post peak recovery targets | stop: DXY breaking above 105 or yields rising above 5.2%
+
+===== VIDEO 104 of 109 =====
+video: https://www.livemint.com/market/commodities/mcx-copper-rate-today-prices-up-7-per-kg-after-donald-trumps-fresh-tariff-announcement-what-investors-should-know-11798694208934.html
+title: MCX copper rate today: Prices up 7% per kg after Donald Trump's fresh tariff announcement - What investors should know
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- LEKHAK ASAL ME KYA KEH RAHA: US dwara 1 January 2027 se refined copper par 15% aur 1 January 2028 se 30% import tariff lagane ke elaan ke baad international aur MCX Copper me supply squeeze aur pre-stocking ke chalte 7% tak ki tezi dekhi gayi hai.
+- PAISA KAISE: MCX Copper futures me post-tariff news tezi ko trade karein jab tak US me copper pre-stocking active rahe aur US Commerce Department additional copper products par tariff extend kare; par agar product list narrow nikle ya momentum fade ho toh quick reversal ke liye tayar rahein.
+- US President Donald Trump ne 1 January 2027 se 15% aur 1 January 2028 se 30% refined copper import duty ka proclamation sign kiya hai.
+- Traders global supplies ko duty lagne se pehle US me shift kar rahe hain, jisse US ke bahar physical availability tight ho gayi hai (geographical squeeze effect).
+- Ashish Rajodiya (PL Capital) ke anusaar, aane wale hafto me US Commerce Department agar zyada copper products ko tariff me include karta hai toh rally extend hogi, jabki narrow list aane par market me fast reversal / cool-off aa sakta hai.
+## Niyam
+- [new/yes] US refined copper import tariff (15% Jan 2027, 30% Jan 2028) announcement ke baad geographical supply squeeze hone par MCX Copper futures me long position lein | entry: US import tariff announcement par refined copper futures me high volume price jump (jaise +6-7%) par long entry | exit: Jab pre-stocking demand peak kar jaaye ya US Commerce Department tariff scope narrow hone ki khabar aaye | stop: Initial news day gap-up open ke neeche close hone par
+- [new/partly] Tariff-driven commodity rally strategy: Policy announcement ke baad expand entry tabhi karein jab regulatory list broad ho, aur list narrow hone ya buying volume fade hone par quick reversal trade/exit karein | entry: US Commerce Department dwara expanded tariff product list proposal aane par fresh long; list narrow hone par profit booking/exit | exit: Buying volume fade hone par ya list scope narrowing ki report par | stop: Recent intraday swing low ke neeche close
+
+===== VIDEO 105 of 109 =====
+video: https://www.cnbctv18.com/business/companies/rbl-bank-gets-relief-as-delhi-tax-department-drops-rs164-crore-gst-demand-20062959.htm
+title: RBL Bank gets relief as Delhi tax department drops ₹164 crore GST demand
+channel: CNBC-TV18 market (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The transcript is a news article about RBL Bank receiving relief from a GST demand and does not contain any trading/investing rules.
+## Point-by-point
+- The transcript is a news article and does not contain any trading/investing rules or numbers related to trading strategies.
+## Niyam
+
+===== VIDEO 106 of 109 =====
+video: https://www.cnbctv18.com/videos/market/amit-anwani-defence-sector-outlook-2027-bharat-electronics-solar-industries-stock-picks-20062534.htm
+title: Defence sector may see 2-3 years of order growth; PL Capital’s Amit Anwani picks BEL, Solar Ind
+channel: CNBC-TV18 market (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The transcript is mostly news and general market commentary, not specific trading/investing rules.
+## Point-by-point
+- The transcript contains general market news and outlooks, not specific trading/investing rules.
+- No numerical rules or specific trading setups are mentioned.
+## Niyam
+
+===== VIDEO 107 of 109 =====
+video: https://www.thehindubusinessline.com/opinion/indias-triple-fta-time-to-seize-the-opportunities/article71841128.ece
+title: India’s triple FTA: Time to seize the opportunities
+channel: BusinessLine Opinion (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The article is a commentary on the economic and trade opportunities presented by FTAs and does not contain any trading/investing rules.
+## Point-by-point
+- The article discusses the economic and trade opportunities presented by FTAs but does not provide any specific trading/investing rules.
+- It focuses on the potential for Indian industries to expand their markets and exports, but does not provide actionable investment strategies.
+## Niyam
+
+===== VIDEO 108 of 109 =====
+video: https://www.cnbctv18.com/market/stocks/icici-bank-share-price-gets-rs-229-crore-gst-demand-rs-23-crore-penalty-over-minimum-balance-services-20062949.htm
+title: ICICI Bank's ₹229 crore GST demand upheld, ₹23 crore penalty imposed over minimum balance services
+channel: CNBC-TV18 market (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+**काम का नहीं:** The article is about a legal dispute and does not contain any trading/investing rules.
+## Point-by-point
+- The article discusses a legal dispute between ICICI Bank and tax authorities, which does not provide any trading/investing rules.
+## Niyam
+
+===== VIDEO 109 of 109 =====
+video: https://www.livemint.com/market/stock-market-news/hindustan-copper-share-price-jumps-nearly-10-after-trump-imposes-tariffs-on-copper-imports-mcx-copper-futures-surge-9-11798690139074.html
+title: Hindustan Copper share price jumps nearly 10% after Trump imposes tariffs on copper imports; MCX copper futures surge 9%
+channel: LiveMint markets (article)
+type: GEMINI NOTES (already summarised by another AI - judge and improve)
+
+## Point-by-point
+- LEKHAK ASAL ME KYA KEH RAHA: US dwara refined copper imports par 15% tariff (2027) aur 30% tariff (2028) ke elaan ke baad US buyers dwara metal stockpiling aur global supply tight hone ki aashanka se MCX copper futures me 9% aur Hindustan Copper share me ~10% ki steep rally hui hai.
+- PAISA KAISE: MCX Copper futures aur Hindustan Copper me US tariffs dwara create hone wali global supply tightening aur structural EV/Power/AI infrastructure demand ke adhaar par positional long position lein, lekin higher input costs se consuming industries par padne wale dabav aur elevated volatility ka dhyan rakhein.
+- US President ne 1 January 2027 se refined copper imports par 15% import duty aur 1 January 2028 se 30% import duty lagane ka proclamation jaari kiya hai.
+- MCX Copper futures 9% surge hokar Rs 1,253.15 per kg ke intraday high par pahunch gaye, jabki Hindustan Copper shares 9.75% badh kar Rs 382 per share ka intraday high touch kiya.
+- Copper demand ko power transmission & distribution networks, electric vehicles (EVs), solar & wind energy projects, aur AI data centers (power distribution & cooling systems) se structural support mil raha hai.
+## Niyam
+- [new/no] LEKHAK ASAL ME KYA KEH RAHA: US dwara refined copper imports par 15% (2027 se) aur 30% (2028 se) tariff ke elaan se US buyers dwara stockpiling aur global supply tightening ki aashanka ne copper futures aur Hindustan Copper me tez tezi laayi hai. PAISA KAISE: MCX Copper futures aur Hindustan Copper me global trade policy shocks aur AI data center / EV / power capex demand ke adhaar par positional buy opportunity dekhein. | entry: US import tariff proclamation ya trade restriction news aane par price breakout par entry lein | exit: High input costs ke kaaran consuming industries me demand destruction hone par ya tariff impact normalize hone par | stop: number nahi diya
+- [new/partly] Copper assets aur copper mining stocks me position lene ke liye EV adoption rate, Power T&D expansion capex, aur AI data center capacity addition ko macro filters ke roop me track karein; geopolitics ya tariff restrictions se jab US stockpiling fear create ho toh MCX Copper Futures aur Hindustan Copper me tezi ka trade karein. | entry: Trade tariffs announcement ke saath breakout milne par | exit: Consuming industries me margin squeeze aur demand slowdown ke sanket milne par | stop: number nahi diya
+
+===== END OF Packet_2026-12-31_03 - ALL 109 VIDEOS ABOVE =====
