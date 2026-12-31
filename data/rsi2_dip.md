@@ -19,6 +19,6 @@ Saaf itihaas par achha, par NAAZUK: kul kharch 0.5% se zyada ya der se kharid (o
 - UNIMECH: kharid 2026-12-30 @ 1920.00, aaj 1953.50 (+1.7%), 5 DMA 1972.88
 
 ## Hisaab
-- Replay (2025-10-17 se, aaj ke share = thoda bias): 876 saude, jeet 62%, ausat +0.31%
+- Replay (2025-10-20 se, aaj ke share = thoda bias): 870 saude, jeet 62%, ausat +0.30%
 - LIVE (30 Dec 2026 se): 0 saude
-- Paper poonji (replay shuru = 1.0): 1.15
+- Paper poonji (replay shuru = 1.0): 1.14
