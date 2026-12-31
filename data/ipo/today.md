@@ -1,4 +1,4 @@
-# IPO faisla-patra — 31 Dec 2026 00:14 IST
+# IPO faisla-patra — 31 Dec 2026 19:37 IST
 
 ## Conceptia Technologies Limited (CONCEPTIA) SME | Rs.77 to Rs.81 | band 30-Dec-2026
 - Boli (2026-12-30_2224): QIB 0.00x, NII 0.00x, Retail -, Kul 965.23x
