@@ -1665,3 +1665,29 @@
 {"rule_id": "AI-86F8AF", "spec": null, "partial": "Requires order‑book and valuation metrics not present in the variable list", "model": "openai/gpt-oss-120b"}
 {"rule_id": "AI-95B928", "spec": {"entry": "(roce>17)&((rev_g>20)|(np_g>20))&(div_y>1)", "side": "long", "hold_months": 12}, "partial": "Core criteria (ROCE, growth and dividend yield) are testable; other target‑price details omitted", "model": "openai/gpt-oss-120b"}
 {"rule_id": "AI-9A4E87", "spec": {"entry": "(roce>=33)&(roce<=35)", "side": "long", "hold_months": 12}, "partial": "Tests high ROCE range; market‑share, JV and cash‑rich balance‑sheet aspects cannot be quantified with given data", "model": "openai/gpt-oss-120b"}
+{"rule_id": "FC-B4C401", "spec": null, "partial": "requires debt‑to‑equity trajectory over time to assess stability, which is not in the provided variables", "model": "openai/gpt-oss-120b"}
+{"rule_id": "FC-7D9740", "spec": null, "partial": "needs net capex, non‑cash working‑capital change, EBIT and tax rate to compute reinvestment rate and ROC", "model": "openai/gpt-oss-120b"}
+{"rule_id": "FC-149C2C", "spec": null, "partial": "requires EV/Sales ratio (and sector median) which are not available; only opm and roce exist", "model": "openai/gpt-oss-120b"}
+{"rule_id": "FC-7ABA8C", "spec": null, "partial": "relies on DCF valuations of branded vs generic margins, data not provided", "model": "openai/gpt-oss-120b"}
+{"rule_id": "FC-FF88A8", "spec": {"entry": "(rev_g < 0)", "side": "avoid", "hold_months": 12}, "partial": "cannot verify that other‑income >20% of pre‑tax profit, only revenue decline is testable", "model": "openai/gpt-oss-120b"}
+{"rule_id": "FC-8E27D1", "spec": null, "partial": "needs retail shareholder count and institutional holding percentages, not in the dataset", "model": "openai/gpt-oss-120b"}
+{"rule_id": "FC-2C9A56", "spec": {"entry": "(opm_chg < -3)", "side": "avoid", "hold_months": 12}, "partial": "raw‑material price increase >30% YoY is unavailable; only operating‑margin change can be tested", "model": "openai/gpt-oss-120b"}
+{"rule_id": "FC-F8FBFA", "spec": null, "partial": "requires CDMO revenue share and capex expansion details, which are absent", "model": "openai/gpt-oss-120b"}
+{"rule_id": "FC-3C2760", "spec": null, "partial": "needs dedicated capex amount for GLP‑1/ADC projects, not provided", "model": "openai/gpt-oss-120b"}
+{"rule_id": "FC-E8D2E3", "spec": null, "partial": "requires cash‑and‑cash‑equivalents and total debt absolute values to compare with market cap", "model": "openai/gpt-oss-120b"}
+{"rule_id": "FC-06D3C5", "spec": {"entry": "(mcap>=500)&(mcap<=5000)&(rev_cagr>15)&(np_cagr>15)&(de<1)&(peg<1)", "side": "long", "hold_months": 12}, "partial": "missing price, promoter holding, pledge, 1Y average volume", "model": "openai/gpt-oss-120b"}
+{"rule_id": "FC-05E935", "spec": {"entry": "(div_y>=2)&(div_y<=4)", "side": "long", "hold_months": 12}, "partial": "missing dividend growth rates, P/E threshold, debt level", "model": "openai/gpt-oss-120b"}
+{"rule_id": "FC-BB32FD", "spec": {"entry": "(opm<0)", "side": "avoid", "hold_months": 12}, "partial": "missing load factor data", "model": "openai/gpt-oss-120b"}
+{"rule_id": "FC-9A00BD", "spec": null, "partial": "cannot test market‑share/leadership criteria with available data", "model": "openai/gpt-oss-120b"}
+{"rule_id": "FC-99AF37", "spec": null, "partial": "cannot test price breakout or Net Debt/EBITDA ratio with available data", "model": "openai/gpt-oss-120b"}
+{"rule_id": "FC-B09ADC", "spec": {"entry": "(rev_g>=5)&(rev_g<=6)&(div_y>=5)&(div_y<=6)", "side": "long", "hold_months": 12}, "partial": "growth could refer to profit growth; using revenue growth as proxy", "model": "openai/gpt-oss-120b"}
+{"rule_id": "FC-95B27B", "spec": {"entry": "(rev_g>=10)&(rev_g<=12)&(pe<50)&(peg<=1.5)&(roe>=15)", "side": "long", "hold_months": 12}, "partial": "growth could be profit growth; using revenue growth as proxy", "model": "openai/gpt-oss-120b"}
+{"rule_id": "FC-7D2892", "spec": {"entry": "(np_g>=30)&(np_g<=40)&(peg>=1.0)&(peg<=1.5)&(roe>=20)&(roce>=20)", "side": "long", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "FC-672CCC", "spec": {"entry": "(pb<1)|(pe<10)", "side": "long", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "FC-498556", "spec": {"entry": "(peg<=1)", "side": "long", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "FC-571789", "spec": {"entry": "(rev_g >= 10) & (rev_g <= 12)", "side": "long", "hold_months": 12}, "partial": "Stalwart classification not testable; profit‑taking exit not testable.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "FC-CDB291", "spec": null, "partial": "Sector valuation discount and credit/deposit growth >10% YoY not available.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "FC-89CD41", "spec": null, "partial": "Gross NPAs and rural climate distress data not available.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "FC-A07E13", "spec": null, "partial": "Debt reduction over 4 years and promoter pledge revocation not available.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "FC-175C36", "spec": {"entry": "(opm < 25)", "side": "long", "hold_months": 12}, "partial": "Management guidance and target EBITDA margin not directly testable; using operating margin as proxy.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "FC-FAB9E1", "spec": null, "partial": "Technical lock‑in expiry timing cannot be tested with fundamentals.", "model": "openai/gpt-oss-120b"}
