@@ -29,11 +29,11 @@ The Economic Times    13
 CNBC TV18             10
 HDFC Sky               8
 Business Standard      8
-Livemint               7
 TradingView            7
+Livemint               6
 Yahoo Finance UK       6
 Equitymaster           6
 Kalkine India          5
 Multibagg AI           5
+Kotak Neo              4
 Upstox                 3
-Kotak Neo              3
