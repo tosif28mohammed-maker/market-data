@@ -1,0 +1,36 @@
+{
+ "video_id": "U54bvwvH8C4",
+ "url": "https://www.youtube.com/watch?v=U54bvwvH8C4",
+ "title": "The Zero Lag Moving Average — Hull Suite Explained and Tested",
+ "channel": "Trading with FYERS ",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-31 18:37",
+ "result": {
+  "title": "The Zero Lag Moving Average — Hull Suite Explained and Tested",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Explains the Hull Moving Average (HMA) and its settings, but no specific trading rules are provided.",
+   "Discusses the benefits of HMA but does not provide a clear strategy."
+  ],
+  "rules": [
+   {
+    "rule": "Swing traders can use HMA with a 55-period exponential weighted HMA for swing entry. Support and resistance levels are derived from 180-period HMA. Breakout trades are recommended when the market is rising, with a default setting of long or short 1.8. Short side trades are suggested with a number 20, 5500 or only long 1.8 8 lakh 4.5. Loss profit indicator is the same for comparison and filtering.",
+    "type": "swing",
+    "market": "index",
+    "timeframe": "daily",
+    "entry": "number not given",
+    "exit": "number not given",
+    "stop": "number not given",
+    "target": "number not given",
+    "conditions": "HMA 55, 180-period HMA support, default settings, long or short 1.8, number 20, 5500 or only long 1.8 8 lakh 4.5",
+    "testable": "partly",
+    "data_needed": "daily OHLC",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "low"
+   }
+  ]
+ }
+}
