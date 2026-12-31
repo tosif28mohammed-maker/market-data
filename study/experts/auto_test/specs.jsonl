@@ -9273,3 +9273,53 @@
 {"rule_id": "AI-BA49F6", "category": "options", "key": "max call open interest major resistance level", "spec": null, "model": "gemini-3.5-flash", "utc": "2026-12-31 11:45"}
 {"rule_id": "AI-75526B", "category": "intraday", "key": "15 min rsi bullish divergence long", "spec": null, "model": "gemini-3.5-flash", "utc": "2026-12-31 11:45"}
 {"rule_id": "AI-C52AA9", "category": "intraday", "key": "intraday 5 ema cross above 50 ema call buy", "spec": null, "model": "gemini-3.5-flash", "utc": "2026-12-31 11:45"}
+{"rule_id": "AI-7D7D4F", "category": "daily_price", "key": "upward trend with RSI>50 and VIX 14-22", "spec": {"target": "STOCKS", "side": "long", "entry": "(sma(close,50) > sma(close,150)) & (rsi(14) > 50) & (vix >= 14) & (vix <= 22) & (prev(vix,9) >= 14) & (prev(vix,9) <= 22)", "entry_at": "close", "hold_days": 10, "exit": "(rsi(14) < 50) & (vix > 22)", "stop_pct": null, "target_pct": null}, "model": "openai/gpt-oss-120b", "utc": "2026-12-31 21:35"}
+{"rule_id": "AI-79AB46", "category": "intraday", "key": "price touches 20 EMA from below long", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-31 21:35"}
+{"rule_id": "AI-D6AE01", "category": "not_testable", "key": "Lenskart specific entry and targets", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-31 21:35"}
+{"rule_id": "AI-E19C3E", "category": "not_testable", "key": "generic stop loss and target for long and short", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-31 21:35"}
+{"rule_id": "AI-24CFC9", "category": "macro_cross", "key": "gold return 12% silver breakout 35%+ Jan 2026", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-31 21:35"}
+{"rule_id": "AI-51E7BA", "category": "not_testable", "key": "Nifty support 24990 resistance 25220", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-31 21:35"}
+{"rule_id": "AI-9C61D4", "category": "not_testable", "key": "Apar Industries stop loss 13740 target 14500 long", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-31 21:35"}
+{"rule_id": "AI-C12D5F", "category": "not_testable", "key": "ICICI Lombard stop loss 1664 target 1725 long", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-31 21:35"}
+{"rule_id": "AI-634B8F", "category": "not_testable", "key": "RVNL short stop loss 180 target 160", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-31 21:35"}
+{"rule_id": "AI-6E7082", "category": "not_testable", "key": "JSW Steel short stop loss 1315 target 1250", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-31 21:35"}
+{"rule_id": "AI-AD0A4B", "category": "not_testable", "key": "long entry with 1050 stop loss", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-31 21:35"}
+{"rule_id": "AI-FAD87B", "category": "not_testable", "key": "avoid new shorts near 11400-11450 support", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-31 21:35"}
+{"rule_id": "AI-50A564", "category": "macro_cross", "key": "tariff announcement triggers bullish allocation", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-31 21:35"}
+{"rule_id": "AI-8F0131", "category": "macro_cross", "key": "rotate out oversupplied metals into copper zinc", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-31 21:35"}
+{"rule_id": "AI-1FC010", "category": "daily_price", "key": "buy NALCO near 279-286.9 target 325 stop 270", "spec": {"target": "STOCKS", "side": "long", "entry": "(close >= 279) & (close <= 286.90)", "entry_at": "close", "hold_days": 10, "exit": "(close >= 325) | (close <= 270)", "stop_pct": null, "target_pct": null}, "model": "openai/gpt-oss-120b", "utc": "2026-12-31 21:35"}
+{"rule_id": "AI-A18FF1", "category": "macro_cross", "key": "long aluminium stocks after copper price surge", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-31 21:35"}
+{"rule_id": "AI-0B3DA6", "category": "not_testable", "key": "momentum entry on EPC stocks with volume breakout", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-31 21:35"}
+{"rule_id": "AI-711A38", "category": "macro_cross", "key": "positional Nifty target 28000-29000 by 2027", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-31 21:35"}
+{"rule_id": "AI-9FCF36", "category": "fundamentals", "key": "accumulate Transrail Lighting after order intake exceeds 4030", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-31 21:35"}
+{"rule_id": "AI-7E2CE6", "category": "macro_cross", "key": "long non-ferrous stocks with copper above 12000", "spec": null, "model": "openai/gpt-oss-120b", "utc": "2026-12-31 21:35"}
+{"rule_id": "AI-9D4C7D", "category": "macro_cross", "key": "US Dollar Index below 102 and 10Y yield 4.6-4.8% entry", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-31 21:35"}
+{"rule_id": "AI-AA6069", "category": "not_testable", "key": "Gold accumulation Q1 2027 $3,200-3,300", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-31 21:35"}
+{"rule_id": "AI-9E65F3", "category": "not_testable", "key": "Silver accumulation Q1 2027 $36-38", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-31 21:35"}
+{"rule_id": "AI-C9C780", "category": "fundamentals", "key": "Domestic copper miners direct ore mining margin expansion", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-31 21:35"}
+{"rule_id": "AI-0B13B7", "category": "not_testable", "key": "Gold above 3660 long target 3800", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-31 21:35"}
+{"rule_id": "AI-D51A13", "category": "not_testable", "key": "Silver above 42.80 long target 44", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-31 21:35"}
+{"rule_id": "AI-DA624C", "category": "daily_price", "key": "Top performing stocks pullback or earnings growth accumulation", "spec": {"target": "STOCKS", "side": "long", "entry": "(close < prev(close,1)) & (volume > avgvol(20))", "entry_at": "next_open", "hold_days": 60, "exit": "", "stop_pct": null, "target_pct": null}, "model": "openai/gpt-oss-20b", "utc": "2026-12-31 21:35"}
+{"rule_id": "AI-1D6FAB", "category": "fundamentals", "key": "Manufacturing companies revenue >=25% PAT >=15% volume 200x", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-31 21:35"}
+{"rule_id": "AI-69BFC4", "category": "macro_cross", "key": "Short AC manufacturers when copper surge and price hikes <6-8%", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-31 21:35"}
+{"rule_id": "AI-542A77", "category": "macro_cross", "key": "Long copper futures tariff 15% Jan 2027 30% Jan 2028", "spec": null, "model": "openai/gpt-oss-20b", "utc": "2026-12-31 21:35"}
+{"rule_id": "AI-6CBBBA", "category": "macro_cross", "key": "us fed hawkish rate hike gold short", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-31 21:35"}
+{"rule_id": "AI-101990", "category": "fundamentals", "key": "aaa rated renewable energy bonds invest", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-31 21:35"}
+{"rule_id": "AI-F4B53A", "category": "fundamentals", "key": "stagger bond maturities prefer 1 year bonds", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-31 21:35"}
+{"rule_id": "AI-07A254", "category": "macro_cross", "key": "us fed hawkish rate hike cautious equities", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-31 21:35"}
+{"rule_id": "AI-0DDACE", "category": "fundamentals", "key": "copper stability and volume growth long", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-31 21:35"}
+{"rule_id": "AI-9FFD07", "category": "macro_cross", "key": "us 10 year treasury yield 5 percent", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-31 21:35"}
+{"rule_id": "AI-CED4D4", "category": "macro_cross", "key": "us fed policy moderation spot gold long", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-31 21:35"}
+{"rule_id": "AI-B7CB89", "category": "macro_cross", "key": "brent crude middle east conflict jump long", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-31 21:35"}
+{"rule_id": "AI-8FB9C2", "category": "fundamentals", "key": "glp 1 weight loss drug pharma invest", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-31 21:35"}
+{"rule_id": "AI-2B3ED0", "category": "macro_cross", "key": "copper tariff announcement positive momentum long", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-31 21:35"}
+{"rule_id": "AI-655E06", "category": "macro_cross", "key": "el nino agricultural commodity long", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-31 21:36"}
+{"rule_id": "AI-9F9B51", "category": "daily_price", "key": "volume spike after crash bounce buy", "spec": {"target": "STOCKS", "side": "long", "entry": "(ret(1) > 0.18) & (volume > 22.6 * prev(volume, 1))", "entry_at": "next_open", "hold_days": 10, "exit": "", "stop_pct": null, "target_pct": null}, "model": "gemini-3.5-flash-lite", "utc": "2026-12-31 21:36"}
+{"rule_id": "AI-337725", "category": "intraday", "key": "breakout above upper trend line 4h", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-31 21:36"}
+{"rule_id": "AI-E08133", "category": "intraday", "key": "breakdown below lower trend line 4h", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-31 21:36"}
+{"rule_id": "AI-AA5EC7", "category": "macro_cross", "key": "bond yield 7 to 7.5 range allocation", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-31 21:36"}
+{"rule_id": "AI-489508", "category": "not_testable", "key": "wind energy margin caution avoid long", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-31 21:36"}
+{"rule_id": "AI-A502CC", "category": "fundamentals", "key": "suzlon inox wind order book long", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-31 21:36"}
+{"rule_id": "AI-2643C2", "category": "macro_cross", "key": "shipping charter rates peak tactical trade", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-31 21:36"}
+{"rule_id": "AI-69EADF", "category": "not_testable", "key": "avoid buying short squeeze top", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-31 21:36"}
+{"rule_id": "AI-911B67", "category": "not_testable", "key": "manage drawdown capacity for leverage", "spec": null, "model": "gemini-3.5-flash-lite", "utc": "2026-12-31 21:36"}

@@ -1691,3 +1691,28 @@
 {"rule_id": "FC-A07E13", "spec": null, "partial": "Debt reduction over 4 years and promoter pledge revocation not available.", "model": "openai/gpt-oss-120b"}
 {"rule_id": "FC-175C36", "spec": {"entry": "(opm < 25)", "side": "long", "hold_months": 12}, "partial": "Management guidance and target EBITDA margin not directly testable; using operating margin as proxy.", "model": "openai/gpt-oss-120b"}
 {"rule_id": "FC-FAB9E1", "spec": null, "partial": "Technical lock‑in expiry timing cannot be tested with fundamentals.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-E9E580", "spec": null, "partial": "IT and Realty sector filtering and premium housing demand metrics are not available in the fundamental variables.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "AI-CBA518", "spec": null, "partial": "Scheduled Commercial Banks sector filtering and non-food credit growth are not available in the fundamental variables.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "AI-55D5CE", "spec": null, "partial": "Defense sector order backlog data is not available in the fundamental variables.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "AI-B68650", "spec": null, "partial": "Alcoholic Beverages sector filtering is not available; tested core top-line/operating growth metrics.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "AI-5D136A", "spec": null, "partial": "IT sector filtering and specific company names not available; tested growth criteria.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "AI-40C53C", "spec": null, "partial": "Semiconductor, data center, AI infrastructure, and power/cooling limitations are not available in the fundamental variables.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "AI-8867ED", "spec": null, "partial": "IT services sector and AI headcount impact are not available in the fundamental variables.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "AI-C9CFC1", "spec": null, "partial": "Gold ETF, physical gold, and taxation holding periods are not applicable to stock fundamentals.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "AI-C2E93B", "spec": null, "partial": "SGB secondary market pricing and taxation rules are not applicable to stock fundamentals.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "AI-BC96EF", "spec": null, "partial": "Specific stock price level (Rs 4,233) and future estimated P/E are not testable via current annual fundamental variables.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "AI-194673", "spec": null, "partial": "Based on brokerage target price and future EPS upgrades not available in annual fundamentals.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "AI-29BBD5", "spec": null, "partial": "Based on brokerage target price and future EPS upgrades not available in annual fundamentals.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "AI-073312", "spec": null, "partial": "Based on specific corporate news/scheme selection (coal gasification plant) not present in fundamentals.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "AI-B7A9F9", "spec": null, "partial": "Based on specific loan agreement news with NTPC Mining and Sinnar Thermal Power.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "AI-2A20DD", "spec": null, "partial": "Sector-only allocation (Pharmaceuticals overweight, IT/FMCG/Oil & Gas/Railway PSU underweight) without sector classification in data.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "AI-2698F5", "spec": null, "partial": "Qualitative categories (large private banks, select PSU banks, well-capitalised NBFCs) requiring banking-specific metrics and sector tags.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "AI-3DD0D2", "spec": null, "partial": "Sector-only rule for Healthcare & Pharmaceuticals without sector classification in data.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "AI-63B73B", "spec": null, "partial": "Sector/theme-based investing (Manufacturing, Industrial Capex, Power & Transmission) without sector tags.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "AI-0D91CC", "spec": null, "partial": "Requires IT sector classification, future earnings upgrades, deal conversions, and AI-demand metrics not in fundamentals.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "AI-A07ED5", "spec": null, "partial": "Foreign stock (Amazon/AMZN) and specific stake/valuation data (Anthropic stake) not in Indian stock fundamentals.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "AI-DBAB2C", "spec": null, "partial": "10-year valuation range and search slowdown fear are not testable with yearly fundamental variables.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "AI-EF616A", "spec": {"entry": "(pe < 10) & (np_g > 15)", "side": "long", "hold_months": 12}, "partial": "10x PE target used as proxy for valuation drop; core investment banking market share gain approximated by strong profit growth.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "AI-4271EB", "spec": {"entry": "(rev_g > 15) & (pb < 2)", "side": "long", "hold_months": 12}, "partial": "Fast organic net new asset growth approximated by revenue growth; 10-year low PE not directly testable, substituted with low price-to-book.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "AI-EDE351", "spec": {"entry": "(pe < 15) & (np_g >= 30)", "side": "long", "hold_months": 12}, "partial": "P/E drop to 15x tested as pe < 15; 30-40% earnings growth tested via net profit growth.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "AI-A477EA", "spec": {"entry": "(rev_g > 20) & (np_g > 20)", "side": "long", "hold_months": 12}, "partial": "Custom in-house chip manufacturing and data center demand are qualitative/sector-specific and not testable with standard fundamentals; tested via high revenue and profit growth.", "model": "gemini-3.5-flash-lite"}
