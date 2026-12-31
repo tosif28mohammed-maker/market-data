@@ -1,5 +1,5 @@
 # Source study — todo (कुछ भी भूलना नहीं)
-Updated: 2026-12-31 raat Budhvaar deep doosra hissa (r535-r543)
+Updated: 2026-12-31 21:11 source run (r546-r547)
 
 ## Robot (GitHub) — दिया हुआ
 - [x] 22 Nov 22:15 Tosif: **पहले किताबें, YouTube बाद में.** gemini_reader अब: Tosif links → books (हर run 8 हिस्से तक) → YouTube queue सिर्फ़ सारी किताबें ख़त्म होने के बाद. World scan reader के बाद.
@@ -883,3 +883,8 @@ Updated: 2026-12-31 raat Budhvaar deep doosra hissa (r535-r543)
 - [ ] i460 mom_paper beech-mahine catch-up vs rukna — replay.
 - [ ] mom_history 29 Dec value 24 Dec jaisi (96,023) — basi bhaav to nahi? mom_paper.py ka price source jaanchna.
 - [ ] G-SHIPPING: GESHIP/SCI data (pehle universe500 u1000 dekho) → Hormuz/Brent jhatka GESHIP excess.
+
+## 31 Dec 21:11 source run (r546-r547)
+- [x] r546 RSI50+3% scan, r547 15-min RSI divergence — dono बेकार
+- [ ] Naye Google News feeds (BS opinion, IE explained, IMF) — 1-2 Jan collector_status me items aaye ya nahi; PIB RSS fail — URL badlo (pib.gov.in RssMain ModId) ya Google News site:pib.gov.in
+- [ ] G-ASM (data_gaps): ASM/LT-ASM itihaas aane par AI-8788C2 test; AI-F2B441 G-FNOADD ke saath

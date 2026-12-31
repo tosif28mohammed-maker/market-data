@@ -866,3 +866,11 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - Books: MOM 31 Dec rebalance → cash (niyam: EW basket 200DMA neeche) theek; CHAMPION-3/IPO/breadth/intra update ho rahe; COMBO-MID, M52, PLAYBOOK 1-6 Jan ke pehle saude ka intezaar; r318 Shanivaar. Chhoti shanka: MOM value 29 Dec = 24 Dec (96,023) — basi bhaav?
 - Naye idea: i459 (Feb 2026 STT badhotri HEDGE_IC kharch me), i460 (beech-mahine catch-up rebalance). Chain crude-users: Hormuz → bhaada/beema kadi; data gap G-SHIPPING. Event log +5.
 - काम का: kuch naya nahi; champion/PLAYBOOK/paper nahi badla.
+
+## 31 Dec 2026 21:11 source run (r546-r547)
+- Robot: collector 100 source, 373 naye (262 rakhe); lagataar fail feeds BS Opinion, IE Explained, IMF blog, Quant India → type off, 3 Google News vikalp jode (trial). PIB fail (dekhna). AI padhai chalu (rules_ai 31 Dec 234 niyam).
+- 234 AI-niyam dekhe, 14 claim-pankti darj (~60 level tips chhode; VCP/Qullamaggie/death cross/ORB short/gold-DXY/BB option parivaar pehle se jaanche).
+- r546 AI-190CA4 ET 'RSI Trending Up' (RSI 50 cross + >3% din): survfree rank1-500 n36.6k, 20d excess DEV −0.47% t−5.7, HOLD −0.28; portfolio CAGR 5.4 vs EW 12.9 → बेकार (ulta, short-term palat).
+- r547 AI-75526B Nifty 15-min RSI bullish divergence: DEV n550 −0.038%/saude t−2.0 jeet 31%, HOLD −0.065 → बेकार.
+- Data gap naya: G-ASM (ASM/LT-ASM suchi itihaas) for AI-8788C2; AI-F2B441 G-FNOADD par ruka.
+- काम का: kuch nahi; champion/PLAYBOOK/paper nahi badla. Notebook research/r546-r547 + d10.last_source_summary.
