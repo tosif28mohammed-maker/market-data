@@ -874,3 +874,4 @@ Updated: 2026-12-31 raat Budhvaar deep doosra hissa (r535-r543)
 - [x] r543 covered call (FC-975B8E/AI-3A9C8E) बेकार (return kam), 1x2 ratio AI-B435A3 बेकार
 - [ ] Baaki option niyam (test_queue waiting ~140): agle Budhvaar deep run me HF data (/home/claude/hf/opt, vigneshvi) dobara download karke batch; data seema ATM±10, agla mahina/agla hafta nahi
 - [ ] Agla deep run: i457 (OFS 2005-15 data), HISSA 4 balance-sheet (G-BALSHEET), r318 paper H26 shadow (Tosif haan par), AI-0A4BFB butterfly
+- (31 Dec) Shariah filter: decision.py me laga (data/shariah.csv). Baaki: playbook/M52/R318/value lists me bhi shariah nishaan lagana; asli Nifty500 Shariah index list se cross-check (data_gaps).

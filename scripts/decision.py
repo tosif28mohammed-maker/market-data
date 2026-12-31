@@ -143,6 +143,16 @@ D = pd.DataFrame(rows, columns=['symbol', 'liq', 'score', 'families', 'fam', 'cl
 if len(D):
     D = D.sort_values(['score', 'families', 'ret52'], ascending=False)
 D.to_csv(os.path.join(R, 'data', 'decision.csv'), index=False)
+# 31 Dec 2026 Tosif HAA: sirf shariah-compliant sujhav (scripts/shariah.py). NO -> kharid se bahar; DOUBT/UNKNOWN -> nishaan
+try:
+    import importlib.util as _iu; _sp = _iu.spec_from_file_location('shariah', os.path.join(R, 'scripts', 'shariah.py')); _sh = _iu.module_from_spec(_sp); _sp.loader.exec_module(_sh)
+    SH = _sh.build().shariah
+except Exception as e:
+    print('shariah', e); SH = pd.Series(dtype=str)
+SHN = set(SH[SH == 'NO'].index)
+if len(D):
+    D['shariah'] = D.symbol.map(SH).fillna('UNKNOWN'); D.to_csv(os.path.join(R, 'data', 'decision.csv'), index=False)
+    D = D[~D.symbol.isin(SHN)]
 buy = D[(D.score >= cfg['min_score']) & (D.families >= cfg['min_families']) & (D.results == '')] if len(D) else D
 wait_res = D[(D.score >= cfg['min_score']) & (D.families >= cfg['min_families']) & (D.results != '')] if len(D) else D
 
@@ -163,6 +173,7 @@ for h in Hd.itertuples():
     if h.symbol in BALL: act += f' | ⚠️ bonus/split ex {BALL[h.symbol]}: ex से पहले (cum दिन) बेचो — बाद में ~-6% (f71)'
     res = soon.get(h.symbol); act += (f' | ⚠️ नतीजे {res:%d %b}' if res is not None and not pd.isna(res) else '')
     act += ttnote(h.symbol)
+    act += ('' if SH.get(h.symbol) == 'OK' else f' | shariah: {SH.get(h.symbol, "UNKNOWN")}')
     hl.append(f'- **{h.symbol}** {h.qty} @{h.avg} → {p:.2f} ({pnl:+.1f}%): {act}')
 
 T = pd.Timestamp(last) + pd.offsets.BDay(1)
@@ -176,7 +187,7 @@ if os.path.exists(op):
 L += ['', f"## खरीद (2+ अलग signal एक साथ, score ≥{cfg['min_score']}; ₹{cfg['per_trade']:,} प्रति शेयर; समय 2:15-3:25 PM)"]
 if len(buy):
     for r in buy.head(cfg['max_new_per_day']).itertuples():
-        L.append(f"- **{r.symbol}** ({r.liq}) score {r.score}: LIMIT {r.qty} @{r.entry} | stop {r.stop} (close पर) | target {r.target if r.target else '20 दिन review'} — {r.why}")
+        L.append(f"- **{r.symbol}** ({r.liq}){'' if SH.get(r.symbol)=='OK' else ' [shariah: '+str(SH.get(r.symbol,'UNKNOWN'))+']'} score {r.score}: LIMIT {r.qty} @{r.entry} | stop {r.stop} (close पर) | target {r.target if r.target else '20 दिन review'} — {r.why}")
 else:
     L.append('- आज कोई शेयर 2+ signal वाला नहीं — नई खरीद नहीं')
 if len(wait_res):
