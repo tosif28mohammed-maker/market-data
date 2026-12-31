@@ -1,4 +1,4 @@
-# Aaj kya hai — robot ka ek page (01 Jan 2027, 00:19 IST)
+# Aaj kya hai — robot ka ek page (01 Jan 2027, 02:27 IST)
 
 Yeh page khud banta hai (scripts/aaj_report.py). Sirf saar; poori jaankari har line ki file me.
 
@@ -9,14 +9,14 @@ Yeh page khud banta hai (scripts/aaj_report.py). Sirf saar; poori jaankari har l
 - ✅ bhav Nifty/index: 31 Dec
 - ⚠️ bhav sab share (faisla isi se): 30 Dec — 31 Dec ka chahiye tha (chhutti ho to theek)
 - ✅ bhav Nifty 5-min: 31 Dec
-- ✅ faisla (holdings + khareed): 31 Dec 02:15
-- ✅ chhanti khabar: 31 Dec 13:47
-- ✅ kyun card: 31 Dec 00:05
-- ✅ andaza: 31 Dec 00:05
-- ✅ saste share: 31 Dec 00:05
-- ✅ bada mauka (futures paper): 31 Dec 00:05
+- ✅ faisla (holdings + khareed): 01 Jan 00:20
+- ✅ chhanti khabar: 01 Jan 01:12
+- ✅ kyun card: 01 Jan 00:20
+- ✅ andaza: 01 Jan 00:20
+- ✅ saste share: 01 Jan 00:20
+- ✅ bada mauka (futures paper): 01 Jan 00:20
 - ✅ intraday paper: 31 Dec 20:27
-- ✅ IPO faisla-patra: 31 Dec 22:34
+- ✅ IPO faisla-patra: 01 Jan 00:34
 - ✅ paper scoreboard: 26 Dec 23:01
 - ✅ niyam jaanch (saaf data): 31 Dec 11:49
 
@@ -33,7 +33,7 @@ Mode:  😐 शांत | Nifty 25,259 (200 DMA ऊपर: पूरा size) |
 - pending: BUY MAHABANK ? @95 (GTT) — 18 Nov banaya; matra user se poochhni; bhare to stop 82 close (penny niyam -15 pct) target ~110; ACHHA SASTA list
 
 ## 3. Aaj khareed (2+ signal)
-- **NAVINFLUOR** (A) score 6: LIMIT 1 @11345.2 | stop 10210.7 (close पर) | target 11757.8 — सबसे मज़बूत RS + 52w high पास (f62); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); steady riser (f48); 52w +99% (f43/f58); (sirf jaankari, score nahi) | Tickertape (2026-12-14): ✅ MF khareed rahe (3m)
+- **NAVINFLUOR** (A) score 6: LIMIT 1 @11344.2 | stop 10209.8 (close पर) | target 11757.8 — सबसे मज़बूत RS + 52w high पास (f62); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); steady riser (f48); 52w +99% (f43/f58); (sirf jaankari, score nahi) | Tickertape (2026-12-14): ✅ MF khareed rahe (3m)
 - **CUPID** (A) score 5: LIMIT 51 @292.1 | stop 262.9 (close पर) | target 424.8 — uptrend में 2-3 दिन गिरावट, RSI2 3 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); daily 20 DMA से -31%; 52w +209% (f43/f58); ⚠️ 5 दिन में volume 2x के साथ -5%+ गिरा = खबर वाली गिरावट, खबर जाँचो (f41); (sirf jaankari, score nahi: kharcha ke baad 2017-26 mein +0.3..0.5%/m, t<2) is mahine ka apna mausam: pichhle 5 saal isi mahine bazaar se ausat +16.0%, 3/5 saal upar (f81); (sirf jaankari, score nahi) | Tickertape (2026-12-14): analyst kam
 - **SPORTKING** (A) score 5: LIMIT 68 @219.8 | stop 197.8 (close पर) | target 244.0 — uptrend में 2-3 दिन गिरावट, RSI2 8 (f52); 4H अपने MA से बहुत नीचे (f56); daily 20 DMA से -10%; 52w +144% (f43/f58); (sirf jaankari, score nahi) | Tickertape (2026-12-14): analyst kam
 - **LAURUSLABS** (A) score 5: LIMIT 5 @2631.3 | stop 2368.2 (close पर) | target 2805.4 — uptrend में 2-3 दिन गिरावट, RSI2 9 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); steady riser (f48); 52w +143% (f43/f58); ⚠️ 5 दिन में volume 2x के साथ -5%+ गिरा = खबर वाली गिरावट, खबर जाँचो (f41)
@@ -56,22 +56,15 @@ Mode:  😐 शांत | Nifty 25,259 (200 DMA ऊपर: पूरा size) |
 - Kachchi list (survivor-bias wala data, sirf ishara): study/group_retest/summary.md
 
 ## 6. Badi khabar (Groq chhanti, taakat ≥4)
-- [5/none] PAPTECH: Paptech Corp Q2 Results 2026 - Find Paptech Corp Q2 Earnings Result | Paptech Corp Q2 results - Livemint  
-- [5/positive] WEWORK: WeWork India Q2FY27 Results: EBITDA up 37.6% YoY, net cash turns positive - scanx.trade  
-- [5/positive] Finance: Foreign strategic capital, consolidation and AI to reshape India's financial sector in 2027 after deals worth nearly INR 1 lakh crore in 2026: Equ
-- [5/mixed] defence: 3 defence stocks in the global rush for 155mm shells. One just won a Rs 3,400 cr export deal - The Financial Express
-- [5/positive] solar: Solar Industries Secures ₹3,400 Crore Defence Export Orders for Delivery to International Clients Over Five Years - Kotak Neo
-- [5/positive] Solar Industries: Solar Industries shares close at day’s high as company bags ₹3,400 crore order; check details - Upstox
+- [5/positive] HINDCOP: Hindustan Copper shares rally 10% as red metal prices soar after Trump slaps 15% tariff on refined copper - The Economic Times
+- [5/positive] HINDCOP: Trump's 15% refined copper tariff sends MCX futures up 7%, Hindustan Copper shares rally - BigGo Finance
+- [5/positive] solar/defence: Solar Industries Secures ₹3,400 Crore Defence Export Orders for Delivery to International Clients Over Five Years - Kotak Neo
+- [4/positive] Overall: Why Is the Stock Market Up Today? Sensex Jumps Over 700 Points, Nifty Crosses 25,450 as Four Factors Lift Sentiment - Kotak Neo
+- [4/negative] Metals,Consumer: Sensex Today | Stock Market Highlights: Sensex ends 623 pts lower, Nifty below 25,100; metals, consu - IndiaIPO
+- [4/positive] HINDALCO: Hindalco shares rise 5% amid rally in Sensex, Nifty | Experts remain bullish; check target, stop-loss, returns - Livemint
 
 ## 7. IPO
-- Conceptia Technologies Limited (CONCEPTIA) SME | Rs.77 to Rs.81 | band 30-Dec-2026
-  Ishara: SME — r518 niyam lagu nahi; bada lot, kam liquidity, sirf jaankari
-- Oswal Cables Limited (OSWALCABLE) Mainboard | Rs.100 to Rs.106 | band 30-Dec-2026
-  Ishara: SKIP — QIB kamzor; itihaas me sikka uchhal, 11-13% baar 10%+ ghaata
-- Shriram Food Industry Limited (SFIL) Mainboard | Rs.52 to Rs.57 | band 30-Dec-2026
-  Ishara: APPLY 1 lot ho sakta — 68-87% baar munafa; business/valuation bhi dekho
-- Transline Technologies Limited (TRANSLINE) Mainboard | Rs.252 to Rs.265 | band 30-Dec-2026
-  Ishara: SKIP — QIB kamzor; itihaas me sikka uchhal, 11-13% baar 10%+ ghaata
+- koi khula IPO nahi
 
 ## 8. Aapse kya chahiye
 - Khule kaam: 8 (poori list: study/ai/TOSIF_LIST.md)

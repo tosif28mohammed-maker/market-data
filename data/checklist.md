@@ -22,7 +22,7 @@
 - 52w trend 60%+ वाले 121 शेयर (अगले 6-12 महीने बाज़ार से +3..5%, f43/f58) — ऊपर की सूचियों को इनसे मिलाओ
 
 ## 3b. छोटे timeframe (1H / 2H / 3H / 4H) — अपने MA से बहुत नीचे = खरीद ज़ोन (f56)
-- अभी ज़ोन में (200 DMA ऊपर, 52w ≥0): 51 शेयर. सबसे ज़्यादा timeframe एक साथ:
+- अभी ज़ोन में (200 DMA ऊपर, 52w ≥0): 52 शेयर. सबसे ज़्यादा timeframe एक साथ:
   - SETL: 1H+2H+3H+4H | भाव 502.95 | बेच (MA) ~547.96 | 52w +256%
   - CUPID: 1H+2H+3H+4H | भाव 204.25 | बेच (MA) ~378.93 | 52w +209%
   - ACUTAAS: 1H+2H+3H+4H | भाव 4252.9 | बेच (MA) ~4422.94 | 52w +154%
@@ -35,7 +35,7 @@
   - AKUMS: 1H+2H+3H+4H | भाव 903.0 | बेच (MA) ~939.49 | 52w +100%
   - NAVINFLUOR: 1H+2H+3H+4H | भाव 11149.0 | बेच (MA) ~11757.75 | 52w +99%
   - TFCILTD: 1H+2H+3H+4H | भाव 99.9 | बेच (MA) ~153.16 | 52w +93%
-- ज़ोन के पास (2% के अंदर) — यहाँ LIMIT BUY लगा सकते हो: DHANBANK 1H EMA50 @37.19; ROSSTECH 1H EMA50 @1535.56; DALMIASUG 4H EMA10 @468.56; ACUTAAS 1H EMA50 @4250.64; ROTO 4H SMA20 @74.16; GUFICBIO 1H EMA50 @391.54; PARAS 1H SMA50 @1480.19; GALAPREC 4H EMA10 @1347.9; ORCHPHARMA 4H SMA20 @1011.98; AZAD 4H EMA10 @2546.88
+- ज़ोन के पास (2% के अंदर) — यहाँ LIMIT BUY लगा सकते हो: ROSSTECH 1H EMA50 @1535.6; DHANBANK 1H EMA50 @37.18; DALMIASUG 4H EMA10 @468.53; ACUTAAS 1H EMA50 @4250.42; GUFICBIO 1H EMA50 @391.53; ORCHPHARMA 4H SMA20 @1012.56; GALAPREC 4H EMA10 @1347.7; PARAS 1H SMA50 @1478.83; AZAD 4H EMA10 @2546.52; JAYKAY 4H SMA20 @196.3
 - नियम: 4H SMA20 और 1H EMA50 पक्के (2021-26 + Nov23 दोनों में); 2H/3H अभी जाँच बाकी. बेच = उस MA पर, या 20 कारोबारी दिन; stop -8%. MA को ऊपर पार करना (cross) = फेल, उस पर नहीं खरीदना.
 
 ## 3c. Option / Future — सिर्फ़ सुरक्षित (defined-risk)

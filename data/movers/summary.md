@@ -9,12 +9,12 @@ UP       426           4          16       18
 
 ## Wajah (sab din)
 cause
-pata nahi (khabar nahi mili)    338
-nateeje (results)               221
+pata nahi (khabar nahi mili)    335
+nateeje (results)               222
 deal / M&A / stake               56
 order / contract                 52
 poora sector                     50
-brokerage call / target          37
+brokerage call / target          39
 regulator / court / FDA          31
 poora bazaar                     27
 sector / policy                  21
