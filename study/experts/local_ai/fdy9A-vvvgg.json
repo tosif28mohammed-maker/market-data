@@ -1,0 +1,51 @@
+{
+ "video_id": "fdy9A-vvvgg",
+ "url": "https://www.youtube.com/watch?v=fdy9A-vvvgg",
+ "title": "RSI + 200 MA Strategy Tested | Rayner Teo | Nifty | Banknifty | Full Results",
+ "channel": "Trader Insights",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-31 09:08",
+ "result": {
+  "video_title": "Street's Strategy - 200 Moving Average Strategy in Nifty and Bank Nifty",
+  "strategy_name": "200 Moving Average Strategy",
+  "strategy_type": "Day Trading",
+  "strategy_tools": [
+   "200 Moving Average",
+   "Entry and Exit Points"
+  ],
+  "strategy_steps": [
+   "Open Trading",
+   "Search and Add Nifty and Bank Nifty",
+   "Set 200 Moving Average in Settings",
+   "Set Entry and Exit Points",
+   "No Stop Loss",
+   "Target is the Open Price of the Next Candle",
+   "Clear Exit Rules"
+  ],
+  "example_trades": [
+   {
+    "entry_price": "30",
+    "exit_price": "400",
+    "result": "Profit of 400 points"
+   },
+   {
+    "entry_price": "50",
+    "exit_price": "400",
+    "result": "Loss of 400 points"
+   }
+  ],
+  "strategy_performance": {
+   "total_trades": 88,
+   "profit_trades": 74,
+   "loss_trades": 14,
+   "win_percentage": 84.1
+  },
+  "strategy_notes": [
+   "First negative point is a moment where you lose 58000",
+   "Second negative point is a moment where you gain 36000",
+   "Frequency of trades is 89 from Nifty and Bank Nifty start"
+  ],
+  "recommendation": "Not fully recommended, but can be a good option for beginners to check Nifty and Bank Nifty options"
+ }
+}
