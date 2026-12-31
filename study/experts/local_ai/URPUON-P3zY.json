@@ -1,0 +1,36 @@
+{
+ "video_id": "URPUON-P3zY",
+ "url": "https://www.youtube.com/watch?v=URPUON-P3zY",
+ "title": "IBS - Internal Bar Strength Trading STRATEGY (Statistic & Backtest)",
+ "channel": "Quantified Strategies",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-31 09:31",
+ "result": {
+  "title": "IBS - Internal Bar Strength Trading STRATEGY (Statistic & Backtest)",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Backtesting on QQQ ETF showed a 12%+ annual return with an average trade profit of 0.79% and an average of 7 trading days per trade. The maximum drawdown was 21%, which is better than 'buy and hold'.",
+   "2-day IBS average showed a strategy with simple rules: buy when 2-day IBS is below 0.25 and sell when 2-day IBS is above 0.75. Backtesting on XLP ETF showed an equity curve consistently growing, with equity reaching 413,000. 131 trades provided an annualized 6.3% return, but only 33% of the time was invested, allowing to avoid the worst drawdowns.",
+   "Combining 3-day RSI with IBS indicator for S&P 500 showed a strategy with buy when 3-day RSI is below 30 and IBS is below 0.2, and sell when closing high or IBS is above 0.9. Seven profitable trades and two losing trades out of nine trades demonstrated the potential of the strategy."
+  ],
+  "rules": [
+   {
+    "rule": "When IBS is below 0.1, buy; when IBS is above 0.9, sell. Backtesting on QQQ ETF showed a 12%+ annual return with an average trade profit of 0.79% and an average of 7 trading days per trade. The maximum drawdown was 21%, which is better than 'buy and hold'.",
+    "type": "Buy when IBS < 0.1, Sell when IBS > 0.9",
+    "asset": "QQQ ETF"
+   },
+   {
+    "rule": "When 2-day IBS average is below 0.25, buy; when 2-day IBS average is above 0.75, sell. Backtesting on XLP ETF showed an equity curve consistently growing, with equity reaching 413,000. 131 trades provided an annualized 6.3% return, but only 33% of the time was invested, allowing to avoid the worst drawdowns.",
+    "type": "Buy when 2-day IBS < 0.25, Sell when 2-day IBS > 0.75",
+    "asset": "XLP ETF"
+   },
+   {
+    "rule": "When 3-day RSI is below 30 and IBS is below 0.2, buy; when closing high or IBS is above 0.9, sell. Combining 3-day RSI with IBS indicator for S&P 500 showed a strategy with seven profitable trades and two losing trades out of nine trades.",
+    "type": "Buy when 3-day RSI < 30 and IBS < 0.2, Sell when closing high or IBS > 0.9",
+    "asset": "S&P 500"
+   }
+  ]
+ }
+}
