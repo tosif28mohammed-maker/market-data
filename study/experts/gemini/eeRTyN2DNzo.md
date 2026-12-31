@@ -1,23 +1,20 @@
 # 2027 Market Outlook: CA Lalit Kumar Mundhra on Metal Picks, Yes Bank & Gold Stocks Amid Fed Hikes
-स्रोत: transcript: Republic World · https://www.youtube.com/watch?v=eeRTyN2DNzo · Gemini ने पढ़ा 2026-12-31 19:44 UTC
+स्रोत: transcript: Republic World · https://www.youtube.com/watch?v=eeRTyN2DNzo · Gemini ने पढ़ा 2026-12-31 21:55 UTC
 
 ## Point-by-point
-- Nifty is maintaining its 50 EMA support around 25,050 and can give a massive move before the budget.
-- Metal stocks and sector require 2 to 3 days of follow-up to confirm if the strength is real or just news-based, as they are below key moving averages.
-- Bank Nifty is consolidating in a 2,000 to 3,000 point range since 23rd November; once 62,800 to 62,900 is crossed, it can travel towards all-time highs.
-- Private sector banks (ICICI Bank, Kotak Bank, HDFC Bank) are favored over PSU banks on charts.
-- Yes Bank should only be bought if it closes above 21.5 on a weekly basis, with targets at 25 and 27; otherwise, avoid it ('buy on rumor, sell on news').
-- PSU and cyber-security exposed banks (Bank of Maharashtra, BOI) should be avoided until management commentary on monetary loss and privacy issues is reviewed during upcoming results.
-- India VIX rising and PCR at 0.71 indicate holiday hedging ahead of the new year, not immediate bearish positioning, provided Nifty holds its 50 EMA.
-- If Nifty closes below its 50 EMA, it is set for 24,800 levels; if it stays above, focus on 25,300 to 25,500.
-- Gold loan companies (Manappuram and Muthoot) are holding their 200-week moving average (around 230 for Manappuram); expect a bounce as long as this level is maintained despite weak structures.
-- Copper and base metal rally is a short-term short covering bounce due to heavy prior shorting and Dollar Index (DXY) hovering near 107 multi-month highs.
-- Hindustan Copper took support at its 200-week moving average (which it has maintained since 2021), driving a steep bounce alongside news, whereas Hindalco and Vedanta remain below key moving averages on weekly timeframes and should be avoided.
-- Adani Enterprises is down ~15% since December due to GQG selling with no revival signs; critical support lies at 2,100 and 2,050 levels, and a breach signals much lower levels.
+- Nifty 50 ko 50 EMA support (lagbhag 25,050) ke upar dekhna chahiye; jab tak iske upar hai, 25,300 se 25,500 ki taraf move aa sakta hai, lekin yadi 50 EMA ke niche close ho gaya toh index 24,800 ke levels tak gir sakta hai.
+- Metal stocks aur sector me achanak tezi ke baad kam se kam 2 se 3 din ka follow-up dekhna chahiye kyunki technical charts par ye key moving averages ke niche hain.
+- Bank Nifty 23 November se 2,000 se 3,000 points ki range me consolidate kar raha hai; 62,800 - 62,900 ke level ke upar break out hone par yeh all-time high ki taraf travel kar sakta hai.
+- Private banking space me ICICI Bank, Kotak Bank aur HDFC Bank top picks hain, jabki PSU banks se door rehne ki salah di gayi hai.
+- Yes Bank me 'buy on rumor, sell on news' dekhne ko mila hai; isme tabhi kharidaari karein jab yeh weekly basis par 21.5 ke upar close ho, jisse 25 aur 27 ke targets mil sakein.
+- Gold loan companies jaise Manappuram aur Muthoot Finance ke charts weak hain, lekin ye apne 200-week moving average (Manappuram ke liye lagbhag 230 levels) par support le rahe hain, isliye jab tak yeh maintain hai, bounce ki ummeed ki ja sakti hai.
+- Copper aur base metals ki tezi ek short-covering rally hai kyunki pichle 10-15 dino se heavy shorting thi aur Dollar Index (DXY) 107 ke upar multi-month highs par hai.
+- Hindustan Copper ne 200-week moving average (jo 2021 se maintain hai) par support lekar bounce kiya hai, jabki Hindalco aur Vedanta ke weekly charts key moving averages ke niche hone ke karan avoid karne chahiye.
+- Adani Enterprises me GQG ki selling ke chalte 15% ki giravat aayi hai aur isme 2,100 - 2,050 ka critical support hai; iske tutne par stock aur niche ja sakta hai.
 
 ## Niyam
-- [new/yes] Nifty long setup on 50 EMA: Buy/hold when Nifty maintains 50 EMA support around 25,050 with upside targets towards 25,300-25,500, and exit/bearish below 50 EMA towards 24,800. | entry: Number nahi diya | exit: 25,300 - 25,500 | stop: 50 EMA close below (approx 25,050)
-- [new/yes] Bank Nifty breakout buy: Enter long when Bank Nifty crosses and sustains above 62,800 - 62,900 range following consolidation. | entry: Above 62,800 - 62,900 | exit: All-time high | stop: Number nahi diya
-- [new/yes] Yes Bank weekly breakout entry: Buy Yes Bank only if it closes above 21.5 on a weekly basis, with targets at 25 and 27. | entry: Weekly close above 21.5 | exit: 25 and 27 | stop: Number nahi diya
-- [new/yes] Gold loan companies bounce trade: Buy Manappuram or Muthoot for a bounce as long as price holds above its 200-week moving average (approx 230 for Manappuram). | entry: Number nahi diya | exit: Number nahi diya | stop: Close below 200-week moving average
-- [new/yes] Adani Enterprises breakdown short: Short/avoid Adani Enterprises if critical support at 2,100 - 2,050 levels is breached. | entry: Below 2,100 - 2,050 support breach | exit: Number nahi diya | stop: Number nahi diya
+- [new/yes] Nifty 50 me 50 EMA support (lagbhag 25,050) ke upar long position lein aur target 25,300-25,500 rakhein; stop-loss 50 EMA ke niche daily close hone par dein jiska target 24,800 hai. | entry: Nifty 50 ke 50 EMA (approx 25,050) ke upar sustain karne par | exit: 25,300 - 25,500 | stop: 50 EMA ke niche daily close hone par
+- [new/yes] Bank Nifty me 62,800 - 62,900 range ke upar break out hone par long position lein. | entry: Bank Nifty 62,800 - 62,900 range ke upar sustain/cross kare | exit: All-time high levels | stop: Range ke andar wapas lautne par (transcript galat ho sakti hai)
+- [new/yes] Yes Bank me weekly close 21.5 ke upar hone par hi long position banayein, target 25 aur 27 rakhein. | entry: Weekly close > 21.5 | exit: 25 / 27 | stop: Weekly close < 21.5 (transcript galat ho sakti hai)
+- [new/yes] Manappuram Finance ya Muthoot Finance me long position tabhi lein jab stock apne 200-week moving average (jaise Manappuram ke liye 230) ke upar bana rahe. | entry: Stock price 200-week moving average ke upar hold kare | exit: Bounce hone par target number nahi diya | stop: 200-week moving average ke niche close hona
+- [new/yes] Adani Enterprises me 2,100 aur 2,050 ke critical support ke tutne par short position lein ya avoid karein. | entry: Support 2,100 - 2,050 ke breakdown par | exit: Number nahi diya | stop: Support ke upar wapas aana (transcript galat ho sakti hai)

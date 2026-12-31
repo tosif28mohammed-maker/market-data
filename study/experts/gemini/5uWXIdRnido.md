@@ -1,15 +1,16 @@
 # Winning Mean Reversion RSI Trading Strategy for Forex
-स्रोत: transcript: The Transparent Trader · https://www.youtube.com/watch?v=5uWXIdRnido · Gemini ने पढ़ा 2026-12-31 19:44 UTC
+स्रोत: transcript: The Transparent Trader · https://www.youtube.com/watch?v=5uWXIdRnido · Gemini ने पढ़ा 2026-12-31 21:55 UTC
 
 ## Point-by-point
-- RSI indicator ka standard length 14 ke bajaye 6 ya 7 use karein (optimization ke anusaar 6 sabse behtar hai).
-- Overbought level 75 aur Oversold level 25 fixed rakhein (standard 30-70 ke bajaye).
-- Buy entry: RSI pehle 25 ke neeche jaye, aur phir jab agle din close 25 ke upar ho jaye, toh agle din ke open par long position lein.
-- Short entry: RSI pehle 75 ke upar jaye, aur phir jab agle din close 75 ke neeche ho jaye, toh agle din ke open par short position lein.
-- Stop-loss: Fixed 300 pips (ya optimized 300-350 pips) round trip costs (4 pips/costs included) ke sath rakhein.
-- Exit strategy (Bailout / First profitable close): Trade me minimum 2 days (day delay = 2) ke baad, har bar ke close par check karein ki trade profit me hai ya nahi; profit hone par exit kar dein.
-- Trading frequency: Yeh strategy ek asset par saal me 10-15 baar trade karti hai, isliye portfolio diversification ke liye aisi 3-6 strategies ko combine karein.
+- Mean reversion strategy using RSI on the daily chart of GBP/USD forex pair.
+- RSI settings: horizontal lines fixed at 25 (lower) and 75 (upper), while RSI length is optimized (standard length is 14, optimal found is 6).
+- Buy entry rule: RSI must drop below 25 and then close back above 25. Enter long on the open of the next bar.
+- Short entry rule: RSI must rise above 75 and then close back below 75. Enter short on the open of the next bar.
+- Stop-loss: Fixed 300 pips (optimized/tested around 300-350 pips).
+- Exit rule (First profitable close / Bailout with day delay): Maintain the trade for a minimum bar delay (optimized at 2 bars), then check the close of each bar. Exit if in profit on the close; otherwise, hold until the next bar/s or until stop-loss is hit.
+- Trading costs: Included 4 pips round-trip costs per trade in the tests.
+- Trade frequency: Averages 10 to 15 trades per year per asset/strategy.
 
 ## Niyam
-- [new/yes] Daily chart par RSI (length 6) ke 25 ke neeche jaane ke baad 25 ke upar close hone par long entry lein, 300 pips stop loss aur 2-day delay ke baad pehle profitable close par exit karein. | entry: Next bar open when RSI closes above 25 after previously being below 25 | exit: First profitable close after a minimum 2-bar/day delay | stop: Fixed 300 pips stop loss
-- [new/yes] Daily chart par RSI (length 6) ke 75 ke upar jaane ke baad 75 ke neeche close hone par short entry lein, 300 pips stop loss aur 2-day delay ke baad pehle profitable close par exit karein. | entry: Next bar open when RSI closes below 75 after previously being above 75 | exit: First profitable close after a minimum 2-bar/day delay | stop: Fixed 300 pips stop loss
+- [new/yes] GBP/USD daily long setup: Enter when RSI(6) drops below 25 and then closes above 25, exit on first profitable close after a 2-day delay with a 300-pip stop loss | entry: Open of the next bar after RSI crosses back above 25 (having been below 25) | exit: First profitable close of the bar after a minimum 2-bar delay | stop: 300 pips fixed
+- [new/yes] GBP/USD daily short setup: Enter when RSI(6) rises above 75 and then closes below 75, exit on first profitable close after a 2-day delay with a 300-pip stop loss | entry: Open of the next bar after RSI crosses back below 75 (having been above 75) | exit: First profitable close of the bar after a minimum 2-bar delay | stop: 300 pips fixed

@@ -1,15 +1,15 @@
 # Nifty Super Scalp Strategy for Beginners
-स्रोत: Dhan (YouTube) · https://www.youtube.com/watch?v=nIpQjuBVVwU · Gemini ने पढ़ा 2026-12-31 19:44 UTC
+स्रोत: Dhan (YouTube) · https://www.youtube.com/watch?v=nIpQjuBVVwU · Gemini ने पढ़ा 2026-12-31 21:55 UTC
 
 ## Point-by-point
-- Nifty ke 3-minute timeframe ke chart par 21 Exponential Moving Average (EMA) ka upyog karein.
-- Subah 11:00 baje se pehle trading ke mauke dhoondhein aur gap-up ya gap-down ke baad pullback par dhyan dein.
-- Jab market 21 EMA ke upar ya neeche chal raha ho, tab ek poori candle 21 EMA ko cross karke opposite side par close honi chahiye.
-- Conservative traders 21 EMA ke cross hone ke baad poori candle ke close hone ka wait karein, jabki aggressive traders closing par hi entry dekh sakte hain.
-- Entry ke liye price pullback ke baad apne previous swing high (buy ke liye) ya swing low (sell ke liye) ko break kare.
-- Stop-loss ko recent swing high/low ya minor point loss (jaise 25-35 points) par rakhein, aur target kam se kam 35-80 points tak set karein.
-- Hiken Ashi (Heikin-Ashi) candles ka upyog karke market ke trend aur exit ko aur zyada refine kar sakte hain.
-- Agar 1-minute chart par JIMM 4X indicator ya custom indicators use karne hon, toh 3-minute EMA pullback aur 1-minute signal ko combine kar sakte hain.
+- Nifty me scalping ke liye 3 minutes ka time frame use karein taaki price action aur indicator signals jaldi mil sakein.
+- Exponential Moving Average (EMA) ke taur par 20-period ya 21-period EMA ko 3-minute Nifty chart par apply karein.
+- Market jab lagatar 21 EMA ke upar ya neeche sustain kar rahi ho, tab ek aisi candle ka intezaar karein jo 21 EMA ko cross karke poori tarah close kare (aggressive trader closing par aur conservative trader poori candle neeche/upar aane par trade dekhein).
+- Pullback ke baad jab market wapas purane trend ki disha me move karna shuru kare aur pichhla swing high (uptrend me) ya swing low (downtrend me) break ho, tab entry lein.
+- Yeh trade setup subah 11:00 AM se pehle banne wale trades par sabse behtar kaam karta hai, jisme morning gap-up ya gap-down ke pullbacks ko carry forward kiya jata hai.
+- Scalping me risk management ke liye dhyan rakhein ki losses hamesha chhote hon (lagbhag 25-35 points) aur profit targets bade hon (35 se 150 points tak).
+- Strategy ko aur refine karne ke liye 3-minute chart par EMA pullback aur green/red candle check karne ke baad 1-minute chart par jaakar custom indicator (jaise JIMM 4X indicator) ya buy/sell signal ke sath execute kar sakte hain.
 
 ## Niyam
-- [new/yes] Nifty ke 3-minute chart par 21 EMA aur price action (swing high/low break) ke sath subah 11:00 baje se pehle intraday scalp trade lein | entry: Price 21 EMA se pullback ke baad recent swing high break kare (buy) ya swing low break kare (sell) | exit: 35 se 100 points ke movement par ya trend reversal par exit karein | stop: 25 se 35 points ke recent swing high/low par
+- [new/yes] Nifty ke 3-minute chart par 21 EMA ka use karein; jab market 21 EMA ke upar sustain karne ke baad pullback dekar apna swing high break kare, tab long position lein. | entry: 3-minute chart par 21 EMA pullback ke baad swing high break hone par | exit: Target ya adverse price reversal par | stop: Lagbhag 25-35 points trailing stop-loss
+- [new/yes] Nifty ke 3-minute chart par 21 EMA ke neeche sustain karne ke baad pullback dekar jab price swing low break kare, tab short position lein. | entry: 3-minute chart par 21 EMA pullback ke baad swing low break hone par | exit: Target ya adverse price reversal par | stop: Lagbhag 25-35 points trailing stop-loss

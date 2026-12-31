@@ -1,20 +1,19 @@
-# Two High Conviction Stocks: Biocon and Belrise Industries Technical & Fundamental Analysis
-स्रोत: 5paisa (YouTube) · https://www.youtube.com/watch?v=XFdrkPUeMrE · Gemini ने पढ़ा 2026-12-31 16:37 UTC
+# Two High Conviction Stocks - Biocon and Belrise Industries Analysis
+स्रोत: 5paisa (YouTube) · https://www.youtube.com/watch?v=XFdrkPUeMrE · Gemini ने पढ़ा 2026-12-31 21:55 UTC
 
 ## Point-by-point
-- Biocon stock is near 52-week high with a +16% gain this month, trading around Rs 430 with entry price Rs 430, stop loss Rs 370 (14% downside), Target 1 Rs 500 (16.3% upside), and Target 2 Rs 540 (25.6% upside).
-- Biocon Q2 FY27 revenue is Rs 4,388.9 crore (up 2.2% YoY), EBITDA margin at 18.9%, H1 FY27 revenue Rs 8,724.9 crore (up 5.9% YoY), and H1 FY27 net profit Rs 182.4 crore (up 57.4% YoY).
-- Biocon Q2 net profit fell less than half to Rs 41.3 crore due to ~5% revenue shifted to October, and Syngene (services) revenue dropped 8.6% YoY to Rs 833 crore.
-- Biocon opportunities include USFDA approval for cancer biosimilar Pebrilzo in November 2026, Pertuzumab supply to Brazil from Q4 FY27, double-digit dollar-term guidance for H2 biosimilars, and ~100 European biologics losing exclusivity by 2032 with 79% having no active rival.
-- Biocon risks include price erosion, late US launch for Pebrilzo (July-Sept 2028), high interest cost of Rs 240 crore every quarter, and regulatory/supply chain bottlenecks impacting near-term bottom-line buffers.
-- Biocon charts show monthly uptrend restarting above 4 rising EMAs, volume above 20-month average, RSI ~58, and weekly/daily charts in bullish alignment.
-- Belrise Industries stock broke out of its 2026 range with a +17% monthly gain, trading near 52-week high of Rs 298, with entry Rs 286.56, stop loss Rs 250 (12.8% downside), Target 1 Rs 350 (22.1% upside), and Target 2 Rs 365 (27.4% upside).
-- Belrise Industries Q2 FY27 revenue grew 16.7% YoY to Rs 2,746.4 crore, net profit up 25.2% YoY to Rs 166.5 crore, manufacturing revenue up 26% YoY to Rs 2,344 crore, and QIP in July 2026 left Rs 739.9 crore net cash.
-- Belrise Industries weaknesses include trading business revenue down ~18% YoY (representing ~15% of sales) and overall EBITDA margin dropping from 12.6% to 12%.
-- Belrise Industries opportunities include expansion into passenger vehicles, commercial vehicles, steering columns, suspension systems, and renewable energy hardware, increasing content per vehicle.
-- Belrise Industries risks include integration of three businesses (Chester Hall UK, Hyva India, Aescal Spain) placing pressure on management bandwidth.
-- Belrise Industries technicals show monthly and weekly breakout above 20-200 EMAs, volume well above average, and RSI at 67-80 showing strong positive relative strength.
+- Biocon: Entry price ₹430, Stop Loss ₹370 (14% downside), Target 1 ₹500 (16.3% upside), Target 2 ₹540 (25.6% upside).
+- Biocon Q2 FY27 revenue ₹4,388.9 crore (+2.2% YoY), EBITDA margin 18.9%, H1 FY27 revenue ₹8,724.9 crore (+5.9% YoY), Net profit ₹182.4 crore (+57.4% YoY).
+- Biocon segment revenue: Biosimilars 63.6%, Generics, and Services (Syngene). Generics Q2 revenue ₹774 crore (+10.4% YoY), EBITDA margin 8%. Syngene revenue ₹833 crore (-8.6% YoY).
+- Biocon catalysts: Cancer biosimilar Pebrilzo USFDA approved in Nov 2026 (US launch Jul-Sep 2028), Pertuzumab supply to Brazil from Q4 FY27, double-digit dollar growth guidance in H2 biosimilars, and Europe biologic exclusivity loss by 2032 with 79% having no active rival.
+- Biocon risks: Q2 net profit dropped over 50% YoY to ₹41.3 crore due to ~5% revenue shift to October, high interest cost of ~₹240 crore every quarter, and near-term bottom-line buffer constrained by regulatory/supply chain hurdles.
+- Biocon technicals: Monthly charts show uptrend restarting above 4 rising EMAs, volume above 20-month average, RSI ~58; weekly charts show price above 20, 50, 100 EMAs (20-week back above 50 and 100), RSI ~61; daily charts show price above 4 EMAs in bullish order, RSI ~67.
+- Belrise Industries: Entry price ₹286.56, Stop Loss ₹250 (12.8% downside), Target 1 ₹350 (22.1% upside), Target 2 ₹365 (27.4% upside).
+- Belrise Industries Q2 FY27 revenue ₹2,746.4 crore (+16.7% YoY), Net profit ₹166.5 crore (+25.2% YoY). Manufacturing revenue ₹2,344 crore (+26% YoY), EBITDA margin 13.5%.
+- Belrise Industries fundamentals: 79.7% manufacturing revenue from two-wheelers and three-wheelers; diversifying into aerospace and defence (Chester Hall UK, Hyva India tipper bodies, Aescal Spain). Post-QIP (July 2026) net cash at ₹739.9 crore.
+- Belrise Industries risks: Trading business revenue dropped ~18% YoY (~15% share of sales), overall EBITDA margin fell to 12% (from 12.6%), and integration of multiple businesses (Chester Hall, Hyva India, Aescal) pressures management bandwidth.
+- Belrise Industries technicals: Weekly charts show breakout from 2026 range near 52-week high (₹298), monthly uptrend continuing with December candle crossing previous swing high ₹268.20 and high volume, RSI 80; daily charts show price above all 4 EMAs in bullish order, RSI 76.
 
 ## Niyam
-- [new/yes] Biocon: Buy at Rs 430, stop loss at Rs 370, target 1 at Rs 500, target 2 at Rs 540 for positional swing trade. | entry: Rs 430 | exit: Target 1: Rs 500, Target 2: Rs 540 | stop: Rs 370
-- [new/yes] Belrise Industries: Buy at Rs 286.56, stop loss at Rs 250, target 1 at Rs 350, target 2 at Rs 365 for positional swing trade. | entry: Rs 286.56 | exit: Target 1: Rs 350, Target 2: Rs 365 | stop: Rs 250
+- [new/yes] Biocon: Buy at ₹430, stop loss ₹370, target 1 ₹500, target 2 ₹540 | entry: ₹430 | exit: Target 1 ₹500, Target 2 ₹540 | stop: ₹370
+- [new/yes] Belrise Industries: Buy at ₹286.56, stop loss ₹250, target 1 ₹350, target 2 ₹365 | entry: ₹286.56 | exit: Target 1 ₹350, Target 2 ₹365 | stop: ₹250
