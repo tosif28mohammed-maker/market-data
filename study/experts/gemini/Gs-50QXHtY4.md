@@ -1,5 +1,5 @@
 # TIP297: Warren Buffett & The 2020 Berkshire Hathaway Shareholders Meeting Part 1
-स्रोत: transcript: The Intrinsic Value Podcast [local qwen2.5:7b] · https://www.youtube.com/watch?v=Gs-50QXHtY4 · Gemini ने पढ़ा 2026-12-30 22:29 UTC
+स्रोत: transcript: The Intrinsic Value Podcast [local qwen2.5:7b] · https://www.youtube.com/watch?v=Gs-50QXHtY4 · Gemini ने पढ़ा 2026-12-31 00:18 UTC
 
 **काम का नहीं:** The transcript does not contain any specific trading or investing rules.
 

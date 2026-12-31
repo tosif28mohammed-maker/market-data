@@ -1,5 +1,5 @@
 # Long Term Investment के 5 मंत्र | ये सीख लिया तो बाजार से बड़ा पैसा छापोगे | stock market classes smc
-स्रोत: transcript: STOCK MARKET CLASSES [local qwen2.5:7b] · https://www.youtube.com/watch?v=V8Lgr8Tljxw · Gemini ने पढ़ा 2026-12-30 22:29 UTC
+स्रोत: transcript: STOCK MARKET CLASSES [local qwen2.5:7b] · https://www.youtube.com/watch?v=V8Lgr8Tljxw · Gemini ने पढ़ा 2026-12-31 00:18 UTC
 
 ## Point-by-point
 - Video mentions long-term investing, but does not provide specific rules or numbers.

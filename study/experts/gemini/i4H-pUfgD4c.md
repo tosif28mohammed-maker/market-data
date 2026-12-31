@@ -1,5 +1,5 @@
 # Your Questions, Anil Singhvi's Answers: What Is the Market Afraid Of? Key Nifty Levels
-स्रोत: transcript: Zee Business [local qwen2.5:7b] · https://www.youtube.com/watch?v=i4H-pUfgD4c · Gemini ने पढ़ा 2026-12-30 22:29 UTC
+स्रोत: transcript: Zee Business [local qwen2.5:7b] · https://www.youtube.com/watch?v=i4H-pUfgD4c · Gemini ने पढ़ा 2026-12-31 00:18 UTC
 
 ## Point-by-point
 - Video mentions Nifty levels and market sentiment, but does not provide specific trading rules.

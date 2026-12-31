@@ -1,5 +1,5 @@
 # Top Bullish Stocks In Focus | Top Calls: इन Stocks पर Experts को क्यों हैं डबल भरोसा? | First Trade
-स्रोत: transcript: CNBC Awaaz. [local qwen2.5:7b] · https://www.youtube.com/watch?v=vi6IN-dO7K4 · Gemini ने पढ़ा 2026-12-30 22:29 UTC
+स्रोत: transcript: CNBC Awaaz. [local qwen2.5:7b] · https://www.youtube.com/watch?v=vi6IN-dO7K4 · Gemini ने पढ़ा 2026-12-31 00:18 UTC
 
 ## Point-by-point
 - Video mentions various stocks and trading strategies but does not provide specific rules or setups.

@@ -1,5 +1,5 @@
 # Ghanshyam Tech Secret Option Buying Strategies | Bank Nifty Trading | Share Market
-स्रोत: transcript: Pushkar Raj Thakur: Stock Market Educator 📈 [local qwen2.5:7b] · https://www.youtube.com/watch?v=CtOhJaYQX0k · Gemini ने पढ़ा 2026-12-30 22:29 UTC
+स्रोत: transcript: Pushkar Raj Thakur: Stock Market Educator 📈 [local qwen2.5:7b] · https://www.youtube.com/watch?v=CtOhJaYQX0k · Gemini ने पढ़ा 2026-12-31 00:18 UTC
 
 ## Point-by-point
 - Explains basic chart reading without complex indicators

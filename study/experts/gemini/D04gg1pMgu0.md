@@ -1,5 +1,5 @@
 # 9-21 EMA Intraday Trading Strategy - Lesson 1 | Secret to avoid Stoploss
-स्रोत: transcript: Trade Hunter [local qwen2.5:7b] · https://www.youtube.com/watch?v=D04gg1pMgu0 · Gemini ने पढ़ा 2026-12-30 22:29 UTC
+स्रोत: transcript: Trade Hunter [local qwen2.5:7b] · https://www.youtube.com/watch?v=D04gg1pMgu0 · Gemini ने पढ़ा 2026-12-31 00:18 UTC
 
 ## Point-by-point
 - Explains the use of 9-21 EMA strategy in 3-minute timeframe, focusing on avoiding stoplosses and capturing targets.

@@ -1,5 +1,5 @@
 # ZOMATO vs ASIAN PAINTS Valuation | Lessons from Rakesh Jhunjhunwala Ji
-स्रोत: transcript: Vikas Agrawal  [local qwen2.5:7b] · https://www.youtube.com/watch?v=IrfTBVVqLxE · Gemini ने पढ़ा 2026-12-30 22:29 UTC
+स्रोत: transcript: Vikas Agrawal  [local qwen2.5:7b] · https://www.youtube.com/watch?v=IrfTBVVqLxE · Gemini ने पढ़ा 2026-12-31 00:18 UTC
 
 **काम का नहीं:** The video focuses on valuation lessons and does not provide specific trading/investing rules.
 

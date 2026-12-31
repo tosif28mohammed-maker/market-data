@@ -1,14 +1,14 @@
 # India's Next Big Pharma Opportunity? 3 Stocks to Watch in 2027
-स्रोत: transcript: RangaOne Finance By Sanika · https://www.youtube.com/watch?v=uLVPZOsDhZE · Gemini ने पढ़ा 2026-12-30 22:29 UTC
+स्रोत: transcript: RangaOne Finance By Sanika · https://www.youtube.com/watch?v=uLVPZOsDhZE · Gemini ने पढ़ा 2026-12-31 00:18 UTC
 
 ## Point-by-point
-- CDMO (Contract Development Manufacturing Organization) sector me tezi peptide manufacturing (jaise semaglutide for diabetes/weight loss - Ozempic, Wegovy) aur ADC (Antibody Drug Conjugates - advanced cancer medicines) ki badhti demand ke chalte aa rahi hai.
-- Divis Laboratories: 62% sales CDMO se, 3,000 liter peptide manufacturing reactors installed, aur top 3 players banne ki taiyaari. Backward integration se raw material cost (pehle Rs 100 ki sale par Rs 40, ab Rs 32) kam hui hai, operating margin 33% se badhkar 43% ho gaya hai.
-- Acuitas Chemicals: 91% revenue pharma intermediates/CDMO se (jaise Bayer ke prostate cancer medicine Nubeca ke liye intermediate). FY27 me Rs 1,000 crore CDMO revenue target ek saal pehle achieve hone ki ummeed, aur FY2030 tak ise 2,000 crore karne ka target.
-- Loris Laboratories: CDMO business me 75% YoY growth, 16,000+ liter solid phase peptide manufacturing capacity, aur ADC me nivesh. SI and C resins (52% stake) aur Canada ki Gallon Sciences (60% stake) ki acquisition ke zariye backward integration aur DNA/RNA technology tak pahunch.
-- Divis Labs me profits 64% badhne ke bavajood operating cash flow 77% gir gaya hai kyunki inventory aur receivables me paisa atka hai; P/E 102 par hai.
-- Loris Labs me profits 126% badhne ke bavajood H1 FY27 me operating cash flow 26% gira hai, net debt Rs 2,466 crore hai, aur P/E 118 par chal raha hai.
+- CDMO (Contract Development Manufacturing Organization) sector me 2027 ke liye tezi ki wajah naye complex medicines (jaise peptides, ADCs yani antibody drug conjugates, aur biologics) ki manufacturing hai.
+- Semaglutide key patent March 2026 me India me expire ho chuka hai, jisse Indian pharma companies weight loss/diabetes injections (Jaise Ozempic, Wegovy) ke liye peptides aur raw ingredients manufacture kar rahi hain.
+- Divis Laboratories (Market Cap > 3.4 lakh crore) apni custom synthesis/CDMO business se 62% sales la raha hai, 3,000 liter peptide manufacturing reactors install kiye hain, aur backward integration ke chalte material cost ko sales ke 40% se ghata kar 32% par laya hai.
+- Acutas Chemicals apne 91% revenue pharma intermediates/CDMO se kama raha hai, Bayer ke prostate cancer medicine Nubeca ke intermediates banata hai, aur FY27 me 1,000 crore CDMO revenue target achieve karne ki ummeed hai (jo ki FY28 target se 1 saal pehle hai).
+- Laurus Labs ne CDMO business me aggressive expansion kiya hai, 16,000+ Liters solid phase peptide manufacturing capacity banayi hai, aur 52% stake SI and C resins me tatha 60% stake Canada ki Galan Sciences me acquire karke DNA/RNA aur peptide raw materials ki backward integration ki hai.
+- Trailing stop-loss strategy: Target achieve hone ke baad, agar stock me further upside ho to target upgrade karein aur stop-loss ko bhi proportionally upar shift karein taaki accumulated profits protect hon.
 
 ## Niyam
-- [new/yes] Divis Labs me agar existing position ho toh 20% trailing stop-loss lagakar hold karein | entry: Already holding | exit: Trail stop-loss | stop: 20% trailing stop-loss
-- [new/yes] Acuitas Chemicals me long position ke liye 30% downside risk/trailing stop-loss maintain karein | entry: Pullback ya lower levels par accumulation | exit: Trail stop-loss | stop: 30% downside risk / trailing stop-loss
+- [new/yes] Divis Laboratories me agar hold kar rahe hain toh 20% trailing stop-loss maintain karein high valuation aur low operating cash flow ke chalte fresh entry avoid karein | entry: Avoid fresh entry due to high PE (102) and falling operating cash flow | exit: Exit if trailing stop-loss is hit | stop: 20% trailing stop-loss from peak
+- [new/yes] Laurus Labs me high PE (118) aur net debt (2,466 crore) ke chalte naye fresh investments avoid karein, existing position ko proper stop-loss ke sath hold rakhein | entry: Avoid fresh positions due to high valuation and debt | exit: Hold existing with proper stop-loss | stop: Proper stop-loss based on risk appetite

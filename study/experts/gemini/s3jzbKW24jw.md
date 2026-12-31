@@ -1,5 +1,5 @@
 # ONE UP ON WALL STREET SUMMARY (BY PETER LYNCH)
-स्रोत: transcript: The Swedish Investor [local qwen2.5:7b] · https://www.youtube.com/watch?v=s3jzbKW24jw · Gemini ने पढ़ा 2026-12-30 22:29 UTC
+स्रोत: transcript: The Swedish Investor [local qwen2.5:7b] · https://www.youtube.com/watch?v=s3jzbKW24jw · Gemini ने पढ़ा 2026-12-31 00:18 UTC
 
 ## Point-by-point
 - The video discusses personal investors' advantages over professional investors, but does not provide specific trading/investing rules.

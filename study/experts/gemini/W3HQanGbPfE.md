@@ -1,5 +1,5 @@
 # Free Share Market Course (Hindi) – Learn Stock Market from Scratch
-स्रोत: transcript: True Investing Academy [local qwen2.5:7b] · https://www.youtube.com/watch?v=W3HQanGbPfE · Gemini ने पढ़ा 2026-12-30 22:29 UTC
+स्रोत: transcript: True Investing Academy [local qwen2.5:7b] · https://www.youtube.com/watch?v=W3HQanGbPfE · Gemini ने पढ़ा 2026-12-31 00:18 UTC
 
 **काम का नहीं:** The content is focused on general investing concepts and decision-making, not specific trading/investing rules.
 

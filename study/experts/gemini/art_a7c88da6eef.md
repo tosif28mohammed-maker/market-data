@@ -1,13 +1,11 @@
 # Kospi, Taiwan's TAIEX slip: Asian markets fall as US AI curbs weigh on investor sentiment
-स्रोत: transcript: CNBC-TV18 market (article) · https://www.cnbctv18.com/market/kospi-taiwans-taiex-slip-asian-markets-fall-as-us-ai-curbs-weigh-on-investor-sentiment-20062418.htm · Gemini ने पढ़ा 2026-12-30 22:29 UTC
+स्रोत: transcript: CNBC-TV18 market (article) · https://www.cnbctv18.com/market/kospi-taiwans-taiex-slip-asian-markets-fall-as-us-ai-curbs-weigh-on-investor-sentiment-20062418.htm · Gemini ने पढ़ा 2026-12-31 00:18 UTC
 
 ## Point-by-point
-- LEKHAK ASAL ME KYA KEH RAHA: US dwara AI developers par naye restrictions, Congress me tighter oversight ki taiyari, aur chip export curbs ke chalte global tech aur Asian markets me dabaav hai.
-- PAISA KAISE: US AI curbs aur tech/chip restrictions ke dauran semiconductor aur dependent tech stocks se bach kar defensive ya non-tech sectors par dhyan dein.
-- S&P 500 me 'death cross' pattern bana hai jabki 50-day moving average 200-day average ke neeche chala gaya hai, jo intermediate-term downtrend ka sanket deta hai.
-- US crude inventories me 8.5 million barrels ki massive jump (API report ke anusaar) aane aur Brent crude ke $88.90 ke aas-paas trade karne par oil aur energy sector par nazar rakhein.
+- LEKHAK ASAL ME KYA KEH RAHA: US dwara AI hardware/chip exports par naye curbs aur tighter oversight ke chalte Asian markets (Kospi, TAIEX) aur US tech stocks me dabav ban raha hai.
+- PAISA KAISE: US AI curbs aur chip export restrictions ke chalte global semiconductor aur AI-linked stocks se door rahein; jabki US S&P 500 me 50-day moving average ke 200-day moving average ke niche jaane ('death cross' banne) par intermediate-term downtrend ke adhaar par short ya defensive positions rakhein.
+- S&P 500 me 50-day moving average (DMA) jab 200-day moving average (DMA) ke niche cross kare ('death cross' pattern), toh ise intermediate-term downtrend ka sanket maanein.
+- Brent Crude jab $89-$90 ke aas-paas settle ho aur US API data me crude inventories me badi badhotri (jaise 8.5 million barrels) aaye, toh oil/energy stocks aur broader market sentiment par cautious rahein.
 
 ## Niyam
-- [new/no] LEKHAK ASAL ME KYA KEH RAHA: US AI restrictions aur chip exports curbing ke chalte global tech sector me regulatory risk badh raha hai. | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
-- [new/no] PAISA KAISE: US AI aur chip restrictions ke dauran high-valuation tech stocks se door rahein aur non-tech ya defensive assets me allocation rakhein. | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
-- [new/yes] S&P 500 me 'death cross' (50 DMA ka 200 DMA ke neeche jana) aane par intermediate-term downtrend mankar equity me aggressive long positions avoid karein. | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+- [new/yes] S&P 500 me 50-day moving average ka 200-day moving average ke niche cross hone ('death cross') par intermediate-term downtrend maankar cautious rahein ya short positions dekhein | entry: Death cross banne ke baad intermediate downtrend me | exit: Trend reversal par | stop: 50 DMA ke wapas 200 DMA ke upar jane par

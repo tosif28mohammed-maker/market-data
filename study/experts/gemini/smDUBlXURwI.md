@@ -1,5 +1,5 @@
 # Monthly Option Selling Strategy || Iron Condor || ICDB5 Concept || DB Adjustment || Paid Content⚡⚡
-स्रोत: transcript: borntrader [local qwen2.5:7b] · https://www.youtube.com/watch?v=smDUBlXURwI · Gemini ने पढ़ा 2026-12-30 22:29 UTC
+स्रोत: transcript: borntrader [local qwen2.5:7b] · https://www.youtube.com/watch?v=smDUBlXURwI · Gemini ने पढ़ा 2026-12-31 00:18 UTC
 
 ## Point-by-point
 - Video mentions the importance of observing market trends and premium levels, but does not provide testable rules.

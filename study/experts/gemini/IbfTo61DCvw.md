@@ -1,5 +1,5 @@
 # Peter Lynch: How to Make Money in the Stock Market | One Up On Wall Street | English
-स्रोत: transcript: Audio books [local qwen2.5:7b] · https://www.youtube.com/watch?v=IbfTo61DCvw · Gemini ने पढ़ा 2026-12-30 22:29 UTC
+स्रोत: transcript: Audio books [local qwen2.5:7b] · https://www.youtube.com/watch?v=IbfTo61DCvw · Gemini ने पढ़ा 2026-12-31 00:18 UTC
 
 ## Point-by-point
 - The transcript does not contain specific trading/investing rules or setups, but rather general advice and anecdotes.

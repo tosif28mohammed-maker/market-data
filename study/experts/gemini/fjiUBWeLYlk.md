@@ -1,5 +1,5 @@
 # VWAP & MACD Intraday Strategy That Works in 2027 | Nifty 5-Min Option Selling Setup
-स्रोत: transcript: Trader CA Mohit [local qwen2.5:7b] · https://www.youtube.com/watch?v=fjiUBWeLYlk · Gemini ने पढ़ा 2026-12-30 22:29 UTC
+स्रोत: transcript: Trader CA Mohit [local qwen2.5:7b] · https://www.youtube.com/watch?v=fjiUBWeLYlk · Gemini ने पढ़ा 2026-12-31 00:18 UTC
 
 ## Point-by-point
 - Time frame: 5-minute

@@ -1,5 +1,5 @@
 # Top Trades For Monday: बाजार खुलने पर इन Stocks में दिखेगा Action, आज ही तैयार करें Strategy
-स्रोत: transcript: CNBC Awaaz. [local qwen2.5:7b] · https://www.youtube.com/watch?v=oLP9PI4IOwA · Gemini ने पढ़ा 2026-12-30 22:29 UTC
+स्रोत: transcript: CNBC Awaaz. [local qwen2.5:7b] · https://www.youtube.com/watch?v=oLP9PI4IOwA · Gemini ने पढ़ा 2026-12-31 00:18 UTC
 
 ## Point-by-point
 - Video mentions specific stocks and their trading setups, but does not provide a comprehensive trading strategy.

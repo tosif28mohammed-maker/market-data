@@ -1,5 +1,5 @@
 # Weekly Option Selling Strategy | Best Strategy | Type 2 Iron Condor | Adv Adjustment | Paid Content⚡
-स्रोत: transcript: borntrader [local qwen2.5:7b] · https://www.youtube.com/watch?v=qQpBgkIIAmM · Gemini ने पढ़ा 2026-12-30 22:29 UTC
+स्रोत: transcript: borntrader [local qwen2.5:7b] · https://www.youtube.com/watch?v=qQpBgkIIAmM · Gemini ने पढ़ा 2026-12-31 00:18 UTC
 
 ## Point-by-point
 - Video mentions using Type 2 Iron Condor strategy for weekly options, focusing on reducing risk and improving return ratios.

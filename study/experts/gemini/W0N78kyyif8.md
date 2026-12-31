@@ -1,5 +1,5 @@
 # Top 20 Stocks Picks LIVE | Stock Market | Top 20 Stocks | Business News | Anuj Singhal | CNBC Awaaz
-स्रोत: transcript: CNBC Awaaz. [local qwen2.5:7b] · https://www.youtube.com/watch?v=W0N78kyyif8 · Gemini ने पढ़ा 2026-12-30 22:29 UTC
+स्रोत: transcript: CNBC Awaaz. [local qwen2.5:7b] · https://www.youtube.com/watch?v=W0N78kyyif8 · Gemini ने पढ़ा 2026-12-31 00:18 UTC
 
 ## Point-by-point
 

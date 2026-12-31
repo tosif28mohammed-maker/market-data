@@ -1,5 +1,5 @@
 # One Up On Wall Street by Peter Lynch: 12 Minute Summary
-स्रोत: transcript: SnapTale Audiobook Summaries [local qwen2.5:7b] · https://www.youtube.com/watch?v=Hm_oGbc_E_g · Gemini ने पढ़ा 2026-12-30 22:29 UTC
+स्रोत: transcript: SnapTale Audiobook Summaries [local qwen2.5:7b] · https://www.youtube.com/watch?v=Hm_oGbc_E_g · Gemini ने पढ़ा 2026-12-31 00:18 UTC
 
 **काम का नहीं:** The transcript does not contain specific trading/investing rules or numbers.
 

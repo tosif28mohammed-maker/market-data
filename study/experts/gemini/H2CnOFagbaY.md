@@ -1,5 +1,5 @@
 # Stock Market Outlook: बाजार में कहां बन रहे हैं निवेश के मौके? Ajay Srivastava से समझिए Anuj Singhal
-स्रोत: transcript: CNBC Awaaz. [local qwen2.5:7b] · https://www.youtube.com/watch?v=H2CnOFagbaY · Gemini ने पढ़ा 2026-12-30 22:29 UTC
+स्रोत: transcript: CNBC Awaaz. [local qwen2.5:7b] · https://www.youtube.com/watch?v=H2CnOFagbaY · Gemini ने पढ़ा 2026-12-31 00:18 UTC
 
 **काम का नहीं:** The video does not provide specific trading/investing rules or setups, but rather general market outlook and investment advice.
 

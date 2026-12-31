@@ -1,5 +1,5 @@
 # Navin Fluorine और IndiGo में तेजी के बड़े Triggers, जानें SL और Target | Stock Of The Day
-स्रोत: transcript: Zee Business [local qwen2.5:7b] · https://www.youtube.com/watch?v=TzEO_eRDRvQ · Gemini ने पढ़ा 2026-12-30 22:29 UTC
+स्रोत: transcript: Zee Business [local qwen2.5:7b] · https://www.youtube.com/watch?v=TzEO_eRDRvQ · Gemini ने पढ़ा 2026-12-31 00:18 UTC
 
 **काम का नहीं:** The video provides opinions and general advice rather than testable rules.
 

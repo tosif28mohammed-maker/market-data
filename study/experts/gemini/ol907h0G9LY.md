@@ -1,5 +1,5 @@
 # Peter Lynch: Everything You Need to Know About Investing in One Video
-स्रोत: transcript: Investor Center [local qwen2.5:7b] · https://www.youtube.com/watch?v=ol907h0G9LY · Gemini ने पढ़ा 2026-12-30 22:29 UTC
+स्रोत: transcript: Investor Center [local qwen2.5:7b] · https://www.youtube.com/watch?v=ol907h0G9LY · Gemini ने पढ़ा 2026-12-31 00:18 UTC
 
 **काम का नहीं:** The video is more of a narrative and personal anecdotes rather than providing specific trading/investing rules.
 
