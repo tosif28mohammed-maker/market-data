@@ -1,0 +1,38 @@
+{
+ "video_id": "dG_Msr_6eE8",
+ "url": "https://www.youtube.com/watch?v=dG_Msr_6eE8",
+ "title": "Qullamaggie Breakout Strategy: We Tested 8,545 Trades",
+ "channel": "Infinity Edge Lab",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-31 06:02",
+ "result": {
+  "title": "Qullamaggie Breakout Strategy: We Tested 8,545 Trades",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "The strategy relies heavily on the initial big move and the subsequent breakout, which may not be replicable in every market condition.",
+   "The stop loss is set at the low of the day, which may not always be a reliable level."
+  ],
+  "rules": [
+   {
+    "rule": "Find a stock that has already made a big move (30-100% in one to three months), then wait for the stock to rest (5-40 days of sideways movement, no deeper than 25%). When the price breaks above the top of that tight range, buy fast in the first minutes of the day, when the price clears the high of the opening range. The stop is set at the low of the day. If the low of the day is more than one average daily range away, do not take the trade.",
+    "type": "positional",
+    "market": "any share/index",
+    "timeframe": "intraday",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "volume, DMA, RSI, VIX, FII",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "breakout strategy",
+    "verified": ""
+   }
+  ]
+ }
+}
