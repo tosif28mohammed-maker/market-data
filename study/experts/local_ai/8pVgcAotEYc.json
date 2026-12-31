@@ -1,0 +1,39 @@
+{
+ "video_id": "8pVgcAotEYc",
+ "url": "https://www.youtube.com/watch?v=8pVgcAotEYc",
+ "title": "Credit Spread Strategy: Know Your Max Loss Before Trading Nifty",
+ "channel": "Nivesh With Nikhil",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-31 12:50",
+ "result": {
+  "title": "Credit Spread Strategy: Know Your Max Loss Before Trading Nifty",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Explains the concept of credit spreads and how they limit maximum loss.",
+   "Provides a practical example using Nifty options with strike prices 25,700 and 25,500.",
+   "Discusses the maximum profit and loss scenarios, break-even points, and trade simulation."
+  ],
+  "rules": [
+   {
+    "rule": "Sell a put at 25,700 (ATM), buy a put at 25,500 (OTM), and keep the credit of 65 points as maximum profit. If both puts become ITM, the loss is limited to the width of the spread minus the credit.",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "long-term",
+    "entry": "Sell a put at 25,700, buy a put at 25,500",
+    "exit": "N/A",
+    "stop": "Number nahi diya",
+    "conditions": "Nifty around 25,730, 25,500",
+    "testable": "yes",
+    "data_needed": "Nifty options prices",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high",
+    "kind": "positional",
+    "group": "options",
+    "verified": ""
+   }
+  ]
+ }
+}
