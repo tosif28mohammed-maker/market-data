@@ -1,0 +1,74 @@
+{
+ "video_id": "mKQGcXyFonA",
+ "url": "https://www.youtube.com/watch?v=mKQGcXyFonA",
+ "title": "NIFTY Multi-Timeframe Analysis | बड़ा Trend कैसे Identify करें? | Bazar with Bharat",
+ "channel": "Bazar with Bharat",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-31 12:46",
+ "result": {
+  "title": "NIFTY Multi-Timeframe Analysis | बड़ा Trend कैसे Identify करें? | Bazar with Bharat",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions the importance of multi-timeframe analysis for Nifty options trading and trading in general.",
+   "Video discusses daily, 1-hour, 15-minutes, and 5-minutes timeframes."
+  ],
+  "rules": [
+   {
+    "rule": "Daily setup: Nifty has been in a down trend since August, with lower highs and lower lows. The structure is bearish, and the trend is expected to continue. However, a break above the recent resistance level could signal a change in trend.",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "daily",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "recent resistance level",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "trend analysis",
+    "verified": "false"
+   },
+   {
+    "rule": "15-minutes setup: The market has shown a lower low and lower high structure since late October. A break below the recent support level could indicate a change in trend. The market has shown support at the recent low, and a gap down open could indicate a change in trend.",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "15-minutes",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "recent support level, gap down open",
+    "testable": "yes",
+    "data_needed": "15-minutes OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "trend analysis",
+    "verified": "false"
+   },
+   {
+    "rule": "5-minutes setup: The market has shown a lower low and lower high structure since late October. A break below the recent support level could indicate a change in trend. The market has shown support at the recent low, and a gap down open could indicate a change in trend.",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "5-minutes",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "recent support level, gap down open",
+    "testable": "yes",
+    "data_needed": "5-minutes OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "trend analysis",
+    "verified": "false"
+   }
+  ]
+ }
+}
