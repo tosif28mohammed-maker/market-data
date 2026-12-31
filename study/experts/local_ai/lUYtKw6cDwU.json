@@ -1,0 +1,38 @@
+{
+ "video_id": "lUYtKw6cDwU",
+ "url": "https://www.youtube.com/watch?v=lUYtKw6cDwU",
+ "title": "TradingView Backtesting: Why Your Backtest Doesn't Match Live Trading",
+ "channel": "Reamer Labs",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-31 20:56",
+ "result": {
+  "title": "TradingView Backtesting: Why Your Backtest Doesn't Match Live Trading",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "The video discusses the impact of spread and slippage on backtesting results.",
+   "It highlights the importance of considering real-world trading costs in backtests."
+  ],
+  "rules": [
+   {
+    "rule": "The backtest uses 5-minute bars with no spread and no slippage, making $3,090 over 5,806 trades, winning just over half of them.",
+    "type": "positional",
+    "market": "Nasdaq 100",
+    "timeframe": "5-minute",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "spread, slippage",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "numerical",
+    "group": "backtesting",
+    "verified": ""
+   }
+  ]
+ }
+}
