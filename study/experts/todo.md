@@ -875,3 +875,11 @@ Updated: 2026-12-31 raat Budhvaar deep doosra hissa (r535-r543)
 - [ ] Baaki option niyam (test_queue waiting ~140): agle Budhvaar deep run me HF data (/home/claude/hf/opt, vigneshvi) dobara download karke batch; data seema ATM±10, agla mahina/agla hafta nahi
 - [ ] Agla deep run: i457 (OFS 2005-15 data), HISSA 4 balance-sheet (G-BALSHEET), r318 paper H26 shadow (Tosif haan par), AI-0A4BFB butterfly
 - (31 Dec) Shariah filter: decision.py me laga (data/shariah.csv). Baaki: playbook/M52/R318/value lists me bhi shariah nishaan lagana; asli Nifty500 Shariah index list se cross-check (data_gaps).
+
+## 31 Dec 2026 run (r544-r545)
+- [x] i458 → r544 FAIL (seema nahi badli). [ ] 2027 paper HEDGE_IC journal me VIX<14 hafton ka pnl alag ginna (aadha-size vichar, 26 hafte).
+- [x] i441 → r545 बेकार.
+- [ ] i459 HEDGE_IC/IC_DAYBEFORE kharch me Feb 2026 STT badhotri — asli per-lot kharch, r535/r544 dobara (champion v3 priority).
+- [ ] i460 mom_paper beech-mahine catch-up vs rukna — replay.
+- [ ] mom_history 29 Dec value 24 Dec jaisi (96,023) — basi bhaav to nahi? mom_paper.py ka price source jaanchna.
+- [ ] G-SHIPPING: GESHIP/SCI data (pehle universe500 u1000 dekho) → Hormuz/Brent jhatka GESHIP excess.

@@ -858,3 +858,11 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - r542 'straddle + tang SL' asli kharch: 1 lot par ~4.4-4.8pt/straddle (test me 3pt tha) → B3 DEV +1.6, C2 DEV +3.0 t1.2-1.6 → dono bharose layak nahi, paper nahi badla.
 - r543 Nifty covered call (mahina, ~0.86% premium): DEV saalana 11.8% vs sirf Nifty 15.0% (Sharpe 1.35 vs 1.15), HOLD 4.1 vs 4.6 → '12%/saal extra' galat → बेकार; 1x2 call ratio DEV −45pt → बेकार.
 - काम का (deep part 2, r535-r543): kuch naya nahi; champion/PLAYBOOK/paper nahi badla. ~20 option claim HF 1-min asli bhaav se jaanche (sab बेकार ya kharch jitni kamaai). HEDGE_IC: noise 3/4 theek par edge 9:20 entry par tika (r535) — paper forward hi asli jaanch. Naya idea i458 (HEDGE_IC VIX seema 14/15). Notebook research r535-r543.
+
+## 31 Dec 2026 Guruvaar research run (r544-r545, ~20:45 Kuwait)
+- r544 i458 HEDGE_IC VIX seema walk-forward (2022-25, 151 hafte): W kul +1899pt vs BASE +1945, HOLD 607 vs 739 → FAIL (paper VIX 11-22 waisa hi); Sharpe 1.72 vs 1.46, DD −224 vs −415 — aadha-size VIX<13-14 sirf analysis.
+- r545 i441 yen carry jhatka (USDJPY 20d ≤−4%, 32 trigger 2004-25): Sensex 20d +0.77 vs aam +1.27 (pct 0.32) → बेकार; India−EEM 60d −1.57 (pct 0.023, BH ke baad nahi) sirf jaankari. d07 #49.
+- Forward bhare: it-decouple ✓ (excess −0.03), sector-inflation ✓ (metal−cement −0.99pp), commodity-crash 1m ausat −0.3% (3m 26 Feb).
+- Books: MOM 31 Dec rebalance → cash (niyam: EW basket 200DMA neeche) theek; CHAMPION-3/IPO/breadth/intra update ho rahe; COMBO-MID, M52, PLAYBOOK 1-6 Jan ke pehle saude ka intezaar; r318 Shanivaar. Chhoti shanka: MOM value 29 Dec = 24 Dec (96,023) — basi bhaav?
+- Naye idea: i459 (Feb 2026 STT badhotri HEDGE_IC kharch me), i460 (beech-mahine catch-up rebalance). Chain crude-users: Hormuz → bhaada/beema kadi; data gap G-SHIPPING. Event log +5.
+- काम का: kuch naya nahi; champion/PLAYBOOK/paper nahi badla.
