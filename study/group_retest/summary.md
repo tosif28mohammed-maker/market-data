@@ -1,6 +1,6 @@
-# Group + per-share re-test — robot (2026-12-30)
+# Group + per-share re-test — robot (2026-12-31)
 
-Niyam jaanche: 1125 | SUCCESS (koi group ya kai shares par, placebo se zyada): 358 | FAIL: 755
+Niyam jaanche: 1194 | SUCCESS (koi group ya kai shares par, placebo se zyada): 366 | FAIL: 812
 
 ## SUCCESS list (aage Claude judge kare; holdout column dekho)
 
@@ -362,6 +362,14 @@ Niyam jaanche: 1125 | SUCCESS (koi group ya kai shares par, placebo se zyada): 3
 - AI-6854A7 RSI2 below 10 long entry: groups [IND:Capital Goods(V+0.30/H0.865)] | shares 33 (tukke se ~5.3)
 - AI-CE075A role reversal breakout HAL 5600 entry: groups [MID(V+0.44/H0.443);IND:Automobile and Auto Comp(V+0.45/H0.841)] | shares 2 (tukke se ~0.0)
 - AI-E5ED75 White marubozu pattern long scan: groups [IND:Automobile and Auto Comp(V+3.08/H8.796);IND:Power(V+2.87/H1.864)] | shares 7 (tukke se ~2.3)
+- AI-C5E8B6 gold downward channel short setup: groups [TOP50(V+0.30/H0.106);LARGE(V+0.47/H0.135);MID(V+0.48/H-0.008);IND:Fast Moving Consumer Goo(V+0.03/H-0.123);IND:Capital Goods(V+0.27/H-0.385)] | shares 18 (tukke se ~16.7)
+- AI-69F822 HAL 10DMA 20DMA below short sell: groups [TOP50(V+0.54/H0.12);LARGE(V+0.57/H0.114)] | shares 15 (tukke se ~10.3)
+- AI-9D5476 Apollo Tyres 435 entry long 435 stop 475 target: groups [TOP50(V+0.17/H0.086);IND:Construction(V+0.20/H0.224);IND:Healthcare(V+0.23/H0.089);IND:Capital Goods(V+0.09/H0.204)] | shares 4 (tukke se ~0.7)
+- AI-2DC24E Swiggy 190 entry long 190 stop 215 target: groups [IND:Oil Gas & Consumable Fue(V+0.13/H0.064);IND:Power(V+0.20/H0.057)] | shares 5 (tukke se ~1.7)
+- FC-AE2FD6 rsi2 extreme martingale: groups [IND:Automobile and Auto Comp(V+0.22/H-0.04)] | shares 65 (tukke se ~8.3)
+- FC-F857E0 rsi below 5 and price below sma5 long: groups [nan] | shares 63 (tukke se ~3.3)
+- FC-E56318 rsi >=95 and price above sma5 short: groups [nan] | shares 22 (tukke se ~3.3)
+- FC-6257D8 ema 9 cross above ema 20 rsi above 50 long: groups [nan] | shares 9 (tukke se ~1.3)
 
 ## FAIL list (kahin nahi chala — kisi group me bhi nahi, shares placebo jitne)
 
@@ -1120,3 +1128,60 @@ Niyam jaanche: 1125 | SUCCESS (koi group ya kai shares par, placebo se zyada): 3
 - AI-55953A breakout above 420 buy
 - AI-61DEC1 close above 200dma and >1.5% up
 - AI-CE46CE Exit long when RSI2 above 70
+- AI-C2C769 long Sun Pharma after weekly breakout
+- AI-E7784E midcap close below 14000 short
+- AI-B053E0 smallcap close above 19400 long
+- AI-3FE2C2 sell IT index bounce 32300-32500 below 50dma
+- AI-DC880A 20 dma support bounce with volume rise near 52‑week high
+- AI-4E3F01 strong sector momentum long
+- AI-351F13 recovery mode long
+- AI-17A4ED hotel sector momentum long
+- AI-F2AD4A previous day high breakout near 208
+- AI-CDD265 consolidation breakout long
+- AI-1050D0 auto ancillary momentum long near 475
+- AI-1293F6 gas sector upside momentum long
+- AI-E94588 buy HUDCO on double bottom with volume pickup
+- AI-0DE903 buy Industries Limited near 237.5 target 260 stop 230
+- AI-917913 buy Thyrocare near 500 target 550 stop 485
+- AI-09A1E4 buy Fractal Analytics reversal 834-835 target 893 stop 807
+- AI-C8DB21 Private Bank index above 27300
+- AI-134C93 Union Bank 200DMA breakout
+- AI-F584F6 Maharashtra Bank above 85 breakout
+- AI-EE01BC Money View IPO 62 breakout
+- AI-5EED54 PVR Inox 1280 support
+- AI-4DD669 Jio Financial buy SL 190 Target 240
+- AI-11D4FD KEI Industries buy SL 2650 Target 2950
+- AI-C37B1F Crompton 212 support buy target 228
+- AI-ACFF82 Indian Hotels 913 wedge breakout long
+- AI-A3DBEC TVS Motor auto pullback long
+- AI-FFBB56 ABB India momentum crossover buy 7620
+- AI-5700E9 Varun Beverages support breakdown short sell
+- AI-8433DD Oil India 21/50 DMA breakout long
+- AI-02F608 Lupin 2100 support long with 2060 stop 2220 target
+- AI-1EBE98 TVS Motor 4365 entry long 4275 stop 4575 target
+- AI-FEB12C Godrej Consumer 890 entry long 890 stop 935 target
+- AI-13EEF0 nhpc long position gain 2.5 percent daily range
+- AI-1F36E9 daily breakout close near high buy
+- AI-A06DF6 uptrend with momentum gain 3.5 percent buy
+- AI-31F3DB breakout pullback reversal long
+- AI-587281 hammer pattern reversal long
+- FC-0F5304 silver $40 support accumulation
+- FC-79739B silver weekly breakout above 47
+- FC-533BAC silver three day volume breakout
+- FC-240C45 silver resistance breakout long
+- FC-47F8A1 silver support breakdown short
+- FC-3F2109 breakout 3-6 month base with 3x avg volume
+- FC-921DEF buy on dips above 1800
+- FC-0CD871 post-split breakout hold
+- FC-B5F116 buy near 200 DMA
+- FC-AF29DF IREDA breakout entry
+- FC-3EA865 Divi's Lab breakout long
+- FC-316841 HUL gap-up continuation
+- FC-E387BE Infosys higher top higher bottom swing
+- FC-CC9E2C Swiggy downside breakdown short
+- FC-B23BC0 Midcap Select 200 DMA Value Long
+- FC-73F8B3 Smallcap 50 DMA Line-in-the-Sand
+- FC-55C4F1 Pine Labs support zone accumulation
+- FC-DC5F21 close equals high fade next open short
+- FC-186125 momentum stock breakout with ema alignment and high volume
+- FC-B9C296 18 day low reversal after 3 red days buy
