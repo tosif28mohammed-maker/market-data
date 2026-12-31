@@ -1,4 +1,4 @@
-# Aaj kya hai — robot ka ek page (31 Dec 2026, 03:50 IST)
+# Aaj kya hai — robot ka ek page (31 Dec 2026, 14:48 IST)
 
 Yeh page khud banta hai (scripts/aaj_report.py). Sirf saar; poori jaankari har line ki file me.
 
@@ -6,9 +6,9 @@ Yeh page khud banta hai (scripts/aaj_report.py). Sirf saar; poori jaankari har l
 - Fail run (24 ghante): koi nahi ✅
 - ✅ bhav Nifty/index: 30 Dec
 - ✅ bhav sab share (faisla isi se): 30 Dec
-- ✅ bhav Nifty 5-min: 30 Dec
+- ✅ bhav Nifty 5-min: 31 Dec
 - ✅ faisla (holdings + khareed): 31 Dec 02:15
-- ✅ chhanti khabar: 30 Dec 13:37
+- ✅ chhanti khabar: 31 Dec 13:47
 - ✅ kyun card: 31 Dec 00:05
 - ✅ andaza: 31 Dec 00:05
 - ✅ saste share: 31 Dec 00:05
@@ -16,7 +16,7 @@ Yeh page khud banta hai (scripts/aaj_report.py). Sirf saar; poori jaankari har l
 - ✅ intraday paper: 30 Dec 20:16
 - ✅ IPO faisla-patra: 31 Dec 00:14
 - ✅ paper scoreboard: 26 Dec 23:01
-- ✅ niyam jaanch (saaf data): 30 Dec 11:43
+- ✅ niyam jaanch (saaf data): 31 Dec 11:49
 
 ## 2. Bazaar aur aapki holdings
 Mode:  😐 शांत | Nifty 25,079 (200 DMA ऊपर: पूरा size) | VIX 13.4 | breadth 16%
@@ -54,12 +54,12 @@ Mode:  😐 शांत | Nifty 25,079 (200 DMA ऊपर: पूरा size) |
 - Kachchi list (survivor-bias wala data, sirf ishara): study/group_retest/summary.md
 
 ## 6. Badi khabar (Groq chhanti, taakat ≥4)
-- [5/positive] defence: Solar Industries and Subsidiary Bag ₹3,400 Cr Defence Export Orders Over Five Years, Expanding Global Footprint - Defence.in
-- [5/positive] defence: Rs 1,642-crore order book: Premier Explosives shares rise 13% on fresh order win - Business Today
-- [5/positive] DIVISLAB,LAURUSLABS,GLAND: Pharma Stocks Rally Over 35% in 2026; Outperform Nifty as Divi's Labs, Laurus Labs and Gland Pharma Lead Gains - Kotak Neo
-- [5/positive] Power & Renewable Energy: Power & Instrumentation Gujarat Ltd Secures ₹225.11 Cr Order to Build 44 MW Solar Plants for Maharashtra’s Green Highway Projects
-- [5/negative] OMEX: SEBI bans Omaxe from securities market for 3 months over MPS breach - scanx.trade
-- [5/negative] Gold: Gold Plunges More Than 1% Under Twin Pressure From Dollar and Treasuries; Annual Decline Could Be Worst Since 2013 - BigGo Finance
+- [5/none] PAPTECH: Paptech Corp Q2 Results 2026 - Find Paptech Corp Q2 Earnings Result | Paptech Corp Q2 results - Livemint  
+- [5/positive] WEWORK: WeWork India Q2FY27 Results: EBITDA up 37.6% YoY, net cash turns positive - scanx.trade  
+- [5/positive] Finance: Foreign strategic capital, consolidation and AI to reshape India's financial sector in 2027 after deals worth nearly INR 1 lakh crore in 2026: Equ
+- [5/mixed] defence: 3 defence stocks in the global rush for 155mm shells. One just won a Rs 3,400 cr export deal - The Financial Express
+- [5/positive] solar: Solar Industries Secures ₹3,400 Crore Defence Export Orders for Delivery to International Clients Over Five Years - Kotak Neo
+- [5/positive] Solar Industries: Solar Industries shares close at day’s high as company bags ₹3,400 crore order; check details - Upstox
 
 ## 7. IPO
 - Conceptia Technologies Limited (CONCEPTIA) SME | Rs.77 to Rs.81 | band 30-Dec-2026
