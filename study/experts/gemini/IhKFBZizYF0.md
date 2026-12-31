@@ -1,5 +1,5 @@
 # Big Move Kaise Pakde? 🔥 Nifty 400 Point Fall Explained | Opening Price + Round Number Logic
-स्रोत: transcript: Derivative Trader Sameer  [local qwen2.5:7b] · https://www.youtube.com/watch?v=IhKFBZizYF0 · Gemini ने पढ़ा 2026-12-31 16:37 UTC
+स्रोत: transcript: Derivative Trader Sameer  [local qwen2.5:7b] · https://www.youtube.com/watch?v=IhKFBZizYF0 · Gemini ने पढ़ा 2026-12-31 18:15 UTC
 
 ## Point-by-point
 - Explains the importance of understanding price psychology and round numbers in trading.

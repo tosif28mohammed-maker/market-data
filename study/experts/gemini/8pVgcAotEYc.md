@@ -1,5 +1,5 @@
 # Credit Spread Strategy: Know Your Max Loss Before Trading Nifty
-स्रोत: transcript: Nivesh With Nikhil [local qwen2.5:7b] · https://www.youtube.com/watch?v=8pVgcAotEYc · Gemini ने पढ़ा 2026-12-31 16:37 UTC
+स्रोत: transcript: Nivesh With Nikhil [local qwen2.5:7b] · https://www.youtube.com/watch?v=8pVgcAotEYc · Gemini ने पढ़ा 2026-12-31 18:15 UTC
 
 ## Point-by-point
 - Explains the concept of credit spreads and how they limit maximum loss.

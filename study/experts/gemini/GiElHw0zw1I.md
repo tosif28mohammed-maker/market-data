@@ -1,5 +1,5 @@
 # 20 EMA Trading Strategy - Institutional Pullback Secret Masterclass | Intraday & Swing
-स्रोत: transcript: Market Udaan [local qwen2.5:7b] · https://www.youtube.com/watch?v=GiElHw0zw1I · Gemini ने पढ़ा 2026-12-31 16:37 UTC
+स्रोत: transcript: Market Udaan [local qwen2.5:7b] · https://www.youtube.com/watch?v=GiElHw0zw1I · Gemini ने पढ़ा 2026-12-31 18:15 UTC
 
 ## Point-by-point
 - Use daily 5-minute chart for intraday trading.

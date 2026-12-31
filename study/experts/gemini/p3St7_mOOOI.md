@@ -1,5 +1,5 @@
 # Doji Reversal Trading Strategy (Backtest + Candlesticks Rules)
-स्रोत: transcript: Quantified Strategies [local qwen2.5:7b] · https://www.youtube.com/watch?v=p3St7_mOOOI · Gemini ने पढ़ा 2026-12-31 16:37 UTC
+स्रोत: transcript: Quantified Strategies [local qwen2.5:7b] · https://www.youtube.com/watch?v=p3St7_mOOOI · Gemini ने पढ़ा 2026-12-31 18:15 UTC
 
 ## Point-by-point
 - Backtesting and specific rules are provided, but no stop-loss or target prices are mentioned.

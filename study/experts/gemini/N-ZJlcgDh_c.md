@@ -1,5 +1,5 @@
 # MARK MY WORDS! Something Huge Is Happening to Silver Prices Soon - Jim Rickards
-स्रोत: transcript: The Silver Sense [local qwen2.5:7b] · https://www.youtube.com/watch?v=N-ZJlcgDh_c · Gemini ने पढ़ा 2026-12-31 16:37 UTC
+स्रोत: transcript: The Silver Sense [local qwen2.5:7b] · https://www.youtube.com/watch?v=N-ZJlcgDh_c · Gemini ने पढ़ा 2026-12-31 18:15 UTC
 
 **काम का नहीं:** The video is more of a narrative and opinion piece rather than providing specific trading/investing rules.
 

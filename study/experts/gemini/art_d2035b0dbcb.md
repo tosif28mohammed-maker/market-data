@@ -1,19 +1,18 @@
-# Dilip Buildcon shares rally nearly 14% in their biggest 1-day jump since Feb on heavy volumes, but snap a 3-year rally
-स्रोत: transcript: LiveMint markets (article) · https://www.livemint.com/market/stock-market-news/dilip-buildcon-shares-rally-nearly-14-in-their-biggest-1-day-jump-since-feb-on-heavy-volumes-but-snap-a-3-year-rally-11798711778947.html · Gemini ने पढ़ा 2026-12-31 16:37 UTC
+# Dilip Buildcon shares rally nearly 14% on record order book and strong Q2 earnings
+स्रोत: transcript: LiveMint markets (article) · https://www.livemint.com/market/stock-market-news/dilip-buildcon-shares-rally-nearly-14-in-their-biggest-1-day-jump-since-feb-on-heavy-volumes-but-snap-a-3-year-rally-11798711778947.html · Gemini ने पढ़ा 2026-12-31 18:15 UTC
 
 ## Point-by-point
-- LEKHAK ASAL ME KYA KEH RAHA: Dilip Buildcon me record ₹33,081 crore ki order book, Q2 FY27 me 19.5% EBITDA margin expansion, aur 30% FY27 standalone revenue growth guidance ke chalte 14.3% ka single-day volume breakout aaya hai.
-- PAISA KAISE: Dilip Buildcon (Infrastructure sector) me FY27-FY28 horizon ke liye position banayein jab order book QoQ 19% badhe, power/renewable diversification (27%) ho, EBITDA margin 19.5% tak expand ho, aur FY28 tak net debt-free hone ka target ho; revenue growth me kami ya debt reduction project me rukavat setup ko galat kar degi.
-- Dilip Buildcon ke shares 31 December 2026 ko 15.3% intraday high lagane ke baad 14.3% ki tezi ke sath ₹387 par band hue, jo Feb 2026 ke baad ka sabse bada 1-day gain hai.
-- BSE volume 2.6 million shares tak pahunch gaya, jo ki 56,285 shares ke weekly average volume se lagbhag 46 guna zyada hai.
-- Company ki total order book 30 September 2026 tak ₹33,081 crore pahunch gayi (June 2026 ke ₹27,691 crore se 19% QoQ badhotri).
-- Order book diversification: Renewable energy aur power transmission ka hissa 27% ho gaya hai, jabki roads aur highways 15.6% hain.
-- Company ko Q2 FY27 me ₹7,321 crore ke naye orders mile (H1 total ₹7,589 cr), jisme NBCC se Srinagar satellite township ke do contracts (₹901.43 cr aur ₹578.60 cr) shamil hain.
-- Q2 FY27 Consolidated revenue 17% YoY badhkar ₹2,250 crore hua aur consolidated EBITDA margin expand hokar 19.5% (vs Q4 FY26 17.1%) raha.
-- Standalone PAT 28% YoY badhkar ₹52 crore hua aur PBT triple hokar ₹71 crore (vs ₹23 cr) ho gaya.
-- Management ne FY27 standalone revenue growth guidance ~30% aur FY28 tak standalone net debt-free hone ka goal reiterate kiya hai.
-- Is final day rally ke bawajood stock ne 2026 ko 17.5% annual loss ke sath close kiya aur apni 3-year annual rally streak todi.
+- LEKHAK ASAL ME KYA KEH RAHA: Dilip Buildcon me record ₹33,081 crore ke order book, Q2 me margin expansion (19.5%), 30% revenue growth guidance aur FY28 tak debt-free banne ke road map ke chalte stock me 46 guna trading volume ke sath sharp re-rating recovery shuru hui hai.
+- PAISA KAISE: Dilip Buildcon (EPC/Infrastructure) me positional ya long-term accumulation karein FY27-FY28 ke liye; shart yeh hai ki company standalone 30% revenue growth deliver kare aur FY28 tak net debt-free ho jaye; agar project execution me deri hui ya operating margins dobara 17% ke neeche fisle toh thesis galat sabit ho jayegi.
+- Dilip Buildcon ke shares ne 31 December 2026 ko 14.3% - 15.3% ki jump ke sath ₹387 par closing di.
+- BSE volume 2.6 million shares tak pahunch gaya jo ki pichle weekly average volume (56,285 shares) se lagbhag 46 guna zyada (massive volume expansion) tha.
+- Order Book: September 2026 tak order book record ₹33,081 crore par pahunch gaya (June ke ₹27,691 crore se 19% QoQ badhotri).
+- Order Book Diversification: Renewable energy aur power transmission ka hissa badhkar 27% ho gaya, jabki roads & highways ka hissa 15.6% raha.
+- Fresh order inflow: Q2 FY27 me ₹7,321 crore ke naye contracts mile, jisme NBCC se Srinagar satellite township ke do contracts (₹901.43 crore aur ₹578.60 crore) shamil hain.
+- Financial performance: Consolidated revenue Q2 FY27 me 17% YoY badhkar ₹2,250 crore hua aur EBITDA margin expand hokar 19.5% ho gaya (lagatar do quarters se expansion). Standalone net profit 28% YoY badhkar ₹52 crore hua.
+- Management Guidance: FY27 me standalone revenue growth ~30% maintain karne aur FY28 tak standalone net debt-free hone ka lakshya dohraya.
 
 ## Niyam
-- [new/partly] Dilip Buildcon ya infrastructure sector stocks me long-term accumulation karein jab order book me strong QoQ growth (19%+), EBITDA margin expansion (19.5%), 30% annual revenue growth guidance, aur net-debt free reduction roadmap visible ho. | entry: Record order book growth (19% QoQ to ₹33,081 cr), EBITDA margin expansion (19.5%), aur 30% revenue guidance par | exit: FY28 net-debt free target achieve hone par ya revenue guidance downward revise hone par | stop: number nahi diya
-- [new/yes] Infrastructure stocks me positional/swing entry lein jab price 14%+ 1-day jump de aur trading volume weekly average volume se 40x-45x (jaise 2.6M vs 56K avg) tak spike ho, jabki order book depth aur revenue guidance positive ho. | entry: Single-day price jump > 14% with trading volume > 40x weekly average volume | exit: number nahi diya | stop: number nahi diya
+- [new/no] LEKHAK ASAL ME KYA KEH RAHA: Dilip Buildcon me record order book (₹33,081 cr), expanding margins (19.5%) aur FY28 tak debt-free hone ke commitment se EPC turnaround ho raha hai. | entry: Current market price ₹387 ke aaspas volume breakout par positional/long-term accumulation | exit: FY27-FY28 revenue targets aur debt reduction achieve hone par ya order execution fail hone par | stop: Breakout candle ke low ke neeche ya 200 DMA ke niche break hone par (number nahi diya)
+- [new/no] PAISA KAISE: Dilip Buildcon me FY28 tak net debt-free banne aur 30% revenue growth ke adhaar par long position lein; risk yeh hai ki execution delay ya margin compression na ho. | entry: ₹387 CMP ya dip par entry | exit: FY28 me net debt-free status achieve hone par valuation re-rating par profit book karein | stop: Quarterly EBITDA margins 17% se neeche aane par exit
+- [new/yes] EPC/Infrastructure stocks me jab order book quarterly 19%+ badhe (3x+ annual revenue coverage), EBITDA margin lagatar 2 quarter expand ho (17% to 19.5%), aur average weekly volume se 40x+ volume spike ke sath 14%+ breakout aaye, toh momentum/positional entry lein. | entry: 14%+ daily gain aur weekly average se >20x-40x volume spike par close ke aaspas (CMP ₹387) | exit: Guidance miss hone par ya trailing stop trigger hone par | stop: Breakout day low par

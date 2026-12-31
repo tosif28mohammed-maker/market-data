@@ -1,5 +1,5 @@
 # Crazy Silver Price Warning!
-स्रोत: transcript: Hot Commodities  [local qwen2.5:7b] · https://www.youtube.com/watch?v=Y63isd6ObJw · Gemini ने पढ़ा 2026-12-31 16:37 UTC
+स्रोत: transcript: Hot Commodities  [local qwen2.5:7b] · https://www.youtube.com/watch?v=Y63isd6ObJw · Gemini ने पढ़ा 2026-12-31 18:15 UTC
 
 **काम का नहीं:** The content is primarily a warning and opinion piece about the silver market, not specific trading/investing rules.
 

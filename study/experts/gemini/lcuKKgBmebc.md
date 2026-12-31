@@ -1,5 +1,5 @@
 # 🔥 Bears Are BACK in NIFTY? 😱 Big Crash Ahead or Just a Trap? | 31 Dec Market Analysis
-स्रोत: transcript: GREEN TRADERS [local qwen2.5:7b] · https://www.youtube.com/watch?v=lcuKKgBmebc · Gemini ने पढ़ा 2026-12-31 16:37 UTC
+स्रोत: transcript: GREEN TRADERS [local qwen2.5:7b] · https://www.youtube.com/watch?v=lcuKKgBmebc · Gemini ने पढ़ा 2026-12-31 18:15 UTC
 
 ## Point-by-point
 - The video discusses market trends and setups based on technical analysis, but does not provide specific rules or setups for trading or investing.

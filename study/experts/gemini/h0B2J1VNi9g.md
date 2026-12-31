@@ -1,5 +1,5 @@
 # MY NEW YEAR PICK 2027: कौन-सा है Anil Singhvi का पसंदीदा शेयर? जानिए Buying Level और Target
-स्रोत: transcript: Zee Business [local qwen2.5:7b] · https://www.youtube.com/watch?v=h0B2J1VNi9g · Gemini ने पढ़ा 2026-12-31 16:37 UTC
+स्रोत: transcript: Zee Business [local qwen2.5:7b] · https://www.youtube.com/watch?v=h0B2J1VNi9g · Gemini ने पढ़ा 2026-12-31 18:15 UTC
 
 **काम का नहीं:** The video is more of a narrative and opinion-based, lacking specific trading/investing rules.
 

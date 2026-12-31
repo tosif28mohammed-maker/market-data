@@ -1,5 +1,5 @@
 # The Godfather Of Technical Analysis: Your Stop Losses Are Costing You More Than You Think
-स्रोत: transcript: Titans Of Tomorrow [local qwen2.5:7b] · https://www.youtube.com/watch?v=SRxeeTDKBEs · Gemini ने पढ़ा 2026-12-31 16:37 UTC
+स्रोत: transcript: Titans Of Tomorrow [local qwen2.5:7b] · https://www.youtube.com/watch?v=SRxeeTDKBEs · Gemini ने पढ़ा 2026-12-31 18:15 UTC
 
 ## Point-by-point
 - The video focuses on the effectiveness of stop losses and their impact on performance, but does not provide specific trading rules.

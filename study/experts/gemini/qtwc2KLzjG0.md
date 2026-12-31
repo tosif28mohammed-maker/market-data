@@ -1,5 +1,5 @@
 # Ringkasan Buku One Up On Wall Street by Peter Lynch
-स्रोत: transcript: FinJourney [local qwen2.5:7b] · https://www.youtube.com/watch?v=qtwc2KLzjG0 · Gemini ने पढ़ा 2026-12-31 16:37 UTC
+स्रोत: transcript: FinJourney [local qwen2.5:7b] · https://www.youtube.com/watch?v=qtwc2KLzjG0 · Gemini ने पढ़ा 2026-12-31 18:15 UTC
 
 ## Point-by-point
 - The video focuses on qualitative investment advice rather than quantitative rules.

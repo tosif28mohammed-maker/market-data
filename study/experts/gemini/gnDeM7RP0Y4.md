@@ -1,5 +1,5 @@
 # How I Find Multibagger Stocks in 5 Minutes (Free Screener.in Method)
-स्रोत: transcript: The Market Monetizer [local qwen2.5:7b] · https://www.youtube.com/watch?v=gnDeM7RP0Y4 · Gemini ने पढ़ा 2026-12-31 16:37 UTC
+स्रोत: transcript: The Market Monetizer [local qwen2.5:7b] · https://www.youtube.com/watch?v=gnDeM7RP0Y4 · Gemini ने पढ़ा 2026-12-31 18:15 UTC
 
 ## Point-by-point
 - 

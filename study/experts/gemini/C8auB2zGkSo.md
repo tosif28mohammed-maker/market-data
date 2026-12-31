@@ -1,5 +1,5 @@
 # Stock Market LIVE Cues: दिग्गज खिलाड़ियों के बीच Portfolio का मुकाबला,कौन मारेगा बाजी?| Khiladi No.1
-स्रोत: transcript: CNBC Awaaz. [local qwen2.5:7b] · https://www.youtube.com/watch?v=C8auB2zGkSo · Gemini ने पढ़ा 2026-12-31 16:37 UTC
+स्रोत: transcript: CNBC Awaaz. [local qwen2.5:7b] · https://www.youtube.com/watch?v=C8auB2zGkSo · Gemini ने पढ़ा 2026-12-31 18:15 UTC
 
 ## Point-by-point
 - Video mentions various stocks and their performance, but does not provide specific rules or strategies.

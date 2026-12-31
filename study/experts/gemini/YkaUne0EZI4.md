@@ -1,5 +1,5 @@
 # One Up On Wall Street Summary: Use What You Already See
-स्रोत: transcript: Creativeland [local qwen2.5:7b] · https://www.youtube.com/watch?v=YkaUne0EZI4 · Gemini ने पढ़ा 2026-12-31 16:37 UTC
+स्रोत: transcript: Creativeland [local qwen2.5:7b] · https://www.youtube.com/watch?v=YkaUne0EZI4 · Gemini ने पढ़ा 2026-12-31 18:15 UTC
 
 **काम का नहीं:** The summary focuses on general investment advice rather than specific trading rules.
 

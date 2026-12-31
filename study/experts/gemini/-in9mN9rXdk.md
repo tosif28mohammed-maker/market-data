@@ -1,5 +1,5 @@
 # I Tested 400 Trading Algos, Here's What Made Them Win
-स्रोत: transcript: Unbiased Trading [local qwen2.5:7b] · https://www.youtube.com/watch?v=-in9mN9rXdk · Gemini ने पढ़ा 2026-12-31 16:37 UTC
+स्रोत: transcript: Unbiased Trading [local qwen2.5:7b] · https://www.youtube.com/watch?v=-in9mN9rXdk · Gemini ने पढ़ा 2026-12-31 18:15 UTC
 
 ## Point-by-point
 - Backtesting of 400+ trading algorithms, focusing on practical insights.

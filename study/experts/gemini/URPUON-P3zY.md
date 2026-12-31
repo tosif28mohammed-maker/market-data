@@ -1,5 +1,5 @@
 # IBS - Internal Bar Strength Trading STRATEGY (Statistic & Backtest)
-स्रोत: transcript: Quantified Strategies [local qwen2.5:7b] · https://www.youtube.com/watch?v=URPUON-P3zY · Gemini ने पढ़ा 2026-12-31 16:37 UTC
+स्रोत: transcript: Quantified Strategies [local qwen2.5:7b] · https://www.youtube.com/watch?v=URPUON-P3zY · Gemini ने पढ़ा 2026-12-31 18:15 UTC
 
 ## Point-by-point
 - Backtesting on QQQ ETF showed a 12%+ annual return with an average trade profit of 0.79% and an average of 7 trading days per trade. The maximum drawdown was 21%, which is better than 'buy and hold'.

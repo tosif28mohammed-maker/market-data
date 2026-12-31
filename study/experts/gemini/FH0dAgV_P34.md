@@ -1,5 +1,5 @@
 # NIFTY 26,000 BIG MOVE? | Bank Nifty Analysis & 9 Stocks for Next Week #niftyanalysis
-स्रोत: transcript: Shreya Singh [local qwen2.5:7b] · https://www.youtube.com/watch?v=FH0dAgV_P34 · Gemini ने पढ़ा 2026-12-31 16:37 UTC
+स्रोत: transcript: Shreya Singh [local qwen2.5:7b] · https://www.youtube.com/watch?v=FH0dAgV_P34 · Gemini ने पढ़ा 2026-12-31 18:15 UTC
 
 ## Point-by-point
 - Video mentions various levels and stocks but does not provide specific rules or setups.

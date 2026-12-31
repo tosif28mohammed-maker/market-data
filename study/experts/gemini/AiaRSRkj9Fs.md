@@ -1,5 +1,5 @@
 # This Momentum Scanner Finds Winning Stocks Before They Rally! 🔥 (Free Screener)
-स्रोत: transcript: Dhan ⚡ [local qwen2.5:7b] · https://www.youtube.com/watch?v=AiaRSRkj9Fs · Gemini ने पढ़ा 2026-12-31 16:37 UTC
+स्रोत: transcript: Dhan ⚡ [local qwen2.5:7b] · https://www.youtube.com/watch?v=AiaRSRkj9Fs · Gemini ने पढ़ा 2026-12-31 18:15 UTC
 
 ## Point-by-point
 - The video focuses on a momentum scanner tool, not directly providing testable rules.

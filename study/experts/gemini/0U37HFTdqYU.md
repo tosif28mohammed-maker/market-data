@@ -1,5 +1,5 @@
 # Option Buying में Momentum Scalping कैसे करें? | Nifty Trading Strategy | Bazar with Bharat
-स्रोत: transcript: Bazar with Bharat [local qwen2.5:7b] · https://www.youtube.com/watch?v=0U37HFTdqYU · Gemini ने पढ़ा 2026-12-31 16:37 UTC
+स्रोत: transcript: Bazar with Bharat [local qwen2.5:7b] · https://www.youtube.com/watch?v=0U37HFTdqYU · Gemini ने पढ़ा 2026-12-31 18:15 UTC
 
 ## Point-by-point
 - Video mentions that momentum candles are small candles, and a significant candle indicates a change in direction.

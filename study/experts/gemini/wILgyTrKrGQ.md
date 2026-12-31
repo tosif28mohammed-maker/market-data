@@ -1,5 +1,5 @@
 # I Tested This 5-Minute Trading Strategy (Backtest Results)
-स्रोत: transcript: David Belle | Fink Money [local qwen2.5:7b] · https://www.youtube.com/watch?v=wILgyTrKrGQ · Gemini ने पढ़ा 2026-12-31 16:37 UTC
+स्रोत: transcript: David Belle | Fink Money [local qwen2.5:7b] · https://www.youtube.com/watch?v=wILgyTrKrGQ · Gemini ने पढ़ा 2026-12-31 18:15 UTC
 
 ## Point-by-point
 - The strategy focuses on US large-cap stocks with a market cap above $10 billion.

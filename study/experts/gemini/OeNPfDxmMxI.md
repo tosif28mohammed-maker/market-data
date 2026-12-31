@@ -1,5 +1,5 @@
 # 2027 में किन शेयरों में होगी कमाई? जानिए ब्रोकरेज की Top Stock Picks
-स्रोत: transcript: Zee Business [local qwen2.5:7b] · https://www.youtube.com/watch?v=OeNPfDxmMxI · Gemini ने पढ़ा 2026-12-31 16:37 UTC
+स्रोत: transcript: Zee Business [local qwen2.5:7b] · https://www.youtube.com/watch?v=OeNPfDxmMxI · Gemini ने पढ़ा 2026-12-31 18:15 UTC
 
 **काम का नहीं:** The video is a stock recommendation and does not provide specific trading/investing rules.
 

@@ -1,5 +1,5 @@
 # Everything About Full-Time Options Trading with Deepak Wadhwa | Trading Ki Baat
-स्रोत: transcript: Trading with Groww [local qwen2.5:7b] · https://www.youtube.com/watch?v=AKJLln-sxxI · Gemini ने पढ़ा 2026-12-31 16:37 UTC
+स्रोत: transcript: Trading with Groww [local qwen2.5:7b] · https://www.youtube.com/watch?v=AKJLln-sxxI · Gemini ने पढ़ा 2026-12-31 18:15 UTC
 
 ## Point-by-point
 - Deepak Wadhwa shares his trading journey and strategies.

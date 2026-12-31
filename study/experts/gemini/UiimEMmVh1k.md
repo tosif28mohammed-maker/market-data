@@ -1,5 +1,5 @@
 # How to create Iron Condor?
-स्रोत: transcript: Alpha! [local qwen2.5:7b] · https://www.youtube.com/watch?v=UiimEMmVh1k · Gemini ने पढ़ा 2026-12-31 16:37 UTC
+स्रोत: transcript: Alpha! [local qwen2.5:7b] · https://www.youtube.com/watch?v=UiimEMmVh1k · Gemini ने पढ़ा 2026-12-31 18:15 UTC
 
 ## Point-by-point
 - Video mentions the use of credit spreads and debit spreads, but does not provide specific numbers or rules for trading.
