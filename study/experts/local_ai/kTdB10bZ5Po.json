@@ -1,0 +1,38 @@
+{
+ "video_id": "kTdB10bZ5Po",
+ "url": "https://www.youtube.com/watch?v=kTdB10bZ5Po",
+ "title": "Nifty Report For Tomorrow and Banknifty News For 31 December Thursday Market Analysis",
+ "channel": "FinoShares - Aarush Analysis",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-31 12:58",
+ "result": {
+  "title": "Nifty Report For Tomorrow and Banknifty News For 31 December Thursday Market Analysis",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions support and resistance levels for Nifty and Banknifty, but does not provide specific trading rules.",
+   "No testable rules are provided, only general market analysis."
+  ],
+  "rules": [
+   {
+    "rule": "Support at 24,990 for Nifty, with resistance at 25,220.",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "daily",
+    "entry": "24,990",
+    "exit": "25,220",
+    "stop": "number nahi diya",
+    "conditions": "volume, DMA, RSI, VIX, FII",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "Nifty",
+    "verified": ""
+   }
+  ]
+ }
+}
