@@ -1,0 +1,38 @@
+{
+ "video_id": "1JjtzZV-JzY",
+ "url": "https://www.youtube.com/watch?v=1JjtzZV-JzY",
+ "title": "PB Blake 70% Win Rate Strategy Tested PF 1.23 DD -3.7% | TradingView Strategy",
+ "channel": "Backtest or Bust",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-31 19:54",
+ "result": {
+  "title": "PB Blake 70% Win Rate Strategy Tested PF 1.23 DD -3.7% | TradingView Strategy",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Trade on NQ three-minute chart",
+   "Indicator plots entry, target, stop, and profit"
+  ],
+  "rules": [
+   {
+    "rule": "Between 9:30 and 11:00 a.m. Eastern, a swing high or low gets swept. Then a candle body closes through the fair value gap in that manipulation leg, inverting it. Enter on that close, stop loss beyond the sweep extreme, target twice the risk.",
+    "type": "positional",
+    "market": "NQ",
+    "timeframe": "3-min",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "beyond the sweep extreme",
+    "conditions": "swing high or low, candle body closes through the fair value gap",
+    "testable": "yes",
+    "data_needed": "3-min OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "swing",
+    "verified": ""
+   }
+  ]
+ }
+}
