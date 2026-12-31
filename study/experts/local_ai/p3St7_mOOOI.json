@@ -1,0 +1,57 @@
+{
+ "video_id": "p3St7_mOOOI",
+ "url": "https://www.youtube.com/watch?v=p3St7_mOOOI",
+ "title": "Doji Reversal Trading Strategy (Backtest + Candlesticks Rules)",
+ "channel": "Quantified Strategies",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-31 07:38",
+ "result": {
+  "title": "Doji Reversal Trading Strategy (Backtest + Candlesticks Rules)",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Backtesting and specific rules are provided, but no stop-loss or target prices are mentioned."
+  ],
+  "rules": [
+   {
+    "rule": "Market: S&P 500 SPY, when we spot one of the four dojis in the chart, we buy. We sell in 5 days later.",
+    "type": "positional",
+    "market": "S&P 500 SPY",
+    "timeframe": "5-day",
+    "entry": "number nahi diya",
+    "exit": "5 days later",
+    "stop": "number nahi diya",
+    "target": "28% gain per trade",
+    "conditions": "Doji pattern",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "numerical",
+    "group": "backtesting",
+    "verified": ""
+   },
+   {
+    "rule": "Market: S&P 500 SPY, when we spot one of the four dojis in the chart, we buy. The 5-day RSI must be below 50. We sell when the close is higher than yesterday's high.",
+    "type": "positional",
+    "market": "S&P 500 SPY",
+    "timeframe": "4-day",
+    "entry": "number nahi diya",
+    "exit": "close > yesterday's high",
+    "stop": "number nahi diya",
+    "target": "54% gain per trade",
+    "conditions": "Doji pattern, RSI < 50",
+    "testable": "yes",
+    "data_needed": "daily OHLC, RSI",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "numerical",
+    "group": "backtesting",
+    "verified": ""
+   }
+  ]
+ }
+}
