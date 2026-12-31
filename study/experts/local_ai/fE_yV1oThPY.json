@@ -1,0 +1,39 @@
+{
+ "video_id": "fE_yV1oThPY",
+ "url": "https://www.youtube.com/watch?v=fE_yV1oThPY",
+ "title": "",
+ "channel": "",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-31 05:49",
+ "result": {
+  "title": "Expiry Day Trade Strategy",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "The strategy is for experienced traders and involves expiry day trades.",
+   "The trade involves buying and selling options with specific strike prices."
+  ],
+  "rules": [
+   {
+    "rule": "On 23rd December, buy 26,500 call, sell 26,200 two calls at 18 each, and buy 26,300 one call.",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "expiry day",
+    "entry": "26,500",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "target": "number nahi diya",
+    "conditions": "26,050 put at 14",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "numerical",
+    "group": "expiry day trades",
+    "verified": ""
+   }
+  ]
+ }
+}
