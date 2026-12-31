@@ -1,0 +1,18 @@
+# From defensive play to wealth creators: How pharma stocks stole the show in India's equity market in 2026
+स्रोत: transcript: LiveMint markets (article) · https://www.livemint.com/market/stock-market-news/from-defensive-play-to-wealth-creators-how-pharma-stocks-stole-the-show-in-indias-equity-market-in-2026-11798727565059.html · Gemini ने पढ़ा 2026-12-31 16:37 UTC
+
+## Point-by-point
+- LEKHAK ASAL ME KYA KEH RAHA: Indian pharmaceutical stocks ne 2026 me Nifty Pharma index me 38.5% gain ke sath shandaar pradarshan kiya hai, jiska mukhya karan global supply chain diversification (US Biosecure Act ke tahat China se shift), weight-loss (GLP-1) drugs ki maang, US generics ki behtar profitability, aur domestic chronic therapies ki resilient demand hai.
+- PAISA KAISE: Divi's Laboratories, Syngene International, Laurus Labs, Piramal Pharma, aur Blue Jet Healthcare jaise Indian CDMO/CRDMOs aur weight-loss/GLP-1 generic players me long-term ya positional investment karein jab global supply chain shift aur domestic healthcare demand badh rahi ho.
+- Nifty Pharma index 2026 me 38.5% chadhakar sabse behtar sectoral index raha aur isne S&P 500 Healthcare (16.8%), Hang Seng Biotech (1%, aur EURO STOXX Healthcare (12.6%) ko piche chhod diya.
+- Laurus Labs, Sai Life Sciences, Divi's Laboratories aur Gland Pharma ne 2026 me 63% se 146% tak ke triple-digit ya high double-digit gains diye.
+- US President Donald Trump dwara 18 December 2025 ko sign kiye gaye revised Biosecure Act ke chalte global supply chains ke China se India shift hone ka fayda CDMO, CRDMO, aur CRO companies ko mil raha hai.
+- Novo Nordisk ke semaglutide patent ke March 2026 me India me expire hone ke baad 50 se zyada generic brands ke aane se India ka GLP-1 (weight-loss drug) market 2030 tak ₹4,500-5,000 crore tak pahunchne ki ummeed hai, halanki intense competition se margins par dabav aa sakta hai.
+- US generics me profitability improve hone, supply disruptions kam hone aur price erosion moderate hone se earnings visibility mazboot hui hai.
+- Domestic demand me cardiac aur anti-diabetic jaisi chronic therapies me double-digit growth, rising incomes, aging population aur healthcare needs ke chalte long-term growth prospects banaye hue hain.
+
+## Niyam
+- [new/no] LEKHAK ASAL ME KYA KEH RAHA: Indian pharmaceutical stocks ne 2026 me Nifty Pharma index me 38.5% gain ke sath shandaar pradarshan kiya hai, jiska mukhya karan global supply chain diversification (US Biosecure Act ke tahat China se shift), weight-loss (GLP-1) drugs ki maang, US generics ki behtar profitability, aur domestic chronic therapies ki resilient demand hai. | entry: NA | exit: NA | stop: NA
+- [new/no] PAISA KAISE: Divi's Laboratories, Syngene International, Laurus Labs, Piramal Pharma, aur Blue Jet Healthcare jaise Indian CDMO/CRDMOs aur weight-loss/GLP-1 generic players me long-term ya positional investment karein jab global supply chain shift aur domestic healthcare demand badh rahi ho. | entry: Dips or consolidation phases in top-performing pharma/CDMO stocks | exit: NA | stop: NA
+- [new/no] Invest in Indian CDMO, CRDMO, and CRO companies (Divi's Laboratories, Syngene International, Laurus Labs, Piramal Pharma, Blue Jet Healthcare) benefiting from US Biosecure Act and global manufacturing shift away from China. | entry: Accumulate on dips | exit: NA | stop: NA
+- [new/no] Invest in Indian GLP-1 and weight-loss drug generic manufacturers following the March 2026 semaglutide patent expiry, targeting the growing market projected to reach ₹4,500-5,000 crore by 2030. | entry: Accumulate leading generic players entering the GLP-1 market | exit: NA | stop: NA
