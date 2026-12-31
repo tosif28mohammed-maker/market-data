@@ -1,0 +1,38 @@
+{
+ "video_id": "AiaRSRkj9Fs",
+ "url": "https://www.youtube.com/watch?v=AiaRSRkj9Fs",
+ "title": "This Momentum Scanner Finds Winning Stocks Before They Rally! 🔥 (Free Screener)",
+ "channel": "Dhan ⚡",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-31 13:56",
+ "result": {
+  "title": "This Momentum Scanner Finds Winning Stocks Before They Rally! 🔥 (Free Screener)",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "The video focuses on a momentum scanner tool, not directly providing testable rules.",
+   "The scanner filters are based on technical indicators and market trends, not specific trading rules."
+  ],
+  "rules": [
+   {
+    "rule": "A stock must be in an upward trend (50 DMA > 150 DMA) and have a positive RSI (above 50) and VIX (14-22) for 10 days. Exit when RSI drops below 50 and VIX rises above 22.",
+    "type": "positional",
+    "market": "any",
+    "timeframe": "10 days",
+    "entry": "50 DMA > 150 DMA, RSI > 50, VIX 14-22",
+    "exit": "RSI < 50, VIX > 22",
+    "stop": "number nahi diya",
+    "conditions": "50 DMA > 150 DMA, RSI > 50, VIX 14-22",
+    "testable": "partly",
+    "data_needed": "daily OHLC, RSI, VIX",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "numerical",
+    "group": "momentum",
+    "verified": ""
+   }
+  ]
+ }
+}
