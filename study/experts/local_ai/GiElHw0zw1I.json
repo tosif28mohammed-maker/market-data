@@ -1,0 +1,46 @@
+{
+ "video_id": "GiElHw0zw1I",
+ "url": "https://www.youtube.com/watch?v=GiElHw0zw1I",
+ "title": "20 EMA Trading Strategy - Institutional Pullback Secret Masterclass | Intraday & Swing",
+ "channel": "Market Udaan",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2026-12-31 12:17",
+ "result": {
+  "title": "20 EMA Trading Strategy - Institutional Pullback Secret Masterclass | Intraday & Swing",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Use daily 5-minute chart for intraday trading.",
+   "20 EMA acts as a support line for long trades.",
+   "Entry is made when price touches 20 EMA from below.",
+   "Stop loss is set very close to 20 EMA.",
+   "Exit is when candle closes above 20 EMA for long trades, or below for short trades.",
+   "Re-entry is allowed after a pullback to 20 EMA.",
+   "Use 50 EMA for trending stocks.",
+   "RSI above 50 indicates momentum.",
+   "Look for candles touching 20 EMA from below.",
+   "20 EMA bounce back is a bonus rule."
+  ],
+  "rules": [
+   {
+    "rule": "When price touches 20 EMA from below, enter long. Keep trailing stop loss close to 20 EMA. Exit when price closes above 20 EMA.",
+    "type": "positional",
+    "market": "any share/index",
+    "timeframe": "5-min",
+    "entry": "price touches 20 EMA from below",
+    "exit": "price closes above 20 EMA",
+    "stop": "20 EMA",
+    "conditions": "20 EMA is above 2% of price",
+    "testable": "yes",
+    "data_needed": "daily 5-min OHLC",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "20 EMA strategy",
+    "verified": ""
+   }
+  ]
+ }
+}
