@@ -1,0 +1,36 @@
+{
+ "video_id": "nYmqvh6ZLOk",
+ "url": "https://www.youtube.com/watch?v=nYmqvh6ZLOk",
+ "title": "Larry Connors RSI-2 Trading System: Adapted to higher performance",
+ "channel": "Ali Casey | StatOasis",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2027-01-01 20:16",
+ "result": {
+  "title": "Larry Connors RSI-2 Trading System: Adapted to higher performance",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   ""
+  ],
+  "rules": [
+   {
+    "rule": "RSI2 below 25 we go long RSI2 above 75 we exit our long position",
+    "type": "positional",
+    "market": "index",
+    "timeframe": "daily",
+    "entry": "25",
+    "exit": "75",
+    "stop": "number nahi diya",
+    "conditions": "200-day moving average, NASDAQ, SPY futures",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high"
+   }
+  ],
+  "type": "positional",
+  "testable": "yes"
+ }
+}
