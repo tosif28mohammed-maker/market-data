@@ -1,0 +1,38 @@
+{
+ "video_id": "NGo4vLwAYmc",
+ "url": "https://www.youtube.com/watch?v=NGo4vLwAYmc",
+ "title": "Schneider Electric में Role Reversal Breakout, बड़ी तेजी के संकेत? | Chart Chalisa | Kunal Saraogi",
+ "channel": "Zee Business",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2027-01-01 14:05",
+ "result": {
+  "title": "Schneider Electric में Role Reversal Breakout, बड़ी तेजी के संकेत?",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions 1042 as the entry level, 950 as the stop loss, 1250 and 1450 as targets.",
+   "Role reversal breakout is discussed, but no specific setup or timeframe is provided."
+  ],
+  "rules": [
+   {
+    "rule": "Entry at 1042, stop loss at 950, targets 1250 and 1450",
+    "type": "positional",
+    "market": "stock",
+    "timeframe": "not specified",
+    "entry": "1042",
+    "exit": "950",
+    "stop": "950",
+    "conditions": "role reversal breakout, support resistance levels",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "numerical",
+    "group": "breakout",
+    "verified": ""
+   }
+  ]
+ }
+}
