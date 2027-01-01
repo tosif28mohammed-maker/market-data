@@ -1,0 +1,38 @@
+{
+ "video_id": "qKssfRMnBfA",
+ "url": "https://www.youtube.com/watch?v=qKssfRMnBfA",
+ "title": "The 1:15 PM Afternoon Breakout Strategy: Trading Post-Lunch Institutional Volume",
+ "channel": "Trading Edge by PhonePe Invest",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2027-01-01 20:47",
+ "result": {
+  "title": "The 1:15 PM Afternoon Breakout Strategy: Trading Post-Lunch Institutional Volume",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Volume increases around 15:00 PM, indicating a potential breakout.",
+   "Strong candle bodies showing intent, with volume supporting the breakout direction."
+  ],
+  "rules": [
+   {
+    "rule": "Afternoon breakout strategy setup: Look for a morning range, followed by a mid-day decline, and then a morning range settling. Post-lunch, observe the market for a breakout attempt around 15:00 PM.",
+    "type": "positional",
+    "market": "index",
+    "timeframe": "intraday",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "volume increase around 15:00 PM, strong candle bodies",
+    "testable": "yes",
+    "data_needed": "daily OHLC, 34-period EMAs",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "intraday",
+    "verified": ""
+   }
+  ]
+ }
+}
