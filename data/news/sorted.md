@@ -1,47 +1,44 @@
-# छँटी हुई खबरें — 2026-12-31 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
+# छँटी हुई खबरें — 2027-01-01 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
 
-कुल headlines 1131, छँटी 330, काम की (ताकत ≥3, fact, एक कहानी एक बार) 120, अफ़वाह/राय/clickbait 89
+कुल headlines 1146, छँटी 355, काम की (ताकत ≥3, fact, एक कहानी एक बार) 147, अफ़वाह/राय/clickbait 95
 
-- [5/positive] LOHIACORP: Lohia Corp Q2FY27 results: PAT up 48% to ₹77.7 crore; order book surges 93% - scanx.trade  
-  जाँच: *   Headline: "Lohia Corp Q2FY27 results: PAT up 48% to ₹77.7 crore; order book surges 93% - scanx.trade"     *   Current Date: 2026-12-31.     *   Task: Verify if this news is true, fake, old, or unknown using Google Search.     *   Format: One line: [SACH / AFWAH / PURANI / PATA NAHI] + [short rea
-- [5/negative] Forex: Indian rupee set for worst month since March as dollar, oil harden - Reuters
-- [5/negative] Forex: Rupee’s Worst Run in 25 Years Puts RBI in Spotlight - Bloomberg.com
-- [5/negative] Forex: Rupee Slumps 50 Paise To 93.51 Against Dollar, Logs Sharpest Single-Day Fall Since July - BW Businessworld
-- [5/negative] Forex: Rupee heads for longest losing streak in 25 years as oil refiners resume dollar buys - ThePrint
-- [5/mixed] Budget: Union Budget 2027-28: Middle-class tax relief, jobs and healthcare top expectations - Mathrubhumi English
-- [5/mixed] Tax: Year-end tax review 2026: Key income tax, GST and compliance changes that taxpayers and salaried employees should know - A2Z Taxcorp LLP
-- [5/negative] GST: SGCCI seeks major GST relief for MSMEs in Union Budget - The Times of India
-- [5/negative] GST: Average monthly GST collections more than double to Rs 1.85 lakh crore in 2025-26 from Rs 89,000 crore in 2017-18: FM Sitharaman - A2Z Taxcorp LLP
-- [5/negative] GST: Parliament approves 3 GST amendment bills - cfo.economictimes.indiatimes.com
-- [5/negative] GST: BJP MP Sasmit Patra seeks GST exemption on kendu leaves, handlooms - A2Z Taxcorp LLP
-- [5/negative] GST: New GST Rules in 2027: From removal of arrest powers to faster refunds, know key proposed changes - Zee Business
-- [5/negative] GST: GST Changes: Parliament Approves 3 Bills; Tax Officers To Lose Arrest Powers, Prosecution Limit Raised To ₹5 Crore - PUNE PULSE
-- [5/mixed] Budget: India Union Budget 2027-28 - kpmg.com
-- [5/negative] YESBANK: Yes Bank shares fall 7% after board approves SMBC controlling stake in Rs 69,928 crore deal. What are Nomu - The Economic Times
-- [5/positive] YESBANK: Yes Bank approves SMBC deal to hike stake to 62% through Rs 70k crore investment - The Times of India
-- [4/positive] : Sensex rebounds 430 points, Nifty tops 25,650 as RBI’s rate hike boosts sentiment - DD News
-- [4/positive] TRANS: Transline Technologies IPO subscribed 5.15 times so far on Day 3: Check allotment date and steps - Upstox
-- [4/negative] JIOFIN: Jio Financial Services shares hit 52-week low on confirming cyber incident at Jio Payments Bank - Upstox  
-  जाँच: *   Headline: "Jio Financial Services shares hit 52-week low on confirming cyber incident at Jio Payments Bank - Upstox"     *   Current Date: 2026-12-31     *   Task: Verify if this news is true, false, old, or unknown using Google Search.     *   Format: One line: [SACH / AFWAH / PURANI / PATA NAH
-- [4/none] corporate: Paptech Corp Q2 Results 2026 - Find Paptech Corp Q2 Earnings Result | Paptech Corp Q2 results - Livemint
-- [4/positive] corporate: WeWork India Q2FY27 Results: EBITDA up 37.6% YoY, net cash turns positive - scanx.trade
-- [4/positive] IPO: Jio IPO Live Tracker – Subscription & Latest Updates - Multibagg AI
-- [4/positive] IHCL: IHCL Reports Q2 FY2027 Financial Results - https://safariindia.com/  
-  जाँच: *   Task: Verify a specific news headline using Google Search.     *   Headline: "IHCL Reports Q2 FY2027 Financial Results - https://safariindia.com/"     *   Current Date: 2026-12-31.     *   Required Output Format: One line: [SACH / AFWAH / PURANI / PATA NAHI] + [short reason] + [source name].    
-- [4/negative] AVIPOLY: AVI Polymers Q2FY27 Results: Net profit down 12% YoY to ₹200 lakh - scanx.trade
-- [4/negative] Forex: Rupee opens at 93.83 against US dollar, heads for ninth straight yearly fall - The Pioneer
-- [4/negative] Forex: India’s rupee loses its oil shield as top refiners return to the dollar market - IntelliNews
-- [4/positive] Oil & Gas: India Opens Wider Dollar Market Access to Oil Refiners, Testing Rupee Rebound - PrimeXBT
-- [4/negative] Currency: Rupee hits over one-month low, recovers to end little changed - Reuters
-- [4/negative] Currency: Rupee falls for 10th straight session, longest losing streak since 2001 - Business Standard
-- [4/negative] Currency: Hawkish Fed minutes, higher oil prices to weigh on Indian rupee - cfo.economictimes.indiatimes.com
-- [4/positive] Currency: Rupee stages late-2026 recovery after record low, experts see limited risk of breaching 100 in 2027 - bfsi.economictimes.indiatimes.com
-- [4/negative] Currency: Devaluation of the Indian Rupee - GK Today
-- [4/negative] Healthcare: Par Panel cites budget gaps, pricing non-transparency as hurdles to medical tourism - ET HealthWorld
-- [4/mixed] Economy: Ahead of budget 2028, Prime Minister Modi to meet leading economists next week - Livemint
-- [4/mixed] Tax: Budget 2027: From standard deduction to joint tax filing, 5 changes taxpayers are seeking - CNBC TV18
-- [4/positive] Electronics: India’s electronics exports race towards $60 billion as policy push changes the game - The Pamphlet
-- [4/positive] GDP: GDP Back Series: Why Does India's Revised Economic History Matter? - NDTV Profit
-- [4/positive] Space: India approves 10 of 22 FDI proposals in space sector since 2024 policy liberalisation - ET Manufacturing
-- [4/mixed] Tax: Union Budget 2027: Higher tax exemption, home loan deductions, LTCG relief, joint ITR filing — 5 changes experts want - Livemint
-- [4/negative] Climate: Climate change could cost India ₹72 trillion by 2030: govt - climate.economictimes.indiatimes.com
+- [5/negative] Currency: Indian rupee falls for ninth year as oil, outflows test RBI defences - Reuters
+- [5/negative] Currency: Rupee’s Worst Run in 25 Years Puts RBI in Spotlight - Bloomberg.com
+- [5/positive] YESBANK: Japan’s SMBC takes control of Yes Bank in a record $7.5 billion bet on India’s booming financial sector - Fortune
+- [4/positive] index: Why Is the Stock Market Up Today? Sensex Jumps Over 700 Points, Nifty Crosses 25,450 as Four Factors Lift Sentiment - Kotak Neo
+- [4/positive] Regulation: SME IPO norms revised: SEBI reduces minimum application size to ₹1 lakh - Upstox
+- [4/negative] SHRIRAMFIN,TATACONS: Markets extend losses: NIFTY50 tests 25,050 and SENSEX slips to 81,546; BSE, Shriram Finance, Tata Consumer top losers - Upstox
+- [4/positive] PCJ: PC Jeweller launches fresh QIP weeks after raising ₹520 crore; sets floor price at ₹13.41 - Upstox
+- [4/positive] Indices: Sensex rebounds 430 points, Nifty tops 25,650 as RBI’s rate hike boosts sentiment - DD News
+- [4/positive] macro: Economists project India's FY27 GDP growth at 7.5 per cent and retail inflation at 5.3 per cent, flag reliance on China for tunnel boring machines and rare-eart
+- [4/positive] macro: India’s FY27 Growth Seen At 7.5%, Inflation Projected At 5.3%: FICCI - BW Businessworld
+- [4/positive] macro: India’s GDP growth to remain robust at 7.8% in FY28; exports projected to hit $1.25 trillion: ASSOCHAM - Fortune India
+- [4/positive] ORIENT: Orient Electric Q2FY27 net profit up 124% YoY to ₹27.06 crore - scanx.trade
+- [4/negative] SRGHFL: SRG Housing Finance (NSE:SRGHFL) Q2 FY27 Results: Net Loss Explained - Kalkine India
+- [4/negative] Small-cap: Small-cap stock falls 7% today after 23% fall in 2026; nears 52-week low | Brokerages remain bullish | Target, SL - Livemint
+- [4/negative] Currency: Rupee drifts lower in muted trading, oil prices and surging dollar in focus - Reuters
+- [4/negative] Currency: Rupee tumbles 44 paise to 93.90 against dollar on first trading day of 2027 as crude jumps 7% - The Times of India
+- [4/negative] Currency: Rupee falls 44 paise to 93.90 as oil jumps on renewed Iran strike fears - Business Standard
+- [4/positive] Defence: Defence Ministry's 2026 review highlights record production, exports, Rs 7.85 lakh crore budget - ANI News
+- [4/negative] Fiscal: India's fiscal deficit reaches 63.2% of annual target in April-November, up from 62.3% last year - ANI News
+- [4/positive] jewellery: India-US deal offers tariff relief and export opportunities for gem & jewellery exporters - The Retail Jeweller India
+- [4/negative] metals: US to raise tariffs on refined copper imports from 2027: What it means for India - The Indian Express
+- [4/positive] macro: No penalty in trade deal with U.S. if India doesn’t purchase $500 billion worth of goods: Commerce Ministry - The Hindu
+- [4/positive] pharma: U.S. to Maintain Tariff-Free Access for Indian Generic Drugs Under Trade Agreement - INDIA New England News
+- [4/negative] market: शेयर बाजार के ट्रेडर्स को झटका, Sensex और Bankex ऑप्शंस में ट्रेडिंग करने वालों को अब चुकानी होगी 9.2% ज्या - India TV Hindi
+- [4/negative] SRF,NTPC,HDFCBANK: बाजार में हाहाकार, सेंसेक्स 636 और निफ्टी 196 अंक गिरकर बंद- श्रीराम फाइनेंस, एनटीपीसी, एचडीएफसी बैंक के शे - India TV Hindi
+- [4/negative] metals,pharma: मेटल और फार्मा शेयरों की बिकवाली से बाजार धड़ाम; सेंसेक्स 636 अंक टूटा, निफ्टी 25,100 के नीचे फिसला - ETV Bharat
+- [4/positive] POLYCAB, KEI, RRK, HAVELLS: Polycab, KEI, RR Kabel and Havells Share Prices Rally up to 9% Today After Copper Prices Surge 13% on LME - Kotak Neo
+- [4/positive] MOFSL, GROWW: MOFSL, Groww rally up to 49% in two months; trade at life-time highs - Business Standard
+- [4/positive] gold: Gold price will reach $4,500/oz, copper will hit $14,500/t as structural demand for bullion and electricity increases in 2027 – Deutsche Bank - Kitco
+- [4/positive] gold: Deutsche Bank 2027 Outlook: Gold Seen at $4,500, Copper Targeting $14,500, With Power Infrastructure as the Core Investment Theme - BigGo Finance
+- [4/positive] IPO: Bengaluru Raises $5.2B in 349 Deals, Mumbai Leads IPOs - shattered.io
+- [4/positive] private equity: PE-VC investments reach a four-year high at $48.5 billion in 2026 - BusinessLine
+- [4/negative] YESBANK: Yes Bank shares fall 7 pc after board approves SMBC deal - bfsi.economictimes.indiatimes.com
+- [4/positive] HAL,BEL: Beyond HAL & BEL: 2 defence stocks with Rs 4,211 cr in orders. One’s Q2 profit jumped 59.6% - The Financial Express
+- [4/positive] HAL,BEL: Indian Defence Stocks Beyond HAL and BEL: Index Gains 26% - Multibagg AI
+- [4/positive] TEJAS,ENVIRINFRA: Tejas Networks Receives Significant Overseas Order | Enviro Infra Secures New Punjab Project Order | Top Buzzing Stocks Today - Equitymaster
+- [4/negative] NALCO,HINDCOP: NALCO to Hindustan Copper: Nifty Metal tanks 2.5%; what's driving it lower? - Business Standard
+- [4/positive] VEDANTA,HINDCOP: Red hot! NIFTY Metal index surges 2.8%; Vedanta jumps 6%, Hindustan Copper up 11% — what you need to know - Upstox
+- [4/positive] SAIL,HINDALCO,NALCO: Metal Stocks Rally Up to 5%; SAIL Gains 4%, Hindalco Rises 5% and NALCO Jumps 7% as Global Metal Prices Recover - Equitypandit
+- [4/positive] Metals: 2 fast-growing metal stocks saw H1 profits jump 86% and 113%. The cheaper one grew faster - The Financial Express
