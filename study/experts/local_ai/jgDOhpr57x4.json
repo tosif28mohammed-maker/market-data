@@ -1,0 +1,38 @@
+{
+ "video_id": "jgDOhpr57x4",
+ "url": "https://www.youtube.com/watch?v=jgDOhpr57x4",
+ "title": "NSE Website Secrets: Identify the Best Stocks for Swing Trading! 🔥",
+ "channel": "Vikas Agrawal ",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2027-01-01 19:44",
+ "result": {
+  "title": "NSE Website Secrets: Identify the Best Stocks for Swing Trading! 🔥",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Volume and DMA are mentioned but not quantified.",
+   "No specific rules or setups are provided."
+  ],
+  "rules": [
+   {
+    "rule": "Daily volume and DMA (Daily Moving Average) of the stock are considered. The stock with the highest volume and DMA is selected for swing trading.",
+    "type": "positional",
+    "market": "stock",
+    "timeframe": "daily",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "volume, DMA",
+    "testable": "yes",
+    "data_needed": "daily volume, daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "swing",
+    "verified": ""
+   }
+  ]
+ }
+}
