@@ -1,0 +1,39 @@
+{
+ "video_id": "eV8YhMUpk3Q",
+ "url": "https://www.youtube.com/watch?v=eV8YhMUpk3Q",
+ "title": "I Backtested a Simple Pullback Strategy for 30 Years",
+ "channel": "Quantified Strategies",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2027-01-01 00:13",
+ "result": {
+  "title": "I Backtested a Simple Pullback Strategy for 30 Years",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Backtesting period: 30 years",
+   "Maximum drawdown: 14%",
+   "Strategy involves buying SPY after a deep pullback when long-term trend is positive"
+  ],
+  "rules": [
+   {
+    "rule": "After a deep pullback, enter long position in SPY when long-term trend is positive (200-day moving average above current price). Exit when today's close is above yesterday's high.",
+    "type": "positional",
+    "market": "SPY",
+    "timeframe": "daily",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "200-day moving average above current price, 15-day low close, 10-day low intraday return",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "known",
+    "duplicate_of": "",
+    "confidence": "high",
+    "kind": "positional",
+    "group": "pullback strategy",
+    "verified": "yes"
+   }
+  ]
+ }
+}
