@@ -1,4 +1,4 @@
-# Aaj kya hai — robot ka ek page (01 Jan 2027, 03:37 IST)
+# Aaj kya hai — robot ka ek page (01 Jan 2027, 15:09 IST)
 
 Yeh page khud banta hai (scripts/aaj_report.py). Sirf saar; poori jaankari har line ki file me.
 
@@ -9,8 +9,8 @@ Yeh page khud banta hai (scripts/aaj_report.py). Sirf saar; poori jaankari har l
 - ✅ bhav Nifty/index: 31 Dec
 - ⚠️ bhav sab share (faisla isi se): 30 Dec — 31 Dec ka chahiye tha (chhutti ho to theek)
 - ✅ bhav Nifty 5-min: 31 Dec
-- ✅ faisla (holdings + khareed): 01 Jan 02:28
-- ✅ chhanti khabar: 01 Jan 03:24
+- ✅ faisla (holdings + khareed): 01 Jan 03:38
+- ✅ chhanti khabar: 01 Jan 13:59
 - ✅ kyun card: 01 Jan 00:20
 - ✅ andaza: 01 Jan 00:20
 - ✅ saste share: 01 Jan 00:20
@@ -18,7 +18,7 @@ Yeh page khud banta hai (scripts/aaj_report.py). Sirf saar; poori jaankari har l
 - ✅ intraday paper: 31 Dec 20:27
 - ✅ IPO faisla-patra: 01 Jan 00:34
 - ✅ paper scoreboard: 26 Dec 23:01
-- ✅ niyam jaanch (saaf data): 31 Dec 11:49
+- ✅ niyam jaanch (saaf data): 01 Jan 12:22
 
 ## 2. Bazaar aur aapki holdings
 Mode:  😐 शांत | Nifty 25,259 (200 DMA ऊपर: पूरा size) | VIX 13.4 | breadth 14%
@@ -56,12 +56,12 @@ Mode:  😐 शांत | Nifty 25,259 (200 DMA ऊपर: पूरा size) |
 - Kachchi list (survivor-bias wala data, sirf ishara): study/group_retest/summary.md
 
 ## 6. Badi khabar (Groq chhanti, taakat ≥4)
-- [5/positive] HINDCOP: Hindustan Copper shares rally 10% as red metal prices soar after Trump slaps 15% tariff on refined copper - The Economic Times
-- [5/positive] HINDCOP: Trump's 15% refined copper tariff sends MCX futures up 7%, Hindustan Copper shares rally - BigGo Finance
-- [5/positive] solar/defence: Solar Industries Secures ₹3,400 Crore Defence Export Orders for Delivery to International Clients Over Five Years - Kotak Neo
-- [4/positive] Overall: Why Is the Stock Market Up Today? Sensex Jumps Over 700 Points, Nifty Crosses 25,450 as Four Factors Lift Sentiment - Kotak Neo
-- [4/negative] Metals,Consumer: Sensex Today | Stock Market Highlights: Sensex ends 623 pts lower, Nifty below 25,100; metals, consu - IndiaIPO
-- [4/positive] HINDALCO: Hindalco shares rise 5% amid rally in Sensex, Nifty | Experts remain bullish; check target, stop-loss, returns - Livemint
+- [5/negative] copper: US to impose 15% tariff on refined copper imports from 2027, raise it to 30% in 2028: What it means for I - The Times of India
+- [5/positive] MOFSL, GROWW: MOFSL, Groww rally up to 49% in two months; trade at life-time highs - Business Standard
+- [5/negative] Indices: Why did market crash today? Sensex plunges 1,394 points from day's high, Nifty closes below 25,100. 4 key - The Economic Times
+- [5/negative] Food & Beverages: Patanjali Foods shares crash 26% after nearly 6 crore shares worth Rs 1,480 crore change hands. Buy this d - The Economic Times
+- [5/negative] Precious Metals: Hawkish Fed Rate Hikes Weigh on Gold, Prices Plunge More Than 18% for the Year, Worst Annual Performance Since 2013 - BigGo Finance
+- [4/negative] index: Stock Market Update 1 January 2027: Sensex Fell Over 300 Pts; Nifty 50 Below 25,200 in Early Trading - Kotak Neo
 
 ## 7. IPO
 - koi khula IPO nahi
