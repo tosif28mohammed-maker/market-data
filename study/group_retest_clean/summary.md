@@ -1,6 +1,6 @@
-# Group + per-share re-test — robot (2026-12-31) — SAAF data (survfree, delisted sahit, size-kharch, group-EW benchmark, holdout shart)
+# Group + per-share re-test — robot (2027-01-01) — SAAF data (survfree, delisted sahit, size-kharch, group-EW benchmark, holdout shart)
 
-Niyam jaanche: 1194 | SUCCESS (koi group ya kai shares par, placebo se zyada): 116 | FAIL: 1062
+Niyam jaanche: 1238 | SUCCESS (koi group ya kai shares par, placebo se zyada): 116 | FAIL: 1106
 
 ## SUCCESS list (aage Claude judge kare; holdout column dekho)
 
@@ -1185,3 +1185,47 @@ Niyam jaanche: 1194 | SUCCESS (koi group ya kai shares par, placebo se zyada): 1
 - FC-6257D8 ema 9 cross above ema 20 rsi above 50 long
 - FC-186125 momentum stock breakout with ema alignment and high volume
 - FC-B9C296 18 day low reversal after 3 red days buy
+- AI-AA5393 hammer candle entry target 40 points
+- AI-78DAA9 9 ema cross above 21 ema bullish entry
+- AI-24A4E6 sal finance buy at 53.60 target 56
+- AI-3E30E1 mangalam cement buy 935 target 1100
+- AI-A0B5B1 industrial engineers india buy 330 target 348
+- AI-1752FA sell options on bollinger band breakout
+- AI-57F02D BHEL positional long entry 424 stop 419 target 434
+- AI-AE532F Redico short lower top lower bottom entry near 4341
+- AI-01E01E Alkylam long entry 5400 stop 5360 target 5535
+- AI-3B63A8 Mankind Pharma long entry 2848 stop 2800 target 2900
+- AI-450275 Aquas long entry 4400-4450 long term higher target
+- AI-9E42B0 buy above 20 DMA with stop at 20 DMA
+- AI-4911ED buy GFL at 60 target 90 and 100
+- AI-461443 JSEcAEL Textiles buy 161 stop 140 target 181
+- AI-6B8344 Dixon Technologies price drop 10% then additional 5% accumulation
+- AI-69E891 Solar Industries price dip accumulation
+- AI-E8AB90 S&P 500 death cross 50d below 200d
+- AI-83B8C3 maintain 20% trailing stop on Divis Labs
+- AI-8F459B avoid fresh entry, hold with stop-loss Laurus Labs
+- AI-2F9E83 buy near 50 SMA after 20 SMA break and 30 sessions
+- AI-6991AC short Laurus Labs when RSI<45 and price<2570
+- AI-8EB153 Lodha Developers buy 1245 target 1340 stop 1190
+- AI-65BAAC Bharat Dynamics sell 1046 target 995 stop 1075
+- AI-B8CE87 IRFC stop-loss at 72
+- AI-FD0BB0 IRFC 20 EMA resistance, 50 EMA immediate resistance
+- AI-F2B441 Short stocks below 20,50,100 EMA with RSI<30
+- AI-D4F18B price > 200 DMA + 30% higher
+- AI-7360F7 price below 50 MA avoid falling knife
+- AI-0CB653 close above 202 after support 172-174 buy
+- AI-BDE077 price below 200 EMA bearish
+- AI-F1C148 breakout above 3610 long
+- AI-CF24FD buy near 2572 target 3000
+- AI-190CA4 rsi 14 cross above 50 and gain above 3 pct buy
+- AI-25E34E rsi 14 cross above 50 and gain above 3 pct buy
+- AI-8615C6 rsi 14 cross above 50 buy
+- AI-1F67F9 rsi 14 cross above 50 buy
+- AI-FD13EF rsi 14 cross above 50 buy
+- AI-5579F3 rsi 14 cross above 50 buy
+- AI-7AB575 rsi 14 cross above 50 buy
+- AI-18B1B4 qullamaggie breakout tight consolidation above moving average buy
+- AI-7D7D4F upward trend with RSI>50 and VIX 14-22
+- AI-1FC010 buy NALCO near 279-286.9 target 325 stop 270
+- AI-DA624C Top performing stocks pullback or earnings growth accumulation
+- AI-9F9B51 volume spike after crash bounce buy
