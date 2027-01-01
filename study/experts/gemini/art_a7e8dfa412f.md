@@ -1,14 +1,16 @@
 # Dollar heads for best year since 2015
-स्रोत: transcript: CNBC-TV18 market (article) · https://www.cnbctv18.com/market/dollar-heads-for-best-year-since-2015-20063729.htm · Gemini ने पढ़ा 2026-12-31 21:55 UTC
+स्रोत: transcript: CNBC-TV18 market (article) · https://www.cnbctv18.com/market/dollar-heads-for-best-year-since-2015-20063729.htm · Gemini ने पढ़ा 2027-01-01 00:01 UTC
 
 ## Point-by-point
-- LEKHAK ASAL ME KYA KEH RAHA: US dollar 2015 ke baad apne sabse behtareen saal ki taraf badh raha hai, jiska kaaran hawkish Fed, AI investments aur safe-haven demand hain, jabki Federal Reserve elevated inflation se nibatne ke liye 2027 me further rate hikes ki taiyari me hai.
-- PAISA KAISE: US Dollar Index (DXY) ke strong rehne aur 107 ke upar trade karne ke dauran currency markets me USD-long (EUR/USD aur USD/JPY short) positions par dhyan dein, jabki US rate hike expectations aur strong economic data ke adhaar par safe-haven assets aur currencies ko track karein.
-- Adani Energy Solutions arm ne 600 MW aur 900 MW ke pumped storage projects ke liye do energy storage agreements sign kiye hain, jisse renewable energy aur power infrastructure segment me long-term visibility milti hai.
-- Bajel Projects ne record order book me ₹350 crore-plus ka naya Power Grid contract joda hai, jo transmission aur power infrastructure EPC companies me order inflow growth ka sanket deta hai.
+- LEKHAK ASAL ME KYA KEH RAHA: Hawkish US Federal Reserve rate hike projections, resilient US labor market, aur geopolitical safe-haven flows ke chalte US Dollar Index 9% annual gain ke sath 2015 ke baad apna sabse behtar saal darj kar raha hai.
+- PAISA KAISE: Persistent US inflation aur Fed dwara 2027 me additional rate hikes ke ishare par US Dollar strength ka fayda uthane ke liye EUR/USD me downside momentum aur USD/JPY me bullish momentum play karein, jabki Iran-US geopolitical escalations par Crude Oil futures me sharp upside spikes (6%+) ke liye position lein.
+- US Dollar Index 107.10 ke aas-pas trade karte hue 9% ka annual gain darj kar raha hai, jo 2015 ke baad sabse bada yearly jump hai; jabki Euro (EUR/USD $1.0582) me 9.9% ki saalana giravat aayi hai.
+- USD/JPY 162.67 par pahunch kar saal me 3.9% mazboot hua hai; Japanese Ministry of Finance (MOF) ke dwara 160 level ke upar currency intervention ki aashanka bani hui hai.
+- US Fed FOMC meeting minutes ke anusaar aksar policymakers 2027 me aage aur rate hikes ki zarurat dekh rahe hain, aur kuch members 25 bps se bade rate hikes ke liye taiyar hain agar inflation 2% target par nahi aata.
+- US-Iran tensions aur potential US attacks ki khabron ke chalte New York trading session me Oil prices 6% uchhal gaye.
+- Bitcoin me 2026 me 42% ki bari giravat aayi hai ($50,868 level), jo 2022 ke baad iska sabse kharab annual performance hai.
+- Year 2026 ke aakhri trading day par FIIs ne ₹1,493 crore ki net buying ki aur domestic institutional investors ke sath net buyers rahe.
 
 ## Niyam
-- [new/no] LEKHAK ASAL ME KYA KEH RAHA: US dollar 2015 ke baad apne sabse behtareen saal ki taraf badh raha hai, jiska kaaran hawkish Fed, AI investments aur safe-haven demand hain, jabki Federal Reserve elevated inflation se nibatne ke liye 2027 me further rate hikes ki taiyari me hai. | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
-- [new/partly] PAISA KAISE: US Dollar Index (DXY) ke strong rehne aur 107 ke upar trade karne ke dauran currency markets me USD-long (EUR/USD aur USD/JPY short) positions par dhyan dein, jabki US rate hike expectations aur strong economic data ke adhaar par safe-haven assets aur currencies ko track karein. | entry: DXY > 107 ya USD/JPY me 160 ke upar break karne par | exit: number nahi diya | stop: number nahi diya
-- [new/partly] Adani Energy Solutions arm me 600 MW aur 900 MW ke pumped storage projects ke liye energy storage agreements sign hone ke adhaar par long-term ya positional accumulation karein. | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
-- [new/partly] Bajel Projects me ₹350 crore-plus ka naya Power Grid contract milne aur record order book badhne ke adhaar par positional ya long-term investment karein. | entry: number nahi diya | exit: number nahi diya | stop: number nahi diya
+- [new/partly] Hawkish US Fed projections aur persistent US inflation (>2%) ke dauran Dollar Index (DXY) ke 107+ levels hold karne par EUR/USD me short position aur USD/JPY me long position hold karein jab tak Fed monetary policy pivot ka clear hint na de. | entry: US Fed FOMC minutes me rate hike projection + DXY breakout past 107 | exit: US Fed rate pause/cut announcement ya DXY trend reversal | stop: DXY falling below key 50-day SMA ya 105 support
+- [new/yes] Middle East geopolitical tension/US military action reports par Crude Oil futures me 6%+ single-day breakout hone par momentum long entry lein. | entry: Geopolitical attack news report + Crude oil price intraday gain >5-6% | exit: 1-2 din ka hold ya 5-8% profit target | stop: Pre-breakout intraday low level

@@ -1,5 +1,5 @@
 # The Zero Lag Moving Average — Hull Suite Explained and Tested
-स्रोत: transcript: Trading with FYERS  [local qwen2.5:7b] · https://www.youtube.com/watch?v=U54bvwvH8C4 · Gemini ने पढ़ा 2026-12-31 21:55 UTC
+स्रोत: transcript: Trading with FYERS  [local qwen2.5:7b] · https://www.youtube.com/watch?v=U54bvwvH8C4 · Gemini ने पढ़ा 2027-01-01 00:01 UTC
 
 ## Point-by-point
 - Explains the Hull Moving Average (HMA) and its settings, but no specific trading rules are provided.
