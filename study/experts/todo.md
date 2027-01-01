@@ -1,5 +1,5 @@
 # Source study — todo (कुछ भी भूलना नहीं)
-Updated: 2026-12-31 21:11 source run (r546-r547)
+Updated: 2027-01-01 21:11 source run (r551)
 
 ## Robot (GitHub) — दिया हुआ
 - [x] 22 Nov 22:15 Tosif: **पहले किताबें, YouTube बाद में.** gemini_reader अब: Tosif links → books (हर run 8 हिस्से तक) → YouTube queue सिर्फ़ सारी किताबें ख़त्म होने के बाद. World scan reader के बाद.
@@ -896,3 +896,10 @@ Updated: 2026-12-31 21:11 source run (r546-r547)
 - [ ] mom_paper.py: 31 Dec rebalance line report me nahi chhapi (report file baad me overwrite?) — jaanchna.
 - [ ] i460 mom catch-up replay (18 Dec ke 10 me 9 ghaate, ausat -4.3%) — agla research run pehle.
 - [ ] i462 data: DII mahina-war 2007+ (G-DIIMONTH, robot fetcher tapetide).
+
+## 1 Jan 2027 21:11 source run (r551)
+- [ ] Google News RBI/SEBI trial feeds (1 Jan) — agle collector_status me items aaye ya nahi; RBI press releases ParseError jaari ho to off
+- [ ] G-AUTOSALES robot (BSE 1-tarikh bikri filings) → AI-23ED1B record-sales event study
+- [ ] G-ETFPREM robot (mfapi NAV + NSE ETF close) → AI-58F612 silver ETF premium >=10% test
+- [ ] FWD-ENC75: BSE 75% margin (high encumbrance) suchi 5 Jan 2027 se — shares 20/60d vs Nifty500 (suchi Annexure I chahiye, G-ENCUMB)
+- [ ] r01-idea-bank me r551 family note (index dip-in-uptrend: C50170/7BB092 analysis) — notebook me research/r551 likha, idea-bank entry baaki

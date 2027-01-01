@@ -880,3 +880,10 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - r550 i23 EM rotation (India vs Taiwan/Korea 20d) palatna -> बेकार (DEV chance 0.23-0.86; 2024-26 rotation jaari).
 - Books: COMBO-MID cron chhoota + PLAYBOOK/M52 bhaav se pehle chala -> haath se dispatch; teeno ne 1 Jan close par 30-30 saude ✓. MOM niyam se cash. mom report me 31 Dec 'rebalance' line nahi chhapi (chhota bug).
 - Forward: fii-divergence NSDL par sakriya, naya budget-prerun; RBI-surprise f20 data kami se baaki. Naye idea i461, i462. Notebook research/r549-r550, d10.last_run_summary, d07 #50.
+
+## 2027-01-01 21:11 source run (r551)
+- Robot: collector 103 source, 334 naye (207 rakhe); RBI ke 4 feed lagataar fail (404/ParseError) → notifications/speeches/publications off, Google News site:rbi.org.in + SEBI circular vikalp jode (trial). AI padhai chalu (rules_ai 1 Jan 226 niyam).
+- 226 AI-niyam dekhe, 12 claim-pankti darj (~45 level/khabar tips chhode; F&O-entry, sector-hafta, naked put/IC parivaar pehle se jaanche).
+- r551 Quantified Strategies 4 index/VIX daave: AI-C50170 (15d low + 10d worst din + >200DMA) Nifty DEV +0.53% t2.3 pct94, BankNifty t2.6, HOLD + par 0.25% kharch t1.4, portfolio ~2% CAGR → अभी analysis में; AI-7BB092 (VIX 20d high+RSI5>65) sirf +200DMA t2.7 → analysis; AI-4EEBD1 (VIX BB) + AI-456E20 (VIX>20DMA) → बेकार. KYON FAIL: kamaai 2021-24 se; ghaate IL&FS/notebandi jaisi chalti giravat me.
+- Data gap naye: G-AUTOSALES, G-ETFPREM, G-ENCUMB.
+- काम का: kuch nahi; champion/PLAYBOOK/paper nahi badla. Notebook research/r551 + d10.last_source_summary.
