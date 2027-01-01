@@ -1,44 +1,44 @@
 # छँटी हुई खबरें — 2027-01-01 (Groq ने छाँटी, बड़ी शक वाली Gemini+Google से जाँची)
 
-कुल headlines 1146, छँटी 887, काम की (ताकत ≥3, fact, एक कहानी एक बार) 297, अफ़वाह/राय/clickbait 201
+कुल headlines 1146, छँटी 305, काम की (ताकत ≥3, fact, एक कहानी एक बार) 167, अफ़वाह/राय/clickbait 56
 
-- [5/positive] market: Why Is the Stock Market Up Today? Sensex Jumps Over 700 Points, Nifty Crosses 25,450 as Four Factors Lift Sentiment - Kotak Neo
-- [5/positive] MOFSL, GROWW: MOFSL, Groww rally up to 49% in two months; trade at life-time highs - Business Standard
-- [5/negative] auto: US: Trump signs law banning Chinese cars until 2042, extends restrictions on heavy-duty trucks and buses until 2032 - Organiser
-- [5/positive] coal/energy: Govt approves 15 coal gasification projects under two schemes worth ₹46,000 crore - ET EnergyWorld
-- [5/negative] BHARTI AIRTEL: F&O ban list 31 December 2026: Stocks in ban and MWPL watchlist, Bharti Airtel at 934.23% - scanx.trade
-- [4/negative] market: Sensex, Nifty plunge over 2% as Trump’s speech gives no timeline for conflict end - DD News
-- [4/positive] market: Sensex rises 500 pts from day’s low, Nifty reclaims 25,300: 3 key reasons behind markets turning green - Moneycontrol.com
-- [4/negative] BSE,SHREERAMC,TATACONSUM: Markets extend losses: NIFTY50 tests 25,050 and SENSEX slips to 81,546; BSE, Shriram Finance, Tata Consumer top losers - Upstox
-- [4/positive] Market indices: Sensex rebounds 430 points, Nifty tops 25,650 as RBI’s rate hike boosts sentiment - DD News
+- [4/negative] : Sensex, Nifty plunge over 2% as Trump’s speech gives no timeline for conflict end - DD News
+- [4/positive] : Why Is the Stock Market Up Today? Sensex Jumps Over 700 Points, Nifty Crosses 25,450 as Four Factors Lift Sentiment - Kotak Neo
+- [4/positive] Regulation/IPO: SME IPO norms revised: SEBI reduces minimum application size to ₹1 lakh - Upstox
+- [4/negative] SHRIRAMFIN: Markets extend losses: NIFTY50 tests 25,050 and SENSEX slips to 81,546; BSE, Shriram Finance, Tata Consumer top losers - Upstox
+- [4/positive] PCJEWEL: PC Jeweller launches fresh QIP weeks after raising ₹520 crore; sets floor price at ₹13.41 - Upstox
+- [4/positive] Indices: Sensex rebounds 430 points, Nifty tops 25,650 as RBI’s rate hike boosts sentiment - DD News
+- [4/positive] Regulation: RBI raises states’ Ways and Means Advances limit by 11.2% to Rs. 67,839 crore - https://www.newsage.in/
+- [4/negative] Consumer Finance: Home loan borrowers face steep hike in EMI rates from January 1 - The Federal
+- [4/positive] Regulation: India raises states’ short-term cash borrowing limit by 11.2% - www.razonysaber.com
+- [4/positive] Regulation: RBI raises WMA limit for states and UTs to ₹67,839 crore from ₹61,008 crore - Business Standard
+- [4/negative] Finance: SEBI notifies eight-year tenure cap for depository MDs, tighter gold and silver ETF storage norms - The Economic Times
+- [4/positive] Finance: Sebi notifies sweeping IPO reforms: Rs 1 lakh entry for SME investors, new listing rules - The Economic Times
+- [4/positive] ORIENT: Orient Electric Q2FY27 net profit up 124% YoY to ₹27.06 crore - scanx.trade
+- [4/negative] SRGHFL: SRG Housing Finance (NSE:SRGHFL) Q2 FY27 Results: Net Loss Explained - Kalkine India
+- [4/negative] Small-cap: Small-cap stock falls 7% today after 23% fall in 2026; nears 52-week low | Brokerages remain bullish | Target, SL - Livemint
+- [4/negative] Currency: Rupee drifts lower in muted trading, oil prices and surging dollar in focus - Reuters
+- [4/negative] Currency: Rupee tumbles 44 paise to 93.90 against dollar on first trading day of 2027 as crude jumps 7% - The Times of India
+- [4/negative] Currency: Rupee falls 44 paise to 93.90 as oil jumps on renewed Iran strike fears - Business Standard
+- [4/negative] Currency: Rupee Vs US Dollar Today: Indian Currency Falls 44 paise Against USD - ETV Bharat
+- [4/negative] Currency: India's Rupee Faces A Weak Start To The New Year - Finimize
+- [4/negative] Currency: Indian rupee falls for ninth year as oil, outflows test RBI defences - Reuters
+- [4/negative] Currency: Rupee opens weaker at 93.50 as dollar strength, crude oil rally keep pressure on currency - Moneycontrol.com
 - [4/negative] Currency: Rupee’s Worst Run in 25 Years Puts RBI in Spotlight - Bloomberg.com
-- [4/negative] Currency: Rupee Slumps 50 Paise To 93.51 Against Dollar, Logs Sharpest Single-Day Fall Since July - BW Businessworld
-- [4/negative] Currency: Hawkish Fed minutes, higher oil prices to weigh on Indian rupee - cfo.economictimes.indiatimes.com
-- [4/positive] Defence: Defence Ministry's 2026 review highlights record production, exports, Rs 7.85 lakh crore budget - ANI News
-- [4/negative] Fiscal: India's fiscal deficit reaches 63.2% of annual target in April-November, up from 62.3% last year - ANI News
-- [4/positive] Electronics/Exports: India’s electronics exports race towards $60 billion as policy push changes the game - The Pamphlet
-- [4/positive] Trade: India-US trade deal: tariff relief alongside regulatory autonomy - Asia Times
-- [4/positive] Trade: US, India sign trade deal on G20 summit sidelines - AFP.com
-- [4/positive] trade: India, U.S. Conclude Latest Round of Bilateral Trade Agreement Talks - INDIA New England News
-- [4/positive] exports: India-Canada CEPA: What the trade deal, tariff reductions could mean for Indian exports - The Week
-- [4/positive] gem & jewellery: India-US deal offers tariff relief and export opportunities for gem & jewellery exporters - The Retail Jeweller India
-- [4/negative] copper: US to raise tariffs on refined copper imports from 2027: What it means for India - The Indian Express
-- [4/positive] pharma: U.S. to Maintain Tariff-Free Access for Indian Generic Drugs Under Trade Agreement - INDIA New England News
-- [4/positive] POLYCAB, KEI, RRK, HAVELLS: Polycab, KEI, RR Kabel and Havells Share Prices Rally up to 9% Today After Copper Prices Surge 13% on LME - Kotak Neo
-- [4/positive] HINDCOP: Metal stocks rally Hindustan Copper surges nearly 7 pc - The Week
-- [4/positive] copper: Trump turns up the heat on copper: Prices jump over 11% as fresh US tariffs spark supply fears - The Financial Express
-- [4/positive] Commodities: Gold price will reach $4,500/oz, copper will hit $14,500/t as structural demand for bullion and electricity increases in 2027 – Deutsche Bank - Kitco
-- [4/negative] Commodities: Gold heads for biggest annual drop since 2013 on hawkish Fed outlook - The Economic Times
-- [4/positive] Commodities: Deutsche Bank 2027 Outlook: Gold Seen at $4,500, Copper Targeting $14,500, With Power Infrastructure as the Core Investment Theme - BigGo Finance
-- [4/negative] Banking: Gold’s worst drop since 2013 pressures India’s gold loan industry: Inside India - Crypto Briefing
+- [4/negative] Currency: Rupee poised for muted kickoff to 2027, 94 support tipped to draw RBI defence - ET Auto
+- [4/negative] Currency: USD To INR Forecast: Dollar Nears 94 Rupees As Oil Prices Rebound - Exchange Rates UK
+- [4/negative] Currency: Rupee stages late-2026 recovery after record low, experts see limited risk of breaching 100 in 2027 - bfsi.economictimes.indiatimes.com
+- [4/negative] Currency: Rupee dips 2 paise to 93.65 against US dollar in early trade - bfsi.economictimes.indiatimes.com
+- [4/negative] Currency: India's forex reserves provide strong buffer for rupee, external sector remains resilient - bfsi.economictimes.indiatimes.com
+- [4/negative] Automobile: Trump Rings In 2027 by Escalating US-Canada Trade War. Why Could 35% Auto Tariffs Hurt American Carmakers? - Open Magazine
+- [4/negative] Metals: US to raise tariffs on refined copper imports from 2027: What it means for India - The Indian Express
+- [4/negative] precious metals: Metals In 2026: Gold Heads For Worst Year Since 2013 As Silver Plunges 66% From Record High - Forbes Middle East
+- [4/negative] metals: Trump’s 15% copper tariff: Could it hurt India despite negligible exports? - The Financial Express
+- [4/positive] metals: Copper Price Forecast 2027: Can AI Data Centers Push Prices Above $15,000? - Coinpaper
+- [4/positive] Metals: Gold price will reach $4,500/oz, copper will hit $14,500/t as structural demand for bullion and electricity increases in 2027 – Deutsche Bank - Kitco
+- [4/negative] Finance: Fed rate hike fears drag gold towards worst annual loss since 2013 - The Korea Times
+- [4/negative] Finance: Gold heads for biggest annual drop since 2013 on hawkish Fed outlook - The Economic Times
+- [4/positive] IPOs: Bengaluru Raises $5.2B in 349 Deals, Mumbai Leads IPOs - shattered.io
+- [4/positive] PE/VC: PE-VC investments reach a four-year high at $48.5 billion in 2026 - BusinessLine
 - [4/negative] YESBANK: Yes Bank shares fall 7 pc after board approves SMBC deal - bfsi.economictimes.indiatimes.com
-- [4/positive] YESBANK: Japan’s SMBC takes control of Yes Bank in a record $7.5 billion bet on India’s booming financial sector - Fortune
-- [4/positive] defence: Beyond HAL & BEL: 2 defence stocks with Rs 4,211 cr in orders. One’s Q2 profit jumped 59.6% - The Financial Express
-- [4/mixed] energy: 2 stocks pass our battery storage screen. One is down 31.6%. It just won a Rs 2,410 cr order - The Financial Express
-- [4/positive] SOLAR: Solar Industries Bags Rs. 34 bn Export Orders for Defence Products - Construction World
-- [4/positive] defence: 3 defence stocks in the global rush for 155mm shells. One just won a Rs 3,400 cr export deal - The Financial Express
-- [4/positive] Metals: Nifty Ends 2026 at Record High, Metal Stocks Lead Rally - scanx.trade
-- [4/negative] ONGC: Patanjali crashes 26%; ONGC, TaMo PV among 57 BSE 500 stocks at 52-wk lows - Business Standard
-- [4/positive] ALEMBIC: Alembic gets FDA final nod for osteoporosis drug - ETPharma
-- [4/negative] Metals/Commodities: US copper tariffs to reach 30% in 2028 as trade measures tighten - CNBC TV18
-- [4/positive] Auto/Electric Two-Wheeler: Record 2.2 Million e-2Ws Sold in 2026, TVS, Bajaj, Ather, Hero, Ampere Clock Highest-Ever Retails - Autocar Professional
+- [4/negative] YESBANK: Japan’s SMBC takes control of Yes Bank in a record $7.5 billion bet on India’s booming financial sector - Fortune

@@ -1,0 +1,17 @@
+# AI and Jobs: What's Changing in 2027? Job Market 2027 Outlook
+स्रोत: NDTV Profit (YouTube) · https://www.youtube.com/watch?v=-aUR-IqklQA · Gemini ने पढ़ा 2027-01-01 20:22 UTC
+
+## Point-by-point
+- LEKHAK ASAL ME KYA KEH RAHA: 2027 me hiring outlook IT services se aage badhkar IT products, GCCs (Global Capability Centres), aur non-IT sectors jaise manufacturing, retail, healthcare, aur engineering me shift ho raha hai, jahan AI ki wajah se naye roles aur skills ki maang badh rahi hai.
+- PAISA KAISE: 2027 ke liye job-market aur investment allocation me un companies aur sectors ko chunein jo tier-2 cities (jaise Mysore, Coimbatore, Kochi, Chandigarh, Aurangabad) me expand kar rahe hain aur jahan AI-driven automation ke chalte specialized problem-solving aur technical skills ko priority di ja rahi hai.
+- 2027 hiring outlook me IT services ke alawa 3 main categories IT products aur GCCs (Global Capability Centres) par focus kiya ja raha hai, jismein India me karib 2,100 GCCs operate kar rahe hain aur inka expansion aur hiring lagataar badh raha hai.
+- GCCs aur IT product companies me hiring ke dauran sirf educational institution ya purana experience dekhne ke bajaye specific skills aur problem-solving capabilities par zyada focus kiya ja raha hai.
+- Non-IT sectors jaise manufacturing, engineering, construction, healthcare, aur pharma me AI adoption badhne ke chalte naye employment opportunities aur roles create ho rahe hain jo pichle saalon me maujud nahi the.
+- Tier-2 aur smaller cities (jaise Mysore, Coimbatore, Kochi, Chandigarh, Aurangabad) ab naye hiring hubs ke roop me ubhar rahe hain, jahan economic growth, retail expansion, aur manufacturing/GCC units setup hone se naye career opportunities ban rahe hain.
+- AI adoption ke chalte IT services sector me traditional human-driven coding aur routine tasks machine dwara automate ho rahe hain, jisse fresher hiring me optimization aur skills-based preference aayi hai.
+- New-age sectors jaise renewable energy, semiconductors, solar, aur EV ecosystems (electric vehicles) me nationwide rapid expansion aur manufacturing units set up hone se technicians, diploma engineers, aur technologists ke liye naye jobs ban rahe hain.
+- Freshers aur job seekers ke liye 2027 job market me 3 essential skill sets zaroori hain: (1) Complex problem-solving aur industry/company-specific context ki samajh, (2) AI tools ko leverage karne aur technology ko operational improvement/innovation ke liye use karne ki capability, aur (3) Advanced human skills jaise high empathy, clear articulation, aur complex customer interaction handling.
+
+## Niyam
+- [new/no] 2027 me hiring aur long-term career positioning ke liye IT products, GCCs, aur non-IT sectors (manufacturing, engineering, healthcare, pharma, renewable energy, EV ecosystem) ki companies ko chunein jo tier-2 cities (jaise Mysore, Coimbatore, Kochi, Chandigarh, Aurangabad) me expand kar rahi hain | entry: Accumulate stocks in expanding Tier-2 hubs and growth sectors | exit: Reassess on sector disruption or shifting regional dynamics | stop: number nahi diya
+- [new/no] Freshers aur job seekers ke liye 2027 job market me entry aur career growth tabhi hogi jab complex problem-solving, industry context, AI tools ki working knowledge (1-2 tools me mastery), aur high empathy/articulation skills develop kiye jayein | entry: Develop problem-solving, AI tool leveraging, and high-level empathy skills | exit: number nahi diya | stop: number nahi diya
