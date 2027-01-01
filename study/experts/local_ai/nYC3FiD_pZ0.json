@@ -1,0 +1,38 @@
+{
+ "video_id": "nYC3FiD_pZ0",
+ "url": "https://www.youtube.com/watch?v=nYC3FiD_pZ0",
+ "title": "How to Find Intraday Re-Entries Using Anchored VWAP | 1-Minute Anchored VWAP Scalping Strategy",
+ "channel": "Dhan ⚡",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2027-01-01 16:10",
+ "result": {
+  "title": "How to Find Intraday Re-Entries Using Anchored VWAP | 1-Minute Anchored VWAP Scalping Strategy",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "The video discusses the importance of identifying gaps and trends in the market, which can be used to deploy any strategy on charts.",
+   "The anchored VWAP is explained as a way to identify support and resistance levels on charts, which can be used with any strategy."
+  ],
+  "rules": [
+   {
+    "rule": "If the market gaps up or down, and forms 2-3 small candles, look for a green candle to top. Then, place an anchored VWAP on the chart.",
+    "type": "positional",
+    "market": "Nifty, Bank Nifty, any stock",
+    "timeframe": "1-minute",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "gap up/down, 2-3 small candles, green candle to top",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "intraday",
+    "verified": ""
+   }
+  ]
+ }
+}
