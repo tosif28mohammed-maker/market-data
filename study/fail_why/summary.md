@@ -1,4 +1,4 @@
-# Kyon fail hua? — robot (2026-12-31)
+# Kyon fail hua? — robot (2027-01-01)
 
 Har pass niyam ke saude: badi ghatna (COVID, yudh, Iran-Israel, India-Pak, budget/chunav, FII bikri...) ke daur me jeet% kitni vs baaki din.
 Daur: DISC 2003-16 (filter chuna) | VAL 2017-24H1 (pakka) | HOLD 2024H2-aaj (locked jaanch). Placebo = wahi filter random dino par 100 baar.
