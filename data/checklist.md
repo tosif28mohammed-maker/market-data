@@ -22,10 +22,9 @@
 - 52w trend 60%+ वाले 119 शेयर (अगले 6-12 महीने बाज़ार से +3..5%, f43/f58) — ऊपर की सूचियों को इनसे मिलाओ
 
 ## 3b. छोटे timeframe (1H / 2H / 3H / 4H) — अपने MA से बहुत नीचे = खरीद ज़ोन (f56)
-- अभी ज़ोन में (200 DMA ऊपर, 52w ≥0): 42 शेयर. सबसे ज़्यादा timeframe एक साथ:
+- अभी ज़ोन में (200 DMA ऊपर, 52w ≥0): 43 शेयर. सबसे ज़्यादा timeframe एक साथ:
   - BLISSGVS: 1H+2H+3H+4H | भाव 687.1 | बेच (MA) ~735.37 | 52w +329%
   - DIACABS: 1H+2H+3H+4H | भाव 372.35 | बेच (MA) ~395.65 | 52w +176%
-  - INOXINDIA: 1H+2H+3H+4H | भाव 2580.8 | बेच (MA) ~2676.5 | 52w +144%
   - SAILIFE: 1H+2H+3H+4H | भाव 2121.0 | बेच (MA) ~2202.28 | 52w +144%
   - WHEELS: 1H+2H+3H+4H | भाव 1922.4 | बेच (MA) ~2108.81 | 52w +132%
   - NEOGEN: 1H+2H+3H+4H | भाव 2380.3 | बेच (MA) ~2535.41 | 52w +113%
@@ -35,7 +34,8 @@
   - NAVINFLUOR: 1H+2H+3H+4H | भाव 11200.0 | बेच (MA) ~11690.85 | 52w +94%
   - KMEW: 1H+2H+3H+4H | भाव 674.35 | बेच (MA) ~727.3 | 52w +91%
   - STYLEBAAZA: 1H+2H+3H+4H | भाव 436.95 | बेच (MA) ~596.86 | 52w +68%
-- ज़ोन के पास (2% के अंदर) — यहाँ LIMIT BUY लगा सकते हो: XPROINDIA 4H SMA20 @1239.36; GESHIP 1H SMA50 @1489.39; CIPLA 4H SMA20 @1485.19; INOXINDIA 1H EMA50 @2579.35; STEELCAS 4H EMA10 @344.47; BHEL 4H EMA10 @429.3; SAILIFE 1H EMA50 @2117.21; AZAD 1H SMA50 @2549.57; ANTHEM 1H SMA50 @1037.0; SAREGAMA 1H EMA50 @527.19
+  - SHYAMMETL: 1H+2H+3H+4H | भाव 1190.0 | बेच (MA) ~1256.3 | 52w +52%
+- ज़ोन के पास (2% के अंदर) — यहाँ LIMIT BUY लगा सकते हो: CIPLA 4H SMA20 @1485.28; GESHIP 1H EMA50 @1488.83; INOXINDIA 1H EMA50 @2578.52; STEELCAS 4H EMA10 @344.55; BHEL 4H EMA10 @429.35; AZAD 1H SMA50 @2550.2; SAILIFE 1H EMA50 @2117.21; ANTHEM 1H SMA50 @1037.1; SAREGAMA 1H EMA50 @527.25; MANCREDIT 4H SMA20 @266.35
 - नियम: 4H SMA20 और 1H EMA50 पक्के (2021-26 + Nov23 दोनों में); 2H/3H अभी जाँच बाकी. बेच = उस MA पर, या 20 कारोबारी दिन; stop -8%. MA को ऊपर पार करना (cross) = फेल, उस पर नहीं खरीदना.
 
 ## 3c. Option / Future — सिर्फ़ सुरक्षित (defined-risk)

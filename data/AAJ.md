@@ -1,4 +1,4 @@
-# Aaj kya hai — robot ka ek page (02 Jan 2027, 00:30 IST)
+# Aaj kya hai — robot ka ek page (02 Jan 2027, 02:43 IST)
 
 Yeh page khud banta hai (scripts/aaj_report.py). Sirf saar; poori jaankari har line ki file me.
 
@@ -6,17 +6,18 @@ Yeh page khud banta hai (scripts/aaj_report.py). Sirf saar; poori jaankari har l
 
 ## 1. Robot sehat
 - Fail run (24 ghante): koi nahi ✅
+- daily ke andar fail hisse: corp
 - ✅ bhav Nifty/index: 01 Jan
 - ⚠️ bhav sab share (faisla isi se): 31 Dec — 01 Jan ka chahiye tha (chhutti ho to theek)
 - ✅ bhav Nifty 5-min: 01 Jan
-- ✅ faisla (holdings + khareed): 01 Jan 03:38
-- ✅ chhanti khabar: 01 Jan 13:59
-- ✅ kyun card: 01 Jan 00:20
-- ✅ andaza: 01 Jan 00:20
-- ✅ saste share: 01 Jan 00:20
-- ✅ bada mauka (futures paper): 01 Jan 00:20
+- ✅ faisla (holdings + khareed): 02 Jan 00:31
+- ✅ chhanti khabar: 02 Jan 01:52
+- ✅ kyun card: 02 Jan 00:31
+- ✅ andaza: 02 Jan 00:31
+- ✅ saste share: 02 Jan 00:31
+- ✅ bada mauka (futures paper): 02 Jan 00:31
 - ✅ intraday paper: 01 Jan 20:57
-- ✅ IPO faisla-patra: 01 Jan 22:44
+- ✅ IPO faisla-patra: 02 Jan 00:35
 - ✅ paper scoreboard: 26 Dec 23:01
 - ✅ niyam jaanch (saaf data): 01 Jan 12:22
 
@@ -33,7 +34,7 @@ Mode:  😐 शांत | Nifty 25,293 (200 DMA ऊपर: पूरा size) |
 - pending: BUY MAHABANK ? @95 (GTT) — 18 Nov banaya; matra user se poochhni; bhare to stop 82 close (penny niyam -15 pct) target ~110; ACHHA SASTA list
 
 ## 3. Aaj khareed (2+ signal)
-- **WHEELS** (A) score 6: LIMIT 7 @1956.4 | stop 1760.8 (close पर) | target 2177.5 — uptrend में 2-3 दिन गिरावट, RSI2 0 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); daily 20 DMA से -8%; 52w +132% (f43/f58); (sirf jaankari, score nahi) | Tickertape (2026-12-14): ⚠️ promoter bech raha (3m), analyst kam
+- **WHEELS** (A) score 6: LIMIT 7 @1957.0 | stop 1761.3 (close पर) | target 2177.5 — uptrend में 2-3 दिन गिरावट, RSI2 0 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); daily 20 DMA से -8%; 52w +132% (f43/f58); (sirf jaankari, score nahi) | Tickertape (2026-12-14): ⚠️ promoter bech raha (3m), analyst kam
 - **NAVINFLUOR** (A) score 6: LIMIT 1 @11193.0 | stop 10073.7 (close पर) | target 11690.8 — uptrend में 2-3 दिन गिरावट, RSI2 3 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); steady riser (f48); 52w +94% (f43/f58); (sirf jaankari, score nahi) | Tickertape (2026-12-14): ✅ MF khareed rahe (3m)
 - **SBC** (A) score 5: LIMIT 255 @58.8 | stop 52.9 (close पर) | target 76.2 — uptrend में 2-3 दिन गिरावट, RSI2 3 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); daily 20 DMA से -23%; 52w +108% (f43/f58); ⚠️ 5 दिन में volume 2x के साथ -5%+ गिरा = खबर वाली गिरावट, खबर जाँचो (f41); (sirf jaankari, score nahi: kharcha ke baad 2017-26 mein +0.3..0.5%/m, t<2) is mahine ka apna mausam: pichhle 5 saal isi mahine bazaar se ausat +8.8%, 3/5 saal upar (f81); (sirf jaankari, score nahi) | Tickertape (2026-12-14): ⚠️ promoter girvi 10%+, analyst kam
 - **SHREEJISPG** (A) score 5: LIMIT 21 @686.0 | stop 617.4 (close पर) | target 888.6 — uptrend में 2-3 दिन गिरावट, RSI2 2 (f52); 4H अपने MA से बहुत नीचे (f56); 1H अपने MA से बहुत नीचे (f56); daily 20 DMA से -23%; 52w +98% (f43/f58); ⚠️ 5 दिन में volume 2x के साथ -5%+ गिरा = खबर वाली गिरावट, खबर जाँचो (f41); (sirf jaankari, score nahi) | Tickertape (2026-12-14): ⚠️ promoter bech raha (3m), insider bikri (3m), analyst kam
@@ -55,12 +56,12 @@ Mode:  😐 शांत | Nifty 25,293 (200 DMA ऊपर: पूरा size) |
 - Kachchi list (survivor-bias wala data, sirf ishara): study/group_retest/summary.md
 
 ## 6. Badi khabar (Groq chhanti, taakat ≥4)
-- [5/negative] copper: US to impose 15% tariff on refined copper imports from 2027, raise it to 30% in 2028: What it means for I - The Times of India
+- [5/positive] market: Why Is the Stock Market Up Today? Sensex Jumps Over 700 Points, Nifty Crosses 25,450 as Four Factors Lift Sentiment - Kotak Neo
 - [5/positive] MOFSL, GROWW: MOFSL, Groww rally up to 49% in two months; trade at life-time highs - Business Standard
-- [5/negative] Indices: Why did market crash today? Sensex plunges 1,394 points from day's high, Nifty closes below 25,100. 4 key - The Economic Times
-- [5/negative] Food & Beverages: Patanjali Foods shares crash 26% after nearly 6 crore shares worth Rs 1,480 crore change hands. Buy this d - The Economic Times
-- [5/negative] Precious Metals: Hawkish Fed Rate Hikes Weigh on Gold, Prices Plunge More Than 18% for the Year, Worst Annual Performance Since 2013 - BigGo Finance
-- [4/negative] index: Stock Market Update 1 January 2027: Sensex Fell Over 300 Pts; Nifty 50 Below 25,200 in Early Trading - Kotak Neo
+- [5/negative] auto: US: Trump signs law banning Chinese cars until 2042, extends restrictions on heavy-duty trucks and buses until 2032 - Organiser
+- [5/positive] coal/energy: Govt approves 15 coal gasification projects under two schemes worth ₹46,000 crore - ET EnergyWorld
+- [5/negative] BHARTI AIRTEL: F&O ban list 31 December 2026: Stocks in ban and MWPL watchlist, Bharti Airtel at 934.23% - scanx.trade
+- [4/negative] market: Sensex, Nifty plunge over 2% as Trump’s speech gives no timeline for conflict end - DD News
 
 ## 7. IPO
 - koi khula IPO nahi
