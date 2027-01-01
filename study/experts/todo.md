@@ -541,7 +541,7 @@ Updated: 2026-12-31 21:11 source run (r546-r547)
 - [x] v2 (18 Dec, r320: F&O 476 share delisted sahit + NSE factor index; UNCLEAR, holdout ulta): survivorship-free data — NSE index constituent history (Nifty 500/Smallcap, purane members incl. delisted) ya NSE index TRI series (Nifty200 Momentum30, Alpha LowVol30, LowVol50 — ETF mil jaate hain) se wahi test.
 - [~] v2: quality + valuation + kharch/tax → r329 (19 Dec): UNCLEAR, champion nahi badla. Asli RoE/debt ka lamba itihaas abhi bhi nahi.
 - [x] (r521, 30 Dec) COMBO -> B52+SECTOR sleeve / 200DMA switch: dono FAIL (dev +0.5%/yr t0.45; switch placebo 94pct). Sleeve-badlaav raasta bhi band. Agla: v3 share-star cross-section ya i378 options vol.
-- [ ] 1-2 Jan 2027: COMBO-MID aur M52 paper ne 31 Dec signal par sach me pehle saude kiye? (combo_mid cron 1-6 tareekh 13:13 UTC) — nahi to haath se dispatch.
+- [x] 1-2 Jan 2027: COMBO-MID/M52/PLAYBOOK pehle saude — 1 Jan: combo_mid cron GitHub ne chhoda, playbook 10:03 UTC bhaav se pehle; haath se dispatch -> teeno 30-30 saude ✓. [ ] combo_mid me doosra cron (jaise 17:13 UTC 1-6) jodna taaki chhoot na ho.
 - [ ] i453 Brent boom ke baad pehla 20d −10% → crude-users 60d (r093/r181 code pehle dekho)
 - [x] (r514, 28 Dec) CHAMPION-3 vazan: ERC risk parity + hisson ka momentum/trend → sab FAIL; vazan-sudhaar raasta band (r369/r496/r506/r510/r514). Agla: COMBO sleeve khud (holdout −1.4%) ya r318 B52+SECTOR sleeve se badalne ki survfree tulna.
 - [~] v3 (pehla model r322 FAIL; agla volatility model i378 + 1-min data) (F&O/intraday, Tosif: 5% jeetne walon me jaana hai): single-rule ki jagah features (gap, VIX, US raat, FII, OI, breadth, time) ka walk-forward model (logistic/GBM), cost+slippage ke baad expectancy; ek locked holdout.
@@ -888,3 +888,11 @@ Updated: 2026-12-31 21:11 source run (r546-r547)
 - [x] r546 RSI50+3% scan, r547 15-min RSI divergence — dono बेकार
 - [ ] Naye Google News feeds (BS opinion, IE explained, IMF) — 1-2 Jan collector_status me items aaye ya nahi; PIB RSS fail — URL badlo (pib.gov.in RssMain ModId) ya Google News site:pib.gov.in
 - [ ] G-ASM (data_gaps): ASM/LT-ASM itihaas aane par AI-8788C2 test; AI-F2B441 G-FNOADD ke saath
+
+## 1 Jan 2027 run (r549-r550)
+- [x] i459 -> r549 INFO (STT nagany, slippage asli khatra). [ ] paper HEDGE_IC journal me har leg ka fill vs mid/bid-ask darj karna (champion v3).
+- [x] i23 -> r550 बेकार.
+- [ ] RBI-surprise forward f20 (4 Dec -> 1 Jan Realty/NBFC/PSU tokri excess): u1000 update hone par nikaalna.
+- [ ] mom_paper.py: 31 Dec rebalance line report me nahi chhapi (report file baad me overwrite?) — jaanchna.
+- [ ] i460 mom catch-up replay (18 Dec ke 10 me 9 ghaate, ausat -4.3%) — agla research run pehle.
+- [ ] i462 data: DII mahina-war 2007+ (G-DIIMONTH, robot fetcher tapetide).

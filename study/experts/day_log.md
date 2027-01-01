@@ -874,3 +874,9 @@ PC transcripts 2026-11-25 10:24: ok 0 new — no device_bash; PC reachable but w
 - r547 AI-75526B Nifty 15-min RSI bullish divergence: DEV n550 −0.038%/saude t−2.0 jeet 31%, HOLD −0.065 → बेकार.
 - Data gap naya: G-ASM (ASM/LT-ASM suchi itihaas) for AI-8788C2; AI-F2B441 G-FNOADD par ruka.
 - काम का: kuch nahi; champion/PLAYBOOK/paper nahi badla. Notebook research/r546-r547 + d10.last_source_summary.
+
+## 2027-01-01 (Shukravaar) research run r549-r550
+- r549 i459 HEDGE_IC asli kharch: STT 0.10->0.15 (Apr 2026) sirf +0.05pt/hafta; slippage 1pt/leg par DEV t1.7 HOLD t0.7 -> INFO, faisla nahi badla; d07 #50.
+- r550 i23 EM rotation (India vs Taiwan/Korea 20d) palatna -> बेकार (DEV chance 0.23-0.86; 2024-26 rotation jaari).
+- Books: COMBO-MID cron chhoota + PLAYBOOK/M52 bhaav se pehle chala -> haath se dispatch; teeno ne 1 Jan close par 30-30 saude ✓. MOM niyam se cash. mom report me 31 Dec 'rebalance' line nahi chhapi (chhota bug).
+- Forward: fii-divergence NSDL par sakriya, naya budget-prerun; RBI-surprise f20 data kami se baaki. Naye idea i461, i462. Notebook research/r549-r550, d10.last_run_summary, d07 #50.

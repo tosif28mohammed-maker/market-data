@@ -40,3 +40,11 @@ Sources: https://freepressjournal.in/business/fpi-inflows-hit-30683-crore-in-dec
 - कड़ी (हमारे लिए): FPI पैसा primary में ज़्यादा → secondary mid/small पर supply दबाव (r511 IPO-HOT UNCLEAR, forward 31 Mar 2027). नया idea i449: 'साल भर बिकवाली + आख़िरी 2 महीने भारी ख़रीद' के बाद अगला साल.
 - r516 (आज): FII के index-futures रुख़ (participant OI) का 1-दिन बदलाव 2013-16 में अगले दिन की दिशा बताता था, 2017 के बाद नहीं → FII futures data से intraday नहीं.
 Sources: https://newsonair.gov.in/fpis-invest-%E2%82%B931958-crore-in-indian-equities-in-december-so-far/ ; https://yourstory.com/2026/12/fpis-pull-out-over-rs-1-lakh-cr-from-indian-equities-in-2026
+
+## 1 Jan 2027 — Dec का आख़िरी हिसाब: exchange पर FPI लगभग शून्य, DII ने बाज़ार थामा; rotation पलटने का नियम नहीं
+- Exchange cash (NSE+BSE+MSEI) Dec पूरा: FII **+₹2,488 cr** (14 दिन ख़रीद, 8 बिक्री); DII **+₹39,390 cr**. 24 Dec तक cash में FII ~−₹4,665 cr, फिर 28-31 Dec में +₹7,150 cr. [पक्का: tapetide 31 Dec; data/fii_dii.csv]
+- NSDL (+₹31,958 cr, 24 Dec तक) और exchange cash का फ़र्क़ बड़ा: primary (₹14,693 cr) + अलग तरीक़ा. **सबक:** FPI 'महीने का पैसा' नियमों में कौन-सी series है, हर बार लिखना (forward fii-divergence NSDL पर शर्त पूरी, cash पर नहीं).
+- Nifty Dec −3.4% जबकि FPI (NSDL) ख़रीदार → 17 Dec वाला forward (Jan 2027 जाँच 31 Jan) सक्रिय.
+- r550 (आज): India बनाम Taiwan/Korea 20 दिन का फ़ासला बहुत खिंचने पर पलटता नहीं (DEV chance 0.23-0.86); 2024-26 में India पीछे रहा तो और पीछे गया (−6%/20d) = AI-rotation दौर. FPI rotation पर 'पलटेगा' का दाँव नहीं.
+- FII index futures long% 31 Dec 21.2% (बहुत कम) — r090 में long% स्तर chance जैसा, इसलिए इससे दिशा नहीं.
+Sources: https://tapetide.com/insight/reports/fii-dii-flows/2026-12 ; https://newsonair.gov.in/fpis-invest-%E2%82%B931958-crore-in-indian-equities-in-december-so-far/ ; study/research/r550_em_rotation/RESULT.md
