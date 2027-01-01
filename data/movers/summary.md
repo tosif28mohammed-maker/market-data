@@ -9,9 +9,9 @@ UP       446           4          16       18
 
 ## Wajah (sab din)
 cause
-pata nahi (khabar nahi mili)    352
+pata nahi (khabar nahi mili)    353
 nateeje (results)               227
-deal / M&A / stake               61
+deal / M&A / stake               60
 order / contract                 56
 poora sector                     50
 brokerage call / target          45
@@ -26,7 +26,7 @@ scanx.trade           29
 MarketsMojo           22
 Univest               19
 The Economic Times    14
-CNBC TV18             11
+CNBC TV18             10
 HDFC Sky               8
 Business Standard      8
 Livemint               7

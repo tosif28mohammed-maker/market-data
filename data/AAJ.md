@@ -1,4 +1,4 @@
-# Aaj kya hai — robot ka ek page (02 Jan 2027, 02:43 IST)
+# Aaj kya hai — robot ka ek page (02 Jan 2027, 04:00 IST)
 
 Yeh page khud banta hai (scripts/aaj_report.py). Sirf saar; poori jaankari har line ki file me.
 
@@ -10,7 +10,7 @@ Yeh page khud banta hai (scripts/aaj_report.py). Sirf saar; poori jaankari har l
 - ✅ bhav Nifty/index: 01 Jan
 - ⚠️ bhav sab share (faisla isi se): 31 Dec — 01 Jan ka chahiye tha (chhutti ho to theek)
 - ✅ bhav Nifty 5-min: 01 Jan
-- ✅ faisla (holdings + khareed): 02 Jan 00:31
+- ✅ faisla (holdings + khareed): 02 Jan 02:44
 - ✅ chhanti khabar: 02 Jan 01:52
 - ✅ kyun card: 02 Jan 00:31
 - ✅ andaza: 02 Jan 00:31

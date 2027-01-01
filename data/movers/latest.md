@@ -6,7 +6,7 @@ Sawaal: kya hum pehle jaan sakte the? kahan galti hui? kaun si khabar/source ham
 - **NELCAST** +18.8% (Metal Fabrication, sector +0.4%) — wajah: brokerage call / target. HALKA ISHAARA — RSI2 bahut neeche tha (bounce). Khabar: Nelcast Ltd. Downgraded to Hold Amid Fair Valuation and Mixed Financial Signals - MarketsMojo [MarketsMojo]
 - **JSLL** +18.2% (Medical Care Facilities, sector +0.6%) — wajah: deal / M&A / stake. HALKA ISHAARA — RSI2 bahut neeche tha (bounce). Khabar: Jeena Sikho Lifecare shares surge 38% in 2 days - What's behind jump in ayurvedic healthcare JSLL stock price? - Livemint [Livemint]
 - **BHARATWIRE** +16.1% (Steel, sector +1.1%) — wajah: pata nahi (khabar nahi mili). HALKA ISHAARA — RSI2 bahut neeche tha (bounce). Khabar: Bharat Wire Ropes Share Price: Fundamentals and Sector View - Univest [Univest]
-- **DBL** +15.5% (Engineering & Construction, sector +0.3%) — wajah: deal / M&A / stake. HALKA ISHAARA — RSI2 bahut neeche tha (bounce). Khabar: Dilip Buildcon Announces Trading Window Closure From January 1; Shares Fall 1.4% - HDFC Sky [HDFC Sky]
+- **DBL** +15.5% (Engineering & Construction, sector +0.3%) — wajah: pata nahi (khabar nahi mili). HALKA ISHAARA — RSI2 bahut neeche tha (bounce). Khabar: Dilip Buildcon shares rally nearly 14% in their biggest 1-day jump since Feb on heavy volumes, but snap a 3-year rally - Livemint [Livemint]
 - **DOLPHIN** +13.2% (Oil & Gas Equipment & Services, sector +0.8%) — wajah: pata nahi (khabar nahi mili). HALKA ISHAARA — 200 DMA ke neeche tha. Khabar: Volume Gainers, December 31, 2026 at 12:00 PM - HDFC Sky [HDFC Sky]
 - **5PAISA** +12.2% (Capital Markets, sector +0.7%) — wajah: brokerage call / target. HALKA ISHAARA — RSI2 bahut neeche tha (bounce). Khabar: 5Paisa Capital Ltd Faces Bearish Momentum Amid Technical Downgrade - MarketsMojo [MarketsMojo]
 - **PATANJALI** +11.2% (Packaged Foods, sector +1.5%) — wajah: corporate action. KHABAR THI — hamari news files mein 9:15 se pehle thi, par score mein nahi judi. Khabar: Patanjali Foods Share Price Rebounds After Falling 6% Today; Stock Still Down 36% in a Month Amid Buyback Uncertainty - Kotak Neo [Kotak Neo]
@@ -36,7 +36,7 @@ Sawaal: kya hum pehle jaan sakte the? kahan galti hui? kaun si khabar/source ham
 - **CSM** -7.3% (Information Technology Services, sector +0.7%) — wajah: pata nahi (khabar nahi mili). NAHI — koi signal/khabar nahi thi (khabar source: The Economic Times). Khabar: CSM Technologies Trader Analysis | StockIQ - The Economic Times [The Economic Times]
 - **MSUMI** -7.0% (Auto Parts, sector +0.6%) — wajah: nateeje (results). NAHI — koi signal/khabar nahi thi (khabar source: Livemint). Khabar: Small-cap stock falls 7% today after 23% fall in 2026; nears 52-week low | Brokerages remain bullish | Target, SL - Livemint [Livemint]
 - **INTERARCH** -6.5% (Engineering & Construction, sector +0.3%) — wajah: pata nahi (khabar nahi mili). NAHI — koi signal/khabar nahi thi (khabar source: MarketsMojo). Khabar: Five Consecutive Losses Push Interarch Building Solutions Ltd to a New 52-Week Low - MarketsMojo [MarketsMojo]
-- **KOLTEPATIL** -5.3% (Real Estate - Development, sector +1.1%) — wajah: order / contract. NAHI — koi signal/khabar nahi thi (khabar source: CNBC TV18). Khabar: Kolte-Patil Developers Ltd. Share Price Today - Kolte-Patil Developers Ltd. Stock Price Live NSE/BSE - CNBC TV18 [CNBC TV18]
+- **KOLTEPATIL** -5.3% (Real Estate - Development, sector +1.1%) — wajah: order / contract. NAHI — koi signal/khabar nahi thi (khabar source: Realty Plus Magazine). Khabar: Kolte-Patil Appoints Varun Saxena As Head of AI & Digital Transformation - Realty Plus Magazine [Realty Plus Magazine]
 - **SDBL** -5.1% (Beverages - Brewers, sector -1.6%) — wajah: pata nahi (khabar nahi mili). NAHI — koi signal/khabar nahi thi (khabar source: https://hrtoday.in/). Khabar: Jagannath Chatterjee Appointed Head of Supply Chain Management at Som Distilleries & Breweries - https://hrtoday.in/ [https://hrtoday.in/]
 - **ASTEC** -5.0% (Agricultural Inputs, sector +0.9%) — wajah: pata nahi (khabar nahi mili). NAHI — koi signal/khabar nahi thi (khabar source: Univest). Khabar: Astec Lifesciences 52 Week Low Streak: Weakness Deepens - Univest [Univest]
 - **SHREEJISPG** -5.0% (Marine Shipping, sector +1.5%) — wajah: nateeje (results). HAAN — robot ki list mein tha (ULTA gaya — galti). Khabar: Shreeji Shipping Global Share Price Fall Streak: Key - Univest [Univest]
@@ -48,7 +48,7 @@ Sawaal: kya hum pehle jaan sakte the? kahan galti hui? kaun si khabar/source ham
 
 ## Aaj ka sabak
 - Top 20 chadhe mein se robot ki list mein: 0; khabar pehle se files mein: 2; tareekh pata thi (results/ex-date): 0; bilkul andhera: 2
-- Wajah ginti (40 shares): pata nahi (khabar nahi mili) 17, brokerage call / target 6, deal / M&A / stake 5, nateeje (results) 5, order / contract 4, corporate action 2, sector / policy 1
+- Wajah ginti (40 shares): pata nahi (khabar nahi mili) 18, brokerage call / target 6, nateeje (results) 5, deal / M&A / stake 4, order / contract 4, corporate action 2, sector / policy 1
 - Gire shares jo robot ki list mein the (galti): STYLEBAAZA, SBC, SHREEJISPG
 
 ## Hafte ke (5 din) top 15 chadhe / gire — 5 din pehle kaise dikhte the
