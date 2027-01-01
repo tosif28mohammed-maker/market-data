@@ -1,0 +1,10 @@
+# PNB Q3 update: Global business rises 13% to ₹32.57 lakh crore, advances jump 15%
+स्रोत: transcript: CNBC-TV18 market (article) · https://www.cnbctv18.com/market/pnb-q3-update-global-business-rises-13-pc-to-rs-32-57-lakh-crore-advances-jump-15-pc-20064302.htm · Gemini ने पढ़ा 2027-01-01 16:51 UTC
+
+## Point-by-point
+- LEKHAK ASAL ME KYA KEH RAHA: Punjab National Bank (PNB) aur anya public sector banks (Canara Bank, Punjab & Sind Bank) ke Q3 provisional business updates ke anusaar, global business, deposits aur advances me double-digit saal-dar-saal (YoY) growth darj ki gayi hai, jabki asset quality (GNPA/NNPA) me sudhar aur CASA ratio me badhotri hui hai.
+- PAISA KAISE: Public sector banks (jaise PNB, Canara Bank, Punjab & Sind Bank) me strong credit growth, improving CASA ratio (jaise PNB ka 76.5% tak badhna), aur ghalte GNPA ratios ke adhaar par positional ya investing long position lein, jabki SEBI administrative warnings ya regulatory risks par cautious rahein.
+
+## Niyam
+- [new/yes] LEKHAK ASAL ME KYA KEH RAHA: Punjab National Bank aur public sector banks ke Q3 update me global business me double-digit YoY growth aur asset quality me sudhar darj kiya gaya hai. | entry: Strong credit growth (advances jump >14%), improving CASA ratio, aur declining GNPA ratio (<3.5%) dekhkar invest karein | exit: Target based ya quarterly business update me growth slowdown par exit karein | stop: Regulatory warnings ya asset quality deteriorating par stop
+- [new/yes] Punjab National Bank me Q3 provisional business update ke anusaar global business 12.64% YoY badhkar ₹32.57 lakh crore aur gross advances 14.63% badhkar ₹14.11 lakh crore hone par, tatha CASA ratio 76.5% tak improve hone aur GNPA ratio gattakar 3.45% hone par long-term ya positional investment karein. | entry: Global business growth >12.6% YoY aur gross advances growth >14.6% YoY, CASA ratio >76%, aur GNPA <3.5% hone par long position lein | exit: Quarterly results ya target price par exit | stop: Regulatory action ya GNPA badhne par stop-loss
