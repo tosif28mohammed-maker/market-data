@@ -11053,3 +11053,79 @@ AI-A502CC,suzlon inox wind order book long,fundamentals,,,,,,,,,DATA: fundamenta
 AI-2643C2,shipping charter rates peak tactical trade,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2026-12-31 21:39,
 AI-69EADF,avoid buying short squeeze top,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-31 21:39,
 AI-911B67,manage drawdown capacity for leverage,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2026-12-31 21:39,
+AI-E50A9F,"allocate to US financials, European industrials, healthcare; swing long Apar & ICICI Lombard, short RVNL & JSW Steel",not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2027-01-01 12:24,
+AI-62A49E,"Apar Industries buy with stop 13,740 target 14,500",daily_price,STOCKS,long,True,close,10,(close <= 13740) | (close >= 14500),,,FAIL,608,-0.211,48.849,-0.01,-0.012,-1.228,0.004,-0.025,0.0,2027-01-01 12:24,2 variants 23s
+AI-A6E15F,"ICICI Lombard buy with stop 1,664 target 1,725",daily_price,STOCKS,long,True,close,10,(close <= 1664) | (close >= 1725),,,FAIL,608,-0.211,48.684,-0.01,-0.012,-1.233,0.004,-0.025,0.0,2027-01-01 12:24,2 variants 8s
+AI-D7CED1,RVNL short with stop 180 target 160,daily_price,STOCKS,short,True,close,10,(close >= 180) | (close <= 160),,,FAIL,608,-0.316,32.895,-0.008,-0.002,-0.86,-0.012,-0.004,0.0,2027-01-01 12:25,2 variants 9s
+AI-D39C49,"JSW Steel short with stop 1,315 target 1,250",daily_price,STOCKS,short,True,close,10,(close >= 1315) | (close <= 1250),,,FAIL,608,-0.307,33.553,-0.007,-0.002,-0.823,-0.011,-0.004,0.0,2027-01-01 12:25,2 variants 8s
+AI-C75186,"Bajaj Finance long with stop 1,050 (no target)",daily_price,STOCKS,long,True,close,10,(close <= 1050),,,FAIL,608,-0.17,49.178,-0.009,-0.012,-1.079,0.005,-0.023,0.0,2027-01-01 12:25,2 variants 8s
+AI-CDE7A9,"overweight pharma, support banking/realty, avoid IT/FMCG until AI disruption clears",macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2027-01-01 12:25,
+AI-95956F,go long copper futures on US tariff announcements 2027/2028,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2027-01-01 12:25,
+AI-9348FF,avoid long positions in aluminium due to expected 2027 supply surplus,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2027-01-01 12:25,
+AI-619FC8,NALCO buy target 325 stop 270 when price 279-287,daily_price,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2027-01-01 12:25,fixed price level (ek share ka bhaav) - har share par lagu nahi
+AI-5AE60A,infrastructure stocks long-term accumulation on order book growth,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2027-01-01 12:25,
+AI-F6D0DE,infrastructure stocks long entry on 14% jump and volume spike,daily_price,STOCKS,long,"(close > prev(close,1)*1.14) & (volume > 40*avgvol(5))",next_open,10,,,,FAIL,379,-2.657,31.926,-3.268,-5.43,-5.155,-4.094,-2.446,0.0,2027-01-01 12:25,8 variants 25s
+AI-A23F72,allocate to Nifty 28k-29k range for 2027 growth,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2027-01-01 12:25,
+AI-3C891B,"long copper position above $12,000 per tonne expectation",not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2027-01-01 12:25,
+AI-E55BA7,long-term position in Transrail Lighting on new order wins,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2027-01-01 12:25,
+AI-892FAA,"accumulate gold and silver now, target higher on Fed pause",macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2027-01-01 12:25,
+AI-0F2487,long LME copper positional when DXY below 102,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2027-01-01 12:25,
+AI-7E1E30,enter base metals long when DXY below 102 and yields 4.6-4.8,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2027-01-01 12:25,
+AI-013950,long domestic copper miners on LME price rise and high EBITDA,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2027-01-01 12:25,
+AI-C30639,gold technical breakout after 18% drop,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2027-01-01 12:25,
+AI-5E19D6,gold support break short,daily_price,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2027-01-01 12:25,fixed price level (ek share ka bhaav) - har share par lagu nahi
+AI-D604F6,silver support break short,daily_price,STOCKS,short,(close < 40.60),close,60,(close <= 40.60),,,WEAK,102,-0.536,32.353,2.838,2.227,3.208,1.79,3.886,1.0,2027-01-01 12:25,3 variants 43s
+AI-C237E8,relative strength constituents 12-43% growth,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2027-01-01 12:26,
+AI-16FA93,small-cap volume spike rally reversal,daily_price,STOCKS,long,"(volume > 200*avgvol(7)) & (close > 1.10*prev(close,1))",close,10,,,,FAIL,101,-2.885,37.624,-3.709,-4.491,-3.518,-3.522,-3.892,0.0,2027-01-01 12:26,8 variants 19s
+AI-B7C2D3,copper macro filters trade,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2027-01-01 12:26,
+AI-2DF018,precious metals hedge FedWatch 80%,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2027-01-01 12:26,
+AI-098DE6,gold downtrend continuation break,daily_price,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2027-01-01 12:26,fixed price level (ek share ka bhaav) - har share par lagu nahi
+AI-A55236,copper tariff long position,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2027-01-01 12:26,
+AI-05E459,tariff rally entry exit,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2027-01-01 12:26,
+AI-F744B5,high yield AAA debt lock-in,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2027-01-01 12:26,
+AI-9B2BA0,lock 1-year vs 5-year AAA yields,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2027-01-01 12:26,
+AI-A5B7E8,entry on A-rated spread widen,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2027-01-01 12:26,
+AI-97481B,avoid leveraged equities on rate hikes,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2027-01-01 12:26,
+AI-258F89,sector overweight on benchmark consolidation,daily_price,STOCKS,long,"crossup(close, sma(close,50)) & (prev(close,1) > close)",close,10,"crossdown(close, sma(close,50))",,,FAIL,158,0.694,27.215,-0.06,-0.535,-0.119,0.486,-0.607,0.0,2027-01-01 12:26,4 variants 16s
+AI-5494F6,avoid IT long during drawdown,daily_price,STOCKS,long,"((hhc(365)-close)/hhc(365) > 0.25) & crossup(close, sma(close,50))",close,10,"crossdown(close, sma(close,50))",,,FAIL,498,0.241,37.751,-0.544,-0.73,-2.426,-0.383,-0.704,0.0,2027-01-01 12:27,10 variants 37s
+AI-A44AE8,long copper plays above $12k,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2027-01-01 12:27,
+AI-C4A1A4,wait for copper stability before trade,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2027-01-01 12:27,
+AI-594FA8,adjust bond exposure on yield spikes,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2027-01-01 12:27,
+AI-8D74AE,avoid high debt exposure on tightening,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2027-01-01 12:27,
+AI-94FDC0,long crude on 2% jump,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2027-01-01 12:27,
+AI-4D4112,us copper import tariff announcement long copper,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2027-01-01 12:27,
+AI-3C686A,el nino fertilizer supply constraints agricultural commodities long,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2027-01-01 12:27,
+AI-DF0DFD,four consecutive down days volume surge gap up buy,daily_price,STOCKS,long,"(close < prev(close,1)) & (prev(close,1) < prev(close,2)) & (prev(close,2) < prev(close,3)) & (prev(close,3) < prev(close,4)) & ((volume > (22.6 * prev(volume,1))) | (volume > (16 * avgvol(5)))) & (gap > 0)",close,10,,,,PASS,261,1.775,51.724,1.471,0.423,2.224,0.823,2.114,0.667,2027-01-01 12:27,6 variants 16s
+AI-D24F1B,four hour close above upper trendline long,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2027-01-01 12:28,
+AI-B86C33,three confirmed trendline touches breakout entry,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2027-01-01 12:28,
+AI-4F5284,ml model predicted probability trendline breakout filter,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2027-01-01 12:28,
+AI-3D822C,ten year bond yield range accrual tactical buy,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2027-01-01 12:28,
+AI-A32034,us copper tariff domestic mining long accumulation,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2027-01-01 12:28,
+AI-1FE145,revised gdp back series recovery economic commentary,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2027-01-01 12:28,
+AI-6195E8,revised gdp growth data broad market long positional,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2027-01-01 12:28,
+AI-90B6E1,track order book execution timeline and operating margins,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2027-01-01 12:28,
+AI-B6A528,short squeeze reversal collapse after massive rally,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2027-01-01 12:28,
+AI-A6B963,buy stock at fixed support level target,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2027-01-01 12:28,
+AI-A5D74A,buy stock at fixed support level target,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2027-01-01 12:28,
+AI-1C7FAB,buy oversold stock on volume spike and daily rally,daily_price,STOCKS,long,((close - hh(60)) / hh(60) <= -0.30) & (ret(1) >= 0.10) & (volume >= 5 * avgvol(20)),close,10,,,,FAIL,397,0.283,45.592,-0.601,-2.398,-0.924,-0.769,-0.433,0.0,2027-01-01 12:28,12 variants 33s
+AI-63D55B,avoid long on intraday reversal post order win,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2027-01-01 12:28,
+AI-F0FEE1,avoid bottom fishing post fo debut asm placement,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2027-01-01 12:28,
+AI-430A57,identify support resistance fixed price levels,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2027-01-01 12:28,
+AI-4A93D4,nifty buy on 50 ema fixed support levels,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2027-01-01 12:28,
+AI-0AC762,banknifty breakout above fixed resistance level,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2027-01-01 12:28,
+AI-8A9D4B,fixed price level breakout weekly close,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2027-01-01 12:28,
+AI-A3043E,bounce above 200 week moving average,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2027-01-01 12:28,
+AI-566F80,fixed price support level breakdown short,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2027-01-01 12:28,
+AI-3AD898,gold silver long term accumulation targets,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2027-01-01 12:28,
+AI-E6DE32,avoid overreacting low volume periods advice,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2027-01-01 12:28,
+AI-98ED15,rsi 6 cross above 25 pips exit,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2027-01-01 12:28,
+AI-55E6FE,rsi 6 cross below 75 pips exit,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2027-01-01 12:28,
+AI-C2FE84,fvg inversion swing sweep 3min strategy,intraday,,,,,,,,,DATA: intraday,,,,,,,,,,2027-01-01 12:28,
+AI-DA8F76,usdinr open range dollar strength long,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2027-01-01 12:28,
+AI-2CE6F5,nifty fixed price breakout long position,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2027-01-01 12:28,
+AI-7ADA50,fii inflows large cap attractive valuation buy,macro_cross,,,,,,,,,DATA: macro_cross,,,,,,,,,,2027-01-01 12:28,
+AI-441107,backtest intraday strategies lower timeframe resolve ambiguous bars,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2027-01-01 12:28,
+AI-C119CD,account for spread and slippage in backtests,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2027-01-01 12:28,
+AI-5C2C55,sp500 dividend aristocrats nobl vs spy comparison,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2027-01-01 12:28,
+AI-634850,dividend aristocrats 25 years growth investment,fundamentals,,,,,,,,,DATA: fundamentals,,,,,,,,,,2027-01-01 12:28,
+AI-3F8C92,nifty break below 25000 psychological support short,not_testable,,,,,,,,,TEST NAHI HO SAKTA,,,,,,,,,,2027-01-01 12:28,
