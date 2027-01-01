@@ -1,4 +1,4 @@
-# Metals 52w paper (sirf paper) — 2026-12-31
+# Metals 52w paper (sirf paper) — 2027-01-01
 
 Universe: 23 Metals & Mining share. Niyam: r376 (250 din nayi oonchai, 60 din rakho).
 
