@@ -1,6 +1,6 @@
-# Intraday paper — 2026-12-31 (update 20:27 IST)
+# Intraday paper — 2027-01-01 (update 17:11 IST)
 
 Paper hai, asli paisa/order nahi. Option bhaav Black-Scholes + India VIX se andaza (robot ke paas live option bhaav nahi).
-S&P raat -0.84%, Nifty 20 din -3.1%, gap watch 78 shares
+S&P raat -0.90%, Nifty 20 din -1.6%, gap watch 34 shares
 
-- **GAPBOUNCE** RUBICON BUY 15 @2089.00 09:30 | stop 2025.94 | band 15:10 (TIME) | P&L Rs +701 — gap -6.5%, pehle 15 min hara, Nifty gap -0.15%
+- **GAPBOUNCE** RATNAVEER BUY 485 @205.96 09:30 | stop 205.55 | band 15:10 (TIME) | P&L Rs -100 — gap -5.0%, pehle 15 min hara, Nifty gap -0.21%
