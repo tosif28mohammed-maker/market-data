@@ -1,15 +1,14 @@
 # NSE market cap rises by 6% to ₹501 lakh crore in 2026 despite Nifty's 3% fall: Key highlights
-स्रोत: transcript: LiveMint markets (article) · https://www.livemint.com/market/stock-market-news/nse-market-cap-rises-by-6-to-rs-501-lakh-crore-in-2026-despite-niftys-3-fall-key-highlights-11798781285337.html · Gemini ने पढ़ा 2027-01-01 16:51 UTC
+स्रोत: transcript: LiveMint markets (article) · https://www.livemint.com/market/stock-market-news/nse-market-cap-rises-by-6-to-rs-501-lakh-crore-in-2026-despite-niftys-3-fall-key-highlights-11798781285337.html · Gemini ने पढ़ा 2027-01-01 18:11 UTC
+
+**काम का नहीं:** Yeh report 2026 ke saal-bhar ke market capitalization data, investor demography (age, state-wise distribution), aur journalist ki profile par aadharit hai. Isme koi bhi trading setup, entry/exit niyam, ya testable strategy nahi di gayi hai.
 
 ## Point-by-point
-- LEKHAK ASAL ME KYA KEH RAHA: 2026 me benchmark Nifty 50 me 3.1% aur Sensex me 3.5% ki giravat ke bawajood, NSE par listed companies ki total market cap 5.9% badhkar ₹501 lakh crore ($5 trillion se zyada) ho gayi aur unique retail investors ki sankhya 12.7% badhkar 14.05 crore pahunch gayi.
-- PAISA KAISE: Benchmark index me giravat lekin total market cap badhne ki sthiti me index-heavy stocks ke bajaye broader market selection dhyan me rakhein; sath hi tier-2/tier-3 states (jaise UP 14.4% new additions) aur young demographic (58% <30 age) dwara badhte retail financialisation theme par long-term capital market infrastructure stocks (exchanges, depositories, asset management companies, broking platforms) me allocation karein.
-- 2026 me Nifty 50 25,309.90 par close hua (3.1% ki giravat 26,130 se), jo 2015 ke baad iski pehli calendar year decline thi aur isne 10-saal ki winning streak ko toda.
-- BSE Sensex 2026 me 3.5% girkar 82,249.19 par band hua (down from 85,221.20 in 2025).
-- NSE ki market capitalisation ₹474 lakh crore (end 2025) se badhkar ₹501 lakh crore ho gayi (year-peak ₹514 lakh crore), jo India ke GDP ka 133% hai aur India duniya ka 4th largest equity market bana raha.
-- NSE par unique registered investor base 14.05 crore pahunch gaya (1.6 crore naye investors add hue), total demat accounts 28.1 crore hue, median age ghatkar 33 saal ho gayi, aur new registrations me 58% 30 saal se kam ke hain jabki har 4 me se 1 investor mahila hai.
-- Maharashtra 2.14 crore investors ke sath sabse bada base bana hua hai, par naye investor additions me Uttar Pradesh 14.4% share ke sath top par raha, uske baad Maharashtra (10.7%) aur Gujarat (8.5%).
+- LEKHAK ASAL ME KYA KEH RAHA: 2026 me benchmark Nifty 50 aur BSE Sensex me kramashah 3.1% aur 3.5% ki giravat aayi, jo 2015 ke baad pehla calendar-year decline tha, lekin iske bavajood NSE ka total market capitalization 5.9% badhkar ₹501 lakh crore tak pahunch gaya.
+- PAISA KAISE: Macro-level par India ki equity market cap GDP ka 133% ho gayi hai aur Bharat duniya ka chautha sabse bada equity market ban gaya hai, jahan unique registered investors 14 crore aur demat accounts 28.1 crore cross ho gaye hain.
+- NSE ka total market capitalization 2026 me 5.9% badhkar ₹501 lakh crore ho gaya, jabki 2025 ke ant me yeh ₹474 lakh crore tha aur saal ke dauran ₹514 lakh crore tak ke peak par gaya tha.
+- Nifty 50 ne 2026 ka ant 25,309.90 par kiya (3.1% ki giravat, 2015 ke baad pehla negative calendar year), aur BSE Sensex 82,249.19 par band hua (3.5% giravat).
+- NSE par unique registered investors 2026 ke ant tak 14.05 crore ho gaye (12.7% ki varshik vridhi), aur Uttar Pradesh ne naye investor additions me 14.4% ke sath pehla sthan hasil kiya.
+- Naye registered investors ki median age ghatkar 33 saal ho gayi hai, jisme 30 saal se kam umar ke log lagbhag 58% hain aur har 4 me se 1 investor mahila hai.
 
 ## Niyam
-- [new/no] LEKHAK ASAL ME KYA KEH RAHA: 2026 me benchmark Nifty 50 me 3.1% giravat ke bawajood NSE listed market cap 5.9% badhkar ₹501 lakh crore ($5T+) ho gaya aur unique investor count 14.05 crore pahunch gaya. | entry: Jab benchmark Nifty 50 negative/flat return de lekin overall market capitalization badh raha ho (broader market expansion), aur retail investor additions >12% YoY grow kar rahe hon. | exit: Jab broad market m-cap to GDP ratio unsustainable levels par pahunch jaye ya structural retail inflows negative turn ho jayein. | stop: number nahi diya
-- [new/no] PAISA KAISE: Market breadth expansion aur rapidly rising retail investor base (58% under 30 age, UP leading additions) ke structural theme par long-term capital market infrastructure stocks (depositories, exchanges, asset management companies, brokerages) me positional/long-term allocation karein. | entry: Jab retail investor base 14 crore cross kar jaye aur unique client codes 28 crore surpass karein, tab market infrastructure play stocks me dips par accumulate karein. | exit: Jab new investor registrations growth flat ho jaye ya trading volumes me multifold decline aaye. | stop: number nahi diya

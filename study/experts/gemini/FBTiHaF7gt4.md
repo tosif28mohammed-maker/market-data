@@ -1,5 +1,5 @@
 # Dollar Index Rising: Will a Strong Dollar Sink Global Markets? Anil Singhvi Explains
-स्रोत: transcript: Zee Business [local qwen2.5:7b] · https://www.youtube.com/watch?v=FBTiHaF7gt4 · Gemini ने पढ़ा 2027-01-01 16:51 UTC
+स्रोत: transcript: Zee Business [local qwen2.5:7b] · https://www.youtube.com/watch?v=FBTiHaF7gt4 · Gemini ने पढ़ा 2027-01-01 18:11 UTC
 
 **काम का नहीं:** The video primarily discusses macroeconomic factors and does not provide specific trading/investing rules.
 

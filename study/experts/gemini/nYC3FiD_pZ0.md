@@ -1,5 +1,5 @@
 # How to Find Intraday Re-Entries Using Anchored VWAP | 1-Minute Anchored VWAP Scalping Strategy
-स्रोत: transcript: Dhan ⚡ [local qwen2.5:7b] · https://www.youtube.com/watch?v=nYC3FiD_pZ0 · Gemini ने पढ़ा 2027-01-01 16:51 UTC
+स्रोत: transcript: Dhan ⚡ [local qwen2.5:7b] · https://www.youtube.com/watch?v=nYC3FiD_pZ0 · Gemini ने पढ़ा 2027-01-01 18:11 UTC
 
 ## Point-by-point
 - The video discusses the importance of identifying gaps and trends in the market, which can be used to deploy any strategy on charts.

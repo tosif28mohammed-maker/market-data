@@ -1,5 +1,5 @@
 # Outlook 2027: नए साल में कहां बनेगा सबसे ज्यादा पैसा? | Pankaj Tibrewal & Anil Singhvi
-स्रोत: transcript: Zee Business [local qwen2.5:7b] · https://www.youtube.com/watch?v=VEPCkv-Q8IM · Gemini ने पढ़ा 2027-01-01 16:51 UTC
+स्रोत: transcript: Zee Business [local qwen2.5:7b] · https://www.youtube.com/watch?v=VEPCkv-Q8IM · Gemini ने पढ़ा 2027-01-01 18:11 UTC
 
 ## Point-by-point
 - Video mentions various market trends and does not provide specific trading/investing rules.

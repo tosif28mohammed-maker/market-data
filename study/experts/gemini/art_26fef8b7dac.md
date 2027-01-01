@@ -1,19 +1,19 @@
-# Canara Bank business update: Global business grows 16%, domestic deposits up 15%
-स्रोत: transcript: CNBC-TV18 market (article) · https://www.cnbctv18.com/business/companies/canara-bank-business-update-global-business-grows-deposits-up-advances-share-price-20064256.htm · Gemini ने पढ़ा 2027-01-01 16:51 UTC
+# Canara Bank Business Update Q3 FY27: Global Business, Deposits, and Advances Growth
+स्रोत: transcript: CNBC-TV18 market (article) · https://www.cnbctv18.com/business/companies/canara-bank-business-update-global-business-grows-deposits-up-advances-share-price-20064256.htm · Gemini ने पढ़ा 2027-01-01 18:11 UTC
 
 ## Point-by-point
-- LEKHAK ASAL ME KYA KEH RAHA: Canara Bank ne December 31, 2026 ko samapt trimestre (Q3) ke liye provisional business update jari kiya hai, jisme global business 16.33% YoY badhkar Rs 31,56,620 crore ho gaya hai.
-- PAISA KAISE: Canara Bank jaise public sector banks me, jab global deposits (15.31% YoY growth) aur global advances (17.62% YoY growth) ke sath-sath GNPA mein sudhaar (1.33%) aur NNPA mein kami (0.30%) dekhne ko mile, toh positional ya long-term investment karein.
-- Canara Bank ka global business Q3 FY27 ke aant tak 16.33% YoY badhkar ₹31,56,620 crore ho gaya, jo sequential basis par 2.74% ki badhotri darshata hai.
-- Global deposits December 2026 ke ant mein ₹17,54,193 crore rahe, jo ki 15.31% YoY aur 3.35% QoQ growth hai.
-- Global advances 17.62% YoY badhkar ₹14,02,427 crore ho gaye, jabki domestic advances 16.64% YoY badhkar ₹13,05,566 crore ho gaye.
-- RAM (Domestic) segment Q3 FY27 mein 20.35% YoY badhkar ₹8,47,329 crore tak pahunch gaya.
-- Canara Bank ka Gross NPA (GNPA) sudhar kar September 2026 mein 1.33% ho gaya (jo ki June 2026 mein 1.57% aur pichle saal 2.35% tha), aur Net NPA (NNPA) ghatkar 0.30% reh gaya, jiska Provision Coverage Ratio (PCR) 95.34% raha.
-- Punjab & Sind Bank ne Q3 mein total business 17.42% YoY growth aur advances mein karib 20% ki badhotri darshai.
-- TVS Motor ne December sales mein 27% ki badhotri ke sath 6.10 lakh units beche, jo ki estimates se behtar hain.
-- NMDC ne December update mein iron ore output 6.3% YoY badhkar 5.74 MT aur sales 1.5% badhne ki ghoshna ki.
+- LEKHAK ASAL ME KYA KEH RAHA: Canara Bank ne December 31, 2026 ko samapt teesri chhamahi (Q3 FY27) ke provisional business update mein global business mein 16.33% YoY ki badhotri darj ki hai, jo deposits aur advances mein strong growth ke chalte ₹31,56,620 crore tak pahunch gaya hai.
+- PAISA KAISE: Public sector banks (jaise Canara Bank) mein tabhi long-term ya positional investment karein jab global aur domestic deposits me 15%+ YoY growth, advances me 16%+ YoY growth, GNPA 1.5% se neeche, aur NNPA 0.5% se kam ho.
+- Canara Bank ka global business December 31, 2026 tak YoY 16.33% badhkar ₹31,56,620 crore ho gaya, aur sequential aadhar par 2.74% badha.
+- Global deposits December 2026 ke ant mein ₹17,54,193 crore rahe (15.31% YoY growth), jabki global advances 17.62% YoY badhkar ₹14,02,427 crore ho gaye.
+- Domestic deposits 15.37% YoY badhkar ₹16,11,776 crore ho gaye, aur domestic advances 16.64% YoY badhkar ₹13,05,566 crore ho gaye.
+- RAM (Domestic) portfolio December 31, 2026 tak 20.35% YoY badhkar ₹8,47,329 crore ho gaya.
+- Canara Bank ka Gross NPA (GNPA) sudhar kar September 2026 mein 1.33% ho gaya (June 2026 mein 1.57% aur September 2025 mein 2.35% tha), aur Net NPA (NNPA) 0.30% par aa gaya.
+- Canara Bank ka Provision Coverage Ratio (PCR) 95.34% aur CRAR 17.19% (CET1 12.80%) raha.
+- TVS Motor ne December month ki sales mein 27% ki tezi ke sath 6.10 lakh units bechein aur estimates ko beat kiya.
+- NMDC ne December update mein iron ore output mein 6.3% YoY badhotri ke sath 5.74 MT production aur sales mein 1.5% ki tezi darj ki.
 
 ## Niyam
-- [new/partly] Canara Bank me GNPA ke 1.33% tak girne, NNPA ke 0.30% hone aur RAM advances me 20.35% YoY growth ke adhaar par positional ya long-term investment karein | entry: Q3 provisional business update ke aane aur asset quality me lagataar sudhaar dekhne par | exit: Fundamental growth slowing ya asset quality reversal par | stop: Number nahi diya
-- [new/partly] TVS Motor me monthly sales volumes me 27%+ YoY growth aur estimates beat karne ke adhaar par positional long position lein | entry: Monthly sales data reporting 25%+ YoY volume growth | exit: Monthly sales momentum slow hone par | stop: Number nahi diya
-- [new/partly] NMDC me iron ore output me YoY growth (>6%) aur sales increase ke adhaar par long-term ya positional accumulation karein | entry: Monthly production aur sales update positive aane par | exit: Production growth negative hone par | stop: Number nahi diya
+- [new/yes] Canara Bank ya similar public sector banks me quarterly update ke adhaar par positional buy tabhi karein jab global business growth 15%+ YoY, domestic deposits 15%+ YoY, GNPA < 1.5%, aur NNPA < 0.5% ho. | entry: Quarterly business update release hone ke baad favourable fundamental metrics par | exit: Fundamental deterioration ya asset quality badhne par | stop: number nahi diya
+- [new/yes] TVS Motor me monthly sales volumes me estimates se behtar (jaise 27% YoY growth ya 6+ lakh units) aane par positional ya swing long entry lein. | entry: Monthly sales figures release hone ke agle session me | exit: Target achievement ya momentum slowdown par | stop: number nahi diya
+- [new/yes] NMDC me iron ore production aur sales me positive YoY growth (jaise production up 6.3% YoY to 5.74 MT) aane par positional long position lein. | entry: Monthly production update aane ke baad | exit: Volume growth decline hone par | stop: number nahi diya

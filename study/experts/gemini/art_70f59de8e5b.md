@@ -1,14 +1,15 @@
 # Mrs Bectors Food Specialities Shares: Motilal Oswal sees 17% returns in FMCG stock as firm targets 2x revenue by 2031
-स्रोत: transcript: LiveMint markets (article) · https://www.livemint.com/market/stock-market-news/mrs-bectors-food-specialities-shares-motilal-oswal-sees-17-returns-in-fmcg-stock-as-firm-targets-2x-revenue-by-2031-11798785339335.html · Gemini ने पढ़ा 2027-01-01 16:51 UTC
+स्रोत: transcript: LiveMint markets (article) · https://www.livemint.com/market/stock-market-news/mrs-bectors-food-specialities-shares-motilal-oswal-sees-17-returns-in-fmcg-stock-as-firm-targets-2x-revenue-by-2031-11798785339335.html · Gemini ने पढ़ा 2027-01-01 18:11 UTC
 
 ## Point-by-point
-- LEKHAK ASAL ME KYA KEH RAHA: Motilal Oswal has maintained a Buy rating on Mrs Bectors Food Specialities with a target price of ₹260 (~17% upside), driven by its target to double revenue by 2031 (15% CAGR) through bakery expansion and exports.
-- PAISA KAISE: Buy Mrs Bectors Food Specialities around ₹221.79 for a target price of ₹260 (~17% upside); thesis relies on high-teen growth in bakery (English Oven), strong export compounding (35% revenue share), quick commerce expansion, and commodity cost pressure easing after Q3 FY27; key risk is prolonged inflation in packaging, sugar, and flour.
-- Bakery segment accounts for ~45% of total revenue and is projected to grow at high-teen rates, with English Oven getting ~17% of non-B2B revenue from quick commerce and ~40% combined with modern trade.
-- Exports account for ~35% of total revenue, offering growth diversification away from the crowded domestic biscuit market.
-- Company plans to expand distribution by adding 10,000 outlets near its factories and rolling out frozen desserts to West India and quick commerce channels.
-- Management anticipates raw material/packaging commodity inflation (sugar, flour, packaging materials) to cool down post-Q3 FY27, improving operational margins.
+- LEKHAK ASAL ME KYA KEH RAHA: Motilal Oswal ne Mrs Bectors Food Specialities par 'Buy' rating ke sath ₹260 ka target price (17% upside) diya hai, kyunki company FY31 tak revenue double karne (15% CAGR) ke target par bakery aur export growth ke zariye kaam kar rahi hai.
+- PAISA KAISE: Mrs Bectors Food Specialities (FMCG/Bakery stock) me ₹221.79 ke CMP par ₹260 ke target ke liye long position lein. FY26-FY29 me 15% revenue CAGR, quick commerce traction (English Oven brand), strong exports (35% revenue contribution) aur Q3 FY27 ke baad raw material margin recovery is story ko support karenge. Galat tab hoga agar packaging/sugar/flour ki cost high bane rahe aur bakery segment ki growth slowdown ho.
+- Company ka goal FY31 tak revenue double karna hai jo ki mid-teen (~15% CAGR) revenue growth guidance ke barabar hai.
+- Bakery segment total revenue me ~45% contribute karta hai aur isme high-teen growth rate aane ki ummeed hai, jise English Oven ki expanding distribution se support milega.
+- English Oven ke business me quick commerce ka share ~17% (excluding B2B) aur modern trade ke sath milakar total contribution ~40% ho chuka hai.
+- Exports segment total revenue me ~35% contribute karta hai aur crowded domestic biscuit market ke mukable ye key compounding growth driver ban raha hai.
+- Management ke anusar packaging materials, sugar, aur flour ki mehangai ke chalte filhal margins par pressure hai, lekin Q3 FY27 ke baad commodity inflation ease hone ki ummeed hai.
 
 ## Niyam
-- [new/no] LEKHAK ASAL ME KYA KEH RAHA: Motilal Oswal has a Buy rating on Mrs Bectors Food Specialities with a target price of ₹260 based on a 15% revenue CAGR plan to double revenue by 2031 led by bakery and exports. | entry: ₹221.79 | exit: ₹260 | stop: number nahi diya
-- [new/yes] PAISA KAISE: Buy Mrs Bectors Food Specialities at ₹221.79 with a target price of ₹260 (~17% upside) based on 15% revenue CAGR target by 2031, English Oven quick commerce expansion, export growth, and commodity margin recovery post-Q3 FY27. | entry: ₹221.79 (previous close / current price) | exit: ₹260 | stop: number nahi diya
+- [new/no] LEKHAK ASAL ME KYA KEH RAHA: Motilal Oswal ne Mrs Bectors Food Specialities par 'Buy' rating di hai, FY31 tak revenue double karne ke lakshya aur bakery/export segments me tez vikas ke adhaar par. | entry: CMP (~₹221.79) | exit: Target price ₹260 | stop: number nahi diya
+- [new/no] PAISA KAISE: Mrs Bectors Food Specialities me ₹221.79 ke paas khareedari karke ₹260 ke target (17% upside) ke liye position banayein; growth drivers bakery (45% revenue mix), quick commerce sales (17% mix), exports (35% revenue mix) aur Q3 FY27 ke baad raw material margin recovery hain. | entry: CMP ₹221.79 | exit: Target ₹260 | stop: number nahi diya
