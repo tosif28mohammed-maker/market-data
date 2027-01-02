@@ -1,23 +1,18 @@
 # A shaky start to 2027 as rising oil prices weigh on markets
-स्रोत: transcript: Zerodha Aftermarket Report (article) · https://aftermarketreport.zerodha.com/p/a-shaky-start-to-2027-as-rising-oil · Gemini ने पढ़ा 2027-01-01 22:34 UTC
+स्रोत: transcript: Zerodha Aftermarket Report (article) · https://aftermarketreport.zerodha.com/p/a-shaky-start-to-2027-as-rising-oil · Gemini ने पढ़ा 2027-01-02 00:34 UTC
 
 ## Point-by-point
-- LEKHAK ASAL ME KYA KEH RAHA: Crude oil ke $90/bbl cross karne aur FII/DII dono ki net selling ke bawajood Indian broader market me internal breadth mazboot (1.6:1 advance-decline ratio) rahi aur macroeconomic tailwinds (record UPI, 24% gross GST growth, diesel export duty removal) solid bane hue hain.
-- PAISA KAISE: Export-oriented oil refiners (jaise Reliance Industries) me diesel export duty शून्य (₹0.50/L se 0) hone par accumulate karein; automobile sector me record monthly sales wale leaders (jaise Eicher Motors) me long position banayein, jabki rising crude ($90+) ke dauran index par aggressive leverage se bachein.
-- Nifty 2027 ke pehle din 100 point gap-down 25,206 par khula, din ka low 25,139 banaya, 25,340 ka high chu kar aakhir me 25,275.50 (-0.14%) par band hua; Nifty Bank 0.19% girkar 62,838 par band hua.
-- Turnover kaafi patla (thin session) raha: Cash market turnover ₹73,679 crore tha jo pichle 20 sessions ke median se 33% kam tha.
-- Market breadth positive rahi: 1,519 shares badhe aur 924 gire (1.6 gainer prati loser); 130 stocks me 5% se zyada tezi aayi jabki 38 stocks 5% se zyada gire; Nifty 500 average stock +0.10% badha jabki headline index gira, jiska matlab giravat sirf heavyweights me thi.
-- Sectors me Auto (+0.51%) aur FMCG (+0.40%) top gainers the, jabki Realty (-0.97%), PSU Bank (-0.96%), Oil & Gas (-0.92%) aur Metal (-0.80%) kamzor rahe.
-- FII ne ₹684 crore aur DII ne ₹1,216 crore ki net selling ki (pichle 8 sessions me pehli baar dono institutions net seller rahe).
-- Options data: 5 January expiry ke liye 211 points ka expected move priced in hai (range 25,079 to 25,501). Max OI 25,000 Put aur 26,500 Call par hai; PCR 0.79 par hai aur IV ghatkar 10.0% ho gayi.
-- Sarkar ne diesel par export duty ₹0.50 prati litre se ghata kar zero kar di (effective 1 January 2027); petrol aur ATF par pehle se zero hai, jisse export-heavy refiners ke gross refining margins (GRMs) me sudhaar hoga.
-- December me UPI transactions naye all-time high 25.85 billion volume (+20% YoY) aur ₹32.37 lakh crore value (+16% YoY) par pahunch gaye.
-- December me national power consumption 7.4% YoY badhkar 147.20 billion units hua aur peak power demand 253.06 GW par pahunchi (commercial aur industrial demand ke sahare).
-- December gross GST collections 24% badhkar ₹2.16 lakh crore ho gayi (net GST ₹1.74 lakh crore, +20% YoY).
-- Eicher Motors ke Royal Enfield ne December 2026 me record 1,51,474 motorcycles bechi (+46% YoY), jisse share naye 52-week high ₹8,846 par pahunch gaya.
-- Trump ne Canadian auto parts par import tariff 25% se badhakar 35% kar diya (non-US content par applicable under USMCA).
+- LEKHAK ASAL ME KYA KEH RAHA: 2027 ki shuruat me badhte oil prices ($90.33/bbl) aur institutional selling ke chalte Indian markets me ek kamzor aur volatile shuruat dekhne ko mili.
+- PAISA KAISE: Jab Brent crude $90 ke upar spike kare aur institutional selling ho, tab high-beta ya loss-making stocks (jaise Delhivery, Swiggy) me short position ya avoidance rakhein, jabki defense/auto/FMCG me selective strong players par dhyan dein.
+- Patanjali Foods me jab stock 4.1 guna usual volume ke sath 6.69% tezi dikhaye aur ₹271 par band ho, toh momentum ke adhaar par long position lein.
+- Cupid me pichle din ki 32% giravat ke baad jab 11 guna usual volume ke sath 6.09% ka bounce aaye, toh volume surge ke adhaar par rebound trade lein.
+- Eicher Motors me Royal Enfield ki record monthly sales (1,51,474 motorcycles, up 46% YoY) ke chalte 52-week high (₹8,846) banne par long position lein.
+- Government dwara diesel par export duty ₹0.50 per litre se ghata kar zero karne par export-oriented refiners me higher diesel exposure wali companies me positive trade ya accumulation karein.
+- India me power consumption 7.4% YoY badhkar 147.20 billion units aur peak demand 253.06 GW pahunchne par power generation aur transmission companies me long-term position banayein.
+- Gross GST collections 24% YoY badhkar ₹2.16 lakh crore hone aur domestic collections me 18% tezi ke adhaar par consumption aur auto sectors ke leading stocks me tezi rakhein.
 
 ## Niyam
-- [new/partly] Export-oriented oil refiners (jaise Reliance Industries) me positional long position lein jab government diesel export duty ko ₹0.50/litre se ghata kar zero kar de aur petrol/ATF par duty zero rahe, kyunki bina retail domestic price impact ke export realizations aur gross refining margins (GRMs) me sidha vistar hota hai. | entry: Diesel export duty cut notification aate hi un refiners me entry jinka middle distillate/diesel export mix zyada ho | exit: Export duty dobara reimpose hone par ya benchmark Singapore GRMs me tez giravat shuru hone par | stop: Breakout candle ke low ya 50-day moving average ke neeche daily close
-- [new/yes] Power generation aur grid equipment/infrastructure companies me accumulate karein jab commercial aur industrial demand ke chalte monthly national power consumption YoY 7%+ badhe aur peak power demand 250+ GW ka record banaye. | entry: Monthly power consumption data me 7%+ YoY growth confirm hone par power generation/grid utility leaders me dips par accumulate karein | exit: Jab C&I power consumption growth 2-3 quarters lagataar 2% se neeche gir jaye | stop: 200 DMA ke neeche weekly close
-- [new/yes] Jab Nifty heavyweight selling ke chalte negative close de par NSE advance-decline ratio 1.5 se upar ho aur overall cash market volume 20-day median se 30%+ kam ho, toh index shorting avoid karein aur outperforming sectors (jaise Auto/FMCG) ke 52-week high breakout stocks me long swing trade lein. | entry: End of day jab Nifty red ho par A/D ratio > 1.5 aur volume median se 30% kam ho, outperforming sector ke leading gainer stock me market close par buy | exit: 2-3 trading sessions me ya market breadth turn negative hone par | stop: Entry din ka stock low
+- [new/yes] Patanjali Foods me 4.1x usual volume aur 6.69% gain ke sath breakout par long position lein. | entry: Volume spike aur 6% se zyada gain par | exit: Momentum weaken hone par | stop: Previous day low
+- [new/yes] Cupid me heavy sell-off (jaise 32% drop) ke agle din 11x usual volume ke sath 6%+ bounce aane par rebound long trade lein. | entry: Intraday recovery aur 11x volume spike par | exit: Quick swing target par | stop: Day's low
+- [new/partly] Eicher Motors me record monthly sales (Royal Enfield up 46% YoY) aur 52-week high hit hone par long position lein. | entry: 52-week high breakout par | exit: Trend reversal par | stop: Previous swing low
+- [new/partly] Diesel export duty zero hone par higher diesel exposure wale export-oriented refiners me long position lein. | entry: Export duty reduction notification ke baad | exit: Margin expansion target achieve hone par | stop: Support breakdown par
