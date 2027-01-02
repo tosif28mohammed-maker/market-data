@@ -1,0 +1,38 @@
+{
+ "video_id": "Fxv5_0inJPo",
+ "url": "https://www.youtube.com/watch?v=Fxv5_0inJPo",
+ "title": "📊 Simple Swing Trading Strategy || ATH Breakout Strategy",
+ "channel": "Stocks Trader by Seiri Investment",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2027-01-02 06:54",
+ "result": {
+  "title": "Simple Swing Trading Strategy || ATH Breakout Strategy",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "The video focuses on a simple strategy for swing trading, specifically the All-Time High (ATH) breakout strategy.",
+   "The rules are not very detailed and rely on manual stock selection, which can be time-consuming."
+  ],
+  "rules": [
+   {
+    "rule": "When a stock breaks its all-time high (ATH) price, it indicates a potential breakout. The strategy works after the stock breaks this specific price level, and returns are expected to follow.",
+    "type": "positional",
+    "market": "any share/index",
+    "timeframe": "daily",
+    "entry": "number nahi diya",
+    "exit": "number nahi diya",
+    "stop": "number nahi diya",
+    "conditions": "RSI 50-80, volume, 52-week high, relative strength index (RSI) 50-80, 1:2 risk-reward",
+    "testable": "yes",
+    "data_needed": "daily OHLC, RSI, 52-week high, relative strength index (RSI)",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "swing",
+    "verified": ""
+   }
+  ]
+ }
+}
