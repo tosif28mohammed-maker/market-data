@@ -1,0 +1,38 @@
+{
+ "video_id": "ZLAMI1ryyJY",
+ "url": "https://www.youtube.com/watch?v=ZLAMI1ryyJY",
+ "title": "BULL TRAP या REAL RALLY? 🚨 NIFTY में फिर आएगी गिरावट या अब शुरू होगी बड़ी तेजी? | 01 Jan Friday ",
+ "channel": "GREEN TRADERS",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2027-01-02 11:52",
+ "result": {
+  "title": "BULL TRAP या REAL RALLY? 🚨 NIFTY में फिर आएगी गिरावट या अब शुरू होगी बड़ी तेजी?",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "Video mentions 25,600 as the breakout level, but no specific entry or exit points are provided.",
+   "No specific stop-loss or target levels are mentioned in the video."
+  ],
+  "rules": [
+   {
+    "rule": "Wait for Nifty to break above 25,600, then hold the position if Nifty closes above 25,400 the next week. If Nifty closes below 25,300, avoid the trade.",
+    "type": "positional",
+    "market": "Nifty",
+    "timeframe": "weekly",
+    "entry": "25,600",
+    "exit": "25,400",
+    "stop": "number nahi diya",
+    "conditions": "volume, breakout level, weekly candle pattern",
+    "testable": "partly",
+    "data_needed": "weekly OHLC",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "numerical",
+    "group": "breakout",
+    "verified": ""
+   }
+  ]
+ }
+}
