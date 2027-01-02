@@ -1716,3 +1716,33 @@
 {"rule_id": "AI-4271EB", "spec": {"entry": "(rev_g > 15) & (pb < 2)", "side": "long", "hold_months": 12}, "partial": "Fast organic net new asset growth approximated by revenue growth; 10-year low PE not directly testable, substituted with low price-to-book.", "model": "gemini-3.5-flash-lite"}
 {"rule_id": "AI-EDE351", "spec": {"entry": "(pe < 15) & (np_g >= 30)", "side": "long", "hold_months": 12}, "partial": "P/E drop to 15x tested as pe < 15; 30-40% earnings growth tested via net profit growth.", "model": "gemini-3.5-flash-lite"}
 {"rule_id": "AI-A477EA", "spec": {"entry": "(rev_g > 20) & (np_g > 20)", "side": "long", "hold_months": 12}, "partial": "Custom in-house chip manufacturing and data center demand are qualitative/sector-specific and not testable with standard fundamentals; tested via high revenue and profit growth.", "model": "gemini-3.5-flash-lite"}
+{"rule_id": "AI-5AE60A", "spec": {"entry": "(rev_g > 30) & (opm > 19.5)", "side": "long", "hold_months": 12}, "partial": "order‑book QoQ growth and net‑debt reduction not available in data", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-E55BA7", "spec": null, "partial": "order‑win amount and yearly order‑intake not in variable list", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-013950", "spec": {"entry": "(opm > 55)", "side": "long", "hold_months": 12}, "partial": "global LME price and domestic ore‑reserve share missing", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-C237E8", "spec": {"entry": "(rev_g >= 12) & (rev_g <= 43)", "side": "long", "hold_months": 12}, "partial": "", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-90B6E1", "spec": null, "partial": "order‑book size, execution timeline and detailed margin metrics not in list", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-634850", "spec": null, "partial": "consecutive dividend‑growth years not provided", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-704B2A", "spec": null, "partial": "quarterly revenue figure and guidance not represented in variables", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-BA149E", "spec": null, "partial": "new order value not available in data", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-714CC9", "spec": null, "partial": "project agreement details and pricing not in variable set", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-BD468D", "spec": null, "partial": "order amount and post‑Nov 6 details not in list", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-D86404", "spec": null, "partial": "Rule relies on contract/order execution data (project award) which is not present in the provided fundamentals.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-0043BB", "spec": null, "partial": "Rule depends on a specific O&M contract award; no comparable variable exists in the fundamentals list.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-CB2BD9", "spec": null, "partial": "Requires Price‑to‑Net Asset Value (PNAV) metric, which is not among the available variables.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-152F00", "spec": null, "partial": "Relies on all‑in sustaining cost (AISC) and silver price data; these are not provided.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-ACD3F6", "spec": null, "partial": "Involves EV/EBITDA adjustments and cross‑holdings; EV/EBITDA is not in the variable set.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-22212F", "spec": null, "partial": "Needs market‑wide EV/EBITDA percentile data; such a metric is unavailable.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-B4FD9C", "spec": null, "partial": "Mentions annuity mix and pipeline growth QoQ, which are not captured by the listed fundamentals.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-3FF35B", "spec": null, "partial": "Focuses on industrial/monetary demand and price stabilization for silver; no related variables are provided.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-197F0B", "spec": null, "partial": "General retail consumption theme without quantitative thresholds; cannot be expressed with the given data.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-370741", "spec": {"entry": "(de == 0)", "side": "long", "hold_months": 12}, "partial": "Store‑expansion speed is not represented in the fundamentals; only the \"no debt\" condition can be tested via DE.", "model": "openai/gpt-oss-120b"}
+{"rule_id": "AI-749E2F", "spec": {"entry": "(rev_g>0)&(np_g>0)", "side": "long", "hold_months": 12}, "partial": "threshold not specified", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-1F58AC", "spec": {"entry": "(de<0.5)&(np_g>100)&(pe>=14)&(pe<=15)", "side": "long", "hold_months": 12}, "partial": "price levels, stop, exit not testable", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-19FB53", "spec": {"entry": "(div_y>=6.8)&(pe>=13)&(pe<=14)", "side": "long", "hold_months": 12}, "partial": "price levels not testable", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-A77EC2", "spec": null, "partial": "sector median values not available", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-5D1FBA", "spec": null, "partial": "regression not possible with given data", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-8C76ED", "spec": {"entry": "(div_y>=5.36)", "side": "long", "hold_months": 12}, "partial": "price level not testable", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-6AAB1D", "spec": {"entry": "(de==0)&(ocf_np>1)&(ROCE>25)", "side": "long", "hold_months": 12}, "partial": "market share, OPM std dev, industry tailwind not testable", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-F42925", "spec": {"entry": "(ROE>15)&(ROCE>15)&(np_cagr>15)&(ocf_np>0)&(peg<=1.5)", "side": "long", "hold_months": 12}, "partial": "trailing 3-year EPS growth not directly available; used np_cagr", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-8FEB19", "spec": null, "partial": "asset turnover, debt-to-equity, ROCE not available", "model": "openai/gpt-oss-20b"}
+{"rule_id": "FC-C20314", "spec": null, "partial": "none of the required variables available", "model": "openai/gpt-oss-20b"}
