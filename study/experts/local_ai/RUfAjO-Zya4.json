@@ -1,0 +1,38 @@
+{
+ "video_id": "RUfAjO-Zya4",
+ "url": "https://www.youtube.com/watch?v=RUfAjO-Zya4",
+ "title": "TJR Strategy Backtested on 1,203 Mornings: Can It Beat a Coin Flip?",
+ "channel": "The Shadows Trader - TST",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2027-01-02 06:01",
+ "result": {
+  "title": "TJR Strategy Backtested on 1,203 Mornings: Can It Beat a Coin Flip?",
+  "useful": true,
+  "why_not_useful": "",
+  "detailed_notes": [
+   "The strategy involves multiple steps and conditions, making it complex to extract specific rules.",
+   "The video does not provide exact numbers for all rules."
+  ],
+  "rules": [
+   {
+    "rule": "Draw liquidity levels, sweep and confirmation (1-5 min chart), entry when price crosses liquidity level, target 167 points below, stop 74 points above, entry 9:30-11:30, 200 trades per rule, average result above zero, confidence interval above zero, coin flip top 5%.",
+    "type": "positional",
+    "market": "Nasdaq",
+    "timeframe": "daily",
+    "entry": "25,524",
+    "exit": "number nahi diya",
+    "stop": "74 points above",
+    "conditions": "price crosses liquidity level, 1-5 min chart confirmation",
+    "testable": "yes",
+    "data_needed": "daily OHLC",
+    "new_or_known": "new",
+    "duplicate_of": "",
+    "confidence": "medium",
+    "kind": "positional",
+    "group": "TJR Strategy",
+    "verified": ""
+   }
+  ]
+ }
+}
