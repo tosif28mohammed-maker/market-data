@@ -1,0 +1,41 @@
+{
+ "video_id": "gv8MdlJiIfQ",
+ "url": "https://www.youtube.com/watch?v=gv8MdlJiIfQ",
+ "title": "",
+ "channel": "",
+ "model": "qwen2.5:7b",
+ "pc": "HQ-FIN-DT02",
+ "read_utc": "2027-01-02 04:17",
+ "result": {
+  "strategy": "Range Trading with Adjustments",
+  "initial_target": "24,066.62",
+  "initial_trade": {
+   "ATM Put": "Sold 24500 Put",
+   "Lower Break-even Points": [
+    "Sold 24200 Put",
+    "Sold 24050 Put"
+   ],
+   "Risk Management": "Covered risk by selling three puts at 300 points below"
+  },
+  "performance": {
+   "loss": "₹2161",
+   "profit": "₹1600 (2.3%) to ₹2200 (3%)"
+  },
+  "adjustments": [
+   {
+    "date": "17 Aug",
+    "profit": "2%",
+    "reason": "Market touching break-even point"
+   },
+   {
+    "date": "25 Aug",
+    "profit": "3%",
+    "reason": "Market crossed lower side of peak"
+   }
+  ],
+  "final_adjustments": {
+   "24050 Put": "Closed and replaced with two puts at 24100",
+   "24500 Put": "Squared off and replaced with a put at 24400"
+  }
+ }
+}
