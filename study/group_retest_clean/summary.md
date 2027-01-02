@@ -1,6 +1,6 @@
-# Group + per-share re-test — robot (2027-01-01) — SAAF data (survfree, delisted sahit, size-kharch, group-EW benchmark, holdout shart)
+# Group + per-share re-test — robot (2027-01-02) — SAAF data (survfree, delisted sahit, size-kharch, group-EW benchmark, holdout shart)
 
-Niyam jaanche: 1238 | SUCCESS (koi group ya kai shares par, placebo se zyada): 116 | FAIL: 1106
+Niyam jaanche: 1323 | SUCCESS (koi group ya kai shares par, placebo se zyada): 123 | FAIL: 1183
 
 ## SUCCESS list (aage Claude judge kare; holdout column dekho)
 
@@ -120,6 +120,13 @@ Niyam jaanche: 1238 | SUCCESS (koi group ya kai shares par, placebo se zyada): 1
 - AI-ABFB96 copper accumulate near ₹1040: groups [MICRO(V+1.55/H0.152)] | shares 0 (tukke se ~0.0)
 - AI-E3DC2E RSI2 below 5 and price above 200 SMA: groups [nan] | shares 12 (tukke se ~1.0)
 - FC-AE2FD6 rsi2 extreme martingale: groups [nan] | shares 58 (tukke se ~2.3)
+- AI-C50170 buy when close lowest of 15 days above 200 sma: groups [nan] | shares 27 (tukke se ~4.0)
+- AI-5325AB multibagger stock gap down short: groups [nan] | shares 5 (tukke se ~0.0)
+- FC-72F086 connors rsi2 deep pullback 200 sma buy: groups [nan] | shares 39 (tukke se ~3.0)
+- FC-0AAA3E cumulative 2 period rsi washout buy: groups [nan] | shares 29 (tukke se ~1.7)
+- FC-3E86B6 2 day rsi less than 10 buy: groups [nan] | shares 61 (tukke se ~1.3)
+- FC-218A2A fibonacci sixty one point eight breakdown short: groups [nan] | shares 7 (tukke se ~0.3)
+- AI-893548 close near 52 week high buy: groups [nan] | shares 19 (tukke se ~3.7)
 
 ## FAIL list (kahin nahi chala — kisi group me bhi nahi, shares placebo jitne)
 
@@ -1229,3 +1236,80 @@ Niyam jaanche: 1238 | SUCCESS (koi group ya kai shares par, placebo se zyada): 1
 - AI-1FC010 buy NALCO near 279-286.9 target 325 stop 270
 - AI-DA624C Top performing stocks pullback or earnings growth accumulation
 - AI-9F9B51 volume spike after crash bounce buy
+- AI-62A49E Apar Industries buy with stop 13,740 target 14,500
+- AI-A6E15F ICICI Lombard buy with stop 1,664 target 1,725
+- AI-D7CED1 RVNL short with stop 180 target 160
+- AI-D39C49 JSW Steel short with stop 1,315 target 1,250
+- AI-C75186 Bajaj Finance long with stop 1,050 (no target)
+- AI-619FC8 NALCO buy target 325 stop 270 when price 279-287
+- AI-F6D0DE infrastructure stocks long entry on 14% jump and volume spike
+- AI-5E19D6 gold support break short
+- AI-D604F6 silver support break short
+- AI-16FA93 small-cap volume spike rally reversal
+- AI-098DE6 gold downtrend continuation break
+- AI-258F89 sector overweight on benchmark consolidation
+- AI-5494F6 avoid IT long during drawdown
+- AI-DF0DFD four consecutive down days volume surge gap up buy
+- AI-1C7FAB buy oversold stock on volume spike and daily rally
+- AI-D612B4 Buy BSE Ltd on relative strength top gainer
+- AI-946E88 Brent $89.5 long ONGC
+- AI-01FBAB Brent $89 cross long
+- AI-22D07B Lupin drug launch long
+- AI-5A61F8 Copper tariff announcement long
+- AI-DCC198 Hindalco buy stop 880
+- AI-5835C6 Hindalco avoid until 942.60 breakout
+- AI-63B937 Paytm dip or breakout entry
+- AI-EE9440 200 DMA below close negative trend
+- AI-447D96 Apar 200 DMA below close short
+- AI-B916B1 Tata Consumer 200 DMA below close short
+- AI-B7D5E2 ICICI Lombard 200 DMA below close short
+- AI-D915D3 Hero Moto 200 DMA below close short
+- AI-9A9F56 Silver DCA near $35
+- AI-537938 silver long above 135000 target 228000
+- AI-6B593D silver short on support break target 120000
+- AI-64C0F5 Bank of Maharashtra buy 86-87 target 97 stop 84
+- AI-9AFBCC IIFL buy 1750-1800 target 1900 stop 1750
+- AI-7BB092 vix 20 day high rsi 65 spy buy
+- AI-456E20 vix above 20 sma daily return observation
+- AI-39009B sell on rise in hyped stocks
+- FC-C30FDA nalco head and shoulders breakdown short
+- FC-830B16 sacems asset class etf momentum strategy
+- FC-4EFB6B sacems intra-month stop-gain rule
+- FC-4423C5 sacems top 2 fixed weighting 66 34
+- FC-0F94C8 sacems top 3 fixed weighting 50 30 20
+- FC-FB8605 sacems negative momentum filter
+- FC-E0EBE2 sacems negative sharpe cash filter
+- FC-12FE44 dynamic vix-based lookback sacems
+- FC-135E00 buy top winner momentum etfs month start
+- FC-00EA1B growth roc cross above value roc buy
+- FC-15A8B2 atr compression resistance breakout buy
+- FC-0C1BA8 atr compression support breakdown sell
+- FC-903EEB ex dividend recovery holding window 25 days
+- FC-91D763 support bounce reversal swing long
+- FC-DDF155 consolidation range breakout projection buy
+- FC-105531 double seven strategy lowest close buy
+- FC-3048D0 month end day 25 pullback buy
+- FC-F35233 ema pullback swing long buy
+- FC-838719 high of the low bullish sweep reversal
+- FC-5A2628 volume and rsi divergence exhaustion short
+- FC-2DD7B2 stage 2 trend template breakout buy
+- FC-9ED554 close below rising 200 sma exit
+- FC-DE8052 fixed atr target vs trailing stop
+- FC-FE8FC1 mcx gold rsi 50 resistance fade short
+- FC-68D0B2 mcx gold support mean reversion long
+- FC-A93349 equal weight buy and hold
+- FC-282B96 monthly rebalanced risk parity portfolio
+- FC-983CB3 combined buy hold risk parity
+- FC-512148 ibs dip buying above 220sma
+- FC-5A0CF9 dual momentum weekly smoothed roc strategy
+- FC-27E0B5 tuesday open after down monday close
+- FC-4B421A triple ema 5 15 45 trend trade
+- FC-EB2056 breakdown below support after 4 lower weeks
+- FC-28AD21 buy triveni turbine triple bottom pattern
+- FC-F1B004 fair value gap retest buy breakout
+- FC-67970D long upper wick rejection resistance short
+- AI-1C9970 force motors monthly sales increase buy
+- AI-CBF063 nifty below level three week drop short
+- AI-569537 record low bounce back buy
+- AI-05504C relative strength market recovery long
+- AI-6AFEFD pullback near support 100 ema buy
