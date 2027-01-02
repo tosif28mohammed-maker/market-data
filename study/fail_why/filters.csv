@@ -1,167 +1,177 @@
 rule_id,filter,kind,hata_DISC_pct,gain_DISC,gain_VAL,gain_HOLD,HOLD_n_bacha,placebo_p,verdict
-PB_MID,T:VIX>25,tag,20.5,0.5180000066757202,0.27399998903274536,0.3109999895095825,405,0.0,TIKA
-PB_MID,T:Nifty_high_se_-10%,tag,25.6,0.328000009059906,0.2290000021457672,0.41600000858306885,330,0.05,TUKKA
-PB_MID,T:Nifty_high_se_-20%,tag,10.9,0.375,0.20399999618530273,0.0,420,0.0,HOLD_FAIL
-PB_MID,T:SP500_high_se_-10%,tag,16.0,0.25600001215934753,0.06599999964237213,0.0,420,0.07,TUKKA
-PB_SMALL,T:VIX>25,tag,20.5,0.3100000023841858,0.3630000054836273,0.3070000112056732,405,0.02,TIKA
-PB_SMALL,T:Nifty_high_se_-20%,tag,10.9,0.20600000023841858,0.36399999260902405,0.0,420,0.03,HOLD_FAIL
-PB_SMALL,skip chaal_20d_% hissa 5,feat,20.0,0.1679999977350235,0.25699999928474426,-0.1509999930858612,358,0.02,HOLD_FAIL
-PB_SMALL,skip 200dma_doori_% hissa 1,feat,20.0,0.3050000071525574,0.36399999260902405,0.007000000216066837,328,0.0,TIKA
-PB_SMALL,skip volatility_20d_% hissa 5,feat,20.1,0.17499999701976776,0.5210000276565552,-0.035999998450279236,376,0.0,HOLD_FAIL
-AI-F67D46,T:VIX>25,tag,16.5,0.211,0.08,0.031,5044,0.0,TIKA
-AI-F67D46,T:Nifty_high_se_-10%,tag,18.7,0.165,0.113,0.055,4476,0.0,TIKA
-AI-F67D46,T:SP500_high_se_-10%,tag,13.6,0.155,0.061,0.033,4857,0.0,TIKA
-AI-F67D46,skip chaal_20d_% hissa 5,feat,20.0,0.245,0.188,0.124,4435,0.0,TIKA
-AI-F67D46,skip volatility_20d_% hissa 5,feat,22.2,0.449,0.361,0.191,4431,0.0,TIKA
-AI-F67D46,skip volume_anupaat hissa 5,feat,20.0,0.444,0.461,0.251,4019,0.0,TIKA
-AI-7A53BA,T:SP500_high_se_-10%,tag,13.9,0.225,0.074,0.128,3135,0.01,TIKA
+PB_MID,T:VIX>25,tag,20.5,0.5260000228881836,0.2540000081062317,0.3109999895095825,405,0.0,TIKA
+PB_MID,T:Nifty_high_se_-10%,tag,25.6,0.33399999141693115,0.22499999403953552,0.41600000858306885,330,0.05,TUKKA
+PB_MID,T:Nifty_high_se_-20%,tag,10.9,0.38499999046325684,0.20499999821186066,0.0,420,0.0,HOLD_FAIL
+PB_MID,T:SP500_high_se_-10%,tag,16.0,0.2680000066757202,0.04500000178813934,0.0,420,0.07,TUKKA
+PB_SMALL,T:VIX>25,tag,20.5,0.30399999022483826,0.3449999988079071,0.3070000112056732,405,0.03,TIKA
+PB_SMALL,T:Nifty_high_se_-20%,tag,10.9,0.2029999941587448,0.33000001311302185,0.0,420,0.03,HOLD_FAIL
+PB_SMALL,skip chaal_20d_% hissa 5,feat,20.0,0.15299999713897705,0.24500000476837158,-0.13899999856948853,359,0.02,HOLD_FAIL
+PB_SMALL,skip 200dma_doori_% hissa 1,feat,20.0,0.3160000145435333,0.3310000002384186,0.007000000216066837,328,0.0,TIKA
+PB_SMALL,skip volatility_20d_% hissa 4,feat,20.0,0.19499999284744263,0.003000000026077032,-0.14399999380111694,313,0.06,TUKKA
+PB_SMALL,skip volatility_20d_% hissa 5,feat,20.1,0.18799999356269836,0.4650000035762787,-0.035999998450279236,376,0.0,HOLD_FAIL
+AI-F67D46,T:VIX>25,tag,16.4,0.204,0.062,0.024,5029,0.0,TIKA
+AI-F67D46,T:Nifty_high_se_-10%,tag,19.2,0.218,0.094,0.153,4473,0.0,TIKA
+AI-F67D46,skip gap_% hissa 5,feat,20.0,0.23,0.023,0.114,4462,0.0,TIKA
+AI-F67D46,skip chaal_20d_% hissa 5,feat,20.0,0.215,0.086,-0.024,4430,0.0,HOLD_FAIL
+AI-F67D46,skip volatility_20d_% hissa 5,feat,22.2,0.536,0.366,0.155,4423,0.0,TIKA
+AI-F67D46,skip volume_anupaat hissa 5,feat,20.0,0.461,0.476,0.328,3964,0.0,TIKA
+AI-7A53BA,T:SP500_high_se_-10%,tag,13.9,0.225,0.074,0.128,3135,0.0,TIKA
 AI-7A53BA,skip volatility_20d_% hissa 5,feat,20.9,0.513,0.384,0.297,3116,0.0,TIKA
 AI-7A53BA,skip volume_anupaat hissa 4,feat,20.0,0.206,0.218,0.09,2969,0.0,TIKA
 AI-7A53BA,skip volume_anupaat hissa 5,feat,20.0,0.401,0.545,0.225,3090,0.0,TIKA
-AI-8C6A46,skip chaal_20d_% hissa 5,feat,20.0,0.255,0.192,0.103,3635,0.0,TIKA
-AI-8C6A46,skip volatility_20d_% hissa 5,feat,20.5,0.502,0.407,0.345,3706,0.0,TIKA
-AI-8C6A46,skip volume_anupaat hissa 5,feat,20.0,0.367,0.348,0.283,3428,0.0,TIKA
-AI-BDEEBF,skip volatility_20d_% hissa 5,feat,20.8,0.211,0.176,0.054,4399,0.0,TIKA
-AI-586282,T:Nifty_high_se_-10%,tag,19.6,0.227,0.015,0.155,4843,0.0,TIKA
-AI-586282,T:SP500_high_se_-10%,tag,13.1,0.185,0.112,0.047,5177,0.0,TIKA
-AI-586282,skip 200dma_doori_% hissa 1,feat,19.0,0.158,0.148,0.327,3971,0.0,TIKA
-AI-586282,skip 200dma_doori_% hissa 2,feat,19.0,0.16,0.152,0.148,4042,0.0,TIKA
-AI-586282,skip volatility_20d_% hissa 5,feat,22.8,0.234,0.101,0.179,4593,0.0,TIKA
-AI-586282,skip volume_anupaat hissa 5,feat,20.0,0.209,0.318,0.271,4286,0.0,TIKA
-FC-22E590,T:VIX>25,tag,16.2,0.204,0.071,0.026,5109,0.0,TIKA
-FC-22E590,T:Nifty_high_se_-10%,tag,18.8,0.173,0.128,0.126,4595,0.0,TIKA
-FC-22E590,skip gap_% hissa 5,feat,20.0,0.218,0.14,0.124,4490,0.0,TIKA
-FC-22E590,skip chaal_20d_% hissa 5,feat,20.0,0.232,0.138,0.009,4512,0.0,TIKA
-FC-22E590,skip volatility_20d_% hissa 5,feat,22.2,0.446,0.407,0.138,4498,0.0,TIKA
-FC-22E590,skip volume_anupaat hissa 5,feat,20.0,0.371,0.492,0.226,4044,0.0,TIKA
-AI-0902FB,skip gap_% hissa 1,feat,20.0,0.285,0.502,0.175,5659,0.0,TIKA
-AI-0902FB,skip chaal_20d_% hissa 1,feat,20.0,0.15,0.255,0.072,5699,0.0,TIKA
-AI-0902FB,skip 200dma_doori_% hissa 1,feat,19.0,0.368,0.348,0.153,5673,0.0,TIKA
-AI-0902FB,skip volume_anupaat hissa 1,feat,20.0,0.233,0.285,0.119,5595,0.0,TIKA
+AI-8C6A46,skip chaal_20d_% hissa 5,feat,20.0,0.28,0.207,0.083,3642,0.0,TIKA
+AI-8C6A46,skip volatility_20d_% hissa 5,feat,20.6,0.489,0.404,0.37,3680,0.0,TIKA
+AI-8C6A46,skip volume_anupaat hissa 5,feat,20.0,0.345,0.36,0.242,3419,0.0,TIKA
+AI-586282,T:VIX>25,tag,16.4,0.242,0.008,0.014,5611,0.0,TIKA
+AI-586282,T:Nifty_high_se_-10%,tag,19.5,0.244,0.028,0.078,5019,0.0,TIKA
+AI-586282,T:Nifty_high_se_-20%,tag,6.1,0.177,0.028,0.0,5631,0.0,HOLD_FAIL
+AI-586282,T:SP500_high_se_-10%,tag,13.5,0.189,0.163,0.051,5360,0.0,TIKA
+AI-586282,skip volatility_20d_% hissa 5,feat,22.5,0.309,0.126,0.124,4772,0.0,TIKA
+AI-586282,skip volume_anupaat hissa 5,feat,20.0,0.228,0.306,0.333,4420,0.0,TIKA
+FC-22E590,T:VIX>25,tag,15.8,0.195,0.056,0.007,5119,0.0,TIKA
+FC-22E590,T:Nifty_high_se_-10%,tag,18.5,0.161,0.097,0.086,4529,0.0,TIKA
+FC-22E590,T:SP500_high_se_-10%,tag,13.1,0.162,0.103,0.028,4915,0.0,TIKA
+FC-22E590,skip gap_% hissa 5,feat,20.0,0.24,0.018,0.21,4565,0.0,TIKA
+FC-22E590,skip chaal_20d_% hissa 5,feat,20.0,0.219,0.14,0.006,4509,0.0,TIKA
+FC-22E590,skip volatility_20d_% hissa 5,feat,22.1,0.441,0.412,0.17,4548,0.0,TIKA
+FC-22E590,skip volume_anupaat hissa 5,feat,20.0,0.461,0.501,0.273,4135,0.0,TIKA
+AI-0902FB,skip gap_% hissa 1,feat,20.0,0.207,0.488,0.145,5612,0.0,TIKA
+AI-0902FB,skip 200dma_doori_% hissa 1,feat,19.0,0.293,0.381,0.17,5583,0.0,TIKA
+AI-0902FB,skip volume_anupaat hissa 1,feat,20.0,0.187,0.317,0.123,5576,0.0,TIKA
 AI-10B7D6,skip gap_% hissa 1,feat,20.0,0.313,0.319,0.17,3410,0.0,TIKA
 AI-10B7D6,skip volatility_20d_% hissa 5,feat,23.1,0.157,0.265,0.073,3462,0.0,TIKA
 AI-10B7D6,skip volume_anupaat hissa 1,feat,20.0,0.309,0.247,0.126,3425,0.0,TIKA
-AI-8EECAF,skip gap_% hissa 1,feat,20.0,0.174,0.259,0.258,4162,0.0,TIKA
-AI-8F5DD6,skip gap_% hissa 1,feat,20.0,0.274,0.473,0.16,5634,0.0,TIKA
-AI-8F5DD6,skip chaal_20d_% hissa 1,feat,20.0,0.156,0.262,0.057,5634,0.0,TIKA
-AI-8F5DD6,skip 200dma_doori_% hissa 1,feat,19.0,0.37,0.349,0.123,5609,0.0,TIKA
-AI-8F5DD6,skip volume_anupaat hissa 1,feat,20.0,0.198,0.331,0.102,5618,0.0,TIKA
-AI-CC4A9E,skip gap_% hissa 1,feat,20.0,0.3,0.409,0.297,4200,0.0,TIKA
-AI-CC4A9E,skip chaal_20d_% hissa 5,feat,20.0,0.151,0.203,0.111,4011,0.0,TIKA
-AI-CC4A9E,skip 200dma_doori_% hissa 5,feat,20.0,0.192,0.244,0.161,4292,0.0,TIKA
-AI-CC4A9E,skip volatility_20d_% hissa 5,feat,20.9,0.152,0.136,0.036,4247,0.0,TIKA
-AI-CC4A9E,skip volume_anupaat hissa 1,feat,20.0,0.168,0.346,0.223,4131,0.0,TIKA
-AI-265529,T:VIX>25,tag,18.7,0.455,0.312,0.056,4915,0.02,TIKA
-AI-265529,T:Nifty_high_se_-10%,tag,20.5,0.207,0.295,0.111,4438,0.18,TUKKA
-AI-265529,T:Nifty_high_se_-20%,tag,7.9,0.313,0.099,0.0,4928,0.1,TUKKA
-AI-265529,T:Brent_20din_+15%,tag,6.1,0.167,0.5,0.168,4706,0.01,TIKA
-AI-265529,skip gap_% hissa 1,feat,20.0,0.228,0.034,0.21,4076,0.0,TIKA
-AI-265529,skip chaal_20d_% hissa 4,feat,20.0,0.182,0.099,0.202,4116,0.0,TIKA
-AI-265529,skip 200dma_doori_% hissa 4,feat,18.9,0.155,0.03,-0.09,4131,0.0,HOLD_FAIL
-AI-265529,skip volume_anupaat hissa 3,feat,20.0,0.168,0.063,0.036,3861,0.0,TIKA
-FC-771EDD,T:VIX>25,tag,15.5,0.478,0.13,0.05,4405,0.0,TIKA
-FC-771EDD,T:Nifty_high_se_-10%,tag,17.4,0.281,0.219,0.09,3923,0.06,TUKKA
-FC-771EDD,T:Nifty_high_se_-20%,tag,3.6,0.234,0.099,0.0,4426,0.05,TUKKA
-FC-771EDD,T:SP500_high_se_-10%,tag,11.9,0.432,0.071,0.159,4320,0.02,TIKA
-FC-771EDD,T:Brent_20din_+15%,tag,5.4,0.217,0.156,0.014,4273,0.0,TIKA
-FC-771EDD,skip gap_% hissa 5,feat,20.0,0.554,0.489,0.351,3947,0.0,TIKA
-FC-771EDD,skip chaal_20d_% hissa 5,feat,20.0,0.872,0.651,0.41,3743,0.0,TIKA
-FC-771EDD,skip 200dma_doori_% hissa 2,feat,20.0,0.437,0.433,0.324,3350,0.0,TIKA
-FC-771EDD,skip volatility_20d_% hissa 5,feat,22.0,0.922,0.855,0.35,3877,0.0,TIKA
-FC-771EDD,skip volume_anupaat hissa 5,feat,20.0,0.941,0.757,0.894,3420,0.0,TIKA
-FC-47D19B,skip gap_% hissa 5,feat,20.0,0.187,0.051,0.113,5359,0.0,TIKA
-FC-47D19B,skip chaal_20d_% hissa 5,feat,20.0,0.323,0.189,0.027,5254,0.0,TIKA
-FC-47D19B,skip volatility_20d_% hissa 5,feat,20.4,0.436,0.349,0.096,5377,0.0,TIKA
-FC-47D19B,skip volume_anupaat hissa 5,feat,20.0,0.334,0.299,0.066,5140,0.0,TIKA
-FC-6883DA,T:VIX>25,tag,10.8,0.286,0.002,0.027,3762,0.04,TIKA
+AI-8EECAF,skip gap_% hissa 1,feat,20.0,0.217,0.285,0.25,4166,0.0,TIKA
+AI-8F5DD6,skip gap_% hissa 1,feat,20.0,0.236,0.494,0.206,5548,0.0,TIKA
+AI-8F5DD6,skip chaal_20d_% hissa 1,feat,20.0,0.187,0.229,0.122,5562,0.0,TIKA
+AI-8F5DD6,skip 200dma_doori_% hissa 1,feat,19.1,0.343,0.368,0.145,5496,0.0,TIKA
+AI-8F5DD6,skip volatility_20d_% hissa 5,feat,25.7,0.196,0.241,0.113,5544,0.0,TIKA
+AI-8F5DD6,skip volume_anupaat hissa 1,feat,20.0,0.175,0.314,0.145,5522,0.0,TIKA
+AI-CC4A9E,skip gap_% hissa 1,feat,20.0,0.319,0.422,0.338,4211,0.0,TIKA
+AI-CC4A9E,skip 200dma_doori_% hissa 5,feat,20.0,0.197,0.266,0.182,4318,0.0,TIKA
+AI-CC4A9E,skip volatility_20d_% hissa 5,feat,20.9,0.17,0.14,-0.0,4269,0.0,HOLD_FAIL
+AI-CC4A9E,skip volume_anupaat hissa 1,feat,20.0,0.168,0.34,0.244,4141,0.0,TIKA
+AI-265529,T:VIX>25,tag,18.1,0.457,0.218,0.046,4906,0.03,TIKA
+AI-265529,T:Nifty_high_se_-20%,tag,7.7,0.335,0.061,0.0,4915,0.07,TUKKA
+AI-265529,skip gap_% hissa 1,feat,20.0,0.159,0.019,0.132,4149,0.01,TIKA
+AI-265529,skip chaal_20d_% hissa 4,feat,20.0,0.167,0.121,0.264,4049,0.0,TIKA
+AI-265529,skip volatility_20d_% hissa 4,feat,19.9,0.17,0.013,0.165,4056,0.0,TIKA
+FC-771EDD,T:VIX>25,tag,16.0,0.373,0.123,0.049,4382,0.02,TIKA
+FC-771EDD,T:Nifty_high_se_-10%,tag,16.6,0.256,0.14,0.073,3892,0.08,TUKKA
+FC-771EDD,T:Nifty_high_se_-20%,tag,3.7,0.276,0.075,0.0,4406,0.02,HOLD_FAIL
+FC-771EDD,T:SP500_high_se_-10%,tag,12.3,0.342,0.125,0.133,4299,0.03,TIKA
+FC-771EDD,T:Brent_20din_+15%,tag,5.4,0.194,0.109,0.051,4268,0.0,TIKA
+FC-771EDD,skip gap_% hissa 5,feat,20.0,0.561,0.598,0.197,3892,0.0,TIKA
+FC-771EDD,skip chaal_20d_% hissa 5,feat,20.0,0.794,0.616,0.493,3705,0.0,TIKA
+FC-771EDD,skip 200dma_doori_% hissa 1,feat,20.0,0.381,0.19,0.124,3096,0.0,TIKA
+FC-771EDD,skip 200dma_doori_% hissa 2,feat,20.0,0.376,0.402,0.188,3325,0.0,TIKA
+FC-771EDD,skip volatility_20d_% hissa 5,feat,21.8,0.9,0.681,0.525,3833,0.0,TIKA
+FC-771EDD,skip volume_anupaat hissa 5,feat,20.0,0.963,0.692,0.836,3445,0.0,TIKA
+FC-47D19B,T:VIX>25,tag,18.0,0.155,0.029,0.007,5899,0.0,TIKA
+FC-47D19B,skip gap_% hissa 5,feat,20.0,0.219,0.018,0.186,5465,0.0,TIKA
+FC-47D19B,skip chaal_20d_% hissa 5,feat,20.0,0.33,0.077,0.084,5334,0.0,TIKA
+FC-47D19B,skip volatility_20d_% hissa 5,feat,20.6,0.395,0.342,0.148,5431,0.0,TIKA
+FC-47D19B,skip volume_anupaat hissa 5,feat,20.0,0.323,0.264,0.203,5204,0.0,TIKA
+FC-6883DA,T:VIX>25,tag,10.8,0.286,0.002,0.027,3762,0.02,TIKA
 FC-6883DA,skip chaal_20d_% hissa 5,feat,20.0,0.429,0.271,0.133,3191,0.0,TIKA
 FC-6883DA,skip volatility_20d_% hissa 5,feat,20.7,0.699,0.611,0.327,3232,0.0,TIKA
 FC-6883DA,skip volume_anupaat hissa 5,feat,20.0,0.434,0.439,0.323,2961,0.0,TIKA
-FC-7F3ACD,skip chaal_20d_% hissa 5,feat,20.0,0.253,0.221,0.068,3669,0.0,TIKA
-FC-7F3ACD,skip volatility_20d_% hissa 5,feat,20.6,0.477,0.414,0.338,3734,0.0,TIKA
-FC-7F3ACD,skip volume_anupaat hissa 5,feat,20.0,0.34,0.349,0.243,3464,0.0,TIKA
+FC-7F3ACD,skip chaal_20d_% hissa 5,feat,20.0,0.255,0.173,0.111,3667,0.0,TIKA
+FC-7F3ACD,skip volatility_20d_% hissa 5,feat,20.6,0.503,0.385,0.355,3704,0.0,TIKA
+FC-7F3ACD,skip volume_anupaat hissa 5,feat,20.0,0.384,0.329,0.253,3437,0.0,TIKA
 FC-8A134F,skip 200dma_doori_% hissa 1,feat,19.3,0.154,0.213,-0.467,2898,0.0,HOLD_FAIL
 FC-8A134F,skip volatility_20d_% hissa 5,feat,21.2,0.193,0.116,-0.022,3716,0.0,HOLD_FAIL
-FC-FFC4A4,skip 200dma_doori_% hissa 4,feat,19.1,0.227,0.181,-0.131,3583,0.0,HOLD_FAIL
-FC-FFC4A4,skip 200dma_doori_% hissa 5,feat,23.8,0.44,0.445,-0.468,3815,0.0,HOLD_FAIL
-FC-26E3D9,T:VIX>25,tag,17.7,0.157,0.021,0.015,5939,0.0,TIKA
-FC-26E3D9,T:SP500_high_se_-10%,tag,15.1,0.188,0.009,-0.011,5592,0.0,HOLD_FAIL
-FC-26E3D9,skip gap_% hissa 5,feat,20.0,0.246,0.016,0.179,5484,0.0,TIKA
-FC-26E3D9,skip chaal_20d_% hissa 5,feat,20.0,0.405,0.121,0.033,5347,0.0,TIKA
-FC-26E3D9,skip volatility_20d_% hissa 5,feat,20.4,0.582,0.432,0.197,5400,0.0,TIKA
-FC-26E3D9,skip volume_anupaat hissa 5,feat,20.0,0.4,0.377,0.207,5212,0.0,TIKA
-FC-E7029E,T:VIX>25,tag,17.9,0.174,0.027,0.033,5078,0.0,TIKA
-FC-E7029E,skip gap_% hissa 5,feat,20.0,0.223,0.117,0.159,4525,0.0,TIKA
-FC-E7029E,skip chaal_20d_% hissa 5,feat,20.0,0.23,0.162,0.023,4465,0.0,TIKA
-FC-E7029E,skip volatility_20d_% hissa 5,feat,22.6,0.394,0.311,0.185,4584,0.0,TIKA
-FC-E7029E,skip volume_anupaat hissa 5,feat,20.0,0.322,0.278,0.274,4165,0.0,TIKA
-FC-2604F4,skip 200dma_doori_% hissa 5,feat,23.9,0.161,0.173,0.2,3210,0.0,TIKA
-FC-2604F4,skip volume_anupaat hissa 1,feat,20.0,0.17,0.209,0.148,3499,0.0,TIKA
+FC-FFC4A4,skip gap_% hissa 4,feat,20.0,0.186,0.243,0.048,3257,0.0,TIKA
+FC-FFC4A4,skip gap_% hissa 5,feat,20.0,0.205,0.381,-0.097,3269,0.0,HOLD_FAIL
+FC-FFC4A4,skip chaal_20d_% hissa 4,feat,20.0,0.16,0.068,-0.535,3552,0.0,HOLD_FAIL
+FC-FFC4A4,skip 200dma_doori_% hissa 4,feat,19.0,0.235,0.351,-0.447,3567,0.0,HOLD_FAIL
+FC-FFC4A4,skip 200dma_doori_% hissa 5,feat,23.8,0.347,0.51,-0.354,3862,0.0,HOLD_FAIL
+FC-26E3D9,T:SP500_high_se_-10%,tag,15.2,0.164,0.032,0.025,5695,0.0,TIKA
+FC-26E3D9,skip chaal_20d_% hissa 5,feat,20.0,0.416,0.135,0.11,5468,0.0,TIKA
+FC-26E3D9,skip volatility_20d_% hissa 5,feat,20.4,0.576,0.399,0.223,5484,0.0,TIKA
+FC-26E3D9,skip volume_anupaat hissa 5,feat,20.0,0.415,0.316,0.263,5283,0.0,TIKA
+FC-E7029E,T:VIX>25,tag,17.8,0.16,0.097,0.044,5130,0.0,TIKA
+FC-E7029E,skip gap_% hissa 5,feat,20.0,0.181,0.17,0.11,4616,0.0,TIKA
+FC-E7029E,skip chaal_20d_% hissa 5,feat,20.0,0.211,0.21,0.058,4502,0.0,TIKA
+FC-E7029E,skip 200dma_doori_% hissa 2,feat,18.9,0.165,0.145,0.208,3674,0.0,TIKA
+FC-E7029E,skip volatility_20d_% hissa 5,feat,22.8,0.382,0.348,0.204,4608,0.0,TIKA
+FC-E7029E,skip volume_anupaat hissa 5,feat,20.0,0.376,0.3,0.115,4220,0.0,TIKA
+FC-2604F4,skip 200dma_doori_% hissa 5,feat,24.0,0.178,0.229,0.2,3317,0.0,TIKA
+FC-2604F4,skip volume_anupaat hissa 1,feat,20.0,0.155,0.201,0.178,3603,0.0,TIKA
 FC-6C59CA,skip chaal_20d_% hissa 5,feat,20.0,0.4,0.273,0.415,2801,0.0,TIKA
 FC-6C59CA,skip volatility_20d_% hissa 1,feat,18.7,0.384,0.236,0.536,2634,0.0,TIKA
-FC-9C323B,T:VIX>25,tag,16.6,0.21,0.042,0.021,5100,0.0,TIKA
-FC-9C323B,T:Nifty_high_se_-10%,tag,19.3,0.207,0.05,0.174,4500,0.0,TIKA
-FC-9C323B,T:SP500_high_se_-10%,tag,13.7,0.172,0.064,0.027,4894,0.0,TIKA
-FC-9C323B,skip volatility_20d_% hissa 5,feat,22.4,0.432,0.315,0.244,4527,0.0,TIKA
-FC-9C323B,skip volume_anupaat hissa 5,feat,20.0,0.382,0.437,0.254,4109,0.0,TIKA
-FC-2F5353,skip chaal_20d_% hissa 4,feat,20.0,0.175,0.281,0.077,4142,0.0,TIKA
-FC-A6D26D,skip volume_anupaat hissa 5,feat,20.0,0.207,0.22,0.166,4487,0.0,TIKA
-AI-E86DBE,T:VIX>25,tag,15.8,0.489,0.023,0.0,4435,0.07,TUKKA
-AI-E86DBE,skip gap_% hissa 5,feat,20.0,0.305,0.297,0.112,3779,0.0,TIKA
-AI-E86DBE,skip chaal_20d_% hissa 5,feat,20.0,0.496,0.581,0.189,3760,0.0,TIKA
-AI-E86DBE,skip 200dma_doori_% hissa 4,feat,20.0,0.177,0.148,0.138,3772,0.0,TIKA
-AI-E86DBE,skip volatility_20d_% hissa 5,feat,21.3,0.542,0.724,0.48,3790,0.0,TIKA
-AI-E86DBE,skip volume_anupaat hissa 5,feat,20.0,0.62,0.387,0.285,3705,0.0,TIKA
-AI-FEF046,skip chaal_20d_% hissa 5,feat,20.0,0.226,0.264,0.07,4428,0.0,TIKA
-AI-FEF046,skip 200dma_doori_% hissa 5,feat,24.1,0.163,0.148,0.052,4456,0.0,TIKA
-AI-14EC85,skip gap_% hissa 1,feat,20.0,0.21,0.313,0.331,4124,0.0,TIKA
-AI-7C920F,skip gap_% hissa 1,feat,20.0,0.294,0.373,0.41,4148,0.0,TIKA
-AI-7C920F,skip volume_anupaat hissa 1,feat,20.0,0.168,0.234,0.268,4101,0.0,TIKA
-AI-6AD283,skip gap_% hissa 1,feat,20.0,0.251,0.323,0.227,4223,0.0,TIKA
-AI-4F3573,T:VIX>25,tag,28.1,0.158,0.391,0.045,5796,0.0,TIKA
-AI-4F3573,T:Nifty_high_se_-10%,tag,41.5,0.165,0.366,-0.232,4940,0.01,HOLD_FAIL
-AI-58CE6F,skip chaal_20d_% hissa 5,feat,20.0,0.354,0.502,0.191,3764,0.0,TIKA
-AI-58CE6F,skip volatility_20d_% hissa 5,feat,21.3,0.68,0.702,0.212,3877,0.0,TIKA
-AI-58CE6F,skip volume_anupaat hissa 1,feat,20.0,0.21,0.578,0.384,3812,0.0,TIKA
-AI-4545B8,skip chaal_20d_% hissa 5,feat,20.0,0.185,0.219,0.087,4337,0.0,TIKA
-AI-4545B8,skip 200dma_doori_% hissa 5,feat,24.1,0.204,0.18,0.102,4384,0.0,TIKA
-AI-29782A,skip gap_% hissa 1,feat,20.0,0.196,0.33,0.232,4403,0.0,TIKA
-AI-FEA7DC,skip volatility_20d_% hissa 5,feat,22.3,0.252,0.207,0.253,4475,0.0,TIKA
-AI-FEA7DC,skip volume_anupaat hissa 5,feat,20.0,0.266,0.409,0.227,4020,0.0,TIKA
-AI-9C84D2,skip gap_% hissa 1,feat,20.0,0.181,0.245,0.219,4334,0.0,TIKA
-AI-CE148F,T:VIX>25,tag,27.1,0.854,0.379,0.03,5029,0.0,TIKA
-AI-CE148F,T:Nifty_high_se_-10%,tag,31.5,0.722,0.336,0.266,4303,0.0,TIKA
-AI-CE148F,T:Nifty_high_se_-20%,tag,11.1,0.447,0.222,0.0,5092,0.0,HOLD_FAIL
-AI-CE148F,T:Nifty_200DMA_neeche,tag,31.8,0.325,0.41,-0.005,3341,0.02,HOLD_FAIL
-AI-CE148F,T:SP500_5din_-3%,tag,8.1,0.269,0.101,0.155,4909,0.0,TIKA
-AI-CE148F,T:SP500_high_se_-10%,tag,21.2,0.744,0.146,0.156,4974,0.03,TIKA
-AI-CE148F,T:Brent_20din_+15%,tag,7.0,0.199,0.234,0.153,4868,0.0,TIKA
-AI-CE148F,skip gap_% hissa 5,feat,20.0,0.621,0.379,0.388,4491,0.0,TIKA
-AI-CE148F,skip chaal_20d_% hissa 5,feat,20.0,1.037,0.775,0.461,4368,0.0,TIKA
-AI-CE148F,skip 200dma_doori_% hissa 1,feat,19.7,0.371,0.472,0.233,4001,0.0,TIKA
-AI-CE148F,skip volatility_20d_% hissa 5,feat,22.2,1.3,1.105,0.527,4509,0.0,TIKA
-AI-CE148F,skip volume_anupaat hissa 5,feat,20.0,0.882,0.674,0.31,4099,0.0,TIKA
-AI-930DA7,T:VIX>25,tag,11.1,0.355,0.054,0.034,173,0.09,TUKKA
-AI-930DA7,T:Brent_20din_+15%,tag,3.3,0.184,0.091,-0.066,163,0.07,TUKKA
+FC-9C323B,T:VIX>25,tag,16.4,0.23,0.093,0.043,5013,0.0,TIKA
+FC-9C323B,T:Nifty_high_se_-10%,tag,19.0,0.201,0.126,0.127,4451,0.0,TIKA
+FC-9C323B,T:SP500_high_se_-10%,tag,13.6,0.172,0.074,0.006,4812,0.0,TIKA
+FC-9C323B,skip volatility_20d_% hissa 5,feat,22.5,0.366,0.372,0.224,4434,0.0,TIKA
+FC-9C323B,skip volume_anupaat hissa 5,feat,20.0,0.352,0.435,0.21,3987,0.0,TIKA
+FC-2F5353,skip gap_% hissa 5,feat,20.0,0.151,0.146,-0.025,4638,0.0,HOLD_FAIL
+FC-2F5353,skip chaal_20d_% hissa 3,feat,20.0,0.198,0.071,-0.113,4080,0.0,HOLD_FAIL
+FC-2F5353,skip chaal_20d_% hissa 4,feat,20.0,0.165,0.235,-0.041,4304,0.0,HOLD_FAIL
+FC-A6D26D,skip volatility_20d_% hissa 5,feat,22.6,0.155,0.163,0.097,5156,0.0,TIKA
+FC-A6D26D,skip volume_anupaat hissa 5,feat,20.0,0.199,0.198,0.176,4422,0.0,TIKA
+AI-E86DBE,T:VIX>25,tag,16.1,0.422,0.032,0.0,4395,0.04,HOLD_FAIL
+AI-E86DBE,skip gap_% hissa 5,feat,20.0,0.337,0.28,0.044,3755,0.0,TIKA
+AI-E86DBE,skip chaal_20d_% hissa 5,feat,20.0,0.48,0.535,0.262,3743,0.0,TIKA
+AI-E86DBE,skip 200dma_doori_% hissa 4,feat,20.0,0.172,0.151,0.179,3746,0.0,TIKA
+AI-E86DBE,skip volatility_20d_% hissa 5,feat,21.3,0.624,0.656,0.497,3754,0.0,TIKA
+AI-E86DBE,skip volume_anupaat hissa 5,feat,20.0,0.584,0.422,0.299,3678,0.0,TIKA
+AI-FEF046,skip chaal_20d_% hissa 5,feat,20.0,0.228,0.205,0.055,4532,0.0,TIKA
+AI-FEF046,skip 200dma_doori_% hissa 5,feat,24.1,0.155,0.165,0.052,4607,0.0,TIKA
+AI-14EC85,skip gap_% hissa 1,feat,20.0,0.207,0.322,0.244,4208,0.0,TIKA
+AI-7C920F,skip gap_% hissa 1,feat,20.0,0.269,0.39,0.419,4095,0.0,TIKA
+AI-6AD283,skip gap_% hissa 1,feat,20.0,0.218,0.318,0.313,4219,0.0,TIKA
+AI-4F3573,T:VIX>25,tag,27.6,0.211,0.398,0.033,5901,0.01,TIKA
+AI-4F3573,T:Nifty_high_se_-10%,tag,40.7,0.235,0.38,-0.223,5064,0.01,HOLD_FAIL
+AI-58CE6F,skip chaal_20d_% hissa 5,feat,20.0,0.254,0.552,0.069,3778,0.0,TIKA
+AI-58CE6F,skip 200dma_doori_% hissa 2,feat,20.0,0.177,0.034,0.058,3272,0.06,TUKKA
+AI-58CE6F,skip volatility_20d_% hissa 5,feat,21.3,0.601,0.617,0.268,3907,0.0,TIKA
+AI-58CE6F,skip volume_anupaat hissa 1,feat,20.0,0.237,0.578,0.337,3844,0.0,TIKA
+AI-4545B8,skip chaal_20d_% hissa 5,feat,20.0,0.194,0.21,0.049,4211,0.0,TIKA
+AI-4545B8,skip 200dma_doori_% hissa 5,feat,24.1,0.17,0.171,0.037,4298,0.0,TIKA
+AI-29782A,skip gap_% hissa 1,feat,20.0,0.19,0.316,0.323,4413,0.0,TIKA
+AI-FEA7DC,T:Nifty_high_se_-10%,tag,18.9,0.163,0.036,0.055,4411,0.0,TIKA
+AI-FEA7DC,skip 200dma_doori_% hissa 2,feat,18.8,0.151,0.151,0.13,3656,0.0,TIKA
+AI-FEA7DC,skip volatility_20d_% hissa 5,feat,22.0,0.235,0.217,0.23,4420,0.0,TIKA
+AI-FEA7DC,skip volume_anupaat hissa 5,feat,20.0,0.304,0.422,0.058,3954,0.0,TIKA
+AI-9C84D2,skip gap_% hissa 1,feat,20.0,0.185,0.29,0.318,4294,0.0,TIKA
+AI-C7A5C2,skip chaal_20d_% hissa 5,feat,20.0,0.186,0.21,0.017,4455,0.0,TIKA
+AI-CE148F,T:VIX>25,tag,27.4,0.771,0.262,0.035,5044,0.0,TIKA
+AI-CE148F,T:Nifty_high_se_-10%,tag,31.5,0.703,0.148,0.223,4325,0.02,TIKA
+AI-CE148F,T:Nifty_high_se_-20%,tag,11.0,0.45,0.172,0.0,5105,0.0,HOLD_FAIL
+AI-CE148F,T:Nifty_200DMA_neeche,tag,31.5,0.377,0.238,0.032,3331,0.08,TUKKA
+AI-CE148F,T:SP500_5din_-3%,tag,8.1,0.229,0.047,0.116,4939,0.0,TIKA
+AI-CE148F,T:SP500_high_se_-10%,tag,21.3,0.632,0.114,0.13,4995,0.03,TIKA
+AI-CE148F,T:Brent_20din_+15%,tag,7.1,0.178,0.168,0.085,4875,0.01,TIKA
+AI-CE148F,skip gap_% hissa 5,feat,20.0,0.648,0.444,0.406,4486,0.0,TIKA
+AI-CE148F,skip chaal_20d_% hissa 5,feat,20.0,1.122,0.81,0.383,4366,0.0,TIKA
+AI-CE148F,skip 200dma_doori_% hissa 1,feat,19.7,0.451,0.45,0.214,3981,0.0,TIKA
+AI-CE148F,skip volatility_20d_% hissa 5,feat,22.2,1.314,1.012,0.582,4485,0.0,TIKA
+AI-CE148F,skip volume_anupaat hissa 5,feat,20.0,0.852,0.802,0.474,4094,0.0,TIKA
+AI-930DA7,T:VIX>25,tag,11.1,0.355,0.054,0.034,173,0.17,TUKKA
+AI-930DA7,T:Brent_20din_+15%,tag,3.3,0.184,0.091,-0.066,163,0.04,HOLD_FAIL
 AI-930DA7,skip gap_% hissa 4,feat,20.0,0.201,0.253,-0.173,154,0.05,TUKKA
-AI-930DA7,skip chaal_20d_% hissa 4,feat,20.0,0.182,0.232,-0.046,143,0.1,TUKKA
-AI-930DA7,skip chaal_20d_% hissa 5,feat,20.0,0.17,0.428,-0.025,120,0.12,TUKKA
-AI-930DA7,skip 200dma_doori_% hissa 1,feat,20.0,0.369,0.079,0.045,136,0.27,TUKKA
+AI-930DA7,skip chaal_20d_% hissa 4,feat,20.0,0.182,0.232,-0.046,143,0.16,TUKKA
+AI-930DA7,skip chaal_20d_% hissa 5,feat,20.0,0.17,0.428,-0.025,120,0.07,TUKKA
+AI-930DA7,skip 200dma_doori_% hissa 1,feat,20.0,0.369,0.079,0.045,136,0.28,TUKKA
 AI-930DA7,skip 200dma_doori_% hissa 5,feat,20.0,0.269,0.617,-0.408,154,0.0,HOLD_FAIL
-AI-930DA7,skip volatility_20d_% hissa 5,feat,20.0,0.55,0.636,0.028,125,0.01,TIKA
+AI-930DA7,skip volatility_20d_% hissa 5,feat,20.0,0.55,0.636,0.028,125,0.0,TIKA
 AI-930DA7,skip volume_anupaat hissa 4,feat,20.0,0.233,0.775,0.407,126,0.0,TIKA
-AI-930DA7,skip volume_anupaat hissa 5,feat,20.0,0.584,0.119,-0.077,156,0.06,TUKKA
-AI-95FE85,skip chaal_20d_% hissa 1,feat,20.0,0.228,0.007,-0.078,3044,0.02,HOLD_FAIL
-AI-95FE85,skip volatility_20d_% hissa 5,feat,21.3,0.738,0.775,0.478,3287,0.0,TIKA
-AI-95FE85,skip volume_anupaat hissa 5,feat,20.0,0.363,0.249,0.163,3055,0.0,TIKA
-AI-04B60A,T:VIX>25,tag,16.4,0.23,0.056,0.005,3908,0.08,TUKKA
-AI-04B60A,skip gap_% hissa 5,feat,20.0,0.332,0.139,-0.131,3445,0.0,HOLD_FAIL
-AI-04B60A,skip chaal_20d_% hissa 5,feat,20.0,0.484,0.365,-0.062,3374,0.0,HOLD_FAIL
-AI-04B60A,skip volatility_20d_% hissa 5,feat,21.4,0.664,0.564,0.524,3449,0.0,TIKA
-AI-04B60A,skip volume_anupaat hissa 5,feat,20.0,0.27,0.284,-0.027,3226,0.0,HOLD_FAIL
-AI-5A0296,skip gap_% hissa 1,feat,20.0,0.218,0.366,0.275,4076,0.0,TIKA
+AI-930DA7,skip volume_anupaat hissa 5,feat,20.0,0.584,0.119,-0.077,156,0.08,TUKKA
+AI-95FE85,T:VIX>25,tag,15.4,0.223,0.001,0.02,3747,0.19,TUKKA
+AI-95FE85,skip gap_% hissa 5,feat,20.0,0.196,0.234,-0.05,3306,0.0,HOLD_FAIL
+AI-95FE85,skip chaal_20d_% hissa 5,feat,20.0,0.297,0.454,0.371,3104,0.0,TIKA
+AI-95FE85,skip 200dma_doori_% hissa 2,feat,20.0,0.22,0.004,0.216,2916,0.04,TIKA
+AI-95FE85,skip volatility_20d_% hissa 5,feat,21.3,0.808,0.843,0.693,3290,0.0,TIKA
+AI-95FE85,skip volume_anupaat hissa 5,feat,20.0,0.49,0.137,0.121,3093,0.0,TIKA
+AI-04B60A,T:VIX>25,tag,16.2,0.322,0.056,-0.006,4019,0.02,HOLD_FAIL
+AI-04B60A,skip gap_% hissa 5,feat,20.0,0.27,0.194,0.034,3579,0.0,TIKA
+AI-04B60A,skip chaal_20d_% hissa 5,feat,20.0,0.465,0.337,-0.009,3434,0.0,HOLD_FAIL
+AI-04B60A,skip volatility_20d_% hissa 5,feat,21.5,0.613,0.605,0.641,3533,0.0,TIKA
+AI-04B60A,skip volume_anupaat hissa 5,feat,20.0,0.287,0.313,0.007,3363,0.0,TIKA
+AI-5A0296,skip gap_% hissa 1,feat,20.0,0.188,0.356,0.278,4139,0.0,TIKA
 AI-096269,skip volatility_20d_% hissa 1,feat,19.4,0.203,0.193,-0.131,2326,0.0,HOLD_FAIL
-AI-DF2B39,T:Nifty_200DMA_neeche,tag,26.6,0.17,0.148,-0.04,2044,0.02,HOLD_FAIL
+AI-DF2B39,T:Nifty_200DMA_neeche,tag,26.6,0.17,0.148,-0.04,2044,0.07,TUKKA
 AI-DF2B39,skip gap_% hissa 5,feat,20.0,0.623,0.458,0.13,3708,0.0,TIKA
 AI-DF2B39,skip chaal_20d_% hissa 1,feat,20.0,0.412,0.102,0.304,2756,0.0,TIKA
 AI-DF2B39,skip chaal_20d_% hissa 5,feat,20.1,0.711,0.602,0.057,3772,0.0,TIKA
@@ -170,121 +180,122 @@ AI-DF2B39,skip 200dma_doori_% hissa 2,feat,19.2,0.322,0.358,-0.079,2305,0.0,HOLD
 AI-DF2B39,skip volatility_20d_% hissa 4,feat,19.3,0.229,0.551,0.375,3600,0.0,TIKA
 AI-DF2B39,skip volatility_20d_% hissa 5,feat,22.8,1.124,0.742,0.292,3730,0.0,TIKA
 AI-DF2B39,skip volume_anupaat hissa 5,feat,20.0,0.665,0.311,0.017,3607,0.0,TIKA
-AI-BF8D42,skip chaal_20d_% hissa 5,feat,20.0,0.32,0.234,0.104,3927,0.0,TIKA
-AI-BF8D42,skip volatility_20d_% hissa 5,feat,21.1,0.351,0.247,0.114,4048,0.0,TIKA
-AI-5FCE87,skip gap_% hissa 1,feat,20.0,0.38,0.596,0.228,5195,0.0,TIKA
-AI-5FCE87,skip chaal_20d_% hissa 5,feat,20.1,0.428,0.275,0.152,4001,0.0,TIKA
-AI-5FCE87,skip volatility_20d_% hissa 5,feat,25.3,0.429,0.398,0.135,5204,0.0,TIKA
-AI-5FCE87,skip volume_anupaat hissa 5,feat,20.0,0.216,0.116,0.004,4249,0.0,TIKA
-AI-42661A,skip chaal_20d_% hissa 5,feat,20.0,0.228,0.235,0.155,4322,0.0,TIKA
-AI-87821A,skip gap_% hissa 5,feat,20.0,0.224,0.115,0.024,3868,0.0,TIKA
-AI-87821A,skip chaal_20d_% hissa 5,feat,20.0,0.233,0.281,0.162,3854,0.0,TIKA
-AI-87821A,skip 200dma_doori_% hissa 5,feat,24.7,0.19,0.065,0.063,3758,0.0,TIKA
-AI-87821A,skip volume_anupaat hissa 5,feat,20.0,0.248,0.414,0.141,3242,0.0,TIKA
-AI-ED0502,T:VIX>25,tag,13.6,0.194,0.117,0.03,4380,0.08,TUKKA
-AI-ED0502,skip gap_% hissa 4,feat,20.0,0.18,0.142,0.312,3661,0.0,TIKA
-AI-ED0502,skip gap_% hissa 5,feat,20.0,0.471,0.348,0.221,3874,0.0,TIKA
-AI-ED0502,skip chaal_20d_% hissa 5,feat,20.0,0.758,0.632,0.533,3756,0.0,TIKA
-AI-ED0502,skip 200dma_doori_% hissa 4,feat,20.0,0.156,0.16,0.191,3838,0.04,TIKA
-AI-ED0502,skip volatility_20d_% hissa 5,feat,21.5,1.093,0.802,0.638,3796,0.0,TIKA
-AI-ED0502,skip volume_anupaat hissa 5,feat,20.0,1.087,0.549,0.76,3600,0.0,TIKA
+AI-BF8D42,T:VIX>25,tag,15.0,0.161,0.049,0.019,4574,0.0,TIKA
+AI-BF8D42,skip chaal_20d_% hissa 5,feat,20.0,0.248,0.313,0.1,4009,0.0,TIKA
+AI-BF8D42,skip volatility_20d_% hissa 5,feat,21.0,0.296,0.303,0.216,4116,0.0,TIKA
+AI-5FCE87,skip gap_% hissa 1,feat,20.0,0.42,0.548,0.182,5126,0.0,TIKA
+AI-5FCE87,skip chaal_20d_% hissa 5,feat,20.1,0.475,0.212,0.169,3941,0.0,TIKA
+AI-5FCE87,skip volatility_20d_% hissa 5,feat,25.2,0.404,0.404,0.077,5133,0.0,TIKA
+AI-5FCE87,skip volume_anupaat hissa 1,feat,20.0,0.208,0.32,0.082,5153,0.0,TIKA
+AI-5FCE87,skip volume_anupaat hissa 5,feat,20.0,0.227,0.149,0.045,4159,0.0,TIKA
+AI-42661A,skip chaal_20d_% hissa 5,feat,20.0,0.223,0.196,0.081,4275,0.0,TIKA
+AI-87821A,skip gap_% hissa 5,feat,20.0,0.256,0.155,0.063,3736,0.0,TIKA
+AI-87821A,skip chaal_20d_% hissa 5,feat,20.0,0.303,0.254,0.102,3708,0.0,TIKA
+AI-87821A,skip 200dma_doori_% hissa 5,feat,24.7,0.17,0.036,-0.011,3621,0.0,HOLD_FAIL
+AI-87821A,skip volume_anupaat hissa 5,feat,20.0,0.209,0.34,0.254,3132,0.0,TIKA
+AI-ED0502,T:VIX>25,tag,13.5,0.337,0.138,0.013,4428,0.06,TUKKA
+AI-ED0502,skip gap_% hissa 5,feat,20.0,0.653,0.4,0.184,3900,0.0,TIKA
+AI-ED0502,skip chaal_20d_% hissa 5,feat,20.0,0.662,0.693,0.461,3806,0.0,TIKA
+AI-ED0502,skip volatility_20d_% hissa 5,feat,21.3,0.944,0.78,0.68,3823,0.0,TIKA
+AI-ED0502,skip volume_anupaat hissa 5,feat,20.0,1.043,0.529,0.636,3654,0.0,TIKA
 AI-B8A377,skip gap_% hissa 1,feat,20.0,0.893,0.829,0.451,2497,0.0,TIKA
 AI-B8A377,skip chaal_20d_% hissa 5,feat,20.2,0.696,0.468,-0.223,1931,0.0,HOLD_FAIL
 AI-B8A377,skip 200dma_doori_% hissa 5,feat,24.4,0.444,0.386,0.137,2226,0.0,TIKA
 AI-B8A377,skip volatility_20d_% hissa 5,feat,28.3,1.155,0.779,0.416,2495,0.0,TIKA
 AI-B8A377,skip volume_anupaat hissa 1,feat,20.0,0.473,0.467,0.367,2529,0.0,TIKA
 AI-B8A377,skip volume_anupaat hissa 5,feat,20.1,0.424,0.458,-0.052,2089,0.0,HOLD_FAIL
-AI-593E60,skip chaal_20d_% hissa 5,feat,20.0,0.396,0.234,0.099,4538,0.0,TIKA
-AI-593E60,skip 200dma_doori_% hissa 2,feat,20.0,0.192,0.088,-0.057,4634,0.01,HOLD_FAIL
-AI-593E60,skip volume_anupaat hissa 1,feat,20.0,0.25,0.269,0.244,5067,0.0,TIKA
-FC-ED4FA0,skip 200dma_doori_% hissa 4,feat,20.0,0.203,0.2,-0.042,4838,0.0,HOLD_FAIL
-FC-ED4FA0,skip 200dma_doori_% hissa 5,feat,20.1,0.316,0.255,-0.096,5297,0.0,HOLD_FAIL
-FC-ED4FA0,skip volatility_20d_% hissa 5,feat,23.4,0.311,0.067,0.077,6219,0.0,TIKA
-FC-22E548,skip 200dma_doori_% hissa 5,feat,23.4,0.219,0.176,-0.047,5245,0.0,HOLD_FAIL
-FC-0EE8D6,skip gap_% hissa 5,feat,20.0,0.206,0.337,0.029,2475,0.0,TIKA
-FC-0EE8D6,skip 200dma_doori_% hissa 5,feat,24.1,0.189,0.162,-0.061,2399,0.0,HOLD_FAIL
-FC-5B7BDB,skip gap_% hissa 1,feat,20.0,0.344,0.562,0.356,5485,0.0,TIKA
-FC-5B7BDB,skip volatility_20d_% hissa 5,feat,20.2,0.258,0.253,0.065,5716,0.0,TIKA
-FC-5B7BDB,skip volume_anupaat hissa 1,feat,20.0,0.309,0.508,0.324,5450,0.0,TIKA
-FC-CF1EDE,skip gap_% hissa 1,feat,20.0,0.208,0.329,0.135,4363,0.0,TIKA
-FC-CF1EDE,skip chaal_20d_% hissa 5,feat,20.0,0.302,0.397,0.045,4272,0.0,TIKA
-FC-CF1EDE,skip volatility_20d_% hissa 5,feat,20.6,0.306,0.273,0.043,4363,0.0,TIKA
-FC-E44319,skip gap_% hissa 1,feat,20.0,0.152,0.245,0.25,4249,0.0,TIKA
-FC-97159D,skip gap_% hissa 1,feat,20.0,0.166,0.304,0.077,5199,0.0,TIKA
-FC-F3C1A5,T:VIX>25,tag,24.7,0.326,0.101,0.051,3214,0.11,TUKKA
-FC-F3C1A5,T:Nifty_high_se_-10%,tag,23.1,0.74,0.112,0.347,2908,0.1,TUKKA
-FC-F3C1A5,skip gap_% hissa 3,feat,20.0,0.219,0.207,-0.17,2469,0.0,HOLD_FAIL
-FC-F3C1A5,skip chaal_20d_% hissa 1,feat,20.0,0.431,0.24,-0.327,2351,0.0,HOLD_FAIL
-FC-F3C1A5,skip chaal_20d_% hissa 2,feat,20.0,0.345,0.253,0.173,2518,0.0,TIKA
-FC-F3C1A5,skip chaal_20d_% hissa 3,feat,20.0,0.161,0.135,0.161,2547,0.0,TIKA
-FC-F3C1A5,skip volume_anupaat hissa 1,feat,20.0,0.194,0.33,0.295,2394,0.0,TIKA
-FC-F3C1A5,skip volume_anupaat hissa 2,feat,20.0,0.198,0.129,-0.122,2506,0.0,HOLD_FAIL
-FC-8E164A,skip 200dma_doori_% hissa 4,feat,19.1,0.152,0.263,-0.186,4870,0.0,HOLD_FAIL
-FC-8E164A,skip 200dma_doori_% hissa 5,feat,23.5,0.473,0.469,0.223,5410,0.0,TIKA
-FC-05F59A,skip chaal_20d_% hissa 5,feat,20.0,0.355,0.017,0.391,3121,0.0,TIKA
-FC-05F59A,skip 200dma_doori_% hissa 1,feat,20.0,0.35,0.142,-0.165,2532,0.0,HOLD_FAIL
-FC-05F59A,skip volatility_20d_% hissa 5,feat,21.0,0.553,0.709,0.76,3130,0.0,TIKA
-FC-05F59A,skip volume_anupaat hissa 5,feat,20.0,0.286,0.045,0.37,3046,0.01,TIKA
-FC-1A3061,skip chaal_20d_% hissa 5,feat,20.0,0.161,0.172,0.067,4294,0.0,TIKA
-FC-1A3061,skip 200dma_doori_% hissa 5,feat,23.7,0.171,0.162,0.029,4416,0.0,TIKA
-FC-E74316,skip gap_% hissa 1,feat,20.0,0.3,0.42,0.117,5152,0.0,TIKA
-FC-E74316,skip chaal_20d_% hissa 5,feat,20.1,0.553,0.313,0.167,4000,0.0,TIKA
-FC-E74316,skip volatility_20d_% hissa 1,feat,18.7,0.183,0.139,0.119,3598,0.0,TIKA
-FC-E74316,skip volatility_20d_% hissa 5,feat,25.2,0.22,0.28,0.077,5167,0.0,TIKA
-FC-E74316,skip volume_anupaat hissa 5,feat,20.0,0.229,0.154,-0.027,4227,0.0,HOLD_FAIL
-FC-0F696E,T:VIX>25,tag,19.4,0.234,0.286,0.213,5676,0.14,TUKKA
-FC-0F696E,skip chaal_20d_% hissa 5,feat,20.0,0.18,0.222,-0.253,4531,0.0,HOLD_FAIL
-FC-0F696E,skip volume_anupaat hissa 5,feat,20.0,0.264,0.203,0.124,4547,0.0,TIKA
-FC-434667,skip gap_% hissa 1,feat,20.0,0.186,0.294,0.251,4027,0.0,TIKA
-AI-177AF8,skip gap_% hissa 1,feat,20.0,0.21,0.111,0.071,5160,0.0,TIKA
-AI-177AF8,skip chaal_20d_% hissa 5,feat,20.1,0.211,0.27,0.18,3931,0.0,TIKA
-AI-177AF8,skip volatility_20d_% hissa 1,feat,18.3,0.159,0.118,0.174,3515,0.0,TIKA
-AI-BD68D0,skip gap_% hissa 1,feat,20.0,0.408,0.351,0.186,5283,0.0,TIKA
-AI-BD68D0,skip 200dma_doori_% hissa 1,feat,19.1,0.2,0.018,0.029,5216,0.0,TIKA
-AI-BD68D0,skip volatility_20d_% hissa 5,feat,25.0,0.212,0.115,0.048,5170,0.0,TIKA
-AI-BD68D0,skip volume_anupaat hissa 1,feat,20.0,0.283,0.291,0.163,5046,0.0,TIKA
-AI-365AEF,skip gap_% hissa 1,feat,20.0,0.209,0.32,0.229,4309,0.0,TIKA
-AI-48F3AF,skip gap_% hissa 1,feat,20.0,0.263,0.277,0.264,4365,0.0,TIKA
-AI-621E75,skip gap_% hissa 1,feat,20.0,0.26,0.295,0.275,4286,0.0,TIKA
-AI-621E75,skip volume_anupaat hissa 1,feat,20.0,0.151,0.242,0.223,4347,0.0,TIKA
-AI-DC2391,T:Brent_20din_+15%,tag,4.5,0.168,0.197,0.629,5195,0.05,TUKKA
-AI-DC2391,skip 200dma_doori_% hissa 4,feat,19.1,0.163,0.174,0.049,4662,0.0,TIKA
-AI-DC2391,skip 200dma_doori_% hissa 5,feat,23.6,0.502,0.426,0.027,5044,0.0,TIKA
-AI-DC2391,skip volume_anupaat hissa 5,feat,20.0,0.156,0.306,0.142,4676,0.0,TIKA
+AI-593E60,skip gap_% hissa 4,feat,20.0,0.161,0.046,0.064,3882,0.04,TIKA
+AI-593E60,skip chaal_20d_% hissa 5,feat,20.0,0.353,0.258,0.01,4487,0.0,TIKA
+AI-593E60,skip 200dma_doori_% hissa 2,feat,20.0,0.186,0.055,-0.147,4580,0.01,HOLD_FAIL
+AI-593E60,skip volatility_20d_% hissa 5,feat,24.2,0.204,0.095,0.081,5174,0.0,TIKA
+AI-593E60,skip volume_anupaat hissa 1,feat,20.0,0.192,0.265,0.172,5030,0.0,TIKA
+FC-ED4FA0,skip 200dma_doori_% hissa 4,feat,20.0,0.171,0.084,-0.172,4946,0.0,HOLD_FAIL
+FC-ED4FA0,skip 200dma_doori_% hissa 5,feat,20.1,0.228,0.243,-0.002,5347,0.0,HOLD_FAIL
+FC-22E548,skip 200dma_doori_% hissa 4,feat,19.1,0.153,0.196,-0.057,4730,0.0,HOLD_FAIL
+FC-22E548,skip 200dma_doori_% hissa 5,feat,23.5,0.221,0.154,-0.074,5239,0.0,HOLD_FAIL
+FC-0EE8D6,skip gap_% hissa 5,feat,20.0,0.205,0.327,0.071,2572,0.0,TIKA
+FC-0EE8D6,skip 200dma_doori_% hissa 5,feat,24.1,0.165,0.132,-0.041,2453,0.0,HOLD_FAIL
+FC-5B7BDB,skip gap_% hissa 1,feat,20.0,0.295,0.603,0.393,5511,0.0,TIKA
+FC-5B7BDB,skip volatility_20d_% hissa 5,feat,20.1,0.221,0.228,0.098,5703,0.0,TIKA
+FC-5B7BDB,skip volume_anupaat hissa 1,feat,20.0,0.262,0.491,0.356,5423,0.0,TIKA
+FC-CF1EDE,skip chaal_20d_% hissa 5,feat,20.0,0.385,0.372,-0.024,4237,0.0,HOLD_FAIL
+FC-CF1EDE,skip volatility_20d_% hissa 5,feat,20.6,0.35,0.257,-0.063,4276,0.0,HOLD_FAIL
+FC-E44319,skip gap_% hissa 1,feat,20.0,0.182,0.287,0.204,4266,0.0,TIKA
+FC-F3C1A5,T:VIX>25,tag,24.6,0.373,0.124,0.073,3227,0.1,TUKKA
+FC-F3C1A5,T:Nifty_high_se_-10%,tag,23.0,0.803,0.101,0.364,2911,0.09,TUKKA
+FC-F3C1A5,skip gap_% hissa 3,feat,20.0,0.175,0.246,-0.157,2490,0.0,HOLD_FAIL
+FC-F3C1A5,skip chaal_20d_% hissa 1,feat,20.0,0.416,0.258,-0.401,2344,0.0,HOLD_FAIL
+FC-F3C1A5,skip chaal_20d_% hissa 2,feat,20.0,0.352,0.293,0.174,2554,0.0,TIKA
+FC-F3C1A5,skip chaal_20d_% hissa 3,feat,20.0,0.255,0.14,0.213,2562,0.0,TIKA
+FC-F3C1A5,skip volume_anupaat hissa 1,feat,20.0,0.206,0.35,0.122,2376,0.0,TIKA
+FC-F3C1A5,skip volume_anupaat hissa 3,feat,20.0,0.241,0.113,0.259,2681,0.0,TIKA
+FC-8E164A,T:Brent_20din_+15%,tag,4.5,0.153,0.159,0.516,5494,0.07,TUKKA
+FC-8E164A,skip 200dma_doori_% hissa 4,feat,19.2,0.168,0.199,-0.103,4808,0.0,HOLD_FAIL
+FC-8E164A,skip 200dma_doori_% hissa 5,feat,23.4,0.46,0.413,-0.022,5278,0.0,HOLD_FAIL
+FC-05F59A,skip gap_% hissa 4,feat,20.0,0.174,0.073,0.325,2978,0.03,TIKA
+FC-05F59A,skip chaal_20d_% hissa 5,feat,20.0,0.369,0.019,0.232,3092,0.0,TIKA
+FC-05F59A,skip 200dma_doori_% hissa 1,feat,20.0,0.334,0.161,-0.097,2536,0.0,HOLD_FAIL
+FC-05F59A,skip volatility_20d_% hissa 5,feat,21.0,0.563,0.735,0.681,3132,0.0,TIKA
+FC-05F59A,skip volume_anupaat hissa 5,feat,20.0,0.358,0.083,0.36,3079,0.0,TIKA
+FC-E74316,skip gap_% hissa 1,feat,20.0,0.316,0.421,0.13,5165,0.0,TIKA
+FC-E74316,skip chaal_20d_% hissa 5,feat,20.1,0.485,0.341,0.246,3989,0.0,TIKA
+FC-E74316,skip volatility_20d_% hissa 5,feat,25.2,0.256,0.297,0.051,5187,0.0,TIKA
+FC-E74316,skip volume_anupaat hissa 5,feat,20.0,0.267,0.208,-0.014,4203,0.0,HOLD_FAIL
+FC-0F696E,skip chaal_20d_% hissa 5,feat,20.0,0.158,0.109,-0.159,4590,0.0,HOLD_FAIL
+FC-0F696E,skip 200dma_doori_% hissa 5,feat,23.6,0.16,0.121,-0.018,5016,0.0,HOLD_FAIL
+FC-0F696E,skip volume_anupaat hissa 5,feat,20.0,0.306,0.19,0.047,4552,0.0,TIKA
+FC-434667,skip gap_% hissa 1,feat,20.0,0.212,0.3,0.343,4112,0.0,TIKA
+AI-177AF8,skip chaal_20d_% hissa 5,feat,20.1,0.248,0.24,0.241,3907,0.0,TIKA
+AI-BD68D0,skip gap_% hissa 1,feat,20.0,0.401,0.34,0.191,5275,0.0,TIKA
+AI-BD68D0,skip volatility_20d_% hissa 5,feat,24.9,0.201,0.072,-0.019,5158,0.0,HOLD_FAIL
+AI-BD68D0,skip volume_anupaat hissa 1,feat,20.0,0.32,0.238,0.179,5004,0.0,TIKA
+AI-365AEF,skip gap_% hissa 1,feat,20.0,0.206,0.31,0.261,4286,0.0,TIKA
+AI-48F3AF,skip gap_% hissa 1,feat,20.0,0.224,0.239,0.25,4482,0.0,TIKA
+AI-621E75,skip gap_% hissa 1,feat,20.0,0.291,0.295,0.299,4291,0.0,TIKA
+AI-DC2391,skip 200dma_doori_% hissa 5,feat,23.7,0.475,0.291,0.034,5180,0.0,TIKA
 AI-B6ED3B,skip chaal_20d_% hissa 5,feat,20.0,1.379,0.953,0.466,1001,0.0,TIKA
 AI-B6ED3B,skip volatility_20d_% hissa 5,feat,20.5,1.598,1.371,1.13,1003,0.0,TIKA
 AI-B6ED3B,skip volume_anupaat hissa 5,feat,20.0,0.576,1.043,0.662,952,0.0,TIKA
-AI-3DBA22,skip 200dma_doori_% hissa 1,feat,20.0,0.269,0.092,0.069,2966,0.0,TIKA
-AI-3DBA22,skip volume_anupaat hissa 1,feat,20.0,0.173,0.176,0.193,2813,0.0,TIKA
-AI-F9AE42,T:VIX>25,tag,16.2,0.19,0.108,0.025,5067,0.0,TIKA
-AI-F9AE42,T:Nifty_high_se_-10%,tag,19.0,0.187,0.138,0.064,4535,0.0,TIKA
-AI-F9AE42,skip gap_% hissa 5,feat,20.0,0.246,0.22,0.138,4485,0.0,TIKA
-AI-F9AE42,skip chaal_20d_% hissa 5,feat,20.0,0.323,0.228,0.034,4502,0.0,TIKA
-AI-F9AE42,skip volatility_20d_% hissa 5,feat,21.5,0.44,0.361,0.265,4508,0.0,TIKA
-AI-F9AE42,skip volume_anupaat hissa 5,feat,20.0,0.46,0.397,0.235,4011,0.0,TIKA
-AI-75DED4,skip gap_% hissa 1,feat,20.0,0.18,0.268,0.092,5877,0.0,TIKA
-AI-D94E20,skip gap_% hissa 5,feat,20.0,0.258,0.171,-0.073,3198,0.01,HOLD_FAIL
-AI-D94E20,skip chaal_20d_% hissa 5,feat,20.0,0.598,0.357,0.232,3110,0.0,TIKA
-AI-D94E20,skip volatility_20d_% hissa 5,feat,21.0,0.788,0.65,0.988,3144,0.0,TIKA
-AI-D94E20,skip volume_anupaat hissa 5,feat,20.0,0.467,0.285,0.041,3102,0.0,TIKA
-FC-2C7EF9,skip gap_% hissa 1,feat,20.0,0.306,0.367,0.341,4113,0.0,TIKA
-FC-2C7EF9,skip volume_anupaat hissa 1,feat,20.0,0.151,0.294,0.236,4113,0.0,TIKA
-FC-7896EB,skip chaal_20d_% hissa 3,feat,20.0,0.181,0.132,-0.205,3614,0.0,HOLD_FAIL
-FC-7896EB,skip volume_anupaat hissa 1,feat,20.0,0.192,0.102,0.028,3929,0.0,TIKA
-FC-C1A2D7,skip gap_% hissa 1,feat,20.0,0.213,0.348,0.205,4194,0.0,TIKA
-FC-C1A2D7,skip volatility_20d_% hissa 5,feat,21.5,0.203,0.188,0.073,4201,0.0,TIKA
-FC-697F48,skip chaal_20d_% hissa 5,feat,20.1,0.204,0.272,0.151,3811,0.0,TIKA
-FC-7F1FC2,skip gap_% hissa 1,feat,20.0,0.377,0.35,0.179,5329,0.0,TIKA
-FC-7F1FC2,skip volatility_20d_% hissa 5,feat,24.9,0.237,0.067,-0.045,5210,0.0,HOLD_FAIL
-FC-7F1FC2,skip volume_anupaat hissa 1,feat,20.0,0.32,0.284,0.154,5056,0.0,TIKA
-FC-740839,skip volatility_20d_% hissa 5,feat,21.7,0.207,0.082,0.111,5234,0.0,TIKA
-FC-3B92D5,skip gap_% hissa 1,feat,20.0,0.211,0.315,0.305,4073,0.0,TIKA
-FC-3B92D5,skip 200dma_doori_% hissa 5,feat,20.0,0.153,0.155,0.096,4186,0.0,TIKA
+AI-3DBA22,skip 200dma_doori_% hissa 1,feat,20.0,0.247,0.062,0.11,2999,0.0,TIKA
+AI-3DBA22,skip volume_anupaat hissa 1,feat,20.0,0.156,0.167,0.225,2819,0.0,TIKA
+AI-F9AE42,T:VIX>25,tag,15.8,0.164,0.113,0.015,4997,0.0,TIKA
+AI-F9AE42,skip gap_% hissa 5,feat,20.0,0.249,0.254,0.176,4395,0.0,TIKA
+AI-F9AE42,skip chaal_20d_% hissa 5,feat,20.0,0.3,0.232,-0.077,4386,0.0,HOLD_FAIL
+AI-F9AE42,skip volatility_20d_% hissa 5,feat,21.6,0.473,0.409,0.193,4398,0.0,TIKA
+AI-F9AE42,skip volume_anupaat hissa 5,feat,20.0,0.442,0.37,0.181,3897,0.0,TIKA
+AI-4C0506,skip gap_% hissa 1,feat,20.0,0.19,0.237,0.1,6062,0.0,TIKA
+AI-D94E20,skip gap_% hissa 5,feat,20.0,0.26,0.219,-0.117,3191,0.0,HOLD_FAIL
+AI-D94E20,skip chaal_20d_% hissa 5,feat,20.0,0.62,0.291,0.269,3105,0.0,TIKA
+AI-D94E20,skip 200dma_doori_% hissa 5,feat,20.0,0.153,0.01,-0.04,3278,0.1,TUKKA
+AI-D94E20,skip volatility_20d_% hissa 5,feat,20.9,0.797,0.62,1.003,3145,0.0,TIKA
+AI-D94E20,skip volume_anupaat hissa 5,feat,20.0,0.52,0.329,-0.002,3101,0.0,HOLD_FAIL
+FC-2C7EF9,skip gap_% hissa 1,feat,20.0,0.291,0.366,0.375,4080,0.0,TIKA
+FC-7896EB,skip gap_% hissa 1,feat,20.0,0.169,0.008,0.119,4376,0.0,TIKA
+FC-C1A2D7,skip gap_% hissa 1,feat,20.0,0.213,0.398,0.223,4169,0.0,TIKA
+FC-C1A2D7,skip volatility_20d_% hissa 5,feat,21.6,0.213,0.238,0.065,4157,0.0,TIKA
+FC-697F48,skip chaal_20d_% hissa 5,feat,20.1,0.193,0.304,0.17,3905,0.0,TIKA
+FC-7F1FC2,skip gap_% hissa 1,feat,20.0,0.41,0.381,0.196,5310,0.0,TIKA
+FC-7F1FC2,skip volatility_20d_% hissa 5,feat,24.8,0.179,0.146,-0.008,5205,0.0,HOLD_FAIL
+FC-7F1FC2,skip volume_anupaat hissa 1,feat,20.0,0.33,0.245,0.219,5052,0.0,TIKA
+FC-740839,skip volatility_20d_% hissa 5,feat,21.7,0.212,0.089,0.11,5231,0.0,TIKA
+FC-3B92D5,skip gap_% hissa 1,feat,20.0,0.226,0.329,0.325,4217,0.0,TIKA
 FC-03EF8C,skip volatility_20d_% hissa 5,feat,21.2,0.173,0.19,0.039,3075,0.0,TIKA
-FC-128B6F,skip gap_% hissa 1,feat,20.0,0.31,0.596,0.157,6299,0.0,TIKA
-FC-128B6F,skip volume_anupaat hissa 1,feat,20.0,0.196,0.508,0.263,6072,0.0,TIKA
-AI-ABFB96,T:SP500_5din_-3%,tag,7.9,0.152,0.001,0.007,914,0.09,TUKKA
-AI-ABFB96,skip volume_anupaat hissa 3,feat,20.1,0.21,0.058,-0.156,733,0.08,TUKKA
-AI-E3DC2E,skip gap_% hissa 1,feat,20.0,0.325,0.391,0.287,4108,0.0,TIKA
-AI-E3DC2E,skip volatility_20d_% hissa 5,feat,22.1,0.212,0.228,0.123,4217,0.0,TIKA
-AI-E3DC2E,skip volume_anupaat hissa 1,feat,20.0,0.221,0.356,0.264,4087,0.0,TIKA
+FC-128B6F,skip gap_% hissa 1,feat,20.0,0.321,0.569,0.125,6132,0.0,TIKA
+FC-128B6F,skip volume_anupaat hissa 1,feat,20.0,0.193,0.516,0.251,5966,0.0,TIKA
+AI-ABFB96,T:SP500_5din_-3%,tag,7.9,0.152,0.001,0.007,914,0.16,TUKKA
+AI-ABFB96,skip volume_anupaat hissa 3,feat,20.1,0.21,0.058,-0.156,733,0.15,TUKKA
+AI-E3DC2E,skip gap_% hissa 1,feat,20.0,0.257,0.447,0.291,4120,0.0,TIKA
+AI-E3DC2E,skip volume_anupaat hissa 1,feat,20.0,0.211,0.341,0.313,4098,0.0,TIKA
+AI-C50170,skip gap_% hissa 1,feat,20.0,0.167,0.245,0.181,4384,0.0,TIKA
+AI-5325AB,skip chaal_20d_% hissa 4,feat,20.0,0.261,0.168,0.008,2707,0.0,TIKA
+FC-72F086,skip gap_% hissa 1,feat,20.0,0.304,0.348,0.399,4143,0.0,TIKA
+FC-72F086,skip volume_anupaat hissa 1,feat,20.0,0.18,0.259,0.259,4119,0.0,TIKA
+FC-0AAA3E,skip gap_% hissa 1,feat,20.0,0.181,0.303,0.266,4075,0.0,TIKA
+FC-218A2A,skip 200dma_doori_% hissa 4,feat,19.1,0.233,0.168,-0.012,4781,0.0,HOLD_FAIL
+FC-218A2A,skip 200dma_doori_% hissa 5,feat,23.6,0.455,0.504,0.014,5193,0.0,TIKA
+AI-893548,T:VIX>25,tag,11.4,0.431,0.052,0.028,3289,0.08,TUKKA
+AI-893548,skip gap_% hissa 5,feat,20.0,0.685,0.318,0.251,2933,0.0,TIKA
+AI-893548,skip chaal_20d_% hissa 5,feat,20.0,1.262,0.731,0.193,2839,0.0,TIKA
+AI-893548,skip 200dma_doori_% hissa 5,feat,20.0,0.21,0.089,-0.057,3058,0.02,HOLD_FAIL
+AI-893548,skip volatility_20d_% hissa 5,feat,21.1,1.385,1.289,0.776,2839,0.0,TIKA
+AI-893548,skip volume_anupaat hissa 5,feat,20.0,0.71,0.703,0.402,2666,0.0,TIKA
