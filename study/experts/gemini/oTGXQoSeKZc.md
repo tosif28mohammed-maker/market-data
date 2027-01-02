@@ -1,20 +1,20 @@
-# 5 Rules for High-Probability F&O Trading in 2027
-स्रोत: Dhan (YouTube) · https://www.youtube.com/watch?v=oTGXQoSeKZc · Gemini ने पढ़ा 2027-01-01 20:22 UTC
+# 5 Factors for High-Probability F&O Trading Framework
+स्रोत: Dhan (YouTube) · https://www.youtube.com/watch?v=oTGXQoSeKZc · Gemini ने पढ़ा 2027-01-01 22:34 UTC
 
 ## Point-by-point
-- Market condition identification ke liye ATR (Average True Range) indicator ka use karein; ATR badhne ka matlab market volatility badh rahi hai.
-- India VIX ko track karein especially large-cap securities me; VIX badhne par option selling risky ho jati hai aur bade moves aate hain.
-- ADX (Average Directional Index) 20 se upar jaane par trend strong maana jata hai; ADX girne par trend weak hota hai ya option selling ka time hota hai.
-- Market breadth ke liye Dhan Scannex Insights heatmap check karein jisse pata chale ki kitne stocks upar ya neeche ja rahe hain.
-- Staddle chain analysis ke madhyam se ATM options ke combined premium ki range (jaise BankNifty me 4,000 points range) nikal kar max range estimate karein.
-- Option chain me monthly expiry ke open interest (OI) ko dekhein; call side high OI resistance aur put side high OI support ka role play karta hai.
-- PCR (Put-Call Ratio) ke extreme levels (1.5 ke upar) par market overbought maana jata hai, jiske baad reversal catch karne ke liye technical indicators use karein.
-- Options me sirf market condition nahi, balki Volatility (Vega) aur Time Decay (Theta) ko bhi strategy selection me consider karein.
-- Risk management ke liye position sizing, pre-defined stop loss, aur daily loss limit follow karna zaroori hai.
+- Market Condition: Identify if the market is trending, sideways, or in a high-volatility zone using ATR (Average True Range), India VIX, and ADX.
+- ATR: Increasing ATR indicates rising volatility. If ATR is rising, the product is becoming more volatile.
+- India VIX: Increasing VIX indicates higher market volatility. High volatility makes option selling risky.
+- ADX (Average Directional Index): If ADX is above 20, the current trend is strengthening. If ADX is falling, the trend is weakening.
+- Market Breadth: Use the Heatmap on the Dhan ScanX terminal to see how many stocks are up vs. down to gauge overall market sentiment.
+- Option Chain & Open Interest: Analyze the Option Chain to identify major support and resistance levels based on where Open Interest (OI) is highest.
+- Straddle Premium: The straddle premium (Call + Put premium) provides a range for the market. If the market moves beyond this range, look for reversals.
+- PCR (Put-Call Ratio): A PCR above 1.5 indicates an overbought market; a PCR below 0.5 indicates an oversold market.
+- Option Greeks: Use Delta, Theta (time decay), Gamma, and Vega (IV sensitivity) to select the right strategy based on market conditions.
+- Strategy Validation: Use the Strategy Builder to backtest and validate strategies before execution, tracking win rate, profit factor, expectancy, risk-reward ratio, and maximum drawdown.
 
 ## Niyam
-- [new/yes] ATR (Average True Range) indicator ka use karke market volatility track karein; ATR badhne par volatility badh rahi hai aur option selling avoid karein. | entry: ATR expansion hone par directional trade lein | exit: ATR contraction ya reversal par exit karein | stop: ATR ke base par dynamic stop loss
-- [new/yes] India VIX ke sath ATR laga kar check karein; VIX badhne par market volatile hota hai aur options selling risky hoti hai. | entry: VIX trend ke anusaar option buy ya sell karein | exit: VIX reversal par exit karein | stop: VIX level ke anusaar
-- [new/yes] ADX (Average Directional Index) ke 20 se upar jaane par trend continuation me bane rahein, aur 20 se neeche girne par trend weakness ya option selling ka sochein. | entry: ADX > 20 par trend follow karein | exit: ADX girne par exit karein | stop: previous swing low/high
-- [new/yes] Straddle Chain analysis ke madhyam se ATM call aur put options ka combined premium jodd kar index ki maximum expected daily/weekly range nikalein. | entry: Straddle range ke extremes par reversal trades lein | exit: Range ke beech me ya target par exit karein | stop: Range ke bahar breakout hone par
-- [new/yes] PCR (Put-Call Ratio) ke 1.5 ke upar jaane par market overbought maane aur price reversal (support/resistance ya technical indicator signals) par shorting ya profit booking karein. | entry: PCR > 1.5 hone ke baad technical reversal signal milne par short position lein | exit: Target ya indicator reversal par exit karein | stop: recent high ke upar
+- [new/yes] If India VIX's ATR is increasing, the market is becoming more volatile; avoid option selling. | entry: N/A | exit: N/A | stop: N/A
+- [new/yes] If ADX is above 20, the current trend is strong; if ADX is falling, the trend is weakening. | entry: N/A | exit: N/A | stop: N/A
+- [new/yes] If PCR is above 1.5, the market is overbought; if PCR is below 0.5, the market is oversold. | entry: N/A | exit: N/A | stop: N/A
+- [new/yes] If market price moves beyond the range defined by the straddle premium, look for a reversal. | entry: N/A | exit: N/A | stop: N/A

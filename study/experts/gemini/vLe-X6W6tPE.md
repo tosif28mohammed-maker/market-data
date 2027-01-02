@@ -1,5 +1,5 @@
 # कमजोर रुपया, $86 के पास Crude, ग्लोबल बाजारों पर कितना असर? | Ajay Bagga
-स्रोत: transcript: Zee Business [local qwen2.5:7b] · https://www.youtube.com/watch?v=vLe-X6W6tPE · Gemini ने पढ़ा 2027-01-01 20:22 UTC
+स्रोत: transcript: Zee Business [local qwen2.5:7b] · https://www.youtube.com/watch?v=vLe-X6W6tPE · Gemini ने पढ़ा 2027-01-01 22:34 UTC
 
 **काम का नहीं:** Video mein trading/investing rules nahi diye gaye, aam kahani aur raay ke saath.
 

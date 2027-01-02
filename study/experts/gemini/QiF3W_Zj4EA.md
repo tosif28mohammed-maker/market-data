@@ -1,21 +1,15 @@
-# BCCI Bank Fraud & Cybersecurity Stock Analysis
-स्रोत: Investing with Harsh & Apoorva (YouTube) · https://www.youtube.com/watch?v=QiF3W_Zj4EA · Gemini ने पढ़ा 2027-01-01 20:22 UTC
+# Cybersecurity Fraud and Stock Market Analysis
+स्रोत: Investing with Harsh & Apoorva (YouTube) · https://www.youtube.com/watch?v=QiF3W_Zj4EA · Gemini ने पढ़ा 2027-01-01 22:34 UTC
 
 ## Point-by-point
-- BCCI aur Maharashtra government ki rural road scheme (Mukhyamantri Gram Sadak Yojana) ke bank accounts se Bank of Maharashtra ke through December 14 se December 17 ke beech total ₹92.54 crore ka fraud hua, jisme BCCI ka account bhi OTP system tampering ke zariye target hua aur kareeb ₹4 crore nikale gaye.
-- Cyber fraud me attackers ne bank ke net banking system ke andar 'Maker' aur 'Checker' (payment dalne aur approve karne wale) roles hi aapas me badal diye, jisse bank ke system ko laga ki sab normal hai aur bina phone OTP ke 57 banks ke accounts me 1,113 unauthorized transfers kar diye gaye.
-- ₹92.54 crore ka yeh bada fraud ek company ke account se ₹4.5 lakh debited hone par aaye 1-line SMS alert aur uske baad bank ko inform karne par samne aaya, isliye banking SMS alerts kabhi off nahi rakhne chahiye.
-- Pune police aur reports ke mutabik, fraud ke baad BCCI ka poora amount aur road scheme ka ₹86 crore credit back/reverse ho gaya aur koi final loss nahi hua.
-- RBI ke naye rules (effective 1 January 2027) ke mutabik: Case 1 (Mistake bank ki / bank system hack): Loss ₹0, chahe report kiya ho ya nahi. Case 2 (Na aapki, na bank ki mistake, jaise payment app/telecom): 5 din ke andar report karne par Loss ₹0. Case 3 (Aapne OTP share kiya): Report karne tak loss aapka, uske baad bank ka.
-- RBI fraud relief rule: Fraud agar ₹50,000 tak ka hai aur 5 din ke andar bank aur 1930 par inform kiya jaye (life me only 1 time), toh loss ka 85% ya maximum ₹25,000 (jo less ho) mil sakta hai; late report karna mehanga pad sakta hai.
-- Rajya Sabha reply ke anusaar, RBI-regulated companies ka cyber incidents me loss 2025 me ₹76 crore se badhkar 2026 me ₹419 crore ho gaya, jiska mukhya karan AI agents ka bina sone ya salary ke non-stop password aur systems par attack karna hai.
-- Group-IB aur CERT-IN (15 October 2026 advisory) ke anusaar AI-based attacks ka common pattern yeh hota hai ki companies testing ke liye banaye gaye old app ki copy (jisme password pada hota hai) band karna bhul jati hain, jise attacker access karke pehle ₹1 ka small transfer karke verify karta hai aur phir bade amounts chura leta hai, zyadatar holidays ya weekends par.
-- Cybersecurity stocks ya businesses ko analyze karne ke liye 4 mahatvapurna sawaal: 1. Company software banati hai ya bechti hai? 2. Uske total business me cybersecurity ka revenue kitna percent hai? 3. Profit operating business se aaya hai ya investments/other income se? 4. Order sach me mila hai ya sirf verbal/concall me bola gaya hai?
-- Quick Heal ki home antivirus billing 24.7% gir gayi kyunki Windows me ab built-in protection free aati hai, jabki companies ke liye Seqrite brand 22.5% bada aur September quarter me ₹6 crore profit me se ₹8 crore other income (investments) thi.
-- TAC Infosec ka revenue 2 years me ₹11.7 crore se ₹57 crore ho gaya, lekin 1 subsidiary me other partners hone ke karan TAC shareholders ka September quarter ka profit ₹8.9 crore se girkar ₹6.4 crore (-28%) ho gaya.
-- eMudhra ka revenue 3 years me ₹249 crore se ₹702 crore ho gaya, lekin October me iske 8 digital signature certificates me weakness milne ke karan next day cancel hone se year ka profit estimate ₹137 crore se ghata kar ₹125 crore karna pada.
-- iValue InfoSolutions ki April se September cyber sales 8.7% gir gayi (data centre products +39.7% hone ke bawajood), ek-time ₹150 crore order na hone aur customers ke cybersecurity budget ko next financial year par postpone karne ke karan, jabki stock price iske bawajood 2 months me +80% upar chala gaya.
+- Cybersecurity companies often have a 'maker-checker' model where one person initiates a payment and another approves it. Attackers can bypass this by compromising systems to gain both roles.
+- SMS alerts are a critical safety net; never turn them off as they are often the first indicator of unauthorized transactions.
+- RBI's new rule (effective Jan 1, 2027) limits customer liability in bank frauds: 0% liability if the bank's system is hacked, 0% if reported within 5 days for third-party errors, and liability up to the report time if the customer shares an OTP.
+- For frauds up to ₹50,000, customers can recover 85% of the loss or ₹25,000 (whichever is less) if reported within 5 days to both the bank and 1930.
+- Cybersecurity companies often have high gross margins (e.g., 79%) but low net margins (e.g., 3.4%) after all expenses.
+- A company's stock price can rise significantly based on market expectations of future sales, even if current quarterly sales are down.
+- When evaluating cybersecurity stocks, check if they manufacture or just resell, the percentage of revenue from cybersecurity, the source of profit (business vs. other income), and if orders are confirmed or just speculative.
 
 ## Niyam
-- [known/no] Banking transactions par SMS alerts aur immediate reporting mechanism active rakhein taaki unauthorized debits hone par 5 din ke andar bank aur 1930 helpline par report karke RBI guidelines ke tahat liability zero ki ja sake. | entry: N/A | exit: N/A | stop: N/A
-- [new/no] Cybersecurity ya IT service stocks me invest karne se pehle 4 core sawaal check karein: product manufacturing vs distribution model, total business me cybersecurity revenue ka exact percentage (jaise <3%), profit quality (core operations vs investment income), aur actual verified orders vs verbal management claims. | entry: N/A | exit: N/A | stop: N/A
+- [new/no] Report any unauthorized transaction to the bank and 1930 within 5 days to limit liability. | entry: N/A | exit: N/A | stop: N/A
+- [new/partly] Evaluate cybersecurity stocks by checking: 1. Manufacturer vs Reseller, 2. % of revenue from cyber, 3. Source of profit, 4. Confirmed orders vs speculative. | entry: N/A | exit: N/A | stop: N/A
