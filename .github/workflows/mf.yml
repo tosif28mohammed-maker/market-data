@@ -1,0 +1,25 @@
+name: mf-robot
+# Tosif 2 Jan 2027: mutual fund robot — sab Direct-Growth fund ka NAV (mfapi.in/AMFI, muft), rank + persistence test
+on:
+  schedule:
+    - cron: '17 3 1,16 * *'   # har mahine 1 aur 16 tareekh ~6:17 AM Kuwait
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: mf, cancel-in-progress: false }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: pip install -q pandas numpy
+      - run: python study/mf_robot.py
+        env: { MF_WORKERS: '12', PYTHONUNBUFFERED: '1' }
+      - if: always()
+        run: |
+          git config user.name "market-data-bot"; git config user.email "actions@users.noreply.github.com"
+          git add data/mf && git commit -qm "mf robot run" || exit 0
+          for i in 1 2 3 4 5; do git pull -q --rebase -X theirs && git push -q && exit 0; sleep 7; done
